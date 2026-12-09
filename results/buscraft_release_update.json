@@ -1,0 +1,80 @@
+{
+  "schema": "buscraft-release-update-v1",
+  "project_name": "Buscraft",
+  "hardware_profile": "flex-v3",
+  "source_parent_commit": "50b79aa487d9da9242ee39f80c5fb93484696fe4",
+  "engineering_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "changes": [
+    "Require exactly four hex digits per input word; short tokens are input errors with no certificate.",
+    "Explain beside the totals that continuous UART and the idle ACK target are intentionally uncertified from START."
+  ],
+  "preservation": {
+    "baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+    "rtl": {
+      "src/flex_core.v": true,
+      "src/flex_loader.v": true,
+      "src/flex_top.v": true,
+      "src/programmable_output.v": true,
+      "src/project.v": true
+    },
+    "all_rtl_equal": true,
+    "config_values_equal_ignoring_comment": true,
+    "config_note": "Existing descriptive comment changed from flex-v2 to flex-v3 before this update; see preserved src-comparison-all.json. All tracked files under src/ are unchanged by this follow-up."
+  },
+  "previous_update": "results/buscraft_update.json",
+  "tests": {
+    "selected_unit_and_evidence_tests": 85,
+    "passed": 85,
+    "failures": 0,
+    "errors": 0,
+    "log_sha256": "364030a5c2844abfc39d1bbda1bad764daff20d1b533bee8800f067c8a8c59d9",
+    "command": [
+      "python3",
+      "-B",
+      "-m",
+      "unittest",
+      "-v",
+      "test.test_firmware_timeout",
+      "test.test_firmware_validation",
+      "test.test_protocol_program",
+      "test.test_submission_index_checker_followup",
+      "test.test_submission_index_hardware_limits",
+      "test.test_submission_index_timeout"
+    ],
+    "checker_unit_tests": 29,
+    "evidence_tests": 13,
+    "fresh_rtl_cases": 22,
+    "proven": 12,
+    "intentionally_not_proven": 10,
+    "raw_traces_identical_to_previous_run": 22,
+    "runtime_image": "sha256:f36cd54736e0484539d15ea2406086288992f49809e25ded175074eed2de888b",
+    "runtime_network": "none",
+    "image_pull": "never"
+  },
+  "retained_evidence": {
+    "record": "results/firmware_timeout.json",
+    "archive": {
+      "path": "results/firmware_timeout_evidence.tar.gz",
+      "bytes": 1260518,
+      "sha256": "60468aa5e05137ff162024d583824b27c8ee7e5f4ac884bc7fbe507838365a30",
+      "files": 149,
+      "inventory_sha256": "eecee810678f4c71d7e4267408bef1c716671612007a491bdebedb264379c85f"
+    },
+    "previous_packet_commit": "50b79aa487d9da9242ee39f80c5fb93484696fe4"
+  },
+  "submission_index": {
+    "status": "passed",
+    "artifacts_verified": 113,
+    "retained_source_files_verified": 412
+  },
+  "writeup_receipt": "results/google_doc_buscraft_release_export.json",
+  "release_tag": "submission-2026-10-13-buscraft",
+  "release_note": "The release manifest records its exact committed source and packaging/restoration checks after this record is committed. Historical releases are preserved.",
+  "limits": [
+    "Timeout analysis algorithm unchanged; only file parsing is stricter.",
+    "The release certificate permits HALT or FAULT, not successful protocol completion.",
+    "Fresh RTL uses a cached, pinned simulator image; this is not a fresh dependency installation.",
+    "Functional RTL without SDF; no new physical build, board or silicon measurements."
+  ],
+  "verified_at": "2026-10-14T02:23:28.159141+00:00"
+}

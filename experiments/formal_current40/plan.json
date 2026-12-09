@@ -1,0 +1,92 @@
+{
+  "acceptance": [
+    "Inherited assertions, SAT commands, memories, time limits, mutation operators and witnesses remain byte-identical.",
+    "All nine inherited proof jobs, twelve witnesses and eleven mutation controls must succeed under original acceptance.",
+    "The additive byte proof and observed 25 ns witness must pass; its disarming mutant must produce the enabled concrete watchdog counterexample.",
+    "Missing cases, source changes, warnings rejected by original runners, timeout or induction nonconvergence do not count as success.",
+    "All attempts and original source files are retained; a retry requires a new output directory."
+  ],
+  "clock_scope": {
+    "additive_byte_witness_period_ns": 25,
+    "additive_countdown_edges": 256,
+    "additive_countdown_elapsed_ns": 6400,
+    "current_build_clock_period_ns": 25,
+    "formal_proofs": "Clock-independent sampled binary transitions or induction; no physical clock timing.",
+    "inherited_watchdog_witness_period_ns": 50,
+    "inherited_witness_unchanged": true
+  },
+  "current_rtl_sha256": {
+    "src/flex_core.v": "ac574a7a398fe23e1d275e266706a111628ce7dc7665e4f739ff42d31acedb39",
+    "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+    "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46"
+  },
+  "expected": {
+    "byte_mutation_controls": 1,
+    "byte_proofs": 1,
+    "byte_witnesses": 1,
+    "inherited_mutation_controls": 11,
+    "inherited_proofs": 9,
+    "inherited_witnesses": 12
+  },
+  "frozen_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "identity_adaptations_only": {
+    "formal_followup": [
+      "baseline",
+      "reviewed_head",
+      "original_inputs_sha256",
+      "plan.sha256"
+    ],
+    "formal_ownership": [
+      "baseline",
+      "source_sha256",
+      "plan.sha256"
+    ],
+    "formal_watchdog": [
+      "baseline",
+      "core_sha256",
+      "plan-freeze.json sha256"
+    ]
+  },
+  "inherited_files_sha256": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "NOTICE": "e6add4825fc2a6994e4e0d5180d3434e1e4652a7809fafcde26d9126f5f0304f",
+    "experiments/formal_followup/README.md": "1cf920bf7897145bb3645c61f3cdba159c55defde3bf4552c0fd283c5517b7de",
+    "experiments/formal_followup/core_closure.vh": "4ecfc57b7d3f8303b70766b13cfd6f5b881183d140df6e8f23b6aba89a34498b",
+    "experiments/formal_followup/loader_gating.vh": "90d18bdc062a828fd02a830bac02ae6962f23f8e28d08250c0850b3fe3aa0ea5",
+    "experiments/formal_followup/package.py": "acaa426dec8f326586da3484c2259612eb8d210e3e201d29117766ff489857c4",
+    "experiments/formal_followup/plan.json": "40864c0f59b7716abfa0a734f58b505bd9808f42d5939665c26cf28c90c4e466",
+    "experiments/formal_followup/plan.sha256": "a70ed3f794d258ad8351908a338b2296e4fd4effbb67cb6578fd205ac5b0ac0d",
+    "experiments/formal_followup/qualification.md": "30d24b92ca501302cfb3f597c0e963de142f24c229e4b301105738f99bb087b2",
+    "experiments/formal_followup/run.py": "2fd12f13444eb17d97832f12d02077f0875f19b662f395747307af9adb2a66ef",
+    "experiments/formal_followup/verify.py": "4f76bae18f8b7a9ad62a773c665eb7c8a0160848fbbb92fa6804004fb37aab3b",
+    "experiments/formal_ownership/README.md": "993a9083bba7c092ccb5394bcfeddbdaad18d76d4348f7710b475593151ba06e",
+    "experiments/formal_ownership/core_abstract.v": "9cada3c387c82b9658b2aac2eeb7db047c9546132507a6a393f14ed0cd424932",
+    "experiments/formal_ownership/loader_properties.vh": "52105dae825cc5a8c9c6b39a7c777749527fe099d9228ef5eb767ee0aac7e6cf",
+    "experiments/formal_ownership/plan.json": "9c12ab057c07b030cb11cd625149bc3c2cf8216c054f93063826e102b9249172",
+    "experiments/formal_ownership/plan.sha256": "5f8cece2401bb3f2cd95864c11e72d110caef4d5f58dd6bd77b597ef3aeb8bd3",
+    "experiments/formal_ownership/run.py": "1b485f9aa812c460f2c2b48f47f874a742955815d9bfc1c12cc1303953ba81a7",
+    "experiments/formal_ownership/top_properties.vh": "d4581c0faea5bcd5506a7e89f207e9203836a76f82118b693c31ebce5ced3c6d",
+    "experiments/formal_watchdog/README.md": "626dac661cfd206f75e67ba5e77e315e1efbf9d452fa46b7d8ec881a5bd64628",
+    "experiments/formal_watchdog/plan-freeze.json": "d9c8ae77a0b2f657c72ed27755f0b8626170baed822c077bad79d2d75223f987",
+    "experiments/formal_watchdog/plan.json": "f1276a70e718d7235e6a635fe74c17bf35149c5b7df4ae03d5785ec7fc70261f",
+    "experiments/formal_watchdog/properties.v": "61f8ab0fbae9f15819e13df5300f65f3bcd5c0fdafb3795ad517992491593bbc",
+    "experiments/formal_watchdog/qualification.md": "9c745ec46f639f283856add38efa31dfdcde2cda7c6b988dba9d6bdd32b7cfa7",
+    "experiments/formal_watchdog/run.py": "c94a01016e3f8d1f5a09abfb2c082268f4cc1884ab362090bf0ccb81d7cbefbb",
+    "experiments/formal_watchdog/witness.v": "c80d19a94cf386cfecf8077f94aad539539b6552eb2894ffe481d226f6fb1704"
+  },
+  "limits": [
+    "Ownership uses actual top and loaders with unconstrained core outputs; it is not an integrated top/core proof.",
+    "Core properties cover sampled binary state transitions; no complete ISA arithmetic or eventual termination claim.",
+    "The inherited 50 ns witness remains at 20 MHz simulation cadence on the new core; it does not validate 40 MHz timing.",
+    "The additive 25 ns witness observes digital operation and expiry but is not SDF or timing signoff.",
+    "No CDC/metastability, analog pad, package, temperature, board or silicon validation.",
+    "The source commit identifies current hardware and inherited inputs. Newly added wrapper and byte checks are bound by their captured file hashes."
+  ],
+  "new_files_sha256": {
+    "experiments/formal_current40/byte_checks.py": "5ed021cd60e63a88775c22d2da40cc7e9e1929f643757877ee8af84a38e52e73",
+    "experiments/formal_current40/byte_properties.vh": "ed4e85a6b7a14c3d2510ed8e013894287e0c093c624f8a7b611b590897226d0a",
+    "experiments/formal_current40/byte_witness.v": "01e5d5bbef29b2745d7e864a77f1b02e3dd044d1e52cb4cdf28ed7ba55649350"
+  },
+  "schema": "formal-current40-plan-v1",
+  "source_commit": "70a83593471526f08ad9c439b912162fde2e211c"
+}

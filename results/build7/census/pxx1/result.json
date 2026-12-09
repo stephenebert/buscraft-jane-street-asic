@@ -1,0 +1,104 @@
+{
+  "clock_hz": 50000000,
+  "image_sha256": "bf4f788f90be87188f3ff3353f62c974bdffafeb1e2de376fde16164a63232d1",
+  "models": [
+    "rtl",
+    "gates"
+  ],
+  "netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "observations": {
+    "capture_end_ns": 42000000,
+    "dsview": {
+      "complete_frames": 4,
+      "decoded_bytes": 99,
+      "final_frame_through_crc": true,
+      "sha256": "f493c5fc291e1e40d0b4075edcd0f3b0623c67fe8224701ec1085c4c31025f47"
+    },
+    "frames": [
+      {
+        "crc": "0000",
+        "last_rise_ns": 2903610,
+        "low_range_ns": [
+          8000,
+          8000
+        ],
+        "max_period_error_ns": 0,
+        "payload": "00000000000000000000000000000000",
+        "start_ns": 255610,
+        "stuffed_bits": 0,
+        "symbols": 160
+      },
+      {
+        "crc": "21a3",
+        "frame_period_ns": 9000000,
+        "last_rise_ns": 12031610,
+        "low_range_ns": [
+          8000,
+          8000
+        ],
+        "max_period_error_ns": 0,
+        "payload": "03000000044000044000044000044000",
+        "start_ns": 9255610,
+        "stuffed_bits": 0,
+        "symbols": 160
+      },
+      {
+        "crc": "0d76",
+        "frame_period_ns": 9000000,
+        "last_rise_ns": 21431610,
+        "low_range_ns": [
+          8000,
+          8000
+        ],
+        "max_period_error_ns": 0,
+        "payload": "1d800001e8ff00ec8758cfa0d01ec727",
+        "start_ns": 18255610,
+        "stuffed_bits": 2,
+        "symbols": 162
+      },
+      {
+        "crc": "fc87",
+        "frame_period_ns": 9000000,
+        "last_rise_ns": 31423610,
+        "low_range_ns": [
+          8000,
+          8000
+        ],
+        "max_period_error_ns": 0,
+        "payload": "ffffffffffffffffffffffffffffffff",
+        "start_ns": 27255610,
+        "stuffed_bits": 26,
+        "symbols": 186
+      },
+      {
+        "crc": "0000",
+        "frame_period_ns": 9000000,
+        "last_rise_ns": 38903610,
+        "low_range_ns": [
+          8000,
+          8000
+        ],
+        "max_period_error_ns": 0,
+        "payload": "00000000000000000000000000000000",
+        "start_ns": 36255610,
+        "stuffed_bits": 0,
+        "symbols": 160
+      }
+    ],
+    "rejected": {
+      "cadence": "frame period 9000500 ns",
+      "checksum": "checksum",
+      "width": "low width 8500 ns at 255610"
+    }
+  },
+  "payloads": [
+    "00000000000000000000000000000000",
+    "03000000044000044000044000044000",
+    "1d800001e8ff00ec8758cfa0d01ec727",
+    "ffffffffffffffffffffffffffffffff"
+  ],
+  "pins_sha256": "6d7122f5860d9adfa432256e20af93248e03c41096b3dee39b31e68eabb19c0b",
+  "rows": 3646,
+  "sdf": false,
+  "words": 445
+}

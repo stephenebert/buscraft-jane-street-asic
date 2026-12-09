@@ -1,0 +1,124 @@
+{
+  "schema": "presilicon-supplement-handoff-v1",
+  "status": "packaged_and_independently_verified_locally",
+  "observed_at_utc": "2026-10-03T05:17:19.603062+00:00",
+  "user_local_date": "2026-10-02",
+  "source_commit": "f3789549f08cf0c1f40050235eb0c6dfd047fca9",
+  "source_mirror_includes_completion_docs": false,
+  "archive": {
+    "path": "build/presilicon-supplement-clean-02/package/protocol-emulator-presilicon-supplement-f3789549f08c.zip",
+    "sha256": "52cb6d713426dd16f18ca02efafac115c4aade66dcfd377761a2c43576f6b482",
+    "bytes": 7971335,
+    "members": 814
+  },
+  "packaging_report": {
+    "path": "build/presilicon-supplement-clean-02/package/report.json",
+    "sha256": "84a43d3502641b0ca4a1e1b0854901fdb024a043ab4b17e2b9615f9754f064fc",
+    "results": {
+      "archive": {
+        "all_bytes_and_crc_verified": true,
+        "bytes": 7971335,
+        "file": "protocol-emulator-presilicon-supplement-f3789549f08c.zip",
+        "members": 814,
+        "sha256": "52cb6d713426dd16f18ca02efafac115c4aade66dcfd377761a2c43576f6b482"
+      },
+      "excluded_reference_count": 191,
+      "hardware_accessed": false,
+      "new_place_and_route": false,
+      "new_simulations": false,
+      "published": false,
+      "schema": "presilicon-supplement-package-v1",
+      "source_commit": "f3789549f08cf0c1f40050235eb0c6dfd047fca9",
+      "source_reading_file_count": 696,
+      "status": "passed",
+      "verified_reference_count": 328
+    }
+  },
+  "independent_verification": {
+    "path": "build/presilicon-handoff-check-01/report.json",
+    "sha256": "cfecdb861b2fc505656984477b05259b48fd47010da5ab541ab5be7b669d6d81",
+    "results": {
+      "schema": "presilicon-supplement-independent-review-v1",
+      "status": "passed",
+      "observed_at_utc": "2026-10-03T05:15:18.506545+00:00",
+      "source_commit": "f3789549f08cf0c1f40050235eb0c6dfd047fca9",
+      "archive": {
+        "path": "build/presilicon-supplement-clean-02/package/protocol-emulator-presilicon-supplement-f3789549f08c.zip",
+        "sha256": "52cb6d713426dd16f18ca02efafac115c4aade66dcfd377761a2c43576f6b482"
+      },
+      "package_report": {
+        "path": "build/presilicon-supplement-clean-02/package/report.json",
+        "sha256": "84a43d3502641b0ca4a1e1b0854901fdb024a043ab4b17e2b9615f9754f064fc"
+      },
+      "source_clone": "build/presilicon-supplement-clean-02/source",
+      "clean_clone": true,
+      "clone_remotes": [],
+      "archive_members": 814,
+      "manifest_entries_verified": 813,
+      "exact_committed_source_files_verified": 696,
+      "readme_internal_links_verified": 8,
+      "modes_and_extracted_bytes_verified": true,
+      "zip_crc_pass": true,
+      "repeat_zip_byte_identical": true,
+      "existing_output_rejected_and_preserved": true,
+      "altered_current_implementation_rejected_before_output": true,
+      "unit_tests": 9,
+      "all_unrelated_wip_excluded": true,
+      "protected_files_unchanged": 70,
+      "prior_result_records_unchanged": 102,
+      "logs": {
+        "existing-output.log": {
+          "path": "build/presilicon-handoff-check-01/existing-output.log",
+          "sha256": "dae0ef4e871ed29246a1c16cdd37af73dabd20244db6b55ecfb4d653ac7caadb"
+        },
+        "altered-source.log": {
+          "path": "build/presilicon-handoff-check-01/altered-source.log",
+          "sha256": "89ab9cfca2430d2d698a3355db98612fa36b670cea3a45c885d44b340b52a7d0"
+        },
+        "unit-tests.log": {
+          "path": "build/presilicon-handoff-check-01/unit-tests.log",
+          "sha256": "054b1a90d1be1b7648eb1093d79a6e2124294bf9ff506c859dfa161932a5d728"
+        }
+      },
+      "verification_script": {
+        "path": "build/presilicon-handoff-check-01/verify_package.py",
+        "sha256": "e6da2ccc36c975e9d62761d41b0024fe2df11b84872f866337d44100ae53641a"
+      },
+      "scope": "Independent archive, source and handoff verification; no new ASIC simulation, layout or hardware measurement."
+    }
+  },
+  "source_validation_record": {
+    "path": "results/presilicon_validation_20261002.json",
+    "sha256": "1e458095ef9416770ef4a14cebe0ed34647c1061f7bccfc05fed43c6336d8e4c"
+  },
+  "verification_sources_sha256": {
+    "tools/package_presilicon_supplement.py": "80f77844d8f9e74287e5a26e7a8c716fe47835b65a2530d62d1bf4b598da4d5b",
+    "test/test_package_presilicon_supplement.py": "c3d9248423ec153e733d7839f9e6b7add6fe529dc9c38aaf41959567c9598b98"
+  },
+  "preservation_record": {
+    "path": "build/presilicon-handoff-check-01/preservation.json",
+    "sha256": "377bc60dad8a82cf8e0d3c7406a51fd109f70f7cd9069be9591c3346b1f44bcf"
+  },
+  "retained_first_package": {
+    "path": "build/presilicon-supplement-clean-01/package/report.json",
+    "sha256": "0e577ebc4676c6dc3b887d70396ab66399d4e4d8631c729c3b39437346d5c8b3",
+    "reason": "Passed; subsequent package clarifies attribution wording about a credited PDK-derived diagnostic rule in the committed source mirror."
+  },
+  "production_changed": false,
+  "new_simulations": false,
+  "new_place_and_route": false,
+  "parts_purchased": false,
+  "physical_hardware_accessed": false,
+  "remote_compute_used": false,
+  "published": false,
+  "pushed": false,
+  "submitted": false,
+  "remaining": [
+    "Private source and local artifacts still require authorized public release and final submission.",
+    "Confirm actual final shuttle clock/reset/enable/SDK/electrical integration before fabrication.",
+    "Actual silicon measurements follow fabrication; no user prototype purchase is planned.",
+    "Nominal RC, finite digital tests, unsupported full SDF timing checks and unqualified analog/power/MTBF remain explicit limits.",
+    "Supplement omits dependency caches, generated native helper/source, tool binaries, large waveforms and Git history; full clone and pinned prerequisites are needed for experiment reruns.",
+    "No uniqueness, comparative superiority or selection prediction follows from packaging."
+  ]
+}

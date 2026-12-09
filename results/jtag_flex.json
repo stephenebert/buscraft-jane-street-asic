@@ -1,0 +1,74 @@
+{
+  "baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "checks": {
+    "detected_controls": 3,
+    "engine_placements": 2,
+    "positive_cases": 6,
+    "program_words": 34,
+    "remaining_words": 94,
+    "saved_source_replays": 1,
+    "synthetic_ids": 3,
+    "tck_edges_per_case": 74,
+    "uart_frames_during_jtag_per_case": 4,
+    "uart_frames_per_case": 10
+  },
+  "evidence": {
+    "bytes": 396247,
+    "filename": "jtag_flex_evidence.tar.gz",
+    "files": 149,
+    "inventory_sha256": "6d9298ffecd19ba90c6a9085d78ff173019fa7af891e7bc08f2c665951e1cd32",
+    "sha256": "0102411ca47939ca64772ebe13529e93bfa5430c0eb9b497b6c66d0ebb2a03ce"
+  },
+  "limits": [
+    "RTL digital simulation only; no routed replay, SDF, electrical checks or manufactured silicon for this firmware",
+    "One behavioral TAP, synthetic IDs, four-bit IR, 32-bit ID scan and 16-bit BYPASS scan; no commercial-device conformance claim",
+    "Host supplies TAP navigation and chunks; firmware provides clocks and sample timing within each chunk",
+    "Fixture target starts in reset; five high-TMS reset clocks are observed but arbitrary initial TAP states are not tested",
+    "Watchdog disabled for interactive operation; public STOP releases JTAG outputs",
+    "Saved-source replay reuses existing local tool executables; it is not a fresh dependency installation"
+  ],
+  "omissions": [
+    {
+      "bytes": 171462,
+      "path": "primary/test.vvp",
+      "reason": "Compiled Icarus binary; rebuild from retained source",
+      "sha256": "8346da5c218626cfab88297eba634568f0d700a51774b4befcb5278d9f5ee6a2"
+    },
+    {
+      "bytes": 171497,
+      "path": "replay/test.vvp",
+      "reason": "Compiled Icarus binary; rebuild from retained source",
+      "sha256": "05d58bac4d2ba052c5a62247a3df22dadc06d6835d1298dbefb534bb3679ae56"
+    }
+  ],
+  "role": "Host-directed JTAG controller: one modeled four-bit-IR TAP, IDCODE and BYPASS only",
+  "runs": {
+    "primary": {
+      "directory": "build/jtag-flex-03",
+      "result_sha256": "b8c84c594cd590b96766dc7fc18bbf0063e594e94d81b0268ce49c7358eb0db4",
+      "source_manifest_sha256": "91d9e0b6ac6168e96e80b14b28dac0d982c155996d2640a11a1dfdf6e0a8c46d"
+    },
+    "replay": {
+      "directory": "build/jtag-flex-replay-04",
+      "result_sha256": "60c603a55a15bab3077dd457376cf1221211bfc4ef779acbb4a3f8453fcdd3f6",
+      "source_manifest_sha256": "91d9e0b6ac6168e96e80b14b28dac0d982c155996d2640a11a1dfdf6e0a8c46d"
+    }
+  },
+  "schema": "jtag-flex-evidence-v1",
+  "source_sha256": {
+    "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+    "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+    "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46"
+  },
+  "status": "passed",
+  "timing": {
+    "core_clock_ns": 50,
+    "data_tck_period_ns": 700,
+    "minimum_low_ns": 450,
+    "physical_measurement": false,
+    "tck_high_ns": [
+      200,
+      250
+    ]
+  }
+}

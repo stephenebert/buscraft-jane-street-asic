@@ -1,0 +1,48 @@
+--- a/src/flex_core.v
++++ b/src/flex_core.v
+@@ -46,6 +46,7 @@
+     reg [7:0] loop_counter;
+     reg [11:0] wait_counter;
+     reg [19:0] watchdog;
++    reg edge_armed;
+     (* async_reg = "true" *) reg [3:0] input_meta, input_sync;
+     // A stopped engine lends its existing fetch port to diagnostics. PAUSE
+     // is still running, so it always retains PC ownership of this mux.
+@@ -85,6 +86,7 @@
+             loop_counter <= 8'd0;
+             wait_counter <= 12'd0;
+             watchdog <= 20'd0;
++            edge_armed <= 1'b0;
+         end
+     endtask
+ 
+@@ -99,6 +101,7 @@
+             fault <= 1'b1;
+             wait_counter <= 12'd0;
+             watchdog <= 20'd0;
++            edge_armed <= 1'b0;
+         end
+     endtask
+ 
+@@ -216,7 +219,20 @@
+                             end
+                         end
+                         4'h8: begin
+-                            if (instruction[11:3] != 0) execution_fault;
++                            if (instruction[11:5] == 7'b0001000) begin
++                                // A level present at entry is not an edge. Observe
++                                // the opposite synchronized level before consuming TX.
++                                if (input_sync[instruction[1:0]] != instruction[2]) begin
++                                    edge_armed <= 1'b1;
++                                    pc <= pc;
++                                end else if (edge_armed) begin
++                                    pins[instruction[4:3]] <= shift_register[0];
++                                    shift_register <= {1'b0, shift_register[7:1]};
++                                    edge_armed <= 1'b0;
++                                end else begin
++                                    pc <= pc;
++                                end
++                            end else if (instruction[11:3] != 0) execution_fault;
+                             else if (input_sync[instruction[1:0]] != instruction[2])
+                                 pc <= pc;
+                         end

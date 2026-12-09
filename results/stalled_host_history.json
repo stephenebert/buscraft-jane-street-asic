@@ -1,0 +1,57 @@
+{
+  "schema": "stalled-host-history-v1",
+  "experiments": [
+    {
+      "phase": "engineering",
+      "run": "stalled-host-flex-engineering-01",
+      "status": "fixture_compile_failed",
+      "reason": "Forward declaration of uo used in loopback wire; corrected declaration order before execution. No DUT behavior measured.",
+      "evidence": "stalled_host_compile_failure_evidence.tar.gz",
+      "index": "stalled_host_compile_failure_index.json"
+    },
+    {
+      "phase": "engineering",
+      "run": "stalled-host-engineering-02",
+      "status": "completed",
+      "raw_executions": 15,
+      "audit": "Final observer applied retrospectively; engineering snapshot retains its earlier observer source.",
+      "auditor_sha256": "9bda99d5217e03e4be574e5d658d234e8a226546f69c7176c816965de3c8beca",
+      "arms": {
+        "flex-v3": {
+          "passed": 4,
+          "cases": 4,
+          "word_counts": [
+            11,
+            50
+          ],
+          "extra_loopback": false
+        },
+        "tempo-deadline": {
+          "passed": 4,
+          "cases": 4,
+          "word_counts": [
+            30,
+            40
+          ],
+          "extra_loopback": true
+        },
+        "tempo-native": {
+          "passed": 3,
+          "cases": 4,
+          "word_counts": [
+            5,
+            31
+          ],
+          "extra_loopback": false
+        }
+      },
+      "evidence": "stalled_host_engineering_evidence.tar.gz",
+      "index": "stalled_host_engineering_index.json",
+      "changes_before_measured": "Added scheduler overrun guards and loader logs, completed independent observer, and aligned the approval-packet metadata with the ac ac ac ac bytes already sent by the fixture. All loaded instruction images and both designs RTL are unchanged from engineering02."
+    }
+  ],
+  "final_run": "stalled-host-measured-01",
+  "source_revision": "22f31ea277fcb83b361ebfd0d85670b1f7985829",
+  "baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "failure_policy": "Retain apparatus mistakes and comparator failures; do not interpret a port failure as a proof of hardware incapability."
+}

@@ -1,0 +1,11 @@
+id	channels	scale	task
+swd	swclk,swdio	1	DP register write with x as low data byte, parity and ACK
+onewire_link	owr	1	Reset, presence, then 8 slots carrying x
+can	can_rx	1	Classical 11-bit frame carrying x, CRC, ACK and EOF
+i2c	scl,sda	1	Write x after an address and ACK both bytes, STOP
+jtag	tdi,tdo,tck,tms	1	Shift x on TDI in Shift-DR and update
+mdio	mdc,mdio	1	Clause 22 write with data x
+ps2	clk,data	1	Send x with odd parity and stop
+spi	clk,mosi,cs	1	One MOSI byte x under CS
+uart	tx	1	8N1 x 115200 baud
+wiegand	d0,d1	10	26 bit Wiegand with x as low ID byte and parity

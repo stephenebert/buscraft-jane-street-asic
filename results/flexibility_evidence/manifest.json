@@ -1,0 +1,361 @@
+{
+  "schema": "flexibility-compact-evidence-v1",
+  "scope": "Byte-for-byte compact receipts; large build outputs remain local. This is an inspection package, not a self-contained simulator or physical-tool installation.",
+  "historical_runner_note": "Mapped01 and mutation controls01 predate the run.py source-snapshot binding repair. Their original runner is retained at flexibility-mapped-01/sources/06-run.py; those reports are not relabeled as results from the later runner. RTL03 and routed05 use the later bound runner.",
+  "files": [
+    {
+      "original": "build/flexibility-clean-source-01/build/flexibility-clean-rtl-01/report.json",
+      "copy": "results/flexibility_evidence/flexibility-clean-source-01/clean-reports/flexibility-clean-rtl-01/report.json",
+      "sha256": "d138ecbc5c3559f86a49646763efaf8b31d0e3aa5a0c3b6d683e183814db9b4b",
+      "bytes": 14379
+    },
+    {
+      "original": "build/flexibility-clean-source-02-receipt.json",
+      "copy": "results/flexibility_evidence/flexibility-clean-source-02-receipt.json",
+      "sha256": "895b44750f05d458cc370b527a454f1fc12d0eba9b982759e50534105de6b004",
+      "bytes": 604
+    },
+    {
+      "original": "build/flexibility-clean-source-02/build/flexibility-clean-host-01/report.json",
+      "copy": "results/flexibility_evidence/flexibility-clean-source-02/clean-reports/flexibility-clean-host-01/report.json",
+      "sha256": "163eed09596ec730cd6a6c37021bf7528f6ff86da1da9aa7bbf5a67298405744",
+      "bytes": 15780
+    },
+    {
+      "original": "build/flexibility-clean-source-03-receipt.json",
+      "copy": "results/flexibility_evidence/flexibility-clean-source-03-receipt.json",
+      "sha256": "64f260c60d98b7ca04b2cbfbb83e2fada1d0402162e36ce9f8d2b70642624097",
+      "bytes": 671
+    },
+    {
+      "original": "build/flexibility-clean-source-03/build/flexibility-clean-isa-01/report.json",
+      "copy": "results/flexibility_evidence/flexibility-clean-source-03/clean-reports/flexibility-clean-isa-01/report.json",
+      "sha256": "89cd201517c777dbfd50c8f60fa174300990f8d4d4709c305c678730b441b6b8",
+      "bytes": 16288
+    },
+    {
+      "original": "build/flexibility-clean-source-receipt.json",
+      "copy": "results/flexibility_evidence/flexibility-clean-source-receipt.json",
+      "sha256": "f83275fa24ef0677e91f1ff77fcd06e298bb6b7e16b267b2b650017cf8531283",
+      "bytes": 884
+    },
+    {
+      "original": "build/flexibility-controls-01/broadcast_host_request/evidence/report.json",
+      "copy": "results/flexibility_evidence/flexibility-controls-01/broadcast_host_request/evidence/report.json",
+      "sha256": "83c5fdef352318692d8c4ea4144c204de1de87e5e74d1e76b1245ffacb4a92ff",
+      "bytes": 5018
+    },
+    {
+      "original": "build/flexibility-controls-01/broadcast_host_request/evidence/simulation.log",
+      "copy": "results/flexibility_evidence/flexibility-controls-01/broadcast_host_request/evidence/simulation.log",
+      "sha256": "cc01f67a1f6b565b2a9a49932cff67e0014ca573e6644147fd877341c1a7f6b1",
+      "bytes": 474
+    },
+    {
+      "original": "build/flexibility-controls-01/lost_jpin_address_bit6/evidence/report.json",
+      "copy": "results/flexibility_evidence/flexibility-controls-01/lost_jpin_address_bit6/evidence/report.json",
+      "sha256": "1fa2d7702bbc6acbfb3ccf46e9179d51d3dbb284a2397be7125053abb00570aa",
+      "bytes": 5018
+    },
+    {
+      "original": "build/flexibility-controls-01/lost_jpin_address_bit6/evidence/simulation.log",
+      "copy": "results/flexibility_evidence/flexibility-controls-01/lost_jpin_address_bit6/evidence/simulation.log",
+      "sha256": "9e9709bb2239a5fa8c3faf3490b44b3744517942e0795934ccbfb73405fbd4cc",
+      "bytes": 343
+    },
+    {
+      "original": "build/flexibility-controls-01/report.json",
+      "copy": "results/flexibility_evidence/flexibility-controls-01/report.json",
+      "sha256": "04e709107e382e7798ab0e2474799f22d32de5d6aceb4e03d5deec87bcedbba7",
+      "bytes": 5218
+    },
+    {
+      "original": "build/flexibility-controls-01/unchanged_positive/evidence/report.json",
+      "copy": "results/flexibility_evidence/flexibility-controls-01/unchanged_positive/evidence/report.json",
+      "sha256": "fdd149bd63d65edb1d2995db21aaab8294a5e2e16f436d6d81a5f3cfb9577a09",
+      "bytes": 6403
+    },
+    {
+      "original": "build/flexibility-controls-01/unchanged_positive/evidence/simulation.log",
+      "copy": "results/flexibility_evidence/flexibility-controls-01/unchanged_positive/evidence/simulation.log",
+      "sha256": "4213353dbed96f3653f5250b1fd3f928a86d2f780efb2dee49c7249aeb3a0fbf",
+      "bytes": 1370
+    },
+    {
+      "original": "build/flexibility-cts-01/result.json",
+      "copy": "results/flexibility_evidence/flexibility-cts-01/result.json",
+      "sha256": "f743df3653cbb91dd6394ab7fc2679a20aac103ac47cda688cd9c532d9545ff5",
+      "bytes": 2929
+    },
+    {
+      "original": "build/flexibility-evidence-export-01/report.json",
+      "copy": "results/flexibility_evidence/flexibility-evidence-export-01/report.json",
+      "sha256": "05d3f3ac5fc00e29f27438facc9a0448dc5ce76fdcf4b16f8831751ee9579dea",
+      "bytes": 745
+    },
+    {
+      "original": "build/flexibility-hold-01/result.json",
+      "copy": "results/flexibility_evidence/flexibility-hold-01/result.json",
+      "sha256": "3ac74df177a9e78e1671e704826be6367f86766436c4a52dec142a9a714d02ae",
+      "bytes": 6223
+    },
+    {
+      "original": "build/flexibility-host-03/lost_engine_selection/result.json",
+      "copy": "results/flexibility_evidence/flexibility-host-03/lost_engine_selection/result.json",
+      "sha256": "55207a54f8aceba6c3bce56451829b04ce4002f38c3d4d8765501a819d801aaf",
+      "bytes": 448
+    },
+    {
+      "original": "build/flexibility-host-03/report.json",
+      "copy": "results/flexibility_evidence/flexibility-host-03/report.json",
+      "sha256": "d7d05e25423be85f1febac1b1ece78d575f4d8dee3ae5009e95b0d8ced77de5c",
+      "bytes": 13696
+    },
+    {
+      "original": "build/flexibility-host-03/swapped_snapshot_nibbles/result.json",
+      "copy": "results/flexibility_evidence/flexibility-host-03/swapped_snapshot_nibbles/result.json",
+      "sha256": "1041ed564b8a1424d679139ec343f58678354400a392a62762bcccb86543d8f1",
+      "bytes": 519
+    },
+    {
+      "original": "build/flexibility-host-03/unchanged/result.json",
+      "copy": "results/flexibility_evidence/flexibility-host-03/unchanged/result.json",
+      "sha256": "214aedf312a1ac7d54780d7d9742b9786d3b65c57907037cb1c8db5de2585cb2",
+      "bytes": 1391
+    },
+    {
+      "original": "build/flexibility-input-guard-01/report.json",
+      "copy": "results/flexibility_evidence/flexibility-input-guard-01/report.json",
+      "sha256": "b5472f112b2da20be05fcafa31ce8ce47e6e3038c864ad121a4b618bc1e0f07a",
+      "bytes": 1294
+    },
+    {
+      "original": "build/flexibility-isa-03/lost_jpin_target_bit6/result.json",
+      "copy": "results/flexibility_evidence/flexibility-isa-03/lost_jpin_target_bit6/result.json",
+      "sha256": "91435e2fceea565be9984af823c4a37de9b0744f7b10ff73f511034ee28fac56",
+      "bytes": 973
+    },
+    {
+      "original": "build/flexibility-isa-03/report.json",
+      "copy": "results/flexibility_evidence/flexibility-isa-03/report.json",
+      "sha256": "1cc2caef35c9aa5b6af32a610a9b00f5c3fe4cfab4757e36316e41e8c8c5d099",
+      "bytes": 14248
+    },
+    {
+      "original": "build/flexibility-isa-03/unchanged/result.json",
+      "copy": "results/flexibility_evidence/flexibility-isa-03/unchanged/result.json",
+      "sha256": "ff700559c005a7c5c79c638cf107c3d28dcec4f10a3803f56794cabd74135851",
+      "bytes": 1645
+    },
+    {
+      "original": "build/flexibility-map-01/provenance.json",
+      "copy": "results/flexibility_evidence/flexibility-map-01/provenance.json",
+      "sha256": "154bd14f6c90dda67d77f0287277e0bfb5bcc78e78e975d2036a4642785308a0",
+      "bytes": 4201
+    },
+    {
+      "original": "build/flexibility-map-01/result.json",
+      "copy": "results/flexibility_evidence/flexibility-map-01/result.json",
+      "sha256": "c5599adced20459f62c0b843e6b026625d20e84bfe6f2453e4dd12a46eb8ca21",
+      "bytes": 11318
+    },
+    {
+      "original": "build/flexibility-map-01/tools.json",
+      "copy": "results/flexibility_evidence/flexibility-map-01/tools.json",
+      "sha256": "e00c18558a952b7c161b7a3d46f15959af6c16535ccad60a2ec67081e9e8c64e",
+      "bytes": 1445
+    },
+    {
+      "original": "build/flexibility-mapped-01/report.json",
+      "copy": "results/flexibility_evidence/flexibility-mapped-01/report.json",
+      "sha256": "8e3c6ca41cf96cc9cf6009daa6420f861a80da2732cc3dd1d7d712f49ba306c9",
+      "bytes": 7146
+    },
+    {
+      "original": "build/flexibility-mapped-01/sources/06-run.py",
+      "copy": "results/flexibility_evidence/flexibility-mapped-01/sources/06-run.py",
+      "sha256": "7c290133e4f0b675c34e9e7f70993a6b5283400824cbbcb730f1ead5498150a3",
+      "bytes": 7954
+    },
+    {
+      "original": "build/flexibility-physical-02/preflight.json",
+      "copy": "results/flexibility_evidence/flexibility-physical-02/preflight.json",
+      "sha256": "c5e7cfc94a75550b6b917757e213d466212f6d122f59f3b99176b9c712f50c63",
+      "bytes": 8808
+    },
+    {
+      "original": "build/flexibility-physical-03/comparison-to-02.json",
+      "copy": "results/flexibility_evidence/flexibility-physical-03/comparison-to-02.json",
+      "sha256": "af7b16ea010734b85035c1cd3805e887e22806a840609719d3cc149db294a0ce",
+      "bytes": 1211
+    },
+    {
+      "original": "build/flexibility-physical-03/physical-report-check.json",
+      "copy": "results/flexibility_evidence/flexibility-physical-03/physical-report-check.json",
+      "sha256": "ad002f2f0ecbcc2ff125d3595ab18647b4b93ff4d1aa897b68ad59cce331f333",
+      "bytes": 719
+    },
+    {
+      "original": "build/flexibility-physical-03/runs/candidate/final/metrics.json",
+      "copy": "results/flexibility_evidence/flexibility-physical-03/flow/candidate/final/metrics.json",
+      "sha256": "112498ba61f8daa37ce00bdc62130242e752f4ecf001fea317f1d0c1758ef2b4",
+      "bytes": 10004
+    },
+    {
+      "original": "build/flexibility-physical-04/comparison-to-03.json",
+      "copy": "results/flexibility_evidence/flexibility-physical-04/comparison-to-03.json",
+      "sha256": "47cbbabb6d7f5241c13164e2701b2bab9bac2e800a146e16f728b94e37ca17fc",
+      "bytes": 812
+    },
+    {
+      "original": "build/flexibility-physical-04/physical-report-check.json",
+      "copy": "results/flexibility_evidence/flexibility-physical-04/physical-report-check.json",
+      "sha256": "645c3b376ccbd174031e37f2c21dfe25142f9c2b1c54a04167ac546f5f32287a",
+      "bytes": 614
+    },
+    {
+      "original": "build/flexibility-physical-04/runs/candidate/final/metrics.json",
+      "copy": "results/flexibility_evidence/flexibility-physical-04/flow/candidate/final/metrics.json",
+      "sha256": "59fcf13a72a8b1217d88f5feb71adba960721c4bf0aeede375d0677cbc3ed478",
+      "bytes": 10239
+    },
+    {
+      "original": "build/flexibility-physical-05/comparison-to-04.json",
+      "copy": "results/flexibility_evidence/flexibility-physical-05/comparison-to-04.json",
+      "sha256": "44e0f5f36bf68ee9630b5d0c307c1fe2f145f99c5295c2e2f29117d6535199d7",
+      "bytes": 904
+    },
+    {
+      "original": "build/flexibility-physical-05/completion-observed.json",
+      "copy": "results/flexibility_evidence/flexibility-physical-05/completion-observed.json",
+      "sha256": "12f8c44759e99ba219ae86fc58d4e628cd385402e96587cc22a0fad538acc2eb",
+      "bytes": 269
+    },
+    {
+      "original": "build/flexibility-physical-05/input/config.json",
+      "copy": "results/flexibility_evidence/flexibility-physical-05/input/config.json",
+      "sha256": "317d0bdf76e0ee67a67e96e410b66f3bd86284a7808f75d8c97448e6224492d0",
+      "bytes": 1442
+    },
+    {
+      "original": "build/flexibility-physical-05/preflight.json",
+      "copy": "results/flexibility_evidence/flexibility-physical-05/preflight.json",
+      "sha256": "c528c0472de882c4eb21e394192e83b556e3252d108cf52f2ad3710586a8980e",
+      "bytes": 11741
+    },
+    {
+      "original": "build/flexibility-physical-05/preparation.json",
+      "copy": "results/flexibility_evidence/flexibility-physical-05/preparation.json",
+      "sha256": "93dd48a7aad5941c06a3e8ddd5859f211c70ed303e422390ec28290b42bff66f",
+      "bytes": 10029
+    },
+    {
+      "original": "build/flexibility-physical-05/qualification/physical-check.log",
+      "copy": "results/flexibility_evidence/flexibility-physical-05/qualification/physical-check.log",
+      "sha256": "66664de4f668bbf13a365eaae40f4c57144d982e820146bd4a4d755ac74679f7",
+      "bytes": 86
+    },
+    {
+      "original": "build/flexibility-physical-05/qualification/precheck-readback.json",
+      "copy": "results/flexibility_evidence/flexibility-physical-05/qualification/precheck-readback.json",
+      "sha256": "a636faa0fb7c85a45a7f5538dd454a21f7271e843c76efa92840ed19561886a0",
+      "bytes": 1540
+    },
+    {
+      "original": "build/flexibility-physical-05/qualification/result.json",
+      "copy": "results/flexibility_evidence/flexibility-physical-05/qualification/result.json",
+      "sha256": "ba4696faf32d43582b486e8b319df6914fa4fff73064c75958d8fb6af607124c",
+      "bytes": 2505
+    },
+    {
+      "original": "build/flexibility-physical-05/runs/candidate/final/metrics.json",
+      "copy": "results/flexibility_evidence/flexibility-physical-05/flow/candidate/final/metrics.json",
+      "sha256": "53dece15549c85cea0c589afce0975132803ddf4e39f1cbdbeb46e0dbf18c634",
+      "bytes": 10013
+    },
+    {
+      "original": "build/flexibility-physical-05/runs/candidate/final/render/tt_um_stephen_ebert_flex.png",
+      "copy": "results/flexibility_evidence/flexibility-physical-05/layout-preview.png",
+      "sha256": "31729678ba201cf0fb1b90a0cfa8a1e3987ef97a04a5fdca9f3b678e03fef1e1",
+      "bytes": 209311
+    },
+    {
+      "original": "build/flexibility-physical-05/runs/candidate/resolved.json",
+      "copy": "results/flexibility_evidence/flexibility-physical-05/flow/candidate/resolved.json",
+      "sha256": "5a6df2571df6cd4e0b5478989d1b2d19821c63b4127220eae5908e7a0ecc1f81",
+      "bytes": 18952
+    },
+    {
+      "original": "build/flexibility-precheck-04/input/info.yaml",
+      "copy": "results/flexibility_evidence/flexibility-precheck-04/input/info.yaml",
+      "sha256": "16ea3599d8dd822653cf8cb3b4ce7c389eb936fe5bf9f7def907bdc7e812be4c",
+      "bytes": 1122
+    },
+    {
+      "original": "build/flexibility-precheck-04/precheck.log",
+      "copy": "results/flexibility_evidence/flexibility-precheck-04/precheck.log",
+      "sha256": "585ca3dc1b037b20542114ef644ca37c341f4fb5e90d0da4a539eaacbf288da9",
+      "bytes": 65358
+    },
+    {
+      "original": "build/flexibility-precheck-04/preparation.json",
+      "copy": "results/flexibility_evidence/flexibility-precheck-04/preparation.json",
+      "sha256": "4e2c241da822a2d716861397c7d4097b2d744544e6205a37ac564787e26b16d1",
+      "bytes": 21338
+    },
+    {
+      "original": "build/flexibility-precheck-04/report.json",
+      "copy": "results/flexibility_evidence/flexibility-precheck-04/report.json",
+      "sha256": "23e877618a7f8ad1e8b54cafaf1872a0ac9b1ed55f73c31b5c4ed30dc49cde74",
+      "bytes": 25913
+    },
+    {
+      "original": "build/flexibility-precheck-04/tools/precheck/reports/results.xml",
+      "copy": "results/flexibility_evidence/flexibility-precheck-04/tools/precheck/reports/official-checks.xml",
+      "sha256": "fcd04b14f3006a9811ce4c63dcf4cd6f8628c932e7f9a9f09c74db23af588eda",
+      "bytes": 572
+    },
+    {
+      "original": "build/flexibility-routed-04/report.json",
+      "copy": "results/flexibility_evidence/flexibility-routed-04/report.json",
+      "sha256": "4ebb20cae5d9c7126fa721a25e9e92980a72a66bc810a7026602967226b352a0",
+      "bytes": 12858
+    },
+    {
+      "original": "build/flexibility-routed-04/routed-binding.json",
+      "copy": "results/flexibility_evidence/flexibility-routed-04/routed-binding.json",
+      "sha256": "ccb64fa8642a0033a5fe2b911672a8ffd1d69bfe7b55f3e164aebe45d377d50f",
+      "bytes": 4453
+    },
+    {
+      "original": "build/flexibility-routed-05/report.json",
+      "copy": "results/flexibility_evidence/flexibility-routed-05/report.json",
+      "sha256": "8add653fe8b10c536dfadb8903e8fff3c755f6b5555955003aaac787d80787a5",
+      "bytes": 12858
+    },
+    {
+      "original": "build/flexibility-routed-05/routed-binding.json",
+      "copy": "results/flexibility_evidence/flexibility-routed-05/routed-binding.json",
+      "sha256": "d9d553e7d681ec07be2f34b83e1bc3873e4943243cfb982a37173e98a587b58e",
+      "bytes": 10265
+    },
+    {
+      "original": "build/flexibility-routed-05/simulation.log",
+      "copy": "results/flexibility_evidence/flexibility-routed-05/simulation.log",
+      "sha256": "5e6ea9a58d1e3abf59401c52bcd6e85da025e152ee5b6d6aa2724dd80dbe7fa6",
+      "bytes": 1385
+    },
+    {
+      "original": "build/flexibility-test-03/report.json",
+      "copy": "results/flexibility_evidence/flexibility-test-03/report.json",
+      "sha256": "5e49bd0d2b82bb242a24a53b966a72d03e3c55947fa9073b7e331835bb6c20b6",
+      "bytes": 12481
+    },
+    {
+      "original": "build/flexibility-test-03/simulation.log",
+      "copy": "results/flexibility_evidence/flexibility-test-03/simulation.log",
+      "sha256": "45a34fc84e96fb460409952a2592a4a01b9e81b21ba4eac127c37908d6c55fbf",
+      "bytes": 1383
+    }
+  ]
+}

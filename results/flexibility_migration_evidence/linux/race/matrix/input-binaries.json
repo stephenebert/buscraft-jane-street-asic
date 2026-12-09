@@ -1,0 +1,21 @@
+{
+  "artifact_directory": "/inputs",
+  "kernel_sha256": "0739196a100982be2c6ca97416e6d20553abc0e9493c9ea69fef49b94f25736a",
+  "fixture_sha256": "d41ab905b0bdf18e102ada1729b0d08d6bbed70593fec7ea540aa24508f9c993",
+  "guest_sha256": "12e9bdcccf1ff277c3cdd0f4957997d5d0df5c7db912647c2a608dba13407eee",
+  "regmap_sha256": "d493f6fac72d06efa9d8debe4faff973ccc5483f14d2feb9eecd26774481e97b",
+  "driver_modules": {
+    "old": {
+      "pinctrl-mcp23s08.ko": "bd1646cc25f56770a290936699b1012bd266df97f1421522641b9753e71f9782",
+      "pinctrl-mcp23s08_i2c.ko": "dcba36cde2410c71ce6354724ba7c5537966e9271e30ffa74f95d3bf1b24fcfd"
+    },
+    "race_fix": {
+      "pinctrl-mcp23s08.ko": "591041d3037e3846ea8dc76cdda05d3494378105aa6d0e811dcba55e7fca9919",
+      "pinctrl-mcp23s08_i2c.ko": "dcba36cde2410c71ce6354724ba7c5537966e9271e30ffa74f95d3bf1b24fcfd"
+    },
+    "complete_fix": {
+      "pinctrl-mcp23s08.ko": "d0c1037cbc8da68679bac1e4e8386d21f7971b789776254adce0684de664fa72",
+      "pinctrl-mcp23s08_i2c.ko": "dcba36cde2410c71ce6354724ba7c5537966e9271e30ffa74f95d3bf1b24fcfd"
+    }
+  }
+}

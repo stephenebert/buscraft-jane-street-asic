@@ -1,0 +1,35 @@
+{
+  "registration_activity": {
+    "activity_type": "branch_creation",
+    "after": "5427ab2e5a15b7e0b22b00f1c8ed6d374c7e2815",
+    "id": 53443938551,
+    "ref": "refs/heads/build7-blind-trial",
+    "timestamp": "2026-12-06T21:06:39Z"
+  },
+  "retrieved_utc": "2026-12-06T21:07:53.804426+00:00",
+  "responses": [
+    {
+      "url": "https://api.drand.sh/v2/beacons/quicknet/rounds/34595969",
+      "response": {
+        "round": 34595969,
+        "signature": "8d03db69be105b74e3cec1645835679093989ff3ac8ec5ffc31316e1eb38f1cfb50b95c9509dbadc1928a22fabe1a94d"
+      }
+    },
+    {
+      "url": "https://api2.drand.sh/v2/beacons/quicknet/rounds/34595969",
+      "response": {
+        "round": 34595969,
+        "signature": "8d03db69be105b74e3cec1645835679093989ff3ac8ec5ffc31316e1eb38f1cfb50b95c9509dbadc1928a22fabe1a94d"
+      }
+    }
+  ],
+  "draw": {
+    "round": 34595969,
+    "randomness": "bfedc65b90fa94e12a875429c63ad83c21ea6df3e380cec5759735cfe464bddc",
+    "selected": [
+      "mdio",
+      "tm1637",
+      "sent"
+    ]
+  }
+}

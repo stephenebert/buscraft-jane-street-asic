@@ -1,0 +1,45 @@
+{
+  "variant": "old",
+  "condition": "late",
+  "hardware_profile": "legacy-v1",
+  "engine": 0,
+  "notifications": 0,
+  "mutex_read_completed": true,
+  "parent_irqs": 1,
+  "pending_irq": 0,
+  "configuration_transfers": 9,
+  "handler_reads": [
+    {
+      "pointer": 14,
+      "data": [
+        0,
+        0
+      ]
+    },
+    {
+      "pointer": 16,
+      "data": [
+        1,
+        0
+      ]
+    },
+    {
+      "pointer": 18,
+      "data": [
+        1,
+        0
+      ]
+    }
+  ],
+  "observed_frames": 17,
+  "public_pin_rows": 1554,
+  "actual_loaded_words": 64,
+  "event_time_ps": 4267425003,
+  "status": "passed",
+  "scope": "One default legacy-profile regression boot, not the nine-case matrix.",
+  "evidence_sha256": {
+    "wire/observations.json": "99138699c3d674a4dc97f42f82aa3722e383250e5f64410860d2e245feeca551",
+    "console.log": "1ebf0f39931704b76a6412e6b72a573a2dd8083bc3f2a4797002d0e388c40cff",
+    "execution.json": "2c1798e87ecc7d558035555783b3db32684b23ef5be4a28a686658bc5f6a80a1"
+  }
+}

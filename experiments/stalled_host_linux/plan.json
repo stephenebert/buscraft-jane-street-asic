@@ -1,0 +1,57 @@
+{
+  "schema": "stalled-host-linux-plan-v1",
+  "cases": [
+    {
+      "id": "healthy",
+      "responses_us": [
+        1000,
+        14500,
+        15000
+      ],
+      "first_acks": [
+        0,
+        0,
+        0
+      ],
+      "first_errno": 0
+    },
+    {
+      "id": "lost-third",
+      "responses_us": [
+        1000,
+        14500
+      ],
+      "first_acks": [
+        0,
+        0,
+        1
+      ],
+      "first_errno": 5
+    }
+  ],
+  "wire_bytes": [
+    64,
+    0,
+    90
+  ],
+  "deadline_ps": 16000000000,
+  "release_tolerance_ps": 100000000,
+  "stale_offset_ps": 34000000000,
+  "stale_observation_ps": 500000000,
+  "rearm_offset_ps": 36000000000,
+  "retry_response_delay_ps": 100000000,
+  "end_ps": 50000000000,
+  "hypothesis": "Loss of approval client after two approvals causes hardware deadline to release SCL, real I2C_RDWR to return EIO, stale RESUME to leave pads released, selected engine rearm to permit a successful real I2C_RDWR retry while UART matches an isolated reference.",
+  "healthy_control": "Same application binary and transport, all three initial approvals; successful initial ioctl and retry.",
+  "limits": [
+    "The existing kernel adapter restricts address0x20, so wire address byte is40, not prior a0; same target firmware accepts either.",
+    "Controlled three-byte ACK target, not an MCP23017 model, storage device or authentic MCP driver recovery.",
+    "Actual Linux i2c-dev, kernel I2C core and virtual adapter with disclosed one-line negative-status validation repair; new guest application and stretch-aware digital controller.",
+    "The approval client is a separate local process/channel. It closes after two approvals in faultcase; I2C transport stays alive.",
+    "Explicit bus/control/idles advance 20MHz simulated chiptime; waiting for guest or IPC advances no chiptime. Not calibrated Linux walltime.",
+    "Unchanged flex-v3 RTL and baseline; no SDF, physical board or silicon measurements.",
+    "No additional Tempo Linux measurement; existing fair RTL comparison remains an outcome tie."
+  ],
+  "fixture_repair": "A new copy repairs signed-versus-unsigned response validation; original fixture wrongly rejected negative I2C errors. The original fixture/source remain unchanged; build receipt proves exact one-line difference.",
+  "adapter_negative_control": "Each boot first submits an oversized positive response and requires EPROTO, then submits the actual successful or negative wire outcome; no DUT stimulus changes."
+}

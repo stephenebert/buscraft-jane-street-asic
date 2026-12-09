@@ -1,0 +1,329 @@
+{
+  "cases": {
+    "aligned-base": {
+      "clocks": 8,
+      "cs_low_ns": 3400,
+      "high_phase_140ns": "62",
+      "interbyte_low_ns": [],
+      "peer": "62",
+      "pins_sha256": "31b9ea997f88e01df3c92cd52e9a855a43dc13044822738dff4e5b5301f4437a",
+      "readback": "62",
+      "rejected": [
+        "TX payload",
+        "peer payload",
+        "SCK high",
+        "loader transcript"
+      ],
+      "rows": 29,
+      "tx": "9f",
+      "unstable_miso_offsets_ns": []
+    },
+    "aligned-changed": {
+      "clocks": 8,
+      "cs_low_ns": 3400,
+      "high_phase_140ns": "bd",
+      "interbyte_low_ns": [],
+      "peer": "bd",
+      "pins_sha256": "951e90ee5ddfa8e35392f04990dd7658399d2672d95ccfc6e8c9d43b47e77ba8",
+      "readback": "bd",
+      "rejected": [
+        "TX payload",
+        "peer payload",
+        "SCK high",
+        "loader transcript"
+      ],
+      "rows": 29,
+      "tx": "9f",
+      "unstable_miso_offsets_ns": []
+    },
+    "aligned-late": {
+      "clocks": 8,
+      "cs_low_ns": 3400,
+      "high_phase_140ns": "e2",
+      "interbyte_low_ns": [],
+      "peer": "62",
+      "pins_sha256": "2870991d6c189b45367afe2f7698d49d01c440cfe470fcf0a013666699df0194",
+      "readback": "62",
+      "rejected": [
+        "TX payload",
+        "peer payload",
+        "SCK high",
+        "loader transcript"
+      ],
+      "rows": 31,
+      "tx": "9f",
+      "unstable_miso_offsets_ns": [
+        60,
+        180
+      ]
+    },
+    "burst-base": {
+      "clocks": 32,
+      "cs_low_ns": 13240,
+      "high_phase_140ns": "5ce28136",
+      "interbyte_low_ns": [
+        280,
+        280,
+        280
+      ],
+      "peer": "5ce28136",
+      "pins_sha256": "c5dad8d6f1ef287d3ada768ee5055832d3fdab456ea76a4f4e6b195afdcea845",
+      "readback": "5ce28136",
+      "rejected": [
+        "TX payload",
+        "peer payload",
+        "SCK high",
+        "loader transcript"
+      ],
+      "rows": 100,
+      "tx": "03ac704d",
+      "unstable_miso_offsets_ns": []
+    },
+    "burst-changed": {
+      "clocks": 32,
+      "cs_low_ns": 13240,
+      "high_phase_140ns": "a31d7ec9",
+      "interbyte_low_ns": [
+        280,
+        280,
+        280
+      ],
+      "peer": "a31d7ec9",
+      "pins_sha256": "19ca104015e7a6582cc73c30b0d77762ec557542738058043a29d93ee09e4946",
+      "readback": "a31d7ec9",
+      "rejected": [
+        "TX payload",
+        "peer payload",
+        "SCK high",
+        "loader transcript"
+      ],
+      "rows": 100,
+      "tx": "03ac704d",
+      "unstable_miso_offsets_ns": []
+    },
+    "burst-late": {
+      "clocks": 32,
+      "cs_low_ns": 13240,
+      "high_phase_140ns": "dce28136",
+      "interbyte_low_ns": [
+        280,
+        280,
+        280
+      ],
+      "peer": "5ce28136",
+      "pins_sha256": "e26ec54c500431ccf45ee27c2d68b7455aa7918a3577818ee72ec41515914167",
+      "readback": "5ce28136",
+      "rejected": [
+        "TX payload",
+        "peer payload",
+        "SCK high",
+        "loader transcript"
+      ],
+      "rows": 102,
+      "tx": "03ac704d",
+      "unstable_miso_offsets_ns": [
+        60,
+        180
+      ]
+    },
+    "spi-base": {
+      "clocks": 8,
+      "cs_low_ns": 3400,
+      "high_phase_140ns": "62",
+      "interbyte_low_ns": [],
+      "peer": "62",
+      "pins_sha256": "31b9ea997f88e01df3c92cd52e9a855a43dc13044822738dff4e5b5301f4437a",
+      "readback": "62",
+      "rejected": [
+        "TX payload",
+        "peer payload",
+        "SCK high",
+        "loader transcript"
+      ],
+      "rows": 29,
+      "tx": "9f",
+      "unstable_miso_offsets_ns": []
+    },
+    "spi-changed": {
+      "clocks": 8,
+      "cs_low_ns": 3400,
+      "high_phase_140ns": "bd",
+      "interbyte_low_ns": [],
+      "peer": "bd",
+      "pins_sha256": "951e90ee5ddfa8e35392f04990dd7658399d2672d95ccfc6e8c9d43b47e77ba8",
+      "readback": "bd",
+      "rejected": [
+        "TX payload",
+        "peer payload",
+        "SCK high",
+        "loader transcript"
+      ],
+      "rows": 29,
+      "tx": "9f",
+      "unstable_miso_offsets_ns": []
+    },
+    "spi-late": {
+      "clocks": 8,
+      "cs_low_ns": 3400,
+      "high_phase_140ns": "e2",
+      "interbyte_low_ns": [],
+      "peer": "62",
+      "pins_sha256": "2870991d6c189b45367afe2f7698d49d01c440cfe470fcf0a013666699df0194",
+      "readback": "e2",
+      "rejected": [
+        "TX payload",
+        "peer payload",
+        "SCK high",
+        "loader transcript"
+      ],
+      "rows": 31,
+      "tx": "9f",
+      "unstable_miso_offsets_ns": [
+        60,
+        180
+      ]
+    },
+    "uart-bad": {
+      "bad_stops": [
+        4
+      ],
+      "corresponding_frame_overlap_ns": [
+        9623,
+        9663,
+        9703,
+        9743
+      ],
+      "peer": "4e91c25b",
+      "pins_sha256": "8099d6f1f92d70745a2d0442bf63fa2fb8ae39a250fc56113db0e4e6f64db991",
+      "readback": null,
+      "rejected": [
+        "TX payload",
+        "peer payload",
+        "stop bit",
+        "loader transcript"
+      ],
+      "rows": 52,
+      "rx_starts_ns": [
+        447,
+        10447,
+        20447,
+        30447
+      ],
+      "tx": "d32871a6",
+      "tx_starts_ns": [
+        70,
+        10110,
+        20150,
+        30190
+      ]
+    },
+    "uart-base": {
+      "bad_stops": [],
+      "corresponding_frame_overlap_ns": [
+        9623,
+        9663,
+        9703,
+        9743
+      ],
+      "peer": "4e91c25b",
+      "pins_sha256": "08be1cfa51b75e270d713f4eebb9d6208d266b6c57368cafe8452fedc42c60f0",
+      "readback": "4e91c25b",
+      "rejected": [
+        "TX payload",
+        "peer payload",
+        "stop bit",
+        "loader transcript"
+      ],
+      "rows": 52,
+      "rx_starts_ns": [
+        447,
+        10447,
+        20447,
+        30447
+      ],
+      "tx": "d32871a6",
+      "tx_starts_ns": [
+        70,
+        10110,
+        20150,
+        30190
+      ]
+    },
+    "uart-changed": {
+      "bad_stops": [],
+      "corresponding_frame_overlap_ns": [
+        9623,
+        9663,
+        9703,
+        9743
+      ],
+      "peer": "b16e3da4",
+      "pins_sha256": "673813f4638f2f939c9860c44852f588103dfbc5beeb87985f1b4fdfb007d3d6",
+      "readback": "b16e3da4",
+      "rejected": [
+        "TX payload",
+        "peer payload",
+        "stop bit",
+        "loader transcript"
+      ],
+      "rows": 52,
+      "rx_starts_ns": [
+        447,
+        10447,
+        20447,
+        30447
+      ],
+      "tx": "d32871a6",
+      "tx_starts_ns": [
+        70,
+        10110,
+        20150,
+        30190
+      ]
+    }
+  },
+  "clock_hz": 50000000,
+  "models": [
+    "rtl",
+    "gates"
+  ],
+  "netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "programs": {
+    "aligned": [
+      {
+        "sha256": "72150f31d15dec9cb119e9ec5fec6ec330f91d97609feeda4a756950a20dda7c",
+        "words": 18
+      }
+    ],
+    "burst": [
+      {
+        "sha256": "77894063ba6edb5de9880cabd23e16ad0a369253f67556919f9e1f909363b934",
+        "words": 59
+      }
+    ],
+    "spi": [
+      {
+        "sha256": "d171c5cf979df245ad950676c09a1d0099c5e60c719e25796ab63b0e3c62bdc6",
+        "words": 17
+      }
+    ],
+    "uart": [
+      {
+        "sha256": "fdb4289b263c4f802763058c2ac16ff0ae1c7f740ba66228821160fc83db5124",
+        "words": 38
+      },
+      {
+        "sha256": "e23d0d61879d424b073ae874986cd045e1db6f79026bea9631b67afd5e8d4610",
+        "words": 63
+      }
+    ]
+  },
+  "qualification_sha256": "078cdfc2d79274c8cb2bf43053d4be08d5007b3e6753d91bdad30ac95a5c6ef5",
+  "sdf": false,
+  "simulator": "Icarus Verilog version 14.0 (devel) (s20260301-474-g5591c2dde-dirty)",
+  "source_sha256": {
+    "firmware.py": "013e0354cab48aa9d7a62477a31369b341a42d40b6f09627b39249cb5b1a9cf4",
+    "pins_tb.sv": "244d3358f5d70a07b492e3cdfe10ef4e3b525b458fa8d152719f529407b20453",
+    "uart_program.py": "887c1c2c55f49a3da1ac8c0a971aacf50c519d3bc0c07b2f4ff8af8632d88af5"
+  }
+}

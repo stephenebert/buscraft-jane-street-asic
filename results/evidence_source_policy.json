@@ -1,0 +1,40 @@
+{
+  "current_sha256": {
+    "experiments/clock_envelope/restore.py": "8340f565e2f4a5e2e22bbbce7940c679f4b67823b803ae7e336bb492b624a568",
+    "experiments/io_timing_envelope/restore.py": "7500edc8427cff5dd6a686f09e39fc5242f211df97fb057ba2beee83120726b3",
+    "experiments/sdf_inventory/verify.py": "98ee9d652da9a33760c64a5dc7156aaba6643d9cb8db6c324ffbe65438e145ed",
+    "test/test_evidence_source_policy.py": "60a1b2c9b98887b9269fff0619af445fcbd2b4eead93414faddd1b0631cfab12",
+    "tools/evidence_source_policy.py": "8658ae3f227a629e786fd673e123b8791a70daca56d10160b91ed12da01a1c39"
+  },
+  "documentation_sources": [
+    "LICENSE",
+    "NOTICE",
+    "docs/io-timing-envelope.md",
+    "experiments/io_timing_envelope/README.md",
+    "experiments/sdf_inventory/README.md"
+  ],
+  "retained": {
+    "experiments/clock_envelope/restore.py": {
+      "archive": "results/io_timing_envelope_followup_evidence.tar.gz",
+      "archive_bytes": 54739,
+      "archive_sha256": "7f021916124a431842adb21551df2d183384ae01659c642ec294e845e4ea50a4",
+      "archived_sha256": "cab9414116673c5018cd432c158684d9c5806f1692e67ef929cc38438fbedcb1",
+      "member": "source/experiments/clock_envelope/restore.py"
+    },
+    "experiments/io_timing_envelope/restore.py": {
+      "archive": "results/io_timing_envelope_followup_evidence.tar.gz",
+      "archive_bytes": 54739,
+      "archive_sha256": "7f021916124a431842adb21551df2d183384ae01659c642ec294e845e4ea50a4",
+      "archived_sha256": "8afa1afef3ace1ddc6654a7e9ed2c3679e6ec337ef8209df95bf52d6823db649",
+      "member": "source/experiments/io_timing_envelope/restore.py"
+    },
+    "experiments/sdf_inventory/verify.py": {
+      "archive": "results/sdf_inventory_followup_evidence.tar.gz",
+      "archive_bytes": 25786,
+      "archive_sha256": "0ca1987257e5063bcf874f52fe14d295ab130c603cabc7b69453b6ba3757efac",
+      "archived_sha256": "09598f1a28c88b21f1aa98edc8be47602a07812745d836088a265f951b5652d0",
+      "member": "auditor/verify.py"
+    }
+  },
+  "schema": "retained-evidence-source-policy-v1"
+}

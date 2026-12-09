@@ -1,0 +1,101 @@
+{
+  "schema": "both-edge-packet-verification-v1",
+  "archive_sha256": "fb923a27f428099036e4588730a59acb73a36f6fbe8605159d414226d9172c41",
+  "files": 429,
+  "status": "passed",
+  "qualified_cases": 24,
+  "complete_uart_frames": 4969,
+  "candidate_requirements": "met",
+  "requirement_mismatches": [
+    {
+      "case": "capture_fix-both-1500us",
+      "field": "notifications",
+      "predicted": 2,
+      "observed": 1
+    },
+    {
+      "case": "capture_fix-both-1500us",
+      "field": "event_sequence",
+      "predicted": [
+        1,
+        2
+      ],
+      "observed": [
+        2
+      ]
+    },
+    {
+      "case": "capture_fix-both-1800us",
+      "field": "notifications",
+      "predicted": 2,
+      "observed": 1
+    },
+    {
+      "case": "capture_fix-both-1800us",
+      "field": "event_sequence",
+      "predicted": [
+        1,
+        2
+      ],
+      "observed": [
+        2
+      ]
+    },
+    {
+      "case": "capture_fix-v2-both-1500us",
+      "field": "notifications",
+      "predicted": 2,
+      "observed": 1
+    },
+    {
+      "case": "capture_fix-v2-both-1500us",
+      "field": "event_sequence",
+      "predicted": [
+        1,
+        2
+      ],
+      "observed": [
+        2
+      ]
+    },
+    {
+      "case": "capture_fix-v2-both-1800us",
+      "field": "notifications",
+      "predicted": 2,
+      "observed": 1
+    },
+    {
+      "case": "capture_fix-v2-both-1800us",
+      "field": "event_sequence",
+      "predicted": [
+        1,
+        2
+      ],
+      "observed": [
+        2
+      ]
+    },
+    {
+      "case": "capture_fix-active-low-both-1500us",
+      "field": "notifications",
+      "predicted": 2,
+      "observed": 1
+    },
+    {
+      "case": "capture_fix-active-low-both-1500us",
+      "field": "event_sequence",
+      "predicted": [
+        2,
+        1
+      ],
+      "observed": [
+        1
+      ]
+    }
+  ],
+  "original_full_auditor_sha256": "6abb884e18e402a78d3b56c5ef0d39b46669a532ae32611593d2b948558119df",
+  "observation_adapter_sha256": "0c4f4442af207d2feee9c2c4cbde2245ea1ad3a302a550fe5bc1ee361b241414",
+  "boot_binary_bytes_rechecked": false,
+  "source_derivations_and_wire_observations_rechecked": true,
+  "adapter_scope": "Only actual omitted binary-file hashing and cpio/rootfs member byte checks are skipped. All source derivation, declaration, receipt, command, wire, ordered-event, live-value and UART checks are retained."
+}

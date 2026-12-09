@@ -1,0 +1,4810 @@
+{
+  "schema": "protocol-semantic-breakpoint-v1",
+  "status": "passed",
+  "scope": "Host-assisted paired peripheral interpretations on public-pin RTL",
+  "limitations": [
+    "Constructed byte-register semantics; no claim of a commercial device defect.",
+    "One controlled I2C write/read fixture, not an arbitrary-traffic target.",
+    "Scripted bounded host selection; no human-latency or physical-device validation.",
+    "Digital simulation without SDF, analog pads, jitter or metastability.",
+    "Established differential-execution ingredients; originality is not proved by this test.",
+    "No new production RTL, hardware requirement, speed or area advantage claimed."
+  ],
+  "source_revision": "730fc54afb7d78925aeac1054608d6240fa06f71",
+  "source_sha256": {
+    "docs/semantic-breakpoint-plan.md": "872ad580470d7a8df034d9d378aabf53879487a09b09e258d6fa0e2ce761e65e",
+    "experiments/semantic_breakpoint.py": "a668cb99effaf634af9521fcf44aae0b98d897825066afa9703bb93b17bbec7e",
+    "test/test_semantic_breakpoint.py": "c7b869a145d40ffff54a46a423d829b4691978a8a7fa5c0b5c681217460b390c",
+    "tools/check_semantic_breakpoint.py": "6e273b052ee6208c088d1b454604b4700c50c0285f6661ad09723249b5bf497a",
+    "tools/protocol_program.py": "34f2ccd64301666c9edc547b50023127f4a7ea2cdf6b378d28c0d5195b160c56",
+    "tools/uart_program.py": "17ea53e92102eb2ea312ca3022d5b11db229e1e68b20dde2fb0e62e954cfcb64",
+    "test/test_programmable_output.py": "ecdc61a6e0a7bcda484a41c68ac3ad11b19184766434047f989ff6fb320afd76",
+    "test/tb.v": "81a34c4aeff0a7c68e8d7282dc19ffd03ac11956e2cfe92b0eab86a2875e871f",
+    "test/requirements.txt": "84bdcc3f262a284daca0d76c095596807f71852d34e26d038a9b4581d43716e5",
+    "src/project.v": "0219e0b86b9f9b606421147f8954c1590280523e5dc7bb503e81b0ba85f6d1d8",
+    "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a"
+  },
+  "python": "3.9.6",
+  "cocotb": "2.0.1",
+  "compiler": {
+    "sha256": "8de905f21f15a875807196b7bd7a29dfc6f5250aa90696e40850370da1677ffd"
+  },
+  "sources_unchanged": true,
+  "xml_passed": true,
+  "exact_case_matrix_passed": true,
+  "cases": [
+    {
+      "id": "paired_forward_immediate_0",
+      "kind": "primary",
+      "mode": "paired",
+      "polarity": "forward",
+      "initial": 53,
+      "written": 202,
+      "selected": "immediate",
+      "delay": 0,
+      "boundary": "restart",
+      "control": null,
+      "passed": true,
+      "outcome": "completed",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ],
+          [
+            "stop_commit",
+            53
+          ]
+        ],
+        "divergent": true
+      },
+      "selected_byte": 202,
+      "selection": "immediate",
+      "retired": [
+        "stop_commit"
+      ],
+      "states": [
+        [
+          "immediate",
+          {
+            "value": 202,
+            "pending": null
+          }
+        ],
+        [
+          "stop_commit",
+          {
+            "value": 53,
+            "pending": 202
+          }
+        ]
+      ],
+      "first_internal_divergence": {
+        "event_index": 2,
+        "states": [
+          [
+            "immediate",
+            {
+              "value": 202,
+              "pending": null
+            }
+          ],
+          [
+            "stop_commit",
+            {
+              "value": 53,
+              "pending": 202
+            }
+          ]
+        ]
+      },
+      "first_reply_divergence": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ],
+          [
+            "stop_commit",
+            53
+          ]
+        ]
+      },
+      "begin_cycle": 517,
+      "elapsed_clocks": 8616,
+      "hold_begin": 6839,
+      "decision_delay": 0,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            202
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            1
+          ]
+        },
+        {
+          "start_cycle": 4833,
+          "bytes": [
+            165,
+            202
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            6733,
+            8633
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 9033
+        }
+      ],
+      "minimum_sda_setup_clocks": 72,
+      "end_status": {
+        "ack": 1,
+        "running": 1,
+        "event": 1,
+        "paused": 1,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 202
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4947,
+          "label": "boundary_stop_flag",
+          "value": 148
+        },
+        {
+          "event": "public_rx",
+          "cycle": 6648,
+          "label": "read_address",
+          "value": 165
+        },
+        {
+          "event": "public_rx",
+          "cycle": 8747,
+          "label": "controller_nack",
+          "value": 75
+        }
+      ],
+      "trace": "traces/paired_forward_immediate_0.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "paired_forward_immediate_128",
+      "kind": "primary",
+      "mode": "paired",
+      "polarity": "forward",
+      "initial": 53,
+      "written": 202,
+      "selected": "immediate",
+      "delay": 128,
+      "boundary": "restart",
+      "control": null,
+      "passed": true,
+      "outcome": "completed",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ],
+          [
+            "stop_commit",
+            53
+          ]
+        ],
+        "divergent": true
+      },
+      "selected_byte": 202,
+      "selection": "immediate",
+      "retired": [
+        "stop_commit"
+      ],
+      "states": [
+        [
+          "immediate",
+          {
+            "value": 202,
+            "pending": null
+          }
+        ],
+        [
+          "stop_commit",
+          {
+            "value": 53,
+            "pending": 202
+          }
+        ]
+      ],
+      "first_internal_divergence": {
+        "event_index": 2,
+        "states": [
+          [
+            "immediate",
+            {
+              "value": 202,
+              "pending": null
+            }
+          ],
+          [
+            "stop_commit",
+            {
+              "value": 53,
+              "pending": 202
+            }
+          ]
+        ]
+      },
+      "first_reply_divergence": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ],
+          [
+            "stop_commit",
+            53
+          ]
+        ]
+      },
+      "begin_cycle": 517,
+      "elapsed_clocks": 8616,
+      "hold_begin": 6839,
+      "decision_delay": 128,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            202
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            1
+          ]
+        },
+        {
+          "start_cycle": 4833,
+          "bytes": [
+            165,
+            202
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            6733,
+            8633
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 9033
+        }
+      ],
+      "minimum_sda_setup_clocks": 72,
+      "end_status": {
+        "ack": 1,
+        "running": 1,
+        "event": 1,
+        "paused": 1,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 202
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4947,
+          "label": "boundary_stop_flag",
+          "value": 148
+        },
+        {
+          "event": "public_rx",
+          "cycle": 6648,
+          "label": "read_address",
+          "value": 165
+        },
+        {
+          "event": "public_rx",
+          "cycle": 8747,
+          "label": "controller_nack",
+          "value": 75
+        }
+      ],
+      "trace": "traces/paired_forward_immediate_128.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "paired_forward_immediate_4096",
+      "kind": "primary",
+      "mode": "paired",
+      "polarity": "forward",
+      "initial": 53,
+      "written": 202,
+      "selected": "immediate",
+      "delay": 4096,
+      "boundary": "restart",
+      "control": null,
+      "passed": true,
+      "outcome": "completed",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ],
+          [
+            "stop_commit",
+            53
+          ]
+        ],
+        "divergent": true
+      },
+      "selected_byte": 202,
+      "selection": "immediate",
+      "retired": [
+        "stop_commit"
+      ],
+      "states": [
+        [
+          "immediate",
+          {
+            "value": 202,
+            "pending": null
+          }
+        ],
+        [
+          "stop_commit",
+          {
+            "value": 53,
+            "pending": 202
+          }
+        ]
+      ],
+      "first_internal_divergence": {
+        "event_index": 2,
+        "states": [
+          [
+            "immediate",
+            {
+              "value": 202,
+              "pending": null
+            }
+          ],
+          [
+            "stop_commit",
+            {
+              "value": 53,
+              "pending": 202
+            }
+          ]
+        ]
+      },
+      "first_reply_divergence": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ],
+          [
+            "stop_commit",
+            53
+          ]
+        ]
+      },
+      "begin_cycle": 517,
+      "elapsed_clocks": 12545,
+      "hold_begin": 6839,
+      "decision_delay": 4096,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            202
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            1
+          ]
+        },
+        {
+          "start_cycle": 4833,
+          "bytes": [
+            165,
+            202
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            6733,
+            12562
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 12962
+        }
+      ],
+      "minimum_sda_setup_clocks": 72,
+      "end_status": {
+        "ack": 1,
+        "running": 1,
+        "event": 1,
+        "paused": 1,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 202
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4947,
+          "label": "boundary_stop_flag",
+          "value": 148
+        },
+        {
+          "event": "public_rx",
+          "cycle": 6648,
+          "label": "read_address",
+          "value": 165
+        },
+        {
+          "event": "public_rx",
+          "cycle": 12676,
+          "label": "controller_nack",
+          "value": 75
+        }
+      ],
+      "trace": "traces/paired_forward_immediate_4096.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "paired_forward_stop_commit_0",
+      "kind": "primary",
+      "mode": "paired",
+      "polarity": "forward",
+      "initial": 53,
+      "written": 202,
+      "selected": "stop_commit",
+      "delay": 0,
+      "boundary": "restart",
+      "control": null,
+      "passed": true,
+      "outcome": "completed",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ],
+          [
+            "stop_commit",
+            53
+          ]
+        ],
+        "divergent": true
+      },
+      "selected_byte": 53,
+      "selection": "stop_commit",
+      "retired": [
+        "immediate"
+      ],
+      "states": [
+        [
+          "immediate",
+          {
+            "value": 202,
+            "pending": null
+          }
+        ],
+        [
+          "stop_commit",
+          {
+            "value": 202,
+            "pending": null
+          }
+        ]
+      ],
+      "first_internal_divergence": {
+        "event_index": 2,
+        "states": [
+          [
+            "immediate",
+            {
+              "value": 202,
+              "pending": null
+            }
+          ],
+          [
+            "stop_commit",
+            {
+              "value": 53,
+              "pending": 202
+            }
+          ]
+        ]
+      },
+      "first_reply_divergence": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ],
+          [
+            "stop_commit",
+            53
+          ]
+        ]
+      },
+      "begin_cycle": 517,
+      "elapsed_clocks": 8616,
+      "hold_begin": 6839,
+      "decision_delay": 0,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            202
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            1
+          ]
+        },
+        {
+          "start_cycle": 4833,
+          "bytes": [
+            165,
+            53
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            6733,
+            8633
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 9033
+        }
+      ],
+      "minimum_sda_setup_clocks": 72,
+      "end_status": {
+        "ack": 1,
+        "running": 1,
+        "event": 1,
+        "paused": 1,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 202
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4947,
+          "label": "boundary_stop_flag",
+          "value": 148
+        },
+        {
+          "event": "public_rx",
+          "cycle": 6648,
+          "label": "read_address",
+          "value": 165
+        },
+        {
+          "event": "public_rx",
+          "cycle": 8747,
+          "label": "controller_nack",
+          "value": 75
+        }
+      ],
+      "trace": "traces/paired_forward_stop_commit_0.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "paired_forward_stop_commit_128",
+      "kind": "primary",
+      "mode": "paired",
+      "polarity": "forward",
+      "initial": 53,
+      "written": 202,
+      "selected": "stop_commit",
+      "delay": 128,
+      "boundary": "restart",
+      "control": null,
+      "passed": true,
+      "outcome": "completed",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ],
+          [
+            "stop_commit",
+            53
+          ]
+        ],
+        "divergent": true
+      },
+      "selected_byte": 53,
+      "selection": "stop_commit",
+      "retired": [
+        "immediate"
+      ],
+      "states": [
+        [
+          "immediate",
+          {
+            "value": 202,
+            "pending": null
+          }
+        ],
+        [
+          "stop_commit",
+          {
+            "value": 202,
+            "pending": null
+          }
+        ]
+      ],
+      "first_internal_divergence": {
+        "event_index": 2,
+        "states": [
+          [
+            "immediate",
+            {
+              "value": 202,
+              "pending": null
+            }
+          ],
+          [
+            "stop_commit",
+            {
+              "value": 53,
+              "pending": 202
+            }
+          ]
+        ]
+      },
+      "first_reply_divergence": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ],
+          [
+            "stop_commit",
+            53
+          ]
+        ]
+      },
+      "begin_cycle": 517,
+      "elapsed_clocks": 8616,
+      "hold_begin": 6839,
+      "decision_delay": 128,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            202
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            1
+          ]
+        },
+        {
+          "start_cycle": 4833,
+          "bytes": [
+            165,
+            53
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            6733,
+            8633
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 9033
+        }
+      ],
+      "minimum_sda_setup_clocks": 44,
+      "end_status": {
+        "ack": 1,
+        "running": 1,
+        "event": 1,
+        "paused": 1,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 202
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4947,
+          "label": "boundary_stop_flag",
+          "value": 148
+        },
+        {
+          "event": "public_rx",
+          "cycle": 6648,
+          "label": "read_address",
+          "value": 165
+        },
+        {
+          "event": "public_rx",
+          "cycle": 8747,
+          "label": "controller_nack",
+          "value": 75
+        }
+      ],
+      "trace": "traces/paired_forward_stop_commit_128.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "paired_forward_stop_commit_4096",
+      "kind": "primary",
+      "mode": "paired",
+      "polarity": "forward",
+      "initial": 53,
+      "written": 202,
+      "selected": "stop_commit",
+      "delay": 4096,
+      "boundary": "restart",
+      "control": null,
+      "passed": true,
+      "outcome": "completed",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ],
+          [
+            "stop_commit",
+            53
+          ]
+        ],
+        "divergent": true
+      },
+      "selected_byte": 53,
+      "selection": "stop_commit",
+      "retired": [
+        "immediate"
+      ],
+      "states": [
+        [
+          "immediate",
+          {
+            "value": 202,
+            "pending": null
+          }
+        ],
+        [
+          "stop_commit",
+          {
+            "value": 202,
+            "pending": null
+          }
+        ]
+      ],
+      "first_internal_divergence": {
+        "event_index": 2,
+        "states": [
+          [
+            "immediate",
+            {
+              "value": 202,
+              "pending": null
+            }
+          ],
+          [
+            "stop_commit",
+            {
+              "value": 53,
+              "pending": 202
+            }
+          ]
+        ]
+      },
+      "first_reply_divergence": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ],
+          [
+            "stop_commit",
+            53
+          ]
+        ]
+      },
+      "begin_cycle": 517,
+      "elapsed_clocks": 12545,
+      "hold_begin": 6839,
+      "decision_delay": 4096,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            202
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            1
+          ]
+        },
+        {
+          "start_cycle": 4833,
+          "bytes": [
+            165,
+            53
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            6733,
+            12562
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 12962
+        }
+      ],
+      "minimum_sda_setup_clocks": 6,
+      "end_status": {
+        "ack": 1,
+        "running": 1,
+        "event": 1,
+        "paused": 1,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 202
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4947,
+          "label": "boundary_stop_flag",
+          "value": 148
+        },
+        {
+          "event": "public_rx",
+          "cycle": 6648,
+          "label": "read_address",
+          "value": 165
+        },
+        {
+          "event": "public_rx",
+          "cycle": 12676,
+          "label": "controller_nack",
+          "value": 75
+        }
+      ],
+      "trace": "traces/paired_forward_stop_commit_4096.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "paired_reverse_immediate_0",
+      "kind": "primary",
+      "mode": "paired",
+      "polarity": "reverse",
+      "initial": 202,
+      "written": 53,
+      "selected": "immediate",
+      "delay": 0,
+      "boundary": "restart",
+      "control": null,
+      "passed": true,
+      "outcome": "completed",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            53
+          ],
+          [
+            "stop_commit",
+            202
+          ]
+        ],
+        "divergent": true
+      },
+      "selected_byte": 53,
+      "selection": "immediate",
+      "retired": [
+        "stop_commit"
+      ],
+      "states": [
+        [
+          "immediate",
+          {
+            "value": 53,
+            "pending": null
+          }
+        ],
+        [
+          "stop_commit",
+          {
+            "value": 202,
+            "pending": 53
+          }
+        ]
+      ],
+      "first_internal_divergence": {
+        "event_index": 2,
+        "states": [
+          [
+            "immediate",
+            {
+              "value": 53,
+              "pending": null
+            }
+          ],
+          [
+            "stop_commit",
+            {
+              "value": 202,
+              "pending": 53
+            }
+          ]
+        ]
+      },
+      "first_reply_divergence": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            53
+          ],
+          [
+            "stop_commit",
+            202
+          ]
+        ]
+      },
+      "begin_cycle": 517,
+      "elapsed_clocks": 8616,
+      "hold_begin": 6839,
+      "decision_delay": 0,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            53
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            1
+          ]
+        },
+        {
+          "start_cycle": 4833,
+          "bytes": [
+            165,
+            53
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            6733,
+            8633
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 9033
+        }
+      ],
+      "minimum_sda_setup_clocks": 72,
+      "end_status": {
+        "ack": 1,
+        "running": 1,
+        "event": 1,
+        "paused": 1,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 53
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4947,
+          "label": "boundary_stop_flag",
+          "value": 106
+        },
+        {
+          "event": "public_rx",
+          "cycle": 6648,
+          "label": "read_address",
+          "value": 165
+        },
+        {
+          "event": "public_rx",
+          "cycle": 8747,
+          "label": "controller_nack",
+          "value": 75
+        }
+      ],
+      "trace": "traces/paired_reverse_immediate_0.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "paired_reverse_immediate_128",
+      "kind": "primary",
+      "mode": "paired",
+      "polarity": "reverse",
+      "initial": 202,
+      "written": 53,
+      "selected": "immediate",
+      "delay": 128,
+      "boundary": "restart",
+      "control": null,
+      "passed": true,
+      "outcome": "completed",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            53
+          ],
+          [
+            "stop_commit",
+            202
+          ]
+        ],
+        "divergent": true
+      },
+      "selected_byte": 53,
+      "selection": "immediate",
+      "retired": [
+        "stop_commit"
+      ],
+      "states": [
+        [
+          "immediate",
+          {
+            "value": 53,
+            "pending": null
+          }
+        ],
+        [
+          "stop_commit",
+          {
+            "value": 202,
+            "pending": 53
+          }
+        ]
+      ],
+      "first_internal_divergence": {
+        "event_index": 2,
+        "states": [
+          [
+            "immediate",
+            {
+              "value": 53,
+              "pending": null
+            }
+          ],
+          [
+            "stop_commit",
+            {
+              "value": 202,
+              "pending": 53
+            }
+          ]
+        ]
+      },
+      "first_reply_divergence": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            53
+          ],
+          [
+            "stop_commit",
+            202
+          ]
+        ]
+      },
+      "begin_cycle": 517,
+      "elapsed_clocks": 8616,
+      "hold_begin": 6839,
+      "decision_delay": 128,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            53
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            1
+          ]
+        },
+        {
+          "start_cycle": 4833,
+          "bytes": [
+            165,
+            53
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            6733,
+            8633
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 9033
+        }
+      ],
+      "minimum_sda_setup_clocks": 44,
+      "end_status": {
+        "ack": 1,
+        "running": 1,
+        "event": 1,
+        "paused": 1,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 53
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4947,
+          "label": "boundary_stop_flag",
+          "value": 106
+        },
+        {
+          "event": "public_rx",
+          "cycle": 6648,
+          "label": "read_address",
+          "value": 165
+        },
+        {
+          "event": "public_rx",
+          "cycle": 8747,
+          "label": "controller_nack",
+          "value": 75
+        }
+      ],
+      "trace": "traces/paired_reverse_immediate_128.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "paired_reverse_immediate_4096",
+      "kind": "primary",
+      "mode": "paired",
+      "polarity": "reverse",
+      "initial": 202,
+      "written": 53,
+      "selected": "immediate",
+      "delay": 4096,
+      "boundary": "restart",
+      "control": null,
+      "passed": true,
+      "outcome": "completed",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            53
+          ],
+          [
+            "stop_commit",
+            202
+          ]
+        ],
+        "divergent": true
+      },
+      "selected_byte": 53,
+      "selection": "immediate",
+      "retired": [
+        "stop_commit"
+      ],
+      "states": [
+        [
+          "immediate",
+          {
+            "value": 53,
+            "pending": null
+          }
+        ],
+        [
+          "stop_commit",
+          {
+            "value": 202,
+            "pending": 53
+          }
+        ]
+      ],
+      "first_internal_divergence": {
+        "event_index": 2,
+        "states": [
+          [
+            "immediate",
+            {
+              "value": 53,
+              "pending": null
+            }
+          ],
+          [
+            "stop_commit",
+            {
+              "value": 202,
+              "pending": 53
+            }
+          ]
+        ]
+      },
+      "first_reply_divergence": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            53
+          ],
+          [
+            "stop_commit",
+            202
+          ]
+        ]
+      },
+      "begin_cycle": 517,
+      "elapsed_clocks": 12545,
+      "hold_begin": 6839,
+      "decision_delay": 4096,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            53
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            1
+          ]
+        },
+        {
+          "start_cycle": 4833,
+          "bytes": [
+            165,
+            53
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            6733,
+            12562
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 12962
+        }
+      ],
+      "minimum_sda_setup_clocks": 6,
+      "end_status": {
+        "ack": 1,
+        "running": 1,
+        "event": 1,
+        "paused": 1,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 53
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4947,
+          "label": "boundary_stop_flag",
+          "value": 106
+        },
+        {
+          "event": "public_rx",
+          "cycle": 6648,
+          "label": "read_address",
+          "value": 165
+        },
+        {
+          "event": "public_rx",
+          "cycle": 12676,
+          "label": "controller_nack",
+          "value": 75
+        }
+      ],
+      "trace": "traces/paired_reverse_immediate_4096.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "paired_reverse_stop_commit_0",
+      "kind": "primary",
+      "mode": "paired",
+      "polarity": "reverse",
+      "initial": 202,
+      "written": 53,
+      "selected": "stop_commit",
+      "delay": 0,
+      "boundary": "restart",
+      "control": null,
+      "passed": true,
+      "outcome": "completed",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            53
+          ],
+          [
+            "stop_commit",
+            202
+          ]
+        ],
+        "divergent": true
+      },
+      "selected_byte": 202,
+      "selection": "stop_commit",
+      "retired": [
+        "immediate"
+      ],
+      "states": [
+        [
+          "immediate",
+          {
+            "value": 53,
+            "pending": null
+          }
+        ],
+        [
+          "stop_commit",
+          {
+            "value": 53,
+            "pending": null
+          }
+        ]
+      ],
+      "first_internal_divergence": {
+        "event_index": 2,
+        "states": [
+          [
+            "immediate",
+            {
+              "value": 53,
+              "pending": null
+            }
+          ],
+          [
+            "stop_commit",
+            {
+              "value": 202,
+              "pending": 53
+            }
+          ]
+        ]
+      },
+      "first_reply_divergence": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            53
+          ],
+          [
+            "stop_commit",
+            202
+          ]
+        ]
+      },
+      "begin_cycle": 517,
+      "elapsed_clocks": 8616,
+      "hold_begin": 6839,
+      "decision_delay": 0,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            53
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            1
+          ]
+        },
+        {
+          "start_cycle": 4833,
+          "bytes": [
+            165,
+            202
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            6733,
+            8633
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 9033
+        }
+      ],
+      "minimum_sda_setup_clocks": 72,
+      "end_status": {
+        "ack": 1,
+        "running": 1,
+        "event": 1,
+        "paused": 1,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 53
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4947,
+          "label": "boundary_stop_flag",
+          "value": 106
+        },
+        {
+          "event": "public_rx",
+          "cycle": 6648,
+          "label": "read_address",
+          "value": 165
+        },
+        {
+          "event": "public_rx",
+          "cycle": 8747,
+          "label": "controller_nack",
+          "value": 75
+        }
+      ],
+      "trace": "traces/paired_reverse_stop_commit_0.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "paired_reverse_stop_commit_128",
+      "kind": "primary",
+      "mode": "paired",
+      "polarity": "reverse",
+      "initial": 202,
+      "written": 53,
+      "selected": "stop_commit",
+      "delay": 128,
+      "boundary": "restart",
+      "control": null,
+      "passed": true,
+      "outcome": "completed",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            53
+          ],
+          [
+            "stop_commit",
+            202
+          ]
+        ],
+        "divergent": true
+      },
+      "selected_byte": 202,
+      "selection": "stop_commit",
+      "retired": [
+        "immediate"
+      ],
+      "states": [
+        [
+          "immediate",
+          {
+            "value": 53,
+            "pending": null
+          }
+        ],
+        [
+          "stop_commit",
+          {
+            "value": 53,
+            "pending": null
+          }
+        ]
+      ],
+      "first_internal_divergence": {
+        "event_index": 2,
+        "states": [
+          [
+            "immediate",
+            {
+              "value": 53,
+              "pending": null
+            }
+          ],
+          [
+            "stop_commit",
+            {
+              "value": 202,
+              "pending": 53
+            }
+          ]
+        ]
+      },
+      "first_reply_divergence": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            53
+          ],
+          [
+            "stop_commit",
+            202
+          ]
+        ]
+      },
+      "begin_cycle": 517,
+      "elapsed_clocks": 8616,
+      "hold_begin": 6839,
+      "decision_delay": 128,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            53
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            1
+          ]
+        },
+        {
+          "start_cycle": 4833,
+          "bytes": [
+            165,
+            202
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            6733,
+            8633
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 9033
+        }
+      ],
+      "minimum_sda_setup_clocks": 72,
+      "end_status": {
+        "ack": 1,
+        "running": 1,
+        "event": 1,
+        "paused": 1,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 53
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4947,
+          "label": "boundary_stop_flag",
+          "value": 106
+        },
+        {
+          "event": "public_rx",
+          "cycle": 6648,
+          "label": "read_address",
+          "value": 165
+        },
+        {
+          "event": "public_rx",
+          "cycle": 8747,
+          "label": "controller_nack",
+          "value": 75
+        }
+      ],
+      "trace": "traces/paired_reverse_stop_commit_128.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "paired_reverse_stop_commit_4096",
+      "kind": "primary",
+      "mode": "paired",
+      "polarity": "reverse",
+      "initial": 202,
+      "written": 53,
+      "selected": "stop_commit",
+      "delay": 4096,
+      "boundary": "restart",
+      "control": null,
+      "passed": true,
+      "outcome": "completed",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            53
+          ],
+          [
+            "stop_commit",
+            202
+          ]
+        ],
+        "divergent": true
+      },
+      "selected_byte": 202,
+      "selection": "stop_commit",
+      "retired": [
+        "immediate"
+      ],
+      "states": [
+        [
+          "immediate",
+          {
+            "value": 53,
+            "pending": null
+          }
+        ],
+        [
+          "stop_commit",
+          {
+            "value": 53,
+            "pending": null
+          }
+        ]
+      ],
+      "first_internal_divergence": {
+        "event_index": 2,
+        "states": [
+          [
+            "immediate",
+            {
+              "value": 53,
+              "pending": null
+            }
+          ],
+          [
+            "stop_commit",
+            {
+              "value": 202,
+              "pending": 53
+            }
+          ]
+        ]
+      },
+      "first_reply_divergence": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            53
+          ],
+          [
+            "stop_commit",
+            202
+          ]
+        ]
+      },
+      "begin_cycle": 517,
+      "elapsed_clocks": 12545,
+      "hold_begin": 6839,
+      "decision_delay": 4096,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            53
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            1
+          ]
+        },
+        {
+          "start_cycle": 4833,
+          "bytes": [
+            165,
+            202
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            6733,
+            12562
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 12962
+        }
+      ],
+      "minimum_sda_setup_clocks": 72,
+      "end_status": {
+        "ack": 1,
+        "running": 1,
+        "event": 1,
+        "paused": 1,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 53
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4947,
+          "label": "boundary_stop_flag",
+          "value": 106
+        },
+        {
+          "event": "public_rx",
+          "cycle": 6648,
+          "label": "read_address",
+          "value": 165
+        },
+        {
+          "event": "public_rx",
+          "cycle": 12676,
+          "label": "controller_nack",
+          "value": 75
+        }
+      ],
+      "trace": "traces/paired_reverse_stop_commit_4096.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "fixed_forward_immediate_restart",
+      "kind": "primary",
+      "mode": "fixed",
+      "polarity": "forward",
+      "initial": 53,
+      "written": 202,
+      "selected": "immediate",
+      "delay": 0,
+      "boundary": "restart",
+      "control": null,
+      "passed": true,
+      "outcome": "completed",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ]
+        ],
+        "divergent": false
+      },
+      "selected_byte": 202,
+      "selection": "immediate",
+      "retired": [],
+      "states": [
+        [
+          "immediate",
+          {
+            "value": 202,
+            "pending": null
+          }
+        ]
+      ],
+      "first_internal_divergence": null,
+      "first_reply_divergence": null,
+      "begin_cycle": 517,
+      "elapsed_clocks": 8616,
+      "hold_begin": 6839,
+      "decision_delay": 0,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            202
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            1
+          ]
+        },
+        {
+          "start_cycle": 4833,
+          "bytes": [
+            165,
+            202
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            6733,
+            8633
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 9033
+        }
+      ],
+      "minimum_sda_setup_clocks": 72,
+      "end_status": {
+        "ack": 1,
+        "running": 1,
+        "event": 1,
+        "paused": 1,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 202
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4947,
+          "label": "boundary_stop_flag",
+          "value": 148
+        },
+        {
+          "event": "public_rx",
+          "cycle": 6648,
+          "label": "read_address",
+          "value": 165
+        },
+        {
+          "event": "public_rx",
+          "cycle": 8747,
+          "label": "controller_nack",
+          "value": 75
+        }
+      ],
+      "trace": "traces/fixed_forward_immediate_restart.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "fixed_forward_immediate_stop",
+      "kind": "primary",
+      "mode": "fixed",
+      "polarity": "forward",
+      "initial": 53,
+      "written": 202,
+      "selected": "immediate",
+      "delay": 0,
+      "boundary": "stop",
+      "control": null,
+      "passed": true,
+      "outcome": "completed",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 5,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ]
+        ],
+        "divergent": false
+      },
+      "selected_byte": 202,
+      "selection": "immediate",
+      "retired": [],
+      "states": [
+        [
+          "immediate",
+          {
+            "value": 202,
+            "pending": null
+          }
+        ]
+      ],
+      "first_internal_divergence": null,
+      "first_reply_divergence": null,
+      "begin_cycle": 517,
+      "elapsed_clocks": 9036,
+      "hold_begin": 7259,
+      "decision_delay": 0,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            202
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 4833
+        },
+        {
+          "start_cycle": 5253,
+          "bytes": [
+            165,
+            202
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            7153,
+            9053
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 9453
+        }
+      ],
+      "minimum_sda_setup_clocks": 72,
+      "end_status": {
+        "ack": 1,
+        "running": 1,
+        "event": 1,
+        "paused": 1,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 202
+        },
+        {
+          "event": "public_rx",
+          "cycle": 5367,
+          "label": "boundary_stop_flag",
+          "value": 149
+        },
+        {
+          "event": "public_rx",
+          "cycle": 7068,
+          "label": "read_address",
+          "value": 165
+        },
+        {
+          "event": "public_rx",
+          "cycle": 9167,
+          "label": "controller_nack",
+          "value": 75
+        }
+      ],
+      "trace": "traces/fixed_forward_immediate_stop.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "fixed_forward_stop_commit_restart",
+      "kind": "primary",
+      "mode": "fixed",
+      "polarity": "forward",
+      "initial": 53,
+      "written": 202,
+      "selected": "stop_commit",
+      "delay": 0,
+      "boundary": "restart",
+      "control": null,
+      "passed": true,
+      "outcome": "completed",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "stop_commit",
+            53
+          ]
+        ],
+        "divergent": false
+      },
+      "selected_byte": 53,
+      "selection": "stop_commit",
+      "retired": [],
+      "states": [
+        [
+          "stop_commit",
+          {
+            "value": 202,
+            "pending": null
+          }
+        ]
+      ],
+      "first_internal_divergence": null,
+      "first_reply_divergence": null,
+      "begin_cycle": 517,
+      "elapsed_clocks": 8616,
+      "hold_begin": 6839,
+      "decision_delay": 0,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            202
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            1
+          ]
+        },
+        {
+          "start_cycle": 4833,
+          "bytes": [
+            165,
+            53
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            6733,
+            8633
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 9033
+        }
+      ],
+      "minimum_sda_setup_clocks": 72,
+      "end_status": {
+        "ack": 1,
+        "running": 1,
+        "event": 1,
+        "paused": 1,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 202
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4947,
+          "label": "boundary_stop_flag",
+          "value": 148
+        },
+        {
+          "event": "public_rx",
+          "cycle": 6648,
+          "label": "read_address",
+          "value": 165
+        },
+        {
+          "event": "public_rx",
+          "cycle": 8747,
+          "label": "controller_nack",
+          "value": 75
+        }
+      ],
+      "trace": "traces/fixed_forward_stop_commit_restart.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "fixed_forward_stop_commit_stop",
+      "kind": "primary",
+      "mode": "fixed",
+      "polarity": "forward",
+      "initial": 53,
+      "written": 202,
+      "selected": "stop_commit",
+      "delay": 0,
+      "boundary": "stop",
+      "control": null,
+      "passed": true,
+      "outcome": "completed",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 5,
+        "candidates": [
+          [
+            "stop_commit",
+            202
+          ]
+        ],
+        "divergent": false
+      },
+      "selected_byte": 202,
+      "selection": "stop_commit",
+      "retired": [],
+      "states": [
+        [
+          "stop_commit",
+          {
+            "value": 202,
+            "pending": null
+          }
+        ]
+      ],
+      "first_internal_divergence": null,
+      "first_reply_divergence": null,
+      "begin_cycle": 517,
+      "elapsed_clocks": 9036,
+      "hold_begin": 7259,
+      "decision_delay": 0,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            202
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 4833
+        },
+        {
+          "start_cycle": 5253,
+          "bytes": [
+            165,
+            202
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            7153,
+            9053
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 9453
+        }
+      ],
+      "minimum_sda_setup_clocks": 72,
+      "end_status": {
+        "ack": 1,
+        "running": 1,
+        "event": 1,
+        "paused": 1,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 202
+        },
+        {
+          "event": "public_rx",
+          "cycle": 5367,
+          "label": "boundary_stop_flag",
+          "value": 149
+        },
+        {
+          "event": "public_rx",
+          "cycle": 7068,
+          "label": "read_address",
+          "value": 165
+        },
+        {
+          "event": "public_rx",
+          "cycle": 9167,
+          "label": "controller_nack",
+          "value": 75
+        }
+      ],
+      "trace": "traces/fixed_forward_stop_commit_stop.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "fixed_reverse_immediate_restart",
+      "kind": "primary",
+      "mode": "fixed",
+      "polarity": "reverse",
+      "initial": 202,
+      "written": 53,
+      "selected": "immediate",
+      "delay": 0,
+      "boundary": "restart",
+      "control": null,
+      "passed": true,
+      "outcome": "completed",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            53
+          ]
+        ],
+        "divergent": false
+      },
+      "selected_byte": 53,
+      "selection": "immediate",
+      "retired": [],
+      "states": [
+        [
+          "immediate",
+          {
+            "value": 53,
+            "pending": null
+          }
+        ]
+      ],
+      "first_internal_divergence": null,
+      "first_reply_divergence": null,
+      "begin_cycle": 517,
+      "elapsed_clocks": 8616,
+      "hold_begin": 6839,
+      "decision_delay": 0,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            53
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            1
+          ]
+        },
+        {
+          "start_cycle": 4833,
+          "bytes": [
+            165,
+            53
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            6733,
+            8633
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 9033
+        }
+      ],
+      "minimum_sda_setup_clocks": 72,
+      "end_status": {
+        "ack": 1,
+        "running": 1,
+        "event": 1,
+        "paused": 1,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 53
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4947,
+          "label": "boundary_stop_flag",
+          "value": 106
+        },
+        {
+          "event": "public_rx",
+          "cycle": 6648,
+          "label": "read_address",
+          "value": 165
+        },
+        {
+          "event": "public_rx",
+          "cycle": 8747,
+          "label": "controller_nack",
+          "value": 75
+        }
+      ],
+      "trace": "traces/fixed_reverse_immediate_restart.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "fixed_reverse_immediate_stop",
+      "kind": "primary",
+      "mode": "fixed",
+      "polarity": "reverse",
+      "initial": 202,
+      "written": 53,
+      "selected": "immediate",
+      "delay": 0,
+      "boundary": "stop",
+      "control": null,
+      "passed": true,
+      "outcome": "completed",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 5,
+        "candidates": [
+          [
+            "immediate",
+            53
+          ]
+        ],
+        "divergent": false
+      },
+      "selected_byte": 53,
+      "selection": "immediate",
+      "retired": [],
+      "states": [
+        [
+          "immediate",
+          {
+            "value": 53,
+            "pending": null
+          }
+        ]
+      ],
+      "first_internal_divergence": null,
+      "first_reply_divergence": null,
+      "begin_cycle": 517,
+      "elapsed_clocks": 9036,
+      "hold_begin": 7259,
+      "decision_delay": 0,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            53
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 4833
+        },
+        {
+          "start_cycle": 5253,
+          "bytes": [
+            165,
+            53
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            7153,
+            9053
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 9453
+        }
+      ],
+      "minimum_sda_setup_clocks": 72,
+      "end_status": {
+        "ack": 1,
+        "running": 1,
+        "event": 1,
+        "paused": 1,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 53
+        },
+        {
+          "event": "public_rx",
+          "cycle": 5367,
+          "label": "boundary_stop_flag",
+          "value": 107
+        },
+        {
+          "event": "public_rx",
+          "cycle": 7068,
+          "label": "read_address",
+          "value": 165
+        },
+        {
+          "event": "public_rx",
+          "cycle": 9167,
+          "label": "controller_nack",
+          "value": 75
+        }
+      ],
+      "trace": "traces/fixed_reverse_immediate_stop.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "fixed_reverse_stop_commit_restart",
+      "kind": "primary",
+      "mode": "fixed",
+      "polarity": "reverse",
+      "initial": 202,
+      "written": 53,
+      "selected": "stop_commit",
+      "delay": 0,
+      "boundary": "restart",
+      "control": null,
+      "passed": true,
+      "outcome": "completed",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "stop_commit",
+            202
+          ]
+        ],
+        "divergent": false
+      },
+      "selected_byte": 202,
+      "selection": "stop_commit",
+      "retired": [],
+      "states": [
+        [
+          "stop_commit",
+          {
+            "value": 53,
+            "pending": null
+          }
+        ]
+      ],
+      "first_internal_divergence": null,
+      "first_reply_divergence": null,
+      "begin_cycle": 517,
+      "elapsed_clocks": 8616,
+      "hold_begin": 6839,
+      "decision_delay": 0,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            53
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            1
+          ]
+        },
+        {
+          "start_cycle": 4833,
+          "bytes": [
+            165,
+            202
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            6733,
+            8633
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 9033
+        }
+      ],
+      "minimum_sda_setup_clocks": 72,
+      "end_status": {
+        "ack": 1,
+        "running": 1,
+        "event": 1,
+        "paused": 1,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 53
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4947,
+          "label": "boundary_stop_flag",
+          "value": 106
+        },
+        {
+          "event": "public_rx",
+          "cycle": 6648,
+          "label": "read_address",
+          "value": 165
+        },
+        {
+          "event": "public_rx",
+          "cycle": 8747,
+          "label": "controller_nack",
+          "value": 75
+        }
+      ],
+      "trace": "traces/fixed_reverse_stop_commit_restart.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "fixed_reverse_stop_commit_stop",
+      "kind": "primary",
+      "mode": "fixed",
+      "polarity": "reverse",
+      "initial": 202,
+      "written": 53,
+      "selected": "stop_commit",
+      "delay": 0,
+      "boundary": "stop",
+      "control": null,
+      "passed": true,
+      "outcome": "completed",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 5,
+        "candidates": [
+          [
+            "stop_commit",
+            53
+          ]
+        ],
+        "divergent": false
+      },
+      "selected_byte": 53,
+      "selection": "stop_commit",
+      "retired": [],
+      "states": [
+        [
+          "stop_commit",
+          {
+            "value": 53,
+            "pending": null
+          }
+        ]
+      ],
+      "first_internal_divergence": null,
+      "first_reply_divergence": null,
+      "begin_cycle": 517,
+      "elapsed_clocks": 9036,
+      "hold_begin": 7259,
+      "decision_delay": 0,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            53
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 4833
+        },
+        {
+          "start_cycle": 5253,
+          "bytes": [
+            165,
+            53
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            7153,
+            9053
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 9453
+        }
+      ],
+      "minimum_sda_setup_clocks": 72,
+      "end_status": {
+        "ack": 1,
+        "running": 1,
+        "event": 1,
+        "paused": 1,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 53
+        },
+        {
+          "event": "public_rx",
+          "cycle": 5367,
+          "label": "boundary_stop_flag",
+          "value": 107
+        },
+        {
+          "event": "public_rx",
+          "cycle": 7068,
+          "label": "read_address",
+          "value": 165
+        },
+        {
+          "event": "public_rx",
+          "cycle": 9167,
+          "label": "controller_nack",
+          "value": 75
+        }
+      ],
+      "trace": "traces/fixed_reverse_stop_commit_stop.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "paired_forward_stop",
+      "kind": "primary",
+      "mode": "paired",
+      "polarity": "forward",
+      "initial": 53,
+      "written": 202,
+      "selected": "immediate",
+      "delay": 0,
+      "boundary": "stop",
+      "control": null,
+      "passed": true,
+      "outcome": "completed",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 5,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ],
+          [
+            "stop_commit",
+            202
+          ]
+        ],
+        "divergent": false
+      },
+      "selected_byte": 202,
+      "selection": "immediate",
+      "retired": [
+        "stop_commit"
+      ],
+      "states": [
+        [
+          "immediate",
+          {
+            "value": 202,
+            "pending": null
+          }
+        ],
+        [
+          "stop_commit",
+          {
+            "value": 202,
+            "pending": null
+          }
+        ]
+      ],
+      "first_internal_divergence": {
+        "event_index": 2,
+        "states": [
+          [
+            "immediate",
+            {
+              "value": 202,
+              "pending": null
+            }
+          ],
+          [
+            "stop_commit",
+            {
+              "value": 53,
+              "pending": 202
+            }
+          ]
+        ]
+      },
+      "first_reply_divergence": null,
+      "begin_cycle": 517,
+      "elapsed_clocks": 9036,
+      "hold_begin": 7259,
+      "decision_delay": 0,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            202
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 4833
+        },
+        {
+          "start_cycle": 5253,
+          "bytes": [
+            165,
+            202
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            7153,
+            9053
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 9453
+        }
+      ],
+      "minimum_sda_setup_clocks": 72,
+      "end_status": {
+        "ack": 1,
+        "running": 1,
+        "event": 1,
+        "paused": 1,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 202
+        },
+        {
+          "event": "public_rx",
+          "cycle": 5367,
+          "label": "boundary_stop_flag",
+          "value": 149
+        },
+        {
+          "event": "public_rx",
+          "cycle": 7068,
+          "label": "read_address",
+          "value": 165
+        },
+        {
+          "event": "public_rx",
+          "cycle": 9167,
+          "label": "controller_nack",
+          "value": 75
+        }
+      ],
+      "trace": "traces/paired_forward_stop.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "paired_reverse_stop",
+      "kind": "primary",
+      "mode": "paired",
+      "polarity": "reverse",
+      "initial": 202,
+      "written": 53,
+      "selected": "immediate",
+      "delay": 0,
+      "boundary": "stop",
+      "control": null,
+      "passed": true,
+      "outcome": "completed",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 5,
+        "candidates": [
+          [
+            "immediate",
+            53
+          ],
+          [
+            "stop_commit",
+            53
+          ]
+        ],
+        "divergent": false
+      },
+      "selected_byte": 53,
+      "selection": "immediate",
+      "retired": [
+        "stop_commit"
+      ],
+      "states": [
+        [
+          "immediate",
+          {
+            "value": 53,
+            "pending": null
+          }
+        ],
+        [
+          "stop_commit",
+          {
+            "value": 53,
+            "pending": null
+          }
+        ]
+      ],
+      "first_internal_divergence": {
+        "event_index": 2,
+        "states": [
+          [
+            "immediate",
+            {
+              "value": 53,
+              "pending": null
+            }
+          ],
+          [
+            "stop_commit",
+            {
+              "value": 202,
+              "pending": 53
+            }
+          ]
+        ]
+      },
+      "first_reply_divergence": null,
+      "begin_cycle": 517,
+      "elapsed_clocks": 9036,
+      "hold_begin": 7259,
+      "decision_delay": 0,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            53
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 4833
+        },
+        {
+          "start_cycle": 5253,
+          "bytes": [
+            165,
+            53
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            7153,
+            9053
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 9453
+        }
+      ],
+      "minimum_sda_setup_clocks": 72,
+      "end_status": {
+        "ack": 1,
+        "running": 1,
+        "event": 1,
+        "paused": 1,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 53
+        },
+        {
+          "event": "public_rx",
+          "cycle": 5367,
+          "label": "boundary_stop_flag",
+          "value": 107
+        },
+        {
+          "event": "public_rx",
+          "cycle": 7068,
+          "label": "read_address",
+          "value": 165
+        },
+        {
+          "event": "public_rx",
+          "cycle": 9167,
+          "label": "controller_nack",
+          "value": 75
+        }
+      ],
+      "trace": "traces/paired_reverse_stop.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "late_switch_immediate",
+      "kind": "control",
+      "mode": "paired",
+      "polarity": "forward",
+      "initial": 53,
+      "written": 202,
+      "selected": "immediate",
+      "delay": 0,
+      "boundary": "restart",
+      "control": "late_switch_immediate",
+      "passed": true,
+      "outcome": "completed",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": "selection is committed; retired model cannot regain control",
+      "proposal": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ],
+          [
+            "stop_commit",
+            53
+          ]
+        ],
+        "divergent": true
+      },
+      "selected_byte": 202,
+      "selection": "immediate",
+      "retired": [
+        "stop_commit"
+      ],
+      "states": [
+        [
+          "immediate",
+          {
+            "value": 202,
+            "pending": null
+          }
+        ],
+        [
+          "stop_commit",
+          {
+            "value": 53,
+            "pending": 202
+          }
+        ]
+      ],
+      "first_internal_divergence": {
+        "event_index": 2,
+        "states": [
+          [
+            "immediate",
+            {
+              "value": 202,
+              "pending": null
+            }
+          ],
+          [
+            "stop_commit",
+            {
+              "value": 53,
+              "pending": 202
+            }
+          ]
+        ]
+      },
+      "first_reply_divergence": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ],
+          [
+            "stop_commit",
+            53
+          ]
+        ]
+      },
+      "begin_cycle": 517,
+      "elapsed_clocks": 8616,
+      "hold_begin": 6839,
+      "decision_delay": 0,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            202
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            1
+          ]
+        },
+        {
+          "start_cycle": 4833,
+          "bytes": [
+            165,
+            202
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            6733,
+            8633
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 9033
+        }
+      ],
+      "minimum_sda_setup_clocks": 72,
+      "end_status": {
+        "ack": 1,
+        "running": 1,
+        "event": 1,
+        "paused": 1,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 202
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4947,
+          "label": "boundary_stop_flag",
+          "value": 148
+        },
+        {
+          "event": "public_rx",
+          "cycle": 6648,
+          "label": "read_address",
+          "value": 165
+        },
+        {
+          "event": "public_rx",
+          "cycle": 8747,
+          "label": "controller_nack",
+          "value": 75
+        }
+      ],
+      "trace": "traces/late_switch_immediate.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "late_switch_stop_commit",
+      "kind": "control",
+      "mode": "paired",
+      "polarity": "forward",
+      "initial": 53,
+      "written": 202,
+      "selected": "stop_commit",
+      "delay": 0,
+      "boundary": "restart",
+      "control": "late_switch_stop_commit",
+      "passed": true,
+      "outcome": "completed",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": "selection is committed; retired model cannot regain control",
+      "proposal": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ],
+          [
+            "stop_commit",
+            53
+          ]
+        ],
+        "divergent": true
+      },
+      "selected_byte": 53,
+      "selection": "stop_commit",
+      "retired": [
+        "immediate"
+      ],
+      "states": [
+        [
+          "immediate",
+          {
+            "value": 202,
+            "pending": null
+          }
+        ],
+        [
+          "stop_commit",
+          {
+            "value": 202,
+            "pending": null
+          }
+        ]
+      ],
+      "first_internal_divergence": {
+        "event_index": 2,
+        "states": [
+          [
+            "immediate",
+            {
+              "value": 202,
+              "pending": null
+            }
+          ],
+          [
+            "stop_commit",
+            {
+              "value": 53,
+              "pending": 202
+            }
+          ]
+        ]
+      },
+      "first_reply_divergence": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ],
+          [
+            "stop_commit",
+            53
+          ]
+        ]
+      },
+      "begin_cycle": 517,
+      "elapsed_clocks": 8616,
+      "hold_begin": 6839,
+      "decision_delay": 0,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            202
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            1
+          ]
+        },
+        {
+          "start_cycle": 4833,
+          "bytes": [
+            165,
+            53
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            6733,
+            8633
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 9033
+        }
+      ],
+      "minimum_sda_setup_clocks": 72,
+      "end_status": {
+        "ack": 1,
+        "running": 1,
+        "event": 1,
+        "paused": 1,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 202
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4947,
+          "label": "boundary_stop_flag",
+          "value": 148
+        },
+        {
+          "event": "public_rx",
+          "cycle": 6648,
+          "label": "read_address",
+          "value": 165
+        },
+        {
+          "event": "public_rx",
+          "cycle": 8747,
+          "label": "controller_nack",
+          "value": 75
+        }
+      ],
+      "trace": "traces/late_switch_stop_commit.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "watchdog_no_choice",
+      "kind": "control",
+      "mode": "paired",
+      "polarity": "forward",
+      "initial": 53,
+      "written": 202,
+      "selected": "immediate",
+      "delay": 0,
+      "boundary": "restart",
+      "control": "watchdog_no_choice",
+      "passed": true,
+      "outcome": "aborted",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ],
+          [
+            "stop_commit",
+            53
+          ]
+        ],
+        "divergent": true
+      },
+      "selected_byte": null,
+      "selection": null,
+      "retired": [],
+      "states": [
+        [
+          "immediate",
+          {
+            "value": 202,
+            "pending": null
+          }
+        ],
+        [
+          "stop_commit",
+          {
+            "value": 53,
+            "pending": 202
+          }
+        ]
+      ],
+      "first_internal_divergence": {
+        "event_index": 2,
+        "states": [
+          [
+            "immediate",
+            {
+              "value": 202,
+              "pending": null
+            }
+          ],
+          [
+            "stop_commit",
+            {
+              "value": 53,
+              "pending": 202
+            }
+          ]
+        ]
+      },
+      "first_reply_divergence": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ],
+          [
+            "stop_commit",
+            53
+          ]
+        ]
+      },
+      "begin_cycle": 517,
+      "elapsed_clocks": 34869,
+      "hold_begin": 6839,
+      "decision_delay": 0,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            202
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            1
+          ]
+        },
+        {
+          "start_cycle": 4833,
+          "bytes": [
+            165,
+            255
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            6733,
+            34886
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 35286
+        }
+      ],
+      "minimum_sda_setup_clocks": 72,
+      "end_status": {
+        "ack": 1,
+        "running": 0,
+        "event": 0,
+        "paused": 0,
+        "done": 0,
+        "fault": 1,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 202
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4947,
+          "label": "boundary_stop_flag",
+          "value": 148
+        },
+        {
+          "event": "public_rx",
+          "cycle": 6648,
+          "label": "read_address",
+          "value": 165
+        }
+      ],
+      "trace": "traces/watchdog_no_choice.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "host_stop_before_launch",
+      "kind": "control",
+      "mode": "paired",
+      "polarity": "forward",
+      "initial": 53,
+      "written": 202,
+      "selected": "immediate",
+      "delay": 0,
+      "boundary": "restart",
+      "control": "host_stop_before_launch",
+      "passed": true,
+      "outcome": "aborted",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ],
+          [
+            "stop_commit",
+            53
+          ]
+        ],
+        "divergent": true
+      },
+      "selected_byte": null,
+      "selection": null,
+      "retired": [],
+      "states": [
+        [
+          "immediate",
+          {
+            "value": 202,
+            "pending": null
+          }
+        ],
+        [
+          "stop_commit",
+          {
+            "value": 53,
+            "pending": 202
+          }
+        ]
+      ],
+      "first_internal_divergence": {
+        "event_index": 2,
+        "states": [
+          [
+            "immediate",
+            {
+              "value": 202,
+              "pending": null
+            }
+          ],
+          [
+            "stop_commit",
+            {
+              "value": 53,
+              "pending": 202
+            }
+          ]
+        ]
+      },
+      "first_reply_divergence": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ],
+          [
+            "stop_commit",
+            53
+          ]
+        ]
+      },
+      "begin_cycle": 517,
+      "elapsed_clocks": 8616,
+      "hold_begin": 6839,
+      "decision_delay": 0,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            202
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            1
+          ]
+        },
+        {
+          "start_cycle": 4833,
+          "bytes": [
+            165,
+            255
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            6733,
+            8633
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 9033
+        }
+      ],
+      "minimum_sda_setup_clocks": 72,
+      "end_status": {
+        "ack": 0,
+        "running": 0,
+        "event": 0,
+        "paused": 0,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 202
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4947,
+          "label": "boundary_stop_flag",
+          "value": 148
+        },
+        {
+          "event": "public_rx",
+          "cycle": 6648,
+          "label": "read_address",
+          "value": 165
+        }
+      ],
+      "trace": "traces/host_stop_before_launch.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "reset_during_hold",
+      "kind": "control",
+      "mode": "paired",
+      "polarity": "forward",
+      "initial": 53,
+      "written": 202,
+      "selected": "immediate",
+      "delay": 0,
+      "boundary": "restart",
+      "control": "reset_during_hold",
+      "passed": true,
+      "outcome": "aborted",
+      "expected_rejection": false,
+      "rejection_reasons": [],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ],
+          [
+            "stop_commit",
+            53
+          ]
+        ],
+        "divergent": true
+      },
+      "selected_byte": null,
+      "selection": null,
+      "retired": [],
+      "states": [
+        [
+          "immediate",
+          {
+            "value": 202,
+            "pending": null
+          }
+        ],
+        [
+          "stop_commit",
+          {
+            "value": 53,
+            "pending": 202
+          }
+        ]
+      ],
+      "first_internal_divergence": {
+        "event_index": 2,
+        "states": [
+          [
+            "immediate",
+            {
+              "value": 202,
+              "pending": null
+            }
+          ],
+          [
+            "stop_commit",
+            {
+              "value": 53,
+              "pending": 202
+            }
+          ]
+        ]
+      },
+      "first_reply_divergence": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ],
+          [
+            "stop_commit",
+            53
+          ]
+        ]
+      },
+      "begin_cycle": 517,
+      "elapsed_clocks": 8616,
+      "hold_begin": 6839,
+      "decision_delay": 0,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            202
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            1
+          ]
+        },
+        {
+          "start_cycle": 4833,
+          "bytes": [
+            165,
+            255
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            6733,
+            8633
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 9033
+        }
+      ],
+      "minimum_sda_setup_clocks": 72,
+      "end_status": {
+        "ack": 0,
+        "running": 0,
+        "event": 0,
+        "paused": 0,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 202
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4947,
+          "label": "boundary_stop_flag",
+          "value": 148
+        },
+        {
+          "event": "public_rx",
+          "cycle": 6648,
+          "label": "read_address",
+          "value": 165
+        }
+      ],
+      "trace": "traces/reset_during_hold.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    },
+    {
+      "id": "early_response_rejected",
+      "kind": "control",
+      "mode": "paired",
+      "polarity": "forward",
+      "initial": 53,
+      "written": 202,
+      "selected": "immediate",
+      "delay": 0,
+      "boundary": "restart",
+      "control": "early_response_rejected",
+      "passed": true,
+      "outcome": "expected_rejection",
+      "expected_rejection": true,
+      "rejection_reasons": [
+        {
+          "cycle": 7033,
+          "reason": "response clock released before selection"
+        },
+        {
+          "cycle": 7033,
+          "reason": "response bit sampled before selection"
+        },
+        {
+          "cycle": 7339,
+          "reason": "response SDA driven before selection"
+        }
+      ],
+      "late_switch_rejection": null,
+      "proposal": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ],
+          [
+            "stop_commit",
+            53
+          ]
+        ],
+        "divergent": true
+      },
+      "selected_byte": 202,
+      "selection": null,
+      "retired": [],
+      "states": [
+        [
+          "immediate",
+          {
+            "value": 202,
+            "pending": null
+          }
+        ],
+        [
+          "stop_commit",
+          {
+            "value": 53,
+            "pending": 202
+          }
+        ]
+      ],
+      "first_internal_divergence": {
+        "event_index": 2,
+        "states": [
+          [
+            "immediate",
+            {
+              "value": 202,
+              "pending": null
+            }
+          ],
+          [
+            "stop_commit",
+            {
+              "value": 53,
+              "pending": 202
+            }
+          ]
+        ]
+      },
+      "first_reply_divergence": {
+        "event_index": 4,
+        "candidates": [
+          [
+            "immediate",
+            202
+          ],
+          [
+            "stop_commit",
+            53
+          ]
+        ]
+      },
+      "begin_cycle": 517,
+      "elapsed_clocks": 8616,
+      "hold_begin": 6839,
+      "decision_delay": 0,
+      "controller_completed": true,
+      "controller_reset_count": 0,
+      "wire": [
+        {
+          "start_cycle": 633,
+          "bytes": [
+            164,
+            202
+          ],
+          "acks": [
+            0,
+            0
+          ],
+          "byte_cycles": [
+            2533,
+            4433
+          ],
+          "trailing_boundary_bits": [
+            1
+          ]
+        },
+        {
+          "start_cycle": 4833,
+          "bytes": [
+            165,
+            202
+          ],
+          "acks": [
+            0,
+            1
+          ],
+          "byte_cycles": [
+            6733,
+            8633
+          ],
+          "trailing_boundary_bits": [
+            0
+          ],
+          "stop_cycle": 9033
+        }
+      ],
+      "minimum_sda_setup_clocks": 72,
+      "end_status": {
+        "ack": 1,
+        "running": 1,
+        "event": 1,
+        "paused": 1,
+        "done": 0,
+        "fault": 0,
+        "error": 0,
+        "nibble": 0
+      },
+      "released": true,
+      "public_rx": [
+        {
+          "event": "public_rx",
+          "cycle": 2448,
+          "label": "write_address",
+          "value": 164
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4348,
+          "label": "written_byte",
+          "value": 202
+        },
+        {
+          "event": "public_rx",
+          "cycle": 4947,
+          "label": "boundary_stop_flag",
+          "value": 148
+        },
+        {
+          "event": "public_rx",
+          "cycle": 6648,
+          "label": "read_address",
+          "value": 165
+        },
+        {
+          "event": "public_rx",
+          "cycle": 8747,
+          "label": "controller_nack",
+          "value": 75
+        }
+      ],
+      "trace": "traces/early_response_rejected.json",
+      "program_sha256": "68f757cd72535b355647684a0a271077e9572f4236b598302157444f77359dda"
+    }
+  ],
+  "firmware": {
+    "words": [
+      4096,
+      57472,
+      53248,
+      12290,
+      32772,
+      32773,
+      32768,
+      49481,
+      12292,
+      32769,
+      24584,
+      61449,
+      32773,
+      36864,
+      32769,
+      28684,
+      61453,
+      12290,
+      45059,
+      8196,
+      61449,
+      32773,
+      32769,
+      45058,
+      12290,
+      24584,
+      20492,
+      8196,
+      61449,
+      32773,
+      32769,
+      61453,
+      28698,
+      45058,
+      61449,
+      32773,
+      36864,
+      32769,
+      45058,
+      12290,
+      45056,
+      32773,
+      49458,
+      32772,
+      49518,
+      1,
+      36864,
+      32768,
+      49526,
+      1,
+      32768,
+      49525,
+      1,
+      36864,
+      32769,
+      45058,
+      12290,
+      45056,
+      32768,
+      32773,
+      32772,
+      49474,
+      1
+    ],
+    "labels": {
+      "park": 2,
+      "start": 4,
+      "start_low": 9,
+      "receive": 10,
+      "receive_bit": 12,
+      "ack": 18,
+      "transmit": 25,
+      "transmit_bit": 26,
+      "boundary": 40,
+      "stop_seen": 46,
+      "repeat_wait": 50,
+      "repeat_seen": 53,
+      "boundary_low": 54,
+      "final_stop": 57
+    }
+  },
+  "artifacts": {
+    "metrics.json": "a209f5ec52808ef94c2ec5e6bd1787885bb5e9d04390bcb20d902bb6d1df2324",
+    "results.xml": "ba8fc071ed5c29e3261a7256eec08c6db915f6ad77e22d36c01e7e3a33bd2f37",
+    "tb.vcd": "8d34d49621b7f0bbde0097a43e22a9a7711d7655b0618475dbc8c5bb754813e5",
+    "Makefile": "de5b297be5bcf430b7a6fc02554995bbc9e52ed73c13b099653f025966dc1741",
+    "simulation.log": "c2748aac9841cdee7f8be15b0a4ed38d4c5f032beace34acf0433b0c0d347f9a",
+    "traces/fixed_forward_immediate_stop.json": "2b71e3cbfc3325a536b15f25f0e6cd939ca5ee121d106adefe734623875ff109",
+    "traces/paired_forward_stop_commit_4096.json": "85690515ab88b689cfaefed774b47d9bdcff11ed6963a59fe41a4fb968e79437",
+    "traces/paired_forward_stop.json": "b59364bc8543cfe482452814d9a91816e71c00193e56e1754d45cc5926db1739",
+    "traces/paired_forward_stop_commit_0.json": "f83c0b623095dcd293c7c97bd0e18dc854fe93869e4c9d59465b9027ef408107",
+    "traces/early_response_rejected.json": "d28666f1163d42cbe4410799e349a5c8b4b6044a42e344c6f9eeecb99fc3f4fd",
+    "traces/fixed_reverse_stop_commit_stop.json": "e61764913da39e217169de790e4b67defab291449c7b0e886a5e7c426292e28a",
+    "traces/late_switch_stop_commit.json": "cdbb6bcb877c97cadf946f21f1dcc328c9e5bed844038763d69c97ab3a584f03",
+    "traces/paired_reverse_stop_commit_128.json": "d834f8ea2e3008daf6ad03f34e6c8b52cfaf1c4451bd5933f191bb9ec22f0313",
+    "traces/fixed_reverse_stop_commit_restart.json": "d41c8da0bad91bf784ccac5c8d03fa29a26447be491adcb50a3ec6dca04d5c04",
+    "traces/paired_reverse_stop_commit_0.json": "7fa094265419fe449277cb6f0c77293feeffe89d51f185f2adb41a854bc14f52",
+    "traces/fixed_reverse_immediate_stop.json": "a8838e8e97abb265da25b151634c9bb10f93975112c15cac9bc43df2b061bd4a",
+    "traces/host_stop_before_launch.json": "77fbc06220c50ec47dfda929223818b9f5f881a7e06fdb5760a38072daa31f26",
+    "traces/fixed_forward_immediate_restart.json": "2bc6448e259e95e29d49a2c4c50c575ba5e0a93c13dce2239b2b701c6e11303c",
+    "traces/paired_forward_immediate_128.json": "ab982e86e0745577994fb8b215bf18b776046d55127f7f59e946d0fc9b056d09",
+    "traces/paired_reverse_stop.json": "76da90fe35436c8b24f0909c99a905f2f2fbd38d93b64cb51ba3c275d5e881ee",
+    "traces/paired_forward_immediate_0.json": "5906fe2fb289f0babfebd346287616917c21182876ca64b48240b5e7149b8add",
+    "traces/paired_reverse_immediate_0.json": "ffe5d69b31176d3906ee02c1c7ffde3233f227877188bf8bb1d016dfcee90738",
+    "traces/paired_forward_immediate_4096.json": "4eac6df338c4e945eab03e19c3ffaae29cd1f6f670ab80296b4f4b959df1e47f",
+    "traces/paired_forward_stop_commit_128.json": "fc1fcedc0125fee0920cc5722afbb43a8849aef67cd7510004089b6d221fcb34",
+    "traces/watchdog_no_choice.json": "d369e8cfc6e08abffa881c2df9632f57d0e7bcbe9134537db451a51b319df01e",
+    "traces/fixed_forward_stop_commit_stop.json": "07489596f5836af43f65e2dafcd20601f86afdbccb23da004ffc83e0abde570c",
+    "traces/paired_reverse_immediate_4096.json": "437b579e7efbc6d694107730459ffa1a3b4aa4da4534d7a8eb877299b65bbbe1",
+    "traces/reset_during_hold.json": "12b24bd6047985d532e14ae612f230424216be581c85f540015c4becdab10150",
+    "traces/fixed_reverse_immediate_restart.json": "21f9ba848dbf84c8cc2d20d5cc7281a984754e9da0e30ad198c375217fb2bfde",
+    "traces/paired_reverse_immediate_128.json": "a4a67ab13a3536239bed2cb2b355e10fc3c30e9389f71eac0050f6440dbc110a",
+    "traces/paired_reverse_stop_commit_4096.json": "6c83aae9168119f0cb95370592d42f9e955407fd26eaa7b5ae388949044284ff",
+    "traces/fixed_forward_stop_commit_restart.json": "f576e53bed14eea10e89fcf3103ee5235cead748847475d3799bf320cc84a724",
+    "traces/late_switch_immediate.json": "6bca7c3211029b3173345bace9c43129f8ad47dc7db74791929c4f9a7c723a47"
+  },
+  "returncode": 0,
+  "timed_out": false,
+  "elapsed_seconds": 51.135,
+  "raw_report_sha256": "2507add71ab27ccfabce76c4f6890b79367a441096e9169404afb038163d3456",
+  "raw_output_directory": "build/semantic-breakpoint-run-01",
+  "comparisons": [
+    {
+      "paired": "paired_forward_immediate_0",
+      "fixed": "fixed_forward_immediate_restart",
+      "equal": true
+    },
+    {
+      "paired": "paired_forward_immediate_128",
+      "fixed": "fixed_forward_immediate_restart",
+      "equal": true
+    },
+    {
+      "paired": "paired_forward_immediate_4096",
+      "fixed": "fixed_forward_immediate_restart",
+      "equal": true
+    },
+    {
+      "paired": "paired_forward_stop_commit_0",
+      "fixed": "fixed_forward_stop_commit_restart",
+      "equal": true
+    },
+    {
+      "paired": "paired_forward_stop_commit_128",
+      "fixed": "fixed_forward_stop_commit_restart",
+      "equal": true
+    },
+    {
+      "paired": "paired_forward_stop_commit_4096",
+      "fixed": "fixed_forward_stop_commit_restart",
+      "equal": true
+    },
+    {
+      "paired": "paired_reverse_immediate_0",
+      "fixed": "fixed_reverse_immediate_restart",
+      "equal": true
+    },
+    {
+      "paired": "paired_reverse_immediate_128",
+      "fixed": "fixed_reverse_immediate_restart",
+      "equal": true
+    },
+    {
+      "paired": "paired_reverse_immediate_4096",
+      "fixed": "fixed_reverse_immediate_restart",
+      "equal": true
+    },
+    {
+      "paired": "paired_reverse_stop_commit_0",
+      "fixed": "fixed_reverse_stop_commit_restart",
+      "equal": true
+    },
+    {
+      "paired": "paired_reverse_stop_commit_128",
+      "fixed": "fixed_reverse_stop_commit_restart",
+      "equal": true
+    },
+    {
+      "paired": "paired_reverse_stop_commit_4096",
+      "fixed": "fixed_reverse_stop_commit_restart",
+      "equal": true
+    },
+    {
+      "paired": "paired_forward_stop",
+      "fixed": "fixed_forward_immediate_stop",
+      "equal": true
+    },
+    {
+      "paired": "paired_reverse_stop",
+      "fixed": "fixed_reverse_immediate_stop",
+      "equal": true
+    }
+  ],
+  "artifact_scope": "Hashes refer to the first native experiment output; generated presentation is separate.",
+  "post_run_trace_audit": {
+    "scope": "Separate read-only inspection of the recorded run; not an exhaustive proof or an extra simulation.",
+    "traces": 28,
+    "independently_decoded_wire_bytes": 112,
+    "public_rx_request_bytes_matched": 84,
+    "model_history_events_matched": 197,
+    "selected_sessions_held_until_selection": 24,
+    "abort_sessions_held_until_abort": 3,
+    "invented_stop_events": 0,
+    "ack_fall_to_sda_release_clocks": 4,
+    "sda_release_to_hold_marker_clocks": 2,
+    "unclocked_candidate_drive_in_recorded_gap": false
+  },
+  "aggregate": {
+    "primary_sessions": 22,
+    "controls": 6,
+    "paired_baseline_matches": 14,
+    "firmware_words": 63,
+    "minimum_primary_sda_setup_clocks": 6,
+    "primary_elapsed_clocks_range": [
+      8616,
+      12545
+    ]
+  },
+  "preserved_file_sha256": {
+    "src/project.v": "0219e0b86b9f9b606421147f8954c1590280523e5dc7bb503e81b0ba85f6d1d8",
+    "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+    "src/config.json": "e9634783359ff3dd48a2e118a394484157dd53ccaa1551fd1de5db920c2d9bf1",
+    "tools/check_physical_reports.py": "567e2b31d7c4af9064cb89e3512d223e6fa0c357fe0f78402d90c9d2bbbfa8f4",
+    ".github/workflows/gds.yaml": "48b3639e38518bb101d83acd8b5243a19298385ab41675498537ac891310d2c4",
+    "info.yaml": "0e69e88168efad00f47f2e6e749cea9c8aea3dac2440b91b63474e4e60cdb3a4",
+    "experiments/zephyr_i2c_source.py": "4c3d25424ed12c1050ab58b98d1fcb24cdeafab3a0365389cbf5122322712c48",
+    "results/i2c_target_checks.json": "4541846d803de7252b39524d2708d3a95febd1d892afbd3a8daae59b1e0b3b65",
+    "test/test_i2c_target.py": "ee4a374a3d09b31ed7be733a2f85cf1b02afe78e3d79fbb7ea3a90f7954d1c28",
+    "tools/check_i2c_target.py": "cc1f0ec5d45fa06edc75b2134b002a50939f9d12c1c7701da520f796d052caf8",
+    "tools/i2c_target_program.py": "504c493086ed6f3209e9b5964a36db4abeefce0b132b7361fce231e20fe67d31"
+  },
+  "preservation_note": "These hashes match the pre-experiment records. Unrelated I2C WIP is not an experiment input or a committed part of this addition.",
+  "presentation": {
+    "generator": "demo/semantic-breakpoint/build_page.py",
+    "generator_sha256": "4f79b51c1cd6232cb36c50370d31270c1338919e152d38d0e489ac3afe45dd54",
+    "page_sha256": "a5c4c5dbbd52f52987c69676dfeef2e7012cc974baac951d337ed426682f9697",
+    "recorded_paired_cases": 14,
+    "reviewed_ui_states": [
+      "paired_forward_immediate_0",
+      "paired_forward_immediate_128",
+      "paired_forward_stop_commit_128",
+      "paired_forward_stop_commit_4096",
+      "paired_reverse_stop"
+    ],
+    "scope": "Recorded-run CSS selectors checked in local browser, including agreement-control restriction. No live device control."
+  }
+}

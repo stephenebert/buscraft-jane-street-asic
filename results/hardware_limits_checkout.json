@@ -1,0 +1,128 @@
+{
+  "schema": "hardware-limits-clean-checkout-v1",
+  "status": "passed",
+  "verified_source_commit": "9ad75cffca386afaf77ff4ce99d84e369085b46f",
+  "python_version": "3.9.6",
+  "checkout_clean_before_and_after": true,
+  "scope": "Fresh local source checkout with shared Git objects; four Python-only binding/restoration checks, no solver or simulator rerun and no fresh dependency acquisition.",
+  "checks": [
+    {
+      "name": "hardware-binding",
+      "command": [
+        "python3",
+        "-B",
+        "tools/check_routing_submission.py"
+      ],
+      "exit_code": 0,
+      "result": {
+        "hardware_profile": "flex-v3",
+        "metadata_sha256": "b8a9fbe09b38dd143811f13dcf09e6df77e6556ecda1076e61212ceb5a8b7cb3",
+        "physical_flow_rerun": false,
+        "physical_manifest_sha256": "ed89d7ca0032fe587449e8ec323b625f9c9c1b3fbc03b88fcde8e49ead893ce4",
+        "qualification_sha256": "2e71a7d75eaaf3d043d230d85daac361359e1462788c604deec864e072260e67",
+        "rtl_sha256": {
+          "experiments/pin_routing/rtl/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+          "experiments/pin_routing/rtl/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46",
+          "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+          "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+          "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46"
+        },
+        "schema": "routing-submission-binding-v1",
+        "scope": "Exact qualified RTL, prechecked configurable pins and unchanged physical constraints; no new physical flow.",
+        "source_config_sha256": "74e13f66d823374ab215dead3f1938a61696695219fea27e53ebc771dd1250d7",
+        "status": "passed",
+        "top_module": "tt_um_stephen_ebert_flex"
+      }
+    },
+    {
+      "name": "submission-index",
+      "command": [
+        "python3",
+        "-B",
+        "tools/check_submission_index.py"
+      ],
+      "exit_code": 0,
+      "result": {
+        "schema": "submission-index-check-v1",
+        "status": "passed",
+        "scope": "Integrity of indexed files and retained source snapshots; no restoration auditor or simulator executed.",
+        "artifacts_verified": 45,
+        "historical_records": 4,
+        "retained_source_files_verified": 317,
+        "baseline_archive": "not_supplied_optional_external",
+        "simulation_rerun": false,
+        "physical_flow_rerun": false,
+        "clean_rehearsal_checked": true,
+        "fresh_dependency_execution_performed": false
+      }
+    },
+    {
+      "name": "sdf-restoration",
+      "command": [
+        "python3",
+        "-B",
+        "experiments/sdf_inventory/verify.py",
+        "--output",
+        "build/sdf-inventory-review"
+      ],
+      "exit_code": 0,
+      "result": {
+        "status": "passed_with_documented_limits",
+        "archive_sha256": "bf8b90c19ec41b79da3f8d915d39720c812b04f19cc8f5cc672ae4cda68337d5",
+        "checked_files": 30,
+        "inventory_cases": 6,
+        "sdf_rejection_controls": 7,
+        "archive_rejection_controls": [
+          {
+            "case": "traversal",
+            "status": "rejected_as_expected"
+          },
+          {
+            "case": "absolute",
+            "status": "rejected_as_expected"
+          },
+          {
+            "case": "symlink",
+            "status": "rejected_as_expected"
+          },
+          {
+            "case": "hardlink",
+            "status": "rejected_as_expected"
+          },
+          {
+            "case": "duplicate",
+            "status": "rejected_as_expected"
+          }
+        ],
+        "report_sha256": "fe570d357315fc81af210bc451155ef0b37421e5a367a6cf49cbe3ad294557b2",
+        "limits": [
+          "Structural inventory, not full SDF numeric-delay semantics or library arc coverage.",
+          "No simulator annotation or SDF timing-check execution was performed.",
+          "128 disconnected clock-load outputs remain explicitly recorded per file.",
+          "Existing gate tests are functional without SDF. No board or silicon measurements."
+        ]
+      }
+    },
+    {
+      "name": "io-restoration",
+      "command": [
+        "python3",
+        "-B",
+        "experiments/io_timing_envelope/restore.py",
+        "--output",
+        "build/io-timing-envelope-review"
+      ],
+      "exit_code": 0,
+      "result": {
+        "schema": "io-timing-envelope-restoration-v1",
+        "status": "passed",
+        "archive_sha256": "abb4e08787e7710f28bb22b4089594c91284fc2dd8f4002e987c32e357af7ba1",
+        "reference_archive_sha256": "43f9a0b8dcf5e4aff69a927067722d5959ead75a4b38542cd2250db0a2c547d1",
+        "packet_files_checked": 409,
+        "sta_observations_audited": 15,
+        "solver_executed": false,
+        "scope": "Saved observations, source identities and constraints only"
+      }
+    }
+  ]
+}

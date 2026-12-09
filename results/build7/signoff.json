@@ -1,0 +1,70 @@
+{
+  "final_netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "foundry_sram_supply_pins": {
+    "cell": "RM_IHPSG13_1P_512x16_c2_bm_bist",
+    "connections": {
+      "engines[0].core.sram_store.imem": {
+        "VDD!": "VPWR",
+        "VDDARRAY!": "VPWR",
+        "VSS!": "VGND"
+      },
+      "engines[1].core.sram_store.imem": {
+        "VDD!": "VPWR",
+        "VDDARRAY!": "VPWR",
+        "VSS!": "VGND"
+      },
+      "engines[2].core.sram_store.imem": {
+        "VDD!": "VPWR",
+        "VDDARRAY!": "VPWR",
+        "VSS!": "VGND"
+      },
+      "engines[3].core.sram_store.imem": {
+        "VDD!": "VPWR",
+        "VDDARRAY!": "VPWR",
+        "VSS!": "VGND"
+      },
+      "shared_memory.dmem": {
+        "VDD!": "VPWR",
+        "VDDARRAY!": "VPWR",
+        "VSS!": "VGND"
+      }
+    },
+    "evidence": {
+      "path": "final/pnl/tt_um_stephen_ebert_flex6.pnl.v",
+      "sha256": "b444b413fd1a06098c821f0a4f16ac8935181a24488488314f7243224447eb90"
+    }
+  },
+  "head_sha": "d4c9104f1636c4fc74d7002ef7b7c588ccdb73af",
+  "lvs": {
+    "evidence": {
+      "path": "68-netgen-lvs/reports/lvs.netgen.rpt",
+      "sha256": "b39cfe2e05fa9252597615ed59f364ef8b9a2d8858ae9e20e2b6f2d65a043f4d"
+    },
+    "result": "Final result: Circuits match uniquely."
+  },
+  "official_gds_logs_zip_digest": "sha256:b0fd923e75d31a521c789cbc414b3fd22adef6e9f45aea4319235fd9c5a16880",
+  "postroute_power_grid": {
+    "evidence": {
+      "path": "60-openroad-irdropreport/openroad-irdropreport.log",
+      "sha256": "4df41a739067afb8b50a02a14f5022946c2a6d968f90cb981ac106e13f6c4e34"
+    },
+    "messages": [
+      "[INFO PSM-0040] All shapes on net VPWR are connected.",
+      "[INFO PSM-0040] All shapes on net VGND are connected."
+    ]
+  },
+  "route_metrics": {
+    "evidence": {
+      "path": "final/metrics.json",
+      "sha256": "a908df465e297d4515a6b4e9063fdbc5624b062c685ae5214eb49d669cc8b1be"
+    },
+    "verified": {
+      "antenna__violating__nets": 0,
+      "antenna__violating__pins": 0,
+      "design__instance__count__macros": 5,
+      "route__antenna_violation__count": 0,
+      "route__drc_errors": 0
+    }
+  },
+  "run_id": 47674780883
+}

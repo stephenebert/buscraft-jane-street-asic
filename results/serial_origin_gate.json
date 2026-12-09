@@ -1,0 +1,5653 @@
+{
+  "schema": 1,
+  "date": "2026-09-23",
+  "scope": "Executable-word digital model, not RTL or hardware validation",
+  "source_sha256": {
+    "experiments/serial_origin_gate.py": "4d4bb5308b2629ac365c98db76b247fbac71d1bcc99c5bd2d28b7808f93ff80c",
+    "experiments/serial_origin_model.py": "44ddbf7501248c0f6696839d5f66c7fec41a2322db3c9b58003111a45d2fdcb0",
+    "tools/program_timing.py": "5cf2adc824a915d314a1ee77a76192107b0693ba77ca2a92940daf960708d5d4",
+    "tools/spi_timing_contract.py": "80e7bbff0ce0b2a29c7c0fe2a543c007ffb193bc98856566196f3b292683f577",
+    "tools/protocol_program.py": "34f2ccd64301666c9edc547b50023127f4a7ea2cdf6b378d28c0d5195b160c56",
+    "docs/serial-origin-experiment-plan.md": "af9567d7fe790894601cb26f865668d90b105dc15349cac02cdea63eb4484774"
+  },
+  "semantic_controls": {
+    "passed": true,
+    "checks": [
+      "replay_after_step_0",
+      "replay_after_step_1",
+      "replay_after_step_2",
+      "replay_after_step_3",
+      "replay_after_step_4",
+      "replay_after_step_5",
+      "replay_after_step_6",
+      "same_cycle_cs_assert_sck_rise",
+      "input_pin_and_repeated_edge_identity",
+      "copy_and_reverse",
+      "replay_after_step_0",
+      "replay_after_step_1",
+      "replay_after_step_2",
+      "replay_after_step_3",
+      "right_shift_input",
+      "literal_replay_0",
+      "literal_replay_1",
+      "constant_inversion",
+      "literal_replay_2",
+      "literal_replay_3",
+      "shift_to_output_enable",
+      "literal_replay_4",
+      "literal_replay_5",
+      "literal_replay_6",
+      "set_output_and_output_enable",
+      "literal_replay_7",
+      "literal_replay_8",
+      "halt_release",
+      "replay_after_step_0",
+      "replay_after_step_1",
+      "fault_release",
+      "edge_overflow_invalidates_without_alias",
+      "frame_overflow_invalidates_without_alias",
+      "reset_new_capture",
+      "replay_after_step_0",
+      "host_write_rejected",
+      "trace_payload_accounting"
+    ],
+    "check_count": 37,
+    "scope": "Standalone semantic controls; no RTL, public-loader or physical-timing claim"
+  },
+  "cases": [
+    {
+      "name": "duplicate_sample",
+      "checks": {
+        "correct_numeric_and_pin_checks": true,
+        "faulty_numeric_and_pin_checks": true,
+        "same_reply_and_sampled_enables": true,
+        "corrected_contract_accepts": true,
+        "faulty_contract_rejects": true,
+        "specified_mutation_origin_matches": true,
+        "intentional_alternate_contract_accepts": true,
+        "intentional_alternate_contract_rejects_corrected": true,
+        "ordinary_narrow_monitor_accepts_corrected": true,
+        "ordinary_narrow_monitor_rejects_faulty": true,
+        "instruction_count_equal": true
+      },
+      "instruction_count": 49,
+      "expected_response_origins": [
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 1,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 2,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 3,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 4,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 5,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 6,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 7,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 8,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        }
+      ],
+      "intentional_alternate_origins": [
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 1,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 2,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 3,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 3,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 5,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 6,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 7,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 8,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        }
+      ],
+      "ordinary_checks": {
+        "corrected": {
+          "response": true,
+          "capture": true,
+          "enables": true,
+          "ownership": true,
+          "completion": true
+        },
+        "faulty": {
+          "response": true,
+          "capture": true,
+          "enables": true,
+          "ownership": true,
+          "completion": true
+        }
+      },
+      "narrow_monitors": {
+        "corrected": {
+          "consecutive_acquisitions": true,
+          "current_frame_tx": true,
+          "declared_serial_order": true,
+          "first_bad_edge": null
+        },
+        "faulty": {
+          "consecutive_acquisitions": false,
+          "current_frame_tx": true,
+          "declared_serial_order": true,
+          "first_bad_edge": {
+            "frame": 1,
+            "expected_edge": 4,
+            "actual_edge": 3
+          }
+        }
+      },
+      "corrected": {
+        "program_words_hex": [
+          "1000",
+          "b000",
+          "e100",
+          "8007",
+          "8003",
+          "f00d",
+          "8002",
+          "8006",
+          "9000",
+          "2000",
+          "8002",
+          "8006",
+          "9000",
+          "2000",
+          "8002",
+          "8006",
+          "9000",
+          "2000",
+          "8002",
+          "8006",
+          "9000",
+          "2000",
+          "8002",
+          "8006",
+          "9000",
+          "2000",
+          "8002",
+          "8006",
+          "9000",
+          "2000",
+          "8002",
+          "8006",
+          "9000",
+          "2000",
+          "8002",
+          "8006",
+          "9000",
+          "2000",
+          "4300",
+          "6008",
+          "8002",
+          "5001",
+          "8006",
+          "7028",
+          "8002",
+          "f009",
+          "8007",
+          "d000",
+          "0000"
+        ],
+        "program_sha256": "798d766bd27a4e9a3d4a2c520c69cff62e0e922837cb80c17d8077dc931c4a5d",
+        "commands": [
+          0
+        ],
+        "waveform_sha256": "11bae8d060969023196540f78d4b3417cb707b67ed07bb4fe594c4f333fb7619",
+        "response": 0,
+        "command_readback": 0,
+        "response_enabled": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ownership_ok": true,
+        "paused": true,
+        "fault": false,
+        "released": true,
+        "capture_valid": true,
+        "response_sample_ticks": [
+          232,
+          256,
+          280,
+          304,
+          328,
+          352,
+          376,
+          400
+        ],
+        "response_origins": [
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 1,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 2,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 3,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 4,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 5,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 6,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 7,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 8,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          }
+        ],
+        "first_response_query": {
+          "tick": 232,
+          "numeric_state": {
+            "pc": 42,
+            "tx": 0,
+            "rx": 0,
+            "count": 8,
+            "wait": 0,
+            "watchdog": 65306,
+            "output": 0,
+            "direction": 2,
+            "running": true,
+            "paused": false,
+            "fault": false,
+            "meta": 5,
+            "sync": 1
+          },
+          "live_origins_lsb_first": {
+            "rx": [
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 8,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 7,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 6,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 5,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 4,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 3,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 2,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 1,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              }
+            ],
+            "tx": [
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 2,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 3,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 4,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 5,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 6,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 7,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 8,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              }
+            ],
+            "output": [
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 1,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              }
+            ],
+            "oe": [
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 1
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              }
+            ]
+          },
+          "trace": {
+            "payload_bits": 208,
+            "event_count": 13,
+            "events_by_type": {
+              "COPY": 1,
+              "DIR": 1,
+              "IN": 8,
+              "OUT": 1,
+              "SET": 1,
+              "SHIFT": 1
+            },
+            "fits_label_payload": true,
+            "events": [
+              [
+                "OUT",
+                0
+              ],
+              [
+                "DIR",
+                0
+              ],
+              [
+                "SET",
+                1,
+                true,
+                1
+              ],
+              [
+                "IN",
+                1,
+                1,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                2,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                3,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                4,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                5,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                6,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                7,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                8,
+                0,
+                false
+              ],
+              [
+                "COPY",
+                true
+              ],
+              [
+                "SHIFT",
+                1,
+                false,
+                false
+              ]
+            ]
+          }
+        },
+        "completed_trace": {
+          "payload_bits": 264,
+          "event_count": 21,
+          "events_by_type": {
+            "COPY": 1,
+            "DIR": 1,
+            "IN": 8,
+            "OUT": 1,
+            "SET": 2,
+            "SHIFT": 8
+          },
+          "fits_label_payload": true,
+          "events": [
+            [
+              "OUT",
+              0
+            ],
+            [
+              "DIR",
+              0
+            ],
+            [
+              "SET",
+              1,
+              true,
+              1
+            ],
+            [
+              "IN",
+              1,
+              1,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              2,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              3,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              4,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              5,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              6,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              7,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              8,
+              0,
+              false
+            ],
+            [
+              "COPY",
+              true
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SET",
+              1,
+              true,
+              0
+            ]
+          ]
+        },
+        "final_origins_lsb_first": {
+          "rx": [
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 8,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 7,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 6,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 5,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 4,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 3,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 2,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 1,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            }
+          ],
+          "tx": [
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            }
+          ],
+          "output": [
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 8,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            }
+          ],
+          "oe": [
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            }
+          ]
+        },
+        "numeric_equivalence_step_checks": 457,
+        "independent_replay_step_checks": 457
+      },
+      "faulty": {
+        "program_words_hex": [
+          "1000",
+          "b000",
+          "e100",
+          "8007",
+          "8003",
+          "f00d",
+          "8002",
+          "8006",
+          "9000",
+          "2000",
+          "8002",
+          "8006",
+          "9000",
+          "2000",
+          "8002",
+          "8006",
+          "9000",
+          "9000",
+          "8002",
+          "8006",
+          "2000",
+          "2000",
+          "8002",
+          "8006",
+          "9000",
+          "2000",
+          "8002",
+          "8006",
+          "9000",
+          "2000",
+          "8002",
+          "8006",
+          "9000",
+          "2000",
+          "8002",
+          "8006",
+          "9000",
+          "2000",
+          "4300",
+          "6008",
+          "8002",
+          "5001",
+          "8006",
+          "7028",
+          "8002",
+          "f009",
+          "8007",
+          "d000",
+          "0000"
+        ],
+        "program_sha256": "21c6234c5e260541f093a84227da8c6b56543a0b7e7a6a44138bfe2ea0c513bc",
+        "commands": [
+          0
+        ],
+        "waveform_sha256": "11bae8d060969023196540f78d4b3417cb707b67ed07bb4fe594c4f333fb7619",
+        "response": 0,
+        "command_readback": 0,
+        "response_enabled": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ownership_ok": true,
+        "paused": true,
+        "fault": false,
+        "released": true,
+        "capture_valid": true,
+        "response_sample_ticks": [
+          232,
+          256,
+          280,
+          304,
+          328,
+          352,
+          376,
+          400
+        ],
+        "response_origins": [
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 1,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 2,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 3,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 3,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 5,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 6,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 7,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 8,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          }
+        ],
+        "first_response_query": {
+          "tick": 232,
+          "numeric_state": {
+            "pc": 42,
+            "tx": 0,
+            "rx": 0,
+            "count": 8,
+            "wait": 0,
+            "watchdog": 65306,
+            "output": 0,
+            "direction": 2,
+            "running": true,
+            "paused": false,
+            "fault": false,
+            "meta": 5,
+            "sync": 1
+          },
+          "live_origins_lsb_first": {
+            "rx": [
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 8,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 7,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 6,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 5,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 3,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 3,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 2,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 1,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              }
+            ],
+            "tx": [
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 2,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 3,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 3,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 5,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 6,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 7,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 8,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              }
+            ],
+            "output": [
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 1,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              }
+            ],
+            "oe": [
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 1
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              }
+            ]
+          },
+          "trace": {
+            "payload_bits": 208,
+            "event_count": 13,
+            "events_by_type": {
+              "COPY": 1,
+              "DIR": 1,
+              "IN": 8,
+              "OUT": 1,
+              "SET": 1,
+              "SHIFT": 1
+            },
+            "fits_label_payload": true,
+            "events": [
+              [
+                "OUT",
+                0
+              ],
+              [
+                "DIR",
+                0
+              ],
+              [
+                "SET",
+                1,
+                true,
+                1
+              ],
+              [
+                "IN",
+                1,
+                1,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                2,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                3,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                3,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                5,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                6,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                7,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                8,
+                0,
+                false
+              ],
+              [
+                "COPY",
+                true
+              ],
+              [
+                "SHIFT",
+                1,
+                false,
+                false
+              ]
+            ]
+          }
+        },
+        "completed_trace": {
+          "payload_bits": 264,
+          "event_count": 21,
+          "events_by_type": {
+            "COPY": 1,
+            "DIR": 1,
+            "IN": 8,
+            "OUT": 1,
+            "SET": 2,
+            "SHIFT": 8
+          },
+          "fits_label_payload": true,
+          "events": [
+            [
+              "OUT",
+              0
+            ],
+            [
+              "DIR",
+              0
+            ],
+            [
+              "SET",
+              1,
+              true,
+              1
+            ],
+            [
+              "IN",
+              1,
+              1,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              2,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              3,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              3,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              5,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              6,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              7,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              8,
+              0,
+              false
+            ],
+            [
+              "COPY",
+              true
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SET",
+              1,
+              true,
+              0
+            ]
+          ]
+        },
+        "final_origins_lsb_first": {
+          "rx": [
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 8,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 7,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 6,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 5,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 3,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 3,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 2,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 1,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            }
+          ],
+          "tx": [
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            }
+          ],
+          "output": [
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 8,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            }
+          ],
+          "oe": [
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            }
+          ]
+        },
+        "numeric_equivalence_step_checks": 457,
+        "independent_replay_step_checks": 457
+      }
+    },
+    {
+      "name": "stale_frame",
+      "checks": {
+        "correct_numeric_and_pin_checks": true,
+        "faulty_numeric_and_pin_checks": true,
+        "same_reply_and_sampled_enables": true,
+        "corrected_contract_accepts": true,
+        "faulty_contract_rejects": true,
+        "specified_mutation_origin_matches": true,
+        "intentional_alternate_contract_accepts": true,
+        "intentional_alternate_contract_rejects_corrected": true,
+        "ordinary_narrow_monitor_accepts_corrected": true,
+        "ordinary_narrow_monitor_rejects_faulty": true,
+        "instruction_count_equal": true
+      },
+      "instruction_count": 30,
+      "expected_response_origins": [
+        {
+          "kind": "pin",
+          "frame": 2,
+          "edge": 1,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 2,
+          "edge": 2,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 2,
+          "edge": 3,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 2,
+          "edge": 4,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 2,
+          "edge": 5,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 2,
+          "edge": 6,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 2,
+          "edge": 7,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 2,
+          "edge": 8,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        }
+      ],
+      "intentional_alternate_origins": [
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 1,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 2,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 3,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 4,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 5,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 6,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 7,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 8,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        }
+      ],
+      "ordinary_checks": {
+        "corrected": {
+          "response": true,
+          "capture": true,
+          "enables": true,
+          "ownership": true,
+          "completion": true
+        },
+        "faulty": {
+          "response": true,
+          "capture": true,
+          "enables": true,
+          "ownership": true,
+          "completion": true
+        }
+      },
+      "narrow_monitors": {
+        "corrected": {
+          "consecutive_acquisitions": true,
+          "current_frame_tx": true,
+          "declared_serial_order": true,
+          "first_bad_edge": null
+        },
+        "faulty": {
+          "consecutive_acquisitions": true,
+          "current_frame_tx": false,
+          "declared_serial_order": true,
+          "first_bad_edge": null
+        }
+      },
+      "corrected": {
+        "program_words_hex": [
+          "1000",
+          "b000",
+          "e100",
+          "8007",
+          "8003",
+          "6008",
+          "8002",
+          "8006",
+          "9000",
+          "7006",
+          "4300",
+          "8007",
+          "8003",
+          "f00d",
+          "6008",
+          "8002",
+          "8006",
+          "9000",
+          "700f",
+          "4300",
+          "6008",
+          "8002",
+          "5001",
+          "8006",
+          "7015",
+          "8002",
+          "f009",
+          "8007",
+          "d000",
+          "0000"
+        ],
+        "program_sha256": "9b0472cf91cc6700766faa723536253b9545cf80ef382172ab2e91e42ac77471",
+        "commands": [
+          0,
+          0
+        ],
+        "waveform_sha256": "ef464082a747907dbc566bc327d9f53ee8a36af796e5b45efb89eaf014d09100",
+        "response": 0,
+        "command_readback": 0,
+        "response_enabled": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ownership_ok": true,
+        "paused": true,
+        "fault": false,
+        "released": true,
+        "capture_valid": true,
+        "response_sample_ticks": [
+          464,
+          488,
+          512,
+          536,
+          560,
+          584,
+          608,
+          632
+        ],
+        "response_origins": [
+          {
+            "kind": "pin",
+            "frame": 2,
+            "edge": 1,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 2,
+            "edge": 2,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 2,
+            "edge": 3,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 2,
+            "edge": 4,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 2,
+            "edge": 5,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 2,
+            "edge": 6,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 2,
+            "edge": 7,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 2,
+            "edge": 8,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          }
+        ],
+        "first_response_query": {
+          "tick": 464,
+          "numeric_state": {
+            "pc": 23,
+            "tx": 0,
+            "rx": 0,
+            "count": 8,
+            "wait": 0,
+            "watchdog": 65074,
+            "output": 0,
+            "direction": 2,
+            "running": true,
+            "paused": false,
+            "fault": false,
+            "meta": 5,
+            "sync": 1
+          },
+          "live_origins_lsb_first": {
+            "rx": [
+              {
+                "kind": "pin",
+                "frame": 2,
+                "edge": 8,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 2,
+                "edge": 7,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 2,
+                "edge": 6,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 2,
+                "edge": 5,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 2,
+                "edge": 4,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 2,
+                "edge": 3,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 2,
+                "edge": 2,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 2,
+                "edge": 1,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              }
+            ],
+            "tx": [
+              {
+                "kind": "pin",
+                "frame": 2,
+                "edge": 2,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 2,
+                "edge": 3,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 2,
+                "edge": 4,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 2,
+                "edge": 5,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 2,
+                "edge": 6,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 2,
+                "edge": 7,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 2,
+                "edge": 8,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              }
+            ],
+            "output": [
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              },
+              {
+                "kind": "pin",
+                "frame": 2,
+                "edge": 1,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              }
+            ],
+            "oe": [
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 1
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              }
+            ]
+          },
+          "trace": {
+            "payload_bits": 388,
+            "event_count": 22,
+            "events_by_type": {
+              "COPY": 2,
+              "DIR": 1,
+              "IN": 16,
+              "OUT": 1,
+              "SET": 1,
+              "SHIFT": 1
+            },
+            "fits_label_payload": true,
+            "events": [
+              [
+                "OUT",
+                0
+              ],
+              [
+                "DIR",
+                0
+              ],
+              [
+                "IN",
+                1,
+                1,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                2,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                3,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                4,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                5,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                6,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                7,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                8,
+                0,
+                false
+              ],
+              [
+                "COPY",
+                true
+              ],
+              [
+                "SET",
+                1,
+                true,
+                1
+              ],
+              [
+                "IN",
+                2,
+                1,
+                0,
+                false
+              ],
+              [
+                "IN",
+                2,
+                2,
+                0,
+                false
+              ],
+              [
+                "IN",
+                2,
+                3,
+                0,
+                false
+              ],
+              [
+                "IN",
+                2,
+                4,
+                0,
+                false
+              ],
+              [
+                "IN",
+                2,
+                5,
+                0,
+                false
+              ],
+              [
+                "IN",
+                2,
+                6,
+                0,
+                false
+              ],
+              [
+                "IN",
+                2,
+                7,
+                0,
+                false
+              ],
+              [
+                "IN",
+                2,
+                8,
+                0,
+                false
+              ],
+              [
+                "COPY",
+                true
+              ],
+              [
+                "SHIFT",
+                1,
+                false,
+                false
+              ]
+            ]
+          }
+        },
+        "completed_trace": {
+          "payload_bits": 444,
+          "event_count": 30,
+          "events_by_type": {
+            "COPY": 2,
+            "DIR": 1,
+            "IN": 16,
+            "OUT": 1,
+            "SET": 2,
+            "SHIFT": 8
+          },
+          "fits_label_payload": true,
+          "events": [
+            [
+              "OUT",
+              0
+            ],
+            [
+              "DIR",
+              0
+            ],
+            [
+              "IN",
+              1,
+              1,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              2,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              3,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              4,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              5,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              6,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              7,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              8,
+              0,
+              false
+            ],
+            [
+              "COPY",
+              true
+            ],
+            [
+              "SET",
+              1,
+              true,
+              1
+            ],
+            [
+              "IN",
+              2,
+              1,
+              0,
+              false
+            ],
+            [
+              "IN",
+              2,
+              2,
+              0,
+              false
+            ],
+            [
+              "IN",
+              2,
+              3,
+              0,
+              false
+            ],
+            [
+              "IN",
+              2,
+              4,
+              0,
+              false
+            ],
+            [
+              "IN",
+              2,
+              5,
+              0,
+              false
+            ],
+            [
+              "IN",
+              2,
+              6,
+              0,
+              false
+            ],
+            [
+              "IN",
+              2,
+              7,
+              0,
+              false
+            ],
+            [
+              "IN",
+              2,
+              8,
+              0,
+              false
+            ],
+            [
+              "COPY",
+              true
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SET",
+              1,
+              true,
+              0
+            ]
+          ]
+        },
+        "final_origins_lsb_first": {
+          "rx": [
+            {
+              "kind": "pin",
+              "frame": 2,
+              "edge": 8,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 2,
+              "edge": 7,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 2,
+              "edge": 6,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 2,
+              "edge": 5,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 2,
+              "edge": 4,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 2,
+              "edge": 3,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 2,
+              "edge": 2,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 2,
+              "edge": 1,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            }
+          ],
+          "tx": [
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            }
+          ],
+          "output": [
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "pin",
+              "frame": 2,
+              "edge": 8,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            }
+          ],
+          "oe": [
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            }
+          ]
+        },
+        "numeric_equivalence_step_checks": 689,
+        "independent_replay_step_checks": 689
+      },
+      "faulty": {
+        "program_words_hex": [
+          "1000",
+          "b000",
+          "e100",
+          "8007",
+          "8003",
+          "6008",
+          "8002",
+          "8006",
+          "9000",
+          "7006",
+          "4300",
+          "8007",
+          "8003",
+          "f00d",
+          "6008",
+          "8002",
+          "8006",
+          "9000",
+          "700f",
+          "2000",
+          "6008",
+          "8002",
+          "5001",
+          "8006",
+          "7015",
+          "8002",
+          "f009",
+          "8007",
+          "d000",
+          "0000"
+        ],
+        "program_sha256": "ed5d8472fc9f2a9974744f0b5a378ce39828ad013b978cd9ab6f256ccf068135",
+        "commands": [
+          0,
+          0
+        ],
+        "waveform_sha256": "ef464082a747907dbc566bc327d9f53ee8a36af796e5b45efb89eaf014d09100",
+        "response": 0,
+        "command_readback": 0,
+        "response_enabled": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ownership_ok": true,
+        "paused": true,
+        "fault": false,
+        "released": true,
+        "capture_valid": true,
+        "response_sample_ticks": [
+          464,
+          488,
+          512,
+          536,
+          560,
+          584,
+          608,
+          632
+        ],
+        "response_origins": [
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 1,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 2,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 3,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 4,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 5,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 6,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 7,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 8,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          }
+        ],
+        "first_response_query": {
+          "tick": 464,
+          "numeric_state": {
+            "pc": 23,
+            "tx": 0,
+            "rx": 0,
+            "count": 8,
+            "wait": 0,
+            "watchdog": 65074,
+            "output": 0,
+            "direction": 2,
+            "running": true,
+            "paused": false,
+            "fault": false,
+            "meta": 5,
+            "sync": 1
+          },
+          "live_origins_lsb_first": {
+            "rx": [
+              {
+                "kind": "pin",
+                "frame": 2,
+                "edge": 8,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 2,
+                "edge": 7,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 2,
+                "edge": 6,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 2,
+                "edge": 5,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 2,
+                "edge": 4,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 2,
+                "edge": 3,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 2,
+                "edge": 2,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 2,
+                "edge": 1,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              }
+            ],
+            "tx": [
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 2,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 3,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 4,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 5,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 6,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 7,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 8,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              }
+            ],
+            "output": [
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 1,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              }
+            ],
+            "oe": [
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 1
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              }
+            ]
+          },
+          "trace": {
+            "payload_bits": 384,
+            "event_count": 21,
+            "events_by_type": {
+              "COPY": 1,
+              "DIR": 1,
+              "IN": 16,
+              "OUT": 1,
+              "SET": 1,
+              "SHIFT": 1
+            },
+            "fits_label_payload": true,
+            "events": [
+              [
+                "OUT",
+                0
+              ],
+              [
+                "DIR",
+                0
+              ],
+              [
+                "IN",
+                1,
+                1,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                2,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                3,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                4,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                5,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                6,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                7,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                8,
+                0,
+                false
+              ],
+              [
+                "COPY",
+                true
+              ],
+              [
+                "SET",
+                1,
+                true,
+                1
+              ],
+              [
+                "IN",
+                2,
+                1,
+                0,
+                false
+              ],
+              [
+                "IN",
+                2,
+                2,
+                0,
+                false
+              ],
+              [
+                "IN",
+                2,
+                3,
+                0,
+                false
+              ],
+              [
+                "IN",
+                2,
+                4,
+                0,
+                false
+              ],
+              [
+                "IN",
+                2,
+                5,
+                0,
+                false
+              ],
+              [
+                "IN",
+                2,
+                6,
+                0,
+                false
+              ],
+              [
+                "IN",
+                2,
+                7,
+                0,
+                false
+              ],
+              [
+                "IN",
+                2,
+                8,
+                0,
+                false
+              ],
+              [
+                "SHIFT",
+                1,
+                false,
+                false
+              ]
+            ]
+          }
+        },
+        "completed_trace": {
+          "payload_bits": 440,
+          "event_count": 29,
+          "events_by_type": {
+            "COPY": 1,
+            "DIR": 1,
+            "IN": 16,
+            "OUT": 1,
+            "SET": 2,
+            "SHIFT": 8
+          },
+          "fits_label_payload": true,
+          "events": [
+            [
+              "OUT",
+              0
+            ],
+            [
+              "DIR",
+              0
+            ],
+            [
+              "IN",
+              1,
+              1,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              2,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              3,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              4,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              5,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              6,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              7,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              8,
+              0,
+              false
+            ],
+            [
+              "COPY",
+              true
+            ],
+            [
+              "SET",
+              1,
+              true,
+              1
+            ],
+            [
+              "IN",
+              2,
+              1,
+              0,
+              false
+            ],
+            [
+              "IN",
+              2,
+              2,
+              0,
+              false
+            ],
+            [
+              "IN",
+              2,
+              3,
+              0,
+              false
+            ],
+            [
+              "IN",
+              2,
+              4,
+              0,
+              false
+            ],
+            [
+              "IN",
+              2,
+              5,
+              0,
+              false
+            ],
+            [
+              "IN",
+              2,
+              6,
+              0,
+              false
+            ],
+            [
+              "IN",
+              2,
+              7,
+              0,
+              false
+            ],
+            [
+              "IN",
+              2,
+              8,
+              0,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SET",
+              1,
+              true,
+              0
+            ]
+          ]
+        },
+        "final_origins_lsb_first": {
+          "rx": [
+            {
+              "kind": "pin",
+              "frame": 2,
+              "edge": 8,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 2,
+              "edge": 7,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 2,
+              "edge": 6,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 2,
+              "edge": 5,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 2,
+              "edge": 4,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 2,
+              "edge": 3,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 2,
+              "edge": 2,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 2,
+              "edge": 1,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            }
+          ],
+          "tx": [
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            }
+          ],
+          "output": [
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 8,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            }
+          ],
+          "oe": [
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            }
+          ]
+        },
+        "numeric_equivalence_step_checks": 689,
+        "independent_replay_step_checks": 689
+      }
+    },
+    {
+      "name": "missing_reverse",
+      "checks": {
+        "correct_numeric_and_pin_checks": true,
+        "faulty_numeric_and_pin_checks": true,
+        "same_reply_and_sampled_enables": true,
+        "corrected_contract_accepts": true,
+        "faulty_contract_rejects": true,
+        "specified_mutation_origin_matches": true,
+        "intentional_alternate_contract_accepts": true,
+        "intentional_alternate_contract_rejects_corrected": true,
+        "ordinary_narrow_monitor_accepts_corrected": true,
+        "ordinary_narrow_monitor_rejects_faulty": true,
+        "instruction_count_equal": true
+      },
+      "instruction_count": 22,
+      "expected_response_origins": [
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 1,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 2,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 3,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 4,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 5,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 6,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 7,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 8,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        }
+      ],
+      "intentional_alternate_origins": [
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 8,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 7,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 6,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 5,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 4,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 3,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 2,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        },
+        {
+          "kind": "pin",
+          "frame": 1,
+          "edge": 1,
+          "pin": 0,
+          "inverted": false,
+          "value": null
+        }
+      ],
+      "ordinary_checks": {
+        "corrected": {
+          "response": true,
+          "capture": true,
+          "enables": true,
+          "ownership": true,
+          "completion": true
+        },
+        "faulty": {
+          "response": true,
+          "capture": true,
+          "enables": true,
+          "ownership": true,
+          "completion": true
+        }
+      },
+      "narrow_monitors": {
+        "corrected": {
+          "consecutive_acquisitions": true,
+          "current_frame_tx": true,
+          "declared_serial_order": true,
+          "first_bad_edge": null
+        },
+        "faulty": {
+          "consecutive_acquisitions": true,
+          "current_frame_tx": true,
+          "declared_serial_order": false,
+          "first_bad_edge": null
+        }
+      },
+      "corrected": {
+        "program_words_hex": [
+          "1000",
+          "b000",
+          "e100",
+          "8007",
+          "8003",
+          "f00d",
+          "6008",
+          "8002",
+          "8006",
+          "9000",
+          "7007",
+          "4300",
+          "6008",
+          "8002",
+          "5001",
+          "8006",
+          "700d",
+          "8002",
+          "f009",
+          "8007",
+          "d000",
+          "0000"
+        ],
+        "program_sha256": "440bb1df406817de0d03e90148b89da602c5ff862e7a94a817b62494ec7a7700",
+        "commands": [
+          165
+        ],
+        "waveform_sha256": "e89bbd7709dc81f4a102e8de3f9a05abcc6d1ad64ecdf35355b29de87194ca3e",
+        "response": 165,
+        "command_readback": 165,
+        "response_enabled": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ownership_ok": true,
+        "paused": true,
+        "fault": false,
+        "released": true,
+        "capture_valid": true,
+        "response_sample_ticks": [
+          232,
+          256,
+          280,
+          304,
+          328,
+          352,
+          376,
+          400
+        ],
+        "response_origins": [
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 1,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 2,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 3,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 4,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 5,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 6,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 7,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 8,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          }
+        ],
+        "first_response_query": {
+          "tick": 232,
+          "numeric_state": {
+            "pc": 15,
+            "tx": 82,
+            "rx": 165,
+            "count": 8,
+            "wait": 0,
+            "watchdog": 65306,
+            "output": 2,
+            "direction": 2,
+            "running": true,
+            "paused": false,
+            "fault": false,
+            "meta": 7,
+            "sync": 3
+          },
+          "live_origins_lsb_first": {
+            "rx": [
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 8,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 7,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 6,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 5,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 4,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 3,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 2,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 1,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              }
+            ],
+            "tx": [
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 2,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 3,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 4,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 5,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 6,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 7,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 8,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              }
+            ],
+            "output": [
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 1,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              }
+            ],
+            "oe": [
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 1
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              }
+            ]
+          },
+          "trace": {
+            "payload_bits": 208,
+            "event_count": 13,
+            "events_by_type": {
+              "COPY": 1,
+              "DIR": 1,
+              "IN": 8,
+              "OUT": 1,
+              "SET": 1,
+              "SHIFT": 1
+            },
+            "fits_label_payload": true,
+            "events": [
+              [
+                "OUT",
+                0
+              ],
+              [
+                "DIR",
+                0
+              ],
+              [
+                "SET",
+                1,
+                true,
+                1
+              ],
+              [
+                "IN",
+                1,
+                1,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                2,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                3,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                4,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                5,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                6,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                7,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                8,
+                0,
+                false
+              ],
+              [
+                "COPY",
+                true
+              ],
+              [
+                "SHIFT",
+                1,
+                false,
+                false
+              ]
+            ]
+          }
+        },
+        "completed_trace": {
+          "payload_bits": 264,
+          "event_count": 21,
+          "events_by_type": {
+            "COPY": 1,
+            "DIR": 1,
+            "IN": 8,
+            "OUT": 1,
+            "SET": 2,
+            "SHIFT": 8
+          },
+          "fits_label_payload": true,
+          "events": [
+            [
+              "OUT",
+              0
+            ],
+            [
+              "DIR",
+              0
+            ],
+            [
+              "SET",
+              1,
+              true,
+              1
+            ],
+            [
+              "IN",
+              1,
+              1,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              2,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              3,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              4,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              5,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              6,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              7,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              8,
+              0,
+              false
+            ],
+            [
+              "COPY",
+              true
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SET",
+              1,
+              true,
+              0
+            ]
+          ]
+        },
+        "final_origins_lsb_first": {
+          "rx": [
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 8,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 7,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 6,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 5,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 4,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 3,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 2,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 1,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            }
+          ],
+          "tx": [
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            }
+          ],
+          "output": [
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 8,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            }
+          ],
+          "oe": [
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            }
+          ]
+        },
+        "numeric_equivalence_step_checks": 457,
+        "independent_replay_step_checks": 457
+      },
+      "faulty": {
+        "program_words_hex": [
+          "1000",
+          "b000",
+          "e100",
+          "8007",
+          "8003",
+          "f00d",
+          "6008",
+          "8002",
+          "8006",
+          "9000",
+          "7007",
+          "4100",
+          "6008",
+          "8002",
+          "5001",
+          "8006",
+          "700d",
+          "8002",
+          "f009",
+          "8007",
+          "d000",
+          "0000"
+        ],
+        "program_sha256": "ea6eadab56a9d5318264e169f00dc0c244226648481624551b4b3925b53dcd45",
+        "commands": [
+          165
+        ],
+        "waveform_sha256": "e89bbd7709dc81f4a102e8de3f9a05abcc6d1ad64ecdf35355b29de87194ca3e",
+        "response": 165,
+        "command_readback": 165,
+        "response_enabled": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ownership_ok": true,
+        "paused": true,
+        "fault": false,
+        "released": true,
+        "capture_valid": true,
+        "response_sample_ticks": [
+          232,
+          256,
+          280,
+          304,
+          328,
+          352,
+          376,
+          400
+        ],
+        "response_origins": [
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 8,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 7,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 6,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 5,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 4,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 3,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 2,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          },
+          {
+            "kind": "pin",
+            "frame": 1,
+            "edge": 1,
+            "pin": 0,
+            "inverted": false,
+            "value": null
+          }
+        ],
+        "first_response_query": {
+          "tick": 232,
+          "numeric_state": {
+            "pc": 15,
+            "tx": 82,
+            "rx": 165,
+            "count": 8,
+            "wait": 0,
+            "watchdog": 65306,
+            "output": 2,
+            "direction": 2,
+            "running": true,
+            "paused": false,
+            "fault": false,
+            "meta": 7,
+            "sync": 3
+          },
+          "live_origins_lsb_first": {
+            "rx": [
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 8,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 7,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 6,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 5,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 4,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 3,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 2,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 1,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              }
+            ],
+            "tx": [
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 7,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 6,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 5,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 4,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 3,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 2,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 1,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              }
+            ],
+            "output": [
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              },
+              {
+                "kind": "pin",
+                "frame": 1,
+                "edge": 8,
+                "pin": 0,
+                "inverted": false,
+                "value": null
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              }
+            ],
+            "oe": [
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 1
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              },
+              {
+                "kind": "constant",
+                "frame": null,
+                "edge": null,
+                "pin": null,
+                "inverted": false,
+                "value": 0
+              }
+            ]
+          },
+          "trace": {
+            "payload_bits": 208,
+            "event_count": 13,
+            "events_by_type": {
+              "COPY": 1,
+              "DIR": 1,
+              "IN": 8,
+              "OUT": 1,
+              "SET": 1,
+              "SHIFT": 1
+            },
+            "fits_label_payload": true,
+            "events": [
+              [
+                "OUT",
+                0
+              ],
+              [
+                "DIR",
+                0
+              ],
+              [
+                "SET",
+                1,
+                true,
+                1
+              ],
+              [
+                "IN",
+                1,
+                1,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                2,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                3,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                4,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                5,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                6,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                7,
+                0,
+                false
+              ],
+              [
+                "IN",
+                1,
+                8,
+                0,
+                false
+              ],
+              [
+                "COPY",
+                false
+              ],
+              [
+                "SHIFT",
+                1,
+                false,
+                false
+              ]
+            ]
+          }
+        },
+        "completed_trace": {
+          "payload_bits": 264,
+          "event_count": 21,
+          "events_by_type": {
+            "COPY": 1,
+            "DIR": 1,
+            "IN": 8,
+            "OUT": 1,
+            "SET": 2,
+            "SHIFT": 8
+          },
+          "fits_label_payload": true,
+          "events": [
+            [
+              "OUT",
+              0
+            ],
+            [
+              "DIR",
+              0
+            ],
+            [
+              "SET",
+              1,
+              true,
+              1
+            ],
+            [
+              "IN",
+              1,
+              1,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              2,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              3,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              4,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              5,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              6,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              7,
+              0,
+              false
+            ],
+            [
+              "IN",
+              1,
+              8,
+              0,
+              false
+            ],
+            [
+              "COPY",
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SHIFT",
+              1,
+              false,
+              false
+            ],
+            [
+              "SET",
+              1,
+              true,
+              0
+            ]
+          ]
+        },
+        "final_origins_lsb_first": {
+          "rx": [
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 8,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 7,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 6,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 5,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 4,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 3,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 2,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 1,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            }
+          ],
+          "tx": [
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            }
+          ],
+          "output": [
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "pin",
+              "frame": 1,
+              "edge": 1,
+              "pin": 0,
+              "inverted": false,
+              "value": null
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            }
+          ],
+          "oe": [
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            },
+            {
+              "kind": "constant",
+              "frame": null,
+              "edge": null,
+              "pin": null,
+              "inverted": false,
+              "value": 0
+            }
+          ]
+        },
+        "numeric_equivalence_step_checks": 457,
+        "independent_replay_step_checks": 457
+      }
+    }
+  ],
+  "asymmetric_control": {
+    "command": 150,
+    "corrected_response": 150,
+    "faulty_response": 105,
+    "observation": "Ordinary value checking catches missing reversal with this payload"
+  },
+  "comparison": {
+    "live_label_count": 24,
+    "bits_per_label": 21,
+    "live_label_payload_bits": 504,
+    "label_encoding": "kind2 (pin/constant0/constant1/reserved), frame8, edge8, pin2, polarity1",
+    "all_first_query_traces_fit": true,
+    "all_completed_traces_fit": true,
+    "exclusions": [
+      "common frame/edge counters and prior synchronized pin state",
+      "capture-valid/overflow status",
+      "readout and control circuitry",
+      "trace length, framing, bit packing and event-append logic"
+    ],
+    "no_area_claim": true
+  },
+  "checks_passed": true,
+  "hardware_storage_hypothesis_supported": false,
+  "decision": "Do not integrate origin-tag hardware: the compact trace answers the same queries within the live-label payload budget on every fixed example. Retain the software checker and demonstrations; neither originality nor a hardware advantage is established.",
+  "limits": [
+    "Direct data origins only; no branch/control dependence or analog sampling identity",
+    "Configured CS pin3 and rising SCK pin2; fixed stable receive waveform",
+    "8-bit frame/edge counters invalidate on exhaustion; resets start separate sessions",
+    "Host writes/resume unsupported, detectable state changes rejected",
+    "Independent replay shares the event producer and numeric interpreter; not independent RTL evidence",
+    "Known-contract monitors are software checks here, with no synthesized area comparison",
+    "A long undrained capture could favor bounded live labels, but this experiment does not establish it"
+  ]
+}

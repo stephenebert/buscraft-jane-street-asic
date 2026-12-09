@@ -1,0 +1,108 @@
+{
+  "acceptance": {
+    "datasheet_revision": "Rev 5; Tables 2 and 3; page 10",
+    "original_display_plan_unchanged_after_first_execution": true,
+    "plan": "experiments/max31855_fault_display/plan.json",
+    "plan_sha256": "9d80b41f2d5d8b3a8e1abfe1f324210164ea98127fdf78ce7117f4d365655306",
+    "primary_datasheet": "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX31855.pdf",
+    "read_controls_plan": "experiments/max31855_fault_display/read_controls_plan.json",
+    "read_controls_plan_sha256": "74dc4b53c85a97ff892fd06d4ac486479ba95255c1964bb25fad7c2f5b04a889"
+  },
+  "application": {
+    "alias_recorded_in_build_and_run_receipts": true,
+    "fault_policy": "Suppress thermocouple numeric value; ambient numeric value withheld as conservative policy and labelled UNQUALIFIED, not asserted physically invalid",
+    "generated_main_sha256": "1b1adae3bce9344e3312c6e58a035940bb9ee180a10592d9728cfe92819b602d",
+    "isolated_guest_alias": "/iio_generic_buffer",
+    "malformed_policy": "Reserved bits or summary/detail inconsistency -> INVALID_FRAME; retain complete raw hex and issue label",
+    "name": "iio_max31855_fault_buffer",
+    "original_generic_binary_unchanged": true,
+    "qualified_fault_labels": [
+      "OPEN_CIRCUIT",
+      "SHORT_TO_GND",
+      "SHORT_TO_VCC"
+    ],
+    "repaired_helper_sha256": "71645bb8412372c535b2556109c3788d073345cb39e309f5eb6c5246d8a0dd7d",
+    "scale_only_generic_binary_unchanged": true,
+    "specialized_binary_sha256": "d0c60d9792076b6ef9a0a8e8769d793bc59be64978ef9f07225f46dcf04ecc42"
+  },
+  "baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "dependency_mode": "Cached pinned runtime/kernel/fixture/guest and scale-repaired helper reused; specialized userspace executable and RTL simulation rebuilt",
+  "development_retained": [
+    "First passing build,55compiledcontrols,8Linuxboots and306-check normal/optimized audits retained as attempt01",
+    "Review added a separately frozen10-case read-result control plan and narrowed help text; final sources rebuilt and8boots rerun",
+    "No failed application builds or Linux runs in this new lane"
+  ],
+  "evidence": {
+    "archive": "max31855_fault_display_evidence.tar.gz",
+    "archive_bytes": 877272,
+    "archive_files": 670,
+    "archive_sha256": "68aa1f6ebc2c227d8b7328439b398d651117503779944f022346c1dd666a91e8",
+    "archived_case_metrics_equal_to_local": true,
+    "archived_executable_bytes_verified": false,
+    "build_receipt_sha256": "dcc78b0c82aae8e4a5a73839dbde7642715efd353107517717a02f6afa4d592c",
+    "controls_sha256": "3928bcc506a8a51c00f1c2fe06da5bcd65e9bc986059ee8be706fd75357e9b92",
+    "full_local_audit_sha256": "20c4c9c447951bc29f87804eeff334b970a75b7e586ca3eafa046358ce42159d",
+    "local_executable_and_initramfs_bytes_verified": true,
+    "source_manifest_sha256": "56f11d5eb66e11a637993cdb7ba312a3ac9220595e4e1ba63291e4b4b8336eec",
+    "verification": "max31855_fault_display_verification.json",
+    "verification_commands_sha256": "dd650f9b4b77270aab652e2cae3907bf3284873e25ab150d39bc684d0b2bb068"
+  },
+  "generated_utc": "2026-10-28T03:20:34.761694+00:00",
+  "limits": [
+    "Opt-in example for the validated two-channel MAX31855 buffered layout; generic IIO behavior unchanged",
+    "Combined/malformed/extreme frames are compiled controls, not extra Linux executions",
+    "Read-result controls exercise shared gate, not full syscall/cleanup fault injection",
+    "Representable extrema do not imply qualified physical sensor ranges",
+    "Artificial constant frames; no analog, SDF, board or silicon evidence",
+    "Cached local dependencies; Docker networking disabled; no publication or external compute",
+    "Archive replay verifies saved observations and source/hash consistency; executable/initramfs bytes remain local"
+  ],
+  "linux_revision": "50bdc4d44110acb5f45670227b16b9fbbaf08527",
+  "observations": {
+    "added_read_result_controls": 10,
+    "compiled_synthetic_controls": 65,
+    "decoded_UART_frames": 208,
+    "direct_fault_rejections": 6,
+    "direct_results": 16,
+    "display_rows": 24,
+    "final_linux_boots": 8,
+    "full_local_audit_checks": 308,
+    "initial_display_controls": 55,
+    "labelled_fault_rows": 9,
+    "new_unit_tests_per_mode": 14,
+    "normal_and_optimized_full_audit_receipts_identical": true,
+    "raw_scans": 24,
+    "same_direct_raw_and_wire_replies_as_scale_only_before": true,
+    "sampled_SO_bits": 2048,
+    "spi_reads": 64,
+    "unit_tests_per_mode": 44,
+    "valid_numeric_rows": 15,
+    "verification_modes": [
+      "normal Python",
+      "Python -O"
+    ]
+  },
+  "passed": true,
+  "runtime_image": "sha256:6094a683e318608407abf0742b55c585ce504b9823d9e5c987693d752e04b1b9",
+  "schema": "max31855-fault-display-index-v1",
+  "source_bindings": {
+    "experiments/max31855_fault_display/README.md": "44bfd19f7f7a50c2136ba263be3cc19182a40e996c953458abb32b17158e1745",
+    "experiments/max31855_fault_display/audit.py": "dbfca1090bd789a81d26e8804881e6c28780e9396b28f9cbd2613a08779c6f91",
+    "experiments/max31855_fault_display/build.py": "32afd4578d5fd6b00937d86932d08e382910732cf5d9ffd6c6f3cd8e26dc6ccd",
+    "experiments/max31855_fault_display/control_probe.c": "4728e2fcf56d81bb06e155d7f5c715157a29761e62551122b84b529ab92d466f",
+    "experiments/max31855_fault_display/controls.py": "79e0a1d01f2c9635c94dddde1aad5daa76ae0293a54c7d3247f8d3294a337599",
+    "experiments/max31855_fault_display/fault_display.h": "e1776d278983b2a465b5779cc1985a71dd9e6959c35019cd41b4904f19fd0810",
+    "experiments/max31855_fault_display/package.py": "23a0f56b7c0d6b422a9811788c722f1284338426f136170896c36589b133d0bc",
+    "experiments/max31855_fault_display/plan.json": "9d80b41f2d5d8b3a8e1abfe1f324210164ea98127fdf78ce7117f4d365655306",
+    "experiments/max31855_fault_display/read_controls_plan.json": "74dc4b53c85a97ff892fd06d4ac486479ba95255c1964bb25fad7c2f5b04a889",
+    "experiments/max31855_fault_display/run.py": "78042225167913aee9f3aa2ee541a2b227684cb1a308dd2934851179e42f37e4"
+  },
+  "source_head": "b9b751a9d1b62056adab436ed56f5769acf12bcc",
+  "status": "passed: separate opt-in sensor-aware buffered display",
+  "unchanged_acquisition_binary_hashes": {
+    "Image": "9b323796f5300a3978520c34f07652392626852a02d1f07488005dbe7233ae86",
+    "config": "a50d0ada971026ba2eba3a3ac38766e314ad477530a461da9d9d37ce3317f507",
+    "guest": "34ecc971efb8ead9ac3896b5aa9f18acee244147066bbf79786e0dfeccab282c",
+    "kernel_fixture.ko": "ca7605c1562b7637a2868479387d75f1a5e4ff132052c9e150d63cba10e4fa58"
+  }
+}

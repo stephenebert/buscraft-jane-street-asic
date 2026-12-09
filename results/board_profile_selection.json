@@ -1,0 +1,722 @@
+{
+  "checks": {
+    "explicit_profile_startups": 3,
+    "offline_test_methods": 2,
+    "profile_refusals_before_io": 16,
+    "rtl_cases": 5,
+    "saved_pin_audits": {
+      "asic_board_loader-flex-v3-e0": {
+        "actual_acknowledged_commands": 451,
+        "controls": [
+          "wrong_profile_before_io",
+          "invalid_images_before_io",
+          "invalid_tail_fault",
+          "peer_preserved_without_global_reset",
+          "stuck_ack",
+          "wrong_drive_ownership",
+          "actual_pico_drive_released"
+        ],
+        "cross_bank_configurations": 6,
+        "engine": 0,
+        "hardware_profile": "flex-v3",
+        "loaded_images": [
+          {
+            "engine": 0,
+            "words": 128
+          },
+          {
+            "engine": 0,
+            "words": 3
+          },
+          {
+            "engine": 1,
+            "words": 3
+          },
+          {
+            "engine": 0,
+            "words": 1
+          },
+          {
+            "engine": 0,
+            "words": 1
+          },
+          {
+            "engine": 0,
+            "words": 2
+          },
+          {
+            "engine": 1,
+            "words": 3
+          },
+          {
+            "engine": 0,
+            "words": 3
+          }
+        ],
+        "pin_rows": 19479,
+        "route_commit_records": [
+          {
+            "engine": 1,
+            "pin_mapping": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "writable_mask": 13
+          },
+          {
+            "engine": 0,
+            "pin_mapping": [
+              2,
+              0,
+              5,
+              3
+            ],
+            "writable_mask": 15
+          },
+          {
+            "engine": 1,
+            "pin_mapping": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "writable_mask": 13
+          },
+          {
+            "engine": 0,
+            "pin_mapping": [
+              2,
+              0,
+              5,
+              3
+            ],
+            "writable_mask": 15
+          },
+          {
+            "engine": 1,
+            "pin_mapping": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "writable_mask": 13
+          },
+          {
+            "engine": 0,
+            "pin_mapping": [
+              2,
+              0,
+              5,
+              3
+            ],
+            "writable_mask": 15
+          },
+          {
+            "engine": 1,
+            "pin_mapping": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "writable_mask": 13
+          },
+          {
+            "engine": 0,
+            "pin_mapping": [
+              2,
+              0,
+              5,
+              3
+            ],
+            "writable_mask": 15
+          },
+          {
+            "engine": 1,
+            "pin_mapping": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "writable_mask": 13
+          },
+          {
+            "engine": 0,
+            "pin_mapping": [
+              2,
+              0,
+              5,
+              3
+            ],
+            "writable_mask": 15
+          },
+          {
+            "engine": 0,
+            "pin_mapping": [
+              2,
+              0,
+              5,
+              3
+            ],
+            "writable_mask": 0
+          },
+          {
+            "engine": 1,
+            "pin_mapping": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "writable_mask": 13
+          },
+          {
+            "engine": 0,
+            "pin_mapping": [
+              2,
+              0,
+              5,
+              3
+            ],
+            "writable_mask": 15
+          }
+        ],
+        "route_commits": 13,
+        "route_entries_read_back": 208,
+        "rpc_calls": 96827,
+        "source_count": 109,
+        "status": "passed"
+      },
+      "asic_board_loader-flex-v3-e1": {
+        "actual_acknowledged_commands": 451,
+        "controls": [
+          "wrong_profile_before_io",
+          "invalid_images_before_io",
+          "invalid_tail_fault",
+          "peer_preserved_without_global_reset",
+          "stuck_ack",
+          "wrong_drive_ownership",
+          "actual_pico_drive_released"
+        ],
+        "cross_bank_configurations": 6,
+        "engine": 1,
+        "hardware_profile": "flex-v3",
+        "loaded_images": [
+          {
+            "engine": 1,
+            "words": 128
+          },
+          {
+            "engine": 1,
+            "words": 3
+          },
+          {
+            "engine": 0,
+            "words": 3
+          },
+          {
+            "engine": 1,
+            "words": 1
+          },
+          {
+            "engine": 1,
+            "words": 1
+          },
+          {
+            "engine": 1,
+            "words": 2
+          },
+          {
+            "engine": 0,
+            "words": 3
+          },
+          {
+            "engine": 1,
+            "words": 3
+          }
+        ],
+        "pin_rows": 19479,
+        "route_commit_records": [
+          {
+            "engine": 0,
+            "pin_mapping": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "writable_mask": 13
+          },
+          {
+            "engine": 1,
+            "pin_mapping": [
+              6,
+              4,
+              1,
+              7
+            ],
+            "writable_mask": 15
+          },
+          {
+            "engine": 0,
+            "pin_mapping": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "writable_mask": 13
+          },
+          {
+            "engine": 1,
+            "pin_mapping": [
+              6,
+              4,
+              1,
+              7
+            ],
+            "writable_mask": 15
+          },
+          {
+            "engine": 0,
+            "pin_mapping": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "writable_mask": 13
+          },
+          {
+            "engine": 1,
+            "pin_mapping": [
+              6,
+              4,
+              1,
+              7
+            ],
+            "writable_mask": 15
+          },
+          {
+            "engine": 0,
+            "pin_mapping": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "writable_mask": 13
+          },
+          {
+            "engine": 1,
+            "pin_mapping": [
+              6,
+              4,
+              1,
+              7
+            ],
+            "writable_mask": 15
+          },
+          {
+            "engine": 0,
+            "pin_mapping": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "writable_mask": 13
+          },
+          {
+            "engine": 1,
+            "pin_mapping": [
+              6,
+              4,
+              1,
+              7
+            ],
+            "writable_mask": 15
+          },
+          {
+            "engine": 1,
+            "pin_mapping": [
+              6,
+              4,
+              1,
+              7
+            ],
+            "writable_mask": 0
+          },
+          {
+            "engine": 0,
+            "pin_mapping": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "writable_mask": 13
+          },
+          {
+            "engine": 1,
+            "pin_mapping": [
+              6,
+              4,
+              1,
+              7
+            ],
+            "writable_mask": 15
+          }
+        ],
+        "route_commits": 13,
+        "route_entries_read_back": 208,
+        "rpc_calls": 96827,
+        "source_count": 109,
+        "status": "passed"
+      },
+      "asic_board_loader-legacy-v1-e0": {
+        "actual_acknowledged_commands": 161,
+        "controls": [
+          "invalid_capacity_and_word_types",
+          "invalid_tail_fault",
+          "stuck_ack",
+          "wrong_drive_ownership",
+          "changed_project"
+        ],
+        "loaded_images": [
+          64,
+          3,
+          3,
+          1
+        ],
+        "pin_rows": 1899,
+        "rpc_calls": 7388,
+        "source_count": 108,
+        "status": "passed"
+      },
+      "continuous_board-flex-v3-e0": {
+        "continuous_intervals_checked": 54771,
+        "cross_bank_configurations": 6,
+        "delayed_host_clock_edges": 1200010,
+        "engine": 0,
+        "event_latency_ps": [
+          224001,
+          224001
+        ],
+        "hardware_profile": "flex-v3",
+        "loaded_images": 4,
+        "public_pin_event_count": 2,
+        "route_commit_records": [
+          {
+            "engine": 1,
+            "pin_mapping": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "writable_mask": 13
+          },
+          {
+            "engine": 0,
+            "pin_mapping": [
+              2,
+              0,
+              5,
+              3
+            ],
+            "writable_mask": 4
+          },
+          {
+            "engine": 1,
+            "pin_mapping": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "writable_mask": 13
+          },
+          {
+            "engine": 0,
+            "pin_mapping": [
+              2,
+              0,
+              5,
+              3
+            ],
+            "writable_mask": 4
+          },
+          {
+            "engine": 1,
+            "pin_mapping": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "writable_mask": 13
+          },
+          {
+            "engine": 0,
+            "pin_mapping": [
+              2,
+              0,
+              5,
+              3
+            ],
+            "writable_mask": 4
+          },
+          {
+            "engine": 1,
+            "pin_mapping": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "writable_mask": 13
+          },
+          {
+            "engine": 0,
+            "pin_mapping": [
+              2,
+              0,
+              5,
+              3
+            ],
+            "writable_mask": 4
+          },
+          {
+            "engine": 1,
+            "pin_mapping": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "writable_mask": 13
+          },
+          {
+            "engine": 0,
+            "pin_mapping": [
+              2,
+              0,
+              5,
+              3
+            ],
+            "writable_mask": 4
+          },
+          {
+            "engine": 1,
+            "pin_mapping": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "writable_mask": 13
+          },
+          {
+            "engine": 0,
+            "pin_mapping": [
+              2,
+              0,
+              5,
+              3
+            ],
+            "writable_mask": 4
+          },
+          {
+            "engine": 1,
+            "pin_mapping": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "writable_mask": 1
+          }
+        ],
+        "route_commits": 13,
+        "route_entries_read_back": 140,
+        "scope": "Real RTL under explicit modeled time, SDK-shaped API transport; no physical board, Linux or analog model.",
+        "source_files_checked": 135,
+        "status": "passed"
+      },
+      "continuous_board-flex-v3-e1": {
+        "continuous_intervals_checked": 54771,
+        "cross_bank_configurations": 6,
+        "delayed_host_clock_edges": 1200010,
+        "engine": 1,
+        "event_latency_ps": [
+          224001,
+          224001
+        ],
+        "hardware_profile": "flex-v3",
+        "loaded_images": 4,
+        "public_pin_event_count": 2,
+        "route_commit_records": [
+          {
+            "engine": 0,
+            "pin_mapping": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "writable_mask": 13
+          },
+          {
+            "engine": 1,
+            "pin_mapping": [
+              6,
+              4,
+              1,
+              7
+            ],
+            "writable_mask": 4
+          },
+          {
+            "engine": 0,
+            "pin_mapping": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "writable_mask": 13
+          },
+          {
+            "engine": 1,
+            "pin_mapping": [
+              6,
+              4,
+              1,
+              7
+            ],
+            "writable_mask": 4
+          },
+          {
+            "engine": 0,
+            "pin_mapping": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "writable_mask": 13
+          },
+          {
+            "engine": 1,
+            "pin_mapping": [
+              6,
+              4,
+              1,
+              7
+            ],
+            "writable_mask": 4
+          },
+          {
+            "engine": 0,
+            "pin_mapping": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "writable_mask": 13
+          },
+          {
+            "engine": 1,
+            "pin_mapping": [
+              6,
+              4,
+              1,
+              7
+            ],
+            "writable_mask": 4
+          },
+          {
+            "engine": 0,
+            "pin_mapping": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "writable_mask": 13
+          },
+          {
+            "engine": 1,
+            "pin_mapping": [
+              6,
+              4,
+              1,
+              7
+            ],
+            "writable_mask": 4
+          },
+          {
+            "engine": 0,
+            "pin_mapping": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "writable_mask": 13
+          },
+          {
+            "engine": 1,
+            "pin_mapping": [
+              6,
+              4,
+              1,
+              7
+            ],
+            "writable_mask": 4
+          },
+          {
+            "engine": 0,
+            "pin_mapping": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "writable_mask": 1
+          }
+        ],
+        "route_commits": 13,
+        "route_entries_read_back": 140,
+        "scope": "Real RTL under explicit modeled time, SDK-shaped API transport; no physical board, Linux or analog model.",
+        "source_files_checked": 135,
+        "status": "passed"
+      }
+    },
+    "startup_api_witnesses": 14
+  },
+  "evidence": {
+    "bytes": 4733620,
+    "files": 699,
+    "inventory_sha256": "c2ad3a2bcca480ff880951cf03bfc070fa0f8ecca933dea4fa15c2b66bc1367f",
+    "path": "results/board_profile_selection_evidence.tar.gz",
+    "sha256": "1e08e52458d5adef219d02d1d325ba8b01bf0ff7896d9126b7b85760126925b3"
+  },
+  "limits": [
+    "Not physical board or silicon execution",
+    "SDK-shaped transport, not RP2350 execution",
+    "Dependency image was cached",
+    "Five generated simulator executables omitted with hashes",
+    "Unrecorded earlier fixture-development failure is described but not reconstructed"
+  ],
+  "schema": "board-profile-selection-evidence-v1",
+  "scope": "Explicit profiles required before board I/O; synthetic offline witnesses and five actual RTL cases, with restored independent public-pin audits",
+  "status": "passed"
+}

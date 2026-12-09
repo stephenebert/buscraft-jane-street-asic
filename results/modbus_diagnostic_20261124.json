@@ -1,0 +1,64 @@
+{
+  "archive": {
+    "bytes": 924628,
+    "path": "results/modbus_diagnostic_evidence_20261124.zip",
+    "sha256": "8ee78535c8219953d442346b9c96f2ed0476e2dda3ed6c9736a5128e20ec8837"
+  },
+  "baseline_words": {
+    "clocked_crc": 83,
+    "crc_update": 51,
+    "field_parser": 121,
+    "uart_plus_crc": 90,
+    "uart_rx": 72,
+    "uart_tx": 83
+  },
+  "candidate": {
+    "clocked_crc_words": 33,
+    "clocked_readiness_cycles": 16.5,
+    "legacy_uart_exact_pairs": 2,
+    "routed": false,
+    "status": "isolated RTL diagnostic",
+    "uart_plus_crc_words": 41
+  },
+  "clock_hz": 40000000,
+  "clocked_crc_baseline_readiness_cycles": {
+    "max": 447.5,
+    "min": 358.5,
+    "observed_payload_bytes": 305
+  },
+  "combined_bad_crc_then_valid_recovery_passed": false,
+  "combined_target_passed": false,
+  "date": "2026-11-24",
+  "full_target_attempt": {
+    "budget": 128,
+    "reason": "program must contain one through 128 words",
+    "receive_words": 99,
+    "reply_words": 83,
+    "status": "assembler-rejected",
+    "words": 182
+  },
+  "gate_scope": "Functional cells, existing qualified testbench-only reset alias, no SDF or board measurements.",
+  "hardware_changed": false,
+  "hardware_commit": "7618e9259abf21a20e74d1504e342b2a3f5e75df",
+  "layout_run": 45102735164,
+  "netlist_sha256": "c317725c4ce3e4a1f6edc17c7be701c05ed2a07f5564078b03c6fd2144cc5680",
+  "observed_limits": [
+    "The software CRC update and field parser both use ACC for live state.",
+    "The isolated CRC helper frees that state, but one complete target draft still exceeds 128 words.",
+    "The oversize draft is neither a lower bound nor an executable Modbus target."
+  ],
+  "packet_verification": {
+    "exact_rtl_gate_pairs": 6,
+    "files_verified": 885,
+    "full_target_draft_words": 182,
+    "pin_cases_redecoded": 54
+  },
+  "plan_commit": "7f102b3",
+  "plan_sha256": "699e55a9600964e0e8281b2ebb73ecf6eaeb975d8d47d3e67e171566835d8fa6",
+  "schema": "buscraft-modbus-diagnostic-v1",
+  "serial": {
+    "bit_cycles": 2083,
+    "framing": "8N2",
+    "nominal_baud": 19200
+  }
+}

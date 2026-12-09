@@ -1,0 +1,49 @@
+{
+  "//": "Buscraft 40 MHz: exact qualified 6x4 settings; pinned Tiny Tapeout tools generate source paths and geometry.",
+  "BOTTOM_MARGIN_MULT": 1,
+  "CLOCK_PERIOD": 25,
+  "CLOCK_PORT": "clk",
+  "CTS_DISTANCE_BETWEEN_BUFFERS": 100,
+  "CTS_SINK_CLUSTERING_SIZE": 8,
+  "DESIGN_REPAIR_BUFFER_OUTPUT_PORTS": 0,
+  "FP_IO_HLENGTH": 2,
+  "FP_IO_VLENGTH": 2,
+  "FP_PDN_MULTILAYER": 0,
+  "FP_PDN_VPITCH": 50.0,
+  "FP_PDN_VWIDTH": 2.1,
+  "FP_SIZING": "absolute",
+  "GRT_ALLOW_CONGESTION": 1,
+  "GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH": 250,
+  "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.15,
+  "GRT_RESIZER_SETUP_SLACK_MARGIN": 2.0,
+  "IO_DELAY_CONSTRAINT": 40.0,
+  "LEFT_MARGIN_MULT": 6,
+  "LINTER_INCLUDE_PDK_MODELS": 1,
+  "MAGIC_DEF_LABELS": 0,
+  "MAGIC_WRITE_LEF_PINONLY": 1,
+  "OPENROAD_THREADS": 4,
+  "PL_RESIZER_HOLD_SLACK_MARGIN": 0.1,
+  "PL_RESIZER_SETUP_SLACK_MARGIN": 2.0,
+  "PL_TARGET_DENSITY_PCT": 60,
+  "RIGHT_MARGIN_MULT": 6,
+  "RUN_CTS": 1,
+  "RUN_KLAYOUT_DRC": 0,
+  "RUN_KLAYOUT_XOR": 0,
+  "RUN_LINTER": 1,
+  "RUN_POST_GRT_DESIGN_REPAIR": true,
+  "RUN_POST_GRT_RESIZER_TIMING": true,
+  "TOP_MARGIN_MULT": 1,
+  "meta": {
+    "flow": "Classic",
+    "substituting_steps": [
+      [
+        "OpenROAD.RepairDesignPostGRT",
+        null
+      ],
+      [
+        "+OpenROAD.RepairAntennas",
+        "OpenROAD.RepairDesignPostGRT"
+      ]
+    ]
+  }
+}

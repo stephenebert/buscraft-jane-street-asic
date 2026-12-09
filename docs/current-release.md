@@ -1,0 +1,115 @@
+# Verify Buscraft
+
+## Get the review package
+
+**For the playground**, extract `Buscraft-quick-review.zip` and open `Buscraft-playground.html`. Click **Flip bit 7** to see the alarm. It runs offline in a browser with no setup.
+
+Open the Build 7 review package in [this repository’s releases](https://github.com/stephenebert/buscraft-asic/releases) and download its seven assets. Sign in with an account authorized to view the private draft. The [review tag](https://github.com/stephenebert/buscraft-asic/tree/buscraft-review-build7-quad) selects the matching checkout.
+
+| Release asset | What to do |
+|---|---|
+| `Buscraft-quick-review.zip` | Run the five examples in the browser. To check the [Linux readings](reviewer-start.md#two-drivers-reported-a-temperature-the-sensor-never-sent) and [HX711 replay](reviewer-start.md#one-minute-hx711-replay), run `python3 -B verify.py` after extraction. |
+| `Buscraft-receive-retry.zip` | Extract separately and run `python3 -B verify.py` with Python 3.11 or later. [Check Ethernet reception and Linux retries](receive-retry.md) or inspect the [Ethernet](../experiments/build7/ethernet_rx/) and [Linux](../experiments/build7/linux_retry/) sources. |
+| `Buscraft-build7-under-load.zip` | Extract separately and run `python3 -B verify.py` for the [four-engine test, shared block and HX711 timing](../experiments/build7/under_load/README.md). The [same ZIP](../results/build7/under_load/Buscraft-build7-under-load.zip) is in the checkout. |
+| `Buscraft-physical.zip` | Extract separately and run `python3 -B verify.py`. Add your checkout path to compare all 18 inputs, including the [description update](submission-provenance.md). |
+| `Buscraft-equivalence.zip` | Run `python3 -B equivalence/check.py` from its extraction directory. Add `--rerun` with the documented OSS CAD Suite to repeat the EQY and ABC RTL-to-gate equivalence checks. |
+| `Build7-release.json` and `SHA256SUMS.txt` | Match the seven downloads against the tagged checkout. |
+
+## Check the application recordings
+
+Download `Buscraft-quick-review.zip` and `SHA256SUMS.txt` into the same directory. From there, check the ZIP and replay the recordings with Python 3.11 or later. The verifier uses only the standard library.
+
+~~~sh
+grep '  Buscraft-quick-review[.]zip$' SHA256SUMS.txt | shasum -a 256 -c -
+unzip Buscraft-quick-review.zip -d buscraft-review
+cd buscraft-review
+python3 -B verify.py
+~~~
+
+The kit checks the [original and patched Linux drivers](../experiments/build7/driver_matrix/#testing-the-two-fixes) and the [separate QEMU control](../experiments/build7/driver_matrix/#repeat-the-failure-without-a-chip-model). It reads saved logs. The driver guide explains how to boot the guests again.
+
+The kit regrades the [60 live-input recordings](../experiments/build7/live_data/), repeats the 7,680-input model check and recomputes [41 conditional timing intervals](../experiments/build7/certificates/). The offline run uses saved annotations and identifies skipped decoder and signature checks. The live-input guide explains how to run those checks from the checkout.
+
+For the [host experiments and design checks](build7-experiments.md), the verifier checks the SocketCAN, emulated Pico and Linux USB recordings, the saved engine and loader proof, the whole-chip proof, the power estimates and the offline lab file. It does not rerun the simulators or solvers. To compare the lab against the production encoder and the Python model, run `python3 -B demo/playground/verify.py` with Node.js installed.
+
+The quick kit also checks [all four SPI modes](controllers.md#all-four-spi-modes), the [USB transmitter, prepared Ethernet and the PIO comparison](../experiments/build7/packets/). It reads the pin recordings and saved decoder reports offline. The individual guides explain how to rerun the simulators and external decoders.
+
+For the [four-engine word test](../results/build7/words/), the kit compares every host exchange and pin sample recorded in the RTL and gate simulations. It also decodes the [MDIO, TM1637 and SENT recordings](../experiments/build7/blind/README.md) and repeats the altered-recording checks.
+
+The [30-role study](../experiments/build7/census/README.md) reassembles the images, compares RTL and gate recordings and checks saved outside annotations against both the intended and swapped values. The offline verifier prints `SKIP` for each PXX1 decoder it did not run. It still checks the recorded pins and compares the two saved reports. [Rerun the external decoders](../experiments/build7/census/README.md#reproduce) to compare fresh output with those records.
+
+## Check the tagged checkout
+
+The [live-request draw](../experiments/build7/reactive/), [controllers and duplex UART](controllers.md), [CAN arbitration](../experiments/build7/can_arbitration/) and [separate CAN pins](../experiments/build7/can_transceiver/) checks use the tagged checkout. From its root, run the following with Python 3.11 or later.
+
+~~~sh
+python3 -B -m experiments.build7.reactive.run
+python3 -B -m experiments.build7.reactive.supplement
+python3 -B -m experiments.build7.spi_uart.check
+python3 -B -m experiments.build7.spi_modes.check
+python3 -B -m experiments.build7.spi_modes.delays
+python3 -B -m experiments.build7.i2c_controller.check
+python3 -B -m experiments.build7.i2c_fast.check
+python3 -B -m experiments.build7.i2c_fast.delays
+python3 -B -m experiments.build7.controller_decode
+python3 -B -m experiments.build7.can_arbitration.check
+python3 -B -m experiments.build7.can_transceiver.check
+python3 -B -m experiments.build7.usb_device.check
+python3 -B test/build7_whole/run.py
+~~~
+
+Run `python3 -B -m experiments.build7.reactive.commits` to check both registrations against the evidence included in this checkout. The [trial guide](../experiments/build7/reactive/#what-was-fixed-when) explains what was fixed at each registration.
+
+To run fresh external decodes, add `--decode` to the SPI modes or USB device `.check` command with the [sigrok image](../experiments/build7/census/external/) installed. To repeat the [whole-chip proof](../test/build7_whole/) with Yosys, run `python3 -B test/build7_whole/run.py --out build/fresh-whole-check` in the checkout.
+
+## Check all seven downloads
+
+With all seven files in a fresh directory, run `shasum -a 256 -c SHA256SUMS.txt` there to check the six files listed in the checksum file.
+
+From a Git checkout at the standalone review tag, run `python3 -B tools/verify_build7_release.py PATH-TO-DOWNLOADS`. The verifier matches the release manifest to the checked-out commit and checks both registrations against the preserved records. It replays the live-request draw and supplemental probes, compares the Ethernet sources and generated Linux guests with the receive-and-retry archive, then checks the registered inputs and layout. To generate new pin recordings see [Build and test](build-and-bringup.md).
+
+The [additional checks in the checkout](build-and-bringup.md#check-the-design-independently) compare execution with a Python model, prove two control properties, exercise mailbox timing and retrace the routed HX711 path.
+
+## Physical implementation
+
+<a id="layout-and-timing"></a>
+
+**All ten official Tiny Tapeout prechecks passed on the prior submission build.** The [official test results](fabrication/precheck/results.xml) and [run record](fabrication/run.json) identify run `48214307554` of `stephenebert/buscraft-submission` at `995a49b6159b3bf4e08e0a40cc288a2d7401a6eb`. The [fabrication guide](fabrication/README.md) traces this evidence.
+
+The [physical ZIP](#get-the-review-package) contains the original engineering layout from run `47674780883` of `stephenebert/buscraft`. Extract it to inspect the files below.
+
+| File in the archive | What to check |
+|---|---|
+| `checks/precheck-audit.json` | `all_passed` is `true` and `passes` is `10`. The original reports are in `precheck_reports.zip`. |
+| `tt_submission.zip` | Open `tt_submission/tt_um_stephen_ebert_flex6.gds` for the layout and the adjacent `.v` for the gate netlist. |
+| `verify.py` | Run `python3 -B verify.py /path/to/checkout` from the extracted directory to compare all 18 inputs, including the [description change](submission-provenance.md). This checks archived evidence. |
+
+The hosted netlist and DEF are byte-identical to the ones used locally. The GDS streams match after removing library and structure timestamps, and all three SDFs match after removing the date headers. The original files retain their own hashes.
+
+| View | SHA-256 |
+|---|---|
+| Engineering run 47674780883 GDS | `e78b4d526c188e595c1aa1e722666aac03565aac6b23e15ba6bee7288bf782f4` |
+| Local GDS | `50cc018bb295015f4d587a4e8b7ff3c941eaaea6b0fdc688ab0e8a0f4382301b` |
+| Logical gate netlist | `40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a` |
+
+| Timing model | Setup, 8 ns I/O | Setup, 10 ns I/O | Hold, both | HX711 bound, 10 ns I/O |
+|---|---:|---:|---:|---:|
+| Fast | +7.861 ns | +5.861 ns | +0.149 ns | 82.868 ns |
+| Typical | +5.807 ns | +3.807 ns | +0.349 ns | 84.087 ns |
+| Slow | +2.387 ns | +0.387 ns | +0.706 ns | 86.237 ns |
+
+The 20 ns clock leaves 8 ns each way in the default flow. The additional screen holds both external delays at 10 ns. The fast logic library is at −40 °C and fast SRAM at −55 °C. All views use nominal extracted RC. The latest HX711 response at the simulated reader was 84.944 ns across 3,750 fixed-clock observations. A [separate study](../experiments/build7/under_load/#where-does-the-clock-start) with clock offsets, jitter and variable input delay reached 84.962 ns within the wire budget. Propagation runs skip timing-check sections. Static checks cover setup and hold separately. At 60 MHz with 10 ns each way, setup missed by 2.946 ns. The selected design runs at 50 MHz.
+
+The [repair](../experiments/build7/physical/README.md) is part of the build. The SRAM settings disable Magic DRC. KLayout checks geometry. The 118 abstract obstruction markers had no SRAM Metal4 drawing in their boxes. The 27 populated mask layers matched the foundry master. After stripe extension, the connectivity checks found both supply grids connected. These checks do not measure power consumption. Netgen reported a unique match with array internals black-boxed. The RTL-to-gate equivalence checks used 675 EQY partitions and 9,616 ABC comparisons with matching SRAM responses. Both checks rejected a deliberate two-bit address swap.
+
+## Recreate the layout figure
+
+To render the layout, place `Buscraft-physical.zip` in the repository root. Install the dependencies listed in the [plotting script](../tools/render_build7_layout.py) and run the following command there.
+
+~~~sh
+python3 tools/render_build7_layout.py Buscraft-physical.zip build7-layout.png
+~~~
+
+The script checks the hosted GDS hash, dimensions and instance counts. Blue marks standard cells and selected routing layers. Gold marks the four instruction memories and the shared data memory.
+
+[Verification records](../results/build7/README.md) · [Provenance](submission-provenance.md) · [Timing limits](serial-timing.md)

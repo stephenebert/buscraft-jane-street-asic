@@ -1,0 +1,91 @@
+{
+  "schema": "buscraft-postfreeze-protocol-results-v1",
+  "date": "2026-11-24",
+  "plan": {
+    "path": "docs/postfreeze-protocol-plan.md",
+    "commit": "cfba5131ab1ed2e256ec34855a9d95e526f2e9e0",
+    "sha256": "05fca391dc0a692f1015407a2979d57b4320a07e1da91261dc90534a5343bd93"
+  },
+  "simulator_amendment": {
+    "path": "docs/postfreeze-simulator-amendment.md",
+    "commit": "7fea3533241efc4978b62ee3bb540e08f1dd6f65",
+    "sha256": "1e56b08ac64d8eac74264b320a0407df33da035a31a40e325475ccbc22067ae4"
+  },
+  "firmware_harness_commit": "b7796fdbffcb675adf73775c70c60ac9e1278c3f",
+  "hardware_commit": "7618e9259abf21a20e74d1504e342b2a3f5e75df",
+  "clock_hz": 40000000,
+  "official_layout_run": 45102735164,
+  "netlist_sha256": "c317725c4ce3e4a1f6edc17c7be701c05ed2a07f5564078b03c6fd2144cc5680",
+  "scope": "New output firmware on frozen RTL and exact final functional routed gates, both engines; no SDF, physical board, silicon or OS keyboard driver measurements. No new comparative claim.",
+  "hardware_changes": false,
+  "primary_observations": 112,
+  "valid_frames": 76,
+  "intended_fault_rejections": 32,
+  "unsupported_ps2_midframe_observations": 4,
+  "exact_rtl_gate_pairs": 56,
+  "protocols": {
+    "ps2": {
+      "attempt": "attempt-05",
+      "cases_per_engine_model": 17,
+      "runs": 68,
+      "valid_frames": 52,
+      "intended_fault_rejections": 12,
+      "unsupported_observations": 4,
+      "words": 41,
+      "exact_rtl_gate_pairs": 34,
+      "decoder_sha256": "d52633b129fd2078c08bacb26bf357ed5c50a11ceaa4aa23886395cb75698f88",
+      "timing_us": {
+        "clock_half": 40.0,
+        "changed_data_offset_from_clock_rise_and_fall": 20.0,
+        "preframe_idle_min": 50.187498,
+        "preframe_idle_max": 50.587498
+      }
+    },
+    "wiegand": {
+      "attempt": "attempt-07",
+      "cases_per_engine_model": 11,
+      "runs": 44,
+      "valid_frames": 24,
+      "intended_fault_rejections": 20,
+      "unsupported_observations": 0,
+      "words": 118,
+      "exact_rtl_gate_pairs": 22,
+      "decoder_sha256": "d52633b129fd2078c08bacb26bf357ed5c50a11ceaa4aa23886395cb75698f88",
+      "simultaneous_fault_words": 122,
+      "timing_us": {
+        "low_min": 49.925,
+        "low_max": 50.05,
+        "onset_interval_min": 1995.575,
+        "onset_interval_max": 1995.9,
+        "high_gap_min": 1945.65,
+        "high_gap_max": 1945.85
+      }
+    }
+  },
+  "packet": {
+    "release_id": 455079181,
+    "review_tag": "buscraft-review-8x4-2026-11-22-standard",
+    "asset": "buscraft-postfreeze-protocols-2026-11-24.zip",
+    "bytes": 6666890,
+    "sha256": "368d50df1c91f995c62f778a187500f414f19670661c03673b084f81f27cbb68",
+    "files": 804,
+    "manifest_sha256": "3006d98e4e5000c3ff40749304674cd94c1acc3ea3edb2b19608128eaf579eb8",
+    "verification_command": "python3 -B buscraft-postfreeze-protocols/verify.py",
+    "standard_library_only": true,
+    "directory_checks": 3104,
+    "zip_roundtrip_checks": 3104,
+    "errors": 0
+  },
+  "retained_other_attempts": {
+    "failed": 3,
+    "incomplete": 0,
+    "passed_smoke_or_other": 3,
+    "total": 6
+  },
+  "limits": [
+    "PS/2 sends one byte per load; host commands and mid-frame abort/retry are unsupported.",
+    "Wiegand sends one H10301 credential per load; no RF/card reading, Wiegand input, access authorization or other credential formats.",
+    "Functional Verilator gates use a declared testbench-only reset alias qualified by a 22-checkpoint comparison and two complete original-Icarus gate frames; netlist and cell-model bytes unchanged.",
+    "All preparation failures and the disclosed validator classification correction are retained; captured tool hashes are after-build observations, not pre-build attestations."
+  ]
+}

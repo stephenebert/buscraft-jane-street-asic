@@ -1,0 +1,607 @@
+{
+  "schema": "stalled-host-linux-result-v1",
+  "status": "qualified",
+  "scope": "Real Linux generic I2C application through virtual adapter and public flex-v3 RTL pins",
+  "source_commit": "e31d99e357cd1edda4d105aff13cb05ea14cb524",
+  "source_files": 28,
+  "source_freeze_sha256": "adb430b4bb6649ae4fe7023e8a82b675f9793f022ede46acbb0cbf767bf8ae05",
+  "baseline_commit": "39baefd6d366a2acd9d109141b951e8599530738",
+  "linux_boots": 2,
+  "isolated_rtl_references": 2,
+  "source_preserved": true,
+  "cases": [
+    {
+      "audit": {
+        "case_id": "healthy",
+        "expected_initial_errno": 0,
+        "failures": [],
+        "final_release_ps": 15191275001,
+        "first_hold_ps": 190225001,
+        "frames": [
+          {
+            "ack_falls_ps": [
+              1196275001,
+              14696275001,
+              15196275001
+            ],
+            "ack_rises_ps": [
+              1191275001,
+              14691275001,
+              15191275001
+            ],
+            "acks": [
+              0,
+              0,
+              0
+            ],
+            "bytes": [
+              64,
+              0,
+              90
+            ],
+            "end_kind": "stop",
+            "end_ps": 15206275002,
+            "start_ps": 105000001
+          },
+          {
+            "ack_falls_ps": [
+              36387975001,
+              36574275001,
+              36760575001
+            ],
+            "ack_rises_ps": [
+              36382975001,
+              36569275001,
+              36755575001
+            ],
+            "acks": [
+              0,
+              0,
+              0
+            ],
+            "bytes": [
+              64,
+              0,
+              90
+            ],
+            "end_kind": "stop",
+            "end_ps": 36770575002,
+            "start_ps": 36196700001
+          }
+        ],
+        "guest_results": [
+          {
+            "errno": 0,
+            "phase": "initial",
+            "return": 1
+          },
+          {
+            "errno": 0,
+            "phase": "retry",
+            "return": 1
+          }
+        ],
+        "isolated_uart": {
+          "complete_frames_lower_bound": 779,
+          "edges": 7797,
+          "projection_sha256": "abdaaddf80cbe7000dc13efc7031c52b11dbd7d9ff9e21591a406e89c6a56a1a"
+        },
+        "observation_sha256": "9a35beb5ca8307aff9e8e4bc27098d047d50b0d1e3180ad8f870664874589787",
+        "public_commands": [
+          {
+            "ack_ps": 1190925001,
+            "begin_ps": 1190300001,
+            "command": 3,
+            "engine": 1,
+            "request_ps": 1190800001,
+            "value": 5
+          },
+          {
+            "ack_ps": 14690925001,
+            "begin_ps": 14690300001,
+            "command": 3,
+            "engine": 1,
+            "request_ps": 14690800001,
+            "value": 5
+          },
+          {
+            "ack_ps": 15190925001,
+            "begin_ps": 15190300001,
+            "command": 3,
+            "engine": 1,
+            "request_ps": 15190800001,
+            "value": 5
+          },
+          {
+            "ack_ps": 34190925001,
+            "begin_ps": 34190300001,
+            "command": 3,
+            "engine": 1,
+            "request_ps": 34190800001,
+            "value": 5
+          },
+          {
+            "ack_ps": 36190925001,
+            "begin_ps": 36190300001,
+            "command": 3,
+            "engine": 1,
+            "request_ps": 36190800001,
+            "value": 0
+          },
+          {
+            "ack_ps": 36191675001,
+            "begin_ps": 36191050001,
+            "command": 3,
+            "engine": 1,
+            "request_ps": 36191550001,
+            "value": 1
+          },
+          {
+            "ack_ps": 36382625001,
+            "begin_ps": 36382000001,
+            "command": 3,
+            "engine": 1,
+            "request_ps": 36382500001,
+            "value": 5
+          },
+          {
+            "ack_ps": 36568925001,
+            "begin_ps": 36568300001,
+            "command": 3,
+            "engine": 1,
+            "request_ps": 36568800001,
+            "value": 5
+          },
+          {
+            "ack_ps": 36755225001,
+            "begin_ps": 36754600001,
+            "command": 3,
+            "engine": 1,
+            "request_ps": 36755100001,
+            "value": 5
+          }
+        ],
+        "reference_sha256": "1b4bc4a622d5fb99d8cc3368a5eed4451ca49d04595247207786cef04bee6ecb",
+        "reference_startup": {
+          "absolute_uart_start_request_ps": 50257850001,
+          "programmed_words": [
+            11,
+            50
+          ],
+          "readbacks": 16,
+          "requests": 514,
+          "rows_sha256": "3a50261e7b1660e2a47fec2941cb4408aa88d9eef7254e42bf7eac8a3102868e"
+        },
+        "release_latency_ps": 15001050000,
+        "rpc_count": 4,
+        "schema": "stalled-host-linux-independent-audit-v1",
+        "spec_sha256": "07f86e57f61776f27e66fcfe714d9b92001475a75c71d9a0eb072daa1410b926",
+        "startup": {
+          "absolute_uart_start_request_ps": 128900001,
+          "programmed_words": [
+            11,
+            50
+          ],
+          "readbacks": 16,
+          "requests": 514,
+          "rows_sha256": "9430dd65ea9b2502c89bb1246d5db686a61e62bb7c32c02a89f90d0ffbe02c42"
+        },
+        "status": "passed",
+        "trace_sha256": "735503216a7aea370950b5e51bafa6a6793f55b61392fbc4ce1a46a8f9b8b90b",
+        "uart": {
+          "complete_frames_lower_bound": 779,
+          "edges": 7797,
+          "projection_sha256": "abdaaddf80cbe7000dc13efc7031c52b11dbd7d9ff9e21591a406e89c6a56a1a"
+        }
+      },
+      "controls": {
+        "baseline_audit_sha256": "95ff9b4758d9918f9a3c81a2049e790d7278310cc2958a58ec0896aa91e0a7e6",
+        "executed_simulations": 0,
+        "passed": true,
+        "rejected_count": 11,
+        "schema": "stalled-host-linux-observer-controls-v1",
+        "tests": [
+          {
+            "failures": [
+              "truncated pin capture"
+            ],
+            "name": "truncated_uart_reference",
+            "rejected": true
+          },
+          {
+            "failures": [
+              "guest and bridge ledgers differ"
+            ],
+            "name": "invented_adapter_status",
+            "rejected": true
+          },
+          {
+            "failures": [
+              "guest and bridge ledgers differ"
+            ],
+            "name": "different_guest_request",
+            "rejected": true
+          },
+          {
+            "failures": [
+              "resolved pin differs from external, output and enable"
+            ],
+            "name": "invalid_pin_resolution",
+            "rejected": true
+          },
+          {
+            "failures": [
+              "rearm not at declared 36 ms offset"
+            ],
+            "name": "moved_rearm_schedule",
+            "rejected": true
+          },
+          {
+            "failures": [
+              "actual userspace ioctl return/errno differs"
+            ],
+            "name": "invented_userspace_errno",
+            "rejected": true
+          },
+          {
+            "failures": [
+              "kernel fixture did not reject an oversized positive status"
+            ],
+            "name": "invented_fixture_guard_success",
+            "rejected": true
+          },
+          {
+            "failures": [
+              "approval channel replies differ"
+            ],
+            "name": "approval_channel_receipt_corrupted",
+            "rejected": true
+          },
+          {
+            "failures": [
+              "approval client failed"
+            ],
+            "name": "approval_client_crash_hidden",
+            "rejected": true
+          },
+          {
+            "failures": [
+              "reset or disable during session"
+            ],
+            "name": "reset_hidden_during_recovery",
+            "rejected": true
+          },
+          {
+            "failures": [
+              "UART is not continuous 0x55 with the declared bit period"
+            ],
+            "name": "corrupted_uart_edge",
+            "rejected": true
+          }
+        ]
+      },
+      "id": "healthy"
+    },
+    {
+      "audit": {
+        "case_id": "lost-third",
+        "expected_initial_errno": 5,
+        "failures": [],
+        "final_release_ps": 16190275001,
+        "first_hold_ps": 190225001,
+        "frames": [
+          {
+            "ack_falls_ps": [
+              1196275001,
+              14696275001,
+              16195275001
+            ],
+            "ack_rises_ps": [
+              1191275001,
+              14691275001,
+              16190275001
+            ],
+            "acks": [
+              0,
+              0,
+              1
+            ],
+            "bytes": [
+              64,
+              0,
+              90
+            ],
+            "end_kind": "stop",
+            "end_ps": 16205275002,
+            "start_ps": 105000001
+          },
+          {
+            "ack_falls_ps": [
+              36387975001,
+              36574275001,
+              36760575001
+            ],
+            "ack_rises_ps": [
+              36382975001,
+              36569275001,
+              36755575001
+            ],
+            "acks": [
+              0,
+              0,
+              0
+            ],
+            "bytes": [
+              64,
+              0,
+              90
+            ],
+            "end_kind": "stop",
+            "end_ps": 36770575002,
+            "start_ps": 36196700001
+          }
+        ],
+        "guest_results": [
+          {
+            "errno": 5,
+            "phase": "initial",
+            "return": -1
+          },
+          {
+            "errno": 0,
+            "phase": "retry",
+            "return": 1
+          }
+        ],
+        "isolated_uart": {
+          "complete_frames_lower_bound": 779,
+          "edges": 7797,
+          "projection_sha256": "abdaaddf80cbe7000dc13efc7031c52b11dbd7d9ff9e21591a406e89c6a56a1a"
+        },
+        "observation_sha256": "9b6d83590e75b59cf79ffa7034b264abf0236c9888594094bf4160f7dca8172e",
+        "public_commands": [
+          {
+            "ack_ps": 1190925001,
+            "begin_ps": 1190300001,
+            "command": 3,
+            "engine": 1,
+            "request_ps": 1190800001,
+            "value": 5
+          },
+          {
+            "ack_ps": 14690925001,
+            "begin_ps": 14690300001,
+            "command": 3,
+            "engine": 1,
+            "request_ps": 14690800001,
+            "value": 5
+          },
+          {
+            "ack_ps": 34190925001,
+            "begin_ps": 34190300001,
+            "command": 3,
+            "engine": 1,
+            "request_ps": 34190800001,
+            "value": 5
+          },
+          {
+            "ack_ps": 36190925001,
+            "begin_ps": 36190300001,
+            "command": 3,
+            "engine": 1,
+            "request_ps": 36190800001,
+            "value": 0
+          },
+          {
+            "ack_ps": 36191675001,
+            "begin_ps": 36191050001,
+            "command": 3,
+            "engine": 1,
+            "request_ps": 36191550001,
+            "value": 1
+          },
+          {
+            "ack_ps": 36382625001,
+            "begin_ps": 36382000001,
+            "command": 3,
+            "engine": 1,
+            "request_ps": 36382500001,
+            "value": 5
+          },
+          {
+            "ack_ps": 36568925001,
+            "begin_ps": 36568300001,
+            "command": 3,
+            "engine": 1,
+            "request_ps": 36568800001,
+            "value": 5
+          },
+          {
+            "ack_ps": 36755225001,
+            "begin_ps": 36754600001,
+            "command": 3,
+            "engine": 1,
+            "request_ps": 36755100001,
+            "value": 5
+          }
+        ],
+        "reference_sha256": "1b4bc4a622d5fb99d8cc3368a5eed4451ca49d04595247207786cef04bee6ecb",
+        "reference_startup": {
+          "absolute_uart_start_request_ps": 50257850001,
+          "programmed_words": [
+            11,
+            50
+          ],
+          "readbacks": 16,
+          "requests": 514,
+          "rows_sha256": "3a50261e7b1660e2a47fec2941cb4408aa88d9eef7254e42bf7eac8a3102868e"
+        },
+        "release_latency_ps": 16000050000,
+        "rpc_count": 4,
+        "schema": "stalled-host-linux-independent-audit-v1",
+        "spec_sha256": "0dfac6fdcdf914d5011dcb3607ec1d9b34a73ee4a50944707e9d057e088f2a43",
+        "startup": {
+          "absolute_uart_start_request_ps": 128900001,
+          "programmed_words": [
+            11,
+            50
+          ],
+          "readbacks": 16,
+          "requests": 514,
+          "rows_sha256": "9430dd65ea9b2502c89bb1246d5db686a61e62bb7c32c02a89f90d0ffbe02c42"
+        },
+        "status": "passed",
+        "trace_sha256": "53c6146e9b8974efe6d7ab320514c108dd021e3ffc458ea62c1388fdc5eb4bec",
+        "uart": {
+          "complete_frames_lower_bound": 779,
+          "edges": 7797,
+          "projection_sha256": "abdaaddf80cbe7000dc13efc7031c52b11dbd7d9ff9e21591a406e89c6a56a1a"
+        }
+      },
+      "controls": {
+        "baseline_audit_sha256": "380b75e7bef2cf58e7e2f2282c90761830da7d7deb59041d5ff3384a91a10a3b",
+        "executed_simulations": 0,
+        "passed": true,
+        "rejected_count": 11,
+        "schema": "stalled-host-linux-observer-controls-v1",
+        "tests": [
+          {
+            "failures": [
+              "truncated pin capture"
+            ],
+            "name": "truncated_uart_reference",
+            "rejected": true
+          },
+          {
+            "failures": [
+              "guest and bridge ledgers differ"
+            ],
+            "name": "invented_adapter_status",
+            "rejected": true
+          },
+          {
+            "failures": [
+              "guest and bridge ledgers differ"
+            ],
+            "name": "different_guest_request",
+            "rejected": true
+          },
+          {
+            "failures": [
+              "resolved pin differs from external, output and enable"
+            ],
+            "name": "invalid_pin_resolution",
+            "rejected": true
+          },
+          {
+            "failures": [
+              "rearm not at declared 36 ms offset"
+            ],
+            "name": "moved_rearm_schedule",
+            "rejected": true
+          },
+          {
+            "failures": [
+              "actual userspace ioctl return/errno differs"
+            ],
+            "name": "invented_userspace_errno",
+            "rejected": true
+          },
+          {
+            "failures": [
+              "kernel fixture did not reject an oversized positive status"
+            ],
+            "name": "invented_fixture_guard_success",
+            "rejected": true
+          },
+          {
+            "failures": [
+              "approval channel replies differ"
+            ],
+            "name": "approval_channel_receipt_corrupted",
+            "rejected": true
+          },
+          {
+            "failures": [
+              "approval client failed"
+            ],
+            "name": "approval_client_crash_hidden",
+            "rejected": true
+          },
+          {
+            "failures": [
+              "reset or disable during session"
+            ],
+            "name": "reset_hidden_during_recovery",
+            "rejected": true
+          },
+          {
+            "failures": [
+              "UART is not continuous 0x55 with the declared bit period"
+            ],
+            "name": "corrupted_uart_edge",
+            "rejected": true
+          }
+        ]
+      },
+      "id": "lost-third"
+    }
+  ],
+  "corrupted_evidence_controls_rejected": 22,
+  "archive": {
+    "path": "results/stalled_host_linux_evidence.tar.gz",
+    "archive": "stalled_host_linux_evidence.tar.gz",
+    "archive_bytes": 270768,
+    "archive_sha256": "0066e9650bbc272dad316c8b64734d4629f82fa2522b55dcf95b345835095774",
+    "binding": {
+      "cached_runtime": "sha256:001a5f02271f00a6b9dc994eac27a76957695e1c2fa6b195137a0df80e32a97e",
+      "freeze_sha256": "adb430b4bb6649ae4fe7023e8a82b675f9793f022ede46acbb0cbf767bf8ae05",
+      "kernel_sha256": "0739196a100982be2c6ca97416e6d20553abc0e9493c9ea69fef49b94f25736a",
+      "source_files": 28
+    },
+    "files": 56,
+    "manifest_sha256": "61f756475e10564fdf29423c713718864f314142a8932d51634aef16a236bd44",
+    "omitted": 38,
+    "schema": "stalled-host-linux-evidence-v1"
+  },
+  "engineering_history": "results/stalled_host_linux_history.json",
+  "restoration_receipt": "results/stalled_host_linux_verification.json",
+  "fixture_repair": {
+    "schema": "stalled-host-linux-fixture-build-v1",
+    "command": [
+      "make",
+      "-C",
+      "/kernel-work/build",
+      "ARCH=arm64",
+      "M=/out/fixture-source/stalled_host_linux",
+      "modules"
+    ],
+    "exit_code": 0,
+    "sources": {
+      "experiments/stalled_host_linux/kernel_fixture.c": "9657cde77f1fd352ff34d7b942420ed22d629296afb61fd3f44164f9b6947d0c",
+      "experiments/race_window/kernel_fixture.c": "9dc8fd15f3b15bccd672aba09ca190592921753814280e211702e9c524984fdd",
+      "experiments/stalled_host_linux/Kbuild": "b088d66f57fcecccb12d60dcd89870eb80373579df165ef3e15acba533ff4b20",
+      "experiments/linux_integration/guest_protocol.h": "a40a475ca9de43a57e59345abac2baeec98f30b3a7fa8694b347caff1801500e"
+    },
+    "kernel_image_sha256": "0739196a100982be2c6ca97416e6d20553abc0e9493c9ea69fef49b94f25736a",
+    "kernel_config_sha256": "9e742bb2a75226b36526de8adc78b86a97ebe877c52dadbfb62a1527ee678653",
+    "source_diff": "--- experiments/race_window/kernel_fixture.c\n+++ experiments/stalled_host_linux/kernel_fixture.c\n@@ -235,7 +235,7 @@\n     if (!request_ready || !request_taken || reply_ready ||\n         packet.version != LI_VERSION || packet.id != request_packet.id ||\n         packet.op != request_packet.op || packet.count != request_packet.count ||\n-        packet.irq > 1 || (packet.op == LI_OP_XFER && packet.status > packet.count))\n+        packet.irq > 1 || (packet.op == LI_OP_XFER && packet.status >= 0 && (u32)packet.status > packet.count))\n         goto invalid;\n     for (i = 0; i < packet.count; ++i)\n         if (packet.msgs[i].addr != request_packet.msgs[i].addr ||\n",
+    "fixture_sha256": "70690936f32c567e878bedec16c31082cc3c5ec59a4860c13e52ffd6c1ed22de",
+    "kernel_build_access": "read-only",
+    "purpose": "Allow negative transport errors instead of treating them as unsigned overlarge counts."
+  },
+  "limits": [
+    "The existing kernel adapter restricts address0x20, so wire address byte is40, not prior a0; same target firmware accepts either.",
+    "Controlled three-byte ACK target, not an MCP23017 model, storage device or authentic MCP driver recovery.",
+    "Actual Linux i2c-dev, kernel I2C core and virtual adapter with disclosed one-line negative-status validation repair; new guest application and stretch-aware digital controller.",
+    "The approval client is a separate local process/channel. It closes after two approvals in faultcase; I2C transport stays alive.",
+    "Explicit bus/control/idles advance 20MHz simulated chiptime; waiting for guest or IPC advances no chiptime. Not calibrated Linux walltime.",
+    "Unchanged flex-v3 RTL and baseline; no SDF, physical board or silicon measurements.",
+    "No additional Tempo Linux measurement; existing fair RTL comparison remains an outcome tie."
+  ],
+  "baseline_preservation": {
+    "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+    "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+    "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46"
+  }
+}

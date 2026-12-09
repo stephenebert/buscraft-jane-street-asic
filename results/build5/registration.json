@@ -1,0 +1,37 @@
+{
+  "registration_utc": "2026-12-05T21:08:00.699591+00:00",
+  "rtl_commit": "b9b700af98c2558b3c906119b592400776c1032f",
+  "route_input_sha256": "7eaadfb9f8297e167da196349db0ddab5441d48de00be66a4bf4b82dee827096",
+  "synthesis_sha256": "bcdaffa1509c8b5a50b5c501728fcf79268c0e5b279ab8b51faf7e4b500f8741",
+  "beacon_round": 34567203,
+  "beacon_unix": 1796504973,
+  "chain_hash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+  "selection": "First three in order of SHA256(randomness bytes + ASCII colon + candidate name). No redraw.",
+  "full_pass": "Run public-port loaded firmware on frozen candidate RTL and exact candidate routed functional gates. Independently decode all required responses and error recovery. Report partials and failures separately. No host-supplied responses after arm, no hardware changes after registration. The draw tests harder roles, including previously explored protocol families.",
+  "candidates": {
+    "can-ack": [
+      "Classic CAN, 125 kbit/s, base frames with one data byte. A receiver must remove stuffing and validate CRC-15 before driving the ACK slot. Two identifiers and data values, changed CRC with valid stuffing, then a valid frame without reset.",
+      "https://www.can-cia.org/can-knowledge/can-cc"
+    ],
+    "usb-ls-ep0": [
+      "USB low-speed endpoint 0 on a digital line-state fixture. Bus reset, first 8 and full device descriptor, SET_ADDRESS, configuration descriptor and SET_CONFIGURATION. Check data toggles, old versus new address and one invalid CRC followed by a valid control transaction.",
+      "https://www.usb.org/document-library/usb-20-specification"
+    ],
+    "lin-responder": [
+      "LIN 2.2A, 19,200 bit/s responder. Receive break, sync and protected identifier. Two addressed headers must cause two distinct two-byte replies with enhanced checksum. A parity-corrupted header must produce silence and the next valid header must recover.",
+      "https://www.lin-cia.org/fileadmin/microsites/lin-cia.org/resources/documents/LIN_2.2A.pdf"
+    ],
+    "smbus-pec": [
+      "SMBus 100 kHz target, fixed command Write Word with PEC. Receive two distinct data words and validate address, command, word and CRC-8 before acknowledging PEC. Reject one wrong PEC, then accept a valid request without restarting.",
+      "https://smbus.org/specs/"
+    ],
+    "sd-spi-r7": [
+      "SD SPI card initialization response profile, 400 kHz. After CMD0 in idle, process two live CMD8 echo patterns with CRC7, return R1 and R7 correctly. Reject a bad CRC7, then respond on the next valid command.",
+      "https://www.sdcard.org/downloads/pls/"
+    ],
+    "modbus-fc06": [
+      "Modbus RTU FC06 target, 19,200 baud. Store two successive live 16-bit values in one writable register, echo valid writes and return the last value to FC03. Invalid request CRC must not change state and next valid read must succeed.",
+      "https://www.modbus.org/file/secure/modbusprotocolspecification.pdf"
+    ]
+  }
+}

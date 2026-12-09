@@ -1,0 +1,31 @@
+{
+  "schema": "short-pulse-repair-packet-verification-v1",
+  "archive_sha256": "49b0505d32fe911f51abaee3f97fca30ad1bf5d72fa565ecd6294d147922d2d4",
+  "files": 311,
+  "status": "passed",
+  "qualified_cases": 18,
+  "complete_uart_frames": 3556,
+  "observations_reaudited": true,
+  "boot_binary_bytes_rechecked": false,
+  "full_plan_acceptance": "unmet",
+  "requirement_mismatches": [
+    {
+      "case": "complete_fix-required-1500us",
+      "field": "notifications",
+      "predicted": 1,
+      "observed": 0
+    },
+    {
+      "case": "complete_fix-both-1800us",
+      "field": "notifications",
+      "predicted": 2,
+      "observed": 1
+    },
+    {
+      "case": "capture_fix-both-1800us",
+      "field": "notifications",
+      "predicted": 2,
+      "observed": 1
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "additional_fix": "Physical-preparation output rejects parent traversal before tool access; two focused regression tests.",
+  "earlier_failed_clean_run": {
+    "cases": 2146,
+    "commit": "87581683b9115b9cc5aacaa6a3138de4c9a568e5",
+    "errors": 30,
+    "explanation": "Historical fixtures copied new RTL and NOTICE instead of their recorded inputs. Exact retained sources selected without relaxing production guards. Raw observations preserved.",
+    "failures": 39,
+    "passed": 2077,
+    "skips": 0
+  },
+  "frozen_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "limits": [
+    "Digital simulation and local CAD; no board, package or silicon measurements.",
+    "Functional gate tests have no SDF delays.",
+    "Current-circuit power, temperature, pad/wiring and clock waveform remain unmeasured.",
+    "Software and Linux execution was fresh; pinned simulator, kernel/module and historical fixture dependencies were reused.",
+    "Historical watchdog and application records retain their original source versions.",
+    "Changing replies are a bounded three-frame firmware sequence, not a hardware FIFO."
+  ],
+  "linux": {
+    "autonomous_reload_count": 0,
+    "cases": 3,
+    "comparison_reload_count": 2,
+    "kernel_and_runtime_reused": true,
+    "observer_controls": 2,
+    "verification_sha256": "c1f3626877ca40d63f28c9ae6d7e73ec2e9b6fedf20b62d6f4051bc6ef3d4fa9"
+  },
+  "physical": {
+    "metric_checks": 28,
+    "minimum_hold_slack_ns": 0.129622,
+    "minimum_setup_slack_ns": 1.467084,
+    "official_prechecks": 9,
+    "source_identical_to_qualified_candidate": true
+  },
+  "production_sha256": {
+    "demo/asic-bringup/continuous.py": "0999071321d828f2de28a0c0b82e5cc6f60b5d05821790ba2a94e82083c080f9",
+    "demo/asic-bringup/diagnostic_host.py": "85f45fc4b937114dbc3defea477f5cc28a3a1d59a77e55a4a2df8c8286430a17",
+    "demo/asic-bringup/loader.py": "3b82675d177879a681b7ebc407eaf8c3ad202f9a77963c4115fbdde079758a78",
+    "experiments/linux_host_bridge/host.py": "38450e1b9a1b4ac423c83ef2ba3551877989109a95384f2e788cd86fb4d955ee",
+    "src/flex_core.v": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5",
+    "src/flex_loader.v": "6767da25c2a206116e5a3894d1fddc0edfca32e678a60ac2886901ccc2e3e117",
+    "src/flex_top.v": "5b23fa519bdc061b959e2396bd9f692ce8db9b7269a8c497ba1487e496d4192f",
+    "tools/diagnostic_upload.py": "ff2521c7d4cf6c2032a9b6d6c66d4f0623aaa0ace5eb91fe25d57b08a560db01",
+    "tools/reply_sequence.py": "6172ebcf0f8225beaf97d9172ec1e6876a3ad0e668846bdd98c86252d72b0e4a"
+  },
+  "qualified_rtl_sha256": {
+    "src/flex_core.v": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5",
+    "src/flex_loader.v": "6767da25c2a206116e5a3894d1fddc0edfca32e678a60ac2886901ccc2e3e117",
+    "src/flex_top.v": "5b23fa519bdc061b959e2396bd9f692ce8db9b7269a8c497ba1487e496d4192f"
+  },
+  "rtl_gate": {
+    "cases_per_implementation": 12,
+    "clock_period_ps": 25000,
+    "errors": 0,
+    "failures": 0,
+    "netlist_sha256": "656710879ddec533854adedc08bdba80c3f0ff79e4cbef399f67e1408dad4de2",
+    "report_sha256": "b26e2a24457e7bc6521f6843ea70f0e413acbd9861fa5ee829ac7e2b239df2d2",
+    "skips": 0
+  },
+  "rtl_gate_source_commit": "87581683b9115b9cc5aacaa6a3138de4c9a568e5",
+  "schema": "buscraft-identity-integration-v1",
+  "software": {
+    "excluded": 48,
+    "listed_modules": 228,
+    "modules": 180,
+    "report_sha256": "fe87eb1efed35fe9572aca26d1c56cc51310c8ca5b58b47d8b2c68cc55faf976",
+    "source_changed": false,
+    "source_files": 2582,
+    "totals": {
+      "cases": 2149,
+      "errors": 0,
+      "failures": 0,
+      "passed": 2149,
+      "skips": 0
+    }
+  },
+  "status": "passed",
+  "tested_source_commit": "acd6a95735a3b5a115737cf8c1afa8eb803df1cc"
+}

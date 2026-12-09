@@ -1,0 +1,198 @@
+{
+  "source_head": "01722a8e1a463ff4157c3dcb5552b41dd14d93f6",
+  "core_sha256": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5",
+  "physical_audit_sha256": "87a078ce1d2feaccc83be9419fb3aa7b490cda67c7432cf058370dae713b7c84",
+  "exports_sha256": {
+    "gds": "74b6731efd006b4440bd09a48e3e03e3791ddeb8e2fe6d905f9ccedae3e169c9",
+    "lef": "ee9748bf7b2838a474ee535b0f6b51ae99180b3e70650744d3b48b499ad63c55",
+    "netlist": "7ef15fede1449598f838a960906add236f062e29c7d1615b177ca6345fb527f1",
+    "sdc": "96106f03c7aa8ebed87a873e68db5609449d28b601fea4e2bfd1cb834be034b0",
+    "spef": "7a4839fdeec0068107898fab77ca806f8104aa68f3fb76fbb31ce15a1fd5716d"
+  },
+  "physical_checks": 28,
+  "prechecks": [
+    "Analog pin check",
+    "Boundary check",
+    "Cell name check",
+    "KLayout Checks",
+    "KLayout SG13CMOS5L DRC",
+    "KLayout pin label overlapping drawing",
+    "KLayout zero area",
+    "Layer check",
+    "Pin check",
+    "Verilog syntax check"
+  ],
+  "gate_tests": {
+    "bound_to_final_export": true,
+    "cases": [
+      "both_engines_reach_upper_half_and_final_word",
+      "stopped_clock_reset_invalidates_both_programs",
+      "peer_loading_pause_and_fault_do_not_change_running_trace",
+      "routes_permissions_and_conflict_preserve_peer",
+      "stopped_clock_reset_restores_default_routes",
+      "byte_operations_and_clock_contract"
+    ],
+    "counts": {
+      "errors": 0,
+      "failures": 0,
+      "passed": 6,
+      "skipped": 0
+    },
+    "early_run": "gate-early",
+    "final_views_sha256": {
+      "netlist": "7ef15fede1449598f838a960906add236f062e29c7d1615b177ca6345fb527f1"
+    },
+    "mode": "functional, no SDF",
+    "netlist_sha256": "7ef15fede1449598f838a960906add236f062e29c7d1615b177ca6345fb527f1",
+    "status": "passed",
+    "xml_sha256": "9f6712322406188617fb729672321d750b509aa83c512da9d6508e7ee2d4c3f0"
+  },
+  "stdcell_area_um2": 593024,
+  "area_including_fill_um2": 1208170,
+  "prepared": false,
+  "corners": {
+    "fast_1p32V_m40C": {
+      "input_slack_ns": 14.90984,
+      "output_slack_ns": 13.01987,
+      "liberty": "af12d75a72d19648fa690027d29843fbae550aa91f4e40dd3339c7116d6e425d",
+      "upper_bound_ns": 122.07029,
+      "margin_to_100ns": -22.07029
+    },
+    "typ_1p20V_25C": {
+      "input_slack_ns": 14.9375,
+      "output_slack_ns": 12.17107,
+      "liberty": "34163f3e7de9f854afac57332ba06f1739b78e7ac35660a8a5ddd39c570124ad",
+      "upper_bound_ns": 122.89143,
+      "margin_to_100ns": -22.89143
+    },
+    "slow_1p08V_125C": {
+      "input_slack_ns": 14.98907,
+      "output_slack_ns": 10.67926,
+      "liberty": "3ee222c580ba33acb2131ac2bf224ff8ee9700751835b73aaec72b670bb31d3c",
+      "upper_bound_ns": 124.33167,
+      "margin_to_100ns": -24.33167
+    }
+  },
+  "workloads": {
+    "hx711-functional": {
+      "status": "missed_deadline",
+      "receipt_sha256": "1f3734bf8f290ab33153b6a073075aae0fc1977a263349a7176194474228c5b9",
+      "measurements": {
+        "frames": "25",
+        "edges": "625",
+        "transitions": "625",
+        "min_ns": "95.999",
+        "max_ns": "119.999",
+        "missed_100ns": "500",
+        "missed_late": "0"
+      },
+      "waveform": {
+        "worst_ns": 119.999,
+        "missed": 500,
+        "edges": 625,
+        "pin_trace_sha256": "d86eae728c0c608ed3624963b2f6d543590f9b76eb2e58b4a581fe1f1ae320a5"
+      },
+      "simulation_log_sha256": "0ee73451e16fb3f79227e7cbb84da7aa948ef371ddea133518a5f12d45431329"
+    },
+    "hx711-nom_fast_1p32V_m40C": {
+      "status": "missed_deadline",
+      "receipt_sha256": "6d0de294c9e2728b6d8fcc6e904f3f6cd266a3bcb003e67dae63ff0e59806bba",
+      "measurements": {
+        "frames": "25",
+        "edges": "625",
+        "transitions": "625",
+        "min_ns": "96.650",
+        "max_ns": "120.652",
+        "missed_100ns": "525",
+        "missed_late": "0"
+      },
+      "waveform": {
+        "worst_ns": 120.652,
+        "missed": 525,
+        "edges": 625,
+        "pin_trace_sha256": "30dc4fcb21d2adc0ce2fa7a5b7d742203553ddc48cf352908202d0d8bfd1a6bc"
+      },
+      "simulation_log_sha256": "a13b6cde820e82cd31cc4f55dfc7919f0c52fcc45694e0fd60cf562f414db672"
+    },
+    "hx711-nom_slow_1p08V_125C": {
+      "status": "missed_deadline",
+      "receipt_sha256": "9a0a42cb81c20b5e7e0eec532e6f815545aff2990c0a436c76cdbde588cfc2d8",
+      "measurements": {
+        "frames": "25",
+        "edges": "625",
+        "transitions": "625",
+        "min_ns": "98.898",
+        "max_ns": "122.908",
+        "missed_100ns": "575",
+        "missed_late": "0"
+      },
+      "waveform": {
+        "worst_ns": 122.908,
+        "missed": 575,
+        "edges": 625,
+        "pin_trace_sha256": "d2ac3d91a6d042391c5101cec63d12466f13903b91a759156ce5bd2dc124039c"
+      },
+      "simulation_log_sha256": "171a4d463444ea4ba35dafe55b4d0dd070f8344be087f40f10bf85aa7899d4d4"
+    },
+    "hx711-nom_typ_1p20V_25C": {
+      "status": "missed_deadline",
+      "receipt_sha256": "66637c04c62e0979b0076dc6e16cd3bf6fdc3a0ff7db8e42b1a95ee9896646ff",
+      "measurements": {
+        "frames": "25",
+        "edges": "625",
+        "transitions": "625",
+        "min_ns": "97.468",
+        "max_ns": "121.478",
+        "missed_100ns": "550",
+        "missed_late": "0"
+      },
+      "waveform": {
+        "worst_ns": 121.478,
+        "missed": 550,
+        "edges": 625,
+        "pin_trace_sha256": "1e8d09e13006025f85d127a490751f8dd5d977ed84e5e233475f5d4a0c7846c0"
+      },
+      "simulation_log_sha256": "4c8b46089d182040abeb145ca94c38455b4326dec37ee11a76a18d01dfe91912"
+    },
+    "spi-early-nom_slow_1p08V_125C": {
+      "status": "all_bytes_correct",
+      "receipt_sha256": "6a092f10ba007149f206ccb21e7b9bb8c134ab287ffa47cd1f1d5af042aa32b1",
+      "measurements": {
+        "frames": "25",
+        "bits": "200",
+        "phases": "25",
+        "sample_errors": "0",
+        "bad_bytes": "0"
+      },
+      "simulation_log_sha256": "7dcb75ccb726b7cc8eef56518b9922ff9f8d3d5e6f6e0fa08aa69099cfc998cc"
+    },
+    "spi-functional": {
+      "status": "missed_deadline",
+      "receipt_sha256": "8d5d1928b140735b26651d18f374507c363575bc39e73a01cf250b16fa6d5d05",
+      "measurements": {
+        "frames": "25",
+        "bits": "200",
+        "phases": "25",
+        "worst_ns": "119.999",
+        "misses_100ns": "160",
+        "sample_errors": "160",
+        "bad_bytes": "20"
+      },
+      "simulation_log_sha256": "5b5b597b284460e3a66275692e403134b754435004ca6abe2d5055c2cfdde266"
+    },
+    "spi-nom_slow_1p08V_125C": {
+      "status": "missed_deadline",
+      "receipt_sha256": "280247455845c4345f9baca27a039af5670a1146f8c74e4441fdf2e576583b59",
+      "measurements": {
+        "frames": "25",
+        "bits": "200",
+        "phases": "25",
+        "worst_ns": "122.908",
+        "misses_100ns": "184",
+        "sample_errors": "184",
+        "bad_bytes": "23"
+      },
+      "simulation_log_sha256": "cd230be751d665147e958bbd667b13e13853de480d1f252c52909ec6e53359f5"
+    }
+  }
+}

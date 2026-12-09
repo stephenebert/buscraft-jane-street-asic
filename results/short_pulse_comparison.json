@@ -1,0 +1,1211 @@
+{
+  "schema": "short-pulse-comparison-supplement-v1",
+  "status": "qualified_tie",
+  "conclusion": "Both implementations satisfy all three pulse/UART contracts. The proposed autonomous concurrency advantage is falsified for these cases.",
+  "baseline_commit": "39baefd6d366a2acd9d109141b951e8599530738",
+  "execution_source_commit": "cd49ea0cc4d48a18209cd865a671944f18f501e4",
+  "plan_commit": "944b2f5",
+  "runtime": "sha256:001a5f02271f00a6b9dc994eac27a76957695e1c2fa6b195137a0df80e32a97e",
+  "report": {
+    "schema": "short-pulse-comparison-audit-v1",
+    "status": "qualified_tie",
+    "conclusion": "Both implementations satisfy all three pulse/UART contracts. The proposed autonomous concurrency advantage is falsified for these cases.",
+    "phase": "measured",
+    "cases": [
+      {
+        "id": "flex-v3/complete_fix-required-1500us/busy",
+        "busy": {
+          "schema": "short-pulse-comparison-wire-audit-v1",
+          "status": "passed",
+          "scope": "public-pin pulse/UART qualification; no Linux, binary, loader-image, silicon or productivity claim",
+          "trace_sha256": "eb5f05d2a9c0e5eecba537951f4f7041119af4b6d6a385c1221c2ed1d246fce1",
+          "isolated_sha256": "6baf9280fa709f392210b088866413361305e7d8ef3b0cff24c8cbb68ec8fa45",
+          "contract_sha256": "19e449a9684a78a6dd875d08e96c808d4337ce675b809b51627ae42b7ed5a264",
+          "input_sha256": "f4365b16bf0d35b3ec829bffb3171b89258ccc75941fba422e5baf7616de2e2c",
+          "input_contract_checked": true,
+          "external_sha256": "ee98cccd3414617f92aac25c4cff4b0a9d4178bedd91ac62ba57ef42a9bdb2c8",
+          "external_contract_checked": true,
+          "target_reads": 2,
+          "i2c_frames": 10,
+          "anchor_ps": 430000003,
+          "event_rise_ps": 440175001,
+          "event_fall_ps": 1940175001,
+          "actual_width_ps": 1500000000,
+          "actual_delay_ps": 10174998,
+          "uart": {
+            "status": "passed",
+            "exact_reference_match": true,
+            "duration_ps": 7780250002,
+            "normalized_rows": 842,
+            "complete_frames": 121,
+            "complete_payloads": 11,
+            "decoded_hex": "4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a",
+            "first_start_ps": 325001,
+            "enabled_ps": 175001,
+            "partial_final_frame": {
+              "start_ps": 7756975001,
+              "observed_bit_count": 4,
+              "expected_byte": 73
+            },
+            "maximum_interframe_idle_ps": 150000
+          }
+        },
+        "isolated": {
+          "schema": "short-pulse-comparison-wire-audit-v1",
+          "status": "passed",
+          "scope": "public-pin pulse/UART qualification; no Linux, binary, loader-image, silicon or productivity claim",
+          "trace_sha256": "6baf9280fa709f392210b088866413361305e7d8ef3b0cff24c8cbb68ec8fa45",
+          "isolated_sha256": "6baf9280fa709f392210b088866413361305e7d8ef3b0cff24c8cbb68ec8fa45",
+          "contract_sha256": "c5ebad20890d80285076ee75c7dc989cfb310a5c0d8f04e52e2f844f505ce555",
+          "input_sha256": "b1ad3d8b5be4dcb91f41912476b1350942ac127831fa9cbdbc5b4d449a6d8d8a",
+          "input_contract_checked": true,
+          "external_sha256": "6f4bf0553a68e29de1578aa017838a6aee3c71ccdca07a3c87d2da6d328122fa",
+          "external_contract_checked": true,
+          "target_reads": 0,
+          "i2c_frames": 0,
+          "anchor_ps": null,
+          "event_rise_ps": null,
+          "event_fall_ps": null,
+          "actual_width_ps": null,
+          "actual_delay_ps": null,
+          "uart": {
+            "status": "passed",
+            "exact_reference_match": true,
+            "duration_ps": 7780250002,
+            "normalized_rows": 842,
+            "complete_frames": 121,
+            "complete_payloads": 11,
+            "decoded_hex": "4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a",
+            "first_start_ps": 325001,
+            "enabled_ps": 175001,
+            "partial_final_frame": {
+              "start_ps": 7756975001,
+              "observed_bit_count": 4,
+              "expected_byte": 73
+            },
+            "maximum_interframe_idle_ps": 150000
+          }
+        }
+      },
+      {
+        "id": "tempo/complete_fix-required-1500us/busy",
+        "busy": {
+          "schema": "short-pulse-comparison-wire-audit-v1",
+          "status": "passed",
+          "scope": "public-pin pulse/UART qualification; no Linux, binary, loader-image, silicon or productivity claim",
+          "trace_sha256": "6f20f8975ffb33a372520a687ffd1b4c2c32bb2803903fcc3d595727ef2e59d8",
+          "isolated_sha256": "5790423fd71bccad4d8cba24075db9e8972fc0574d9956386d06df4258e8dbe2",
+          "contract_sha256": "19e449a9684a78a6dd875d08e96c808d4337ce675b809b51627ae42b7ed5a264",
+          "input_sha256": "f4365b16bf0d35b3ec829bffb3171b89258ccc75941fba422e5baf7616de2e2c",
+          "input_contract_checked": true,
+          "external_sha256": "ee98cccd3414617f92aac25c4cff4b0a9d4178bedd91ac62ba57ef42a9bdb2c8",
+          "external_contract_checked": true,
+          "target_reads": 2,
+          "i2c_frames": 10,
+          "anchor_ps": 430000003,
+          "event_rise_ps": 440090001,
+          "event_fall_ps": 1940090001,
+          "actual_width_ps": 1500000000,
+          "actual_delay_ps": 10089998,
+          "uart": {
+            "status": "passed",
+            "exact_reference_match": true,
+            "duration_ps": 7780250002,
+            "normalized_rows": 844,
+            "complete_frames": 121,
+            "complete_payloads": 11,
+            "decoded_hex": "4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a",
+            "first_start_ps": 810001,
+            "enabled_ps": 130001,
+            "partial_final_frame": {
+              "start_ps": 7744810001,
+              "observed_bit_count": 6,
+              "expected_byte": 73
+            },
+            "maximum_interframe_idle_ps": 0
+          }
+        },
+        "isolated": {
+          "schema": "short-pulse-comparison-wire-audit-v1",
+          "status": "passed",
+          "scope": "public-pin pulse/UART qualification; no Linux, binary, loader-image, silicon or productivity claim",
+          "trace_sha256": "5790423fd71bccad4d8cba24075db9e8972fc0574d9956386d06df4258e8dbe2",
+          "isolated_sha256": "5790423fd71bccad4d8cba24075db9e8972fc0574d9956386d06df4258e8dbe2",
+          "contract_sha256": "c5ebad20890d80285076ee75c7dc989cfb310a5c0d8f04e52e2f844f505ce555",
+          "input_sha256": "b1ad3d8b5be4dcb91f41912476b1350942ac127831fa9cbdbc5b4d449a6d8d8a",
+          "input_contract_checked": true,
+          "external_sha256": "6f4bf0553a68e29de1578aa017838a6aee3c71ccdca07a3c87d2da6d328122fa",
+          "external_contract_checked": true,
+          "target_reads": 0,
+          "i2c_frames": 0,
+          "anchor_ps": null,
+          "event_rise_ps": null,
+          "event_fall_ps": null,
+          "actual_width_ps": null,
+          "actual_delay_ps": null,
+          "uart": {
+            "status": "passed",
+            "exact_reference_match": true,
+            "duration_ps": 7780250002,
+            "normalized_rows": 844,
+            "complete_frames": 121,
+            "complete_payloads": 11,
+            "decoded_hex": "4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a",
+            "first_start_ps": 810001,
+            "enabled_ps": 130001,
+            "partial_final_frame": {
+              "start_ps": 7744810001,
+              "observed_bit_count": 6,
+              "expected_byte": 73
+            },
+            "maximum_interframe_idle_ps": 0
+          }
+        }
+      },
+      {
+        "id": "flex-v3/complete_fix-required-1800us/busy",
+        "busy": {
+          "schema": "short-pulse-comparison-wire-audit-v1",
+          "status": "passed",
+          "scope": "public-pin pulse/UART qualification; no Linux, binary, loader-image, silicon or productivity claim",
+          "trace_sha256": "f65c5bf71f1be693a041febff276aabb19a71598d63b38244db619f163d3e345",
+          "isolated_sha256": "ec712d2637f5758868fac781dfc158734968256aba52226452a18aa06b6710f7",
+          "contract_sha256": "5b4319371881347ced03c3ea4947e9ae8ade58452022f2e53180143bf3fcf614",
+          "input_sha256": "5b15f181f03b1ced58e157f07148deef2aadaa52cbe9bfc1a630c3ffd098c9b0",
+          "input_contract_checked": true,
+          "external_sha256": "14f09c534fea24b5304f9add32563761ebfec00a2ddd521f49d00e4a6aaacd31",
+          "external_contract_checked": true,
+          "target_reads": 3,
+          "i2c_frames": 16,
+          "anchor_ps": 430000003,
+          "event_rise_ps": 440175001,
+          "event_fall_ps": 2240175001,
+          "actual_width_ps": 1800000000,
+          "actual_delay_ps": 10174998,
+          "uart": {
+            "status": "passed",
+            "exact_reference_match": true,
+            "duration_ps": 9385400002,
+            "normalized_rows": 1016,
+            "complete_frames": 146,
+            "complete_payloads": 13,
+            "decoded_hex": "4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a495251",
+            "first_start_ps": 325001,
+            "enabled_ps": 175001,
+            "partial_final_frame": {
+              "start_ps": 9359575001,
+              "observed_bit_count": 4,
+              "expected_byte": 32
+            },
+            "maximum_interframe_idle_ps": 150000
+          }
+        },
+        "isolated": {
+          "schema": "short-pulse-comparison-wire-audit-v1",
+          "status": "passed",
+          "scope": "public-pin pulse/UART qualification; no Linux, binary, loader-image, silicon or productivity claim",
+          "trace_sha256": "ec712d2637f5758868fac781dfc158734968256aba52226452a18aa06b6710f7",
+          "isolated_sha256": "ec712d2637f5758868fac781dfc158734968256aba52226452a18aa06b6710f7",
+          "contract_sha256": "28f7998827fbf91ed2e63f58d22b90b2b2724b67d7302660b20410894fcbd012",
+          "input_sha256": "9c1f896ec7e6bb0acb63e59a44b29121176dc62c0d4854d100f75f3c698d6d49",
+          "input_contract_checked": true,
+          "external_sha256": "ffb182bee0d37166e53521d1de8a78a54051bceccd535ce3315751cf31973e49",
+          "external_contract_checked": true,
+          "target_reads": 0,
+          "i2c_frames": 0,
+          "anchor_ps": null,
+          "event_rise_ps": null,
+          "event_fall_ps": null,
+          "actual_width_ps": null,
+          "actual_delay_ps": null,
+          "uart": {
+            "status": "passed",
+            "exact_reference_match": true,
+            "duration_ps": 9385400002,
+            "normalized_rows": 1016,
+            "complete_frames": 146,
+            "complete_payloads": 13,
+            "decoded_hex": "4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a495251",
+            "first_start_ps": 325001,
+            "enabled_ps": 175001,
+            "partial_final_frame": {
+              "start_ps": 9359575001,
+              "observed_bit_count": 4,
+              "expected_byte": 32
+            },
+            "maximum_interframe_idle_ps": 150000
+          }
+        }
+      },
+      {
+        "id": "tempo/complete_fix-required-1800us/busy",
+        "busy": {
+          "schema": "short-pulse-comparison-wire-audit-v1",
+          "status": "passed",
+          "scope": "public-pin pulse/UART qualification; no Linux, binary, loader-image, silicon or productivity claim",
+          "trace_sha256": "0db7a7797566768234bb988ca9db9e7edc1d544a86bc33cd2bb32a1313ed40ef",
+          "isolated_sha256": "888eaea00224630a11dc9d8c5603a22b5c735937b6305b4a38fb04f6ae9a36b7",
+          "contract_sha256": "5b4319371881347ced03c3ea4947e9ae8ade58452022f2e53180143bf3fcf614",
+          "input_sha256": "5b15f181f03b1ced58e157f07148deef2aadaa52cbe9bfc1a630c3ffd098c9b0",
+          "input_contract_checked": true,
+          "external_sha256": "14f09c534fea24b5304f9add32563761ebfec00a2ddd521f49d00e4a6aaacd31",
+          "external_contract_checked": true,
+          "target_reads": 3,
+          "i2c_frames": 16,
+          "anchor_ps": 430000003,
+          "event_rise_ps": 440090001,
+          "event_fall_ps": 2240090001,
+          "actual_width_ps": 1800000000,
+          "actual_delay_ps": 10089998,
+          "uart": {
+            "status": "passed",
+            "exact_reference_match": true,
+            "duration_ps": 9385400002,
+            "normalized_rows": 1017,
+            "complete_frames": 146,
+            "complete_payloads": 13,
+            "decoded_hex": "4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a495251",
+            "first_start_ps": 810001,
+            "enabled_ps": 130001,
+            "partial_final_frame": {
+              "start_ps": 9344810001,
+              "observed_bit_count": 6,
+              "expected_byte": 32
+            },
+            "maximum_interframe_idle_ps": 0
+          }
+        },
+        "isolated": {
+          "schema": "short-pulse-comparison-wire-audit-v1",
+          "status": "passed",
+          "scope": "public-pin pulse/UART qualification; no Linux, binary, loader-image, silicon or productivity claim",
+          "trace_sha256": "888eaea00224630a11dc9d8c5603a22b5c735937b6305b4a38fb04f6ae9a36b7",
+          "isolated_sha256": "888eaea00224630a11dc9d8c5603a22b5c735937b6305b4a38fb04f6ae9a36b7",
+          "contract_sha256": "28f7998827fbf91ed2e63f58d22b90b2b2724b67d7302660b20410894fcbd012",
+          "input_sha256": "9c1f896ec7e6bb0acb63e59a44b29121176dc62c0d4854d100f75f3c698d6d49",
+          "input_contract_checked": true,
+          "external_sha256": "ffb182bee0d37166e53521d1de8a78a54051bceccd535ce3315751cf31973e49",
+          "external_contract_checked": true,
+          "target_reads": 0,
+          "i2c_frames": 0,
+          "anchor_ps": null,
+          "event_rise_ps": null,
+          "event_fall_ps": null,
+          "actual_width_ps": null,
+          "actual_delay_ps": null,
+          "uart": {
+            "status": "passed",
+            "exact_reference_match": true,
+            "duration_ps": 9385400002,
+            "normalized_rows": 1017,
+            "complete_frames": 146,
+            "complete_payloads": 13,
+            "decoded_hex": "4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a495251",
+            "first_start_ps": 810001,
+            "enabled_ps": 130001,
+            "partial_final_frame": {
+              "start_ps": 9344810001,
+              "observed_bit_count": 6,
+              "expected_byte": 32
+            },
+            "maximum_interframe_idle_ps": 0
+          }
+        }
+      },
+      {
+        "id": "flex-v3/old-observe-late-1800us/busy",
+        "busy": {
+          "schema": "short-pulse-comparison-wire-audit-v1",
+          "status": "passed",
+          "scope": "public-pin pulse/UART qualification; no Linux, binary, loader-image, silicon or productivity claim",
+          "trace_sha256": "f57a00a35f96bb59abdaeeb8c4dbbfa8233d03eadb69f278cace565cf607942a",
+          "isolated_sha256": "852d622cbb3be4e3e910b03f91508ac62210bbdc3728efb0a34218f81e45a4f4",
+          "contract_sha256": "4186ae80f0237b0dc8b21d8b9dc159da4ed20a46b74e31854d4c4d6257cd0ea0",
+          "input_sha256": "5bd91c33ac9e5112b3f732eb61173ea4d881fdef39259f5e205fed6ff2895d25",
+          "input_contract_checked": true,
+          "external_sha256": "ac8f3b4579903d2d03d971f6c360d8b44747d4730b11e1be19fe8a6523cf041c",
+          "external_contract_checked": true,
+          "target_reads": 3,
+          "i2c_frames": 20,
+          "anchor_ps": 430000003,
+          "event_rise_ps": 1730175001,
+          "event_fall_ps": 3530175001,
+          "actual_width_ps": 1800000000,
+          "actual_delay_ps": 1300174998,
+          "uart": {
+            "status": "passed",
+            "exact_reference_match": true,
+            "duration_ps": 10455500002,
+            "normalized_rows": 1132,
+            "complete_frames": 163,
+            "complete_payloads": 14,
+            "decoded_hex": "4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a495251205245414459",
+            "first_start_ps": 325001,
+            "enabled_ps": 175001,
+            "partial_final_frame": {
+              "start_ps": 10449325001,
+              "observed_bit_count": 1,
+              "expected_byte": 13
+            },
+            "maximum_interframe_idle_ps": 150000
+          }
+        },
+        "isolated": {
+          "schema": "short-pulse-comparison-wire-audit-v1",
+          "status": "passed",
+          "scope": "public-pin pulse/UART qualification; no Linux, binary, loader-image, silicon or productivity claim",
+          "trace_sha256": "852d622cbb3be4e3e910b03f91508ac62210bbdc3728efb0a34218f81e45a4f4",
+          "isolated_sha256": "852d622cbb3be4e3e910b03f91508ac62210bbdc3728efb0a34218f81e45a4f4",
+          "contract_sha256": "0303531cb13dbe45e406fd04a3e244633cca8828d02fdaaa18ed208344afad09",
+          "input_sha256": "b9a6dadc1ed5263d96096ca9861b523ffc6e238e89b29c9c5d83dc95294cae2a",
+          "input_contract_checked": true,
+          "external_sha256": "856bed320c4930dc461baa06f1325252df170f3373d3744e1746ca9f4a3e6487",
+          "external_contract_checked": true,
+          "target_reads": 0,
+          "i2c_frames": 0,
+          "anchor_ps": null,
+          "event_rise_ps": null,
+          "event_fall_ps": null,
+          "actual_width_ps": null,
+          "actual_delay_ps": null,
+          "uart": {
+            "status": "passed",
+            "exact_reference_match": true,
+            "duration_ps": 10455500002,
+            "normalized_rows": 1132,
+            "complete_frames": 163,
+            "complete_payloads": 14,
+            "decoded_hex": "4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a495251205245414459",
+            "first_start_ps": 325001,
+            "enabled_ps": 175001,
+            "partial_final_frame": {
+              "start_ps": 10449325001,
+              "observed_bit_count": 1,
+              "expected_byte": 13
+            },
+            "maximum_interframe_idle_ps": 150000
+          }
+        }
+      },
+      {
+        "id": "tempo/old-observe-late-1800us/busy",
+        "busy": {
+          "schema": "short-pulse-comparison-wire-audit-v1",
+          "status": "passed",
+          "scope": "public-pin pulse/UART qualification; no Linux, binary, loader-image, silicon or productivity claim",
+          "trace_sha256": "5585f9b36bb580937f18db5df0133a5a32e42e0ccda6877956694b681cd7486c",
+          "isolated_sha256": "d176a9aed9d623f2fc22785f1505818b5938555a90f5bb101973e53a406be27e",
+          "contract_sha256": "4186ae80f0237b0dc8b21d8b9dc159da4ed20a46b74e31854d4c4d6257cd0ea0",
+          "input_sha256": "5bd91c33ac9e5112b3f732eb61173ea4d881fdef39259f5e205fed6ff2895d25",
+          "input_contract_checked": true,
+          "external_sha256": "ac8f3b4579903d2d03d971f6c360d8b44747d4730b11e1be19fe8a6523cf041c",
+          "external_contract_checked": true,
+          "target_reads": 3,
+          "i2c_frames": 20,
+          "anchor_ps": 430000003,
+          "event_rise_ps": 1730090001,
+          "event_fall_ps": 3530090001,
+          "actual_width_ps": 1800000000,
+          "actual_delay_ps": 1300089998,
+          "uart": {
+            "status": "passed",
+            "exact_reference_match": true,
+            "duration_ps": 10455500002,
+            "normalized_rows": 1135,
+            "complete_frames": 163,
+            "complete_payloads": 14,
+            "decoded_hex": "4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a495251205245414459",
+            "first_start_ps": 810001,
+            "enabled_ps": 130001,
+            "partial_final_frame": {
+              "start_ps": 10432810001,
+              "observed_bit_count": 4,
+              "expected_byte": 13
+            },
+            "maximum_interframe_idle_ps": 0
+          }
+        },
+        "isolated": {
+          "schema": "short-pulse-comparison-wire-audit-v1",
+          "status": "passed",
+          "scope": "public-pin pulse/UART qualification; no Linux, binary, loader-image, silicon or productivity claim",
+          "trace_sha256": "d176a9aed9d623f2fc22785f1505818b5938555a90f5bb101973e53a406be27e",
+          "isolated_sha256": "d176a9aed9d623f2fc22785f1505818b5938555a90f5bb101973e53a406be27e",
+          "contract_sha256": "0303531cb13dbe45e406fd04a3e244633cca8828d02fdaaa18ed208344afad09",
+          "input_sha256": "b9a6dadc1ed5263d96096ca9861b523ffc6e238e89b29c9c5d83dc95294cae2a",
+          "input_contract_checked": true,
+          "external_sha256": "856bed320c4930dc461baa06f1325252df170f3373d3744e1746ca9f4a3e6487",
+          "external_contract_checked": true,
+          "target_reads": 0,
+          "i2c_frames": 0,
+          "anchor_ps": null,
+          "event_rise_ps": null,
+          "event_fall_ps": null,
+          "actual_width_ps": null,
+          "actual_delay_ps": null,
+          "uart": {
+            "status": "passed",
+            "exact_reference_match": true,
+            "duration_ps": 10455500002,
+            "normalized_rows": 1135,
+            "complete_frames": 163,
+            "complete_payloads": 14,
+            "decoded_hex": "4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a495251205245414459",
+            "first_start_ps": 810001,
+            "enabled_ps": 130001,
+            "partial_final_frame": {
+              "start_ps": 10432810001,
+              "observed_bit_count": 4,
+              "expected_byte": 13
+            },
+            "maximum_interframe_idle_ps": 0
+          }
+        }
+      }
+    ],
+    "scope": "Actual RTL public-pin open-loop replay of retained Linux inputs; no new Linux execution, SDF, silicon or developer-preference result."
+  },
+  "controls": {
+    "status": "passed",
+    "cases": [
+      {
+        "id": "flex-v3/complete_fix-required-1500us/busy",
+        "controls": {
+          "schema": "short-pulse-comparison-observer-controls-v1",
+          "passed": true,
+          "baseline_audit_sha256": "b3d8097fd166bfa7cfc23aff409f19a652e9ddd758dee65f8f4ab4dfcd67c19b",
+          "tests": [
+            {
+              "name": "missing_event_pulse",
+              "rejected": true,
+              "reason": "missing, additional or incomplete event pulse"
+            },
+            {
+              "name": "event_rise_outside_window",
+              "rejected": true,
+              "reason": "event onset outside target ACK-relative window"
+            },
+            {
+              "name": "event_fall_wrong_width",
+              "rejected": true,
+              "reason": "event high duration differs from request"
+            },
+            {
+              "name": "additional_event_transition",
+              "rejected": true,
+              "reason": "missing, additional or incomplete event pulse"
+            },
+            {
+              "name": "host_command_after_arm",
+              "rejected": true,
+              "reason": "host changed after arm"
+            },
+            {
+              "name": "fault_after_arm",
+              "rejected": true,
+              "reason": "public fault asserted after arm"
+            },
+            {
+              "name": "illegal_output_enable",
+              "rejected": true,
+              "reason": "output enabled outside event/UART ownership"
+            },
+            {
+              "name": "event_output_enable_drop",
+              "rejected": true,
+              "reason": "event output enable dropped"
+            },
+            {
+              "name": "normalized_sda_alias",
+              "rejected": true,
+              "reason": "normalized pin alias differs from raw public input"
+            },
+            {
+              "name": "changed_sda_input",
+              "rejected": true,
+              "reason": "actual SDA/SCL transitions differ from frozen stimulus"
+            },
+            {
+              "name": "changed_irq_input",
+              "rejected": true,
+              "reason": "actual external inputs differ from frozen stimulus"
+            },
+            {
+              "name": "changed_uart_busy_only",
+              "rejected": true,
+              "reason": "busy/isolated UART latch, enable, edge time or duration differs"
+            },
+            {
+              "name": "corrupt_uart_and_reference",
+              "rejected": true,
+              "reason": "UART glitch, edge displacement or output-enable change within bit"
+            },
+            {
+              "name": "uart_enable_drop_and_reference",
+              "rejected": true,
+              "reason": "UART output enable dropped"
+            },
+            {
+              "name": "delayed_uart_first_frame",
+              "rejected": true,
+              "reason": "UART did not start from enabled idle within one bit of enable"
+            },
+            {
+              "name": "uart_stopped_after_one_payload",
+              "rejected": true,
+              "reason": "UART stopped or inter-frame gap exceeds one bit"
+            },
+            {
+              "name": "missing_observation_endpoint",
+              "rejected": true,
+              "reason": "arm/end outside complete captured interval"
+            },
+            {
+              "name": "shortened_reference_interval",
+              "rejected": true,
+              "reason": "UART reference duration differs"
+            }
+          ],
+          "rejected_count": 18,
+          "executed_simulations": 0
+        }
+      },
+      {
+        "id": "tempo/complete_fix-required-1500us/busy",
+        "controls": {
+          "schema": "short-pulse-comparison-observer-controls-v1",
+          "passed": true,
+          "baseline_audit_sha256": "ea13c0d27de6379bf5da6b22d41e8bfda499a799954733682a448065c3f231ec",
+          "tests": [
+            {
+              "name": "missing_event_pulse",
+              "rejected": true,
+              "reason": "missing, additional or incomplete event pulse"
+            },
+            {
+              "name": "event_rise_outside_window",
+              "rejected": true,
+              "reason": "event onset outside target ACK-relative window"
+            },
+            {
+              "name": "event_fall_wrong_width",
+              "rejected": true,
+              "reason": "event high duration differs from request"
+            },
+            {
+              "name": "additional_event_transition",
+              "rejected": true,
+              "reason": "missing, additional or incomplete event pulse"
+            },
+            {
+              "name": "host_command_after_arm",
+              "rejected": true,
+              "reason": "host changed after arm"
+            },
+            {
+              "name": "fault_after_arm",
+              "rejected": true,
+              "reason": "public fault asserted after arm"
+            },
+            {
+              "name": "illegal_output_enable",
+              "rejected": true,
+              "reason": "output enabled outside event/UART ownership"
+            },
+            {
+              "name": "event_output_enable_drop",
+              "rejected": true,
+              "reason": "event output enable dropped"
+            },
+            {
+              "name": "normalized_sda_alias",
+              "rejected": true,
+              "reason": "normalized pin alias differs from raw public input"
+            },
+            {
+              "name": "changed_sda_input",
+              "rejected": true,
+              "reason": "actual SDA/SCL transitions differ from frozen stimulus"
+            },
+            {
+              "name": "changed_irq_input",
+              "rejected": true,
+              "reason": "actual external inputs differ from frozen stimulus"
+            },
+            {
+              "name": "changed_uart_busy_only",
+              "rejected": true,
+              "reason": "busy/isolated UART latch, enable, edge time or duration differs"
+            },
+            {
+              "name": "corrupt_uart_and_reference",
+              "rejected": true,
+              "reason": "UART glitch, edge displacement or output-enable change within bit"
+            },
+            {
+              "name": "uart_enable_drop_and_reference",
+              "rejected": true,
+              "reason": "UART output enable dropped"
+            },
+            {
+              "name": "delayed_uart_first_frame",
+              "rejected": true,
+              "reason": "UART did not start from enabled idle within one bit of enable"
+            },
+            {
+              "name": "uart_stopped_after_one_payload",
+              "rejected": true,
+              "reason": "UART stopped or inter-frame gap exceeds one bit"
+            },
+            {
+              "name": "missing_observation_endpoint",
+              "rejected": true,
+              "reason": "arm/end outside complete captured interval"
+            },
+            {
+              "name": "shortened_reference_interval",
+              "rejected": true,
+              "reason": "UART reference duration differs"
+            }
+          ],
+          "rejected_count": 18,
+          "executed_simulations": 0
+        }
+      },
+      {
+        "id": "flex-v3/complete_fix-required-1800us/busy",
+        "controls": {
+          "schema": "short-pulse-comparison-observer-controls-v1",
+          "passed": true,
+          "baseline_audit_sha256": "d53d8b2ad9b08aa500edf955b0912124b326abf00c331372e65e0b78551fd00d",
+          "tests": [
+            {
+              "name": "missing_event_pulse",
+              "rejected": true,
+              "reason": "missing, additional or incomplete event pulse"
+            },
+            {
+              "name": "event_rise_outside_window",
+              "rejected": true,
+              "reason": "event onset outside target ACK-relative window"
+            },
+            {
+              "name": "event_fall_wrong_width",
+              "rejected": true,
+              "reason": "event high duration differs from request"
+            },
+            {
+              "name": "additional_event_transition",
+              "rejected": true,
+              "reason": "missing, additional or incomplete event pulse"
+            },
+            {
+              "name": "host_command_after_arm",
+              "rejected": true,
+              "reason": "host changed after arm"
+            },
+            {
+              "name": "fault_after_arm",
+              "rejected": true,
+              "reason": "public fault asserted after arm"
+            },
+            {
+              "name": "illegal_output_enable",
+              "rejected": true,
+              "reason": "output enabled outside event/UART ownership"
+            },
+            {
+              "name": "event_output_enable_drop",
+              "rejected": true,
+              "reason": "event output enable dropped"
+            },
+            {
+              "name": "normalized_sda_alias",
+              "rejected": true,
+              "reason": "normalized pin alias differs from raw public input"
+            },
+            {
+              "name": "changed_sda_input",
+              "rejected": true,
+              "reason": "actual SDA/SCL transitions differ from frozen stimulus"
+            },
+            {
+              "name": "changed_irq_input",
+              "rejected": true,
+              "reason": "actual external inputs differ from frozen stimulus"
+            },
+            {
+              "name": "changed_uart_busy_only",
+              "rejected": true,
+              "reason": "busy/isolated UART latch, enable, edge time or duration differs"
+            },
+            {
+              "name": "corrupt_uart_and_reference",
+              "rejected": true,
+              "reason": "UART glitch, edge displacement or output-enable change within bit"
+            },
+            {
+              "name": "uart_enable_drop_and_reference",
+              "rejected": true,
+              "reason": "UART output enable dropped"
+            },
+            {
+              "name": "delayed_uart_first_frame",
+              "rejected": true,
+              "reason": "UART did not start from enabled idle within one bit of enable"
+            },
+            {
+              "name": "uart_stopped_after_one_payload",
+              "rejected": true,
+              "reason": "UART stopped or inter-frame gap exceeds one bit"
+            },
+            {
+              "name": "missing_observation_endpoint",
+              "rejected": true,
+              "reason": "arm/end outside complete captured interval"
+            },
+            {
+              "name": "shortened_reference_interval",
+              "rejected": true,
+              "reason": "UART reference duration differs"
+            }
+          ],
+          "rejected_count": 18,
+          "executed_simulations": 0
+        }
+      },
+      {
+        "id": "tempo/complete_fix-required-1800us/busy",
+        "controls": {
+          "schema": "short-pulse-comparison-observer-controls-v1",
+          "passed": true,
+          "baseline_audit_sha256": "3edf16831dd8a10a89998eb57508c508a84f301f6a4027c470bc44744ed0588d",
+          "tests": [
+            {
+              "name": "missing_event_pulse",
+              "rejected": true,
+              "reason": "missing, additional or incomplete event pulse"
+            },
+            {
+              "name": "event_rise_outside_window",
+              "rejected": true,
+              "reason": "event onset outside target ACK-relative window"
+            },
+            {
+              "name": "event_fall_wrong_width",
+              "rejected": true,
+              "reason": "event high duration differs from request"
+            },
+            {
+              "name": "additional_event_transition",
+              "rejected": true,
+              "reason": "missing, additional or incomplete event pulse"
+            },
+            {
+              "name": "host_command_after_arm",
+              "rejected": true,
+              "reason": "host changed after arm"
+            },
+            {
+              "name": "fault_after_arm",
+              "rejected": true,
+              "reason": "public fault asserted after arm"
+            },
+            {
+              "name": "illegal_output_enable",
+              "rejected": true,
+              "reason": "output enabled outside event/UART ownership"
+            },
+            {
+              "name": "event_output_enable_drop",
+              "rejected": true,
+              "reason": "event output enable dropped"
+            },
+            {
+              "name": "normalized_sda_alias",
+              "rejected": true,
+              "reason": "normalized pin alias differs from raw public input"
+            },
+            {
+              "name": "changed_sda_input",
+              "rejected": true,
+              "reason": "actual SDA/SCL transitions differ from frozen stimulus"
+            },
+            {
+              "name": "changed_irq_input",
+              "rejected": true,
+              "reason": "actual external inputs differ from frozen stimulus"
+            },
+            {
+              "name": "changed_uart_busy_only",
+              "rejected": true,
+              "reason": "busy/isolated UART latch, enable, edge time or duration differs"
+            },
+            {
+              "name": "corrupt_uart_and_reference",
+              "rejected": true,
+              "reason": "UART glitch, edge displacement or output-enable change within bit"
+            },
+            {
+              "name": "uart_enable_drop_and_reference",
+              "rejected": true,
+              "reason": "UART output enable dropped"
+            },
+            {
+              "name": "delayed_uart_first_frame",
+              "rejected": true,
+              "reason": "UART did not start from enabled idle within one bit of enable"
+            },
+            {
+              "name": "uart_stopped_after_one_payload",
+              "rejected": true,
+              "reason": "UART stopped or inter-frame gap exceeds one bit"
+            },
+            {
+              "name": "missing_observation_endpoint",
+              "rejected": true,
+              "reason": "arm/end outside complete captured interval"
+            },
+            {
+              "name": "shortened_reference_interval",
+              "rejected": true,
+              "reason": "UART reference duration differs"
+            }
+          ],
+          "rejected_count": 18,
+          "executed_simulations": 0
+        }
+      },
+      {
+        "id": "flex-v3/old-observe-late-1800us/busy",
+        "controls": {
+          "schema": "short-pulse-comparison-observer-controls-v1",
+          "passed": true,
+          "baseline_audit_sha256": "b52e3e63233ee7449a1fac7a191f0186c2506aded7547a67c987745de213b856",
+          "tests": [
+            {
+              "name": "missing_event_pulse",
+              "rejected": true,
+              "reason": "missing, additional or incomplete event pulse"
+            },
+            {
+              "name": "event_rise_outside_window",
+              "rejected": true,
+              "reason": "event onset outside target ACK-relative window"
+            },
+            {
+              "name": "event_fall_wrong_width",
+              "rejected": true,
+              "reason": "event high duration differs from request"
+            },
+            {
+              "name": "additional_event_transition",
+              "rejected": true,
+              "reason": "missing, additional or incomplete event pulse"
+            },
+            {
+              "name": "host_command_after_arm",
+              "rejected": true,
+              "reason": "host changed after arm"
+            },
+            {
+              "name": "fault_after_arm",
+              "rejected": true,
+              "reason": "public fault asserted after arm"
+            },
+            {
+              "name": "illegal_output_enable",
+              "rejected": true,
+              "reason": "output enabled outside event/UART ownership"
+            },
+            {
+              "name": "event_output_enable_drop",
+              "rejected": true,
+              "reason": "event output enable dropped"
+            },
+            {
+              "name": "normalized_sda_alias",
+              "rejected": true,
+              "reason": "normalized pin alias differs from raw public input"
+            },
+            {
+              "name": "changed_sda_input",
+              "rejected": true,
+              "reason": "actual SDA/SCL transitions differ from frozen stimulus"
+            },
+            {
+              "name": "changed_irq_input",
+              "rejected": true,
+              "reason": "actual external inputs differ from frozen stimulus"
+            },
+            {
+              "name": "changed_uart_busy_only",
+              "rejected": true,
+              "reason": "busy/isolated UART latch, enable, edge time or duration differs"
+            },
+            {
+              "name": "corrupt_uart_and_reference",
+              "rejected": true,
+              "reason": "UART glitch, edge displacement or output-enable change within bit"
+            },
+            {
+              "name": "uart_enable_drop_and_reference",
+              "rejected": true,
+              "reason": "UART output enable dropped"
+            },
+            {
+              "name": "delayed_uart_first_frame",
+              "rejected": true,
+              "reason": "UART did not start from enabled idle within one bit of enable"
+            },
+            {
+              "name": "uart_stopped_after_one_payload",
+              "rejected": true,
+              "reason": "UART stopped or inter-frame gap exceeds one bit"
+            },
+            {
+              "name": "missing_observation_endpoint",
+              "rejected": true,
+              "reason": "arm/end outside complete captured interval"
+            },
+            {
+              "name": "shortened_reference_interval",
+              "rejected": true,
+              "reason": "UART reference duration differs"
+            }
+          ],
+          "rejected_count": 18,
+          "executed_simulations": 0
+        }
+      },
+      {
+        "id": "tempo/old-observe-late-1800us/busy",
+        "controls": {
+          "schema": "short-pulse-comparison-observer-controls-v1",
+          "passed": true,
+          "baseline_audit_sha256": "b0452e736a64143101f34f7685ed413e5dfaf8092ce7af0385a921797a75ce13",
+          "tests": [
+            {
+              "name": "missing_event_pulse",
+              "rejected": true,
+              "reason": "missing, additional or incomplete event pulse"
+            },
+            {
+              "name": "event_rise_outside_window",
+              "rejected": true,
+              "reason": "event onset outside target ACK-relative window"
+            },
+            {
+              "name": "event_fall_wrong_width",
+              "rejected": true,
+              "reason": "event high duration differs from request"
+            },
+            {
+              "name": "additional_event_transition",
+              "rejected": true,
+              "reason": "missing, additional or incomplete event pulse"
+            },
+            {
+              "name": "host_command_after_arm",
+              "rejected": true,
+              "reason": "host changed after arm"
+            },
+            {
+              "name": "fault_after_arm",
+              "rejected": true,
+              "reason": "public fault asserted after arm"
+            },
+            {
+              "name": "illegal_output_enable",
+              "rejected": true,
+              "reason": "output enabled outside event/UART ownership"
+            },
+            {
+              "name": "event_output_enable_drop",
+              "rejected": true,
+              "reason": "event output enable dropped"
+            },
+            {
+              "name": "normalized_sda_alias",
+              "rejected": true,
+              "reason": "normalized pin alias differs from raw public input"
+            },
+            {
+              "name": "changed_sda_input",
+              "rejected": true,
+              "reason": "actual SDA/SCL transitions differ from frozen stimulus"
+            },
+            {
+              "name": "changed_irq_input",
+              "rejected": true,
+              "reason": "actual external inputs differ from frozen stimulus"
+            },
+            {
+              "name": "changed_uart_busy_only",
+              "rejected": true,
+              "reason": "busy/isolated UART latch, enable, edge time or duration differs"
+            },
+            {
+              "name": "corrupt_uart_and_reference",
+              "rejected": true,
+              "reason": "UART glitch, edge displacement or output-enable change within bit"
+            },
+            {
+              "name": "uart_enable_drop_and_reference",
+              "rejected": true,
+              "reason": "UART output enable dropped"
+            },
+            {
+              "name": "delayed_uart_first_frame",
+              "rejected": true,
+              "reason": "UART did not start from enabled idle within one bit of enable"
+            },
+            {
+              "name": "uart_stopped_after_one_payload",
+              "rejected": true,
+              "reason": "UART stopped or inter-frame gap exceeds one bit"
+            },
+            {
+              "name": "missing_observation_endpoint",
+              "rejected": true,
+              "reason": "arm/end outside complete captured interval"
+            },
+            {
+              "name": "shortened_reference_interval",
+              "rejected": true,
+              "reason": "UART reference duration differs"
+            }
+          ],
+          "rejected_count": 18,
+          "executed_simulations": 0
+        }
+      }
+    ]
+  },
+  "occupied_programs": {
+    "flex-v3": {
+      "complete_fix-required-1500us": {
+        "word_bits": 16,
+        "words": [
+          101,
+          63
+        ],
+        "free_words": [
+          27,
+          65
+        ],
+        "instruction_bits": 2624
+      },
+      "complete_fix-required-1800us": {
+        "word_bits": 16,
+        "words": [
+          101,
+          64
+        ],
+        "free_words": [
+          27,
+          64
+        ],
+        "instruction_bits": 2640
+      },
+      "old-observe-late-1800us": {
+        "word_bits": 16,
+        "words": [
+          101,
+          70
+        ],
+        "free_words": [
+          27,
+          58
+        ],
+        "instruction_bits": 2736
+      }
+    },
+    "tempo": {
+      "complete_fix-required-1500us": {
+        "word_bits": 24,
+        "words": [
+          53,
+          59
+        ],
+        "free_words": [
+          11,
+          5
+        ],
+        "instruction_bits": 2688
+      },
+      "complete_fix-required-1800us": {
+        "word_bits": 24,
+        "words": [
+          53,
+          59
+        ],
+        "free_words": [
+          11,
+          5
+        ],
+        "instruction_bits": 2688
+      },
+      "old-observe-late-1800us": {
+        "word_bits": 24,
+        "words": [
+          53,
+          60
+        ],
+        "free_words": [
+          11,
+          4
+        ],
+        "instruction_bits": 2712
+      }
+    }
+  },
+  "prior_evidence_preservation": {
+    "returncode": 0,
+    "frozen_inputs_unchanged": true,
+    "baseline_and_prior_evidence_unchanged": true
+  },
+  "preserved_files": {
+    "build/routing-final-package-01/protocol-emulator-flex-v3-39baefd6d366.zip": "d7e6675fb0837b4dd650025b5cd2ba1ab12f6e312deb533230bb3ace84021d85",
+    "experiments/short_pulse_linux/example_recipe.json": "f80df51a0f6ddb54e47681cf0b9a1c791013891733c01d8abfb36198e8084aa8",
+    "experiments/short_pulse_linux/plan.json": "e872ecacf8b399bd2a76a4e747c80e2170a3c0661451ae2f748fcc398e5332ce",
+    "results/short_pulse_clean.json": "4f7e1dbbe1603c205905bc15a655f60bb46bd951dcef9085ca086222509d6fd0",
+    "results/short_pulse_clean_evidence.tar.gz": "59b0afd3ca931fa7536077a9d26328cef5734b6508f67e53133d96638bd59338",
+    "results/short_pulse_clean_setup.json": "10e57088cdcb316b38df996142d76e01bc785b06298a1935dda03e609944a179",
+    "results/short_pulse_clean_setup_evidence.tar.gz": "ad93c0d286c0c3ebf94c4c973302eb126a76660c85eb71499dd2a824f0fa59d9",
+    "results/short_pulse_clean_setup_verification.json": "aabd726a40300baf2faabeda0285678394fc7493ceb7d89f89f7389aebfdf992",
+    "results/short_pulse_clean_verification.json": "7ec9de027d4d79430bf9d62d7f2ce2e55de060d0d47e392fd5dca4159cbc76b1",
+    "results/short_pulse_linux.json": "293f4a53f5cfe7301f0f978150c0640bbd292b881fa05aed06e9b7d65ae7af11",
+    "results/short_pulse_linux_evidence.tar.gz": "955e58e957983aa24d11c3c982a8d2baacc35a50c4f83ff6061edc43081d7456",
+    "results/short_pulse_linux_verification.json": "bc435225c2682ec1cce951a296b34a5f974ca8f7cc8616471142d67b591188ac",
+    "results/short_pulse_reusable.json": "a7141ba09eaa28052d94b5e3da0aaba8aa64c78e000212de78c4fc488ac327aa",
+    "results/short_pulse_reusable_evidence.tar.gz": "452253a6574ec7ed45c31803da27fb06c9091a84fb1b735561b55b7371df7019",
+    "results/short_pulse_reusable_verification.json": "bf52d4a30694ff584c3fdfb38214a71de2d93eb85336fd6fdb6d1abe21a31de2",
+    "results/spi_recovery_evidence.tar.gz": "b9d094dbb4286e627bcf0831768d4a080f3557b128d0d1997df04dae2506b44f",
+    "results/spi_recovery_routed_evidence.tar.gz": "dc575dd483703f14b67b05add1ce7c738fd027fa535873f6bc681a93814e49f2",
+    "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+    "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+    "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46"
+  },
+  "evidence": {
+    "archive": "short_pulse_comparison_evidence.tar.gz",
+    "bytes": 852688,
+    "sha256": "080f59112df444019fcee9503f6cd1c1a44cee224ee6048753da5d39280fd143",
+    "files": 241,
+    "source_files": 26,
+    "frozen_input_files": 70,
+    "retained_engineering_attempts": 1,
+    "simulation_executions": 12,
+    "paired_cases": 6,
+    "observer_negative_controls": 108,
+    "restoration_receipt": "short_pulse_comparison_verification.json",
+    "restoration_receipt_sha256": "02a34bec1827ec62da3d8a686acfbaf8e1f88ac12f267bc96ebc9c5ecd9e2457"
+  },
+  "limits": [
+    "Open-loop RTL replay; original Linux source results remain unchanged.",
+    "No new coupled Linux execution, routed replay, SDF delays or silicon measurements.",
+    "No demonstrated concurrency, debugging, productivity or preference advantage.",
+    "Native clock settings and program occupancy do not rank physical performance or hardware cost.",
+    "Runtime reused from the documented fresh dependency build; no dependency rebuild this turn."
+  ]
+}

@@ -1,0 +1,29 @@
+make: Entering directory '/work/build/flex-continuous-e0-05'
+rm -f /work/build/flex-continuous-e0-05/results.xml
+"make" -f Makefile /work/build/flex-continuous-e0-05/results.xml
+make[1]: Entering directory '/work/build/flex-continuous-e0-05'
+mkdir -p /work/build/flex-continuous-e0-05/sim_build
+/opt/oss-cad-suite/bin/iverilog -o /work/build/flex-continuous-e0-05/sim_build/sim.vvp -s tb -g2012 -g2012 -DDESIGN_TOP=tt_um_stephen_ebert_flex -f /work/build/flex-continuous-e0-05/sim_build/cmds.f  /work/experiments/flexibility/rtl/flex_top.v /work/experiments/flexibility/rtl/flex_loader.v /work/experiments/flexibility/rtl/flex_core.v /work/experiments/continuous_board/tb.v
+rm -f /work/build/flex-continuous-e0-05/results.xml
+COCOTB_TEST_MODULES=experiments.continuous_board.bench COCOTB_TESTCASE= COCOTB_TEST_FILTER= COCOTB_TOPLEVEL=tb TOPLEVEL_LANG=verilog \
+         /opt/reviewer/icarus-bin/vvp -M /usr/local/lib/python3.11/site-packages/cocotb/libs -m libcocotbvpi_icarus   /work/build/flex-continuous-e0-05/sim_build/sim.vvp   
+     -.--ns INFO     gpi                                ..mbed/gpi_embed.cpp:93   in _embed_init_python              Using Python 3.11.14 interpreter at /usr/local/bin/python
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:79   in gpi_print_registered_impl       VPI registered
+     0.00ns INFO     cocotb                             Running on Icarus Verilog version 14.0 (devel)
+     0.00ns INFO     cocotb                             Seeding Python random module with supplied seed 20261005
+     0.00ns INFO     cocotb                             Initialized cocotb v2.0.1 from /usr/local/lib/python3.11/site-packages/cocotb
+     0.00ns INFO     cocotb.regression                  pytest not found, install it to enable better AssertionError messages
+     0.00ns INFO     cocotb                             Running tests
+     0.00ns INFO     cocotb.regression                  running experiments.continuous_board.bench.continuous_controller (1/1)
+     1.00ns WARNING  py.warnings                        /work/experiments/continuous_board/bench.py:42: DeprecationWarning: Use `signal.value_change` instead.
+                                                          await Edge(dut.uio_out)
+320184751.00ns INFO     cocotb.regression                  experiments.continuous_board.bench.continuous_controller passed
+320184751.00ns INFO     cocotb.regression                  ******************************************************************************************************************
+                                                           ** TEST                                                      STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                           ******************************************************************************************************************
+                                                           ** experiments.continuous_board.bench.continuous_controller   PASS   320184751.00          14.01   22855044.99  **
+                                                           ******************************************************************************************************************
+                                                           ** TESTS=1 PASS=1 FAIL=0 SKIP=0                                      320184751.00          14.01   22849705.06  **
+                                                           ******************************************************************************************************************
+make[1]: Leaving directory '/work/build/flex-continuous-e0-05'
+make: Leaving directory '/work/build/flex-continuous-e0-05'

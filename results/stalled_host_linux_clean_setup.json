@@ -1,0 +1,44 @@
+{
+  "schema": "stalled-host-clean-setup-evidence-v1",
+  "binding": {
+    "schema": "stalled-host-clean-setup-binding-v1",
+    "status": "verified",
+    "dependency_commit": "c23ef8aecb6926b8cb5cf50fa44df7f374e9a855",
+    "recovery_commit": "896934c6304dca89d082ebb9a4922c88e9a0f0d5",
+    "dependency_completion_sha256": "bd44ad931111c485f4c5a7368816a37b8f9718110504c89bb2a93942eef11d96",
+    "runtime_image": "sha256:92d326dc2de358160ce738faaa34195b69c66a04c8993d04bf71a0fb74e5758b",
+    "kernel_volume": "protocol-release-319d6ca32afa-kernel",
+    "wrapper_receipt_sha256": "8b529875e96da5d3eeef40a36043842901bd1e4cdeff8c6a7a4dc7d780ffa1b5",
+    "freeze_sha256": "3fab87b37782f723cbdb381343aa89a3d61933288a5db0d8ec300929a0b0ca8b",
+    "linux_archive_sha256": "b25644cab4e97bc2afb9a9bcff361db5dabf8a75200e7277e609da5beee68914",
+    "fresh_dependency_phase_count": 25,
+    "linux_cases": 2,
+    "observer_controls": 22,
+    "limits": [
+      "Retained local receipts and hashes are not external attestation.",
+      "Restoration does not rebuild runtimes, compile a kernel, simulate RTL or boot Linux.",
+      "Images, kernel source archives, modules, guests and initramfs binaries are omitted and their bytes are not rechecked.",
+      "The simulator suite is a freshly downloaded pinned prebuilt archive, not a simulator source compilation.",
+      "Historical dependency observations are not reaudited; recovery wire observations are checked by the separate Linux packet verifier."
+    ]
+  },
+  "exporter": {
+    "path": "tools/stalled_host_clean_setup_evidence.py",
+    "sha256": "5eba2fb494cc9520411bd18f15ad05c346c1b19bfa14d3d5faec8e40492eb230",
+    "execution_checkout_sha256": "1f2f25721bb74156c0df82e22071e1345585aa070e1800fcac0b55f527605445",
+    "finalized_after_execution": true,
+    "scope": "Setup receipt verifier source; executed sources and Linux observation packet retain their original identities."
+  },
+  "evidence": {
+    "archive": "stalled_host_linux_clean_setup.tar.gz",
+    "sha256": "0969abbae24c0df21cc7e041da3a47879e7902080a348e51aca820019ba0c5f6",
+    "bytes": 787078,
+    "files": 124
+  },
+  "linux_evidence": {
+    "index": "stalled_host_linux_clean_evidence_index.json",
+    "index_sha256": "643cc978a7b6981e65026f4babff93cae9ab6fb6236127df8fd057ee2c6e2eec",
+    "archive": "stalled_host_linux_clean_evidence.tar.gz",
+    "archive_sha256": "b25644cab4e97bc2afb9a9bcff361db5dabf8a75200e7277e609da5beee68914"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "changes": {
+    "ds1621-121": {
+      "after_errno": 121,
+      "before_mC": -438,
+      "nack_end_ns": 3993880,
+      "recovery_mC": 28000,
+      "removed_ns": 271040,
+      "skipped_registers": [
+        "a2",
+        "a1"
+      ],
+      "trace_sha256": "a1021b7a90dc317cfe516773d6cf19fdcd9094050a6fe4b59afd18c0078f0c73"
+    },
+    "ds1621-6": {
+      "after_errno": 6,
+      "before_mC": 0,
+      "nack_end_ns": 3993880,
+      "recovery_mC": 28000,
+      "removed_ns": 271040,
+      "skipped_registers": [
+        "a2",
+        "a1"
+      ],
+      "trace_sha256": "a1021b7a90dc317cfe516773d6cf19fdcd9094050a6fe4b59afd18c0078f0c73"
+    },
+    "lm77-121": {
+      "after_errno": 121,
+      "before_mC": -7500,
+      "nack_end_ns": 5890280,
+      "recovery_mC": 32000,
+      "removed_ns": 677600,
+      "skipped_registers": [
+        "03",
+        "04",
+        "05",
+        "02",
+        "00"
+      ],
+      "trace_sha256": "b8b428f299dd65e31137c9a2646bdeb0fbc43f003573adcd31bc7e7776e3a9d2"
+    },
+    "lm77-6": {
+      "after_errno": 6,
+      "before_mC": 0,
+      "nack_end_ns": 5890280,
+      "recovery_mC": 32000,
+      "removed_ns": 677600,
+      "skipped_registers": [
+        "03",
+        "04",
+        "05",
+        "02",
+        "00"
+      ],
+      "trace_sha256": "b8b428f299dd65e31137c9a2646bdeb0fbc43f003573adcd31bc7e7776e3a9d2"
+    }
+  },
+  "guests": {
+    "patched": {
+      "guest.cpio.gz": "bdfdeeb235c074abee88796187d15c211c7560760c2fb54c608fc1d5be693b1a",
+      "kernel/.config": "250cdd1467587b2b340e824841a553ad8c1e9714a81ccd9dd628c8e9d8c8f643",
+      "kernel/Image": "3cd9e59301df65264ba739224d4b7152a5f99c7c4bd174b024167a6bd540f1d9"
+    },
+    "stock": {
+      "guest.cpio.gz": "bdfdeeb235c074abee88796187d15c211c7560760c2fb54c608fc1d5be693b1a",
+      "kernel/.config": "250cdd1467587b2b340e824841a553ad8c1e9714a81ccd9dd628c8e9d8c8f643",
+      "kernel/Image": "0575b9d66eaaa0bce2637f5ba24e4c9f882602e5158ff6c36c7667f5e7adeab5"
+    }
+  },
+  "inputs": {
+    "build_repair.sh": "fa79737ea629a333e579b34f8d3c0b7fa4a732cee9a7542fd01031711619bcd4",
+    "patches/ds1621.patch": "aefc6078db80e5c993592e378407f21abd306e27fb6115438cbeb7b4311ab714",
+    "patches/lm77.patch": "f603d7a8bb302c0fa225d5089e89633ccee9768527cc22835fdd472d94e66ce8"
+  },
+  "linux": "6.12.0",
+  "netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "patched": {
+    "alarms": 56,
+    "drivers": 11,
+    "errors": 12,
+    "faults": 56,
+    "marked_reads": 123,
+    "normal_recoveries": 56,
+    "numeric": 44,
+    "transfers_per_model": 264
+  },
+  "patched_sources": {
+    "drivers/hwmon/ds1621.c": "757ef78f69a1e2b1f9063328be07eaee7404f736c871674d679cbc1a268771a3",
+    "drivers/hwmon/lm77.c": "04d582c92345e400b9d1568ab6a5dcfa682f967631c18ffd8a56f85276d4e919"
+  },
+  "stock": {
+    "alarms": 56,
+    "drivers": 11,
+    "errors": 10,
+    "faults": 56,
+    "marked_reads": 123,
+    "normal_recoveries": 56,
+    "numeric": 46,
+    "transfers_per_model": 271
+  },
+  "traces_sha256": "3eb8517a71a14815991465856675e751af923ec9361069c21976ff99df91a7cf"
+}

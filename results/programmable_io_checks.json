@@ -1,0 +1,139 @@
+{
+  "scope": "Top-level RTL simulation with independent cycle model and resolved digital protocol peers; not physical MCU or timing evidence",
+  "recorded_utc": "2026-09-20T21:17:37.989087+00:00",
+  "sources_sha256": {
+    "src/project.v": "0219e0b86b9f9b606421147f8954c1590280523e5dc7bb503e81b0ba85f6d1d8",
+    "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+    "test/test_programmable_output.py": "768dccf71d941a24b9560ffd93661cd2fb73746e49e75ad45e0614485e52bd3d",
+    "test/test_protocol_io.py": "2e9584d42bfed7ba78171908fd674053ab305f2e91dd190050e328ffbe0efb62",
+    "test/test_uart_program.py": "262bb04ad7107007ca4ba14ab9352b7f88261addf50502fd6bf607c3b3837823",
+    "test/test_protocol_program.py": "85e5deb5bc8f3cfec2cde33794b82b486ac5c4f8b8b19a928438f108e61e2e2a",
+    "tools/uart_program.py": "17ea53e92102eb2ea312ca3022d5b11db229e1e68b20dde2fb0e62e954cfcb64",
+    "tools/protocol_program.py": "34f2ccd64301666c9edc547b50023127f4a7ea2cdf6b378d28c0d5195b160c56",
+    "tools/protocol_host.py": "267b2e1c2e59ade6439b6486ac5c482c1e12900b2d9a14796ed4dfc3d0428e5c"
+  },
+  "rtl_test_groups_passed": 15,
+  "rtl_tests": [
+    {
+      "module": "test_programmable_output",
+      "name": "uart_bytes_and_exact_spacing",
+      "simulation_ns": 3983900.0,
+      "passed": true
+    },
+    {
+      "module": "test_programmable_output",
+      "name": "general_instructions_and_fetch_boundaries",
+      "simulation_ns": 475400.0,
+      "passed": true
+    },
+    {
+      "module": "test_programmable_output",
+      "name": "input_pipeline_receive_branches_and_copy",
+      "simulation_ns": 211600.0,
+      "passed": true
+    },
+    {
+      "module": "test_programmable_output",
+      "name": "pause_snapshot_host_registers_and_pin_isolation",
+      "simulation_ns": 8750.0,
+      "passed": true
+    },
+    {
+      "module": "test_programmable_output",
+      "name": "watchdog_wait_pause_refresh_disarm_and_priority",
+      "simulation_ns": 166450.0,
+      "passed": true
+    },
+    {
+      "module": "test_programmable_output",
+      "name": "loader_rejections_staging_and_memory_integrity",
+      "simulation_ns": 58050.0,
+      "passed": true
+    },
+    {
+      "module": "test_programmable_output",
+      "name": "reset_disable_clear_stop_and_pending_priority",
+      "simulation_ns": 32202.0,
+      "passed": true
+    },
+    {
+      "module": "test_protocol_io",
+      "name": "uart_programs_obey_pin_framing",
+      "simulation_ns": 3033700.0,
+      "passed": true
+    },
+    {
+      "module": "test_protocol_io",
+      "name": "spi_full_duplex_and_dependent_response",
+      "simulation_ns": 271900.0,
+      "passed": true
+    },
+    {
+      "module": "test_protocol_io",
+      "name": "i2c_ack_nack_read_and_stretch",
+      "simulation_ns": 1718150.0000000005,
+      "passed": true
+    },
+    {
+      "module": "test_protocol_io",
+      "name": "breakpoint_address_and_second_byte_boundary",
+      "simulation_ns": 140500.0,
+      "passed": true
+    },
+    {
+      "module": "test_protocol_io",
+      "name": "host_loader_rejection_cannot_report_routine_success",
+      "simulation_ns": 23850.0,
+      "passed": true
+    },
+    {
+      "module": "test_protocol_io",
+      "name": "swd_fault_ack_is_bounded_and_recoverable",
+      "simulation_ns": 128550.0,
+      "passed": true
+    },
+    {
+      "module": "test_protocol_io",
+      "name": "transaction_breakpoint_swd_and_watchdog",
+      "simulation_ns": 1380500.0,
+      "passed": true
+    },
+    {
+      "module": "test_protocol_io",
+      "name": "swd_bad_read_parity_does_not_return_data",
+      "simulation_ns": 2230899.999999999,
+      "passed": true
+    }
+  ],
+  "unit_tests_passed": 83,
+  "unit_command": ".venv/bin/python -m pytest -q test/test_uart_program.py test/test_protocol_program.py test/test_physical_reports.py",
+  "lint": "Verilator --lint-only -Wall -Wno-DECLFILENAME passed",
+  "signature_demo": {
+    "program_words": 57,
+    "available_program_words": 64,
+    "prearm_swd_clocks": 623,
+    "prearm_swd_transfers": 12,
+    "held_swd_clocks_including_wait_retry": 671,
+    "held_swd_attempts": 15,
+    "continuous_hold_core_clocks_during_inspection": 12384,
+    "ram_read_while_model_halted": true,
+    "resume_confirmed_before_bus_release": true,
+    "physical_controller_tested": false
+  },
+  "physical_flow": "pending",
+  "i2c_default_timing": {
+    "scope": "ideal digital resolved pins at 20 MHz, read/write with and without stretching; not analog compliance",
+    "half_period_clocks": 100,
+    "standard": "NXP UM10204 revision 7 table 11, Standard-mode",
+    "source": "https://www.nxp.com/docs/en/user-guide/UM10204.pdf",
+    "minimum_observed_ns": {
+      "scl_low": 5100,
+      "scl_high": 5200,
+      "write_period": 10350,
+      "read_period": 10300,
+      "start_hold": 5050,
+      "stop_setup": 5200,
+      "data_setup": 5050
+    }
+  }
+}

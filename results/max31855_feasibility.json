@@ -1,0 +1,73 @@
+{
+  "baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "checks": {
+    "case_counts": {
+      "abort": 1808,
+      "idle": 16,
+      "startup_selected": 120,
+      "valid": 2072,
+      "watchdog": 40
+    },
+    "firmware_words": 53,
+    "isolated_uart_runs": 120,
+    "negative_controls": 4,
+    "peer_uart_words": 20,
+    "positive_sensor_runs": 120,
+    "remaining_words": 75,
+    "saved_output_audit_sha256": "38e8489c05eb0999df0c8a545f314580e120f8cf02c0b8ba6b222ef8536d32c7",
+    "simulations": 244,
+    "snapshot_smoke_simulations": 12,
+    "uart_frames_in_positive_runs": 10704,
+    "unit_tests": 31
+  },
+  "evidence": {
+    "bytes": 5971965,
+    "filename": "max31855_feasibility_evidence.tar.gz",
+    "files": 2033,
+    "inventory_sha256": "caa1f6920a737a181820ea0ef7179059510964de29f222ee0acd5f0e2ba82eba",
+    "sha256": "d64296ef0f4dfa9b657d7560b64fce72f548ce5540cab9710eb2f31814b4b8cb"
+  },
+  "limits": [
+    "Repeated preloaded digital frame; no conversion/analog model or in-frame host service",
+    "Slowed exclusive-bus contract; not datasheet timing conformance",
+    "RTL only; no Linux/application, routed/SDF, electrical or silicon measurement",
+    "Local installed tools; not a fresh dependency installation",
+    "Only one supplied result per image; profiles change between runs",
+    "Restart after watchdog fault not tested; representative digital phases, not metastability coverage",
+    "Snapshot smoke is a subset; saved-output audit rechecks observations and does not rerun RTL"
+  ],
+  "plan_sha256": "c9a7a064fb3c51d7b68d8a8bc6503f9261eb97563122855023eb7ca837b8b9d7",
+  "result_sha256": "0b3e0f9b395c18b51a0d4dd1b9092e654d71d6f9b86752d1c7704a9725028ed3",
+  "retained": [
+    "full qualification and four expected-failing controls",
+    "development subset before host-UI sensitivity correction",
+    "captured-source smoke replay",
+    "unit-test log, verifier and saved-output audit"
+  ],
+  "schema": "max31855-feasibility-index-v1",
+  "source_manifest_sha256": "b684ea1e78f78203edc5b00dbe93aba187851699446a3c4214d966ab5a8412ed",
+  "status": "passed",
+  "timing": {
+    "core_hz": 20000000,
+    "minimum_framing_interval_ns": 3200,
+    "monitor_delay_ns": 1,
+    "observed_watchdog_from_select_ns": [
+      819363,
+      819399
+    ],
+    "phase_offsets_ns": [
+      1,
+      13,
+      27,
+      49
+    ],
+    "release_acceptance_ns": 800,
+    "required_setup_hold_each_ns": 50,
+    "spi_hz": 156250,
+    "watchdog_budget_from_arm_ns": 819200,
+    "worst_observed_release_ns": 299
+  },
+  "verification": "max31855_feasibility_verification.json",
+  "verifier_sha256": "90c027aea50f4345316d380a8c8a9e9d046eb9320d8257c22ded5478e31e5d18",
+  "working_commit": "a3607abcdae8034b8a263486d1b994d723ac61d4"
+}

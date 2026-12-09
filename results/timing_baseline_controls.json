@@ -1,0 +1,291 @@
+{
+  "status": "passed",
+  "source_sha256": {
+    "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+    "src/project.v": "0219e0b86b9f9b606421147f8954c1590280523e5dc7bb503e81b0ba85f6d1d8",
+    "test/tb.v": "81a34c4aeff0a7c68e8d7282dc19ffd03ac11956e2cfe92b0eab86a2875e871f",
+    "test/Makefile": "f069672ed55efcb60ed85362b4f39c564c3383f83e830d399fffa166a21bb692",
+    "test/test_programmable_output.py": "768dccf71d941a24b9560ffd93661cd2fb73746e49e75ad45e0614485e52bd3d",
+    "tools/uart_program.py": "17ea53e92102eb2ea312ca3022d5b11db229e1e68b20dde2fb0e62e954cfcb64",
+    "tools/protocol_program.py": "34f2ccd64301666c9edc547b50023127f4a7ea2cdf6b378d28c0d5195b160c56",
+    "tools/spi_timing_contract.py": "80e7bbff0ce0b2a29c7c0fe2a543c007ffb193bc98856566196f3b292683f577",
+    "tools/program_timing.py": "5cf2adc824a915d314a1ee77a76192107b0693ba77ca2a92940daf960708d5d4",
+    "tools/check_spi_timing.py": "660d6a40aa4c1359b462b2c889c2657c634f228487215df9233b8087526e8c6e",
+    "tools/spi_timing_program.py": "3f17359125d64816ba7ceb5ff3497fefe3e8c58bbca873e805337d812f48a83a",
+    "tools/check_program_timing.py": "afd8db2f3a63311850e2aee25ace21f38fbf9dd951d2a2c9fa1d1957cf2319fb",
+    "test/test_spi_timing_contract.py": "54427596d3168a33e065339b1556c29e5b37aa8f53dae4dd1e590ed84cdc9311",
+    "test/test_uart_timing_contract.py": "9853d9b285d692b609b9f502546d0d29211bdc1a3c6bf67a9cfb064235ad7c90",
+    "tools/check_timing_comparison.py": "aaf3944c1b2535dd41b4df493a066521085663a4d2068d0748f98b94d72f8348",
+    "test/test_uart_timing_baseline.py": "be67ce4d4f0b767e034f73a6d7d454a5423c62bb1b8cbc051e83b5e92f381154"
+  },
+  "controls": {
+    "uart_original": {
+      "contract": {
+        "schema_version": 1,
+        "name": "uart_original",
+        "protocol": "uart_rx",
+        "program": [
+          45056,
+          57600,
+          32772,
+          32768,
+          8206,
+          49159,
+          1,
+          24584,
+          8221,
+          36868,
+          8221,
+          28681,
+          49422,
+          1,
+          53248,
+          0
+        ],
+        "commands": [
+          0,
+          255
+        ],
+        "timing": {
+          "bit_period_units": [
+            480
+          ],
+          "end_guard_clocks": 64
+        },
+        "model": "ideal_two_stage_common_phase"
+      },
+      "contract_sha256": "e8bd8c9e640b5c13c36a91f2dd001bde12428a43739b47e6d8902a54bd9c5733",
+      "expected_contract_satisfied": false,
+      "analysis": {
+        "contract_satisfied": false,
+        "rows": [
+          {
+            "bit_period_units": 480,
+            "bit_period_clocks": 30.0,
+            "phase_cells": 2,
+            "cases": 4,
+            "passed": false,
+            "failed_cases_by_requirement": {
+              "data": 2,
+              "completion": 0,
+              "ownership": 0
+            },
+            "counterexample": {
+              "command": 0,
+              "bit_period_units": 480,
+              "start_phase_ps": 0,
+              "end_guard_clocks": 64,
+              "violated": [
+                "data"
+              ],
+              "expected": {
+                "readback": 128,
+                "paused": true,
+                "fault": false,
+                "released": true,
+                "ownership_ok": true
+              }
+            }
+          }
+        ],
+        "analyzed_cases": 4,
+        "passing_rows": 0,
+        "total_rows": 1,
+        "commands_checked": 2,
+        "all_byte_values": false,
+        "counterexamples": 1,
+        "replay_cases": 1
+      },
+      "baseline": {
+        "wall_seconds": 0.839427,
+        "cases": 4,
+        "artifacts": {
+          "contract.json": "eb1cebd554c95732f791b557e594cb2c2e893c16692070344900b6f0575763af",
+          "rtl-metrics.json": "b6fbe95c86428bd6f9220e2bf74683f41f9259566a17f65409273c2f8eb7626d",
+          "results.xml": "42adfe9fe6156d97754f95c5a057a183641fdfd9457e76b0126174eb5e12e0c2",
+          "simulation.log": "bf5613dd63db1f29b4614065d038528f64c4fc6c4dcf6d889642c81a629758b8"
+        }
+      },
+      "agreement": {
+        "passed": true,
+        "exact_observations_compared": 4,
+        "timing_rows_compared": 1,
+        "observations_sha256": "2976677a90751251f05bef3716337e630250ef18a2696fe811dd8ead3bbb2e23"
+      }
+    },
+    "uart_narrow_fix": {
+      "contract": {
+        "schema_version": 1,
+        "name": "uart_narrow_fix",
+        "protocol": "uart_rx",
+        "program": [
+          45056,
+          57600,
+          32772,
+          32768,
+          8205,
+          49159,
+          1,
+          24584,
+          8219,
+          36868,
+          8219,
+          28681,
+          49422,
+          1,
+          53248,
+          0
+        ],
+        "commands": [
+          0,
+          255
+        ],
+        "timing": {
+          "bit_period_units": [
+            520
+          ],
+          "end_guard_clocks": 64
+        },
+        "model": "ideal_two_stage_common_phase"
+      },
+      "contract_sha256": "2ed9bfb5ffe6917b2f92bf9fe402453a0a5e872447eb32400e31afc696a8627c",
+      "expected_contract_satisfied": false,
+      "analysis": {
+        "contract_satisfied": false,
+        "rows": [
+          {
+            "bit_period_units": 520,
+            "bit_period_clocks": 32.5,
+            "phase_cells": 4,
+            "cases": 8,
+            "passed": false,
+            "failed_cases_by_requirement": {
+              "data": 0,
+              "completion": 4,
+              "ownership": 0
+            },
+            "counterexample": {
+              "command": 0,
+              "bit_period_units": 520,
+              "start_phase_ps": 0,
+              "end_guard_clocks": 64,
+              "violated": [
+                "completion"
+              ],
+              "expected": {
+                "readback": 0,
+                "paused": false,
+                "fault": true,
+                "released": true,
+                "ownership_ok": true
+              }
+            }
+          }
+        ],
+        "analyzed_cases": 8,
+        "passing_rows": 0,
+        "total_rows": 1,
+        "commands_checked": 2,
+        "all_byte_values": false,
+        "counterexamples": 1,
+        "replay_cases": 1
+      },
+      "baseline": {
+        "wall_seconds": 0.944788,
+        "cases": 8,
+        "artifacts": {
+          "contract.json": "bc7b48d68cff241d41192e943cfccc667363e298196773ba751c30a53cb60ad0",
+          "rtl-metrics.json": "22bdfb2f1a3a3d7f5e3b171663c7e760515adcb45a903af06e1f78290d30e875",
+          "results.xml": "fad12b2546593530c3038fc5a20381773c6cd07d9652b02dd1ac32c4b01b5995",
+          "simulation.log": "0c8e682720104b5585a071ab2d55bbe5e43579f3782ebebbf81c242357e1fe29"
+        }
+      },
+      "agreement": {
+        "passed": true,
+        "exact_observations_compared": 8,
+        "timing_rows_compared": 1,
+        "observations_sha256": "c2dcbf226f78972ed1e02954855033485910c2700212dfb93e2507b82abd2af6"
+      }
+    },
+    "uart_checked_revision": {
+      "contract": {
+        "schema_version": 1,
+        "name": "uart_checked_revision",
+        "protocol": "uart_rx",
+        "program": [
+          45056,
+          57600,
+          32772,
+          32768,
+          8205,
+          49159,
+          1,
+          24584,
+          8220,
+          36868,
+          8220,
+          28681,
+          49422,
+          1,
+          53248,
+          0
+        ],
+        "commands": [
+          0,
+          255
+        ],
+        "timing": {
+          "bit_period_units": [
+            512
+          ],
+          "end_guard_clocks": 64
+        },
+        "model": "ideal_two_stage_common_phase"
+      },
+      "contract_sha256": "f367e925d212fc2038fade5da120e4a2264efc0e4a44ea440e7bd39d0d43c573",
+      "expected_contract_satisfied": true,
+      "analysis": {
+        "contract_satisfied": true,
+        "rows": [
+          {
+            "bit_period_units": 512,
+            "bit_period_clocks": 32.0,
+            "phase_cells": 2,
+            "cases": 4,
+            "passed": true,
+            "failed_cases_by_requirement": {
+              "data": 0,
+              "completion": 0,
+              "ownership": 0
+            },
+            "counterexample": null
+          }
+        ],
+        "analyzed_cases": 4,
+        "passing_rows": 1,
+        "total_rows": 1,
+        "commands_checked": 2,
+        "all_byte_values": false,
+        "counterexamples": 0,
+        "replay_cases": 4
+      },
+      "baseline": {
+        "wall_seconds": 0.847412,
+        "cases": 4,
+        "artifacts": {
+          "contract.json": "3c98c9c68924186cb69952c82b5a7cac54132316701c83de0d1af06e93142f8c",
+          "rtl-metrics.json": "d4a1b3813f74b4fda81ecec5377e18588b5ad64e25615b7d628b9d5358496b60",
+          "results.xml": "96ad86e334d8986d8c6bb93d4ec647a709894c33a39aa0ec1aa3fd7b3912422f",
+          "simulation.log": "4e419a1b66dee68f2505c1562336669ebfba12ae5b9c6b2a3dfaa6828240d2d1"
+        }
+      },
+      "agreement": {
+        "passed": true,
+        "exact_observations_compared": 4,
+        "timing_rows_compared": 1,
+        "observations_sha256": "360b6073c27e7a3e8cbb94900a397bb45d805c03c644d16ab0ef4386219866ca"
+      }
+    }
+  },
+  "runner_sha256": "50d9bcf761598363680a15aa6129f601eef092338d621dc9cf38fa9becd08fe6"
+}

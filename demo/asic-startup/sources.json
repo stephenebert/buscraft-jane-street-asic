@@ -1,0 +1,296 @@
+{
+  "review_date": "2026-09-28",
+  "scope": "Read-only primary-source inspection. No device access. No future-shuttle or physical-timing certification. Upstream source not copied into this directory.",
+  "branch_heads_at_review": {
+    "ttihp-verilog-template:cmos5l": "b86a2a781484bcab7ba522dc5de540086695a430",
+    "ttihp-verilog-template:main": "6598bef4d3159f19fe471a2a2225df52e6f5ad25",
+    "tt-multiplexer:ihp-sg13cmos5l": "3e496494ee9f543ec4b84e5e71bdaee25e958ce1",
+    "tt-micropython-firmware:HEAD": "d485c7a9986336024e35d790568fca33be1c5665"
+  },
+  "not_applicable_as_CMOS5L_proof": {
+    "repository": "https://github.com/TinyTapeout/tinytapeout-ihp-26b",
+    "revision": "571b8fb68cf143e31d3e93ee5c862ff941bd2828",
+    "path": "config.yaml",
+    "line": 3,
+    "pdk": "ihp-sg13g2"
+  },
+  "demoboard_additional_line_ranges": {
+    "clock_once": [
+      317,
+      331
+    ],
+    "clock_stop": [
+      394,
+      403
+    ],
+    "first_reset_pulse": [
+      499,
+      505
+    ],
+    "default_enable_order": [
+      531,
+      541
+    ],
+    "configuration_suppression": [
+      521,
+      524
+    ],
+    "clock_pin_accessor": [
+      406,
+      426
+    ],
+    "manual_monitor_initialization": [
+      141,
+      150
+    ]
+  },
+  "official_background": [
+    "https://tinytapeout.com/guides/get-started-demoboard/",
+    "https://tinytapeout.com/specs/pcb/"
+  ],
+  "sources": [
+    {
+      "title": "CMOS5L template interface",
+      "repository": "https://github.com/TinyTapeout/ttihp-verilog-template",
+      "revision": "b86a2a781484bcab7ba522dc5de540086695a430",
+      "path": "src/project.v",
+      "url": "https://github.com/TinyTapeout/ttihp-verilog-template/blob/b86a2a781484bcab7ba522dc5de540086695a430/src/project.v#L14-L16",
+      "raw_url": "https://raw.githubusercontent.com/TinyTapeout/ttihp-verilog-template/b86a2a781484bcab7ba522dc5de540086695a430/src/project.v",
+      "sha256": "743b565c95299d3f7a7a36fbecf62573b495f52b96118d4db2e0656a24c35ef8",
+      "bytes": 912,
+      "lines": [
+        14,
+        16
+      ],
+      "finding": "Active-low reset and enable high while powered; no edge timing promise."
+    },
+    {
+      "title": "CMOS5L template reset test",
+      "repository": "https://github.com/TinyTapeout/ttihp-verilog-template",
+      "revision": "b86a2a781484bcab7ba522dc5de540086695a430",
+      "path": "test/test.py",
+      "url": "https://github.com/TinyTapeout/ttihp-verilog-template/blob/b86a2a781484bcab7ba522dc5de540086695a430/test/test.py#L13-L24",
+      "raw_url": "https://raw.githubusercontent.com/TinyTapeout/ttihp-verilog-template/b86a2a781484bcab7ba522dc5de540086695a430/test/test.py",
+      "sha256": "f75fe7a019ec0666b2705f7962b3a4ce5e4697d7ce18c31e27a1b9e95be66833",
+      "bytes": 1129,
+      "lines": [
+        13,
+        24
+      ],
+      "finding": "Reset is sampled during ten running clock cycles in the supplied digital test."
+    },
+    {
+      "title": "CMOS5L process selection",
+      "repository": "https://github.com/TinyTapeout/ttihp-verilog-template",
+      "revision": "b86a2a781484bcab7ba522dc5de540086695a430",
+      "path": ".github/workflows/gds.yaml",
+      "url": "https://github.com/TinyTapeout/ttihp-verilog-template/blob/b86a2a781484bcab7ba522dc5de540086695a430/.github/workflows/gds.yaml#L16-L19",
+      "raw_url": "https://raw.githubusercontent.com/TinyTapeout/ttihp-verilog-template/b86a2a781484bcab7ba522dc5de540086695a430/.github/workflows/gds.yaml",
+      "sha256": "070480c2c2bc08f9c972161c0f424dc9238a8f3c3c3aafdc67851edd61eadbd3",
+      "bytes": 1007,
+      "lines": [
+        16,
+        19
+      ],
+      "finding": "The cmos5l branch selects ihp-sg13cmos5l."
+    },
+    {
+      "title": "CMOS5L pad mapping",
+      "repository": "https://github.com/TinyTapeout/tt-multiplexer",
+      "revision": "3e496494ee9f543ec4b84e5e71bdaee25e958ce1",
+      "path": "ol2/tt_top/tt_ihp_wrapper.v",
+      "url": "https://github.com/TinyTapeout/tt-multiplexer/blob/3e496494ee9f543ec4b84e5e71bdaee25e958ce1/ol2/tt_top/tt_ihp_wrapper.v#L74-L75",
+      "raw_url": "https://raw.githubusercontent.com/TinyTapeout/tt-multiplexer/3e496494ee9f543ec4b84e5e71bdaee25e958ce1/ol2/tt_top/tt_ihp_wrapper.v",
+      "sha256": "354b488a0d8069db3acdfc88944062ee4754242bdbbeefeabfbe0cfba5ceabd8",
+      "bytes": 4373,
+      "lines": [
+        74,
+        75
+      ],
+      "finding": "Prototype source maps u_clk and u_rst_n to digital input pads."
+    },
+    {
+      "title": "CMOS5L input pad",
+      "repository": "https://github.com/TinyTapeout/tt-multiplexer",
+      "revision": "3e496494ee9f543ec4b84e5e71bdaee25e958ce1",
+      "path": "rtl/tt_ihp_gpio.v",
+      "url": "https://github.com/TinyTapeout/tt-multiplexer/blob/3e496494ee9f543ec4b84e5e71bdaee25e958ce1/rtl/tt_ihp_gpio.v#L112-L119",
+      "raw_url": "https://raw.githubusercontent.com/TinyTapeout/tt-multiplexer/3e496494ee9f543ec4b84e5e71bdaee25e958ce1/rtl/tt_ihp_gpio.v",
+      "sha256": "0c4386b7979e992c8e9be5801cf3a6e9659e26f7228009c8be0a0216ccc7f43d",
+      "bytes": 3047,
+      "lines": [
+        112,
+        119
+      ],
+      "finding": "Input pad instance routes pad to core input; no project-clock synchronizer here."
+    },
+    {
+      "title": "CMOS5L input masking",
+      "repository": "https://github.com/TinyTapeout/tt-multiplexer",
+      "revision": "3e496494ee9f543ec4b84e5e71bdaee25e958ce1",
+      "path": "rtl/tt_ctrl.v",
+      "url": "https://github.com/TinyTapeout/tt-multiplexer/blob/3e496494ee9f543ec4b84e5e71bdaee25e958ce1/rtl/tt_ctrl.v#L246-L259",
+      "raw_url": "https://raw.githubusercontent.com/TinyTapeout/tt-multiplexer/3e496494ee9f543ec4b84e5e71bdaee25e958ce1/rtl/tt_ctrl.v",
+      "sha256": "2d9e7d702f28764a52eab474e2a4f4733eda3d1a486891323287a7cf5b4096a7",
+      "bytes": 7002,
+      "lines": [
+        246,
+        259
+      ],
+      "finding": "Input buses are zero-masked by selection enable."
+    },
+    {
+      "title": "CMOS5L per-module enable",
+      "repository": "https://github.com/TinyTapeout/tt-multiplexer",
+      "revision": "3e496494ee9f543ec4b84e5e71bdaee25e958ce1",
+      "path": "rtl/tt_mux.v",
+      "url": "https://github.com/TinyTapeout/tt-multiplexer/blob/3e496494ee9f543ec4b84e5e71bdaee25e958ce1/rtl/tt_mux.v#L289-L318",
+      "raw_url": "https://raw.githubusercontent.com/TinyTapeout/tt-multiplexer/3e496494ee9f543ec4b84e5e71bdaee25e958ce1/rtl/tt_mux.v",
+      "sha256": "4f3bc7a0a36d209756ec3d2e7a980e545ff904508bcbbafa35ec592cebc72ded",
+      "bytes": 5937,
+      "lines": [
+        289,
+        318
+      ],
+      "finding": "Selection-derived enable gates the module input bus and is sent to the module."
+    },
+    {
+      "title": "CMOS5L module mapping",
+      "repository": "https://github.com/TinyTapeout/tt-multiplexer",
+      "revision": "3e496494ee9f543ec4b84e5e71bdaee25e958ce1",
+      "path": "rtl/tt_user_module.v.mak",
+      "url": "https://github.com/TinyTapeout/tt-multiplexer/blob/3e496494ee9f543ec4b84e5e71bdaee25e958ce1/rtl/tt_user_module.v.mak#L53-L81",
+      "raw_url": "https://raw.githubusercontent.com/TinyTapeout/tt-multiplexer/3e496494ee9f543ec4b84e5e71bdaee25e958ce1/rtl/tt_user_module.v.mak",
+      "sha256": "ed9a774d10ffad1eec3f49939790200f2fa7b659ac566853ce35b6e0f90040cc",
+      "bytes": 2747,
+      "lines": [
+        53,
+        81
+      ],
+      "finding": "Reset and clock belong to the input bus; enable is passed separately."
+    },
+    {
+      "title": "CMOS5L zeroing primitive",
+      "repository": "https://github.com/TinyTapeout/tt-multiplexer",
+      "revision": "3e496494ee9f543ec4b84e5e71bdaee25e958ce1",
+      "path": "rtl/prim_ihp-sg13cmos5l/tt_prim_zbuf.v",
+      "url": "https://github.com/TinyTapeout/tt-multiplexer/blob/3e496494ee9f543ec4b84e5e71bdaee25e958ce1/rtl/prim_ihp-sg13cmos5l/tt_prim_zbuf.v#L21-L43",
+      "raw_url": "https://raw.githubusercontent.com/TinyTapeout/tt-multiplexer/3e496494ee9f543ec4b84e5e71bdaee25e958ce1/rtl/prim_ihp-sg13cmos5l/tt_prim_zbuf.v",
+      "sha256": "11b475e3440a42070b1109768fda4ca96b9544b446f32bc1db9ad45f0606e0d1",
+      "bytes": 627,
+      "lines": [
+        21,
+        43
+      ],
+      "finding": "Zeroing buffer is combinational AND/buffer logic, not reset synchronization."
+    },
+    {
+      "title": "SDK reset, clock, selection callbacks",
+      "repository": "https://github.com/TinyTapeout/tt-micropython-firmware",
+      "revision": "d485c7a9986336024e35d790568fca33be1c5665",
+      "path": "src/ttboard/demoboard.py",
+      "url": "https://github.com/TinyTapeout/tt-micropython-firmware/blob/d485c7a9986336024e35d790568fca33be1c5665/src/ttboard/demoboard.py#L267-L291",
+      "raw_url": "https://raw.githubusercontent.com/TinyTapeout/tt-micropython-firmware/d485c7a9986336024e35d790568fca33be1c5665/src/ttboard/demoboard.py",
+      "sha256": "7e9275c28f68f79ca28a7abfc3f4a746540ac90df9b23ea67fecfc325141d757",
+      "bytes": 24220,
+      "lines": [
+        267,
+        291
+      ],
+      "finding": "reset_project changes pin direction/level; additional relevant ranges recorded below."
+    },
+    {
+      "title": "SDK clock ownership",
+      "repository": "https://github.com/TinyTapeout/tt-micropython-firmware",
+      "revision": "d485c7a9986336024e35d790568fca33be1c5665",
+      "path": "src/ttboard/pins/pins.py",
+      "url": "https://github.com/TinyTapeout/tt-micropython-firmware/blob/d485c7a9986336024e35d790568fca33be1c5665/src/ttboard/pins/pins.py#L279-L290",
+      "raw_url": "https://raw.githubusercontent.com/TinyTapeout/tt-micropython-firmware/d485c7a9986336024e35d790568fca33be1c5665/src/ttboard/pins/pins.py",
+      "sha256": "31d4fa265e52d14e0668afb705be71e88694a59cd3223853ecea2a40b10469b9",
+      "bytes": 11431,
+      "lines": [
+        279,
+        290
+      ],
+      "finding": "project_clk_driven_by_RP2(True) selects output; False selects input."
+    },
+    {
+      "title": "SDK software manual clock",
+      "repository": "https://github.com/TinyTapeout/tt-micropython-firmware",
+      "revision": "d485c7a9986336024e35d790568fca33be1c5665",
+      "path": "src/ttboard/pins/manual_clock.py",
+      "url": "https://github.com/TinyTapeout/tt-micropython-firmware/blob/d485c7a9986336024e35d790568fca33be1c5665/src/ttboard/pins/manual_clock.py#L18-L29",
+      "raw_url": "https://raw.githubusercontent.com/TinyTapeout/tt-micropython-firmware/d485c7a9986336024e35d790568fca33be1c5665/src/ttboard/pins/manual_clock.py",
+      "sha256": "0c85d55b0edb8d9ea3da576778e96a70a03fd035318a9ea7cfdae2eda832f9f0",
+      "bytes": 2732,
+      "lines": [
+        18,
+        29
+      ],
+      "finding": "Version3.3 software button monitor can be disabled; older direct-wired buttons remain an ownership condition."
+    },
+    {
+      "title": "SDK mux selection",
+      "repository": "https://github.com/TinyTapeout/tt-micropython-firmware",
+      "revision": "d485c7a9986336024e35d790568fca33be1c5665",
+      "path": "src/ttboard/project_mux.py",
+      "url": "https://github.com/TinyTapeout/tt-micropython-firmware/blob/d485c7a9986336024e35d790568fca33be1c5665/src/ttboard/project_mux.py#L503-L578",
+      "raw_url": "https://raw.githubusercontent.com/TinyTapeout/tt-micropython-firmware/d485c7a9986336024e35d790568fca33be1c5665/src/ttboard/project_mux.py",
+      "sha256": "4308bbc49e814a4a1c78949acd3ad9b2e856d367722a163dfba2f0a9b52bc096",
+      "bytes": 23923,
+      "lines": [
+        503,
+        578
+      ],
+      "finding": "Mux selection uses separate control pins and optional post-enable configuration callback."
+    },
+    {
+      "title": "SDK mode identity",
+      "repository": "https://github.com/TinyTapeout/tt-micropython-firmware",
+      "revision": "d485c7a9986336024e35d790568fca33be1c5665",
+      "path": "src/ttboard/mode.py",
+      "url": "https://github.com/TinyTapeout/tt-micropython-firmware/blob/d485c7a9986336024e35d790568fca33be1c5665/src/ttboard/mode.py#L7-L10",
+      "raw_url": "https://raw.githubusercontent.com/TinyTapeout/tt-micropython-firmware/d485c7a9986336024e35d790568fca33be1c5665/src/ttboard/mode.py",
+      "sha256": "b3cccff52c9b8dacb1fd214641ede94dfe1098f60a3f22b3c2a6faacee21ab0d",
+      "bytes": 2179,
+      "lines": [
+        7,
+        10
+      ],
+      "finding": "ASIC_RP_CONTROL is1 in the reviewed revision."
+    },
+    {
+      "title": "SDK individual pin directions",
+      "repository": "https://github.com/TinyTapeout/tt-micropython-firmware",
+      "revision": "d485c7a9986336024e35d790568fca33be1c5665",
+      "path": "src/ttboard/pins/standard.py",
+      "url": "https://github.com/TinyTapeout/tt-micropython-firmware/blob/d485c7a9986336024e35d790568fca33be1c5665/src/ttboard/pins/standard.py#L56-L64",
+      "raw_url": "https://raw.githubusercontent.com/TinyTapeout/tt-micropython-firmware/d485c7a9986336024e35d790568fca33be1c5665/src/ttboard/pins/standard.py",
+      "sha256": "c35ba0b121dc388e9cfe5dad03dd5d0c2972a73503238614492e5bc2ec0e910d",
+      "bytes": 4192,
+      "lines": [
+        56,
+        64
+      ],
+      "finding": "StandardPin.mode getter/setter exposes stored direction and initializes the raw pin. Software readback does not certify electrical ownership."
+    }
+  ],
+  "sdk_pin_ownership_additional_ranges": {
+    "project_mux.py:enable_disables_first": [
+      513,
+      534
+    ],
+    "pins.py:safe_bidir": [
+      215,
+      224
+    ],
+    "pins.py:mode_can_leave_UI_as_inputs": [
+      234,
+      251
+    ],
+    "standard.py:explicit_pin_mode": [
+      56,
+      64
+    ]
+  }
+}

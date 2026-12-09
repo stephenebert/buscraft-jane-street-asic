@@ -1,0 +1,257 @@
+{
+  "audit": {
+    "audit_sha256": "cf2d2ac76d64244e1d3fd4d40d98ef4441ad2287b922c95b9aa60c4f7139b9ac",
+    "new_sta_jobs": 6,
+    "periods_meet_recorded_static_constraints": {
+      "25": true,
+      "30": true
+    },
+    "prediction_discrepancies": [],
+    "prediction_tolerance_ns": 0.0001,
+    "predictions_match_within_tolerance": true,
+    "reference_archive_sha256": "43f9a0b8dcf5e4aff69a927067722d5959ead75a4b38542cd2250db0a2c547d1",
+    "reference_rows": [
+      {
+        "corner": "nom_fast_1p32V_m40C",
+        "explicit_register_setup_slack_ns": 44.153824,
+        "flow_register_setup_summary_ns": 49.046783,
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.1434171155761075,
+        "listed_setup_paths_starting_at_input": 1002,
+        "listed_worst_setup_paths": 1002,
+        "period_ns": 50,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 28.50212058154816,
+        "timing_closed_under_recorded_constraints": true
+      },
+      {
+        "corner": "nom_slow_1p08V_125C",
+        "explicit_register_setup_slack_ns": 35.951687,
+        "flow_register_setup_summary_ns": 48.053226,
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.6909463197160405,
+        "listed_setup_paths_starting_at_input": 1002,
+        "listed_worst_setup_paths": 1002,
+        "period_ns": 50,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 26.681607012346458,
+        "timing_closed_under_recorded_constraints": true
+      },
+      {
+        "corner": "nom_typ_1p20V_25C",
+        "explicit_register_setup_slack_ns": 41.142315,
+        "flow_register_setup_summary_ns": 48.691208,
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.34333648007554846,
+        "listed_setup_paths_starting_at_input": 1002,
+        "listed_worst_setup_paths": 1002,
+        "period_ns": 50,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 27.83828002467804,
+        "timing_closed_under_recorded_constraints": true
+      },
+      {
+        "corner": "nom_fast_1p32V_m40C",
+        "explicit_register_setup_slack_ns": 14.153824,
+        "flow_register_setup_summary_ns": 19.046789,
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.1434171155761075,
+        "listed_setup_paths_starting_at_input": 1002,
+        "listed_worst_setup_paths": 1002,
+        "period_ns": 20,
+        "setup_violating_endpoints": 24,
+        "setup_worst_slack_ns": -1.4978747555150054,
+        "timing_closed_under_recorded_constraints": false
+      },
+      {
+        "corner": "nom_slow_1p08V_125C",
+        "explicit_register_setup_slack_ns": 5.951687,
+        "flow_register_setup_summary_ns": 18.053223,
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.6909463197160405,
+        "listed_setup_paths_starting_at_input": 1002,
+        "listed_worst_setup_paths": 1002,
+        "period_ns": 20,
+        "setup_violating_endpoints": 24,
+        "setup_worst_slack_ns": -3.318388324716707,
+        "timing_closed_under_recorded_constraints": false
+      },
+      {
+        "corner": "nom_typ_1p20V_25C",
+        "explicit_register_setup_slack_ns": 11.142316,
+        "flow_register_setup_summary_ns": 18.69121,
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.34333648007554846,
+        "listed_setup_paths_starting_at_input": 1002,
+        "listed_worst_setup_paths": 1002,
+        "period_ns": 20,
+        "setup_violating_endpoints": 24,
+        "setup_worst_slack_ns": -2.1617153123851267,
+        "timing_closed_under_recorded_constraints": false
+      }
+    ],
+    "rows": [
+      {
+        "all_clocks_propagated": true,
+        "corner": "nom_fast_1p32V_m40C",
+        "electrical_violations": {
+          "max_cap": 0,
+          "max_fanout": 0,
+          "max_slew": 0
+        },
+        "explicit_register_setup_slack_ns": 24.153824,
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.1434171155761075,
+        "meets_recorded_static_constraints": true,
+        "period_ns": 30,
+        "prediction_errors_ns": {
+          "explicit_register_setup_slack_ns": 0.0,
+          "hold_worst_slack_ns": 0.0,
+          "setup_worst_slack_ns": 4.884981450459236e-06
+        },
+        "same_annotation_and_constraint_coverage": true,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 8.502125466529606
+      },
+      {
+        "all_clocks_propagated": true,
+        "corner": "nom_slow_1p08V_125C",
+        "electrical_violations": {
+          "max_cap": 0,
+          "max_fanout": 0,
+          "max_slew": 0
+        },
+        "explicit_register_setup_slack_ns": 15.951689,
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.6909463197160405,
+        "meets_recorded_static_constraints": true,
+        "period_ns": 30,
+        "prediction_errors_ns": {
+          "explicit_register_setup_slack_ns": 2.0000000073849833e-06,
+          "hold_worst_slack_ns": 0.0,
+          "setup_worst_slack_ns": 4.88498144246563e-06
+        },
+        "same_annotation_and_constraint_coverage": true,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 6.681611897327904
+      },
+      {
+        "all_clocks_propagated": true,
+        "corner": "nom_typ_1p20V_25C",
+        "electrical_violations": {
+          "max_cap": 0,
+          "max_fanout": 0,
+          "max_slew": 0
+        },
+        "explicit_register_setup_slack_ns": 21.142315,
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.34333648007554846,
+        "meets_recorded_static_constraints": true,
+        "period_ns": 30,
+        "prediction_errors_ns": {
+          "explicit_register_setup_slack_ns": 3.552713678800501e-15,
+          "hold_worst_slack_ns": 0.0,
+          "setup_worst_slack_ns": 4.88498144246563e-06
+        },
+        "same_annotation_and_constraint_coverage": true,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 7.838284909659484
+      },
+      {
+        "all_clocks_propagated": true,
+        "corner": "nom_fast_1p32V_m40C",
+        "electrical_violations": {
+          "max_cap": 0,
+          "max_fanout": 0,
+          "max_slew": 0
+        },
+        "explicit_register_setup_slack_ns": 19.153822,
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.1434171155761075,
+        "meets_recorded_static_constraints": true,
+        "period_ns": 25,
+        "prediction_errors_ns": {
+          "explicit_register_setup_slack_ns": -1.999999998503199e-06,
+          "hold_worst_slack_ns": 0.0,
+          "setup_worst_slack_ns": 3.4416914780344143e-06
+        },
+        "same_annotation_and_constraint_coverage": true,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 3.502124023239633
+      },
+      {
+        "all_clocks_propagated": true,
+        "corner": "nom_slow_1p08V_125C",
+        "electrical_violations": {
+          "max_cap": 0,
+          "max_fanout": 0,
+          "max_slew": 0
+        },
+        "explicit_register_setup_slack_ns": 10.951686,
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.6909463197160405,
+        "meets_recorded_static_constraints": true,
+        "period_ns": 25,
+        "prediction_errors_ns": {
+          "explicit_register_setup_slack_ns": -9.999999992515995e-07,
+          "hold_worst_slack_ns": 0.0,
+          "setup_worst_slack_ns": 3.4416914700408086e-06
+        },
+        "same_annotation_and_constraint_coverage": true,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 1.6816104540379313
+      },
+      {
+        "all_clocks_propagated": true,
+        "corner": "nom_typ_1p20V_25C",
+        "electrical_violations": {
+          "max_cap": 0,
+          "max_fanout": 0,
+          "max_slew": 0
+        },
+        "explicit_register_setup_slack_ns": 16.142315,
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.34333648007554846,
+        "meets_recorded_static_constraints": true,
+        "period_ns": 25,
+        "prediction_errors_ns": {
+          "explicit_register_setup_slack_ns": 3.552713678800501e-15,
+          "hold_worst_slack_ns": 0.0,
+          "setup_worst_slack_ns": 3.4416914695967193e-06
+        },
+        "same_annotation_and_constraint_coverage": true,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 2.8382834663695116
+      }
+    ],
+    "run_result_sha256": "b0ea1890b4695ccc84e8c8fdf0a93b0fc23112e2cc05148d512a413a87a8b9f4",
+    "schema": "clock-margin-audit-v1",
+    "scope": "Existing routed block static re-analysis; supported release remains 20 MHz, with no higher-frequency qualification or Fmax claim",
+    "status": "completed"
+  },
+  "evidence": {
+    "bytes": 15536941,
+    "files": 156,
+    "inventory_sha256": "367f58489715068835a2e8421e1d338b800dbb5fc07f4806ef07dcadc3415d57",
+    "path": "results/clock_margin_evidence.tar.gz",
+    "sha256": "504b3f726d98024abd773a4872397c4453cf8b6d8014a34c51b7807fee97e014"
+  },
+  "limits": [
+    "Six new static analyses of existing layout, not new placement/routing",
+    "Three retained PVT library corners with nominal extractedRC",
+    "No board, SDF or silicon execution",
+    "No exactFmax or higher-frequency release qualification",
+    "Cached original runtime; no freshdependency install tested"
+  ],
+  "production_rtl_changed": false,
+  "required_reference_evidence": {
+    "bytes": 27583485,
+    "files": 182,
+    "inventory_sha256": "cf3039c643acc9c068e2cab4ad8e2b0626e4bac89cda457fcb49903788b4c607",
+    "path": "results/clock_envelope_evidence.tar.gz",
+    "sha256": "43f9a0b8dcf5e4aff69a927067722d5959ead75a4b38542cd2250db0a2c547d1"
+  },
+  "schema": "clock-margin-evidence-v1",
+  "status": "completed",
+  "supported_release_clock_hz": 20000000
+}

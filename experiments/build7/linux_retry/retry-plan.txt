@@ -1,0 +1,12 @@
+Additional standalone control on the same two kernel images
+-----------------------------------------------------------
+The six-phase guest waits for cache expiry after the failure. Test a seventh
+sample by inserting an immediate read after the phase 5 error, tagged phase 6,
+then waiting for expiry before the final read (phase 7). Record the start of
+that retry against phase 5 completion. Keep the simulated adapter independent
+of build status and allow a valid conversion in both phases 6 and 7.
+Hypothesis: the stock driver returns the same false number from cache without
+an adapter transaction. The patched driver retries on the bus immediately,
+returning the correct new data. Record any contrary behavior. Check the
+final read, true zero and true negative values in each boot too. This is a
+guest cache test; virtual elapsed times are not device performance metrics.

@@ -1,0 +1,83 @@
+{
+  "baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "dependency_mode": "Cached pinned runtime/kernel/fixture/guest reused; repaired userspace utility and RTL simulation rebuilt",
+  "development_retained": [
+    "Build attempt01: pinned runtime lacks external patch; exact-context Python patch applier replaces dependency",
+    "Build attempt02: stale expected patched hash while editing parser; rejected before compilation",
+    "Initial successful run before independent lookup receipt binding",
+    "Attempt02 host observer incorrectly used macOS errno values; eight lookup checks failed, all48 executed Linux controls still passed",
+    "Attempt03 passes corrected Linux errno ABI host audit; final run additionally verifies actual initramfs member bytes"
+  ],
+  "evidence": {
+    "archive": "max31855_repair_evidence.tar.gz",
+    "archive_binary_bytes_verified": false,
+    "archive_bytes": 1333569,
+    "archive_case_metrics_equal_to_local": true,
+    "archive_files": 1038,
+    "archive_sha256": "d62eed0d84f59a8c03e76ded93be8fe6898e04c8c5e24534892a1739111613da",
+    "before_report_sha256": "5c88090ee7a6a3b6d4c7e9146a78e8d7a6a29fa2412a22150da02404eb89b63d",
+    "build_receipt_sha256": "e71f7bc99ef608ca5a1e86d6e474054dcdaaa508e2ad573382b048b765a1d20d",
+    "final_source_manifest_sha256": "1bbb83cb0fd21703be9016ea825d62e0cc301f9d64c917a329518997614503a0",
+    "full_local_audit_sha256": "4c7b11dde0a2471af482bf01f2afb070af5e1be9241c4acfb41559e6993597dd",
+    "local_binary_bytes_verified": true,
+    "lookup_controls_sha256": "57372ccf5c6a6d3c394e39a0ae28d96b7a2050ae5b7778fdd13f6c1fea751ebd",
+    "tests_receipt_sha256": "879297c7d8e083fae508394643a5ed93fb936d367e19ef5ca60b80ae693eac7c",
+    "verification": "max31855_repair_verification.json"
+  },
+  "fault_indication": {
+    "generic_fault_rows_without_indicator": 9,
+    "raw_fault_bits_preserved": true,
+    "repaired": false
+  },
+  "generated_utc": "2026-10-28T02:37:52.996539+00:00",
+  "limits": [
+    "Local pinned Linux5.13-rc1 userspace repair, not upstream current-kernel claim",
+    "Fault indication is separate and remains absent in generic display",
+    "Existing guest enable barrier is unchanged; this repair does not address the separate missed-pulse application limitation",
+    "No analog, board, SDF or silicon measurements; simulated time freezes between requests",
+    "No fresh dependency installation; all execution local with Docker networking disabled",
+    "Archive replay verifies saved observations and source/hash consistency; executable and initramfs bytes stay local"
+  ],
+  "linux_revision": "50bdc4d44110acb5f45670227b16b9fbbaf08527",
+  "observations": {
+    "after_prediction_discrepancies": 0,
+    "before_prediction_discrepancies": 7,
+    "both_actual_directory_orders_observed": true,
+    "correctly_scaled_display_rows": 24,
+    "decoded_UART_frames": 208,
+    "direct_fault_rejections": 6,
+    "direct_results": 16,
+    "display_rows": 24,
+    "full_local_audit_checks": 232,
+    "linux_boots": 8,
+    "lookup_controls": 48,
+    "profiles": 8,
+    "raw_and_direct_and_reply_bytes_equal_before_after": true,
+    "raw_fault_scans": 9,
+    "raw_scans": 24,
+    "repair_unit_tests": 16,
+    "sampled_SO_bits": 2048,
+    "spi_reads": 64,
+    "unchanged_original_auditor_unit_tests": 14,
+    "unit_tests": 30
+  },
+  "passed": true,
+  "repair": {
+    "original_helper_sha256": "fa47b930d6f38ac51866a1e02b933909bced1c37ae9cd6ea1d3d5b284f729aab",
+    "original_utility_sha256": "497882a326de64a4c6115be81c240b38f3b4407823ae86c5d269fd69b5f65544",
+    "patch": "experiments/max31855_repair/iio-utils-specific-first.patch",
+    "patch_sha256": "2ca71bcf3dd5beb33823bff8a4abe6460077a59a444555ab463f68a96f58bc06",
+    "patched_helper_sha256": "71645bb8412372c535b2556109c3788d073345cb39e309f5eb6c5246d8a0dd7d",
+    "repaired_utility_sha256": "005a430d0577a197db6ab6b344ab53c7d7b679a15bd30cab241f624d2e6872e6",
+    "unchanged_acquisition_binary_hashes": {
+      "Image": "9b323796f5300a3978520c34f07652392626852a02d1f07488005dbe7233ae86",
+      "config": "a50d0ada971026ba2eba3a3ac38766e314ad477530a461da9d9d37ce3317f507",
+      "guest": "34ecc971efb8ead9ac3896b5aa9f18acee244147066bbf79786e0dfeccab282c",
+      "kernel_fixture.ko": "ca7605c1562b7637a2868479387d75f1a5e4ff132052c9e150d63cba10e4fa58"
+    }
+  },
+  "runtime_image": "sha256:6094a683e318608407abf0742b55c585ce504b9823d9e5c987693d752e04b1b9",
+  "schema": "max31855-userspace-repair-index-v1",
+  "source_head": "d61e8ff212e261822bc056003e0a71059a3290f3",
+  "status": "passed: separate local userspace scale repair; original failures retained"
+}

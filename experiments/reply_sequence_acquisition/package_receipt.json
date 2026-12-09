@@ -1,0 +1,64 @@
+{
+  "archive": "linux-acquisition-evidence.tar.gz",
+  "archive_bytes": 14130687,
+  "archive_local_path": "experiments/reply_sequence_acquisition/evidence/package-01/linux-acquisition-evidence.tar.gz",
+  "archive_sha256": "b764bc64154f8de3c6c2857e02e0c153bc71f01ed34377d722576ddcd27146ca",
+  "files": 426,
+  "omitted": [
+    {
+      "path": "extra-0/rootfs/",
+      "reason": "redundant expanded boot tree; exact boot bytes retained in initramfs.cpio.gz"
+    },
+    {
+      "path": "extra-0/wire/bridge.vvp",
+      "reason": "compiled simulation; source, build command and raw observations retained",
+      "sha256": "c1431ba06ec4ba57ca9fae07972c1095863882ebb34dd8b7f3916b2d129895ce",
+      "size": 203532
+    },
+    {
+      "path": "extra-1/rootfs/",
+      "reason": "redundant expanded boot tree; exact boot bytes retained in initramfs.cpio.gz"
+    },
+    {
+      "path": "extra-1/wire/bridge.vvp",
+      "reason": "compiled simulation; source, build command and raw observations retained",
+      "sha256": "25fc03f86d1803af84b28114fbacae6308652a3651d10df7279bf1f1af55982f",
+      "size": 203532
+    },
+    {
+      "path": "extra-7/rootfs/",
+      "reason": "redundant expanded boot tree; exact boot bytes retained in initramfs.cpio.gz"
+    },
+    {
+      "path": "extra-7/wire/bridge.vvp",
+      "reason": "compiled simulation; source, build command and raw observations retained",
+      "sha256": "447a28ffe8f5f285cbf69f90f63ddc1b1abfdf5dc833bdd544758c07f77c31b1",
+      "size": 203532
+    },
+    {
+      "path": "missing-arm-control/rootfs/",
+      "reason": "redundant expanded boot tree; exact boot bytes retained in initramfs.cpio.gz"
+    },
+    {
+      "path": "missing-arm-control/wire/bridge.vvp",
+      "reason": "compiled simulation; source, build command and raw observations retained",
+      "sha256": "b7ebea1ab7ee3decad42d66724a98c3082b94112df0203b1f478f2b3c3c2d265",
+      "size": 203544
+    },
+    {
+      "path": "no-advance-control/rootfs/",
+      "reason": "redundant expanded boot tree; exact boot bytes retained in initramfs.cpio.gz"
+    },
+    {
+      "path": "no-advance-control/wire/bridge.vvp",
+      "reason": "compiled simulation; source, build command and raw observations retained",
+      "sha256": "a496a811e7b1b7dd22a771e32482b42711999dd444096d8416747ed7145fc9d2",
+      "size": 203543
+    }
+  ],
+  "packet_manifest_sha256": "677ca8fdc3656b1281977b10a5055a2238a16d801a279de7caec654dc76d1ce1",
+  "repository_archive": "results/reply_sequence_acquisition_20261030_evidence.tar.gz",
+  "restore_verifier": "review-tools/experiments/reply_sequence_acquisition/verify.py --review-completed-attempt",
+  "restored_verification_sha256": "0d768692fda75310a45763f2919d5955df41659254ea2dbd49706a08ea1e436e",
+  "status": "passed"
+}

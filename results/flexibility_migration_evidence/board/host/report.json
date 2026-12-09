@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "command": [
+    "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "-m",
+    "unittest",
+    "experiments.linux_host_bridge.test_host",
+    "-v"
+  ],
+  "exit": 0,
+  "tests": 24,
+  "hardware_profiles": {
+    "legacy-v1": [
+      0
+    ],
+    "flex-v2": [
+      0,
+      1
+    ]
+  },
+  "python": "3.9.6 (default, Apr 30 2025, 02:07:17) \n[Clang 17.0.0 (clang-1700.0.13.5)]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "physical_execution": false,
+  "sources": {
+    "experiments/linux_host_bridge/host.py": "f92759f8b1dd7dccd410f631f94d26dc34d577cfb4ac794fa9ab54beb8b4565c",
+    "experiments/linux_host_bridge/test_host.py": "b321386090a793d6c99ef83ee425db2c0fa422825851a8cb5c752fa1ab600d9d",
+    "experiments/linux_host_bridge/verify.py": "a4a18dc674be697935eaf5bf48e18d034086d2bd036be3b6955ec06f4f7e2bfb",
+    "experiments/linux_host_bridge/program.json": "d1e83a0bfe7845684cc65f0524f4b128fc5feca5b2fca0210d568a6b6c001d00",
+    "experiments/linux_host_bridge/tt_linux_bridge.c": "fb323839dd933d078c3fed1ccb01eeabec0e17c0bf88775a7c86f6366b6ac2f0",
+    "experiments/linux_host_bridge/bridge_protocol.h": "7fda1fde6009e75fd9132f3a625c8cfda72358e0843beb44f71b2c821a2ff982",
+    "experiments/linux_host_bridge/abi.c": "d24e655975f5e6b7fadae51353017da5c51976a3e238e9b1fb9458a0938aa830",
+    "experiments/linux_host_bridge/tt-linux-bridge-overlay.dts": "a08a64883cd980933cb612ab5887725fff7644846d1e11df20649e4e61542ce7"
+  }
+}

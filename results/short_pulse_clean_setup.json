@@ -1,0 +1,52 @@
+{
+  "schema": "short-pulse-clean-setup-evidence-v1",
+  "binding": {
+    "schema": "short-pulse-clean-setup-binding-v1",
+    "status": "verified",
+    "dependency_commit": "c23ef8aecb6926b8cb5cf50fa44df7f374e9a855",
+    "recipe_commit": "e33eb3da00f7c28ad5b237d333f464c6a1647e96",
+    "dependency_completion_sha256": "c1b85b0ff34f0ad82aad72ae5c16f634b4f9c62cbf66a40e2c68a042044bc107",
+    "runtime_image": "sha256:001a5f02271f00a6b9dc994eac27a76957695e1c2fa6b195137a0df80e32a97e",
+    "kernel_volume": "protocol-release-dfb33d42417d-kernel",
+    "recipe_audit_sha256": "d7b837bb1e34e83584732647244f6687e028f69359845675d8a1af764bdf5edd",
+    "recipe_source_manifest_sha256": "9bae8afbe4480e04155f12674997c86caa1eadfb32bd4c2598d006c64ac790d9",
+    "fresh_dependency_phase_count": 25,
+    "recipe_exit_code": 2,
+    "recipe_outcomes": [
+      {
+        "driver": "complete_fix",
+        "case": "required-1500us",
+        "outcome": "mismatch",
+        "notifications": 0
+      },
+      {
+        "driver": "complete_fix",
+        "case": "required-1800us",
+        "outcome": "matched",
+        "notifications": 1
+      },
+      {
+        "driver": "old",
+        "case": "observe-late-1800us",
+        "outcome": "observed_only",
+        "notifications": 1
+      }
+    ],
+    "uart_pairs_reported": 3,
+    "limits": [
+      "Retained local receipts and hashes are not external attestation.",
+      "No simulation, kernel build or runtime build is rerun by this verifier.",
+      "Runtime images, kernel archives, binaries, Git clones and full legacy raw observations are omitted; their bytes are not rechecked.",
+      "The simulator suite is a freshly downloaded pinned prebuilt archive, not a simulator source compilation.",
+      "The dependency reviewer source is read-only; its disposable Linux clone permits generated build products and checks tracked bytes afterward.",
+      "The recipe source and dependency mounts are read-only; only its new output is writable.",
+      "The retained recipe audit reports three UART comparisons; this setup verifier does not re-audit public wire observations."
+    ]
+  },
+  "evidence": {
+    "archive": "short_pulse_clean_setup_evidence.tar.gz",
+    "bytes": 506690,
+    "sha256": "ad93c0d286c0c3ebf94c4c973302eb126a76660c85eb71499dd2a824f0fa59d9",
+    "files": 108
+  }
+}

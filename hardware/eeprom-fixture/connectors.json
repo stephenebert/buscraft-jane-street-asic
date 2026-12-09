@@ -1,0 +1,902 @@
+{
+  "schema": "eeprom-fixture-connectors-v1",
+  "status": "design_only_not_measured",
+  "based_on": {
+    "path": "demo/eeprom-bringup/wiring.json",
+    "sha256": "865f0fb96fa643662388feba3147f3d17f75ce44b446aadf0f3677cddb7726f6"
+  },
+  "connectors": [
+    {
+      "role": "host",
+      "positions": 37,
+      "rows": 2,
+      "board_half": "BRKEAD37F-R",
+      "harness_half": "BRKEAD37M-T",
+      "contacts": [
+        {
+          "pin": 1,
+          "net": "loader_data[0]",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 0,
+            "physical_pin": 1,
+            "mode": "push_pull_output"
+          }
+        },
+        {
+          "pin": 2,
+          "net": "loader_data[1]",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 1,
+            "physical_pin": 2,
+            "mode": "push_pull_output"
+          }
+        },
+        {
+          "pin": 3,
+          "net": "loader_data[2]",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 2,
+            "physical_pin": 4,
+            "mode": "push_pull_output"
+          }
+        },
+        {
+          "pin": 4,
+          "net": "loader_data[3]",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 3,
+            "physical_pin": 5,
+            "mode": "push_pull_output"
+          }
+        },
+        {
+          "pin": 5,
+          "net": "loader_data[4]",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 4,
+            "physical_pin": 6,
+            "mode": "push_pull_output"
+          }
+        },
+        {
+          "pin": 6,
+          "net": "loader_data[5]",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 5,
+            "physical_pin": 7,
+            "mode": "push_pull_output"
+          }
+        },
+        {
+          "pin": 7,
+          "net": "loader_data[6]",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 6,
+            "physical_pin": 9,
+            "mode": "push_pull_output"
+          }
+        },
+        {
+          "pin": 8,
+          "net": "loader_data[7]",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 7,
+            "physical_pin": 10,
+            "mode": "push_pull_output"
+          }
+        },
+        {
+          "pin": 9,
+          "net": "loader_request",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 8,
+            "physical_pin": 11,
+            "mode": "push_pull_output"
+          }
+        },
+        {
+          "pin": 10,
+          "net": "loader_command[0]",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 9,
+            "physical_pin": 12,
+            "mode": "push_pull_output"
+          }
+        },
+        {
+          "pin": 11,
+          "net": "loader_command[1]",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 10,
+            "physical_pin": 14,
+            "mode": "push_pull_output"
+          }
+        },
+        {
+          "pin": 12,
+          "net": "loader_acknowledge",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 11,
+            "physical_pin": 15,
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 13,
+          "net": "status[0]",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 12,
+            "physical_pin": 16,
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 14,
+          "net": "status[1]",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 13,
+            "physical_pin": 17,
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 15,
+          "net": "status[2]",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 14,
+            "physical_pin": 19,
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 16,
+          "net": "status[3]",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 15,
+            "physical_pin": 20,
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 17,
+          "net": "status[4]",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 16,
+            "physical_pin": 21,
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 18,
+          "net": "status[5]",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 17,
+            "physical_pin": 22,
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 19,
+          "net": "status[6]",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 18,
+            "physical_pin": 24,
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 20,
+          "net": "status[7]",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 19,
+            "physical_pin": 25,
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 21,
+          "net": "reset_n",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 20,
+            "physical_pin": 26,
+            "mode": "push_pull_output"
+          }
+        },
+        {
+          "pin": 22,
+          "net": "trigger",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 21,
+            "physical_pin": 27,
+            "mode": "push_pull_output"
+          }
+        },
+        {
+          "pin": 23,
+          "net": "done",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 22,
+            "physical_pin": 29,
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 24,
+          "net": "sda",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 26,
+            "physical_pin": 31,
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 25,
+          "net": "scl",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 27,
+            "physical_pin": 32,
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 26,
+          "net": "clock_probe",
+          "board_endpoint": {
+            "device": "host",
+            "gpio": 28,
+            "physical_pin": 34,
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 27,
+          "net": "pullup_3v3",
+          "board_endpoint": {
+            "device": "host",
+            "physical_pin": 36,
+            "pin_name": "3V3_OUT",
+            "mode": "power_source"
+          }
+        }
+      ],
+      "unused_pins": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "shell": "unconnected; not a ground conductor"
+    },
+    {
+      "role": "fpga",
+      "positions": 25,
+      "rows": 2,
+      "board_half": "BRKEAD25F-R",
+      "harness_half": "BRKEAD25M-T",
+      "contacts": [
+        {
+          "pin": 1,
+          "net": "loader_data[0]",
+          "board_endpoint": {
+            "device": "fpga",
+            "fpga_signal": "loader_data[0]",
+            "board_net": "GP0",
+            "ball": "B11",
+            "header": "J1",
+            "schematic_female_angled_pin": 6,
+            "male_vertical_pin": 5,
+            "bank": "0",
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 2,
+          "net": "loader_data[1]",
+          "board_endpoint": {
+            "device": "fpga",
+            "fpga_signal": "loader_data[1]",
+            "board_net": "GN0",
+            "ball": "C11",
+            "header": "J1",
+            "schematic_female_angled_pin": 5,
+            "male_vertical_pin": 6,
+            "bank": "0",
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 3,
+          "net": "loader_data[2]",
+          "board_endpoint": {
+            "device": "fpga",
+            "fpga_signal": "loader_data[2]",
+            "board_net": "GP1",
+            "ball": "A10",
+            "header": "J1",
+            "schematic_female_angled_pin": 8,
+            "male_vertical_pin": 7,
+            "bank": "0",
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 4,
+          "net": "loader_data[3]",
+          "board_endpoint": {
+            "device": "fpga",
+            "fpga_signal": "loader_data[3]",
+            "board_net": "GN1",
+            "ball": "A11",
+            "header": "J1",
+            "schematic_female_angled_pin": 7,
+            "male_vertical_pin": 8,
+            "bank": "0",
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 5,
+          "net": "loader_data[4]",
+          "board_endpoint": {
+            "device": "fpga",
+            "fpga_signal": "loader_data[4]",
+            "board_net": "GP2",
+            "ball": "A9",
+            "header": "J1",
+            "schematic_female_angled_pin": 10,
+            "male_vertical_pin": 9,
+            "bank": "0",
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 6,
+          "net": "loader_data[5]",
+          "board_endpoint": {
+            "device": "fpga",
+            "fpga_signal": "loader_data[5]",
+            "board_net": "GN2",
+            "ball": "B10",
+            "header": "J1",
+            "schematic_female_angled_pin": 9,
+            "male_vertical_pin": 10,
+            "bank": "0",
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 7,
+          "net": "loader_data[6]",
+          "board_endpoint": {
+            "device": "fpga",
+            "fpga_signal": "loader_data[6]",
+            "board_net": "GP3",
+            "ball": "B9",
+            "header": "J1",
+            "schematic_female_angled_pin": 12,
+            "male_vertical_pin": 11,
+            "bank": "0",
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 8,
+          "net": "loader_data[7]",
+          "board_endpoint": {
+            "device": "fpga",
+            "fpga_signal": "loader_data[7]",
+            "board_net": "GN3",
+            "ball": "C10",
+            "header": "J1",
+            "schematic_female_angled_pin": 11,
+            "male_vertical_pin": 12,
+            "bank": "0",
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 9,
+          "net": "loader_request",
+          "board_endpoint": {
+            "device": "fpga",
+            "fpga_signal": "loader_request",
+            "board_net": "GP4",
+            "ball": "A7",
+            "header": "J1",
+            "schematic_female_angled_pin": 14,
+            "male_vertical_pin": 13,
+            "bank": "0",
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 10,
+          "net": "loader_command[0]",
+          "board_endpoint": {
+            "device": "fpga",
+            "fpga_signal": "loader_command[0]",
+            "board_net": "GN4",
+            "ball": "A8",
+            "header": "J1",
+            "schematic_female_angled_pin": 13,
+            "male_vertical_pin": 14,
+            "bank": "0",
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 11,
+          "net": "loader_command[1]",
+          "board_endpoint": {
+            "device": "fpga",
+            "fpga_signal": "loader_command[1]",
+            "board_net": "GP5",
+            "ball": "C8",
+            "header": "J1",
+            "schematic_female_angled_pin": 16,
+            "male_vertical_pin": 15,
+            "bank": "0",
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 12,
+          "net": "loader_acknowledge",
+          "board_endpoint": {
+            "device": "fpga",
+            "fpga_signal": "loader_acknowledge",
+            "board_net": "GN5",
+            "ball": "B8",
+            "header": "J1",
+            "schematic_female_angled_pin": 15,
+            "male_vertical_pin": 16,
+            "bank": "0",
+            "mode": "push_pull_output"
+          }
+        },
+        {
+          "pin": 13,
+          "net": "status[0]",
+          "board_endpoint": {
+            "device": "fpga",
+            "fpga_signal": "status[0]",
+            "board_net": "GP6",
+            "ball": "C6",
+            "header": "J1",
+            "schematic_female_angled_pin": 18,
+            "male_vertical_pin": 17,
+            "bank": "0",
+            "mode": "push_pull_output"
+          }
+        },
+        {
+          "pin": 14,
+          "net": "status[1]",
+          "board_endpoint": {
+            "device": "fpga",
+            "fpga_signal": "status[1]",
+            "board_net": "GN6",
+            "ball": "C7",
+            "header": "J1",
+            "schematic_female_angled_pin": 17,
+            "male_vertical_pin": 18,
+            "bank": "0",
+            "mode": "push_pull_output"
+          }
+        },
+        {
+          "pin": 15,
+          "net": "status[2]",
+          "board_endpoint": {
+            "device": "fpga",
+            "fpga_signal": "status[2]",
+            "board_net": "GP7",
+            "ball": "A6",
+            "header": "J1",
+            "schematic_female_angled_pin": 24,
+            "male_vertical_pin": 23,
+            "bank": "0",
+            "mode": "push_pull_output"
+          }
+        },
+        {
+          "pin": 16,
+          "net": "status[3]",
+          "board_endpoint": {
+            "device": "fpga",
+            "fpga_signal": "status[3]",
+            "board_net": "GN7",
+            "ball": "B6",
+            "header": "J1",
+            "schematic_female_angled_pin": 23,
+            "male_vertical_pin": 24,
+            "bank": "0",
+            "mode": "push_pull_output"
+          }
+        },
+        {
+          "pin": 17,
+          "net": "status[4]",
+          "board_endpoint": {
+            "device": "fpga",
+            "fpga_signal": "status[4]",
+            "board_net": "GP8",
+            "ball": "A4",
+            "header": "J1",
+            "schematic_female_angled_pin": 26,
+            "male_vertical_pin": 25,
+            "bank": "7",
+            "mode": "push_pull_output"
+          }
+        },
+        {
+          "pin": 18,
+          "net": "status[5]",
+          "board_endpoint": {
+            "device": "fpga",
+            "fpga_signal": "status[5]",
+            "board_net": "GN8",
+            "ball": "A5",
+            "header": "J1",
+            "schematic_female_angled_pin": 25,
+            "male_vertical_pin": 26,
+            "bank": "7",
+            "mode": "push_pull_output"
+          }
+        },
+        {
+          "pin": 19,
+          "net": "status[6]",
+          "board_endpoint": {
+            "device": "fpga",
+            "fpga_signal": "status[6]",
+            "board_net": "GP9",
+            "ball": "A2",
+            "header": "J1",
+            "schematic_female_angled_pin": 28,
+            "male_vertical_pin": 27,
+            "bank": "7",
+            "mode": "push_pull_output"
+          }
+        },
+        {
+          "pin": 20,
+          "net": "status[7]",
+          "board_endpoint": {
+            "device": "fpga",
+            "fpga_signal": "status[7]",
+            "board_net": "GN9",
+            "ball": "B1",
+            "header": "J1",
+            "schematic_female_angled_pin": 27,
+            "male_vertical_pin": 28,
+            "bank": "7",
+            "mode": "push_pull_output"
+          }
+        },
+        {
+          "pin": 21,
+          "net": "reset_n",
+          "board_endpoint": {
+            "device": "fpga",
+            "fpga_signal": "reset_n",
+            "board_net": "GP10",
+            "ball": "C4",
+            "header": "J1",
+            "schematic_female_angled_pin": 30,
+            "male_vertical_pin": 29,
+            "bank": "7",
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 22,
+          "net": "clock_probe",
+          "board_endpoint": {
+            "device": "fpga",
+            "fpga_signal": "clock_probe",
+            "board_net": "GN10",
+            "ball": "B4",
+            "header": "J1",
+            "schematic_female_angled_pin": 29,
+            "male_vertical_pin": 30,
+            "bank": "7",
+            "mode": "push_pull_output"
+          }
+        },
+        {
+          "pin": 23,
+          "net": "sda",
+          "board_endpoint": {
+            "device": "fpga",
+            "fpga_signal": "sda",
+            "board_net": "GP18",
+            "ball": "H18",
+            "header": "J2",
+            "schematic_female_angled_pin": 14,
+            "male_vertical_pin": 13,
+            "bank": "2",
+            "mode": "open_drain"
+          }
+        },
+        {
+          "pin": 24,
+          "net": "scl",
+          "board_endpoint": {
+            "device": "fpga",
+            "fpga_signal": "scl",
+            "board_net": "GN18",
+            "ball": "H17",
+            "header": "J2",
+            "schematic_female_angled_pin": 13,
+            "male_vertical_pin": 14,
+            "bank": "2",
+            "mode": "open_drain"
+          }
+        }
+      ],
+      "unused_pins": [
+        25
+      ],
+      "shell": "unconnected; not a ground conductor"
+    },
+    {
+      "role": "recorder",
+      "positions": 15,
+      "rows": 2,
+      "board_half": "BRKEAD15F-R",
+      "harness_half": "BRKEAD15M-T",
+      "contacts": [
+        {
+          "pin": 1,
+          "net": "sda",
+          "board_endpoint": {
+            "device": "recorder",
+            "gpio": 0,
+            "physical_pin": 1,
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 2,
+          "net": "scl",
+          "board_endpoint": {
+            "device": "recorder",
+            "gpio": 1,
+            "physical_pin": 2,
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 3,
+          "net": "trigger",
+          "board_endpoint": {
+            "device": "recorder",
+            "gpio": 2,
+            "physical_pin": 4,
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 4,
+          "net": "clock_probe",
+          "board_endpoint": {
+            "device": "recorder",
+            "gpio": 3,
+            "physical_pin": 5,
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 5,
+          "net": "done",
+          "board_endpoint": {
+            "device": "recorder",
+            "gpio": 4,
+            "physical_pin": 6,
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 6,
+          "net": "loader_request",
+          "board_endpoint": {
+            "device": "recorder",
+            "gpio": 5,
+            "physical_pin": 7,
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 7,
+          "net": "loader_acknowledge",
+          "board_endpoint": {
+            "device": "recorder",
+            "gpio": 6,
+            "physical_pin": 9,
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 8,
+          "net": "reset_n",
+          "board_endpoint": {
+            "device": "recorder",
+            "gpio": 7,
+            "physical_pin": 10,
+            "mode": "input"
+          }
+        }
+      ],
+      "unused_pins": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "shell": "unconnected; not a ground conductor"
+    },
+    {
+      "role": "controller",
+      "positions": 9,
+      "rows": 2,
+      "board_half": "BRKEAD9F-R",
+      "harness_half": "BRKEAD9M-T",
+      "contacts": [
+        {
+          "pin": 1,
+          "net": "trigger",
+          "board_endpoint": {
+            "device": "controller",
+            "gpio": 2,
+            "physical_pin": 4,
+            "mode": "input"
+          }
+        },
+        {
+          "pin": 2,
+          "net": "done",
+          "board_endpoint": {
+            "device": "controller",
+            "gpio": 3,
+            "physical_pin": 5,
+            "mode": "push_pull_output"
+          }
+        },
+        {
+          "pin": 3,
+          "net": "sda",
+          "board_endpoint": {
+            "device": "controller",
+            "gpio": 4,
+            "physical_pin": 6,
+            "mode": "open_drain"
+          }
+        },
+        {
+          "pin": 4,
+          "net": "scl",
+          "board_endpoint": {
+            "device": "controller",
+            "gpio": 5,
+            "physical_pin": 7,
+            "mode": "open_drain"
+          }
+        }
+      ],
+      "unused_pins": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "shell": "unconnected; not a ground conductor"
+    }
+  ],
+  "grounds": [
+    {
+      "device": "host",
+      "physical_pin": 3,
+      "pin_name": "GND",
+      "mode": "ground"
+    },
+    {
+      "device": "controller",
+      "physical_pin": 3,
+      "pin_name": "GND",
+      "mode": "ground"
+    },
+    {
+      "device": "recorder",
+      "physical_pin": 3,
+      "pin_name": "GND",
+      "mode": "ground"
+    },
+    {
+      "device": "fpga",
+      "header": "J1",
+      "schematic_female_angled_pin": 3,
+      "male_vertical_pin": 4,
+      "board_net": "GND",
+      "mode": "ground"
+    },
+    {
+      "device": "fpga",
+      "header": "J2",
+      "schematic_female_angled_pin": 3,
+      "male_vertical_pin": 4,
+      "board_net": "GND",
+      "mode": "ground"
+    }
+  ],
+  "resistors": [
+    {
+      "id": "R_SDA",
+      "ohms": 4700,
+      "side": "harness",
+      "net_a": "pullup_3v3",
+      "net_b": "sda"
+    },
+    {
+      "id": "R_SCL",
+      "ohms": 4700,
+      "side": "harness",
+      "net_a": "pullup_3v3",
+      "net_b": "scl"
+    },
+    {
+      "id": "R_RESET",
+      "ohms": 10000,
+      "side": "fpga",
+      "net_a": "reset_n",
+      "net_b": "ground"
+    }
+  ],
+  "operating_contract": {
+    "separate_fixed_ground": true,
+    "all_four_signals_isolated_for_power_or_programming": true,
+    "mate_signals_only_all_boards_powered_and_images_idle": true,
+    "no_individual_live_wire_moves": true
+  },
+  "assembly_limits": [
+    "Contact numbers refer to printed terminal labels, not a presumed visual left-to-right mating face.",
+    "FPGA header adapter/cable depends on the actual fitted header. The original two alternative numbering conventions are preserved.",
+    "The v3.1.8 source review is an explicitly separate compatibility record; historical v3.1.7 qualification is unchanged.",
+    "No physical wiring, connector fit, continuity, rail voltage, signal integrity or timing measurement."
+  ]
+}

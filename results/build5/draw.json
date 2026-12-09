@@ -1,0 +1,33 @@
+{
+  "retrieved_utc": "2026-12-05T21:09:51.944160+00:00",
+  "responses": [
+    {
+      "url": "https://api.drand.sh/v2/beacons/quicknet/rounds/34567203",
+      "response": {
+        "round": 34567203,
+        "signature": "a6ba58f55fbaf14ade8ebbcc32a69841fe84190a0944db9ba377d66f00720a7f4ce0eadc675abe4f7fca156c05b2219d"
+      }
+    },
+    {
+      "url": "https://api2.drand.sh/v2/beacons/quicknet/rounds/34567203",
+      "response": {
+        "round": 34567203,
+        "signature": "a6ba58f55fbaf14ade8ebbcc32a69841fe84190a0944db9ba377d66f00720a7f4ce0eadc675abe4f7fca156c05b2219d"
+      }
+    }
+  ],
+  "randomness": "5968835025909f320b054ce173fda94bbc697bb05acfc729f073ea3e71e7dd35",
+  "scores": {
+    "can-ack": "277b4233529df19dd67f69af531b52bd42ef17039825ebbf140cfe809b4c8437",
+    "usb-ls-ep0": "6fb6b31c76b02b514d86c848deba984ecde83b7387869890a582060678682114",
+    "lin-responder": "4ba1ae27e27833daf58afa547d83c4a0a0295c14b42f53ce09d2bdab1d043cf2",
+    "smbus-pec": "b096f6cb0f78b1935d811c0f69309562aadcb38fb581a9fc69e7db3081d6813f",
+    "sd-spi-r7": "0982ee7f55613fef3c5538d53c0d4406f01d09793bc098de4b281f0d0ef02a8b",
+    "modbus-fc06": "c27b50d3cc17a7b6791605311d7f122cf85f0d3bf1af017e225a2ddce2612b35"
+  },
+  "selected": [
+    "sd-spi-r7",
+    "can-ack",
+    "lin-responder"
+  ]
+}

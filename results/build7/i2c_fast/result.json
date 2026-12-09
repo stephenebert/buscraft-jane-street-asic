@@ -1,0 +1,1970 @@
+{
+  "captures_sha256": "fd9f32ff42b5fa14852744266c723299bf01aabae44a3ccfe4927f963f92b184",
+  "clock_hz": 50000000,
+  "decoder_sha256": "bd28a545d42d61b2c82688d8a3c056d09af3c968890312159fbc01dc807ea6ba",
+  "models": [
+    "rtl",
+    "gates"
+  ],
+  "netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "peer_sha256": "fe1b7cae2904d9616218b50a76c8f19c144fd938d86f241478b136fba0777700",
+  "sdf": false,
+  "variants": {
+    "adaptive": {
+      "after_release_ns": [
+        2501,
+        2520
+      ],
+      "cases": {
+        "alternate": {
+          "controls": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit"
+          ],
+          "loader_sha256": "aa54937ade9d3dbfceb5e21ca417ade58115205d0dcd83955f392c2090268580",
+          "observations": {
+            "clock_khz": [
+              400.0
+            ],
+            "elapsed_ns": 142200,
+            "max_ack_valid_ns": 403,
+            "max_data_valid_ns": 403,
+            "min_rise_period_ns": 2500,
+            "min_sda_setup_ns": 997,
+            "peer_only_scl_low_ns": [],
+            "period_counts_ns": {
+              "2500": 52
+            },
+            "restart_setup_ns": [
+              1100
+            ],
+            "rise_intervals": 55,
+            "rx": [
+              0,
+              255,
+              135
+            ],
+            "scl_high_ns": [
+              1100,
+              1100
+            ],
+            "scl_low_ns": [
+              1400,
+              1400
+            ],
+            "short_intervals_ns": [],
+            "short_periods": 0,
+            "start_hold_ns": [
+              1100,
+              1100
+            ],
+            "starts_ns": [
+              1530,
+              50130
+            ],
+            "stop_ns": 143730,
+            "stop_setup_ns": 1100,
+            "terminal": "pause",
+            "terminal_ns": 145470,
+            "wire": [
+              "90A 12A",
+              "91A 00A FFA 87N"
+            ]
+          },
+          "pins_sha256": "0850f87b16eec6b8d33fea6de221e61acf03840facf1fa46904d7629fe114e41",
+          "sigrok": {
+            "bus": [
+              "Start",
+              "Write",
+              "Address write: 48",
+              "ACK",
+              "Data write: 12",
+              "ACK",
+              "Start repeat",
+              "Read",
+              "Address read: 48",
+              "ACK",
+              "Data read: 00",
+              "ACK",
+              "Data read: FF",
+              "ACK",
+              "Data read: 87",
+              "NACK",
+              "Stop"
+            ]
+          }
+        },
+        "combined": {
+          "controls": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit"
+          ],
+          "loader_sha256": "3ca917e1990c40c2b90e6be50660caa61777e7091cfe2cda413916d4cd196979",
+          "observations": {
+            "clock_khz": [
+              400.0
+            ],
+            "elapsed_ns": 142200,
+            "max_ack_valid_ns": 403,
+            "max_data_valid_ns": 403,
+            "min_rise_period_ns": 2500,
+            "min_sda_setup_ns": 997,
+            "peer_only_scl_low_ns": [],
+            "period_counts_ns": {
+              "2500": 52
+            },
+            "restart_setup_ns": [
+              1100
+            ],
+            "rise_intervals": 55,
+            "rx": [
+              105,
+              163,
+              92
+            ],
+            "scl_high_ns": [
+              1100,
+              1100
+            ],
+            "scl_low_ns": [
+              1400,
+              1400
+            ],
+            "short_intervals_ns": [],
+            "short_periods": 0,
+            "start_hold_ns": [
+              1100,
+              1100
+            ],
+            "starts_ns": [
+              1530,
+              50130
+            ],
+            "stop_ns": 143730,
+            "stop_setup_ns": 1100,
+            "terminal": "pause",
+            "terminal_ns": 145470,
+            "wire": [
+              "90A 12A",
+              "91A 69A A3A 5CN"
+            ]
+          },
+          "pins_sha256": "82f20e0b9e203f4d0138cfd4296dc454e46aa1aaac8fe60d76422e2c451c55a9",
+          "sigrok": {
+            "bus": [
+              "Start",
+              "Write",
+              "Address write: 48",
+              "ACK",
+              "Data write: 12",
+              "ACK",
+              "Start repeat",
+              "Read",
+              "Address read: 48",
+              "ACK",
+              "Data read: 69",
+              "ACK",
+              "Data read: A3",
+              "ACK",
+              "Data read: 5C",
+              "NACK",
+              "Stop"
+            ]
+          }
+        },
+        "nack_address": {
+          "controls": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "nack_no_fault"
+          ],
+          "loader_sha256": "705ac88d70105a233cf9201c3efcf2e3127aa932a7098c86300218d70c2f45d9",
+          "observations": {
+            "clock_khz": [
+              400.0
+            ],
+            "elapsed_ns": 26100,
+            "max_ack_valid_ns": 320,
+            "max_data_valid_ns": 320,
+            "min_rise_period_ns": 2500,
+            "min_sda_setup_ns": 1080,
+            "peer_only_scl_low_ns": [],
+            "period_counts_ns": {
+              "2500": 8
+            },
+            "restart_setup_ns": [],
+            "rise_intervals": 9,
+            "rx": [],
+            "scl_high_ns": [
+              1100,
+              1100
+            ],
+            "scl_low_ns": [
+              1400,
+              1400
+            ],
+            "short_intervals_ns": [],
+            "short_periods": 0,
+            "start_hold_ns": [
+              1100
+            ],
+            "starts_ns": [
+              1530
+            ],
+            "stop_ns": 27630,
+            "stop_setup_ns": 1100,
+            "terminal": "fault",
+            "terminal_ns": 29050,
+            "wire": [
+              "90N"
+            ]
+          },
+          "pins_sha256": "011f477c3bb7c63b8fd30a81e006cb5d27c2f86af41c65ccafc92ce8afbc6f8b",
+          "sigrok": {
+            "bus": [
+              "Start",
+              "Write",
+              "Address write: 48",
+              "NACK",
+              "Stop"
+            ]
+          }
+        },
+        "nack_data": {
+          "controls": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "nack_no_fault"
+          ],
+          "loader_sha256": "30e9905fe48107102ac0257340a49e97febb0914681ff432c43d762973c64ceb",
+          "observations": {
+            "clock_khz": [
+              400.0
+            ],
+            "elapsed_ns": 48600,
+            "max_ack_valid_ns": 403,
+            "max_data_valid_ns": 403,
+            "min_rise_period_ns": 2500,
+            "min_sda_setup_ns": 997,
+            "peer_only_scl_low_ns": [],
+            "period_counts_ns": {
+              "2500": 17
+            },
+            "restart_setup_ns": [],
+            "rise_intervals": 18,
+            "rx": [],
+            "scl_high_ns": [
+              1100,
+              1100
+            ],
+            "scl_low_ns": [
+              1400,
+              1400
+            ],
+            "short_intervals_ns": [],
+            "short_periods": 0,
+            "start_hold_ns": [
+              1100
+            ],
+            "starts_ns": [
+              1530
+            ],
+            "stop_ns": 50130,
+            "stop_setup_ns": 1100,
+            "terminal": "fault",
+            "terminal_ns": 51550,
+            "wire": [
+              "90A 12N"
+            ]
+          },
+          "pins_sha256": "d1cf975b55c9186de458b5181ee0ee29e9b8bad92619a2fb20d028fa3a68184c",
+          "sigrok": {
+            "bus": [
+              "Start",
+              "Write",
+              "Address write: 48",
+              "ACK",
+              "Data write: 12",
+              "NACK",
+              "Stop"
+            ]
+          }
+        },
+        "nack_restart": {
+          "controls": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "nack_no_fault"
+          ],
+          "loader_sha256": "f65dfdf54ed56e1f0b4f11b0bb2038f83c1cc07924672870778d603ae654383f",
+          "observations": {
+            "clock_khz": [
+              400.0
+            ],
+            "elapsed_ns": 74700,
+            "max_ack_valid_ns": 403,
+            "max_data_valid_ns": 403,
+            "min_rise_period_ns": 2500,
+            "min_sda_setup_ns": 997,
+            "peer_only_scl_low_ns": [],
+            "period_counts_ns": {
+              "2500": 25
+            },
+            "restart_setup_ns": [
+              1100
+            ],
+            "rise_intervals": 28,
+            "rx": [],
+            "scl_high_ns": [
+              1100,
+              1100
+            ],
+            "scl_low_ns": [
+              1400,
+              1400
+            ],
+            "short_intervals_ns": [],
+            "short_periods": 0,
+            "start_hold_ns": [
+              1100,
+              1100
+            ],
+            "starts_ns": [
+              1530,
+              50130
+            ],
+            "stop_ns": 76230,
+            "stop_setup_ns": 1100,
+            "terminal": "fault",
+            "terminal_ns": 77650,
+            "wire": [
+              "90A 12A",
+              "91N"
+            ]
+          },
+          "pins_sha256": "b48d8466050b3da3088ffd5462f6696372e648800530859e9455d9194e3669d0",
+          "sigrok": {
+            "bus": [
+              "Start",
+              "Write",
+              "Address write: 48",
+              "ACK",
+              "Data write: 12",
+              "ACK",
+              "Start repeat",
+              "Read",
+              "Address read: 48",
+              "NACK",
+              "Stop"
+            ]
+          }
+        },
+        "stretched": {
+          "controls": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit",
+            "absent_stretch"
+          ],
+          "loader_sha256": "a5dfe7748527e93612be1df590ad2de34746d0f7e17a07d6ab0fc42b6ea1a66e",
+          "observations": {
+            "clock_khz": [
+              400.0,
+              397.298371
+            ],
+            "elapsed_ns": 156720,
+            "max_ack_valid_ns": 403,
+            "max_data_valid_ns": 403,
+            "min_rise_period_ns": 2500,
+            "min_sda_setup_ns": 997,
+            "peer_only_scl_low_ns": [
+              14503
+            ],
+            "period_counts_ns": {
+              "2500": 50,
+              "2517": 1
+            },
+            "restart_setup_ns": [
+              1100
+            ],
+            "rise_intervals": 55,
+            "rx": [
+              105,
+              163,
+              92
+            ],
+            "scl_high_ns": [
+              1100,
+              1100
+            ],
+            "scl_low_ns": [
+              1400,
+              1400
+            ],
+            "short_intervals_ns": [],
+            "short_periods": 0,
+            "start_hold_ns": [
+              1100,
+              1100
+            ],
+            "starts_ns": [
+              1530,
+              50130
+            ],
+            "stop_ns": 158250,
+            "stop_setup_ns": 1100,
+            "terminal": "pause",
+            "terminal_ns": 160030,
+            "wire": [
+              "90A 12A",
+              "91A 69A A3A 5CN"
+            ]
+          },
+          "pins_sha256": "7b28b966ccccde84e90a4d48eb24b1349daa22d8ffdbb1f1a6189e4a04903a37",
+          "sigrok": {
+            "bus": [
+              "Start",
+              "Write",
+              "Address write: 48",
+              "ACK",
+              "Data write: 12",
+              "ACK",
+              "Start repeat",
+              "Read",
+              "Address read: 48",
+              "ACK",
+              "Data read: 69",
+              "ACK",
+              "Data read: A3",
+              "ACK",
+              "Data read: 5C",
+              "NACK",
+              "Stop"
+            ]
+          }
+        }
+      },
+      "gate_sweep": [
+        {
+          "gate_minus_rtl_ns": {},
+          "next_period_ns": 2510,
+          "response_ns": 390,
+          "short_periods": 0,
+          "stretch_period_ns": 16990
+        },
+        {
+          "gate_minus_rtl_ns": {},
+          "next_period_ns": 2509,
+          "response_ns": 391,
+          "short_periods": 0,
+          "stretch_period_ns": 16991
+        },
+        {
+          "gate_minus_rtl_ns": {},
+          "next_period_ns": 2508,
+          "response_ns": 392,
+          "short_periods": 0,
+          "stretch_period_ns": 16992
+        },
+        {
+          "gate_minus_rtl_ns": {},
+          "next_period_ns": 2507,
+          "response_ns": 393,
+          "short_periods": 0,
+          "stretch_period_ns": 16993
+        },
+        {
+          "gate_minus_rtl_ns": {},
+          "next_period_ns": 2506,
+          "response_ns": 394,
+          "short_periods": 0,
+          "stretch_period_ns": 16994
+        },
+        {
+          "gate_minus_rtl_ns": {},
+          "next_period_ns": 2505,
+          "response_ns": 395,
+          "short_periods": 0,
+          "stretch_period_ns": 16995
+        },
+        {
+          "gate_minus_rtl_ns": {},
+          "next_period_ns": 2504,
+          "response_ns": 396,
+          "short_periods": 0,
+          "stretch_period_ns": 16996
+        },
+        {
+          "gate_minus_rtl_ns": {},
+          "next_period_ns": 2503,
+          "response_ns": 397,
+          "short_periods": 0,
+          "stretch_period_ns": 16997
+        },
+        {
+          "gate_minus_rtl_ns": {},
+          "next_period_ns": 2502,
+          "response_ns": 398,
+          "short_periods": 0,
+          "stretch_period_ns": 16998
+        },
+        {
+          "gate_minus_rtl_ns": {},
+          "next_period_ns": 2501,
+          "response_ns": 399,
+          "short_periods": 0,
+          "stretch_period_ns": 16999
+        },
+        {
+          "gate_minus_rtl_ns": {
+            "loader.csv": {
+              "-80": 10
+            },
+            "pins.csv": {
+              "-20": 75,
+              "-80": 2,
+              "0": 85
+            }
+          },
+          "next_period_ns": 2500,
+          "response_ns": 400,
+          "short_periods": 0,
+          "stretch_period_ns": 17000
+        },
+        {
+          "gate_minus_rtl_ns": {},
+          "next_period_ns": 2519,
+          "response_ns": 401,
+          "short_periods": 0,
+          "stretch_period_ns": 17001
+        },
+        {
+          "gate_minus_rtl_ns": {},
+          "next_period_ns": 2518,
+          "response_ns": 402,
+          "short_periods": 0,
+          "stretch_period_ns": 17002
+        },
+        {
+          "gate_minus_rtl_ns": {},
+          "next_period_ns": 2517,
+          "response_ns": 403,
+          "short_periods": 0,
+          "stretch_period_ns": 17003
+        },
+        {
+          "gate_minus_rtl_ns": {},
+          "next_period_ns": 2516,
+          "response_ns": 404,
+          "short_periods": 0,
+          "stretch_period_ns": 17004
+        },
+        {
+          "gate_minus_rtl_ns": {},
+          "next_period_ns": 2515,
+          "response_ns": 405,
+          "short_periods": 0,
+          "stretch_period_ns": 17005
+        },
+        {
+          "gate_minus_rtl_ns": {},
+          "next_period_ns": 2514,
+          "response_ns": 406,
+          "short_periods": 0,
+          "stretch_period_ns": 17006
+        },
+        {
+          "gate_minus_rtl_ns": {},
+          "next_period_ns": 2513,
+          "response_ns": 407,
+          "short_periods": 0,
+          "stretch_period_ns": 17007
+        },
+        {
+          "gate_minus_rtl_ns": {},
+          "next_period_ns": 2512,
+          "response_ns": 408,
+          "short_periods": 0,
+          "stretch_period_ns": 17008
+        },
+        {
+          "gate_minus_rtl_ns": {},
+          "next_period_ns": 2511,
+          "response_ns": 409,
+          "short_periods": 0,
+          "stretch_period_ns": 17009
+        },
+        {
+          "gate_minus_rtl_ns": {},
+          "next_period_ns": 2510,
+          "response_ns": 410,
+          "short_periods": 0,
+          "stretch_period_ns": 17010
+        }
+      ],
+      "image_sha256": "15e66dc27434912cf26d0cbb250df0b7b3aade78a3e57c1a05085b179c8a5815",
+      "rtl_sweep": [
+        {
+          "next_period_ns": 2510,
+          "response_ns": 390,
+          "short_periods": 0,
+          "stretch_period_ns": 16990
+        },
+        {
+          "next_period_ns": 2509,
+          "response_ns": 391,
+          "short_periods": 0,
+          "stretch_period_ns": 16991
+        },
+        {
+          "next_period_ns": 2508,
+          "response_ns": 392,
+          "short_periods": 0,
+          "stretch_period_ns": 16992
+        },
+        {
+          "next_period_ns": 2507,
+          "response_ns": 393,
+          "short_periods": 0,
+          "stretch_period_ns": 16993
+        },
+        {
+          "next_period_ns": 2506,
+          "response_ns": 394,
+          "short_periods": 0,
+          "stretch_period_ns": 16994
+        },
+        {
+          "next_period_ns": 2505,
+          "response_ns": 395,
+          "short_periods": 0,
+          "stretch_period_ns": 16995
+        },
+        {
+          "next_period_ns": 2504,
+          "response_ns": 396,
+          "short_periods": 0,
+          "stretch_period_ns": 16996
+        },
+        {
+          "next_period_ns": 2503,
+          "response_ns": 397,
+          "short_periods": 0,
+          "stretch_period_ns": 16997
+        },
+        {
+          "next_period_ns": 2502,
+          "response_ns": 398,
+          "short_periods": 0,
+          "stretch_period_ns": 16998
+        },
+        {
+          "next_period_ns": 2501,
+          "response_ns": 399,
+          "short_periods": 0,
+          "stretch_period_ns": 16999
+        },
+        {
+          "next_period_ns": 2520,
+          "response_ns": 400,
+          "short_periods": 0,
+          "stretch_period_ns": 17000
+        },
+        {
+          "next_period_ns": 2519,
+          "response_ns": 401,
+          "short_periods": 0,
+          "stretch_period_ns": 17001
+        },
+        {
+          "next_period_ns": 2518,
+          "response_ns": 402,
+          "short_periods": 0,
+          "stretch_period_ns": 17002
+        },
+        {
+          "next_period_ns": 2517,
+          "response_ns": 403,
+          "short_periods": 0,
+          "stretch_period_ns": 17003
+        },
+        {
+          "next_period_ns": 2516,
+          "response_ns": 404,
+          "short_periods": 0,
+          "stretch_period_ns": 17004
+        },
+        {
+          "next_period_ns": 2515,
+          "response_ns": 405,
+          "short_periods": 0,
+          "stretch_period_ns": 17005
+        },
+        {
+          "next_period_ns": 2514,
+          "response_ns": 406,
+          "short_periods": 0,
+          "stretch_period_ns": 17006
+        },
+        {
+          "next_period_ns": 2513,
+          "response_ns": 407,
+          "short_periods": 0,
+          "stretch_period_ns": 17007
+        },
+        {
+          "next_period_ns": 2512,
+          "response_ns": 408,
+          "short_periods": 0,
+          "stretch_period_ns": 17008
+        },
+        {
+          "next_period_ns": 2511,
+          "response_ns": 409,
+          "short_periods": 0,
+          "stretch_period_ns": 17009
+        },
+        {
+          "next_period_ns": 2510,
+          "response_ns": 410,
+          "short_periods": 0,
+          "stretch_period_ns": 17010
+        }
+      ],
+      "short_trials": 0,
+      "words": 208
+    },
+    "fixed": {
+      "after_release_ns": [
+        2481,
+        2500
+      ],
+      "cases": {
+        "alternate": {
+          "controls": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit"
+          ],
+          "loader_sha256": "b8e5e4a954e1320ad2748f685495809c407d32749bad5b7254578337544946a8",
+          "observations": {
+            "clock_khz": [
+              400.0
+            ],
+            "elapsed_ns": 142200,
+            "max_ack_valid_ns": 403,
+            "max_data_valid_ns": 403,
+            "min_rise_period_ns": 2500,
+            "min_sda_setup_ns": 997,
+            "peer_only_scl_low_ns": [],
+            "period_counts_ns": {
+              "2500": 52
+            },
+            "restart_setup_ns": [
+              1100
+            ],
+            "rise_intervals": 55,
+            "rx": [
+              0,
+              255,
+              135
+            ],
+            "scl_high_ns": [
+              1100,
+              1100
+            ],
+            "scl_low_ns": [
+              1400,
+              1400
+            ],
+            "short_intervals_ns": [],
+            "short_periods": 0,
+            "start_hold_ns": [
+              1100,
+              1100
+            ],
+            "starts_ns": [
+              1530,
+              50130
+            ],
+            "stop_ns": 143730,
+            "stop_setup_ns": 1100,
+            "terminal": "pause",
+            "terminal_ns": 145510,
+            "wire": [
+              "90A 12A",
+              "91A 00A FFA 87N"
+            ]
+          },
+          "pins_sha256": "e5c4235f1c788a76cedb26876333956c7c672a839125f06772eee83ee953656b",
+          "sigrok": {
+            "bus": [
+              "Start",
+              "Write",
+              "Address write: 48",
+              "ACK",
+              "Data write: 12",
+              "ACK",
+              "Start repeat",
+              "Read",
+              "Address read: 48",
+              "ACK",
+              "Data read: 00",
+              "ACK",
+              "Data read: FF",
+              "ACK",
+              "Data read: 87",
+              "NACK",
+              "Stop"
+            ]
+          }
+        },
+        "combined": {
+          "controls": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit"
+          ],
+          "loader_sha256": "824bd40a6ca470d014cfd89b22be9ba95143a6ce05f6f49121a52f55e95f6e5e",
+          "observations": {
+            "clock_khz": [
+              400.0
+            ],
+            "elapsed_ns": 142200,
+            "max_ack_valid_ns": 403,
+            "max_data_valid_ns": 403,
+            "min_rise_period_ns": 2500,
+            "min_sda_setup_ns": 997,
+            "peer_only_scl_low_ns": [],
+            "period_counts_ns": {
+              "2500": 52
+            },
+            "restart_setup_ns": [
+              1100
+            ],
+            "rise_intervals": 55,
+            "rx": [
+              105,
+              163,
+              92
+            ],
+            "scl_high_ns": [
+              1100,
+              1100
+            ],
+            "scl_low_ns": [
+              1400,
+              1400
+            ],
+            "short_intervals_ns": [],
+            "short_periods": 0,
+            "start_hold_ns": [
+              1100,
+              1100
+            ],
+            "starts_ns": [
+              1530,
+              50130
+            ],
+            "stop_ns": 143730,
+            "stop_setup_ns": 1100,
+            "terminal": "pause",
+            "terminal_ns": 145510,
+            "wire": [
+              "90A 12A",
+              "91A 69A A3A 5CN"
+            ]
+          },
+          "pins_sha256": "c6eac8ee2d11893d2363813c83c8ae8e9beb73352c26f5d81cf469ff6d04e0f1",
+          "sigrok": {
+            "bus": [
+              "Start",
+              "Write",
+              "Address write: 48",
+              "ACK",
+              "Data write: 12",
+              "ACK",
+              "Start repeat",
+              "Read",
+              "Address read: 48",
+              "ACK",
+              "Data read: 69",
+              "ACK",
+              "Data read: A3",
+              "ACK",
+              "Data read: 5C",
+              "NACK",
+              "Stop"
+            ]
+          }
+        },
+        "nack_address": {
+          "controls": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "nack_no_fault"
+          ],
+          "loader_sha256": "705ac88d70105a233cf9201c3efcf2e3127aa932a7098c86300218d70c2f45d9",
+          "observations": {
+            "clock_khz": [
+              400.0
+            ],
+            "elapsed_ns": 26100,
+            "max_ack_valid_ns": 320,
+            "max_data_valid_ns": 320,
+            "min_rise_period_ns": 2500,
+            "min_sda_setup_ns": 1080,
+            "peer_only_scl_low_ns": [],
+            "period_counts_ns": {
+              "2500": 8
+            },
+            "restart_setup_ns": [],
+            "rise_intervals": 9,
+            "rx": [],
+            "scl_high_ns": [
+              1100,
+              1100
+            ],
+            "scl_low_ns": [
+              1400,
+              1400
+            ],
+            "short_intervals_ns": [],
+            "short_periods": 0,
+            "start_hold_ns": [
+              1100
+            ],
+            "starts_ns": [
+              1530
+            ],
+            "stop_ns": 27630,
+            "stop_setup_ns": 1100,
+            "terminal": "fault",
+            "terminal_ns": 29050,
+            "wire": [
+              "90N"
+            ]
+          },
+          "pins_sha256": "011f477c3bb7c63b8fd30a81e006cb5d27c2f86af41c65ccafc92ce8afbc6f8b",
+          "sigrok": {
+            "bus": [
+              "Start",
+              "Write",
+              "Address write: 48",
+              "NACK",
+              "Stop"
+            ]
+          }
+        },
+        "nack_data": {
+          "controls": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "nack_no_fault"
+          ],
+          "loader_sha256": "30e9905fe48107102ac0257340a49e97febb0914681ff432c43d762973c64ceb",
+          "observations": {
+            "clock_khz": [
+              400.0
+            ],
+            "elapsed_ns": 48600,
+            "max_ack_valid_ns": 403,
+            "max_data_valid_ns": 403,
+            "min_rise_period_ns": 2500,
+            "min_sda_setup_ns": 997,
+            "peer_only_scl_low_ns": [],
+            "period_counts_ns": {
+              "2500": 17
+            },
+            "restart_setup_ns": [],
+            "rise_intervals": 18,
+            "rx": [],
+            "scl_high_ns": [
+              1100,
+              1100
+            ],
+            "scl_low_ns": [
+              1400,
+              1400
+            ],
+            "short_intervals_ns": [],
+            "short_periods": 0,
+            "start_hold_ns": [
+              1100
+            ],
+            "starts_ns": [
+              1530
+            ],
+            "stop_ns": 50130,
+            "stop_setup_ns": 1100,
+            "terminal": "fault",
+            "terminal_ns": 51550,
+            "wire": [
+              "90A 12N"
+            ]
+          },
+          "pins_sha256": "d1cf975b55c9186de458b5181ee0ee29e9b8bad92619a2fb20d028fa3a68184c",
+          "sigrok": {
+            "bus": [
+              "Start",
+              "Write",
+              "Address write: 48",
+              "ACK",
+              "Data write: 12",
+              "NACK",
+              "Stop"
+            ]
+          }
+        },
+        "nack_restart": {
+          "controls": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "nack_no_fault"
+          ],
+          "loader_sha256": "f65dfdf54ed56e1f0b4f11b0bb2038f83c1cc07924672870778d603ae654383f",
+          "observations": {
+            "clock_khz": [
+              400.0
+            ],
+            "elapsed_ns": 74700,
+            "max_ack_valid_ns": 403,
+            "max_data_valid_ns": 403,
+            "min_rise_period_ns": 2500,
+            "min_sda_setup_ns": 997,
+            "peer_only_scl_low_ns": [],
+            "period_counts_ns": {
+              "2500": 25
+            },
+            "restart_setup_ns": [
+              1100
+            ],
+            "rise_intervals": 28,
+            "rx": [],
+            "scl_high_ns": [
+              1100,
+              1100
+            ],
+            "scl_low_ns": [
+              1400,
+              1400
+            ],
+            "short_intervals_ns": [],
+            "short_periods": 0,
+            "start_hold_ns": [
+              1100,
+              1100
+            ],
+            "starts_ns": [
+              1530,
+              50130
+            ],
+            "stop_ns": 76230,
+            "stop_setup_ns": 1100,
+            "terminal": "fault",
+            "terminal_ns": 77650,
+            "wire": [
+              "90A 12A",
+              "91N"
+            ]
+          },
+          "pins_sha256": "b48d8466050b3da3088ffd5462f6696372e648800530859e9455d9194e3669d0",
+          "sigrok": {
+            "bus": [
+              "Start",
+              "Write",
+              "Address write: 48",
+              "ACK",
+              "Data write: 12",
+              "ACK",
+              "Start repeat",
+              "Read",
+              "Address read: 48",
+              "NACK",
+              "Stop"
+            ]
+          }
+        },
+        "stretched": {
+          "controls": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit",
+            "absent_stretch"
+          ],
+          "loader_sha256": "cf50148e46b477e793b9e5a6f443380e3cdb414eeb6a6bcba2633b59f5e33a90",
+          "observations": {
+            "clock_khz": [
+              400.480577,
+              400.0
+            ],
+            "elapsed_ns": 156700,
+            "max_ack_valid_ns": 403,
+            "max_data_valid_ns": 403,
+            "min_rise_period_ns": 2497,
+            "min_sda_setup_ns": 997,
+            "peer_only_scl_low_ns": [
+              14503
+            ],
+            "period_counts_ns": {
+              "2497": 1,
+              "2500": 50
+            },
+            "restart_setup_ns": [
+              1100
+            ],
+            "rise_intervals": 55,
+            "rx": [
+              105,
+              163,
+              92
+            ],
+            "scl_high_ns": [
+              1100,
+              1100
+            ],
+            "scl_low_ns": [
+              1400,
+              1400
+            ],
+            "short_intervals_ns": [
+              2497
+            ],
+            "short_periods": 1,
+            "start_hold_ns": [
+              1100,
+              1100
+            ],
+            "starts_ns": [
+              1530,
+              50130
+            ],
+            "stop_ns": 158230,
+            "stop_setup_ns": 1100,
+            "terminal": "pause",
+            "terminal_ns": 159990,
+            "wire": [
+              "90A 12A",
+              "91A 69A A3A 5CN"
+            ]
+          },
+          "pins_sha256": "0143cf491e74a5de7144df0480c4c8a55c8422e07fc0bd8f7e5357c940828349",
+          "sigrok": {
+            "bus": [
+              "Start",
+              "Write",
+              "Address write: 48",
+              "ACK",
+              "Data write: 12",
+              "ACK",
+              "Start repeat",
+              "Read",
+              "Address read: 48",
+              "ACK",
+              "Data read: 69",
+              "ACK",
+              "Data read: A3",
+              "ACK",
+              "Data read: 5C",
+              "NACK",
+              "Stop"
+            ]
+          }
+        }
+      },
+      "gate_sweep": [],
+      "image_sha256": "4f196aec8b6b6c92348ee50f466e1e6023e088260741126f755c5d99780341b7",
+      "rtl_sweep": [
+        {
+          "next_period_ns": 2490,
+          "response_ns": 390,
+          "short_periods": 1,
+          "stretch_period_ns": 16990
+        },
+        {
+          "next_period_ns": 2489,
+          "response_ns": 391,
+          "short_periods": 1,
+          "stretch_period_ns": 16991
+        },
+        {
+          "next_period_ns": 2488,
+          "response_ns": 392,
+          "short_periods": 1,
+          "stretch_period_ns": 16992
+        },
+        {
+          "next_period_ns": 2487,
+          "response_ns": 393,
+          "short_periods": 1,
+          "stretch_period_ns": 16993
+        },
+        {
+          "next_period_ns": 2486,
+          "response_ns": 394,
+          "short_periods": 1,
+          "stretch_period_ns": 16994
+        },
+        {
+          "next_period_ns": 2485,
+          "response_ns": 395,
+          "short_periods": 1,
+          "stretch_period_ns": 16995
+        },
+        {
+          "next_period_ns": 2484,
+          "response_ns": 396,
+          "short_periods": 1,
+          "stretch_period_ns": 16996
+        },
+        {
+          "next_period_ns": 2483,
+          "response_ns": 397,
+          "short_periods": 1,
+          "stretch_period_ns": 16997
+        },
+        {
+          "next_period_ns": 2482,
+          "response_ns": 398,
+          "short_periods": 1,
+          "stretch_period_ns": 16998
+        },
+        {
+          "next_period_ns": 2481,
+          "response_ns": 399,
+          "short_periods": 1,
+          "stretch_period_ns": 16999
+        },
+        {
+          "next_period_ns": 2500,
+          "response_ns": 400,
+          "short_periods": 0,
+          "stretch_period_ns": 17000
+        },
+        {
+          "next_period_ns": 2499,
+          "response_ns": 401,
+          "short_periods": 1,
+          "stretch_period_ns": 17001
+        },
+        {
+          "next_period_ns": 2498,
+          "response_ns": 402,
+          "short_periods": 1,
+          "stretch_period_ns": 17002
+        },
+        {
+          "next_period_ns": 2497,
+          "response_ns": 403,
+          "short_periods": 1,
+          "stretch_period_ns": 17003
+        },
+        {
+          "next_period_ns": 2496,
+          "response_ns": 404,
+          "short_periods": 1,
+          "stretch_period_ns": 17004
+        },
+        {
+          "next_period_ns": 2495,
+          "response_ns": 405,
+          "short_periods": 1,
+          "stretch_period_ns": 17005
+        },
+        {
+          "next_period_ns": 2494,
+          "response_ns": 406,
+          "short_periods": 1,
+          "stretch_period_ns": 17006
+        },
+        {
+          "next_period_ns": 2493,
+          "response_ns": 407,
+          "short_periods": 1,
+          "stretch_period_ns": 17007
+        },
+        {
+          "next_period_ns": 2492,
+          "response_ns": 408,
+          "short_periods": 1,
+          "stretch_period_ns": 17008
+        },
+        {
+          "next_period_ns": 2491,
+          "response_ns": 409,
+          "short_periods": 1,
+          "stretch_period_ns": 17009
+        },
+        {
+          "next_period_ns": 2490,
+          "response_ns": 410,
+          "short_periods": 1,
+          "stretch_period_ns": 17010
+        }
+      ],
+      "short_trials": 20,
+      "words": 166
+    },
+    "guard": {
+      "after_release_ns": [
+        2501,
+        2520
+      ],
+      "cases": {
+        "alternate": {
+          "controls": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit"
+          ],
+          "loader_sha256": "5fd0fcdf9233ca3f8c0d39b66dde62476b2a9fd2b05a54e336dba3f43d0c39f1",
+          "observations": {
+            "clock_khz": [
+              396.825397
+            ],
+            "elapsed_ns": 143300,
+            "max_ack_valid_ns": 403,
+            "max_data_valid_ns": 403,
+            "min_rise_period_ns": 2500,
+            "min_sda_setup_ns": 1017,
+            "peer_only_scl_low_ns": [],
+            "period_counts_ns": {
+              "2520": 52
+            },
+            "restart_setup_ns": [
+              1100
+            ],
+            "rise_intervals": 55,
+            "rx": [
+              0,
+              255,
+              135
+            ],
+            "scl_high_ns": [
+              1100,
+              1100
+            ],
+            "scl_low_ns": [
+              1420,
+              1420
+            ],
+            "short_intervals_ns": [],
+            "short_periods": 0,
+            "start_hold_ns": [
+              1100,
+              1100
+            ],
+            "starts_ns": [
+              1530,
+              50490
+            ],
+            "stop_ns": 144830,
+            "stop_setup_ns": 1100,
+            "terminal": "pause",
+            "terminal_ns": 146550,
+            "wire": [
+              "90A 12A",
+              "91A 00A FFA 87N"
+            ]
+          },
+          "pins_sha256": "14058b3ac1ad10567a2347e6bdd5e94e8566dc85adb2ee1b0b54fa9a22b4299f",
+          "sigrok": {
+            "bus": [
+              "Start",
+              "Write",
+              "Address write: 48",
+              "ACK",
+              "Data write: 12",
+              "ACK",
+              "Start repeat",
+              "Read",
+              "Address read: 48",
+              "ACK",
+              "Data read: 00",
+              "ACK",
+              "Data read: FF",
+              "ACK",
+              "Data read: 87",
+              "NACK",
+              "Stop"
+            ]
+          }
+        },
+        "combined": {
+          "controls": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit"
+          ],
+          "loader_sha256": "9567a836dccb9b770ca6e01591815c22a7fde369dc76debd2e206dba4b0ecf40",
+          "observations": {
+            "clock_khz": [
+              396.825397
+            ],
+            "elapsed_ns": 143300,
+            "max_ack_valid_ns": 403,
+            "max_data_valid_ns": 403,
+            "min_rise_period_ns": 2500,
+            "min_sda_setup_ns": 1017,
+            "peer_only_scl_low_ns": [],
+            "period_counts_ns": {
+              "2520": 52
+            },
+            "restart_setup_ns": [
+              1100
+            ],
+            "rise_intervals": 55,
+            "rx": [
+              105,
+              163,
+              92
+            ],
+            "scl_high_ns": [
+              1100,
+              1100
+            ],
+            "scl_low_ns": [
+              1420,
+              1420
+            ],
+            "short_intervals_ns": [],
+            "short_periods": 0,
+            "start_hold_ns": [
+              1100,
+              1100
+            ],
+            "starts_ns": [
+              1530,
+              50490
+            ],
+            "stop_ns": 144830,
+            "stop_setup_ns": 1100,
+            "terminal": "pause",
+            "terminal_ns": 146550,
+            "wire": [
+              "90A 12A",
+              "91A 69A A3A 5CN"
+            ]
+          },
+          "pins_sha256": "1cbc9c95ce812a285b233167eaded1f36b895048fc0c15e0cea3628d7cf1d283",
+          "sigrok": {
+            "bus": [
+              "Start",
+              "Write",
+              "Address write: 48",
+              "ACK",
+              "Data write: 12",
+              "ACK",
+              "Start repeat",
+              "Read",
+              "Address read: 48",
+              "ACK",
+              "Data read: 69",
+              "ACK",
+              "Data read: A3",
+              "ACK",
+              "Data read: 5C",
+              "NACK",
+              "Stop"
+            ]
+          }
+        },
+        "nack_address": {
+          "controls": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "nack_no_fault"
+          ],
+          "loader_sha256": "6984c914ad18fe3cdf78f2873e65a460f08b856aad385faaf2166147d21e5012",
+          "observations": {
+            "clock_khz": [
+              396.825397
+            ],
+            "elapsed_ns": 26300,
+            "max_ack_valid_ns": 320,
+            "max_data_valid_ns": 320,
+            "min_rise_period_ns": 2520,
+            "min_sda_setup_ns": 1100,
+            "peer_only_scl_low_ns": [],
+            "period_counts_ns": {
+              "2520": 8
+            },
+            "restart_setup_ns": [],
+            "rise_intervals": 9,
+            "rx": [],
+            "scl_high_ns": [
+              1100,
+              1100
+            ],
+            "scl_low_ns": [
+              1420,
+              1420
+            ],
+            "short_intervals_ns": [],
+            "short_periods": 0,
+            "start_hold_ns": [
+              1100
+            ],
+            "starts_ns": [
+              1530
+            ],
+            "stop_ns": 27830,
+            "stop_setup_ns": 1100,
+            "terminal": "fault",
+            "terminal_ns": 29250,
+            "wire": [
+              "90N"
+            ]
+          },
+          "pins_sha256": "a2661799db2bd295d1db80adbe1f59bf5c80b116e8bc56ce8e343b7e5fb342f1",
+          "sigrok": {
+            "bus": [
+              "Start",
+              "Write",
+              "Address write: 48",
+              "NACK",
+              "Stop"
+            ]
+          }
+        },
+        "nack_data": {
+          "controls": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "nack_no_fault"
+          ],
+          "loader_sha256": "93d569308ef20554348af9cbbb6544cb5fee1166e127cffdec057cdd228135a0",
+          "observations": {
+            "clock_khz": [
+              396.825397
+            ],
+            "elapsed_ns": 48980,
+            "max_ack_valid_ns": 403,
+            "max_data_valid_ns": 403,
+            "min_rise_period_ns": 2520,
+            "min_sda_setup_ns": 1017,
+            "peer_only_scl_low_ns": [],
+            "period_counts_ns": {
+              "2520": 17
+            },
+            "restart_setup_ns": [],
+            "rise_intervals": 18,
+            "rx": [],
+            "scl_high_ns": [
+              1100,
+              1100
+            ],
+            "scl_low_ns": [
+              1420,
+              1420
+            ],
+            "short_intervals_ns": [],
+            "short_periods": 0,
+            "start_hold_ns": [
+              1100
+            ],
+            "starts_ns": [
+              1530
+            ],
+            "stop_ns": 50510,
+            "stop_setup_ns": 1100,
+            "terminal": "fault",
+            "terminal_ns": 51930,
+            "wire": [
+              "90A 12N"
+            ]
+          },
+          "pins_sha256": "2e2503d070b07de5419cf96c746af1949c5c22eb5f1202ebfce7b197454f4c81",
+          "sigrok": {
+            "bus": [
+              "Start",
+              "Write",
+              "Address write: 48",
+              "ACK",
+              "Data write: 12",
+              "NACK",
+              "Stop"
+            ]
+          }
+        },
+        "nack_restart": {
+          "controls": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "nack_no_fault"
+          ],
+          "loader_sha256": "61a65f5891ddf5fba9ea64df9ef2407b424a9a862dd6246ccf71868b11d98589",
+          "observations": {
+            "clock_khz": [
+              396.825397
+            ],
+            "elapsed_ns": 75260,
+            "max_ack_valid_ns": 403,
+            "max_data_valid_ns": 403,
+            "min_rise_period_ns": 2500,
+            "min_sda_setup_ns": 1017,
+            "peer_only_scl_low_ns": [],
+            "period_counts_ns": {
+              "2520": 25
+            },
+            "restart_setup_ns": [
+              1100
+            ],
+            "rise_intervals": 28,
+            "rx": [],
+            "scl_high_ns": [
+              1100,
+              1100
+            ],
+            "scl_low_ns": [
+              1420,
+              1420
+            ],
+            "short_intervals_ns": [],
+            "short_periods": 0,
+            "start_hold_ns": [
+              1100,
+              1100
+            ],
+            "starts_ns": [
+              1530,
+              50490
+            ],
+            "stop_ns": 76790,
+            "stop_setup_ns": 1100,
+            "terminal": "fault",
+            "terminal_ns": 78210,
+            "wire": [
+              "90A 12A",
+              "91N"
+            ]
+          },
+          "pins_sha256": "049ef33d7aa37d3b793fae25604901cf3397c52fb36bb2c60be77a3a516f7c18",
+          "sigrok": {
+            "bus": [
+              "Start",
+              "Write",
+              "Address write: 48",
+              "ACK",
+              "Data write: 12",
+              "ACK",
+              "Start repeat",
+              "Read",
+              "Address read: 48",
+              "NACK",
+              "Stop"
+            ]
+          }
+        },
+        "stretched": {
+          "controls": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit",
+            "absent_stretch"
+          ],
+          "loader_sha256": "f33f5b613afb7a298b4d9b8fc5bb854c710ca821536f6a02a86abe741394c65d",
+          "observations": {
+            "clock_khz": [
+              397.298371,
+              396.825397
+            ],
+            "elapsed_ns": 157780,
+            "max_ack_valid_ns": 403,
+            "max_data_valid_ns": 403,
+            "min_rise_period_ns": 2500,
+            "min_sda_setup_ns": 1017,
+            "peer_only_scl_low_ns": [
+              14483
+            ],
+            "period_counts_ns": {
+              "2517": 1,
+              "2520": 50
+            },
+            "restart_setup_ns": [
+              1100
+            ],
+            "rise_intervals": 55,
+            "rx": [
+              105,
+              163,
+              92
+            ],
+            "scl_high_ns": [
+              1100,
+              1100
+            ],
+            "scl_low_ns": [
+              1420,
+              1420
+            ],
+            "short_intervals_ns": [],
+            "short_periods": 0,
+            "start_hold_ns": [
+              1100,
+              1100
+            ],
+            "starts_ns": [
+              1530,
+              50490
+            ],
+            "stop_ns": 159310,
+            "stop_setup_ns": 1100,
+            "terminal": "pause",
+            "terminal_ns": 161030,
+            "wire": [
+              "90A 12A",
+              "91A 69A A3A 5CN"
+            ]
+          },
+          "pins_sha256": "765a3abf92501aa186ed584d0bf37d43d1d02458ae4734f7d949ec0323f5ab41",
+          "sigrok": {
+            "bus": [
+              "Start",
+              "Write",
+              "Address write: 48",
+              "ACK",
+              "Data write: 12",
+              "ACK",
+              "Start repeat",
+              "Read",
+              "Address read: 48",
+              "ACK",
+              "Data read: 69",
+              "ACK",
+              "Data read: A3",
+              "ACK",
+              "Data read: 5C",
+              "NACK",
+              "Stop"
+            ]
+          }
+        }
+      },
+      "gate_sweep": [],
+      "image_sha256": "8557fc7b0982c67f51a0a62a66b7225149fa34d0ef7a3c6181140d478648435b",
+      "rtl_sweep": [
+        {
+          "next_period_ns": 2510,
+          "response_ns": 390,
+          "short_periods": 0,
+          "stretch_period_ns": 16990
+        },
+        {
+          "next_period_ns": 2509,
+          "response_ns": 391,
+          "short_periods": 0,
+          "stretch_period_ns": 16991
+        },
+        {
+          "next_period_ns": 2508,
+          "response_ns": 392,
+          "short_periods": 0,
+          "stretch_period_ns": 16992
+        },
+        {
+          "next_period_ns": 2507,
+          "response_ns": 393,
+          "short_periods": 0,
+          "stretch_period_ns": 16993
+        },
+        {
+          "next_period_ns": 2506,
+          "response_ns": 394,
+          "short_periods": 0,
+          "stretch_period_ns": 16994
+        },
+        {
+          "next_period_ns": 2505,
+          "response_ns": 395,
+          "short_periods": 0,
+          "stretch_period_ns": 16995
+        },
+        {
+          "next_period_ns": 2504,
+          "response_ns": 396,
+          "short_periods": 0,
+          "stretch_period_ns": 16996
+        },
+        {
+          "next_period_ns": 2503,
+          "response_ns": 397,
+          "short_periods": 0,
+          "stretch_period_ns": 16997
+        },
+        {
+          "next_period_ns": 2502,
+          "response_ns": 398,
+          "short_periods": 0,
+          "stretch_period_ns": 16998
+        },
+        {
+          "next_period_ns": 2501,
+          "response_ns": 399,
+          "short_periods": 0,
+          "stretch_period_ns": 16999
+        },
+        {
+          "next_period_ns": 2520,
+          "response_ns": 400,
+          "short_periods": 0,
+          "stretch_period_ns": 17000
+        },
+        {
+          "next_period_ns": 2519,
+          "response_ns": 401,
+          "short_periods": 0,
+          "stretch_period_ns": 17001
+        },
+        {
+          "next_period_ns": 2518,
+          "response_ns": 402,
+          "short_periods": 0,
+          "stretch_period_ns": 17002
+        },
+        {
+          "next_period_ns": 2517,
+          "response_ns": 403,
+          "short_periods": 0,
+          "stretch_period_ns": 17003
+        },
+        {
+          "next_period_ns": 2516,
+          "response_ns": 404,
+          "short_periods": 0,
+          "stretch_period_ns": 17004
+        },
+        {
+          "next_period_ns": 2515,
+          "response_ns": 405,
+          "short_periods": 0,
+          "stretch_period_ns": 17005
+        },
+        {
+          "next_period_ns": 2514,
+          "response_ns": 406,
+          "short_periods": 0,
+          "stretch_period_ns": 17006
+        },
+        {
+          "next_period_ns": 2513,
+          "response_ns": 407,
+          "short_periods": 0,
+          "stretch_period_ns": 17007
+        },
+        {
+          "next_period_ns": 2512,
+          "response_ns": 408,
+          "short_periods": 0,
+          "stretch_period_ns": 17008
+        },
+        {
+          "next_period_ns": 2511,
+          "response_ns": 409,
+          "short_periods": 0,
+          "stretch_period_ns": 17009
+        },
+        {
+          "next_period_ns": 2510,
+          "response_ns": 410,
+          "short_periods": 0,
+          "stretch_period_ns": 17010
+        }
+      ],
+      "short_trials": 0,
+      "words": 166
+    }
+  }
+}

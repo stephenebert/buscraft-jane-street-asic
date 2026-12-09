@@ -1,0 +1,33 @@
+{
+  "commit": {
+    "app": "Tiny Tapeout (detached) 53ac72e4",
+    "repo": "https://github.com/stephenebert/buscraft-submission",
+    "commit": "995a49b6159b3bf4e08e0a40cc288a2d7401a6eb",
+    "workflow_url": "https://github.com/stephenebert/buscraft-submission/actions/runs/48214307554"
+  },
+  "prechecks": [
+    "Analog pin check",
+    "Boundary check",
+    "Cell name check",
+    "KLayout Checks",
+    "KLayout SG13CMOS5L DRC",
+    "KLayout pin label overlapping drawing",
+    "KLayout zero area",
+    "Layer check",
+    "Pin check",
+    "Verilog syntax check"
+  ],
+  "inputs": 18,
+  "qualification_files": 45,
+  "netlist": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "gds_sha256": "13f55d96ca24e5c8bc399d6f596bbf198b1a2e7e5635496f349137af60194c37",
+  "original_sha256": "e78b4d526c188e595c1aa1e722666aac03565aac6b23e15ba6bee7288bf782f4",
+  "gds_equal_excluding_timestamp_records": 193,
+  "normalized_gds": "52e1b0ef5486fa14beec01d013d35c29e979a42d87fd964e2d12cce6e68369da",
+  "lef_and_def_identical": true,
+  "identical_sdf_except_date": [
+    "final/sdf/nom_fast_1p32V_m40C/tt_um_stephen_ebert_flex6__nom_fast_1p32V_m40C.sdf",
+    "final/sdf/nom_slow_1p08V_125C/tt_um_stephen_ebert_flex6__nom_slow_1p08V_125C.sdf",
+    "final/sdf/nom_typ_1p20V_25C/tt_um_stephen_ebert_flex6__nom_typ_1p20V_25C.sdf"
+  ]
+}

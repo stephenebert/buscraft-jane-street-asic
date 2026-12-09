@@ -1,0 +1,185 @@
+{
+  "base_commit": "54d34583e61914b88b5b19a57373c83bfd304613",
+  "candidate_promoted": false,
+  "derived_sources": {
+    "candidate": {
+      "change": "Two async-reset qualifier flops; qualified reset gates core, loader, request processing and all outputs. ena unchanged.",
+      "path": "candidate-project.v",
+      "sha256": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c"
+    },
+    "synchronous_capture_control": {
+      "change": "Candidate with raw reset assertion sampled synchronously: cannot capture a stopped-clock pulse.",
+      "path": "synchronous-capture-control.v",
+      "sha256": "882d298fe0a4d13cb14cc2f36727a5a6e2f582f3b4c24edc29461af1f88460cd"
+    }
+  },
+  "experiment_inputs": {
+    "experiments/reset_compat/README.md": "2c93d52b2af6ba5a656346025ce104442a52b7f167fd079f6c55c6a101d32f07",
+    "experiments/reset_compat/run.py": "c56a1ba1f3538a8cf59a47e8c17ddef83c08223bb2bb70ed6053c0f847e784bf",
+    "experiments/reset_compat/tb_compat.v": "637098a74aa48b5e093474b9a1cf5543761471f98212a91339415b6a74b2df23",
+    "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+    "src/project.v": "0219e0b86b9f9b606421147f8954c1590280523e5dc7bb503e81b0ba85f6d1d8",
+    "test/prehardware_reset/tb_reset.v": "f20847f0f785a525294a51143d9d5744b57027fcfe4308dba6fbc460c1161912"
+  },
+  "experiment_sources_bound_by_hash_not_present_in_base_commit": true,
+  "generic_cell_count_delta": 3,
+  "generic_change": "two async-reset flops and one AND; no target-area or routed-timing claim",
+  "hardware_accessed": false,
+  "independent_review": "Source, generated RTL, generic two-stage structure and recorded input hashes reviewed; no blocker within bounded digital scope.",
+  "limitations": [
+    "RTL only; no mapped simulation, SDF, recovery/removal, metastability or physical signoff.",
+    "Two rising edges after raw reset release precede normal host traffic; REQ must be zero during startup.",
+    "Known retained running/paused state is exercised, not analog power-up or arbitrary board ownership.",
+    "Minimum raw reset pulse width and release synchronizer placement require actual library/physical verification.",
+    "Existing FPGA wrapper/protocol suites and complete synthesis/routing are not requalified by this experiment.",
+    "Generic synthesis statistics do not establish target-cell area, routed timing or silicon behavior."
+  ],
+  "next_checks": [
+    "Broader protocol/loader regressions with explicit two-edge startup contract.",
+    "FPGA-wrapper release-latency regression before eventual production change.",
+    "CMOS5L mapped-stage, reset fanout/placement and pulse-width/recovery/removal review.",
+    "Fresh physical implementation, timing at all required corners and official prechecks before promotion."
+  ],
+  "organizer_clarification": "docs/organizer-reset-clarification.md",
+  "physical_flow_run": false,
+  "preservation": {
+    "baseline_commit": "54d34583e61914b88b5b19a57373c83bfd304613",
+    "baseline_files": 522,
+    "baseline_record": "build/organizer-reset-followup-01/baseline.json",
+    "baseline_record_sha256": "af07b1a19fd2e3514e8b35a66abe05677fa09d1bbdc0a6e82c976be10b37b8be",
+    "intentional_documentation_changes": {
+      "README.md": {
+        "after": "e409f4ec629396e78959bcb22fe6c7baf3155c353523c121dce1726db0187fe6",
+        "before": "817477d19ef32d0675cf5dce5526fd51e385cf60b4b3923a3ca51b20e2c5c801"
+      },
+      "docs/asic-reset-interface.md": {
+        "after": "3222fbaf25df9484d38583f990541047109fb626ec5258805edf8b374e32c5d7",
+        "before": "a40165526587d5301f6eb5faa929090afada0be65affb1dbd41249389f98e2e3"
+      },
+      "docs/competition-readiness.md": {
+        "after": "2bc660643858734498fbb47c098d6acc064768575baa94fa6247201c95935316",
+        "before": "aebe461d4da4fce6fa79fa9cfa7931db17b93a278aeaec37433411e30911432d"
+      }
+    },
+    "six_physical_inputs_unchanged": true,
+    "unchanged_files": 519,
+    "unrelated_work_unchanged": true
+  },
+  "production_rtl_changed": false,
+  "recorded_date": "2026-09-28",
+  "report_path": "build/reset-compat-01/report.json",
+  "report_sha256": "dd185b4f080d59cf87a6aba409fa081947fb79df756986acd1e5ec7c37fe85a7",
+  "runs": {
+    "baseline-default-sdk": {
+      "accepted": true,
+      "cases": [
+        "initial_sampled_startup"
+      ],
+      "checks": null,
+      "expected": "specific_rejection",
+      "log_sha256": "fc4c1ac6edd773eedafb9b2dd29f8952a6c1183a0b75dcfec946015fc493280c",
+      "mode": 1,
+      "required_failure": "DEFAULT_SDK_STOPPED_CLOCK_RESET_REQUIRED",
+      "returncode": 1,
+      "waveform_sha256": "1416b4ecad9fff15d938fc651395b2817f83fb4825bc8e59a56476d64a521175"
+    },
+    "baseline-existing-contract": {
+      "accepted": true,
+      "cases": [
+        "initial_sampled_startup",
+        "reset_program0_low_phase3",
+        "reset_program0_low_phase11",
+        "reset_program0_low_phase19",
+        "reset_program0_high_phase3",
+        "reset_program0_high_phase11",
+        "reset_program0_high_phase19",
+        "reset_program1_low_phase3",
+        "reset_program1_low_phase11",
+        "reset_program1_low_phase19",
+        "reset_program1_high_phase3",
+        "reset_program1_high_phase11",
+        "reset_program1_high_phase19",
+        "enable_retains_program0",
+        "unsampled_reset_retains_program0_then_recovery",
+        "unsampled_enable_retains_program0_then_recovery",
+        "enable_retains_program1",
+        "unsampled_reset_retains_program1_then_recovery",
+        "unsampled_enable_retains_program1_then_recovery",
+        "reset_then_enable_release_parked_low",
+        "enable_then_reset_release_parked_low"
+      ],
+      "checks": 813,
+      "expected": "pass",
+      "log_sha256": "0eae3174ba8acf6a6ae64a6b386d1033f0f8ee7f03776caeb4323d4a54ba2cb0",
+      "mode": 0,
+      "required_failure": null,
+      "returncode": 0,
+      "waveform_sha256": "b40e753412bdca8809fdfe8a284db267612ad38d469faae0e6d6d59e1b42b975"
+    },
+    "candidate-default-sdk": {
+      "accepted": true,
+      "cases": [
+        "initial_sampled_startup",
+        "default_sdk_stopped_clock_recovery"
+      ],
+      "checks": 42,
+      "expected": "pass",
+      "log_sha256": "25ce46c65a1f41a173db10578cfabc94041bb67c78a4e41cacd298ea51940603",
+      "mode": 1,
+      "required_failure": null,
+      "returncode": 0,
+      "waveform_sha256": "7972745b02207c21bff444e93a96814d94c8719677e4305ce5ba91d80f8f8c71"
+    },
+    "candidate-full-matrix": {
+      "accepted": true,
+      "cases": [
+        "initial_sampled_startup",
+        "stopped_reset_program0_low_phase3",
+        "stopped_reset_program0_low_phase11",
+        "stopped_reset_program0_low_phase19",
+        "stopped_reset_program0_high_phase3",
+        "stopped_reset_program0_high_phase11",
+        "stopped_reset_program0_high_phase19",
+        "stopped_reset_program1_low_phase3",
+        "stopped_reset_program1_low_phase11",
+        "stopped_reset_program1_low_phase19",
+        "stopped_reset_program1_high_phase3",
+        "stopped_reset_program1_high_phase11",
+        "stopped_reset_program1_high_phase19",
+        "repeated_reset_program0",
+        "sampled_reset_program0",
+        "sampled_enable_retains_program0",
+        "unsampled_enable_retains_state0",
+        "repeated_reset_program1",
+        "sampled_reset_program1",
+        "sampled_enable_retains_program1",
+        "unsampled_enable_retains_state1",
+        "reset_then_enable_release",
+        "enable_then_reset_release",
+        "inflight_request_and_staged_byte_discarded"
+      ],
+      "checks": 898,
+      "expected": "pass",
+      "log_sha256": "c16fdadd398debd21651c7329f8d480889cfeef99749579e2b27b5c4512b6476",
+      "mode": 0,
+      "required_failure": null,
+      "returncode": 0,
+      "waveform_sha256": "db8e613b7c18d992e342548c9ffa41e5b6aa24459bed3e31dc1333fbd4168126"
+    },
+    "synchronous-capture-control": {
+      "accepted": true,
+      "cases": [
+        "initial_sampled_startup"
+      ],
+      "checks": null,
+      "expected": "specific_rejection",
+      "log_sha256": "fc4c1ac6edd773eedafb9b2dd29f8952a6c1183a0b75dcfec946015fc493280c",
+      "mode": 1,
+      "required_failure": "DEFAULT_SDK_STOPPED_CLOCK_RESET_REQUIRED",
+      "returncode": 1,
+      "waveform_sha256": "f61e58739f6797b7d41eb390d69b8b3486325bde99afb844fd7c4d56f0a77944"
+    }
+  },
+  "schema": "reset-compatibility-feasibility-v1",
+  "status": "feasibility_passed_not_promoted"
+}

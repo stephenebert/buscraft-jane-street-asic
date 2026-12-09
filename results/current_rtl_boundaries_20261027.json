@@ -1,0 +1,80 @@
+{
+  "schema": "buscraft-current-top-boundary-regression-v1",
+  "status": "passed",
+  "date": "2026-10-27",
+  "base_commit": "9fe0aa80db5a562dad1f4f83c2c468822c949865",
+  "hardware_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "production_matches_frozen_baseline": true,
+  "source_sha256": {
+    "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+    "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+    "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46",
+    "test/test_flex_boundaries.py": "b35dd0684a74bf9cc89459fe8a44c94e7e26ebc7a5f56c7aef076d8a54d1202d",
+    "test/test_flex_submission.py": "101f2b0ed9d660cbb715b3e1d673afcec4df39d1c0d84586f0739afcf6eb2dab",
+    "test/flex_submission_tb.v": "4c2c42ab96e7001490cdffee6aa8539044f483bcd030463e6bd19ba04caa316b",
+    "test/Makefile": "d7e4ef04deca87225a34505ff445e41c1396f24be1e05fe8a2ed78bd8d687a38",
+    "test/requirements.txt": "84bdcc3f262a284daca0d76c095596807f71852d34e26d038a9b4581d43716e5"
+  },
+  "profile": "flex-v3",
+  "top": "tt_um_stephen_ebert_flex",
+  "test_module": "test_flex_boundaries",
+  "tests": 5,
+  "passed": 5,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "engines": [
+    0,
+    1
+  ],
+  "directed_engine_scenarios": 10,
+  "case_names": [
+    "limit_zero_clears_an_active_watchdog",
+    "rejected_paused_word_write_preserves_original_instruction",
+    "skipne_at_127_faults_without_wrapping",
+    "unwritten_final_word_faults_and_releases_outputs",
+    "wait_4095_has_exact_public_pin_interval"
+  ],
+  "observed_wait_4095_interval_clocks": {
+    "0": 4097,
+    "1": 4097
+  },
+  "limit_zero_observation_clocks": 600,
+  "command": "make -C test HARDWARE_PROFILE=flex-v3 COCOTB_TEST_MODULES=test_flex_boundaries SIM_BUILD=<fresh-output>/sim_build COCOTB_RESULTS_FILE=<fresh-output>/results.xml",
+  "dependency_setup": "Reused local Icarus Verilog 14.0 devel and cocotb 2.0.1/Python 3.12.10 environment; dependencies were not rebuilt.",
+  "raw_directory": "build/claude-review-alignment-20261027-01/current-boundaries",
+  "evidence_sha256": {
+    "build/claude-review-alignment-20261027-01/current-boundaries/results.xml": "ed04328378c0f5da99a35349330b7384b9c92e55339de6aa5c0c567f6f4bee7d",
+    "build/claude-review-alignment-20261027-01/current-boundaries/run.log": "8cbc021806b8c4de27ff714ca66ba1020f088b731cc45a971338a486ff3da52f",
+    "build/claude-review-alignment-20261027-01/current-boundaries/tb.vcd": "abb3399a888d4b69316b5b6343825ac8e021711904bc7790cb20a31693b8e456",
+    "build/claude-review-alignment-20261027-01/current-boundaries/sim_build/sim.vvp": "4940514a427add0a7f09c423c1222dc52180dd6b450b5df92cee71f61aff13a1"
+  },
+  "collector": {
+    "kind": "simulator",
+    "test_count": 75,
+    "passed": 75,
+    "evidence_sha256": {
+      "build/claude-review-alignment-20261027-01/collector-tests.xml": "72131e56c1a8d3e642ac675a10939d6f1dfb8c57a2ee2690161a0435ebd08755",
+      "build/claude-review-alignment-20261027-01/collector-tests.log": "65cae0a5f56eb91858ffa5f14c9191bf9f483b8088f7a3713ecd6a442a206a8c",
+      "build/claude-review-alignment-20261027-01/collector-classification.json": "6dec8bd016988d77456723e29f60f8c3bab166cb6ebd0a3c22f70c3b23e4fc00"
+    }
+  },
+  "earlier_observation": {
+    "status": "failed",
+    "passed": 4,
+    "failed": 1,
+    "reason": "The initial WAIT fixture exposed the reset-high output latch through DIR one cycle before SET. It measured 4098 clocks from that earlier edge. Adding SET 0 before DIR makes SET 1 create the intended rising edge; the 4097-clock expectation is unchanged.",
+    "classification": "Test stimulus/edge-selection error; production RTL unchanged.",
+    "evidence_sha256": {
+      "build/claude-review-alignment-20261027-01/current-boundaries-initial/results.xml": "e7e9c92706f687f0cf6d5c604d0182e6477ad39b99ebcd520bb441389b412b09",
+      "build/claude-review-alignment-20261027-01/current-boundaries-initial/run.log": "85a0869e094ca0967d693ac618a2102b940291260c1678fbe30e7265c88ff135",
+      "build/claude-review-alignment-20261027-01/current-boundaries-initial/test_flex_boundaries.py": "82bc614b2148e1417f1edd748d643fc605e242d831d2f762bcc6452386d818b4",
+      "build/claude-review-alignment-20261027-01/current-boundaries-initial/tb.vcd": "4cf7c0313db991695a15ddf641833c7cd9a004cc601fbb705c54c0bd7213c8c8"
+    }
+  },
+  "limitations": [
+    "Five finite public-port cases exercised on each engine; not exhaustive ISA or state-space coverage.",
+    "RTL only, without SDF, metastability, pad, board or silicon measurements.",
+    "Separate opt-in supplement; the default five-case RTL/gate suite and its manifest are unchanged."
+  ]
+}

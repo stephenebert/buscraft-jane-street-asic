@@ -1,0 +1,32 @@
+{
+  "archive": "results/stalled_host_linux_history.tar.gz",
+  "archive_bytes": 496627,
+  "archive_sha256": "606f0b3514a2d1403589b26668fdff62910ea8a7dfbc0ef08b6ee06a4e3012e0",
+  "history": [
+    {
+      "id": "engineering-01",
+      "outcome": "healthy boot succeeded; lost-third boot failed because original virtual kernel adapter rejected negative EIO as oversized unsigned count",
+      "qualification": false
+    },
+    {
+      "id": "fixture-01",
+      "outcome": "module built against compatible cached kernel, but build Image identity differed from selected boot Image; unused for subsequent measured run",
+      "qualification": false
+    },
+    {
+      "id": "fixture-02",
+      "outcome": "one-line adapter repair rebuilt and bound to exact boot kernel Image; used by engineering-02 and measured-01",
+      "qualification": "dependency build only"
+    },
+    {
+      "id": "engineering-02",
+      "outcome": "two boots and two isolated references completed, including actual application EIO and successful retry; final measured run remains separate",
+      "qualification": "engineering execution, not final measured packet"
+    }
+  ],
+  "member_identities_rechecked": true,
+  "omitted_files": 84,
+  "retained_files": 132,
+  "schema": "stalled-host-linux-engineering-history-v1",
+  "simulations_rerun": false
+}

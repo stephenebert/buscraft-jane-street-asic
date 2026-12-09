@@ -1,0 +1,81 @@
+{
+  "archive_sha256": "a9fb892fc0a40366b93d583e83296fb099a6b44a21f9b75cce468e427cc5eefe",
+  "caption_source_sha256": "f9f69d80dd747b2dff3d25224c2f206e394c425441472d303c78413983497a32",
+  "checks": {
+    "Metal1": {
+      "clipped_area_um2": 875.7898000000017,
+      "clipped_polygons": 644,
+      "flattened_polygons": 473685,
+      "xor_area_um2": 0
+    },
+    "Metal2": {
+      "clipped_area_um2": 228.93354999999877,
+      "clipped_polygons": 269,
+      "flattened_polygons": 388156,
+      "xor_area_um2": 0
+    },
+    "Via1": {
+      "clipped_area_um2": 12.957049999999777,
+      "clipped_polygons": 361,
+      "flattened_polygons": 129686,
+      "xor_area_um2": 0
+    }
+  },
+  "clock_period_ns": 25,
+  "die": [
+    0,
+    0,
+    1289.28,
+    710.64
+  ],
+  "extractor_sha256": "366e24b58c069591732bb6146ebf40b9453e9fac3639dedf04ed81277a37cab8",
+  "figure_path": "build/review-fixes-20261104/overleaf-edit/figures-tikz/layout-detail.tex",
+  "figure_sha256": "e09b33712c5861564b331296dc0067a925c478217e2f7a65f9916c0e7ca60739",
+  "gdstk_version": "1.0.1",
+  "geometry_sha256": "9a5fe7bc0b95153d8b841e8351079a022b65b9ea05081e8799a7c7c3aa38d3e9",
+  "grid_um": 0.001,
+  "layer_map_sha256": "b02e4d9966222e13c9fd2b994f1a8951d4d748afea128ce3f5b2360feab12c68",
+  "layers": {
+    "Metal1": [
+      8,
+      0
+    ],
+    "Metal2": [
+      10,
+      0
+    ],
+    "Via1": [
+      19,
+      0
+    ]
+  },
+  "limits": "Selected actual GDS layers only; no cell, transistor, engine or net ownership boundaries inferred. No routing, timing, DRC or manufacturing checks rerun.",
+  "region": [
+    610.0,
+    330.0,
+    670.0,
+    366.0
+  ],
+  "rtl_sha256": {
+    "src/flex_core.v": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5",
+    "src/flex_loader.v": "6767da25c2a206116e5a3894d1fddc0edfca32e678a60ac2886901ccc2e3e117",
+    "src/flex_top.v": "5b23fa519bdc061b959e2396bd9f692ce8db9b7269a8c497ba1487e496d4192f"
+  },
+  "schema": "buscraft-current-layout-detail-v1",
+  "source_sha256": {
+    "current.def": "2c5ef20909b2164966e246177eac29f2e95cdad5ba2a5d5cf7ff8972d524a305",
+    "current.gds": "2a3ec4cbd85c1c2bdc1d2706d43da1a288c5e4d9579c1c00794b584c20ae28bf",
+    "current.sdc": "96106f03c7aa8ebed87a873e68db5609449d28b601fea4e2bfd1cb834be034b0",
+    "physical.json": "554e90831e4cedf4ade4fa8e1a3e8b35d66b70d2c465fa8c9d8f58cdfc00ac49",
+    "qualification.json": "9c9f59097fd6809994fe2bf0cf2d8b2c0d9e56bd7bf33b35cd61550719366984"
+  },
+  "units": "micrometres",
+  "visual_review": {
+    "geometry_png_sha256": "1b2049a57b85da44a78c3fe4942d65ba941285e6811b969d3465055c89664317",
+    "geometry_svg_preview": "preview-square.svg.png",
+    "geometry_svg_sha256": "6e39c0fc790d634831380a1f6666b612f89700ed18f329d51bb90ad76bb2b17c",
+    "label_adjustment": "Only leader endpoint and detail label y coordinate moved from 5.5 to 5.25 cm. Geometry unchanged.",
+    "local_tex_attempt": "tectonic --only-cached refused because cached latex format is absent; no downloads performed",
+    "status": "Full initial PDF visually checked; figure label lowered after 300-DPI crop revealed outline contact; corrected PDF review pending."
+  }
+}

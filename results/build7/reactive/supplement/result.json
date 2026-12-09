@@ -1,0 +1,356 @@
+{
+  "clock_hz": 50000000,
+  "netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "roles": {
+    "i2c": {
+      "corruptions_rejected": 3,
+      "driven_samples": 38,
+      "duration_ns": 642417,
+      "events": 626,
+      "fall_to_change_ns": [
+        73,
+        133
+      ],
+      "image_sha256": "ccf6b26865856684d78e8b155a9ef6e2902b2984ab0369ab570876fcf9591b98",
+      "output_changes": 44,
+      "peer_sha256": "1712590fffcab9b7cd7907fb6946d9b81425da60b2db912c4f1c267f2774229b",
+      "pin_sha256": {
+        "gates": "1de0200bd95e0ad70bc7a312593f06d739ebba4c176368eec7b298a1aceafab4",
+        "rtl": "1de0200bd95e0ad70bc7a312593f06d739ebba4c176368eec7b298a1aceafab4"
+      },
+      "questions": [
+        [
+          "wrong-address"
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          255,
+          255,
+          36
+        ],
+        [
+          "wrong-address"
+        ],
+        [
+          "wrong-address"
+        ],
+        [
+          128,
+          1,
+          177
+        ],
+        [
+          1,
+          128,
+          156
+        ],
+        [
+          "wrong-address"
+        ]
+      ],
+      "registered_timing": [
+        {
+          "corruptions_rejected": 3,
+          "driven_samples": 87,
+          "duration_ns": 1333407,
+          "events": 1325,
+          "fall_to_change_ns": [
+            63,
+            123
+          ],
+          "output_changes": 116,
+          "pin_sha256": {
+            "gates": "ed19eb442afda2237b67fe5995eed764c422b918a3c0bc738342b43421020b3b",
+            "rtl": "ed19eb442afda2237b67fe5995eed764c422b918a3c0bc738342b43421020b3b"
+          },
+          "rejected_high_phase_fault": "held SDA on boundary setup at 75107",
+          "samples": 468,
+          "starts_including_restarts": 22,
+          "stops": 12
+        },
+        {
+          "corruptions_rejected": 3,
+          "driven_samples": 90,
+          "duration_ns": 1333403,
+          "events": 1324,
+          "fall_to_change_ns": [
+            67,
+            127
+          ],
+          "output_changes": 118,
+          "pin_sha256": {
+            "gates": "04fe30d3e419d412964a9e1a8f2bbec365e26695b05c804626f9d3f65823ba3d",
+            "rtl": "04fe30d3e419d412964a9e1a8f2bbec365e26695b05c804626f9d3f65823ba3d"
+          },
+          "rejected_high_phase_fault": "held SDA on boundary setup at 75103",
+          "samples": 468,
+          "starts_including_restarts": 22,
+          "stops": 12
+        }
+      ],
+      "rejected_high_phase_fault": "held SDA on boundary setup at 107317",
+      "samples": 216,
+      "source_sha256": "6f159ff4b82940e4b21490c9a7b1a03537fe10f54399f110a651a3318cbe4c9b",
+      "starts_including_restarts": 12,
+      "stops": 8,
+      "words": 69
+    },
+    "mdio": {
+      "corruptions_rejected": 3,
+      "driven_samples": 136,
+      "duration_ns": 1778017,
+      "events": 1769,
+      "fall_to_change_ns": [
+        53,
+        73
+      ],
+      "image_sha256": "100b2c2316390da28041abdaefdef5e37308da8eaf9e783302c2f9b5b785159e",
+      "output_changes": 64,
+      "peer_sha256": "09cecd0de9cdbcbf4acfb1e5fc6b6ef7c418725134f88e21dff5117c93cfe6ec",
+      "pin_sha256": {
+        "gates": "b2fa9b056c19ede496e6c1e105f28a244072f11ae71c12354db0922c89cfb65d",
+        "rtl": "b2fa9b056c19ede496e6c1e105f28a244072f11ae71c12354db0922c89cfb65d"
+      },
+      "questions": [
+        [
+          1,
+          16,
+          null,
+          0
+        ],
+        [
+          1,
+          17,
+          null,
+          0
+        ],
+        [
+          1,
+          17,
+          43981,
+          null
+        ],
+        [
+          1,
+          16,
+          4660,
+          null
+        ],
+        [
+          2,
+          16,
+          65535,
+          null
+        ],
+        [
+          2,
+          17,
+          null,
+          null
+        ],
+        [
+          1,
+          16,
+          null,
+          4660
+        ],
+        [
+          1,
+          17,
+          null,
+          43981
+        ],
+        [
+          1,
+          18,
+          null,
+          47609
+        ],
+        [
+          1,
+          16,
+          32769,
+          null
+        ],
+        [
+          1,
+          17,
+          null,
+          43981
+        ],
+        [
+          1,
+          16,
+          null,
+          32769
+        ],
+        [
+          1,
+          18,
+          null,
+          11212
+        ]
+      ],
+      "registered_timing": [
+        {
+          "corruptions_rejected": 3,
+          "driven_samples": 187,
+          "duration_ns": 3138017,
+          "events": 3127,
+          "fall_to_change_ns": [
+            53,
+            73
+          ],
+          "output_changes": 112,
+          "pin_sha256": {
+            "gates": "a7513bd30b392e752ef69de64eb059e629deb5163cf4003d5a6368694baf6590",
+            "rtl": "a7513bd30b392e752ef69de64eb059e629deb5163cf4003d5a6368694baf6590"
+          },
+          "rejected_high_phase_fault": "drive change outside low at 236217",
+          "samples": 1495
+        },
+        {
+          "corruptions_rejected": 3,
+          "driven_samples": 187,
+          "duration_ns": 3138007,
+          "events": 3121,
+          "fall_to_change_ns": [
+            43,
+            63
+          ],
+          "output_changes": 106,
+          "pin_sha256": {
+            "gates": "ef7e873613d4c0e4b612670977d0d61b8cc8faef19065d7c5c48a35e8bf9c385",
+            "rtl": "ef7e873613d4c0e4b612670977d0d61b8cc8faef19065d7c5c48a35e8bf9c385"
+          },
+          "rejected_high_phase_fault": "drive change outside low at 236207",
+          "samples": 1495
+        }
+      ],
+      "rejected_high_phase_fault": "drive change outside low at 100217",
+      "samples": 845,
+      "source_sha256": "be54c310963d32b21b5b31dba6325f080d8dfb6485beb06fe6f6351e4890ab6e",
+      "words": 144
+    },
+    "sdcard_sd": {
+      "corruptions_rejected": 3,
+      "driven_samples": 336,
+      "duration_ns": 6142013,
+      "events": 3125,
+      "fall_to_change_ns": [
+        57,
+        77
+      ],
+      "image_sha256": "8784e79de5213e3adf88a61fabd59293e99311b90a0f22ad7c82d7782f213cd4",
+      "output_changes": 85,
+      "peer_sha256": "dda729759d4d9603e7cc777265f8c44599fe8f5ad93b5bb812f7b465e6dcdf92",
+      "pin_sha256": {
+        "gates": "4ed1fb9e307ff047619b11e4f3cb70d8b4c43dd4eb216fca3ad9c8d517902a29",
+        "rtl": "4ed1fb9e307ff047619b11e4f3cb70d8b4c43dd4eb216fca3ad9c8d517902a29"
+      },
+      "questions": [
+        [
+          170,
+          1
+        ],
+        [
+          170,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          255,
+          4
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          128,
+          8
+        ],
+        [
+          128,
+          0
+        ],
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          85,
+          32
+        ],
+        [
+          85,
+          0
+        ],
+        [
+          57,
+          64
+        ],
+        [
+          57,
+          0
+        ]
+      ],
+      "registered_timing": [
+        {
+          "corruptions_rejected": 3,
+          "driven_samples": 384,
+          "duration_ns": 4390013,
+          "events": 2264,
+          "fall_to_change_ns": [
+            57,
+            77
+          ],
+          "output_changes": 92,
+          "pin_sha256": {
+            "gates": "8f065a821bd4cdc3d58133f4e700f7348fb1e2fa394a282467ac2f9c14c1155a",
+            "rtl": "8f065a821bd4cdc3d58133f4e700f7348fb1e2fa394a282467ac2f9c14c1155a"
+          },
+          "rejected_high_phase_fault": "drive change outside low at 215213",
+          "samples": 1080
+        },
+        {
+          "corruptions_rejected": 3,
+          "driven_samples": 384,
+          "duration_ns": 4390013,
+          "events": 2278,
+          "fall_to_change_ns": [
+            57,
+            77
+          ],
+          "output_changes": 106,
+          "pin_sha256": {
+            "gates": "f2ee36fccad15d9407c087ed9d9e5042014673ffac94a7379842aef90bb6a4ab",
+            "rtl": "f2ee36fccad15d9407c087ed9d9e5042014673ffac94a7379842aef90bb6a4ab"
+          },
+          "rejected_high_phase_fault": "drive change outside low at 215213",
+          "samples": 1080
+        }
+      ],
+      "rejected_high_phase_fault": "drive change outside low at 653213",
+      "samples": 1512,
+      "source_sha256": "a08a3c4bea6f6be9707978991dd67a06fa55baf36794f6cac00266051a38800e",
+      "words": 134
+    }
+  },
+  "sdf": false
+}

@@ -1,0 +1,95 @@
+{
+  "captures_sha256": "e85bbaab6fded9d0b5999b9e889bb1c080b9320eab6d83d200b20cab3cf40a66",
+  "columns": [
+    "initial",
+    "zero",
+    "negative",
+    "before",
+    "failure",
+    "recovery"
+  ],
+  "guests": {
+    "image": "sha256:1c39bf6279c1a3286f7fa1552d69fa9c638bcf142a75f23a761fc5e750fcdb02",
+    "patched": {
+      "guest.cpio.gz": "bdfdeeb235c074abee88796187d15c211c7560760c2fb54c608fc1d5be693b1a",
+      "kernel/.config": "250cdd1467587b2b340e824841a553ad8c1e9714a81ccd9dd628c8e9d8c8f643",
+      "kernel/Image": "3cd9e59301df65264ba739224d4b7152a5f99c7c4bd174b024167a6bd540f1d9"
+    },
+    "stock": {
+      "guest.cpio.gz": "bdfdeeb235c074abee88796187d15c211c7560760c2fb54c608fc1d5be693b1a",
+      "kernel/.config": "250cdd1467587b2b340e824841a553ad8c1e9714a81ccd9dd628c8e9d8c8f643",
+      "kernel/Image": "0575b9d66eaaa0bce2637f5ba24e4c9f882602e5158ff6c36c7667f5e7adeab5"
+    }
+  },
+  "samples": {
+    "patched-ds1621-121": [
+      24000,
+      0,
+      -7500,
+      28000,
+      "E121",
+      28000
+    ],
+    "patched-ds1621-6": [
+      24000,
+      0,
+      -7500,
+      28000,
+      "E6",
+      28000
+    ],
+    "patched-lm77-121": [
+      16000,
+      0,
+      -7500,
+      32000,
+      "E121",
+      32000
+    ],
+    "patched-lm77-6": [
+      16000,
+      0,
+      -7500,
+      32000,
+      "E6",
+      32000
+    ],
+    "stock-ds1621-121": [
+      24000,
+      0,
+      -7500,
+      28000,
+      -438,
+      28000
+    ],
+    "stock-ds1621-6": [
+      24000,
+      0,
+      -7500,
+      28000,
+      0,
+      28000
+    ],
+    "stock-lm77-121": [
+      16000,
+      0,
+      -7500,
+      32000,
+      -7500,
+      32000
+    ],
+    "stock-lm77-6": [
+      16000,
+      0,
+      -7500,
+      32000,
+      0,
+      32000
+    ]
+  },
+  "source_sha256": {
+    "guest.py": "9259614154a22e9d24f7cd5e7dd3811e1b4fd5a34c30ef434d85b35cd3e3c2d3",
+    "standalone.py": "87629b66dedd0ea1dfc4438cf07a02becc81271ecd1296c5ef2fdba24ab26379"
+  },
+  "units": "millidegrees Celsius or E followed by errno"
+}

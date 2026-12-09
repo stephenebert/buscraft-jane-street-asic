@@ -1,0 +1,22 @@
+test_normal_help_remains_available (test.test_optimized_evidence_guards.BringupOptimizationGuard) ... ok
+test_optimization_fails_before_creating_output_or_launching_tools (test.test_optimized_evidence_guards.BringupOptimizationGuard) ... ok
+test_archive_cannot_write_outside_restoration_directory_in_any_mode (test.test_optimized_evidence_guards.OptimizedSpiEvidence) ... ok
+test_captured_source_mismatch_is_rejected_in_all_modes (test.test_optimized_evidence_guards.OptimizedSpiEvidence) ... ok
+test_retained_observations_have_identical_verdicts_in_all_modes (test.test_optimized_evidence_guards.OptimizedSpiEvidence) ... ok
+test_self_consistent_passing_controls_are_rejected_with_optimization (test.test_optimized_evidence_guards.OptimizedSpiEvidence) ... ok
+test_wrong_archive_digest_is_rejected_in_all_modes (test.test_optimized_evidence_guards.OptimizedSpiEvidence) ... ok
+test_negative_controls_keep_their_fixed_identity_and_error (test.test_supplement_evidence_guards.JtagEvidencePlan) ... ok
+test_retained_primary_and_repeat_reaudit (test.test_supplement_evidence_guards.JtagEvidencePlan) ... ok
+test_self_consistent_pattern_substitution_is_rejected (test.test_supplement_evidence_guards.JtagEvidencePlan) ... ok
+test_self_consistent_plan_replacement_is_rejected (test.test_supplement_evidence_guards.JtagEvidencePlan) ... ok
+test_changed_captured_helper_or_current_rtl_is_fatal (test.test_supplement_evidence_guards.SpiEvidenceControls) ... ok
+test_control_cannot_be_omitted_duplicated_or_skipped_as_isolated (test.test_supplement_evidence_guards.SpiEvidenceControls) ... ok
+test_helper_drift_is_reported_without_reexecuting_it (test.test_supplement_evidence_guards.SpiEvidenceControls) ... ok
+test_retained_observations_reaudit_with_both_controls_rejected (test.test_supplement_evidence_guards.SpiEvidenceControls) ... ok
+test_self_consistent_passing_control_is_rejected (test.test_supplement_evidence_guards.SpiEvidenceControls) ... ok
+test_unrelated_failure_does_not_qualify_as_release_control (test.test_supplement_evidence_guards.SpiEvidenceControls) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 46.643s
+
+OK

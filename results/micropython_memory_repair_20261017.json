@@ -1,0 +1,201 @@
+{
+  "schema": 1,
+  "date": "2026-10-17",
+  "study": "Bounded controller image validation and full128KiB qualification",
+  "status": "passed",
+  "base_source_commit": "3c1972096a195fbf5f611012123e5d5b2369efb8",
+  "source_scope": "Working-source snapshots; changes are local and not committed or pushed.",
+  "frozen_hardware_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "hardware_unchanged": true,
+  "evidence_directory": "build/micropython-memory-20261017-01",
+  "diagnosis": {
+    "original_failure": "build/micropython-controller-20261017-01/micropython-128k-03",
+    "captured_client_line": 170,
+    "captured_continuous_line": 99,
+    "operation": "tuple(words)",
+    "input": "invalid129-wordlist",
+    "runtime_source": "build/micropython-controller-20261017-01/micropython/py/objtuple.c",
+    "runtime_source_sha256": "ce872d295b9f815aead00f32ad6fdd0cdf97334cf3e254dc9f1f82eb97110b8a",
+    "runtime_scratch_growth": "4,8,16,32,64,128,256 pointer slots; 129th element requires256 slots before finaltuple allocation",
+    "failed_allocation_bytes": 2048,
+    "correction": "Earlier receipt-hashing attribution was inaccurate; captured source places failure before hashing and validation.",
+    "original_fixture_comparison": {
+      "client.py": true,
+      "bench.py": false,
+      "facade.py": true,
+      "plan.json": true
+    },
+    "bench_difference": "Before this repair, previous task changed host-side output observer to include output-enable changes. No change to MicroPython workload/facade or memory; retained oldfailedsource records originalobserver.",
+    "fix": "Validate bounded image before tuple copy; invalidate previous continuous image receipt first; no fixturecase/report reduction"
+  },
+  "repair": "Reject oversized sequences before copying, bound other iterables, and invalidate previous continuous image receipt before normalization.",
+  "changed_production_files": {
+    "demo/asic-bringup/loader.py": {
+      "before": "74824bb7c4e958cad1c8fda549bd3d51a10ca558248fdb3edbbb56f0f312a88a",
+      "after": "ed7ea12b6f9bc3e258fda90bbed5b59c3ba68a375f101acd9bd0157521f2f977"
+    },
+    "demo/asic-bringup/continuous.py": {
+      "before": "344fc203d5dbbd1c4de8e820f3611b893eb79de13e878de8be0b847594f40ea0",
+      "after": "4cb87948f7494212ff4b4049f9610c32a2bd349207b629f1d17a52efff22b83f"
+    }
+  },
+  "qualifications": {
+    "micropython-128k-01": {
+      "passed": true,
+      "runtime": "micropython",
+      "heap": "128K",
+      "cases": 13,
+      "memory_after_gc": {
+        "allocated": 93312,
+        "free": 36224
+      },
+      "started_images": 9,
+      "max31855_bits": 64,
+      "uart_frames_within_spi_frames": [
+        2,
+        2
+      ],
+      "continuous_intervals": 132768,
+      "route_commits": 29,
+      "route_entries_read_back": 292
+    },
+    "micropython-256k-01": {
+      "passed": true,
+      "runtime": "micropython",
+      "heap": "256K",
+      "cases": 13,
+      "memory_after_gc": {
+        "allocated": 93312,
+        "free": 165760
+      },
+      "started_images": 9,
+      "max31855_bits": 64,
+      "uart_frames_within_spi_frames": [
+        2,
+        2
+      ],
+      "continuous_intervals": 132768,
+      "route_commits": 29,
+      "route_entries_read_back": 292
+    },
+    "cpython-01": {
+      "passed": true,
+      "runtime": "cpython",
+      "heap": "native",
+      "cases": 13,
+      "memory_after_gc": null,
+      "started_images": 9,
+      "max31855_bits": 64,
+      "uart_frames_within_spi_frames": [
+        2,
+        2
+      ],
+      "continuous_intervals": 132768,
+      "route_commits": 29,
+      "route_entries_read_back": 292
+    }
+  },
+  "matching_public_trace_hashes": {
+    "pins": "db7d4d85520edd4eb918f5d89250e330ae5ce2836d01d19869d0a5cc1034b9f5",
+    "bus": "1161d5825b30dffd962982dc7f31c6b211c729c3f01e0a234b77dc5168cb5005",
+    "events": "f19120b22448931308433a50ba99cfe9258203b33d27bb8df1408eb03f45da7b",
+    "outputs": "90cb14e52dfc890c6aa419fb2bd642c00f3e71414f28779ec13b951e2bebaaff"
+  },
+  "traces_match_previous_256k": true,
+  "matching_case_results": 13,
+  "parser_diagnostics": {
+    "micropython-128k-01": "syntax error in JSON",
+    "micropython-256k-01": "syntax error in JSON",
+    "cpython-01": "Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+  },
+  "regressions": {
+    "new_image_validation_tests": 5,
+    "existing_profile_permission_tests": 5,
+    "startup_cases": 14,
+    "auditor_tests": 8
+  },
+  "source_files_verified_current": 26,
+  "preservation": {
+    "hardware_matches_initial": {
+      "src/flex_core.v": true,
+      "src/flex_loader.v": true,
+      "src/flex_top.v": true,
+      "src/config.json": true,
+      "info.yaml": true
+    },
+    "rtl_matches_frozen_baseline": true,
+    "previous_evidence_entries_verified": 464,
+    "remote_mutations_performed": false,
+    "spending_settings_changed": false,
+    "historical_result_sha256": "092b25ffd5b6fdabe632baa9864f2f9f86ab728af60155b5a6537380f317fb93",
+    "historical_result_not_edited_in_this_task": true
+  },
+  "privacy": {
+    "repositories": [
+      {
+        "isPrivate": true,
+        "nameWithOwner": "stephenebert/buscraft",
+        "visibility": "PRIVATE"
+      },
+      {
+        "isPrivate": true,
+        "nameWithOwner": "stephenebert/protocol-emulator-asic",
+        "visibility": "PRIVATE"
+      }
+    ],
+    "submission_actions": {
+      "enabled": false,
+      "sha_pinning_required": false
+    },
+    "remote_mutations_performed": false,
+    "spending_settings_changes": false
+  },
+  "limits": [
+    "Only the exercised 13-case workload is qualified at 128 KiB; not every program and arbitrary heap-fragmentation state",
+    "memory_after_gc is an end-of-workload snapshot, not measured peak allocation",
+    "Actual MicroPython Unix VM with SDK-shaped pin facade; not the Tiny Tapeout SDK or board firmware running on RP2350",
+    "Modeled operation timing only; no interpreter/USB wall-time or physical board power, pad, thermal or silicon validation",
+    "RTL observations are digital without SDF"
+  ],
+  "evidence_sha256": {
+    "diagnosis.json": "2a6575df420345e03c495f2744d2bcbec8c0514b11b5040bd3ef63a7ed7c96fa",
+    "initial-state.json": "b972e51b3bca6b0e6146515851f8cd61dfdf9ced5efd559623f0d01884ed16f3",
+    "independent-review.json": "06ef4e0258c4f1c417d1e193242196efe422da4c8b4591f8ec4ddc29cf48da81",
+    "comparison-128k.json": "f655a8a407714067f2cb49957ebcedcd075330f1e7a18b41bebe9b63af6e5ff2",
+    "comparison-256k.json": "529e82c5f3ced424ad948e1620f01818a03a3b561b0f49174b3477f7e42111c5",
+    "regressions.json": "29e0fed5b7fe1fb32286e9c4810bcd8986fd7fa7b6ec8d106e6bf4e1d35ce2d5",
+    "regression-0.log": "69d3092e799b33eb7dca64bf94a3536ab4fa9fc5969f0629675edb863629b707",
+    "regression-1.log": "3a9861bee08facfdc983748cdd57eda95e646848fcd411bc52a63e07a5b192da",
+    "audit-mutation-tests.log": "8ce2e0ce7eff46070690a3529eea6600e9c239fcc56b2be880b453440be63521",
+    "privacy-check.json": "a2c60b40088fa65b8d3a4e1579e996fc9f112bfa6a3fd39539bfac6349b38524",
+    "preservation-check.json": "216b444c5161cebe1d3b14b5173d7693565b1e15145860a0cec885008059e0c6",
+    "memory-repair.diff": "dab9080311a00541b7aa53756496c40dc201ea588cb25246c4db5a365698aa2f",
+    "micropython-128k-01/execution.json": "6ca1e96cae2d2c48784ad3dad4f4b71adeb1c6c0ae02a1ce95e89478049d3d70",
+    "micropython-128k-01/audit.json": "cbeec0ee1fd9e0bf894bac951a3d6e1a4d4f2370bd0f7e19c08b53ee9632eccf",
+    "micropython-128k-01/sources.json": "d9b543c80d2da33ed34140ccff7cf98305c5874ca73cbad0d01da0c1ba33bade",
+    "micropython-128k-01/result.json": "358d511f5f7bbf9d54ada2b18d1fe0f9bbac78c1a8bcbc81487bc1a3555eba97",
+    "micropython-128k-01/results.xml": "7f70625cb1534a6de41c9b355621b3af9f008c57cfb84c242cab3c09adcfd640",
+    "micropython-128k-01/pins.json": "db7d4d85520edd4eb918f5d89250e330ae5ce2836d01d19869d0a5cc1034b9f5",
+    "micropython-128k-01/bus.json": "1161d5825b30dffd962982dc7f31c6b211c729c3f01e0a234b77dc5168cb5005",
+    "micropython-128k-01/events.json": "f19120b22448931308433a50ba99cfe9258203b33d27bb8df1408eb03f45da7b",
+    "micropython-128k-01/outputs.json": "90cb14e52dfc890c6aa419fb2bd642c00f3e71414f28779ec13b951e2bebaaff",
+    "micropython-256k-01/execution.json": "512c0d3516ed0045fafc99e517ee6cc90a0397acc723b07ac5feeae7165ae8f9",
+    "micropython-256k-01/audit.json": "c57cb48724bd6563674f48033c239c456f04a17642ebcee9e144b3512c00d5fe",
+    "micropython-256k-01/sources.json": "d9b543c80d2da33ed34140ccff7cf98305c5874ca73cbad0d01da0c1ba33bade",
+    "micropython-256k-01/result.json": "1096c550140b878cb671063b89fa416505937abc0f2989f655b48f65aebbfb88",
+    "micropython-256k-01/results.xml": "1f8f80d65046be46492d29f27803558b1f456ccd91f92cfa4b9f7741b14f8aa1",
+    "micropython-256k-01/pins.json": "db7d4d85520edd4eb918f5d89250e330ae5ce2836d01d19869d0a5cc1034b9f5",
+    "micropython-256k-01/bus.json": "1161d5825b30dffd962982dc7f31c6b211c729c3f01e0a234b77dc5168cb5005",
+    "micropython-256k-01/events.json": "f19120b22448931308433a50ba99cfe9258203b33d27bb8df1408eb03f45da7b",
+    "micropython-256k-01/outputs.json": "90cb14e52dfc890c6aa419fb2bd642c00f3e71414f28779ec13b951e2bebaaff",
+    "cpython-01/execution.json": "e3066d7ef36bf84ab1aa55c5da478d6d90ac65b32a48c44515036f3c51e5207a",
+    "cpython-01/audit.json": "6fc71b3949474d7c1732d7b5ca371e7dc3fdfed42d91f8138028ab4013653908",
+    "cpython-01/sources.json": "d9b543c80d2da33ed34140ccff7cf98305c5874ca73cbad0d01da0c1ba33bade",
+    "cpython-01/result.json": "a3ee3635e044a8dc892852f28fd54a92826e145b43b8b3e4085e59ccda0f3cba",
+    "cpython-01/results.xml": "6191bfcdf48f60dd4eb54c7c3c3636983a53fd4d610e84541a3c627a60907c27",
+    "cpython-01/pins.json": "db7d4d85520edd4eb918f5d89250e330ae5ce2836d01d19869d0a5cc1034b9f5",
+    "cpython-01/bus.json": "1161d5825b30dffd962982dc7f31c6b211c729c3f01e0a234b77dc5168cb5005",
+    "cpython-01/events.json": "f19120b22448931308433a50ba99cfe9258203b33d27bb8df1408eb03f45da7b",
+    "cpython-01/outputs.json": "90cb14e52dfc890c6aa419fb2bd642c00f3e71414f28779ec13b951e2bebaaff"
+  }
+}

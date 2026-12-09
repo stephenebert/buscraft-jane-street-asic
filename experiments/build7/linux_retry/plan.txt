@@ -1,0 +1,20 @@
+Linux 7.3.8 follow-up, defined before the guest boots
+===================================================
+Use the kernel.org 7.3.8 release, checksum 92e118f37ec9971bb20f91144cc5907fac4af7899f60109681ce2462e0e22eec.
+Apply both patches from da1a144 without edits to one build. Keep the kernel configuration,
+test adapter, initramfs and Buscraft images identical across both builds.
+
+1. Repeat all eight standalone DS1621/LM77 boots with the original six phases,
+   including 00 00 and the respective genuine -7500 mC data, with both ENXIO
+   and EREMOTEIO. Require that the only change in each sysfs sequence is
+   propagation of the phase-5 error. Require all transfer histories to match
+   the original study plans, including early return for a failed refresh.
+2. Repeat 16 simulated-pin boots (2 drivers x 2 errors x 2 builds x 2 models).
+   Run the same unmodified target and watcher, frozen RTL and hosted functional
+   gates for all 11 phases. Decode pins and compare with the 6.12 records.
+   Require full agreement of the two models and preserve genuine differences
+   from the older kernel for review. Check the patched branch stops after NACK,
+   the normal read after cache expiry still succeeds, and no other marked read
+   changes. Record any new probe transactions separately if needed.
+3. If test infrastructure breaks, fix the harness locally and explain why.
+   Do not change the original hardware, guest outcomes or the existing study.

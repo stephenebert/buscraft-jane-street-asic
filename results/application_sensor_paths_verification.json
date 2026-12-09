@@ -1,0 +1,24 @@
+{
+  "archive_bytes": 596862,
+  "archive_files": 224,
+  "archive_sha256": "1db6cfc44e319e80216169a1640e99a3b3ba04269b8fa05231545d24170ad6f9",
+  "archived_binary_bytes_verified": false,
+  "case_metrics_equal": true,
+  "command": [
+    "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "-I",
+    "-B",
+    "build/application-sensor-paths-20261027-01/package-01/restored/application-sensor-paths-evidence/source/experiments/application_sensor_paths/audit.py",
+    "--input",
+    "build/application-sensor-paths-20261027-01/package-01/restored/application-sensor-paths-evidence",
+    "--output",
+    "build/application-sensor-paths-20261027-01/package-01/restored-audit.json",
+    "--observations-only"
+  ],
+  "local_audit_sha256": "15489f923edfb6642a99a894ef32f6fbd9dd1af76dc03082c81db19700bbd0d5",
+  "local_binary_bytes_verified": true,
+  "manifest_sha256": "83a39f2f1ee14996d72a28763e9d9b9254bdfdf5f823bdfb26ec95e8abebb3bd",
+  "passed": true,
+  "restored_audit_sha256": "e098b97e736ced096e2fec97cae4359574ee1361926d83b75858e96c18d5738b",
+  "schema": "application-sensor-paths-restoration-v1"
+}

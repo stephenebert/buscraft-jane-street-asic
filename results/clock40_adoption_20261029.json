@@ -1,0 +1,579 @@
+{
+  "schema": "clock40-functional-adoption-evidence-v1",
+  "date": "2026-10-29",
+  "status": "functional_checks_passed",
+  "availability": "Local ignored build evidence; no artifact upload performed by this work.",
+  "scope": "Experimental candidate functional clock-profile checks only; no default promotion, physical qualification, novelty or comparative-superiority claim.",
+  "identities": {
+    "source_head_before_uncommitted_edits": "80d85fa8c4f329a7265f50f7a19af3ab2d3060bf",
+    "source_identity_policy": "HEAD identifies lineage only; per-file hashes identify the edited inputs actually qualified.",
+    "candidate_core": {
+      "path": "experiments/hardware_extension/rtl/flex_core.v",
+      "sha256": "ac574a7a398fe23e1d275e266706a111628ce7dc7665e4f739ff42d31acedb39"
+    },
+    "frozen_baseline_commit": "39baefd6d366a2acd9d109141b951e8599530738",
+    "frozen_baseline_rtl_sha256": {
+      "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+      "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+      "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46"
+    },
+    "controller_current_sources_match_execution": true,
+    "linux_current_python_sources_match_execution_except_separate_checker": true,
+    "current_relevant_source_count": 122,
+    "current_relevant_sources_canonical_sha256": "51b48d8209f00754bd8ea50a73d700aeb8de133e3212f46511e2db3ede1b22cd",
+    "important_current_source_sha256": {
+      "demo/asic-bringup/clock_profiles.py": "38ce04033e4916c60755e4d5344f3f1db7f58e064854b68fc10c9913a0cb92c3",
+      "demo/asic-bringup/continuous.py": "e15e9bf6065ef27cd244c4131d48e98cf8da1d30f8378ed89ceb29bfc4029890",
+      "experiments/continuous_board/clock_contract.py": "e80c8a51c00dbdbcf5f944d002b460e0004df0a41a2f659e616d5cf6b306cdd6",
+      "experiments/continuous_board/tb.v": "e6e42dbd6afc33e5a40eee90bedd09380a674bb07fbb2b12273a6d357ab0cb7a",
+      "experiments/micropython_controller/client.py": "4a053076c1e022105ce1947b2ccb8a0fe82993431b7d2912516fa31b08d006b0",
+      "experiments/micropython_controller/bench.py": "00d5b5c6ed94d944a52868028d848bc8af361f5bd75200ff105f4316367e7e57",
+      "experiments/micropython_controller/audit.py": "48ec544e76f07067d5f8f809e842050620f9af1ecc34179879b239689920621b",
+      "experiments/micropython_controller/clock-plan.json": "318f45c5eb255db68228b3df66ad4296d27c4ae5de73f952e540e3a55e05c7f8",
+      "experiments/linux_integration/bench.py": "c6453dc0f4f12d791fd69bfc83bf93c7666dd30f7d0df46d859080b77f55a85a",
+      "experiments/short_pulse_linux/bench.py": "334084aff020ffa03a2de22d5fce1717a9a385610ecae5955335493942901cfd",
+      "experiments/short_pulse_linux/program.py": "5bb77c351c638f5bd929b829ed306d7adad4ec0e59e521044a157ed4df0aea24",
+      "experiments/clock40_adoption/plan.py": "b6a43d0072c4d6b2b133ff8cc6d36f698f3850b108b30231ede526f561a58c7e",
+      "experiments/clock40_adoption/observer.py": "773007ef42a7267f7bbea227ac9aefc3fce569b62534055b04ab60308bb97a1f",
+      "experiments/clock40_adoption/check_linux.py": "f309202bbba455bfb59be4e6fa1af1e8e0ac32f71ebb51eba5312c8020aa8ece",
+      "experiments/clock40_adoption/test_check_linux.py": "c31b772a4ee940384dac8807f56099304e299ae569f7eb3629a2c965715288a5"
+    },
+    "strict_checker_execution_freeze_sha256": "d74a458749c91777c6195481c0d0f26e3b82963744b57b35237184552b02857b",
+    "strict_checker_current_sha256": "f309202bbba455bfb59be4e6fa1af1e8e0ac32f71ebb51eba5312c8020aa8ece",
+    "strict_checker_was_in_execution_freeze": false
+  },
+  "controller": {
+    "runs": [
+      {
+        "id": "cpython40-01",
+        "clock_profile": "experimental-40mhz-v1",
+        "runtime": "cpython",
+        "passed": 14,
+        "total": 14,
+        "runtime_sha256": "3e83cdfa4cdb93afd114c2b5742d48d653621fbbd7468ecd6e482e5143d1d4c4",
+        "source_files": 31,
+        "continuous_intervals": 144664,
+        "audit": "build/controller40-functional-20261029-01/runs/cpython40-01/audit.json",
+        "deadline_control": {
+          "measured_wait_us": 24100.5,
+          "hardware_status": 38,
+          "clock_edges": 964020,
+          "controller_result": {
+            "state": "invalid",
+            "event_seen": false,
+            "error": "no timely P2 observation before 24 ms deadline"
+          }
+        },
+        "memory_after_gc": null,
+        "selected_core_sha256": "ac574a7a398fe23e1d275e266706a111628ce7dc7665e4f739ff42d31acedb39"
+      },
+      {
+        "id": "micropython40-128k-01",
+        "clock_profile": "experimental-40mhz-v1",
+        "runtime": "micropython",
+        "passed": 14,
+        "total": 14,
+        "runtime_sha256": "289fea435e23c025598b4983ea19d2962a0cdab916d853b8ddeb1cf0c03dd9d8",
+        "source_files": 31,
+        "continuous_intervals": 144664,
+        "audit": "build/controller40-functional-20261029-01/runs/micropython40-128k-01/audit.json",
+        "deadline_control": {
+          "measured_wait_us": 24100.5,
+          "hardware_status": 38,
+          "clock_edges": 964020,
+          "controller_result": {
+            "error": "no timely P2 observation before 24 ms deadline",
+            "state": "invalid",
+            "event_seen": false
+          }
+        },
+        "memory_after_gc": {
+          "allocated": 102464,
+          "free": 27072
+        },
+        "selected_core_sha256": "ac574a7a398fe23e1d275e266706a111628ce7dc7665e4f739ff42d31acedb39"
+      },
+      {
+        "id": "cpython20-regression-01",
+        "clock_profile": "supported-20mhz-v1",
+        "runtime": "cpython",
+        "passed": 13,
+        "total": 13,
+        "runtime_sha256": "3e83cdfa4cdb93afd114c2b5742d48d653621fbbd7468ecd6e482e5143d1d4c4",
+        "source_files": 30,
+        "continuous_intervals": 132768,
+        "audit": "build/controller40-functional-20261029-01/runs/cpython20-regression-01/audit.json",
+        "deadline_control": null,
+        "memory_after_gc": null,
+        "selected_core_sha256": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4"
+      }
+    ],
+    "comparison": {
+      "matching_cases": 14,
+      "matching_source_files": 31,
+      "matching_public_traces": {
+        "pins": "f5702b3a1b0e8d7a856f0bd443d8beb16bdeec564a881acf94cc24fc2dd2cb4b",
+        "bus": "9f10e35782258cc36eee36df19ef8928bd55879112307987298800445dd86e4f",
+        "events": "e01b7f3d0af2e511d66fc84c0c808b96d8248cad543822aa51134165b57307db",
+        "outputs": "c37f994b59176a8411df16e1f598c250b74d2729eef668a391f9b64362be1c9d"
+      },
+      "difference": "Runtime-specific malformed-JSON diagnostic wording only."
+    },
+    "clock_corruptions_rejected_per_40mhz_packet": 8,
+    "micropython_evidence_tests_passed": 9,
+    "micropython_heap_limit_bytes": 131072,
+    "micropython_post_gc_allocated_bytes": 102464,
+    "micropython_post_gc_free_bytes": 27072,
+    "heap_scope": "Post-GC reading only; not peak use or physical board RAM remaining after SDK loading.",
+    "not_run": "No additional 256 KiB full matrix; the 128 KiB matrix completed without a new memory concern."
+  },
+  "linux": {
+    "qualified_cases": 9,
+    "strict_corruptions_rejected": 12,
+    "checker_and_clock_unit_tests_passed": 15,
+    "cases": [
+      {
+        "id": "20mhz-phase0-v2-rising-pulse",
+        "clock_hz": 20000000,
+        "phase_ns": 0,
+        "pulse_width_ps": 1500000000,
+        "clock_period_ps": 50000,
+        "observed_clock_edges": 262388,
+        "event_ids": [
+          1
+        ],
+        "uart_complete_frames": 201
+      },
+      {
+        "id": "20mhz-phase0-v2-low-both-1500us",
+        "clock_hz": 20000000,
+        "phase_ns": 0,
+        "pulse_width_ps": 1500000000,
+        "clock_period_ps": 50000,
+        "observed_clock_edges": 262388,
+        "event_ids": [
+          2,
+          1
+        ],
+        "uart_complete_frames": 201
+      },
+      {
+        "id": "20mhz-phase0-v2-both-no-event",
+        "clock_hz": 20000000,
+        "phase_ns": 0,
+        "pulse_width_ps": null,
+        "clock_period_ps": 50000,
+        "observed_clock_edges": 229985,
+        "event_ids": [],
+        "uart_complete_frames": 176
+      },
+      {
+        "id": "20mhz-phase0-v2-low-falling-persistent",
+        "clock_hz": 20000000,
+        "phase_ns": 0,
+        "pulse_width_ps": null,
+        "clock_period_ps": 50000,
+        "observed_clock_edges": 262118,
+        "event_ids": [
+          2
+        ],
+        "uart_complete_frames": 201
+      },
+      {
+        "id": "40mhz-phase0-v2-rising-pulse",
+        "clock_hz": 40000000,
+        "phase_ns": 0,
+        "pulse_width_ps": 1500000000,
+        "clock_period_ps": 25000,
+        "observed_clock_edges": 519298,
+        "event_ids": [
+          1
+        ],
+        "uart_complete_frames": 201
+      },
+      {
+        "id": "40mhz-phase0-v2-low-both-1500us",
+        "clock_hz": 40000000,
+        "phase_ns": 0,
+        "pulse_width_ps": 1500000000,
+        "clock_period_ps": 25000,
+        "observed_clock_edges": 519298,
+        "event_ids": [
+          2,
+          1
+        ],
+        "uart_complete_frames": 201
+      },
+      {
+        "id": "40mhz-phase0-v2-both-no-event",
+        "clock_hz": 40000000,
+        "phase_ns": 0,
+        "pulse_width_ps": null,
+        "clock_period_ps": 25000,
+        "observed_clock_edges": 454585,
+        "event_ids": [],
+        "uart_complete_frames": 175
+      },
+      {
+        "id": "40mhz-phase0-v2-low-falling-persistent",
+        "clock_hz": 40000000,
+        "phase_ns": 0,
+        "pulse_width_ps": null,
+        "clock_period_ps": 25000,
+        "observed_clock_edges": 518818,
+        "event_ids": [
+          2
+        ],
+        "uart_complete_frames": 201
+      },
+      {
+        "id": "40mhz-phase12p5-v2-low-both-1500us",
+        "clock_hz": 40000000,
+        "phase_ns": 12.5,
+        "pulse_width_ps": 1500000000,
+        "clock_period_ps": 25000,
+        "observed_clock_edges": 519298,
+        "event_ids": [
+          2,
+          1
+        ],
+        "uart_complete_frames": 201
+      }
+    ],
+    "driver": "Cached locally patched edge_snapshot modules, same candidate RTL at both clocks.",
+    "clock_evidence": "Actual RisingEdge cadence plus whole raw-capture span for busy and isolated recordings; SCL phase derived from recorded edges. 40 MHz includes 0 and 12.5 ns phases.",
+    "timing": {
+      "i2c_half_period_ps": 5000000,
+      "uart_bit_period_ps": 6400000,
+      "pulse_width_ps": 1500000000
+    },
+    "uart_scope": "Bit duration/baud preserved; complete cross-clock stream lengths and inter-frame overhead are not required to match. No-event captures contain 176 frames at 20 MHz and 175 at 40 MHz. Busy/isolated equality is checked within each case.",
+    "checker_repairs": {
+      "simulation_rerun": false,
+      "original_evidence_preserved": true,
+      "shortened_capture_false_pass": "build/clock40-coverage-review-20261029-01/pre-fix-false-pass.json",
+      "unreachable_shell_marker_failure": "build/clock40-coverage-review-20261029-01/first-strict-audit-failure.json",
+      "changes": "Require complete integer-valued clock coverage for both captures; validate the frozen guest direct LI_COMPLETE-to-poweroff path."
+    }
+  },
+  "dependencies": {
+    "clean_dependency_build": false,
+    "controller_runtime_image": "sha256:98961383f16613376b697650e444095510b8b00dfe95179e8ab6a314991ebe8b",
+    "linux_runtime_image": "sha256:7d05ca9eaa9251de4bdcc00abf357c9c7e5fa8b860bbc763aa0a2d416decb21e",
+    "micropython_vm_sha256": "289fea435e23c025598b4983ea19d2962a0cdab916d853b8ddeb1cf0c03dd9d8",
+    "linux_dependency_freeze_sha256": "8e8108ed82b836dbc3b2bf5184daa6574e3d8aacfaf6689403f1207769ee6421",
+    "cached_linux_binaries_sha256": {
+      "artifacts/kernel-artifacts/Image": "99249a25aff2e9d82123f73c2c449beff35c0d58738878371751dd3ed6da6747",
+      "artifacts/kernel-artifacts/regmap-i2c.ko": "d493f6fac72d06efa9d8debe4faff973ccc5483f14d2feb9eecd26774481e97b",
+      "artifacts/driver-modules/edge_snapshot/pinctrl-mcp23s08.ko": "aac78976ef6ce99332c951eb31dd5425cc5520a7fb98d35ab3ab7a1f9e281cb1",
+      "artifacts/driver-modules/edge_snapshot/pinctrl-mcp23s08_i2c.ko": "bf7e06e061328178951a95776682ec10bf5e4df555e29e9eb46f028fea4b307e",
+      "kernel_fixture.ko": "70690936f32c567e878bedec16c31082cc3c5ec59a4860c13e52ffd6c1ed22de"
+    },
+    "execution": "Local CPU-only, cached images, --pull never and --network none; source/dependency mounts read-only and new output directories writable."
+  },
+  "limits": [
+    "Functional RTL/QEMU coupling and Unix interpreter execution only; no SDF, RP2040 execution, USB scheduling, physical board, package/pad, analog or silicon result.",
+    "Guest CPU/IPC waits do not advance simulated chip time; modeled controller API operations take 250 ns.",
+    "Pinned SDK clock selection can reduce the RP2040 CPU from 120 MHz to 80 MHz at 40 MHz project PWM; physical monitoring latency is unmeasured.",
+    "Controller SPI vector cases exercise MAX31855 responses at 40 MHz; full MAX31855 Linux evidence remains historical 20 MHz and is not upgraded here.",
+    "Current supported default remains 20 MHz. Physical timing evidence is separate; this packet does not promote the experimental clock or establish novelty, superiority or award odds."
+  ],
+  "local_receipt_manifest": {
+    "build/clock40-coverage-review-20261029-01/checker-unittests.json": {
+      "sha256": "f4bbc75181ff239208bb5bc6d641f3d493db491fd961d2dcfc527ff9588a3aeb",
+      "bytes": 903
+    },
+    "build/clock40-coverage-review-20261029-01/checker-unittests.log": {
+      "sha256": "bc30410021145f8d8eaed1536da8b3f6ffbda353420deb0d3453cf25b6019360",
+      "bytes": 2052
+    },
+    "build/clock40-coverage-review-20261029-01/first-strict-audit-failure.json": {
+      "sha256": "cafe54022f42b2813fc92a19e8c12ca1b02b51abcd6f02ec3f12c0eab87ad059",
+      "bytes": 589
+    },
+    "build/clock40-coverage-review-20261029-01/outcome.json": {
+      "sha256": "505174fe39fd8aac8624654424b99c29585c8a55831036dee9627a43ffff429f",
+      "bytes": 992
+    },
+    "build/clock40-coverage-review-20261029-01/pre-fix-false-pass.json": {
+      "sha256": "76f67316e562fd92f87d4af3cd8bc71f904159e1299d84c8c1c6d5605a9a4840",
+      "bytes": 2052
+    },
+    "build/clock40-coverage-review-20261029-01/strict-reaudit.json": {
+      "sha256": "155be11957ac2b1d5a78ef4a211cf95ac45e0054a783ec45877c69980f2809e7",
+      "bytes": 55931
+    },
+    "build/clock40-linux-20261029-01/launch.json": {
+      "sha256": "f23609008b7705541f04b6462e42179568d9b150197c245e2332a429033499a9",
+      "bytes": 1165
+    },
+    "build/clock40-linux-20261029-01/run-01/builds.json": {
+      "sha256": "3ac0b59ad39d40ba55da841ab4fa6ae3eeb8c3ab63302f7ecb53138190cd0bee",
+      "bytes": 4832
+    },
+    "build/clock40-linux-20261029-01/run-01/dependency-freeze.json": {
+      "sha256": "8e8108ed82b836dbc3b2bf5184daa6574e3d8aacfaf6689403f1207769ee6421",
+      "bytes": 23230
+    },
+    "build/clock40-linux-20261029-01/run-01/freeze.json": {
+      "sha256": "cb793732a6444f0ef55be564a6cbd12e08fb2d10b9c7e4a676c3e23ae6be40df",
+      "bytes": 18784
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-20mhz-phase0-v2-both-no-event/commands.json": {
+      "sha256": "77947fb629eae67e7b4e2759d222bf12ee94fd12f1bca4dbf78230df1822b030",
+      "bytes": 1456
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-20mhz-phase0-v2-both-no-event/console.log": {
+      "sha256": "1e15ba9c7ba6fbf8d100ba4b704946ba799785a205dcb56b00240e156b4a2089",
+      "bytes": 84621
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-20mhz-phase0-v2-both-no-event/execution.json": {
+      "sha256": "264a4331781a0272ba85ff1930354ebb3dba574b662d6d870f70a8eb345c30dc",
+      "bytes": 906
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-20mhz-phase0-v2-both-no-event/simulation.log": {
+      "sha256": "1acf02954f633b49820a4c7dc68e95135b6910e692d66663923e447b4d66aa78",
+      "bytes": 4847
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-20mhz-phase0-v2-low-both-1500us/commands.json": {
+      "sha256": "d6683e60b1e30bdaca2788dc3feaa693be15099e161746e0921cb407a9ac0277",
+      "bytes": 1468
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-20mhz-phase0-v2-low-both-1500us/console.log": {
+      "sha256": "0ec223439e1955b25da9670c71a7baceae6242df53488f5bbe560ca99f783a28",
+      "bytes": 85326
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-20mhz-phase0-v2-low-both-1500us/execution.json": {
+      "sha256": "abc12b5156275ae4d0af7ea1b68114caa1879bf42c739247d6a5b9b1b8d96b64",
+      "bytes": 910
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-20mhz-phase0-v2-low-both-1500us/simulation.log": {
+      "sha256": "a7162744b2de9ae855d34c6c3ec802843867dad46923a5597fff59553b32744f",
+      "bytes": 4871
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-20mhz-phase0-v2-low-falling-persistent/commands.json": {
+      "sha256": "f25f76af7d3c275dc2a03865cc178ec24b6c80e318af7546adda1787bbb45fbb",
+      "bytes": 1510
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-20mhz-phase0-v2-low-falling-persistent/console.log": {
+      "sha256": "eb16ef7889dea0721c413042d0fa24af80b592d8d984810dd114f217a221d95b",
+      "bytes": 85233
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-20mhz-phase0-v2-low-falling-persistent/execution.json": {
+      "sha256": "9beb43ce2731f86a4655e343ece2a2dc2179b56ed6d206093bfd7aa76072ff73",
+      "bytes": 921
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-20mhz-phase0-v2-low-falling-persistent/simulation.log": {
+      "sha256": "272198e6d970c647c6745c8b69a6dfba0e2bf8c1f0fa40b8b68ad079367c49d9",
+      "bytes": 4955
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-20mhz-phase0-v2-rising-pulse/commands.json": {
+      "sha256": "b3a684953a7dd62dedaf87a9e4c00a6ad1196142f7372835c39e149921c08e3e",
+      "bytes": 1450
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-20mhz-phase0-v2-rising-pulse/console.log": {
+      "sha256": "e063017553a1135fcc64222caee4b6347a66063c7ec7acdabc37612780a50915",
+      "bytes": 85232
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-20mhz-phase0-v2-rising-pulse/execution.json": {
+      "sha256": "422da08f48da066db1e9ad3263aa57c5be98a040b9a7f8a0fabab4b5b48e6b26",
+      "bytes": 907
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-20mhz-phase0-v2-rising-pulse/simulation.log": {
+      "sha256": "a90245e1bbd924552e32fd7bc68e2d8eff4ab2b99a9ebd7c6bd1d554a7cd1811",
+      "bytes": 4835
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-40mhz-phase0-v2-both-no-event/commands.json": {
+      "sha256": "1545b316aa375b53f3390969bb27e6acba3fdd380ad917bf8dbd0af599bfafae",
+      "bytes": 1456
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-40mhz-phase0-v2-both-no-event/console.log": {
+      "sha256": "e574ec837e1fc634319017f66c454447561cd360ceedea40f7a9db164c5538ec",
+      "bytes": 84621
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-40mhz-phase0-v2-both-no-event/execution.json": {
+      "sha256": "a138b3b22a847cdbdda56dba58716fc0ec14d74e24b2f3ba0267fd9852262990",
+      "bytes": 907
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-40mhz-phase0-v2-both-no-event/simulation.log": {
+      "sha256": "0842403c7d3855ebd6023d155b3b10d2b17f31b78ce06481c52789aa85754c41",
+      "bytes": 4847
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-40mhz-phase0-v2-low-both-1500us/commands.json": {
+      "sha256": "0ef240cce06dc96965f564c4d004fc77f4197ea8bf5abf7059a239dcae806830",
+      "bytes": 1468
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-40mhz-phase0-v2-low-both-1500us/console.log": {
+      "sha256": "05d119bed632afe30174d6ebc238ccc7ea466984bb96fc3915fa56bca55029c1",
+      "bytes": 85326
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-40mhz-phase0-v2-low-both-1500us/execution.json": {
+      "sha256": "a673842755e115fd00bbf72d17e0e4a79c92e78da4de0ed62d8506b12a1d0bae",
+      "bytes": 911
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-40mhz-phase0-v2-low-both-1500us/simulation.log": {
+      "sha256": "1deecd6c5046591ffe2267784703df60743a387dec73a46b0ed01f2df2e3fa86",
+      "bytes": 4871
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-40mhz-phase0-v2-low-falling-persistent/commands.json": {
+      "sha256": "06689108f3bf242c6b944aa88c87b526e427afddc74d5ddc81187b8990d78822",
+      "bytes": 1510
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-40mhz-phase0-v2-low-falling-persistent/console.log": {
+      "sha256": "698dd11e1000903263cd6c6dd6484d7543e3ffea6cec7e8711b318291cd80e7e",
+      "bytes": 85233
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-40mhz-phase0-v2-low-falling-persistent/execution.json": {
+      "sha256": "479ae8be315e1aa4f0b4ca85d97727bcb6777520878d70729afd53604755d926",
+      "bytes": 922
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-40mhz-phase0-v2-low-falling-persistent/simulation.log": {
+      "sha256": "a82760e17ef9870ba6ce932edd5a446e1deae54a9641356f8bd6af62f91959f4",
+      "bytes": 4955
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-40mhz-phase0-v2-rising-pulse/commands.json": {
+      "sha256": "dfbe7768821a14ce7dd0a32717ed9f84fbe617c4e93cb3a82b48eb3a6dafdc9b",
+      "bytes": 1450
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-40mhz-phase0-v2-rising-pulse/console.log": {
+      "sha256": "8a6d1f7e4a20a11ba67a887e68152dbd2281aeeb5f7d2149bac3e6bf466ae24a",
+      "bytes": 85232
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-40mhz-phase0-v2-rising-pulse/execution.json": {
+      "sha256": "f247478c0dc0b9a2c440a01c7f7d5a2dfc1980334a560c9af7dcca9c685b6693",
+      "bytes": 908
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-40mhz-phase0-v2-rising-pulse/simulation.log": {
+      "sha256": "577e0ff785ee0f3c652f38370b97c4497529892a4e5ea2165d5716991973477b",
+      "bytes": 4835
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-40mhz-phase12p5-v2-low-both-1500us/commands.json": {
+      "sha256": "2f22efcaa61f13675c0343b7ba6815dcad553b81976f3a2f934d8621002381c6",
+      "bytes": 1486
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-40mhz-phase12p5-v2-low-both-1500us/console.log": {
+      "sha256": "389dc6f412df96d3c389879309921879f5876ad8390ac6e45c9e08d5fc64f038",
+      "bytes": 85326
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-40mhz-phase12p5-v2-low-both-1500us/execution.json": {
+      "sha256": "a6bcf76aa120e7d48f54b6b163da379a8a0c46047664a627a3e04f836a9d2e9c",
+      "bytes": 917
+    },
+    "build/clock40-linux-20261029-01/run-01/matrix/edge_snapshot-40mhz-phase12p5-v2-low-both-1500us/simulation.log": {
+      "sha256": "82adc16f70c22b732e42861653d1c73a1c67406b4bd2afcbdadbd7055633168c",
+      "bytes": 4907
+    },
+    "build/clock40-linux-20261029-01/run-01/plan.json": {
+      "sha256": "1f6468626de193372b56e064f81368f703edd87b0683c1400de7e72d548c9f2b",
+      "bytes": 13221
+    },
+    "build/clock40-linux-20261029-01/run-01/programs.json": {
+      "sha256": "58d198758e4fe20381483fd45b8e1bb39eb5c99b9d5fce476893e3df9d05091c",
+      "bytes": 19236
+    },
+    "build/clock40-linux-20261029-01/run-01/report.json": {
+      "sha256": "239423d5308f79e9a9d94124a63bb067d5c1d7183d5bd1307d781cc5e3e2bb83",
+      "bytes": 53917
+    },
+    "build/clock40-linux-20261029-01/run.log": {
+      "sha256": "4912ee3f905108c140828a4bbbc22397a118376d64142a112ba22aae3d939f93",
+      "bytes": 7672
+    },
+    "build/clock40-linux-20261029-01/runtime.json": {
+      "sha256": "a7712055a13c3d599dd8c09adbff8ea9d25ee44577f260ef41a6b60e9dc87c74",
+      "bytes": 2541
+    },
+    "build/controller40-functional-20261029-01/runs/cpython20-regression-01/audit.json": {
+      "sha256": "6ef073541a25f89abdb12a4135d8a07c24606167f80d31bf890f035858297a51",
+      "bytes": 2893
+    },
+    "build/controller40-functional-20261029-01/runs/cpython20-regression-01/client.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "build/controller40-functional-20261029-01/runs/cpython20-regression-01/execution.json": {
+      "sha256": "29083ee102429ef7c1f66a6be061063981e80386fb983696e92516e3949f59f9",
+      "bytes": 1098
+    },
+    "build/controller40-functional-20261029-01/runs/cpython20-regression-01/result.json": {
+      "sha256": "130bf43b3e86556b296270b659b230e38183b5e7d87c2064f531c35651aabdf4",
+      "bytes": 17750
+    },
+    "build/controller40-functional-20261029-01/runs/cpython20-regression-01/simulation.log": {
+      "sha256": "f289fc6c6a3e397af9ab65e22a06a3f415bd588acff9a0a1e9e6db7561941780",
+      "bytes": 3730
+    },
+    "build/controller40-functional-20261029-01/runs/cpython20-regression-01/sources.json": {
+      "sha256": "d0fdf5718548dca13199e224c855675f57026ff5bc825e05b214890a23f0d1b4",
+      "bytes": 3278
+    },
+    "build/controller40-functional-20261029-01/runs/cpython40-01/audit.json": {
+      "sha256": "00f28765dde8b43bf693063e70514a15519027a67fa04d8013c929ca4455a24b",
+      "bytes": 3012
+    },
+    "build/controller40-functional-20261029-01/runs/cpython40-01/client.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "build/controller40-functional-20261029-01/runs/cpython40-01/clock-evidence-controls.json": {
+      "sha256": "6afbac0ab2d10cf3c5a00bfda5ad5ac0374459da7367127f26914adde563e7fb",
+      "bytes": 840
+    },
+    "build/controller40-functional-20261029-01/runs/cpython40-01/execution.json": {
+      "sha256": "ab1c92498fe552f9a4c5a3a2537ace45f28c93615639ed5dff792b748e33496b",
+      "bytes": 1099
+    },
+    "build/controller40-functional-20261029-01/runs/cpython40-01/result.json": {
+      "sha256": "ba4a753140d3f8117de32cdaf9758eb349b3a657b9379ec62b494018e0dd1977",
+      "bytes": 19367
+    },
+    "build/controller40-functional-20261029-01/runs/cpython40-01/simulation.log": {
+      "sha256": "ae25e67aa3e0b395f1cbf21f751823d0bff888b769ce65048485b15592d6cb9c",
+      "bytes": 3640
+    },
+    "build/controller40-functional-20261029-01/runs/cpython40-01/sources.json": {
+      "sha256": "13cf3a6ca0e442d412915f0ddd438a46e8e57ad00d96870d493390e6dedf7afb",
+      "bytes": 3398
+    },
+    "build/controller40-functional-20261029-01/runs/micropython40-128k-01/audit.json": {
+      "sha256": "00f85bfe3a7d8086965d0e6d71b96a9bfeb8f0504a83752df743ba473f7a52bf",
+      "bytes": 3050
+    },
+    "build/controller40-functional-20261029-01/runs/micropython40-128k-01/client.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "build/controller40-functional-20261029-01/runs/micropython40-128k-01/clock-evidence-controls.json": {
+      "sha256": "8d7ef8b9408f3bca7553713caf25dd3f75e569c31bb4750ee9253a4ce3f5a911",
+      "bytes": 849
+    },
+    "build/controller40-functional-20261029-01/runs/micropython40-128k-01/execution.json": {
+      "sha256": "edb81d676956cf512f7e9dbe769b6affb0f87fcc5a3e064d4e24073a3ef185e4",
+      "bytes": 1143
+    },
+    "build/controller40-functional-20261029-01/runs/micropython40-128k-01/result.json": {
+      "sha256": "7ffb034e30a163cf6e23f4ddff39c333d3d0c05d6bac72fddf8158d5e4d67ee6",
+      "bytes": 19356
+    },
+    "build/controller40-functional-20261029-01/runs/micropython40-128k-01/simulation.log": {
+      "sha256": "ec5811f816906ba8c084348aa56ec4d7dbbb1d0d278fb25056cc1e42723f4f30",
+      "bytes": 3739
+    },
+    "build/controller40-functional-20261029-01/runs/micropython40-128k-01/sources.json": {
+      "sha256": "13cf3a6ca0e442d412915f0ddd438a46e8e57ad00d96870d493390e6dedf7afb",
+      "bytes": 3398
+    },
+    "build/controller40-functional-20261029-01/runtime-comparison.json": {
+      "sha256": "e4b8e6f98d28888ea6c20af31cdf95054171da620b9c65a9bbbd76eac1225e7e",
+      "bytes": 3053
+    },
+    "build/controller40-functional-20261029-01/source-freeze.json": {
+      "sha256": "b7a635d5df3e43e5f35c4489eef507be9bdda304c319b194b219ca2d53724cb2",
+      "bytes": 135918
+    },
+    "build/controller40-functional-20261029-01/summary.json": {
+      "sha256": "64a23c6da3897fa0c6310ad8ba74d0e79500fa451350c008ae2b8786c3b66428",
+      "bytes": 5149
+    }
+  }
+}

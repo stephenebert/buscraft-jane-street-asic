@@ -1,0 +1,431 @@
+{
+  "model": "Build 7 functional RTL, 50 MHz",
+  "sources": {
+    "test/models/ihp/RM_IHPSG13_1P_core_behavioral_bm_bist.v": "d0a6258f8e9c93d1d5b1f78c0a1d66f30d28b1ad8037e5e07f53d1a4e3670b12",
+    "test/models/ihp/RM_IHPSG13_1P_512x16_c2_bm_bist.v": "fc8a03068bc692d3db8e836446b0376a7bbf97ef1cbfda8fd1f29d77255eba01",
+    "src/flex_core.v": "789efacbf44d2e3ff11582a095cfdcbc270b65ddf800b597f26326e74430a278",
+    "src/flex_loader.v": "4db95f75833c462c280409747d881110bb2a7518555b1e417c86e4116a1bd96e",
+    "src/shared_sram.v": "8478f0a44459649f2ff43475cbd59e1ecfd88d50a2f84fcd205802d5b9e967ac",
+    "src/flex_top_6.v": "bfdd36eb58c992504663a2f395fcd244fae6c97b61cb651d732779e4cfaf9a04",
+    "examples/build7/mailbox/mailbox_tb.sv": "b49caa84ed885ca2abf10472d619c215dc3f3e635f1c30c58df67b5870e9441f",
+    "experiments/hx711_timing/loader_tasks.vh": "de1a95e2a278dd7e83bce3975d0e4d045861162ab314e10803c958eb11b26e12",
+    "examples/build7/mailbox/busy.py": "1bfd1d4e0d19d9ef1a69039b8441e8cbcd1ef8e275a39396df645e908770d126",
+    "examples/build7/mailbox/decode.py": "90aa1b86c54920873ea3b11d9da6be85e06c2c7171dbb2d0b4b8e1cba5eb03db",
+    "examples/build7/mailbox/run.py": "fa1e3c06fb2dff20c03bbeb041772d3985da3a781e27d226bad8fa5b33cf53df",
+    "examples/build7/bridge/baseline.py": "ca68aa0272e532a9b2e9c769931f569a6ee624e73c927494e86c5e74895e916d",
+    "examples/build7/bridge/firmware.py": "1ffe70893c0e589e3f21680dd4fa22b1feaa36276b417dc1a33abbbe852ea9ff",
+    "examples/build7/bridge/decode.py": "09f9304e8eeff27f28b92d8c5e4ffa7fe227bc6756011cb50cab91e3dc37cdf2"
+  },
+  "images": {
+    "busy": {
+      "words": 9,
+      "sha256": "751ff59b902522785dec4d02762f7d7d759148387b876ed7af371554cfb491a9"
+    },
+    "spi": {
+      "words": 36,
+      "sha256": "5ff31d6faf55624758f5e5f700e5bf04c8f0001482c589387c9605634b2c5c51"
+    },
+    "uart": {
+      "words": 29,
+      "sha256": "cf0ba7f541ec6a42e747b00ff86bcd4b64a6d53d54af6d4c7c7764c6e2c8cbe4"
+    },
+    "uart-wrong": {
+      "words": 29,
+      "sha256": "60554540b5b3110a3955bcab78867c7dacad3e519e29895869e069c18eeae119"
+    }
+  },
+  "cases": [
+    {
+      "mode": "fixed",
+      "phase": 0,
+      "gap": 25,
+      "capture_sha256": "74b0737127f61d9819a4366d33f0500de35b79868dbdc46a369233bda5126ee9",
+      "outcome": "lost",
+      "uart": "c7 5b",
+      "spi_crc": [
+        "5b",
+        null
+      ],
+      "first_ack_after_cs_cycles": 565,
+      "miso_driven_at_end": true
+    },
+    {
+      "mode": "fixed",
+      "phase": 0,
+      "gap": 250,
+      "capture_sha256": "85b0571f462e2a7cda75be3d0f7fb69dac08e7c2a977170f2f57354e3ffd9027",
+      "outcome": "misframed",
+      "uart": "c7 5b 40 c7",
+      "spi_crc": [
+        "5b",
+        null
+      ],
+      "first_ack_after_cs_cycles": 565,
+      "miso_driven_at_end": true
+    },
+    {
+      "mode": "fixed",
+      "phase": 0,
+      "gap": 625,
+      "capture_sha256": "8976c6f22362b380cefdb4f0135ee1ea517333a9b8ea61b9d1cf63a9d93befb6",
+      "outcome": "delivered",
+      "uart": "c7 5b 35 8b",
+      "spi_crc": [
+        "5b",
+        "8b"
+      ],
+      "first_ack_after_cs_cycles": 565,
+      "miso_driven_at_end": false
+    },
+    {
+      "mode": "fixed",
+      "phase": 1,
+      "gap": 25,
+      "capture_sha256": "832a34d84d50c800269d67c0d5a8c12cee9b2298899c58f3a1a451b100d8b4d6",
+      "outcome": "lost",
+      "uart": "c7 5b",
+      "spi_crc": [
+        "5b",
+        null
+      ],
+      "first_ack_after_cs_cycles": 572,
+      "miso_driven_at_end": true
+    },
+    {
+      "mode": "fixed",
+      "phase": 1,
+      "gap": 250,
+      "capture_sha256": "b5a855d74b58a615facbd23b91e8126c8f72d8977da32b060a1c62e6f18fec1f",
+      "outcome": "misframed",
+      "uart": "c7 5b 40 c7",
+      "spi_crc": [
+        "5b",
+        null
+      ],
+      "first_ack_after_cs_cycles": 572,
+      "miso_driven_at_end": true
+    },
+    {
+      "mode": "fixed",
+      "phase": 1,
+      "gap": 625,
+      "capture_sha256": "2a6589605c8b6d6cf5a51ddff1135ff818c199f7e71ec7eb59f080bc4e33f59f",
+      "outcome": "delivered",
+      "uart": "c7 5b 35 8b",
+      "spi_crc": [
+        "5b",
+        "8b"
+      ],
+      "first_ack_after_cs_cycles": 572,
+      "miso_driven_at_end": false
+    },
+    {
+      "mode": "fixed",
+      "phase": 2,
+      "gap": 25,
+      "capture_sha256": "10c8508c9907d1026d5329d57c93026b7d97da3351d0b322d2a0e5c71623c09d",
+      "outcome": "lost",
+      "uart": "c7 5b",
+      "spi_crc": [
+        "5b",
+        null
+      ],
+      "first_ack_after_cs_cycles": 571,
+      "miso_driven_at_end": true
+    },
+    {
+      "mode": "fixed",
+      "phase": 2,
+      "gap": 250,
+      "capture_sha256": "159a250aaf95c56738e0a8a63c1f7c7efcbef0fc82c2e36b722e7ddaaf676e0c",
+      "outcome": "misframed",
+      "uart": "c7 5b 40 c7",
+      "spi_crc": [
+        "5b",
+        null
+      ],
+      "first_ack_after_cs_cycles": 571,
+      "miso_driven_at_end": true
+    },
+    {
+      "mode": "fixed",
+      "phase": 2,
+      "gap": 625,
+      "capture_sha256": "2a474c3bc795805b534d73595fbfe65511b55ee8a2a31ab5cd77bbd009ce2079",
+      "outcome": "delivered",
+      "uart": "c7 5b 35 8b",
+      "spi_crc": [
+        "5b",
+        "8b"
+      ],
+      "first_ack_after_cs_cycles": 571,
+      "miso_driven_at_end": false
+    },
+    {
+      "mode": "fixed",
+      "phase": 3,
+      "gap": 25,
+      "capture_sha256": "ff3e766b8f2a0ee97eff05122bb47cceb87b51b7c4cc4df7d98894de79e5a665",
+      "outcome": "lost",
+      "uart": "c7 5b",
+      "spi_crc": [
+        "5b",
+        null
+      ],
+      "first_ack_after_cs_cycles": 570,
+      "miso_driven_at_end": true
+    },
+    {
+      "mode": "fixed",
+      "phase": 3,
+      "gap": 250,
+      "capture_sha256": "6bfa908dadadbd10847be3ee8add58f67b83fc79da07bdf244507f3f7b7eadf5",
+      "outcome": "misframed",
+      "uart": "c7 5b 40 c7",
+      "spi_crc": [
+        "5b",
+        null
+      ],
+      "first_ack_after_cs_cycles": 570,
+      "miso_driven_at_end": true
+    },
+    {
+      "mode": "fixed",
+      "phase": 3,
+      "gap": 625,
+      "capture_sha256": "3482d13e1c5eed610209afbcc4c8a5dd2932a4fdad499f9afefdc82e19a2473a",
+      "outcome": "delivered",
+      "uart": "c7 5b 35 8b",
+      "spi_crc": [
+        "5b",
+        "8b"
+      ],
+      "first_ack_after_cs_cycles": 570,
+      "miso_driven_at_end": false
+    },
+    {
+      "mode": "ack",
+      "phase": 0,
+      "gap": 25,
+      "capture_sha256": "1d9c3a14ce5f95abec3832977ab9ad87fa8d7ac18bf6626c00faf609feb112db",
+      "outcome": "delivered",
+      "uart": "c7 5b 35 8b",
+      "spi_crc": [
+        "5b",
+        "8b"
+      ],
+      "first_ack_after_cs_cycles": 565,
+      "miso_driven_at_end": false
+    },
+    {
+      "mode": "ack",
+      "phase": 0,
+      "gap": 250,
+      "capture_sha256": "0106cc52073c3f30c6e6a07c021b79e52a41df1e14ad7bbb9746278f84c81aa3",
+      "outcome": "delivered",
+      "uart": "c7 5b 35 8b",
+      "spi_crc": [
+        "5b",
+        "8b"
+      ],
+      "first_ack_after_cs_cycles": 565,
+      "miso_driven_at_end": false
+    },
+    {
+      "mode": "ack",
+      "phase": 0,
+      "gap": 625,
+      "capture_sha256": "25fe87b63fc296241d2841fdfa5a27a31bd7cb862a37eb6ec706bc1afbf7c714",
+      "outcome": "delivered",
+      "uart": "c7 5b 35 8b",
+      "spi_crc": [
+        "5b",
+        "8b"
+      ],
+      "first_ack_after_cs_cycles": 565,
+      "miso_driven_at_end": false
+    },
+    {
+      "mode": "ack",
+      "phase": 1,
+      "gap": 25,
+      "capture_sha256": "6ce7440d9567bc2d8014487c950bc937b8ddf0d7d4b4f1ae5ecbd9cf40b57657",
+      "outcome": "delivered",
+      "uart": "c7 5b 35 8b",
+      "spi_crc": [
+        "5b",
+        "8b"
+      ],
+      "first_ack_after_cs_cycles": 572,
+      "miso_driven_at_end": false
+    },
+    {
+      "mode": "ack",
+      "phase": 1,
+      "gap": 250,
+      "capture_sha256": "c8eba1519cc90041cbf4ea78f1b1c22f591df5f2732ba684021ffdc1bf676429",
+      "outcome": "delivered",
+      "uart": "c7 5b 35 8b",
+      "spi_crc": [
+        "5b",
+        "8b"
+      ],
+      "first_ack_after_cs_cycles": 572,
+      "miso_driven_at_end": false
+    },
+    {
+      "mode": "ack",
+      "phase": 1,
+      "gap": 625,
+      "capture_sha256": "3679cd7d7396b30bb9ba8196a6f95c2532cb278aa14c19e4bf4233fe21c5746f",
+      "outcome": "delivered",
+      "uart": "c7 5b 35 8b",
+      "spi_crc": [
+        "5b",
+        "8b"
+      ],
+      "first_ack_after_cs_cycles": 572,
+      "miso_driven_at_end": false
+    },
+    {
+      "mode": "ack",
+      "phase": 2,
+      "gap": 25,
+      "capture_sha256": "be43a345344e7a3f0681987426ddcf9ad6e8f4d6f09925c73bb5bf12c540984d",
+      "outcome": "delivered",
+      "uart": "c7 5b 35 8b",
+      "spi_crc": [
+        "5b",
+        "8b"
+      ],
+      "first_ack_after_cs_cycles": 571,
+      "miso_driven_at_end": false
+    },
+    {
+      "mode": "ack",
+      "phase": 2,
+      "gap": 250,
+      "capture_sha256": "4342e59c927418878b4a97f4903ed8ea55f8a2582d35ebe1c8963fb5e9d27daa",
+      "outcome": "delivered",
+      "uart": "c7 5b 35 8b",
+      "spi_crc": [
+        "5b",
+        "8b"
+      ],
+      "first_ack_after_cs_cycles": 571,
+      "miso_driven_at_end": false
+    },
+    {
+      "mode": "ack",
+      "phase": 2,
+      "gap": 625,
+      "capture_sha256": "901ee80684f1c3c7cf23788a487d56ea04f1ad8544151ecd403314bd1ea9caa7",
+      "outcome": "delivered",
+      "uart": "c7 5b 35 8b",
+      "spi_crc": [
+        "5b",
+        "8b"
+      ],
+      "first_ack_after_cs_cycles": 571,
+      "miso_driven_at_end": false
+    },
+    {
+      "mode": "ack",
+      "phase": 3,
+      "gap": 25,
+      "capture_sha256": "37a3ec318be94fb5db3c6a04e9546f664c45f46ddf4e57ce8c667072fb41f419",
+      "outcome": "delivered",
+      "uart": "c7 5b 35 8b",
+      "spi_crc": [
+        "5b",
+        "8b"
+      ],
+      "first_ack_after_cs_cycles": 570,
+      "miso_driven_at_end": false
+    },
+    {
+      "mode": "ack",
+      "phase": 3,
+      "gap": 250,
+      "capture_sha256": "aab2005f7e4b439b961afaefbfceda4a3a18b96c69d86980a9629d332e5f82ca",
+      "outcome": "delivered",
+      "uart": "c7 5b 35 8b",
+      "spi_crc": [
+        "5b",
+        "8b"
+      ],
+      "first_ack_after_cs_cycles": 570,
+      "miso_driven_at_end": false
+    },
+    {
+      "mode": "ack",
+      "phase": 3,
+      "gap": 625,
+      "capture_sha256": "0911e1d2c789373a2c367d1fcc02ee486707ccb39c913e1b9e6a7f64110993eb",
+      "outcome": "delivered",
+      "uart": "c7 5b 35 8b",
+      "spi_crc": [
+        "5b",
+        "8b"
+      ],
+      "first_ack_after_cs_cycles": 570,
+      "miso_driven_at_end": false
+    },
+    {
+      "mode": "wrong-address",
+      "phase": 0,
+      "gap": 25,
+      "capture_sha256": "2c83f9cd406f83be2c01a940f6e65e29359269a0b079d838fc03a8e839beafe3",
+      "outcome": "wrong-address detected",
+      "uart": "00 00 00 00",
+      "spi_crc": [
+        "5b",
+        "8b"
+      ],
+      "first_ack_after_cs_cycles": 565,
+      "miso_driven_at_end": false
+    },
+    {
+      "mode": "wrong-address",
+      "phase": 1,
+      "gap": 25,
+      "capture_sha256": "1dde66e5ec3722e43da56b5befb0ab5fcfe939dfa866c7bdfac3c2dafcffd903",
+      "outcome": "wrong-address detected",
+      "uart": "00 00 00 00",
+      "spi_crc": [
+        "5b",
+        "8b"
+      ],
+      "first_ack_after_cs_cycles": 572,
+      "miso_driven_at_end": false
+    },
+    {
+      "mode": "wrong-address",
+      "phase": 2,
+      "gap": 25,
+      "capture_sha256": "ca8a59a206897315740c1abeae2af0f8280c6c879a303d2111781559d38422d6",
+      "outcome": "wrong-address detected",
+      "uart": "00 00 00 00",
+      "spi_crc": [
+        "5b",
+        "8b"
+      ],
+      "first_ack_after_cs_cycles": 571,
+      "miso_driven_at_end": false
+    },
+    {
+      "mode": "wrong-address",
+      "phase": 3,
+      "gap": 25,
+      "capture_sha256": "828c1eafd8f708813905611efb5b9995a772d0be92f47cb31d4fd43694a1db76",
+      "outcome": "wrong-address detected",
+      "uart": "00 00 00 00",
+      "spi_crc": [
+        "5b",
+        "8b"
+      ],
+      "first_ack_after_cs_cycles": 570,
+      "miso_driven_at_end": false
+    }
+  ]
+}

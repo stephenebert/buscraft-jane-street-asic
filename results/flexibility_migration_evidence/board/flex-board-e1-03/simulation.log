@@ -1,0 +1,27 @@
+make: Entering directory '/work/build/flex-board-e1-03'
+rm -f /work/build/flex-board-e1-03/results.xml
+"make" -f Makefile /work/build/flex-board-e1-03/results.xml
+make[1]: Entering directory '/work/build/flex-board-e1-03'
+mkdir -p /work/build/flex-board-e1-03/sim_build
+/opt/oss-cad-suite/bin/iverilog -o /work/build/flex-board-e1-03/sim_build/sim.vvp -s tb -g2012 -g2012 -DDESIGN_TOP=tt_um_stephen_ebert_flex -f /work/build/flex-board-e1-03/sim_build/cmds.f  /work/experiments/flexibility/rtl/flex_top.v /work/experiments/flexibility/rtl/flex_loader.v /work/experiments/flexibility/rtl/flex_core.v /work/experiments/asic_board_loader/tb.v
+rm -f /work/build/flex-board-e1-03/results.xml
+COCOTB_TEST_MODULES=experiments.asic_board_loader.bench COCOTB_TESTCASE= COCOTB_TEST_FILTER= COCOTB_TOPLEVEL=tb TOPLEVEL_LANG=verilog \
+         /opt/reviewer/icarus-bin/vvp -M /usr/local/lib/python3.11/site-packages/cocotb/libs -m libcocotbvpi_icarus   /work/build/flex-board-e1-03/sim_build/sim.vvp   
+     -.--ns INFO     gpi                                ..mbed/gpi_embed.cpp:93   in _embed_init_python              Using Python 3.11.14 interpreter at /usr/local/bin/python
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:79   in gpi_print_registered_impl       VPI registered
+     0.00ns INFO     cocotb                             Running on Icarus Verilog version 14.0 (devel)
+     0.00ns INFO     cocotb                             Seeding Python random module with supplied seed 20261005
+     0.00ns INFO     cocotb                             Initialized cocotb v2.0.1 from /usr/local/lib/python3.11/site-packages/cocotb
+     0.00ns INFO     cocotb.regression                  pytest not found, install it to enable better AssertionError messages
+     0.00ns INFO     cocotb                             Running tests
+     0.00ns INFO     cocotb.regression                  running experiments.asic_board_loader.bench.sdk_loader_to_rtl (1/1)
+8838052915.00ns INFO     cocotb.regression                  experiments.asic_board_loader.bench.sdk_loader_to_rtl passed
+8838052915.00ns INFO     cocotb.regression                  ***************************************************************************************************************
+                                                            ** TEST                                                   STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                            ***************************************************************************************************************
+                                                            ** experiments.asic_board_loader.bench.sdk_loader_to_rtl   PASS   8838052915.00           8.59   1028445180.61  **
+                                                            ***************************************************************************************************************
+                                                            ** TESTS=1 PASS=1 FAIL=0 SKIP=0                                   8838052915.00           8.60   1028083225.64  **
+                                                            ***************************************************************************************************************
+make[1]: Leaving directory '/work/build/flex-board-e1-03'
+make: Leaving directory '/work/build/flex-board-e1-03'

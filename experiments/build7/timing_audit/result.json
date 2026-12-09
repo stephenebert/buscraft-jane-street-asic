@@ -1,0 +1,81 @@
+{
+  "alternating_transitions": 8,
+  "engine_0_Q_drivers": {
+    "input_meta[0]": "_36806_",
+    "input_sync[0]": "_36810_",
+    "pins[1]": "_36212_",
+    "pins[2]": "_36213_"
+  },
+  "netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "packet_sha256": "078cdfc2d79274c8cb2bf43053d4be08d5007b3e6753d91bdad30ac95a5c6ef5",
+  "sta_image": "ghcr.io/librelane/librelane@sha256:af2405f5d48d8fe14d406ecce913811177a95e365e3b625859677307cace2469",
+  "views": {
+    "fast_1p32V_m40C": {
+      "bound_ns": 82.86824,
+      "extra_cycle_ns": 102.86824,
+      "slack_ns": {
+        "commit": {
+          "max": 17.82234,
+          "min": 0.760183
+        },
+        "input": {
+          "max": 9.581144,
+          "min": 9.641439
+        },
+        "output": {
+          "max": 7.550616,
+          "min": 11.641869
+        },
+        "sync": {
+          "max": 19.220364,
+          "min": 0.165185
+        }
+      }
+    },
+    "slow_1p08V_125C": {
+      "bound_ns": 86.236536,
+      "extra_cycle_ns": 106.236536,
+      "slack_ns": {
+        "commit": {
+          "max": 15.119286,
+          "min": 2.239352
+        },
+        "input": {
+          "max": 9.181021,
+          "min": 9.68589
+        },
+        "output": {
+          "max": 4.582443,
+          "min": 14.212825
+        },
+        "sync": {
+          "max": 18.457945,
+          "min": 0.742342
+        }
+      }
+    },
+    "typ_1p20V_25C": {
+      "bound_ns": 84.087248,
+      "extra_cycle_ns": 104.087248,
+      "slack_ns": {
+        "commit": {
+          "max": 16.848791,
+          "min": 1.288671
+        },
+        "input": {
+          "max": 9.436808,
+          "min": 9.656948
+        },
+        "output": {
+          "max": 6.475944,
+          "min": 12.579835
+        },
+        "sync": {
+          "max": 18.94706,
+          "min": 0.368944
+        }
+      }
+    }
+  },
+  "wrong_pin_rejected": true
+}

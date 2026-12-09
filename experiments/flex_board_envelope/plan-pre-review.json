@@ -1,0 +1,109 @@
+{
+  "schema": "flex-v3-board-delay-envelope-v1",
+  "declared_utc": "2026-10-11T21:01:08.177371+00:00",
+  "source_commit": "498962d",
+  "recipe": {
+    "id": "user",
+    "address": 32,
+    "pointer": 14,
+    "data_byte": 1,
+    "fall_in_byte": 3,
+    "output_pin": 2,
+    "output_level": 1
+  },
+  "implementations": [
+    "rtl",
+    "routed"
+  ],
+  "phases_ps": [
+    0,
+    25000,
+    37500
+  ],
+  "histories": [
+    "target",
+    "short_then_target"
+  ],
+  "bit_half_ps": 6000000,
+  "framing_guard_ps": 7000000,
+  "controller_data_delay_ps": 1000000,
+  "target_data_delay_ps": 3450000,
+  "mcp_high_threshold_fraction": 0.8,
+  "mcp_gpio_delay_ps": 450000,
+  "mcp_irq_delay_ps": 600000,
+  "rise_time_limit_ps": 1000000,
+  "profiles": [
+    {
+      "id": "nominal",
+      "resistance_ohm": 4700,
+      "sda_pf": 100,
+      "scl_pf": 100,
+      "asic_threshold": 0.5,
+      "asic_input_ps": 50000,
+      "fall_ps": 100000,
+      "output_ps": 50000,
+      "expected_electrical_pass": true
+    },
+    {
+      "id": "loaded",
+      "resistance_ohm": 4935,
+      "sda_pf": 200,
+      "scl_pf": 200,
+      "asic_threshold": 0.8,
+      "asic_input_ps": 100000,
+      "fall_ps": 300000,
+      "output_ps": 100000,
+      "expected_electrical_pass": true
+    },
+    {
+      "id": "over_capacitance",
+      "resistance_ohm": 4935,
+      "sda_pf": 400,
+      "scl_pf": 400,
+      "asic_threshold": 0.8,
+      "asic_input_ps": 100000,
+      "fall_ps": 300000,
+      "output_ps": 100000,
+      "expected_electrical_pass": false
+    }
+  ],
+  "success": "Exactly 48 accepted-envelope and 24 intentionally excessive-loading main histories execute. Both receiver views decode correct traffic; each main run has exactly one event in second data byte after its third falling SCL edge, no event during preceding short read; only trigger event and UART pins driven. UART startup and every latch/OE edge equal a matched trigger-stopped reference on the same absolute clock timeline; decode repeated IRQ READY\\r\\n. Routed and RTL public observations identical. All 24 excessive-loading cases must fail rise-time gate, even when functionally correct. Retain any disagreement.",
+  "scope": [
+    "Frozen flex-v3 RTL and exact qualified routed netlist, public loader and cross-bank route readback. No RTL or prior evidence edits.",
+    "Single-pole RC timing sensitivity with synthetic propagation delays; not SPICE, pad, package, analog, metastability, SDF, physical board or silicon validation.",
+    "3.45us target intention delay plus RC is synthetic stress, not a manufacturer composite bound. ASIC threshold fractions and input/output propagation are assumptions.",
+    "MCP GPIO450ns and IRQ600ns are bounded projections only; no MCP internal state, Linux scheduling, Pi, USB, SDK or power model.",
+    "Reference loads both programs and executes equal transport operations but stops trigger, then starts UART at identical clock position. No time shifting or masking UART differences.",
+    "Three profiles, three phases and two histories are a deliberately bounded sensitivity sample, not a full tolerance proof.",
+    "Excessive loading cannot pass qualification by working functionally. Physical board requires final pad thresholds, actual pullups/capacitance, supply and wire measurements."
+  ],
+  "reviewed_utc": "2026-10-05T02:56:47.852711+00:00",
+  "engines": [
+    0,
+    1
+  ],
+  "main_histories": 72,
+  "uart_reference_histories": 72,
+  "uart_payload_hex": "4952512052454144590d0a",
+  "uart_period_clocks": 128,
+  "routing": {
+    "0": {
+      "trigger": [
+        2,
+        0,
+        5,
+        3
+      ],
+      "uart_pin": 1
+    },
+    "1": {
+      "trigger": [
+        6,
+        4,
+        1,
+        7
+      ],
+      "uart_pin": 7
+    }
+  }
+}

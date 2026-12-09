@@ -1,0 +1,79 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-10-18T03:52:52.358897+00:00",
+  "source_commit": "c17a6a1835e8dab18cc919ff65a5174225690d13",
+  "frozen_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "scope": "Final latency-study review closure; candidate preflight hardening and documentation only.",
+  "review_outcome": "No remaining must-fix finding in the latency review. Optional class-inventory hardening applied.",
+  "changes": [
+    "Require ShorterWait to be the candidate module's only top-level class.",
+    "Reject an extra sibling class under normal, -O and -OO Python.",
+    "State that the guard checks the reviewed class/method, not arbitrary module behavior.",
+    "Require re-review after a legitimate _advance refactor rather than silently updating the pinned method."
+  ],
+  "validation": {
+    "guard_tests_passed": 10,
+    "guard_subprocess_checks": 15,
+    "python_modes": [
+      "normal",
+      "-O",
+      "-OO"
+    ],
+    "original_runs_reaudited": 14,
+    "original_cases_reaudited": 30,
+    "reaudit_matches_existing_result": true,
+    "indexed_artifacts_verified": 115,
+    "retained_source_files_verified": 412,
+    "new_simulation_executed": false,
+    "frozen_rtl_unchanged": true,
+    "production_controller_unchanged": true,
+    "original_plan_unchanged": true
+  },
+  "decision": "Stop speculative performance changes and finalize the study. Keep deployed 2 us waits and ownership checks; any further optimization needs an application deadline or physical measurements.",
+  "remaining_release_work": "Commit and package the local latency study, its evidence and review closure into the private review release; this turn did not commit, push or update a release.",
+  "files_sha256": {
+    "experiments/controller_latency/candidate_guard.py": "eeba6733b1944563fa55cb5051da9aa3bd2c68b15a5a80fe3b9a44592f23ad2b",
+    "test/test_controller_latency_candidate_guard.py": "c2db0a5e694bff7c84f39afa02a839255ebe71672673d1ca23b213762750e2c1",
+    "docs/controller-latency-study.md": "b689339adcd00fdde41d44c06064f410f7f993b1d285dc21ba370bf895e54cba",
+    "experiments/controller_latency/README.md": "00500a081f29a5f0410c144a010bef02d9e3abe3a9e9e2e2e2d354174c01d8cc"
+  },
+  "receipts_sha256": {
+    "build/controller-latency-closure-20261018-01/candidate-guard-tests.log": "0a35c27975f6da07c7af0f10ff569ba78930127d41fd8aee3fb59d4bed5c2d73",
+    "build/controller-latency-closure-20261018-01/submission-index-check.log": "91cfd961e4b4ad624b01236aa1c23a0c03d27a8c4828fee666e852387d96f863",
+    "build/controller-latency-closure-20261018-01/study-reaudit.json": "46521dfe4fd58fa1abae920df5512bff5df700f3cfb8d826bbc1bd0ecceaa469",
+    "build/controller-latency-closure-20261018-01/buscraft-visibility.json": "4b2c5126e79efe3dcf414c702fccc1e99198efb25aa75dad0dca176063574ffe",
+    "build/controller-latency-closure-20261018-01/protocol-emulator-asic-visibility.json": "72528f2e822424d8a3820736945c08126c40a6bf6282476c577262736a5af03a",
+    "build/controller-latency-closure-20261018-01/actions-permissions.json": "a96b259bc12ec9131c30e4ab82ab9bfe89716abeebea0823344865f16c10ff46",
+    "build/controller-latency-closure-20261018-01/before.json": "7e0c3244dacf81a7ee098b93fc30efe0943e6915e4ad0cf1730f958e38d24d26"
+  },
+  "previous_review_receipt": {
+    "path": "results/controller_latency_review_20261018.json",
+    "sha256": "de1836a5b5b0d257e8522d12f33f542a373c4a988c5d639d1caf5ce40a0b7242"
+  },
+  "protected_files_sha256": {
+    "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+    "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+    "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46",
+    "demo/asic-startup/startup.py": "915bacdadbeb457017a4f452711fbe5c969a00a83d96fe44b1e2180e7c0399fe",
+    "demo/asic-bringup/continuous.py": "b3ebf3749c6c38a73044538ae0ed7360d438d398a0d437f925fa09c1bbb34812",
+    "demo/asic-bringup/loader.py": "cf7737162ed8e21054c34762a7dad1a9b3c93621ac064dc14555c0292e12ec8f",
+    "demo/asic-bringup/flex_host.py": "1ef7ab5795c637f43f6d1349095993ad4c8c9ce593dfffb7565500a8a0789ce2",
+    "demo/asic-bringup/routing_host.py": "71fa9dba2ad3a6625b4809dfbada7e466a4ee0cb0aeb8460bebb543780967f58",
+    "docs/controller-latency-plan.md": "3c9f3d261438c838b92b11d9bba20c797b4e14638afd67467164fa9bc6c56b37",
+    "experiments/controller_latency/audit.py": "7fa456041ea871c7502b028a297f1a2f79183f4a8f49e79ae29380a92a170f6a",
+    "results/controller_latency_20261018.json": "46521dfe4fd58fa1abae920df5512bff5df700f3cfb8d826bbc1bd0ecceaa469"
+  },
+  "repository_visibility": {
+    "stephenebert/buscraft": "private",
+    "stephenebert/protocol-emulator-asic": "private"
+  },
+  "actions_disabled": true,
+  "spending_settings_changed": false,
+  "committed": false,
+  "pushed": false,
+  "limits": [
+    "Functional RTL without SDF; no board or silicon measurements.",
+    "Unix MicroPython and assumed API costs do not establish physical speedups.",
+    "Passing bounded review and tests does not prove absence of all defects."
+  ]
+}

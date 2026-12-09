@@ -1,0 +1,102 @@
+{
+  "decoded": {
+    "application": {
+      "alarm_cycles": [
+        32386,
+        32629
+      ],
+      "cycles": 60550,
+      "hx711": [
+        "923456",
+        "923456",
+        "923456",
+        "923456",
+        "61c387",
+        "61c387",
+        "923456"
+      ],
+      "simultaneous_reply_samples": [
+        32428,
+        32478,
+        32528,
+        32578
+      ],
+      "spi_in": "c7 35 80 01 55 aa 00 96 ff 7f f0 0f 42 18",
+      "spi_out": "5b 8b 89 07 ac 5f 00 eb f3 7a de 2d c9 48",
+      "uart": "c7 5b 35 8b 80 89 01 07 55 ac aa 5f 00 00 96 eb ff f3 7f 7a f0 de 0f 2d 42 c9 18 48"
+    },
+    "application_mutations_rejected": 2,
+    "commands": 5692,
+    "exchanges": 119665,
+    "frames": 29916,
+    "host_mutations_rejected": 4,
+    "identity": [
+      "BCF1",
+      "0101",
+      "0007",
+      "03FF",
+      "0200",
+      "0701"
+    ],
+    "image_words": [
+      53,
+      72,
+      54,
+      31
+    ],
+    "invalid_tail": 1838,
+    "slots_read": 2048
+  },
+  "dependencies": {
+    "bootrom.ts": "99f8a1f813ce3aa9415884de3fb6c5b962d3c6fa0394b05413ad3c7b3c39ec62",
+    "pico.uf2": "d9d97d8b495da476006125e73dc203a428ce7b6be27a5a76eda1dd85b2efe99d",
+    "rp.tgz": "b6c27eb1f67a94339d8363c770dffb9869f538efbf504d9a476d5a7dd8c1bae7"
+  },
+  "littlefs_files": {
+    "diagnostic_host.py": "611c699c7269626db53d02e119d74c044914c5621d4dde5117c2ebf3a96cf014",
+    "flex_host.py": "2c3e619afef88f034eb576641aba76d95acbf6e9b0d7315340c111acf089202d",
+    "hardware_identity.py": "63316ed1388916a5d00b9b19641fd026a2781fb055378bce2f0b3b5336d890ef",
+    "images.py": "ff92d4c5ba02cdb8662e1ce500b5d7e715cd1bcf7b6b984b1c1a21263a7cbe8b",
+    "main.py": "816abb97a33f5c94813a2ae008ec536db70e3d60ee89fae56f9bb5176e4df0d0",
+    "routing_host.py": "71fa9dba2ad3a6625b4809dfbada7e466a4ee0cb0aeb8460bebb543780967f58"
+  },
+  "models": {
+    "RM_IHPSG13_1P_512x16_c2_bm_bist.v": "fc8a03068bc692d3db8e836446b0376a7bbf97ef1cbfda8fd1f29d77255eba01",
+    "RM_IHPSG13_1P_core_behavioral_bm_bist.v": "d0a6258f8e9c93d1d5b1f78c0a1d66f30d28b1ad8037e5e07f53d1a4e3670b12",
+    "flex_core.v": "789efacbf44d2e3ff11582a095cfdcbc270b65ddf800b597f26326e74430a278",
+    "flex_loader.v": "4db95f75833c462c280409747d881110bb2a7518555b1e417c86e4116a1bd96e",
+    "flex_top_6.v": "bfdd36eb58c992504663a2f395fcd244fae6c97b61cb651d732779e4cfaf9a04",
+    "sg13cmos5l_stdcell.v": "485945f1b167daa68354548f46c95bdbff7d931516fc5b4edd47f2e2cd555735",
+    "sg13cmos5l_udp.v": "5491a3edf7468792b5222e7abe057e0583a407c01b2086d4fd44a55b6cf88055",
+    "shared_sram.v": "8478f0a44459649f2ff43475cbd59e1ecfd88d50a2f84fcd205802d5b9e967ac",
+    "tt_um_stephen_ebert_flex6.nl.v": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a"
+  },
+  "recorded_sha256": {
+    "gates": {
+      "drop/exchanges.txt": "854d0218e0d8a55ec6f01fd63162f56dcb08251e64ff58eb1c0c8c69be1dba5a",
+      "drop/pico.log": "db3f2dc4de0eb577621eaaa0609cd62732fe26a44106456d079b4c54f84331b5",
+      "normal/exchanges.txt": "3e03d35860e0705cbae51b41a26a0ca6931a38a9632e926c72b2fdd6982be1e3",
+      "normal/pico.log": "19780c83a9a4c43bd100f0574c594f41d0a771819f1b0f7bc3409f14d55f11e9",
+      "normal/pins.csv": "0ad2402d264c203a24886717f4814fe023dc30084831a56a77ea5b55ef3baba7"
+    },
+    "rtl": {
+      "drop/exchanges.txt": "854d0218e0d8a55ec6f01fd63162f56dcb08251e64ff58eb1c0c8c69be1dba5a",
+      "drop/pico.log": "db3f2dc4de0eb577621eaaa0609cd62732fe26a44106456d079b4c54f84331b5",
+      "normal/exchanges.txt": "3e03d35860e0705cbae51b41a26a0ca6931a38a9632e926c72b2fdd6982be1e3",
+      "normal/pico.log": "19780c83a9a4c43bd100f0574c594f41d0a771819f1b0f7bc3409f14d55f11e9",
+      "normal/pins.csv": "0ad2402d264c203a24886717f4814fe023dc30084831a56a77ea5b55ef3baba7"
+    }
+  },
+  "runtime": {
+    "icarus": "Icarus Verilog version 14.0 (devel) (s20260301-474-g5591c2dde-dirty)",
+    "littlefs_sha256": "77169e47cb0f61ef992d295d7dfafca6d7569a74e35319330bea9971c5ead49e",
+    "node": "v24.22.3"
+  },
+  "sources": {
+    "check.py": "30dba55b84ab44f2ce57e018317e0afcb201e000dcc70447f5e93054b725680b",
+    "emulator.cjs": "3661e0f30f6172d0619cb6573973186b3bea03a748be1f6c8905c8a43b648c98",
+    "pico_main.py": "816abb97a33f5c94813a2ae008ec536db70e3d60ee89fae56f9bb5176e4df0d0",
+    "pico_tb.sv": "69bb22b37714d8356c875e5f84b6726e0a723b40022e2b6faebd5c3bb4add9a7",
+    "run.py": "14db520a41b02ea70e095a59f087d9f745e507b39186190a657d765751a59964"
+  }
+}

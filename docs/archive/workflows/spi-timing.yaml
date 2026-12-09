@@ -1,0 +1,36 @@
+name: Historical SPI program timing
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  timing:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Install simulator and Python dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y iverilog
+          pip install -r test/requirements.txt
+      - name: Check analyzer boundaries
+        run: python -m pytest -q test/test_spi_timing_analysis.py
+      - name: Analyze programs and replay timing evidence
+        run: python tools/check_spi_timing.py
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: spi-program-timing
+          path: |
+            results/spi_timing_contract.json
+            build/spi-timing-contract/cases.json
+            build/spi-timing-contract/rtl-metrics.json
+            build/spi-timing-contract/results.xml
+            build/spi-timing-contract/simulation.log

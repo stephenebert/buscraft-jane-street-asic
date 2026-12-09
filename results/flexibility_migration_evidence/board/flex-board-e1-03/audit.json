@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "hardware_profile": "flex-v2",
+  "engine": 1,
+  "actual_acknowledged_commands": 287,
+  "loaded_images": [
+    {
+      "engine": 1,
+      "words": 128
+    },
+    {
+      "engine": 1,
+      "words": 3
+    },
+    {
+      "engine": 0,
+      "words": 3
+    },
+    {
+      "engine": 1,
+      "words": 1
+    }
+  ],
+  "pin_rows": 10579,
+  "rpc_calls": 52914,
+  "controls": [
+    "wrong_profile_before_io",
+    "invalid_images_before_io",
+    "invalid_tail_fault",
+    "peer_preserved_without_global_reset",
+    "stuck_ack",
+    "wrong_drive_ownership",
+    "actual_pico_drive_released"
+  ],
+  "source_count": 106
+}

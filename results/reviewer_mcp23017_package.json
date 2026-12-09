@@ -1,0 +1,1136 @@
+{
+  "schema": "reviewer-mcp23017-package-v1",
+  "archived_summary_sha256": "7ff6445febbe19a6252a0b6e3685a9d1e0256a75784958e4da3043258eb6eee7",
+  "status": "passed",
+  "date_local": "2026-10-02",
+  "source_revision": "29eb50187753e5e1224d0d7e6795dc18cefcba3f",
+  "artifact_root": "build/reviewer-mcp-container-01",
+  "command": "./demo/reviewer/run.sh --output build/reviewer-mcp-container-01",
+  "report": {
+    "path": "build/reviewer-mcp-container-01/result/report.json",
+    "sha256": "91bc73edde0e01832060e8ab0dac55faf4911614fefd169a0da7781128ad0c75"
+  },
+  "source_manifest": {
+    "path": "build/reviewer-mcp-container-01/result/source-manifest.json",
+    "sha256": "bfe05f11faba6b1579cee0eda20098f3152f7212792742979ba85125849610f9"
+  },
+  "runtime_manifest": {
+    "path": "build/reviewer-mcp-container-01/result/runtime-manifest.json",
+    "sha256": "ac1167bbc5d1c73353c2e730c732e163dffccd553566851d3883b8b254b6dd57"
+  },
+  "installed_versions": {
+    "path": "build/reviewer-mcp-container-01/result/installed-versions.json",
+    "sha256": "c6456c82e2f2b5dba2cf6dd5ae1964fe7a64f7d03274e55bcc01b699d5147d93"
+  },
+  "environment": {
+    "image_id": "sha256:40950a9dca8e9bbd09064cf98247794f8530432eb1db65d768f492ce850f8e34",
+    "platform": "linux/arm64",
+    "network": "none",
+    "source_read_only": true,
+    "root_read_only": true,
+    "prior_builds_hidden": true,
+    "host_venv_absent": true,
+    "suite_path": "/opt/oss-cad-suite",
+    "runtime_manifest_sha256": "ac1167bbc5d1c73353c2e730c732e163dffccd553566851d3883b8b254b6dd57",
+    "eeprom_source_cache": "/opt/reviewer/eeprom-sources",
+    "mcp23017_source_cache": "/opt/reviewer/mcp23017-sources",
+    "eeprom_icarus_bin": "/opt/reviewer/icarus-bin",
+    "python_packages": {
+      "setuptools": "80.9.0",
+      "wheel": "0.45.1",
+      "find-libpython": "0.5.1",
+      "cocotb": "2.0.1"
+    }
+  },
+  "elapsed_seconds_excluding_image_build": 488.328684555,
+  "stages": {
+    "eeprom": {
+      "command": [
+        "/usr/local/bin/python3",
+        "/work/tools/check_eeprom_breakpoint.py",
+        "--output",
+        "/work/build/reviewer-output/result/eeprom",
+        "--driver-source-dir",
+        "/opt/reviewer/eeprom-sources",
+        "--icarus-bin-dir",
+        "/opt/reviewer/icarus-bin"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 145.782355108,
+      "log": "eeprom.log",
+      "log_sha256": "c83198f3d96afb19feb7da2f99ff1cdd8cbda96d2be6ee47b1a4f87fdf03c68d"
+    },
+    "eeprom-source-audit": {
+      "command": [
+        "/usr/local/bin/python3",
+        "/work/tools/audit_eeprom_driver_source.py",
+        "--report",
+        "/work/build/reviewer-output/result/eeprom/report.json",
+        "--output",
+        "/work/build/reviewer-output/result/eeprom/native-source-audit.json"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.07794633399998929,
+      "log": "eeprom-source-audit.log",
+      "log_sha256": "dfea5581d0febff740897598a9718fedbc2ed5ab08e4991845c48348451dcdaf"
+    },
+    "eeprom-trace-audit": {
+      "command": [
+        "/usr/local/bin/python3",
+        "/work/tools/audit_eeprom_breakpoint_traces.py",
+        "--report",
+        "/work/build/reviewer-output/result/eeprom/report.json",
+        "--output",
+        "/work/build/reviewer-output/result/eeprom/trace-audit.json"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.1329920419999837,
+      "log": "eeprom-trace-audit.log",
+      "log_sha256": "602b8dae1e2db3b1724fc35cb83398cd53891aa75fd6221535cc786ab051ba68"
+    },
+    "eeprom-viewer": {
+      "command": [
+        "/usr/local/bin/python3",
+        "/work/demo/eeprom-breakpoint/build_page.py",
+        "--report",
+        "/work/build/reviewer-output/result/eeprom/report.json",
+        "--output",
+        "/work/build/reviewer-output/result/eeprom/index.html"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.03572720799999729,
+      "log": "eeprom-viewer.log",
+      "log_sha256": "f32a9d5b880f90737805522e0f934109dde5855301c9d11df286a90434505af7"
+    },
+    "mcp23017": {
+      "command": [
+        "/usr/local/bin/python3",
+        "/work/tools/check_mcp23017_effect.py",
+        "--source-dir",
+        "/opt/reviewer/mcp23017-sources",
+        "--license",
+        "/opt/reviewer/mcp23017-sources/LICENSE.GPL-2.0",
+        "--icarus-bin",
+        "/opt/reviewer/icarus-bin",
+        "--output",
+        "/work/build/reviewer-output/result/mcp23017"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 127.98949447499999,
+      "log": "mcp23017.log",
+      "log_sha256": "fd6cb7a4eefdeab5d11d8db61f90657cc5f98725b574b51edc6aff82276ee121"
+    },
+    "mcp23017-audit": {
+      "command": [
+        "/usr/local/bin/python3",
+        "/work/tools/audit_mcp23017_effect.py",
+        "--experiment",
+        "/work/build/reviewer-output/result/mcp23017",
+        "--output",
+        "/work/build/reviewer-output/result/mcp23017-audit"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.27469379199999366,
+      "log": "mcp23017-audit.log",
+      "log_sha256": "b0fed61d439625fd4b7982852fc7432a5d3f8df79d8868b86f883b69d911d0d0"
+    },
+    "mcp23017-viewer": {
+      "command": [
+        "/usr/local/bin/python3",
+        "/work/demo/mcp23017-effect/build_page.py",
+        "--experiment",
+        "/work/build/reviewer-output/result/mcp23017",
+        "--audit",
+        "/work/build/reviewer-output/result/mcp23017-audit/audit.json",
+        "--output",
+        "/work/build/reviewer-output/result/mcp23017/index.html"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.07097712500001307,
+      "log": "mcp23017-viewer.log",
+      "log_sha256": "0be826921ccd9a2087138ef446524e38b1afff4c0a93243880b9d1d6755a0b73"
+    },
+    "spi": {
+      "command": [
+        "/usr/local/bin/python3",
+        "/work/demo/capability/run.py",
+        "--output",
+        "/work/build/reviewer-output/result/spi"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 176.83078428799996,
+      "log": "spi.log",
+      "log_sha256": "f628852ae6d299433651ce230a85dcc86eb91b504539378319420c2d103827fd"
+    },
+    "uart": {
+      "command": [
+        "/usr/local/bin/python3",
+        "/work/demo/uart-ft232r/run.py",
+        "--output",
+        "/work/build/reviewer-output/result/uart"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 36.48326585000001,
+      "log": "uart.log",
+      "log_sha256": "88280eaf7ced47dc17d4692e66764d566a826f2ecc389da17e6d1c43b7310d95"
+    }
+  },
+  "demonstrations": {
+    "mcp23017": {
+      "report_sha256": "f456f5fa28202b0c20bd27fa8209ef7f9030ad24f94440d37e75984fc8666afe",
+      "audit": {
+        "artifacts": 57,
+        "positive_checks": 1044,
+        "mutations": 16,
+        "original_artifact_manifest": {
+          "plan.json": "3d94e685881f28bea0a1636a6b6f281e0371e6c0a00a9d9e128ee871b8f6e891",
+          "results.xml": "ccee0665f0b7902b80d25ad251fc2fe67c6ab6b50ce73fd47b3a78c5cdd73c36",
+          "tb.vcd": "7f6bc794f5105857ffb9a3aaf29388d2dbe607c7be0ded58c42cb820c6b19b0a",
+          "Makefile": "0bc9f96b46d85eba35a097232d5558524703009244704293cf7e99e2445f0324",
+          "observations.json": "5fcdb7c6b7d47be5a1658d6a3ce70dfd1b246ae16dbdf17a49d0f6fb8f066951",
+          "source_hashes.json": "3f2ed22a761b2d16cbeb78e12684171b4f14cd3acb2c9360bcda3c64daa9c9dc",
+          "simulation.log": "ff58ad2914939677bd2bee6b2937ae2f870a043bfff04bfd88ab0effcd8c1d0e",
+          "traces/old_nonclearing_mock_fixed_0.json": "a6d1cfef662dbf8e6878f37e4f65cb1fe1ecb54a01c76f94a393774b958de12a",
+          "traces/old_read_clears_irq_fixed_0.json": "35dad52b0779f274cfd5ba59bb2f4abde30c399be320bd17d8cc7fddd8960bfe",
+          "traces/old_read_clears_irq_paired_500.json": "fc348e2e1e4898649f05a6dca9af3afb671fa8f8840de743aefe3c5386132b5f",
+          "traces/fixed_nonclearing_mock_paired_500.json": "860e37c0d9abf00e4e84808c3ac77a1d2899b42d612bef496856ba8818cbecc2",
+          "traces/fixed_no_event.json": "b48f58cac32b791e8e47fa42ad917e7f8acfe81ad4d2da9f797713c5087ddf63",
+          "traces/fixed_read_clears_irq_paired_500.json": "7c5ec49d3961b78c34a38391090ec615c82669f7648bab8e86bc688b6a312cca",
+          "traces/old_read_clears_irq_paired_0.json": "e86d176d50d6a132ea72dbf6e7d1a385bc51963e45a9820d70948ef4b926635a",
+          "traces/fixed_no_dump.json": "91f3a984dd401daee876b074ffb4f0ef7c475d6294818d486e9eb2b4b76afaf0",
+          "traces/fixed_nonclearing_mock_paired_0.json": "150c4db577292d0bf2946647b2c5ad35b12795180da4eff2268323f7b38e7282",
+          "traces/old_no_event.json": "58829755e77d6e8f43cebd911cf1ea53ddd6cb2b6bb438a6fd6d736e6e767bbd",
+          "traces/fixed_nonclearing_mock_fixed_0.json": "183141c283c23f0050933955a5ae0a910692963ed5484ea7a6f1ae0228d66833",
+          "traces/old_nonclearing_mock_paired_0.json": "e25732390254b881061b2058a09b8637e16c8ae014ed4bcb765ce94b1ca6a430",
+          "traces/fixed_read_clears_irq_fixed_0.json": "364cbca2715c8e314a4a4df824223106ca1d05b7199730de3d5bbdd5818dc422",
+          "traces/old_nonclearing_mock_paired_500.json": "0f8352fb41238f51c51c26bb221349393e2bb18962a2554539a6f1afbe946da5",
+          "traces/old_no_dump.json": "e5f00f5d857a72aa5074102a7f7bce9961e6f456cad0d9b357394b4be03644f0",
+          "traces/stale_effect_rejected.json": "b5fc037027198fc95c9091b30b04b8fd4d145de4b52f79450a889a06fd3d0c9b",
+          "traces/fixed_read_clears_irq_paired_0.json": "8aa5b7826835f2cb7065ff62ef31916070c70d51c589bcc3dd8899aaafd1df3b",
+          "native/declarations.inc": "632687c34ba2442386b35984f57188a1a08b2f815ab4b49cd37448f5c88792c8",
+          "native/driver.inc": "9971fafeb3351a2d499be65a8f8a238a6d71aaa537eecf13c8ad0ffa0f5d8481",
+          "native/plan.json": "58f3083860cb93b42d20f22458b533a1aafc81b823802fb3ef2d459a5ee176bd",
+          "native/ATTRIBUTION.txt": "064dcc9a834167b4a91ece9c2f486f79432f5bec477c72f10435b832d1aa6f6e",
+          "native/regmap.inc": "f77112475c23ee67a07f6ffd996b3c9bd775b511e768bc3021dbf653d3df518a",
+          "native/shim.c": "87494635c7ecd8a211e64adc067fdb7c9ad445baee525c7020610363db094e78",
+          "native/compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "native/native_debugfs": "71e69b91037765bd1123a129fc938cf23a3135e49c75d173e45f97b776f4e64c",
+          "native/manifest.json": "948097f5fb9b7ad13c2caf7a657458886c88dba9d13288739efd555e5d5c4c7d",
+          "native/LICENSE.GPL-2.0": "f6b78c087c3ebdf0f3c13415070dd480a3f35d8fc76f3d02180a407c1c812f79",
+          "native/debugfs.inc": "805ecc38688dc638affedd4a159217b5c61edffe9f8c3e882186737a60a316e2",
+          "native/launcher.py": "d89cb4afd383cce33373bb389b2276860efa2b785b2c7f84359e2f0c6c8330e7",
+          "native/mcp23x17_source.py": "77303f58c69706cafa2e7ba28f2a7100763f777689b1e4116b014934f1dbfd5f",
+          "native/upstream/mcp23x17-after-regmap-debugfs.c": "a579c532fc8f453f28b333d9495d5415e0d0463676eed80885a14821a5233251",
+          "native/upstream/mcp23x17-after-pinctrl-mcp23s08.c": "2169d84cd90e4c9278962098188886a198b220aad6e74e9ae0cd970e2124c6e3",
+          "native/upstream/mcp23x17-after-regmap.h": "2d9471d49798a7b524927f5d0cb878b76cba2b781a09ed7bfd1f783d5b199174",
+          "native/upstream/mcp23x17-before-pinctrl-mcp23s08.c": "1b5b35140592a43abafd5e2fae164f81049b69ce0cfaf685b579a618354fdd6b",
+          "native/upstream/mcp23x17-after-regmap.c": "6252e7a08cf68ab14601de37aeeb42d01008d13efd12bc6575a6c7647eeb777b",
+          "source/tools/uart_program.py": "17ea53e92102eb2ea312ca3022d5b11db229e1e68b20dde2fb0e62e954cfcb64",
+          "source/tools/check_mcp23017_effect.py": "184e253af7d0d4c448c868199821b40257301d6d04da5d1e1bcfdca7e77df252",
+          "source/tools/protocol_program.py": "34f2ccd64301666c9edc547b50023127f4a7ea2cdf6b378d28c0d5195b160c56",
+          "source/test/test_mcp23017_effect_integration.py": "a2ffff766e0741bab414a65931abbce9842548c4f6c57b1dee17560d7c427c99",
+          "source/test/test_programmable_output.py": "8cbcb2ce30e0adc11169c13f26fe96317df033ac67530716dfc3e5308b0346b6",
+          "source/test/test_eeprom_breakpoint.py": "687c60a83d871fa8489ef5e1db0874b429bba03e9a56f33682e202e22e2789c8",
+          "source/test/tb.v": "81a34c4aeff0a7c68e8d7282dc19ffd03ac11956e2cfe92b0eab86a2875e871f",
+          "source/experiments/mcp23017_debugfs_source.py": "d89cb4afd383cce33373bb389b2276860efa2b785b2c7f84359e2f0c6c8330e7",
+          "source/experiments/mcp23017_effect_firmware.py": "6a9169371006dc0083aee313daa681b09dd2c12c1bdd257f27c04abe3cbd42c7",
+          "source/experiments/mcp23017_debugfs_shim.c": "87494635c7ecd8a211e64adc067fdb7c9ad445baee525c7020610363db094e78",
+          "source/experiments/mcp23017_effect_model.py": "c69b362c7ae5cedd269dd3a4f467cb474e8edfde9aa1fe83edbe8a89ec99a1a6",
+          "source/experiments/eeprom_breakpoint.py": "b3e786b8df36efbb1b5d49f4614369cce2cc2a8e571ae20082d39069569545d3",
+          "source/experiments/mcp23x17_source.py": "77303f58c69706cafa2e7ba28f2a7100763f777689b1e4116b014934f1dbfd5f",
+          "source/src/project.v": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c",
+          "source/src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a"
+        },
+        "clear_delays_cycles": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "audit_sha256": "08c0f27e452cafab372bb1a1cfa762c5830af490be34be7b3db3a93f5793fb7e",
+        "mutation_artifact_sha256": {
+          "mutations/extra_irq_pulse/checks.json": "638a54b16e28a1b2b6152864d749e22ca338e47ae45d47f4c2abc2ac58720b7a",
+          "mutations/extra_irq_pulse/observations.json": "33b255714eef23aa92745308145ad80967650a10361ed5080565f4a2fb0d9e18",
+          "mutations/extra_irq_pulse/traces/old_read_clears_irq_fixed_0.json": "da8e38a782d71a10933a5a25cc742a6ce86ae5236e6547be51529d316ee330f2",
+          "mutations/late_irq_clear/checks.json": "497e5f281b0e504d4f141e4f5084fd68d45ce49360dfffbb801464f949df8b0e",
+          "mutations/late_irq_clear/observations.json": "33b255714eef23aa92745308145ad80967650a10361ed5080565f4a2fb0d9e18",
+          "mutations/late_irq_clear/traces/old_read_clears_irq_fixed_0.json": "3c4980b58fe6f37fe01b5a68be80aed1d6a68ded2e1a3cbfa3948aa87a65e0eb",
+          "mutations/early_irq_clear/checks.json": "497e5f281b0e504d4f141e4f5084fd68d45ce49360dfffbb801464f949df8b0e",
+          "mutations/early_irq_clear/observations.json": "33b255714eef23aa92745308145ad80967650a10361ed5080565f4a2fb0d9e18",
+          "mutations/early_irq_clear/traces/old_read_clears_irq_fixed_0.json": "fb3cac3ff797b4e1a5055d756719928a2d6f36e3e639f8242cc7d427c5f49d38",
+          "mutations/missing_irq_clear/checks.json": "51e6e377ff7bff5026f9129b675e8c4aaca167a501f3a94002e5fb21fcef30dd",
+          "mutations/missing_irq_clear/observations.json": "33b255714eef23aa92745308145ad80967650a10361ed5080565f4a2fb0d9e18",
+          "mutations/missing_irq_clear/traces/old_read_clears_irq_fixed_0.json": "332468517a71839255a37559371437fd9eab44879f01aab4f21bfb722fec3352",
+          "mutations/native_value/checks.json": "22f2faebb45463216544e4a44228ddc74c3f3ece42af0fea0c073d60c0c60214",
+          "mutations/native_value/observations.json": "33b255714eef23aa92745308145ad80967650a10361ed5080565f4a2fb0d9e18",
+          "mutations/native_value/traces/old_read_clears_irq_fixed_0.json": "f8cd9fe064331d805738ce1a4c3cd0da612acd792e6f95d264e1a3e2f744c3f6",
+          "mutations/native_bytes/checks.json": "1bc8e94bbfb65c9bde30fb08a5f55ee14c61f388cf7c5a6e9f06be06c9cbeacb",
+          "mutations/native_bytes/observations.json": "33b255714eef23aa92745308145ad80967650a10361ed5080565f4a2fb0d9e18",
+          "mutations/native_bytes/traces/old_read_clears_irq_fixed_0.json": "bc7becf107a29e6d2b1cf6cd7fcdb58fd8fc1e48845fbe673964591ec8f9d11b",
+          "mutations/native_irq/checks.json": "7c6dbec764b84b55c73c286e7370ac5cff47d9ce4cde61d9c78b5fc4ffe3f357",
+          "mutations/native_irq/observations.json": "33b255714eef23aa92745308145ad80967650a10361ed5080565f4a2fb0d9e18",
+          "mutations/native_irq/traces/old_read_clears_irq_fixed_0.json": "2b86f2f646a993d895d69ff516488c92777a072664cc3db6bdfefa92fcfe3da1",
+          "mutations/native_register/checks.json": "f472fb71d83af761f67252603cc6fcc8f7cae5200ac1e2e43e482f1162e4a388",
+          "mutations/native_register/observations.json": "33b255714eef23aa92745308145ad80967650a10361ed5080565f4a2fb0d9e18",
+          "mutations/native_register/traces/old_read_clears_irq_fixed_0.json": "ebddc071a836b2f750166393d67c5598ebce64204805579bc8457b5f3912764e",
+          "mutations/native_phase/checks.json": "80e1bb6e30a219cfdf889ce1b2e66a061a5d7906083da64002b79666b8b52a04",
+          "mutations/native_phase/observations.json": "33b255714eef23aa92745308145ad80967650a10361ed5080565f4a2fb0d9e18",
+          "mutations/native_phase/traces/old_read_clears_irq_fixed_0.json": "7ac6ffd9fe584319d99538cab4a669e8ab611c300ef01add961cc3938d2319d0",
+          "mutations/request_binding/checks.json": "1d96387f865d9f0c29ad1fb1201272b980f2bf647106a15d5ae283137ab7728f",
+          "mutations/request_binding/observations.json": "33b255714eef23aa92745308145ad80967650a10361ed5080565f4a2fb0d9e18",
+          "mutations/request_binding/traces/old_read_clears_irq_fixed_0.json": "7e44496ff1631dfcfc42c0a308230a3df2262798bdf77921e760c3a03cf80668",
+          "mutations/wire_reply/checks.json": "1ef864d4a51c578288dbe1b0cb262eb11d356214dd62ca9c7bb3c92d7f9f7798",
+          "mutations/wire_reply/observations.json": "33b255714eef23aa92745308145ad80967650a10361ed5080565f4a2fb0d9e18",
+          "mutations/wire_reply/traces/old_read_clears_irq_fixed_0.json": "2b741389d5abc42a963349ff2239192a0145529f11bbb9c860491093f080604e",
+          "mutations/summary_binding/checks.json": "4e763f41ccfa4f71f13cd6a852e3a1dd768c09504e49a0c8599d06c13c36aaff",
+          "mutations/summary_binding/observations.json": "33b255714eef23aa92745308145ad80967650a10361ed5080565f4a2fb0d9e18",
+          "mutations/summary_binding/traces/old_read_clears_irq_fixed_0.json": "ad21a5d0a3da6f9b3d6cdb5ddd11ef0c9c334ac12a9d9e3662527da80732c0ad",
+          "mutations/summary_identity/checks.json": "7a4ceecc148ac0d03dc650e063a38be279bd75d6345b0bb29d0d50b52c214396",
+          "mutations/summary_identity/observations.json": "20daed1aef03923f9c0fb07a0656cd3ac6929746978ecee2480870a1629a2667",
+          "mutations/summary_identity/traces/old_read_clears_irq_fixed_0.json": "288165a4009e9087554af904feddd539b759c481f1da0ae911d9b309261156fe",
+          "mutations/summary_reads/checks.json": "f5c5c06e9ca6639f0ea652ec4e5f9811a31b91aab3bd1b252553f1cb811a3d45",
+          "mutations/summary_reads/observations.json": "0e8c0f99618865d1c0ded1023e14c6ec3b11b8f39983b3b143a712efbb85d738",
+          "mutations/summary_reads/traces/old_read_clears_irq_fixed_0.json": "4db9a70676b9bb0178d04b02014933a7c1366818768a273701c1b2d86c428e48",
+          "mutations/summary_locks/checks.json": "10fce0a78ad64473e596fe6d1c30832bf15a5ae94d8d508bc08b2f29c4ada0ff",
+          "mutations/summary_locks/observations.json": "bd0db79bd874f0b4b9f061d2484447103f67a01c8fcd784db3acd7ffdceae2c5",
+          "mutations/summary_locks/traces/old_read_clears_irq_fixed_0.json": "1c0542f86ae6cf437778318338fe554164bd077de991782e18ccd5493f6d82a3",
+          "mutations/extra_notification/checks.json": "d158d7d0957108a44481c0321a32087c92d324c8f448b538b189d3c49ceab6e6",
+          "mutations/extra_notification/observations.json": "33b255714eef23aa92745308145ad80967650a10361ed5080565f4a2fb0d9e18",
+          "mutations/extra_notification/traces/old_read_clears_irq_fixed_0.json": "5b5d66572118d93abab4de9041ff85fe4e4a6e461bc60274ff974e48dc171174"
+        },
+        "supplemental_sha256": {
+          "index.html": "7b8574aa694ace41b0ab555cc7b23fe34ae984929eef793828312ed08bcb5020",
+          "firmware.json": "fb12a4143c3e096b776ee4d911db2f01163912ced51f555e11ff1de8c7b26224"
+        }
+      },
+      "cases": 17,
+      "firmware_words": 63,
+      "outcomes": {
+        "old_read_clears_irq_fixed_0": {
+          "kind": "summary",
+          "variant": "old",
+          "dump": 1,
+          "events": 1,
+          "after_dump_irq": 0,
+          "delivered": 0,
+          "irq_pending": 0,
+          "reads": 5,
+          "lock_held": [
+            0,
+            0,
+            0
+          ],
+          "lock_acquisitions": [
+            1,
+            3,
+            15
+          ],
+          "lock_releases": [
+            1,
+            3,
+            15
+          ]
+        },
+        "old_read_clears_irq_paired_0": {
+          "kind": "summary",
+          "variant": "old",
+          "dump": 1,
+          "events": 1,
+          "after_dump_irq": 0,
+          "delivered": 0,
+          "irq_pending": 0,
+          "reads": 5,
+          "lock_held": [
+            0,
+            0,
+            0
+          ],
+          "lock_acquisitions": [
+            1,
+            3,
+            15
+          ],
+          "lock_releases": [
+            1,
+            3,
+            15
+          ]
+        },
+        "old_read_clears_irq_paired_500": {
+          "kind": "summary",
+          "variant": "old",
+          "dump": 1,
+          "events": 1,
+          "after_dump_irq": 0,
+          "delivered": 0,
+          "irq_pending": 0,
+          "reads": 5,
+          "lock_held": [
+            0,
+            0,
+            0
+          ],
+          "lock_acquisitions": [
+            1,
+            3,
+            15
+          ],
+          "lock_releases": [
+            1,
+            3,
+            15
+          ]
+        },
+        "old_nonclearing_mock_fixed_0": {
+          "kind": "summary",
+          "variant": "old",
+          "dump": 1,
+          "events": 1,
+          "after_dump_irq": 1,
+          "delivered": 1,
+          "irq_pending": 1,
+          "reads": 5,
+          "lock_held": [
+            0,
+            0,
+            0
+          ],
+          "lock_acquisitions": [
+            1,
+            3,
+            15
+          ],
+          "lock_releases": [
+            1,
+            3,
+            15
+          ]
+        },
+        "old_nonclearing_mock_paired_0": {
+          "kind": "summary",
+          "variant": "old",
+          "dump": 1,
+          "events": 1,
+          "after_dump_irq": 1,
+          "delivered": 1,
+          "irq_pending": 1,
+          "reads": 5,
+          "lock_held": [
+            0,
+            0,
+            0
+          ],
+          "lock_acquisitions": [
+            1,
+            3,
+            15
+          ],
+          "lock_releases": [
+            1,
+            3,
+            15
+          ]
+        },
+        "old_nonclearing_mock_paired_500": {
+          "kind": "summary",
+          "variant": "old",
+          "dump": 1,
+          "events": 1,
+          "after_dump_irq": 1,
+          "delivered": 1,
+          "irq_pending": 1,
+          "reads": 5,
+          "lock_held": [
+            0,
+            0,
+            0
+          ],
+          "lock_acquisitions": [
+            1,
+            3,
+            15
+          ],
+          "lock_releases": [
+            1,
+            3,
+            15
+          ]
+        },
+        "fixed_read_clears_irq_fixed_0": {
+          "kind": "summary",
+          "variant": "fixed",
+          "dump": 1,
+          "events": 1,
+          "after_dump_irq": 1,
+          "delivered": 1,
+          "irq_pending": 0,
+          "reads": 4,
+          "lock_held": [
+            0,
+            0,
+            0
+          ],
+          "lock_acquisitions": [
+            1,
+            3,
+            14
+          ],
+          "lock_releases": [
+            1,
+            3,
+            14
+          ]
+        },
+        "fixed_read_clears_irq_paired_0": {
+          "kind": "summary",
+          "variant": "fixed",
+          "dump": 1,
+          "events": 1,
+          "after_dump_irq": 1,
+          "delivered": 1,
+          "irq_pending": 0,
+          "reads": 4,
+          "lock_held": [
+            0,
+            0,
+            0
+          ],
+          "lock_acquisitions": [
+            1,
+            3,
+            14
+          ],
+          "lock_releases": [
+            1,
+            3,
+            14
+          ]
+        },
+        "fixed_read_clears_irq_paired_500": {
+          "kind": "summary",
+          "variant": "fixed",
+          "dump": 1,
+          "events": 1,
+          "after_dump_irq": 1,
+          "delivered": 1,
+          "irq_pending": 0,
+          "reads": 4,
+          "lock_held": [
+            0,
+            0,
+            0
+          ],
+          "lock_acquisitions": [
+            1,
+            3,
+            14
+          ],
+          "lock_releases": [
+            1,
+            3,
+            14
+          ]
+        },
+        "fixed_nonclearing_mock_fixed_0": {
+          "kind": "summary",
+          "variant": "fixed",
+          "dump": 1,
+          "events": 1,
+          "after_dump_irq": 1,
+          "delivered": 1,
+          "irq_pending": 1,
+          "reads": 4,
+          "lock_held": [
+            0,
+            0,
+            0
+          ],
+          "lock_acquisitions": [
+            1,
+            3,
+            14
+          ],
+          "lock_releases": [
+            1,
+            3,
+            14
+          ]
+        },
+        "fixed_nonclearing_mock_paired_0": {
+          "kind": "summary",
+          "variant": "fixed",
+          "dump": 1,
+          "events": 1,
+          "after_dump_irq": 1,
+          "delivered": 1,
+          "irq_pending": 1,
+          "reads": 4,
+          "lock_held": [
+            0,
+            0,
+            0
+          ],
+          "lock_acquisitions": [
+            1,
+            3,
+            14
+          ],
+          "lock_releases": [
+            1,
+            3,
+            14
+          ]
+        },
+        "fixed_nonclearing_mock_paired_500": {
+          "kind": "summary",
+          "variant": "fixed",
+          "dump": 1,
+          "events": 1,
+          "after_dump_irq": 1,
+          "delivered": 1,
+          "irq_pending": 1,
+          "reads": 4,
+          "lock_held": [
+            0,
+            0,
+            0
+          ],
+          "lock_acquisitions": [
+            1,
+            3,
+            14
+          ],
+          "lock_releases": [
+            1,
+            3,
+            14
+          ]
+        },
+        "old_no_dump": {
+          "kind": "summary",
+          "variant": "old",
+          "dump": 0,
+          "events": 1,
+          "after_dump_irq": 1,
+          "delivered": 1,
+          "irq_pending": 0,
+          "reads": 3,
+          "lock_held": [
+            0,
+            0,
+            0
+          ],
+          "lock_acquisitions": [
+            1,
+            0,
+            5
+          ],
+          "lock_releases": [
+            1,
+            0,
+            5
+          ]
+        },
+        "old_no_event": {
+          "kind": "summary",
+          "variant": "old",
+          "dump": 1,
+          "events": 0,
+          "after_dump_irq": 0,
+          "delivered": 0,
+          "irq_pending": 0,
+          "reads": 5,
+          "lock_held": [
+            0,
+            0,
+            0
+          ],
+          "lock_acquisitions": [
+            1,
+            3,
+            15
+          ],
+          "lock_releases": [
+            1,
+            3,
+            15
+          ]
+        },
+        "fixed_no_dump": {
+          "kind": "summary",
+          "variant": "fixed",
+          "dump": 0,
+          "events": 1,
+          "after_dump_irq": 1,
+          "delivered": 1,
+          "irq_pending": 0,
+          "reads": 3,
+          "lock_held": [
+            0,
+            0,
+            0
+          ],
+          "lock_acquisitions": [
+            1,
+            0,
+            5
+          ],
+          "lock_releases": [
+            1,
+            0,
+            5
+          ]
+        },
+        "fixed_no_event": {
+          "kind": "summary",
+          "variant": "fixed",
+          "dump": 1,
+          "events": 0,
+          "after_dump_irq": 0,
+          "delivered": 0,
+          "irq_pending": 0,
+          "reads": 4,
+          "lock_held": [
+            0,
+            0,
+            0
+          ],
+          "lock_acquisitions": [
+            1,
+            3,
+            14
+          ],
+          "lock_releases": [
+            1,
+            3,
+            14
+          ]
+        },
+        "stale_effect_rejected": null
+      }
+    },
+    "eeprom": {
+      "report_sha256": "339d212f1c87886362160622092b640e2c6c055f404fdd065ee97d7b108322b1",
+      "audit": {
+        "artifacts": 35,
+        "native_source_checks": 68,
+        "independently_decoded_cases": 18,
+        "baseline_comparisons": 8,
+        "supplemental_sha256": {
+          "native-source-audit.json": "c9d7e14b118adfdc464a085c9c6b8dcfd96b5c6dd71770ffa63fbeb417399889",
+          "trace-audit.json": "84da8bfc9ab6e80012edc312546cee4a5a76b38c4a1552a0408835faccc058fc",
+          "index.html": "f52a105a3e1daf6a094e797a7a6415e8cab6f59c84dae41e45f47da503cf5d6d",
+          "firmware.json": "3651405b24c9847688afa71cc14dcf8d33979c18f9bfaafebfead08985ad291c"
+        }
+      },
+      "cases": 18,
+      "firmware_words": 58,
+      "outcomes": {
+        "fixed_old_instant": {
+          "op": "final",
+          "variant": "old",
+          "write_ret": 1,
+          "read_called": true,
+          "read_ret": 0,
+          "read_byte": 202,
+          "write_attempts": 1,
+          "read_attempts": 1,
+          "sleep_calls": 0,
+          "requests": 4,
+          "virtual_ms": 0
+        },
+        "fixed_old_busy": {
+          "op": "final",
+          "variant": "old",
+          "write_ret": 1,
+          "read_called": true,
+          "read_ret": -5,
+          "read_byte": 53,
+          "write_attempts": 1,
+          "read_attempts": 1,
+          "sleep_calls": 1,
+          "requests": 6,
+          "virtual_ms": 5
+        },
+        "fixed_fixed_instant": {
+          "op": "final",
+          "variant": "fixed",
+          "write_ret": 1,
+          "read_called": true,
+          "read_ret": 0,
+          "read_byte": 202,
+          "write_attempts": 1,
+          "read_attempts": 1,
+          "sleep_calls": 0,
+          "requests": 6,
+          "virtual_ms": 0
+        },
+        "fixed_fixed_busy": {
+          "op": "final",
+          "variant": "fixed",
+          "write_ret": 1,
+          "read_called": true,
+          "read_ret": 0,
+          "read_byte": 202,
+          "write_attempts": 1,
+          "read_attempts": 2,
+          "sleep_calls": 1,
+          "requests": 9,
+          "virtual_ms": 5
+        }
+      },
+      "comparisons": [
+        {
+          "paired": "paired_old_instant_0",
+          "fixed": "fixed_old_instant",
+          "equal": true
+        },
+        {
+          "paired": "paired_old_instant_4096",
+          "fixed": "fixed_old_instant",
+          "equal": true
+        },
+        {
+          "paired": "paired_old_busy_0",
+          "fixed": "fixed_old_busy",
+          "equal": true
+        },
+        {
+          "paired": "paired_old_busy_4096",
+          "fixed": "fixed_old_busy",
+          "equal": true
+        },
+        {
+          "paired": "paired_fixed_instant_0",
+          "fixed": "fixed_fixed_instant",
+          "equal": true
+        },
+        {
+          "paired": "paired_fixed_instant_4096",
+          "fixed": "fixed_fixed_instant",
+          "equal": true
+        },
+        {
+          "paired": "paired_fixed_busy_0",
+          "fixed": "fixed_fixed_busy",
+          "equal": true
+        },
+        {
+          "paired": "paired_fixed_busy_4096",
+          "fixed": "fixed_fixed_busy",
+          "equal": true
+        }
+      ]
+    },
+    "spi": {
+      "report_sha256": "47697203f8df69f78a88f0b44c40bfd9f0bc5c5621837c1b2f7e9f247f81b243",
+      "audit": {
+        "artifacts": 63,
+        "child_reports": 5
+      },
+      "groups": {
+        "early_compare": {
+          "cases": 2048,
+          "passed": 2042,
+          "minimum_setup_units": 1,
+          "minimum_hold_units": 240,
+          "failures_by_requirement": {
+            "setup": 6
+          }
+        },
+        "conservative": {
+          "cases": 2048,
+          "passed": 2040,
+          "minimum_setup_units": 0,
+          "minimum_hold_units": 1,
+          "failures_by_requirement": {
+            "setup": 2,
+            "response": 6,
+            "hold": 6
+          }
+        },
+        "wait9_repair": {
+          "cases": 2048,
+          "passed": 2048,
+          "minimum_setup_units": 33,
+          "minimum_hold_units": 240,
+          "failures_by_requirement": {}
+        },
+        "mutated_write": {
+          "cases": 2048,
+          "passed": 2040,
+          "minimum_setup_units": 2913,
+          "minimum_hold_units": 256,
+          "failures_by_requirement": {
+            "response": 8
+          }
+        }
+      },
+      "answers": [
+        {
+          "gap_ns": 150,
+          "verdict": "proven_impossible",
+          "scope": "Declared digital model and complete command-dependent task; conditional two-history embedding."
+        },
+        {
+          "gap_ns": 300,
+          "verdict": "demonstrated_feasible",
+          "scope": "2,048-case independent RTL matrix; supplied WAIT9 image."
+        },
+        {
+          "gap_ns": 200,
+          "verdict": "unknown",
+          "scope": "Not analyzed."
+        },
+        {
+          "gap_ns": 250,
+          "verdict": "unknown",
+          "scope": "Not analyzed."
+        }
+      ],
+      "agreement": {
+        "cases": 8192,
+        "all_model_observations": true,
+        "all_whole_transaction_verdicts": true,
+        "independently_generated_input_waveforms": true,
+        "strict_release_before_cs": true,
+        "positive_control_cases": 2048,
+        "altered_write_rejected": true,
+        "altered_input_rejected": true,
+        "altered_input_control_cases": 8
+      }
+    },
+    "uart": {
+      "report_sha256": "3f2487e70df010f89e0166805aba9e43a8a8460ab24b0920d0b5b60017856525",
+      "audit": {
+        "artifacts": 35,
+        "child_reports": 4
+      },
+      "groups": {
+        "integer7": {
+          "valid": {
+            "cases": 24576,
+            "passed": 24320,
+            "failures_by_requirement": {
+              "data": 256
+            }
+          },
+          "bad_stop": {
+            "cases": 768,
+            "passed": 528,
+            "failures_by_requirement": {
+              "framing": 240
+            }
+          },
+          "short_start": {
+            "cases": 32,
+            "passed": 32,
+            "failures_by_requirement": {}
+          }
+        },
+        "aligned7_repair": {
+          "valid": {
+            "cases": 24576,
+            "passed": 24576,
+            "failures_by_requirement": {}
+          },
+          "bad_stop": {
+            "cases": 768,
+            "passed": 768,
+            "failures_by_requirement": {}
+          },
+          "short_start": {
+            "cases": 32,
+            "passed": 32,
+            "failures_by_requirement": {}
+          }
+        },
+        "mutated_stop_check": {
+          "bad_stop": {
+            "cases": 768,
+            "passed": 0,
+            "failures_by_requirement": {
+              "framing": 768
+            }
+          },
+          "valid": {
+            "cases": 16,
+            "passed": 16,
+            "failures_by_requirement": {}
+          }
+        }
+      },
+      "agreement": {
+        "cases": 51536,
+        "public_observations": true,
+        "waveform_events": true,
+        "pin_transitions": true,
+        "requirement_verdicts": true
+      }
+    }
+  },
+  "comparison": {
+    "record": {
+      "path": "build/reviewer-mcp-validation/comparison-01.json",
+      "sha256": "c32a990437fed61c5c50ff9d4d5efe37219dcca0812d9e76e94c447c37bceff0"
+    },
+    "script": {
+      "path": "build/reviewer-mcp-validation/compare.py",
+      "sha256": "789285c44f3e5d001d36d166cd86fb7bb213c187bb3665aa580c54acb286aa21"
+    },
+    "summary": {
+      "files": 58,
+      "byte_identical": 58,
+      "all_bytes_identical": true,
+      "mcp_trace_byte_identical": 17,
+      "eeprom_trace_byte_identical": 18,
+      "spi_uart_observation_byte_identical": 23,
+      "compared_outcomes_wire_and_pin_effects_equal": true
+    },
+    "baseline_selection": "MCP integration-03; latest completed recorded full reviewer run digital-reviewer-20261001 with matching qualified-reset/core hashes."
+  },
+  "packaging_checks": {
+    "cancellation": {
+      "record": {
+        "path": "build/reviewer-mcp-validation/cancellation.json",
+        "sha256": "31ab1c92c04bec78eb717298fd472723ada12f33726f11eec316542c478af67e"
+      },
+      "result": {
+        "stage": "mcp23017 simulation",
+        "interrupted_at_requested_stage": true,
+        "exit_code": 130,
+        "host_status": "status=interrupted\nexit_code=130\nsource_revision=29eb50187753e5e1224d0d7e6795dc18cefcba3f\n",
+        "combined_status": null,
+        "container_removed": true,
+        "elapsed_seconds": 153.722578167,
+        "passed": true
+      }
+    },
+    "existing-output": {
+      "record": {
+        "path": "build/reviewer-mcp-validation/existing-output.json",
+        "sha256": "ce29203cea10053f20d9484e7a91ce5cc7f968854d8d165c08f6a66bae95db21"
+      },
+      "result": {
+        "exit_code": 1,
+        "stdout": "Notice: uncommitted and untracked work is omitted; only committed HEAD is tested.\nCommitted source revision: 29eb50187753e5e1224d0d7e6795dc18cefcba3f\n",
+        "stderr": "WARNING: DOCKER_INSECURE_NO_IPTABLES_RAW is set\nmkdir: build/reviewer-mcp-cancel-01: File exists\n",
+        "files_checked": 2391,
+        "evidence_unchanged": true,
+        "container_absence_message": "Error: No such object: ade51e8456b9fc6361361848b4e43ed7352f6713102022a87767c75654274c3c\n",
+        "passed": true
+      }
+    },
+    "browser-preview": {
+      "record": {
+        "path": "build/reviewer-mcp-validation/browser-preview.json",
+        "sha256": "0fe7d98aea8d43b74f625070a4c47723101b05010ef8dcf9fba6ee4e6d6e5188"
+      },
+      "result": {
+        "page": "build/mcp23017-reviewer-preview-03/index.html",
+        "sha256": "bc55cde949cdf041590dea8c5081e01c14cb559f9b01bf731010f56aa6abdabe",
+        "relative_links_checked": 19,
+        "broken_links": [],
+        "browser": "In-app browser",
+        "viewport": "Default narrow app pane; scrollable readable bench",
+        "observed_controls": [
+          "Play reaches old-driver final:0 notifications,IRQ high",
+          "Step reaches fixed-driver final:1 notification,IRQ high",
+          "Preserving mock:1 notification,IRQ low; explicitly inadequate",
+          "Stale: refused before launch,IRQ low",
+          "Case selection resets step; keyboard End scrubs to final"
+        ],
+        "console_errors_or_warnings": []
+      }
+    }
+  },
+  "link_audit": {
+    "record": {
+      "path": "build/reviewer-mcp-validation/link-audit.json",
+      "sha256": "e126cf5c0cc7e2c80eb6fc90b15442948ac0ed8589c5a7be7537a9e334f33b19"
+    },
+    "pages": [
+      {
+        "page": "index.html",
+        "sha256": "066b9c782acd83bb05e5371ad04ec667d0117189b61f4bc50a922cc7c3e689f5",
+        "local_links": 18,
+        "broken": []
+      },
+      {
+        "page": "mcp23017/index.html",
+        "sha256": "7b8574aa694ace41b0ab555cc7b23fe34ae984929eef793828312ed08bcb5020",
+        "local_links": 19,
+        "broken": []
+      },
+      {
+        "page": "eeprom/index.html",
+        "sha256": "f52a105a3e1daf6a094e797a7a6415e8cab6f59c84dae41e45f47da503cf5d6d",
+        "local_links": 16,
+        "broken": []
+      },
+      {
+        "page": "spi/index.html",
+        "sha256": "0cf1cd2829cf0f89bdc3ca7a6ea3e9399ddaae043ae48d80d99aefe8397eefb9",
+        "local_links": 5,
+        "broken": []
+      },
+      {
+        "page": "uart/index.html",
+        "sha256": "d972b3c3c15a8b084c746801da20c8b5f3b1c6e5d9a3adb2806def0c95f5a431",
+        "local_links": 7,
+        "broken": []
+      }
+    ],
+    "local_links": 65
+  },
+  "unit_tests": {
+    "passed": 27,
+    "log": {
+      "path": "build/reviewer-mcp-validation/container-unit-tests.log",
+      "sha256": "edd716ce98ddb4efcdc284b8b3b0e3a8d891a7406df66790316b7e0575767359"
+    },
+    "command": "python3 -m unittest test.test_reviewer_runner test.test_mcp23017_effect_viewer -v",
+    "runtime": "Pinned Linux ARM64 container, clean read-only source, no network; synthetic acceptance fixtures."
+  },
+  "native_preflight": {
+    "report": {
+      "path": "build/reviewer-mcp-native-linux-01/native/report.json",
+      "sha256": "6f312b136d9715020ef271724b709640e398ed6e84f0622bb91c7a8b6f6430c9"
+    },
+    "cases": 16,
+    "checks": 54,
+    "scope": "Native causal gate only, before complete clean-clone container run."
+  },
+  "preserved_source_sha256": {
+    "experiments/zephyr_i2c_source.py": "4c3d25424ed12c1050ab58b98d1fcb24cdeafab3a0365389cbf5122322712c48",
+    "results/i2c_target_checks.json": "4541846d803de7252b39524d2708d3a95febd1d892afbd3a8daae59b1e0b3b65",
+    "test/test_i2c_target.py": "ee4a374a3d09b31ed7be733a2f85cf1b02afe78e3d79fbb7ea3a90f7954d1c28",
+    "tools/check_i2c_target.py": "cc1f0ec5d45fa06edc75b2134b002a50939f9d12c1c7701da520f796d052caf8",
+    "tools/i2c_target_program.py": "504c493086ed6f3209e9b5964a36db4abeefce0b132b7361fce231e20fe67d31",
+    "src/project.v": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c",
+    "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a"
+  },
+  "views": {
+    "combined": {
+      "path": "build/reviewer-mcp-container-01/result/index.html",
+      "sha256": "066b9c782acd83bb05e5371ad04ec667d0117189b61f4bc50a922cc7c3e689f5"
+    },
+    "animated_bench": {
+      "path": "build/reviewer-mcp-container-01/result/mcp23017/index.html",
+      "sha256": "7b8574aa694ace41b0ab555cc7b23fe34ae984929eef793828312ed08bcb5020"
+    }
+  },
+  "limitations": [
+    "Digital native-source/RTL evidence, not a complete Linux kernel or physical board test.",
+    "Animation replays recorded states; schematic placement and slowed motion are illustrative.",
+    "Existing EEPROM board wrapper drops P2 IRQ and ties P3 policy high; new FPGA profile, MCU GPIO/model code and recorder channel adaptation remain.",
+    "Same-laptop Linux container reproduction; no other host, analog, arbitrary clock phase or silicon validation.",
+    "Capable callback comparison remains a tie; no measured diagnostic speed benefit, global uniqueness or award prediction.",
+    "Historical release/submission archives remain unchanged; this is a new private local reviewer result.",
+    "Compiler binaries, report provenance and paths differ across platforms; byte identity applies to the 58 listed traces/observation files only."
+  ]
+}

@@ -1,0 +1,101 @@
+# Historical two-engine review template
+
+For the four-engine submission, see the Build 7 reviewer guide in docs/reviewer-start.md.
+
+Buscraft is a programmable peripheral emulator built on Tiny Tapeout's
+standard 8×4 flow. Its two engines can reproduce a fault on the bus and watch
+for it at the same time. For the HX711 replay, a harness connected Linux in
+QEMU to a functional simulation of the final routed gates. The recorded
+results come from simulation.
+
+1. **Watch the HX711 replay.** Open
+   [the 60-second GIF](docs/figures/hx711-review-replay.gif). Compare the two Linux reads of channel
+   B and look for the alarm on frame 6, which Linux discards as it switches
+   back to A.
+2. **Change a PS/2 byte.** From this folder, use Python 3.9 or newer and
+   Icarus Verilog with `iverilog` and `vvp` on PATH. Once those tools are
+   installed, the exercise runs offline. If Icarus is unavailable, use the
+   Python-only HX711 check below. Try your own byte in the first command, then
+   pass that same value to the second.
+
+   ```sh
+   python3 -B demo/ps2-quickstart/run.py --byte 0xA5
+   python3 -B demo/ps2-quickstart/run.py --byte 0xA5 --bad-parity
+   ```
+
+   The decoder recovers `0xA5` from fresh pin activity in both RTL simulations.
+   The two commands report the following outcomes, respectively.
+
+   ```text
+   Decoder accepted the frame with odd parity.
+   Decoder rejected the frame for wrong parity, as expected.
+   ```
+
+   For tools outside PATH, see [the quickstart options](demo/ps2-quickstart/README.md).
+3. **Find the passing layout.** Read the
+   [official precheck summary](layout/precheck-results.md) and
+   [build receipt](layout/tt_standard_8x4_45102735164.json). The GDS is
+   `run/final/gds/tt_um_stephen_ebert_flex.gds` in the
+   [frozen layout ZIP](layout/buscraft-8x4-hosted-layout.zip). The
+   [original precheck archive](layout/tt-precheck-45102735164.zip) includes the
+   machine-readable report. Tiny Tapeout built these files from hardware
+   commit `7618e92` in run `45102735164`.
+
+To verify the downloaded kit on macOS or Linux, run
+`shasum -a 256 -c SHA256SUMS` from this folder. To check the HX711 traces,
+unzip [the application evidence ZIP](evidence/buscraft-8x4-application-supplement-2026-11-23.zip)
+here and run the command below with Python 3.10 or newer. If your default
+Python is older, use the newer interpreter by name, such as `python3.12`.
+
+```sh
+python3 -B buscraft-8x4-application-supplement/hx711/check_captures.py
+```
+
+## Optional Modbus capture check
+
+The [Modbus evidence ZIP](evidence/buscraft-8x4-modbus-two-engine-2026-11-25.zip)
+records nine requests on the frozen design in simulation. The two engines
+produced five precomputed replies and stayed silent for four controls. The
+CSV of pin activity matches exactly across RTL and the final functional gates.
+From this folder, use Python 3.9 or newer to verify the saved captures.
+
+```sh
+archive=buscraft-8x4-modbus-two-engine-2026-11-25.zip
+(cd evidence && shasum -a 256 -c "$archive.sha256") &&
+  unzip -q "evidence/$archive" &&
+  python3 -B buscraft-8x4-modbus-two-engine/verify.py
+```
+
+The [Linux Modbus evidence ZIP](evidence/buscraft-8x4-libmodbus-recovery-2026-11-25.zip)
+adds a live client using unmodified libmodbus. A corrupted request timed out
+and the next read succeeded on the same descriptor. The verifier compares
+1,434 pin rows from RTL and the final functional gates.
+
+```sh
+archive=buscraft-8x4-libmodbus-recovery-2026-11-25.zip
+(cd evidence && shasum -a 256 -c "$archive.sha256") &&
+  unzip -q "evidence/$archive" &&
+  python3 -B buscraft-8x4-libmodbus-recovery/verify.py
+```
+
+The [SMBus Process Call ZIP](evidence/Buscraft-SMBus-process-call.zip) records a
+different use of the same hardware. One engine computed each reply from the
+16-bit value it received. Extract the ZIP and follow its `README.md` to
+decode all eight replies and both rejected requests with Python 3.9 or newer.
+
+## Optional Linux SHT4x capture check
+
+The [SHT4x evidence ZIP](evidence/Buscraft-SHT4x-host-fault-matrix.zip) shows
+how an unmodified Linux driver responded to a corrupt checksum and an
+incorrect value with a valid checksum. The next fresh read succeeded.
+From this folder, verify the saved captures with Python 3.10 or newer.
+
+```sh
+archive=Buscraft-SHT4x-host-fault-matrix.zip
+(cd evidence && shasum -a 256 -c "$archive.sha256") &&
+  unzip -q "evidence/$archive" &&
+  (cd Buscraft-SHT4x-host-fault-matrix &&
+   python3 -B verify.py runs/rtl-02 --gates runs/gates-03 --out recheck-driver.json)
+```
+
+This kit includes the source needed for the PS/2 exercise. The [current reviewer guide](https://github.com/stephenebert/buscraft-asic/blob/buscraft-review-build7-quad/docs/reviewer-start.md) covers the 50 MHz design.

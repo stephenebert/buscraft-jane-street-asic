@@ -1,0 +1,57 @@
+{
+  "common_sections": {
+    "ds1621": {
+      "lines": [
+        123,
+        231
+      ],
+      "sha256": "ec69b782612e43335bb1ed81419ef2bea44e46bd636dd05e077e1df7d80e9ddf",
+      "snapshot_file_sha256": "f9dfa038fdee1604f989eeda438d0d7bf8b923cdbfbd3cdc5b900177395e9112"
+    },
+    "lm77": {
+      "lines": [
+        77,
+        140
+      ],
+      "sha256": "8c7809e6475712c75fc9562f45714d436499d951cf79526dce805e8f4eec2098",
+      "snapshot_file_sha256": "64caaec721f7dd8da1303cd787b070bc35dcd108e9b2c1e5f22aed5182ca0c58"
+    }
+  },
+  "drivers": {
+    "ad7414": "4df384f0c7bc295936ac663123bc58ec6898c3d22e343faae1d6c8b7ce004df8",
+    "ds1621": "df4c6ade0e2159377fddbec0f302b08756c8b26f3c918089325febba63c70b55",
+    "lm73": "d38218865b02dce928d19f1bd54dd4e7d0fa4d84c8883a404b04b0f0e0b863d8",
+    "lm75": "283398c5358f7f9fd8e053b383b88be46f52e97f948cd7013ceaf697fab51c69",
+    "lm77": "58bd0bd44d94100968c79c9c1cf01ac12942f2cc1d9687fcb2c1dfd1fe7cd48c",
+    "lm92": "78f67888377c420a613f1459c3f58687c8db78599ef333fa00f7feb3bdc0d3b8",
+    "max1619": "1b6a4f6e55d19c897500a977c31b0bd2f9fc8fdd82e1fded58e266dc369d0bc9",
+    "sht21": "13db4aa32e7fba977bff60864c1cd1815de6e8f6d7dcf1d511505e49a2f6037c",
+    "sht4x": "afb054b421b289b6adbe79dbba72c9d98688cbc70e1c84b820cb43f65a6c6d39",
+    "tmp103": "73f00c3745d31ebd26d9db9a9b2d3ec52073e5a073163555f231c7d3573cbdfd",
+    "tmp108": "579814bea555089a66fbe315587c08e8ec86c4c169262de2d361a4de836e7e55"
+  },
+  "guest": {
+    "guest.aarch64": "7d08f2e91773e4d03f157bba49ed043b0b51892d8790922edd82e28fd27cada2",
+    "guest.cpio.gz": "bdfdeeb235c074abee88796187d15c211c7560760c2fb54c608fc1d5be693b1a",
+    "kernel/.config": "250cdd1467587b2b340e824841a553ad8c1e9714a81ccd9dd628c8e9d8c8f643",
+    "kernel/Image": "0575b9d66eaaa0bce2637f5ba24e4c9f882602e5158ff6c36c7667f5e7adeab5",
+    "kernel/fixture.ko": "499668633cbf951fb34de32c4fd28e2df306c20e69587a744dc725ac598eb96c"
+  },
+  "image": "sha256:1c39bf6279c1a3286f7fa1552d69fa9c638bcf142a75f23a761fc5e750fcdb02",
+  "linux_archive_sha256": "b1a2562be56e42afb3f8489d4c2a7ac472ac23098f1ef1c1e40da601f54625eb",
+  "sources": {
+    "Kbuild": "403ea58d07be45ae8522b162ca73abd8e32544f4e04abf55773c4d675127f5e1",
+    "firmware.py": "8dc9276a121c0cacb5bf9a547a211c00e2aae766d19b0481042b0e1e5b9051a4",
+    "fixture.c": "be538eac3b41e0d52d36e0830e3c17deb128f1a038feec9057cd329ddc7ce874",
+    "guest.c": "83b41b4cfa0f1357f4f089e16d778068616456ca607a24a509d3a22deb1796b6",
+    "guest.py": "9259614154a22e9d24f7cd5e7dd3811e1b4fd5a34c30ef434d85b35cd3e3c2d3",
+    "guest.sh": "277517be73d9295e377ef950efd1314d40ee8e2dd116964427550d9c423b06bb",
+    "init": "1a2de7c101cd7fcd5f44b8b3511c7faf978870768f03ec1f24c1751c065bd8f3",
+    "kernel.requested": "351ac9f5ecacfe37839fb3f8a37e41fcfbc35af92c7c2f26dfeb781eaa55ccae",
+    "kernel.sh": "1fa11b1b441ca17e156c55e61057339deee093dee2ce0b10d4e9a83ae4b42f8a",
+    "pins_tb.sv": "a8fa1773cb8168793e0ad5f574ffcbc8042d00637cbb648c4b898518dad3125a",
+    "run.py": "ea1de0712300b34a5aa46c2bbf140d4bb3407f8df96d52797a110884fb8c79c7",
+    "wire.h": "f8c453a8362f354a647ab9977e4e745e8ab8c2ea34a3afdda4d1e54a314bfa91"
+  },
+  "upstream_snapshot": "292ac9b693fa0ccb541abb54c60a8507507ce364"
+}

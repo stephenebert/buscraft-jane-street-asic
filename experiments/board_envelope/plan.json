@@ -1,0 +1,122 @@
+{
+  "schema": "board-delay-envelope-plan-v1",
+  "declared_utc": "2026-10-05T02:51:47.746331+00:00",
+  "source_commit": "efb4eb6c8681711d9b30150e552c8814e4e2a157",
+  "recipe": {
+    "id": "user",
+    "address": 32,
+    "pointer": 14,
+    "data_byte": 1,
+    "fall_in_byte": 3,
+    "output_pin": 2,
+    "output_level": 1
+  },
+  "implementations": [
+    "rtl",
+    "routed"
+  ],
+  "phases_ps": [
+    0,
+    25000,
+    37500
+  ],
+  "histories": [
+    "target",
+    "wrong_address",
+    "wrong_pointer",
+    "pointer_nack",
+    "short_read",
+    "short_then_target",
+    "other_then_target"
+  ],
+  "bit_half_ps": 6000000,
+  "framing_guard_ps": 7000000,
+  "controller_data_delay_ps": 1000000,
+  "target_data_delay_ps": 3450000,
+  "mcp_high_threshold_fraction": 0.8,
+  "mcp_gpio_delay_ps": 450000,
+  "mcp_irq_delay_ps": 600000,
+  "rise_time_limit_ps": 1000000,
+  "profiles": [
+    {
+      "id": "short",
+      "resistance_ohm": 4465,
+      "sda_pf": 50,
+      "scl_pf": 50,
+      "asic_threshold": 0.5,
+      "asic_input_ps": 0,
+      "fall_ps": 50000,
+      "output_ps": 0,
+      "expected_electrical_pass": true
+    },
+    {
+      "id": "nominal",
+      "resistance_ohm": 4700,
+      "sda_pf": 100,
+      "scl_pf": 100,
+      "asic_threshold": 0.5,
+      "asic_input_ps": 50000,
+      "fall_ps": 100000,
+      "output_ps": 50000,
+      "expected_electrical_pass": true
+    },
+    {
+      "id": "loaded",
+      "resistance_ohm": 4935,
+      "sda_pf": 200,
+      "scl_pf": 200,
+      "asic_threshold": 0.8,
+      "asic_input_ps": 100000,
+      "fall_ps": 300000,
+      "output_ps": 100000,
+      "expected_electrical_pass": true
+    },
+    {
+      "id": "sda_loaded",
+      "resistance_ohm": 4935,
+      "sda_pf": 200,
+      "scl_pf": 50,
+      "asic_threshold": 0.8,
+      "asic_input_ps": 100000,
+      "fall_ps": 300000,
+      "output_ps": 100000,
+      "expected_electrical_pass": true
+    },
+    {
+      "id": "scl_loaded",
+      "resistance_ohm": 4935,
+      "sda_pf": 50,
+      "scl_pf": 200,
+      "asic_threshold": 0.8,
+      "asic_input_ps": 100000,
+      "fall_ps": 300000,
+      "output_ps": 100000,
+      "expected_electrical_pass": true
+    },
+    {
+      "id": "over_capacitance",
+      "resistance_ohm": 4935,
+      "sda_pf": 400,
+      "scl_pf": 400,
+      "asic_threshold": 0.8,
+      "asic_input_ps": 100000,
+      "fall_ps": 300000,
+      "output_ps": 100000,
+      "expected_electrical_pass": false
+    }
+  ],
+  "success": "All accepted-envelope histories decode the declared traffic at both receiver views, produce exactly the required late input, keep P0/P1/P3 undriven and meet conservative bus timing; routed and RTL results agree. Reject over-capacitance electrically even if functional replay passes. Retain unfavorable results.",
+  "scope": [
+    "Unchanged current64word program and routed circuit; no production changes.",
+    "Single-poleRC threshold timing model with declared fall delays; not SPICE or transistor/pad simulation.",
+    "ASIC receiver threshold and0..100ns propagation are sensitivity assumptions, not characterized CMOS5L bounds.",
+    "ModeledGPIO450ns andINT600ns bounds evaluated against wire window; no separate fullMCPdriver inthisexperiment.",
+    "Prior fullLinuxintegration is separate, not repeated here.",
+    "No hardware, purchase, external execution or publication.",
+    "target_data_delay_ps=3.45us is used as a conservative low/release intention delay plus additionalRC, not a claim that their sum equals the manufacturerTAA valid-at-pad limit.",
+    "ASIC0.5/0.8 recognition thresholds are sensitivity assumptions, not measured/guaranteed CMOS5L thresholds.",
+    "GPIOrecognition wire is an explicit worst-bound delayedcopy ofP2; no MCPinterrupt/readclear behavior or Linux scheduling is simulated here.",
+    "Case traffic completes inless than52.416ms simulated watchdogbudget. PhysicalLinux must establish itsown bounded arm-to-transfer schedule anddefinedGPIOlevel afteroutputrelease."
+  ],
+  "reviewed_utc": "2026-10-05T02:56:47.852711+00:00"
+}

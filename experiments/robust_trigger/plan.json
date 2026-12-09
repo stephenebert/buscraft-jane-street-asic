@@ -1,0 +1,40 @@
+{
+  "schema": "robust-transaction-trigger-plan-v1",
+  "date": "2026-10-03",
+  "status": "frozen_before_implementation",
+  "objective": "One downloaded program stays armed through declared legal intervening traffic and emits exactly one GPIO event at a configured data edge in a later target I2C read, without host intervention or bus drive.",
+  "production_changes_allowed": false,
+  "ours": {"clock_hz": 20000000, "max_words": 64, "bits_per_word": 16},
+  "tempo": {"revision": "65e0a742c1f91ac730c137afea5e154287267d67", "clock_hz": 50000000, "max_words_per_engine": 64, "available_engines": 2, "bits_per_word": 24},
+  "prefixes": ["none", "other_address", "other_register", "address_nack", "pointer_nack", "partial_stop", "restart_other_address"],
+  "prefix_definitions": {
+    "none": "Idle bus, no preceding transfer.",
+    "other_address": "Complete acknowledged pointer-write/repeated-START/two-byte-read to target address XOR 2; includes target-looking data bytes.",
+    "other_register": "Complete acknowledged target-address pointer-write/read to pointer XOR 1; includes target-looking data bytes.",
+    "address_nack": "Target write address NACK then STOP.",
+    "pointer_nack": "Target write address ACK, target pointer NACK then STOP.",
+    "partial_stop": "Target write address ACK then STOP before sending the pointer; a legal truncated command sequence, not a mid-byte framing violation.",
+    "restart_other_address": "Target write address ACK, target pointer ACK, repeated START to address XOR 2 read with ACK, two data bytes, then STOP."
+  },
+  "recipes": [
+    {"id": "mcp", "address": 32, "pointer": 14, "data_byte": 1, "fall_in_byte": 3, "output_pin": 2, "output_level": 1},
+    {"id": "changed", "address": 33, "pointer": 18, "data_byte": 0, "fall_in_byte": 4, "output_pin": 2, "output_level": 1}
+  ],
+  "controller_half_period_ps": [5000000, 1300000],
+  "source_phase_ps": [0, 25000],
+  "target_present": [true, false],
+  "qualification_case_count": 112,
+  "timing": "Single-controller initially idle ideal digital bus; fixed declared setup/hold intervals; all target data bits complete. Event must occur after configured data-bit falling edge and before the next rising edge. No arbitrary latency win threshold.",
+  "acceptance": [
+    "Every present target causes exactly one rising event in the prescribed edge window.",
+    "Every no-target control causes zero events.",
+    "No reset, reload, resume, host write or manual rearm after initial arming.",
+    "No output enable on SDA, SCL or IRQ; only event pin may be driven.",
+    "No early trap or watchdog expiry during the declared bounded observation.",
+    "Unchanged production RTL; program fits current memory budget.",
+    "Independent wire observer verifies framing, case identity, event window and public ownership."
+  ],
+  "conditional_native_gate": "Only after own qualification passes, couple the original MCP recipe to unchanged old/intermediate/complete Linux handler excerpts after each of the seven prefixes at both rates/phases:84 cases. Retain the authentic peer and native outcomes; any adaptation is explicit. Tempo receives the same peer/handlers/observer for a full comparison if its qualification passes.",
+  "retention": "Preserve failed programs, oversized attempts, test logs and all cases. Do not narrow this frozen scope after results. A failure rejects the declared prototype, not every possible implementation on the architecture.",
+  "comparative_falsifier": "If capable Tempo firmware passes the same suite, capability/reliability superiority is not established. Adapter development time does not measure usability. No selection-probability, universal-originality, SDF or physical claim."
+}

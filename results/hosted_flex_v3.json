@@ -1,0 +1,100 @@
+{
+  "schema": "hosted-flex-v3-verified-result-v1",
+  "status": "passed_with_documented_limits",
+  "build_source_commit": "5e537ad857f2fd96554e14f0e3de3108ee21ecc8",
+  "build_source_tree": "b529b70a0046453d8d9b03f93b4c7af58ea2d61f",
+  "engineering_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "run_id": 38198023828,
+  "run_attempt": 1,
+  "run_url": "https://github.com/stephenebert/protocol-emulator-submission/actions/runs/38198023828",
+  "started_utc": "2026-10-12T03:00:18Z",
+  "completed_utc": "2026-10-12T07:21:55Z",
+  "orchestration": "Pinned official tools with adapted single-job orchestration and private draft-release evidence transport",
+  "settings": {
+    "top": "tt_um_stephen_ebert_flex",
+    "pdk": "ihp-sg13cmos5l",
+    "tiles": "6x4",
+    "clock_period_ns": 50,
+    "supported_clock_hz": 20000000
+  },
+  "checks": {
+    "physical_metrics": 28,
+    "official_prechecks": 9,
+    "functional_gate_tests": 5,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "manifest_files": 948,
+    "source_files": 1868,
+    "auditor_controls": 7
+  },
+  "timing": {
+    "worst_setup_slack_ns": 26.681607012346458,
+    "worst_hold_slack_ns": 0.1434171155761075,
+    "cell_corners": 3,
+    "interconnect_corner": "nominal",
+    "raw_unannotated_drivers_per_corner": 128,
+    "partially_unannotated_drivers_per_corner": 0,
+    "filtered_unannotated_drivers_per_corner": 0,
+    "annotation_exception": "All 128 clkload outputs verified disconnected; not complete raw annotation.",
+    "io_constraints": "Generic 10 ns input and output budgets; 0.006 pF output loads."
+  },
+  "assets": {
+    "release_tag": "hosted-flex-v3-38198023828-1",
+    "draft": true,
+    "hosted-evidence.tar.gz": {
+      "bytes": 432454009,
+      "sha256": "7996006a7a125c52e16a3b1d5a4e294614e8987707914278474609faf626a519"
+    },
+    "run-receipt.json": {
+      "bytes": 171624,
+      "sha256": "a34091b2458366ce1e518770bc8db45d494ea5d4953124bda6d9ec17ce911146"
+    }
+  },
+  "reviews": {
+    "results/hosted_flex_v3/auditor-controls.json": {
+      "bytes": 239,
+      "sha256": "7fe93112d1e72429022410dd230193c6dbc2190d5e4e51c0e77aa7ba986be513"
+    },
+    "results/hosted_flex_v3/download-audit.json": {
+      "bytes": 6393,
+      "sha256": "f7ddb8321f91408db1b0520ed40bdd78a87046a98a2e96aed3839a1f1c0fcda9"
+    },
+    "results/hosted_flex_v3/log-diagnostics.json": {
+      "bytes": 23527,
+      "sha256": "c0347efb6933b1402c31e7fcbea763e84f9c921166fa24e528743da333dbb7c3"
+    },
+    "results/hosted_flex_v3/timing-review.json": {
+      "bytes": 22116,
+      "sha256": "3590a4be697537ec9ff792858a11cc9570e8ce7a7f982b3d100ce3b779c92094"
+    },
+    "results/hosted_flex_v3/timing-review.md": {
+      "bytes": 2171,
+      "sha256": "ce175433b3ef910a36b1061d2dcf03f9829111b1e62d47eaa26b34219d6456cb"
+    },
+    "results/hosted_flex_v3/transport-audit.json": {
+      "bytes": 1329,
+      "sha256": "8891b07d0ae6d5f686885b37933c2d2cf3c5c853aa261751d82d8c781e9ca235"
+    }
+  },
+  "prior_failed_run": {
+    "run_id": 38188791193,
+    "reason": "Actions artifact storage quota; downstream checks skipped.",
+    "outcome_unchanged": true
+  },
+  "controls": {
+    "submission_actions_restored_disabled": true,
+    "both_repositories_private_verified": true,
+    "spending_limit_changed": false,
+    "frozen_baseline_changed": false,
+    "production_rtl_changed": false
+  },
+  "limits": [
+    "Adapted orchestration, not the unchanged official workflow.",
+    "Functional gate tests without SDF delays; no board or silicon measurements.",
+    "The gate-input file was not archived separately. Its identity is an in-run checksum observation supported by the captured copy/compile log, not an offline restoration of those input bytes.",
+    "Three cell corners, nominal RC, generic block I/O constraints; LVS is DEF/LEF-based, not final-GDS transistor extraction.",
+    "Raw log diagnostics and clock-header display inconsistency are retained; no warning-free-tools claim.",
+    "Offline restoration checks saved observations and hashes; it does not rerun the build or tests."
+  ]
+}

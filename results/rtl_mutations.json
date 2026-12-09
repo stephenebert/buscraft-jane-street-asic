@@ -1,0 +1,350 @@
+{
+  "status": "passed",
+  "scope": "Existing external-pin tests applied to declared isolated RTL mutations.",
+  "limitations": [
+    "Hand-selected faults are not a statistical estimate of defect coverage.",
+    "This does not prove protocol compliance, analog behavior or absence of other bugs.",
+    "Compile errors, timeouts and missing tests do not count as detections."
+  ],
+  "random_seed": 20260920,
+  "cocotb_version": "2.0.1",
+  "source_sha256": {
+    "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+    "src/project.v": "0219e0b86b9f9b606421147f8954c1590280523e5dc7bb503e81b0ba85f6d1d8",
+    "test/Makefile": "f069672ed55efcb60ed85362b4f39c564c3383f83e830d399fffa166a21bb692",
+    "test/tb.v": "81a34c4aeff0a7c68e8d7282dc19ffd03ac11956e2cfe92b0eab86a2875e871f",
+    "test/test_programmable_output.py": "768dccf71d941a24b9560ffd93661cd2fb73746e49e75ad45e0614485e52bd3d",
+    "test/test_protocol_io.py": "2e9584d42bfed7ba78171908fd674053ab305f2e91dd190050e328ffbe0efb62",
+    "tools/uart_program.py": "17ea53e92102eb2ea312ca3022d5b11db229e1e68b20dde2fb0e62e954cfcb64",
+    "tools/protocol_program.py": "34f2ccd64301666c9edc547b50023127f4a7ea2cdf6b378d28c0d5195b160c56",
+    "tools/protocol_host.py": "267b2e1c2e59ade6439b6486ac5c482c1e12900b2d9a14796ed4dfc3d0428e5c",
+    "test/rtl_mutations.json": "b7dbbb7dc4df5ff713913bba49c3dcdff4a0ddf695134edbd7c6327334fe42e6",
+    "tools/check_mutations.py": "70b1499548715dc5a54cfb29f23b6bf1290114c3971c721ecaceccb23d6f15f0"
+  },
+  "sources_stable": true,
+  "baseline": {
+    "id": "baseline",
+    "outcome": "passed",
+    "tests": [
+      {
+        "name": "test_programmable_output.input_pipeline_receive_branches_and_copy",
+        "passed": true,
+        "failure_type": null,
+        "simulation_ns": 211600.0
+      },
+      {
+        "name": "test_programmable_output.watchdog_wait_pause_refresh_disarm_and_priority",
+        "passed": true,
+        "failure_type": null,
+        "simulation_ns": 166450.0
+      },
+      {
+        "name": "test_programmable_output.reset_disable_clear_stop_and_pending_priority",
+        "passed": true,
+        "failure_type": null,
+        "simulation_ns": 32202.0
+      },
+      {
+        "name": "test_protocol_io.uart_programs_obey_pin_framing",
+        "passed": true,
+        "failure_type": null,
+        "simulation_ns": 3033700.0
+      },
+      {
+        "name": "test_protocol_io.spi_full_duplex_and_dependent_response",
+        "passed": true,
+        "failure_type": null,
+        "simulation_ns": 271900.0
+      },
+      {
+        "name": "test_protocol_io.i2c_ack_nack_read_and_stretch",
+        "passed": true,
+        "failure_type": null,
+        "simulation_ns": 1718150.0
+      },
+      {
+        "name": "test_protocol_io.breakpoint_address_and_second_byte_boundary",
+        "passed": true,
+        "failure_type": null,
+        "simulation_ns": 140500.0
+      },
+      {
+        "name": "test_protocol_io.swd_fault_ack_is_bounded_and_recoverable",
+        "passed": true,
+        "failure_type": null,
+        "simulation_ns": 128550.0
+      }
+    ],
+    "expected_tests": [
+      "test_programmable_output.input_pipeline_receive_branches_and_copy",
+      "test_programmable_output.reset_disable_clear_stop_and_pending_priority",
+      "test_programmable_output.watchdog_wait_pause_refresh_disarm_and_priority",
+      "test_protocol_io.breakpoint_address_and_second_byte_boundary",
+      "test_protocol_io.i2c_ack_nack_read_and_stretch",
+      "test_protocol_io.spi_full_duplex_and_dependent_response",
+      "test_protocol_io.swd_fault_ack_is_bounded_and_recoverable",
+      "test_protocol_io.uart_programs_obey_pin_framing"
+    ],
+    "returncode": 0,
+    "timed_out": false,
+    "wall_seconds": 10.001,
+    "log": "baseline/simulation.log",
+    "log_sha256": "ccfd07cb1a2d7c51fe5945893683b4939be307ca1d765d6a7b10f45697013d96",
+    "assertion_messages": []
+  },
+  "equivalent_control": {
+    "id": "equivalent_input_copy",
+    "outcome": "passed",
+    "tests": [
+      {
+        "name": "test_programmable_output.input_pipeline_receive_branches_and_copy",
+        "passed": true,
+        "failure_type": null,
+        "simulation_ns": 211600.0
+      }
+    ],
+    "expected_tests": [
+      "test_programmable_output.input_pipeline_receive_branches_and_copy"
+    ],
+    "returncode": 0,
+    "timed_out": false,
+    "wall_seconds": 1.055,
+    "log": "equivalent_input_copy/simulation.log",
+    "log_sha256": "ca05bf479606bd1dfb6b2c70ed25c46cdd5dfc3f93dffd0f887440ad8915ff92",
+    "assertion_messages": [],
+    "purpose": "Equivalent XOR-zero control must pass, demonstrating that a changed source is not automatically classified as detected.",
+    "file": "src/programmable_output.v",
+    "before": "input_sync <= input_meta;",
+    "after": "input_sync <= (input_meta ^ 4'b0000);",
+    "mutated_source_sha256": "563817ca0a550a4bf023d43bb6766649da3039a3120bc47fe366827d35cdbf9a"
+  },
+  "mutation_count": 8,
+  "detected_count": 8,
+  "inconclusive_count": 0,
+  "mutations": [
+    {
+      "id": "paused_watchdog_stops",
+      "outcome": "detected",
+      "tests": [
+        {
+          "name": "test_programmable_output.watchdog_wait_pause_refresh_disarm_and_priority",
+          "passed": false,
+          "failure_type": "AssertionError",
+          "simulation_ns": 46650.0
+        }
+      ],
+      "expected_tests": [
+        "test_programmable_output.watchdog_wait_pause_refresh_disarm_and_priority"
+      ],
+      "returncode": 2,
+      "timed_out": false,
+      "wall_seconds": 0.839,
+      "log": "paused_watchdog_stops/simulation.log",
+      "log_sha256": "d04643a6a67cee4d3d8d0bcec72713b1e9adf4053e67cbf47249db8ddf748046",
+      "assertion_messages": [
+        "AssertionError: (933, 4, 15, 0)"
+      ],
+      "purpose": "An armed PAUSE never expires while the bus remains held.",
+      "file": "src/programmable_output.v",
+      "before": "if (watchdog != 0) watchdog <= watchdog - 1'b1;",
+      "after": "if (watchdog != 0 && !paused) watchdog <= watchdog - 1'b1;",
+      "mutated_source_sha256": "c32e734cc5dcb5987417b4feba808ae9e1a3404928f2ac6429f467f86728f22a"
+    },
+    {
+      "id": "input_sync_stage_bypassed",
+      "outcome": "detected",
+      "tests": [
+        {
+          "name": "test_programmable_output.input_pipeline_receive_branches_and_copy",
+          "passed": false,
+          "failure_type": "AssertionError",
+          "simulation_ns": 2300.0
+        }
+      ],
+      "expected_tests": [
+        "test_programmable_output.input_pipeline_receive_branches_and_copy"
+      ],
+      "returncode": 2,
+      "timed_out": false,
+      "wall_seconds": 0.783,
+      "log": "input_sync_stage_bypassed/simulation.log",
+      "log_sha256": "77a65f90ec7951ce244af33dd419042d4407146051c4fb850068df6c563397e4",
+      "assertion_messages": [
+        "AssertionError: (46, 1, 10, 1)"
+      ],
+      "purpose": "Input-driven instructions react one clock early; this checks digital latency only.",
+      "file": "src/programmable_output.v",
+      "before": "input_sync <= input_meta;",
+      "after": "input_sync <= pin_inputs;",
+      "mutated_source_sha256": "089cf50b677ff8a25f4cef48e4bc502c13a694f5b6296cf1fccec87e68cd4d8e"
+    },
+    {
+      "id": "open_drain_shift_polarity",
+      "outcome": "detected",
+      "tests": [
+        {
+          "name": "test_protocol_io.i2c_ack_nack_read_and_stretch",
+          "passed": false,
+          "failure_type": "AssertionError",
+          "simulation_ns": 119250.0
+        }
+      ],
+      "expected_tests": [
+        "test_protocol_io.i2c_ack_nack_read_and_stretch"
+      ],
+      "returncode": 2,
+      "timed_out": false,
+      "wall_seconds": 1.006,
+      "log": "open_drain_shift_polarity/simulation.log",
+      "log_sha256": "9ccfb14fb7fc0d73863f6cda987879e7310c7246b2abb50c4ccaa151d3ec715c",
+      "assertion_messages": [
+        "AssertionError: assert (0)"
+      ],
+      "purpose": "SHIFT omits OE inversion, corrupting open-drain I2C bits.",
+      "file": "src/programmable_output.v",
+      "before": "directions[instruction[1:0]] <=\n                                        shift_register[0] ^ instruction[3];",
+      "after": "directions[instruction[1:0]] <=\n                                        shift_register[0];",
+      "mutated_source_sha256": "5a004ee22322f9c09b6091dfb8b0ad2b3b9236fe1e4f05f1c3063e274d1390fd"
+    },
+    {
+      "id": "swd_direction_cannot_release",
+      "outcome": "detected",
+      "tests": [
+        {
+          "name": "test_protocol_io.swd_fault_ack_is_bounded_and_recoverable",
+          "passed": false,
+          "failure_type": "AssertionError",
+          "simulation_ns": 79700.0
+        }
+      ],
+      "expected_tests": [
+        "test_protocol_io.swd_fault_ack_is_bounded_and_recoverable"
+      ],
+      "returncode": 2,
+      "timed_out": false,
+      "wall_seconds": 0.938,
+      "log": "swd_direction_cannot_release/simulation.log",
+      "log_sha256": "fd7bccc5505dc7d5de4fbae5b4358f5dd36bff0a8f3c224e593f96be8c677f4c",
+      "assertion_messages": [
+        "AssertionError: assert (not True)"
+      ],
+      "purpose": "SET reads the OE-selector bit as its value, keeping SWDIO driven during turnaround.",
+      "file": "src/programmable_output.v",
+      "before": "directions[instruction[1:0]] <= instruction[2];",
+      "after": "directions[instruction[1:0]] <= instruction[3];",
+      "mutated_source_sha256": "980c5454e195a1a8438bf88c315e4e90fe42d1695771d81081cb36484a82c5a7"
+    },
+    {
+      "id": "uart_receive_shift_reversed",
+      "outcome": "detected",
+      "tests": [
+        {
+          "name": "test_protocol_io.uart_programs_obey_pin_framing",
+          "passed": false,
+          "failure_type": "AssertionError",
+          "simulation_ns": 200500.0
+        }
+      ],
+      "expected_tests": [
+        "test_protocol_io.uart_programs_obey_pin_framing"
+      ],
+      "returncode": 2,
+      "timed_out": false,
+      "wall_seconds": 1.101,
+      "log": "uart_receive_shift_reversed/simulation.log",
+      "log_sha256": "3dfafa08e85c0896069f890cbd4da5bb389426ce8ecb56d1e2b054032282b28c",
+      "assertion_messages": [
+        "AssertionError: assert 105 == 150"
+      ],
+      "purpose": "RX right-shift uses left-shift ordering, reversing serial receive bytes.",
+      "file": "src/programmable_output.v",
+      "before": "received <= {input_sync[instruction[1:0]], received[7:1]};",
+      "after": "received <= {received[6:0], input_sync[instruction[1:0]]};",
+      "mutated_source_sha256": "c53ade65a9e6fb8b4355b0b492db93bc465931814eb9aa5b1e85df1329a425bf"
+    },
+    {
+      "id": "pause_releases_bus",
+      "outcome": "detected",
+      "tests": [
+        {
+          "name": "test_protocol_io.breakpoint_address_and_second_byte_boundary",
+          "passed": false,
+          "failure_type": "AssertionError",
+          "simulation_ns": 139700.0
+        }
+      ],
+      "expected_tests": [
+        "test_protocol_io.breakpoint_address_and_second_byte_boundary"
+      ],
+      "returncode": 2,
+      "timed_out": false,
+      "wall_seconds": 0.999,
+      "log": "pause_releases_bus/simulation.log",
+      "log_sha256": "d7a084e1c2f34cc38007918c23c0a06a060f24afccdb0226abddeb849936257d",
+      "assertion_messages": [
+        "AssertionError: assert (0 & 2)"
+      ],
+      "purpose": "PAUSE drops all output enables and loses the transaction hold.",
+      "file": "src/programmable_output.v",
+      "before": "else paused <= 1'b1;",
+      "after": "else begin paused <= 1'b1; directions <= 4'd0; end",
+      "mutated_source_sha256": "dcdc33488a96145a23c79523b5bca6b1a77757e8b0472faa7df542b8223ed139"
+    },
+    {
+      "id": "spi_reverse_copy_ignored",
+      "outcome": "detected",
+      "tests": [
+        {
+          "name": "test_protocol_io.spi_full_duplex_and_dependent_response",
+          "passed": false,
+          "failure_type": "AssertionError",
+          "simulation_ns": 137850.0
+        }
+      ],
+      "expected_tests": [
+        "test_protocol_io.spi_full_duplex_and_dependent_response"
+      ],
+      "returncode": 2,
+      "timed_out": false,
+      "wall_seconds": 1.007,
+      "log": "spi_reverse_copy_ignored/simulation.log",
+      "log_sha256": "5e7d8eacd5cd831c436c900a95b2d99b6a53840bd81f6a816c4e9f6914a205fb",
+      "assertion_messages": [
+        "AssertionError: (150, [0, 105])"
+      ],
+      "purpose": "COPY ignores bit reversal and corrupts a dependent SPI target reply.",
+      "file": "src/programmable_output.v",
+      "before": "shift_register <= {received[0], received[1],\n                                        received[2], received[3], received[4],\n                                        received[5], received[6], received[7]};",
+      "after": "shift_register <= received;",
+      "mutated_source_sha256": "f78f3996210d2f002d817c647c58d412cdc7b17933c93f047ac6074756047a91"
+    },
+    {
+      "id": "reset_release_waits_for_clock",
+      "outcome": "detected",
+      "tests": [
+        {
+          "name": "test_programmable_output.reset_disable_clear_stop_and_pending_priority",
+          "passed": false,
+          "failure_type": "AssertionError",
+          "simulation_ns": 17102.0
+        }
+      ],
+      "expected_tests": [
+        "test_programmable_output.reset_disable_clear_stop_and_pending_priority"
+      ],
+      "returncode": 2,
+      "timed_out": false,
+      "wall_seconds": 0.832,
+      "log": "reset_release_waits_for_clock/simulation.log",
+      "log_sha256": "c7b00fe9a00e574732475521d0755f20193ae6f01a7f52eef1f7bb069ef923ea",
+      "assertion_messages": [
+        "AssertionError: assert 240 == 0"
+      ],
+      "purpose": "Reset no longer releases protocol enables immediately when the core clock is stopped.",
+      "file": "src/project.v",
+      "before": "assign uio_oe = (ena && rst_n) ? {directions, 1'b1, 3'b000} : 8'h00;",
+      "after": "assign uio_oe = ena ? {directions, rst_n, 3'b000} : 8'h00;",
+      "mutated_source_sha256": "5977426bd74e0d465077f274eba1129635a0c7474109d2aebadd9736e498a6f2"
+    }
+  ]
+}

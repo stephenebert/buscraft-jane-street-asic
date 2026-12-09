@@ -1,0 +1,95 @@
+{
+  "description": "Eight declared behavioral faults selected before running the mutation tests, plus one equivalent control.",
+  "mutations": [
+    {
+      "id": "paused_watchdog_stops",
+      "purpose": "An armed PAUSE never expires while the bus remains held.",
+      "file": "src/programmable_output.v",
+      "before": "if (watchdog != 0) watchdog <= watchdog - 1'b1;",
+      "after": "if (watchdog != 0 && !paused) watchdog <= watchdog - 1'b1;",
+      "tests": [
+        "test_programmable_output.watchdog_wait_pause_refresh_disarm_and_priority"
+      ]
+    },
+    {
+      "id": "input_sync_stage_bypassed",
+      "purpose": "Input-driven instructions react one clock early; this checks digital latency only.",
+      "file": "src/programmable_output.v",
+      "before": "input_sync <= input_meta;",
+      "after": "input_sync <= pin_inputs;",
+      "tests": [
+        "test_programmable_output.input_pipeline_receive_branches_and_copy"
+      ]
+    },
+    {
+      "id": "open_drain_shift_polarity",
+      "purpose": "SHIFT omits OE inversion, corrupting open-drain I2C bits.",
+      "file": "src/programmable_output.v",
+      "before": "directions[instruction[1:0]] <=\n                                        shift_register[0] ^ instruction[3];",
+      "after": "directions[instruction[1:0]] <=\n                                        shift_register[0];",
+      "tests": [
+        "test_protocol_io.i2c_ack_nack_read_and_stretch"
+      ]
+    },
+    {
+      "id": "swd_direction_cannot_release",
+      "purpose": "SET reads the OE-selector bit as its value, keeping SWDIO driven during turnaround.",
+      "file": "src/programmable_output.v",
+      "before": "directions[instruction[1:0]] <= instruction[2];",
+      "after": "directions[instruction[1:0]] <= instruction[3];",
+      "tests": [
+        "test_protocol_io.swd_fault_ack_is_bounded_and_recoverable"
+      ]
+    },
+    {
+      "id": "uart_receive_shift_reversed",
+      "purpose": "RX right-shift uses left-shift ordering, reversing serial receive bytes.",
+      "file": "src/programmable_output.v",
+      "before": "received <= {input_sync[instruction[1:0]], received[7:1]};",
+      "after": "received <= {received[6:0], input_sync[instruction[1:0]]};",
+      "tests": [
+        "test_protocol_io.uart_programs_obey_pin_framing"
+      ]
+    },
+    {
+      "id": "pause_releases_bus",
+      "purpose": "PAUSE drops all output enables and loses the transaction hold.",
+      "file": "src/programmable_output.v",
+      "before": "else paused <= 1'b1;",
+      "after": "else begin paused <= 1'b1; directions <= 4'd0; end",
+      "tests": [
+        "test_protocol_io.breakpoint_address_and_second_byte_boundary"
+      ]
+    },
+    {
+      "id": "spi_reverse_copy_ignored",
+      "purpose": "COPY ignores bit reversal and corrupts a dependent SPI target reply.",
+      "file": "src/programmable_output.v",
+      "before": "shift_register <= {received[0], received[1],\n                                        received[2], received[3], received[4],\n                                        received[5], received[6], received[7]};",
+      "after": "shift_register <= received;",
+      "tests": [
+        "test_protocol_io.spi_full_duplex_and_dependent_response"
+      ]
+    },
+    {
+      "id": "reset_release_waits_for_clock",
+      "purpose": "Reset no longer releases protocol enables immediately when the core clock is stopped.",
+      "file": "src/project.v",
+      "before": "assign uio_oe = (ena && qualified_rst_n) ? {directions, 1'b1, 3'b000} : 8'h00;",
+      "after": "assign uio_oe = ena ? {directions, qualified_rst_n, 3'b000} : 8'h00;",
+      "tests": [
+        "test_programmable_output.reset_disable_clear_stop_and_pending_priority"
+      ]
+    }
+  ],
+  "control": {
+    "id": "equivalent_input_copy",
+    "purpose": "Equivalent XOR-zero control must pass, demonstrating that a changed source is not automatically classified as detected.",
+    "file": "src/programmable_output.v",
+    "before": "input_sync <= input_meta;",
+    "after": "input_sync <= (input_meta ^ 4'b0000);",
+    "tests": [
+      "test_programmable_output.input_pipeline_receive_branches_and_copy"
+    ]
+  }
+}

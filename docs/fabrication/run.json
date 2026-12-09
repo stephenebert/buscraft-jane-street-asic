@@ -1,0 +1,33 @@
+{
+  "id": 48214307554,
+  "html_url": "https://github.com/stephenebert/buscraft-submission/actions/runs/48214307554",
+  "head_sha": "995a49b6159b3bf4e08e0a40cc288a2d7401a6eb",
+  "run_attempt": 1,
+  "created_at": "2026-12-09T02:35:25Z",
+  "updated_at": "2026-12-09T04:18:10Z",
+  "path": ".github/workflows/gds.yaml",
+  "conclusion": "success",
+  "repository": "stephenebert/buscraft-submission",
+  "jobs": [
+    {
+      "id": 147998125064,
+      "name": "gds",
+      "started_at": "2026-12-09T02:35:31Z",
+      "completed_at": "2026-12-09T04:06:20Z",
+      "conclusion": "success"
+    },
+    {
+      "id": 148037426710,
+      "name": "precheck",
+      "started_at": "2026-12-09T04:06:22Z",
+      "completed_at": "2026-12-09T04:18:09Z",
+      "conclusion": "success"
+    }
+  ],
+  "artifacts": {
+    "precheck_reports": "sha256:16fa6563dce0648c9b424472e5b906d733925f8442bbb48297ec09604dd7ad91",
+    "build7-qualification": "sha256:d59823ff458f73b7f957770ffd59b3ba165fd1e06b6334d8fb633a3463184595",
+    "tt_submission": "sha256:37396966a9d69ac49b2a561d4ede8799daffc0c0e1d102b0a206531e4be86896"
+  },
+  "results_xml_sha256": "aa8abd6f9774d6976b7f08742bc3ab133781e575356fe5e2ef995a3d63e5ec60"
+}

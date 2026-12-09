@@ -1,0 +1,25 @@
+{
+  "schema": "mcp23017-irq-application-preflight-v1",
+  "purpose": "Decide whether a historical lost-interrupt defect supports a same-reply, different-side-effect breakpoint application.",
+  "scope": "Exact isolated Linux IRQ handler compiled with a native register-call and lock-state shim. No kernel, I2C waveform, RTL, real device, or diagnostic user trial.",
+  "conditions": ["no_event", "before_handler", "after_intf_snapshot", "after_first_handler"],
+  "models": ["read_clears_irq", "nonclearing_mock"],
+  "variants": ["old", "race_fix", "complete_fix"],
+  "checks_defined_before_execution": [
+    "Old handler with an event after the zero INTF snapshot loses notification under the clearing model.",
+    "Complete fixed handler preserves that event on its first invocation and delivers one child notification on its second invocation under the clearing model.",
+    "Both old-model runs return identical register values in the first invocation while the first pending-event clearing effect differs at INTCAP.",
+    "A non-clearing mock is not assumed to make the old driver correct: report child notifications and remaining IRQ explicitly.",
+    "The intermediate race fix must expose its leaked lock on the zero-INTF return; a no-op lock shim is forbidden.",
+    "Clearing-model no-event, pre-existing-event, and post-handler-event controls must agree with their expected notification counts for old and complete fixed handlers."
+  ],
+  "failure_policy": "Keep all traces and report failed expectations. Do not modify the source handler or relabel the fixture as a complete Linux or pin-level reproduction.",
+  "subsequent_gates": [
+    "Compare explicit external IRQ effects, not arbitrary internal state; use a competent effect-aware callback baseline with the same source and observations.",
+    "Reproduce the loss without debugger-added holds before attributing any value to a breakpoint.",
+    "Show effect selection at the documented data-bit boundary through public RTL pins within 64 program words and the device timing bound.",
+    "Declare bus holds to be debug instrumentation; the MCP23017 serial clock is input-only.",
+    "Reject stale effect choices if device events invalidate them while held.",
+    "Retain a tie if the capable callback gives the same diagnosis and control; do not infer superiority from this preflight."
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "status": "pass",
+  "count": 24,
+  "programs": {
+    "legacy-v1:uart_rx_program": {
+      "words": 16,
+      "sha256": "551497ea8df94246ea74e2f909aa19803002ac247f749773db3fd4093ce248e5"
+    },
+    "legacy-v1:spi_master_program": {
+      "words": 17,
+      "sha256": "e0739cd7650e29b5256a490c98999d291b780c03a1e716578fb8e1f582163969"
+    },
+    "legacy-v1:spi_target_program": {
+      "words": 22,
+      "sha256": "0224ba1ebfd67efce5c2c93b2fd42a3748130cdccff598d663c2988e2e80572a"
+    },
+    "legacy-v1:i2c_read_program": {
+      "words": 47,
+      "sha256": "8f759d5c06060a7151a6a90f29fec29f5b34379f1c10fb3219cf839859a279d9"
+    },
+    "legacy-v1:i2c_write_program": {
+      "words": 50,
+      "sha256": "f861391909cec671e147beeacf597b18d4bd02e262a27acaa0214059fa1c74b0"
+    },
+    "legacy-v1:breakpoint_swd_program": {
+      "words": 57,
+      "sha256": "91f1521aec3bfbb9b27b411438194972a9b0160d72fb22d0f48213f5daaa69ed"
+    },
+    "flex-v2:uart_rx_program": {
+      "words": 16,
+      "sha256": "551497ea8df94246ea74e2f909aa19803002ac247f749773db3fd4093ce248e5"
+    },
+    "flex-v2:spi_master_program": {
+      "words": 17,
+      "sha256": "e0739cd7650e29b5256a490c98999d291b780c03a1e716578fb8e1f582163969"
+    },
+    "flex-v2:spi_target_program": {
+      "words": 22,
+      "sha256": "0224ba1ebfd67efce5c2c93b2fd42a3748130cdccff598d663c2988e2e80572a"
+    },
+    "flex-v2:i2c_read_program": {
+      "words": 47,
+      "sha256": "8f759d5c06060a7151a6a90f29fec29f5b34379f1c10fb3219cf839859a279d9"
+    },
+    "flex-v2:i2c_write_program": {
+      "words": 50,
+      "sha256": "f861391909cec671e147beeacf597b18d4bd02e262a27acaa0214059fa1c74b0"
+    },
+    "flex-v2:breakpoint_swd_program": {
+      "words": 57,
+      "sha256": "91f1521aec3bfbb9b27b411438194972a9b0160d72fb22d0f48213f5daaa69ed"
+    },
+    "flex-v3:uart_rx_program": {
+      "words": 16,
+      "sha256": "551497ea8df94246ea74e2f909aa19803002ac247f749773db3fd4093ce248e5"
+    },
+    "flex-v3:spi_master_program": {
+      "words": 17,
+      "sha256": "e0739cd7650e29b5256a490c98999d291b780c03a1e716578fb8e1f582163969"
+    },
+    "flex-v3:spi_target_program": {
+      "words": 22,
+      "sha256": "0224ba1ebfd67efce5c2c93b2fd42a3748130cdccff598d663c2988e2e80572a"
+    },
+    "flex-v3:i2c_read_program": {
+      "words": 47,
+      "sha256": "8f759d5c06060a7151a6a90f29fec29f5b34379f1c10fb3219cf839859a279d9"
+    },
+    "flex-v3:i2c_write_program": {
+      "words": 50,
+      "sha256": "f861391909cec671e147beeacf597b18d4bd02e262a27acaa0214059fa1c74b0"
+    },
+    "flex-v3:breakpoint_swd_program": {
+      "words": 57,
+      "sha256": "91f1521aec3bfbb9b27b411438194972a9b0160d72fb22d0f48213f5daaa69ed"
+    },
+    "spi_recovery": {
+      "words": 34,
+      "sha256": "35480ddff2f990d7bab528e31ca2279805b2d997cb7080288abf29723cda8daf"
+    },
+    "jtag": {
+      "words": 34,
+      "sha256": "611831f4a7d3ae8c5e56d127499984a30eecf697e03900495f9587bd016b757b"
+    },
+    "short_pulse": {
+      "words": 56,
+      "sha256": "a144135ee2c1465006efab48538f07f41ea1f79c32cff20b596e5d556bd5176e"
+    },
+    "stalled_host": {
+      "words": 50,
+      "sha256": "75d89265688ff4522e1bf217541f58c825c7ddf303efdee6dd95aefa6816fc23"
+    },
+    "original_recipe": {
+      "words": 61,
+      "sha256": "0455a95d1400d0cfa9602dee398fc0ddc9722d474646d1ea73dd3a640edd2df3"
+    },
+    "repaired_recipe": {
+      "words": 64,
+      "sha256": "856fa403e8ca2c53e17dd82078ceb9dfc3aada326fbf4ea2ba74e163f6c5e177"
+    }
+  },
+  "sha256_encoding": "unsigned 16-bit words, big endian",
+  "tool_before_sha256": "c464e838dddcd0b67448f6b59bd59886baa15974688a1670d935a101a5cedf51",
+  "tool_after_sha256": "d4dd09cd497a12d2b757168dca2f8775b53990b6d5e5b586f80883c939d63da1"
+}

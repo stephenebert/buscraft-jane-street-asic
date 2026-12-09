@@ -1,0 +1,47 @@
+{
+  "schema": "mcp23017-first-session-preparation-v1",
+  "prepared_date": "2026-10-02",
+  "status": "ready_for_operator_review_pending_parts_and_measurements",
+  "source_commit": "80af9335497d964e0ca6dff0cb8847675fff3955",
+  "scope": "Read-only revalidation of frozen evidence and creation of blank operator records. No new simulation, compilation, physical flow or hardware run.",
+  "evidence": {
+    "path": "build/mcp23017-first-session-01/audit.json",
+    "sha256": "a565d8457c9c94047d44d2de4761b9c27432a14a0ecd322f58005916f7a30f00"
+  },
+  "verification": {
+    "kits": 14,
+    "kit_file_entries": 1904,
+    "unique_existing_files": 2233,
+    "preserved_prior_files": 70,
+    "asic_current_inputs": 10,
+    "asic_layout_products": 8,
+    "new_physical_flow_run": false,
+    "installed_loader_help_checked": "-m, --write-sram; help only, no hardware command"
+  },
+  "files_sha256": {
+    "docs/mcp23017-first-session.md": "bef6c4915493367bb5af04369fd765a11d51b6f96cd10e520452e4b0133e3870",
+    "docs/mcp23017-session-observations-template.json": "43132b23eed5e71f79e588f0df41eee07ef3744780209d6517fc0596f16bcb9f",
+    "docs/silicon-validation-plan.md": "6e4582232b0ff46e942cbcee43d38e02622890df36d7c0bf80f6691b91cfa0c7",
+    "docs/mcp23017-board-review.md": "2b94e0bf77de51ae5f56f8fbf0ab9bc43a653e7e91ebb865b3b0b0697aff44b1"
+  },
+  "operator_records": {
+    "directory": "build/mcp23017-first-session-01",
+    "observations": "observations.json",
+    "flash_receipts": 14,
+    "status": "all_unfilled"
+  },
+  "pending": [
+    "Supplier confirmation of FPGA part/revision/fitted headers and final mating arrangement.",
+    "Delivered total, USB equipment and actual received-board inspection.",
+    "Physical assembly, isolated loading, calibration and acquisition.",
+    "Source-grounded physical electrical limits and suitable instrumentation.",
+    "Actual shuttle integration and manufactured-chip testing."
+  ],
+  "device_accessed": false,
+  "device_programmed": false,
+  "physical_acceptance_verified": false,
+  "silicon_tested": false,
+  "order_placed": false,
+  "supplier_contacted": false,
+  "published": false
+}

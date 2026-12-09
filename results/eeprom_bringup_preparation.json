@@ -1,0 +1,609 @@
+{
+  "archive": {
+    "all_member_hashes_verified": true,
+    "bytes": 15627451,
+    "entries_excluding_manifest": 2276,
+    "path": "build/eeprom-bringup-preparation-ac7747a.zip",
+    "sha256": "422cc30108567bbf8037727ab71b2c39f812011a1b7da3b4453323473a0c259a"
+  },
+  "checks": {
+    "actual_firmware_kits": [
+      {
+        "case": "busy_no_retry",
+        "files_verified": 20,
+        "manifest_sha256": "520afee50aca7f606c6d0c4819be8c4fbc6a3f06eae7cde11077c7f727fc3e86"
+      },
+      {
+        "case": "fixed_busy",
+        "files_verified": 20,
+        "manifest_sha256": "c16f6718dee0759944b8fca566284bef8377e4f188c0fa6162e5d16aae171d7d"
+      },
+      {
+        "case": "fixed_instant",
+        "files_verified": 20,
+        "manifest_sha256": "0715beb1ed88b3b45bab14e49097dd87ad718409ff6f354e89d4e093fbf137bc"
+      },
+      {
+        "case": "paired_busy",
+        "files_verified": 20,
+        "manifest_sha256": "fab497f00a1562fb767218b83a0acfb81a68eeb800208afff847024e4ce9c3ea"
+      },
+      {
+        "case": "paired_instant",
+        "files_verified": 20,
+        "manifest_sha256": "f26bb3b43aac236f4a2f1ac1fb4d91e9545f54c464b81bda094e968302bc5b97"
+      },
+      {
+        "case": "stale_choice",
+        "files_verified": 20,
+        "manifest_sha256": "dd82c66e09eea32855ebc942e5c60097e00146495232fbce02fac2aa7b68c1a5"
+      },
+      {
+        "case": "stopped_host",
+        "files_verified": 20,
+        "manifest_sha256": "946eedd0859c61a6a50a7e5f2863d84958a3a3f41ca5b339d6c489bd59a8bdd5"
+      }
+    ],
+    "evaluator_negative": 18,
+    "evaluator_positive": 7,
+    "firmware_files_verified": 44,
+    "firmware_sha256": {
+      "firmware/eeprom_controller_0.bin": "9b8f2970baf0c420716a130652e2442548cff5c64be288d408c19b9dde15b261",
+      "firmware/eeprom_controller_0.elf": "1937bcc8bb5db1ea55f3fa9336da0a2d6c440799e6a40fe23ac2568077e6c535",
+      "firmware/eeprom_controller_0.elf.map": "52abbf99a62e3154797679c5b0ac098475065d540676bdde06a91e5de21cee7f",
+      "firmware/eeprom_controller_0.uf2": "af49a6058ad9c619e644714fb5b213c9157e801020a5e3414978c1156a5279f1",
+      "firmware/eeprom_controller_1.bin": "f557a642f103865664de397ef9f1e66401308188f1365b2e8ca816ad1a5e4c8a",
+      "firmware/eeprom_controller_1.elf": "d2d9b3ce6c2790910d4b608fa8afbd7887386e2a17fd959b67ac6b7446edd0f3",
+      "firmware/eeprom_controller_1.elf.map": "55117cfca98f55be6df599562747df01f6b48eaebd42b8fe645ef8f048094858",
+      "firmware/eeprom_controller_1.uf2": "e228a24b904cf333bee65c0e9a0f957665acea3567e3b6806848e97eb02b92ad",
+      "firmware/eeprom_host_busy.bin": "a40019841756e22d0fbf1d9b85e70bb96b5b71e31e24e4287b934a56abf8659a",
+      "firmware/eeprom_host_busy.elf": "7a016e37c5eb184bd4624c6cb696454db74731a07814ec78b14f58e222029bec",
+      "firmware/eeprom_host_busy.elf.map": "59431437a8e8990c45e6b138e12e2e2b2c63fbc8293c0504e3a9f638c4c2c941",
+      "firmware/eeprom_host_busy.uf2": "3ba66c750a1097acd824bec84f189a24d3d523c77e9572208c07cbfaf3607415",
+      "firmware/eeprom_host_fixed_busy.bin": "dbb2051e26d399940135efa62089f7aa8d1a23ffa5cbe65b9bce71f9bb8b5542",
+      "firmware/eeprom_host_fixed_busy.elf": "c345919ceb98a3821b95d88ceb047fe16830ffe031df4547f2d1ac7e164900df",
+      "firmware/eeprom_host_fixed_busy.elf.map": "ace8af0602d4b1b8f3a7d8d075df906c3c4ca1d74012c970097da5302f607091",
+      "firmware/eeprom_host_fixed_busy.uf2": "0ca82dba4049f025ee62af5303cdf01685fab94026dbf697e81ddbd7e5d11e8f",
+      "firmware/eeprom_host_fixed_instant.bin": "308914b64c438d5d99b40a68b687d2f1e2fc94c149c0fd701ff51e11163266b4",
+      "firmware/eeprom_host_fixed_instant.elf": "c03a9650ffb7f56296ae1c0f2b28854f66a0a70326524de6e2105abfd87b0fd0",
+      "firmware/eeprom_host_fixed_instant.elf.map": "56ac400d4f496f5714de4359dacb95e58f0c63e4b88b431447eab577bac68008",
+      "firmware/eeprom_host_fixed_instant.uf2": "222882155cc022edb1cd63f10d4f24ac9d1970a2343bd3df0d5f9415f134f0ab",
+      "firmware/eeprom_host_instant.bin": "b1f167d2597b1a2fabac7f455bddae9f01ae56ac4b4c9345484eba43df4ef90e",
+      "firmware/eeprom_host_instant.elf": "089a29c07a8165547d4d8626b7f772ccc8472dd4b85c74ce177bd94115e8e3e4",
+      "firmware/eeprom_host_instant.elf.map": "e27a76de9b38ccc713f2f796f0c908dff6088da23e171943b95da9bd5a220e2e",
+      "firmware/eeprom_host_instant.uf2": "e7095b35213c46b146d85a3a452c578fc353ba45e20b4aaad4062a718bed8285",
+      "firmware/eeprom_host_probe.bin": "942d24fc0f7bc6cebc0917ab5d11a2072a113e9be99e1cadd70a0691888e14c8",
+      "firmware/eeprom_host_probe.elf": "29e96721e7c66a34b38699dc580c84a179a08f56017c918f4d36a480b670a336",
+      "firmware/eeprom_host_probe.elf.map": "aefaf787644cda9a1bacb2bfcd1d202c44109564714062a78d5dedbaeb383b56",
+      "firmware/eeprom_host_probe.uf2": "082074f079c69dfb0815777f2c0a204704fa1dff31f67905219ba02355e549e9",
+      "firmware/eeprom_host_stale.bin": "8fd2d0bac55ead3c83289a489a4aa4103ca31680858153816f7ee83a71234066",
+      "firmware/eeprom_host_stale.elf": "8aaf55510cfa268b8fb7ede2127467f56cbe6e60800bfd5004bcf1cfa242f862",
+      "firmware/eeprom_host_stale.elf.map": "3fe76254dff2563c5fe653036dfa4e4d5a50f683d2ea575adbfe9537739b5161",
+      "firmware/eeprom_host_stale.uf2": "0dc3ab3933a4f5dc7e5e818bdf014be0ced87b3aed9f6b1ac1fdb7906bee3e70",
+      "firmware/eeprom_host_stopped.bin": "d0e53b4a84b18775ee61fa4b8fd141c3e808fd9c2e6a40b2d3e2115a7bab85d3",
+      "firmware/eeprom_host_stopped.elf": "6c59f38464e13e4d3f4493a1b248591818b9bce58efb4752d0e905168c1ff430",
+      "firmware/eeprom_host_stopped.elf.map": "a293e1a27501354f0460c5f8b31252754238a647c77740fe276261ef084032ef",
+      "firmware/eeprom_host_stopped.uf2": "16b4da54ce883c1eaaeb51b902119e36b56c6c2c8fa2b958412de60385a0503e",
+      "firmware/eeprom_measurement_recorder.bin": "795443b90a484295a309b1b60a31cc46530e4f3566db634189c3010b0358ea9d",
+      "firmware/eeprom_measurement_recorder.elf": "1b244bd4b4742d2362e3cc01edafe9a18333b5158df80d23e25e81229eae0c82",
+      "firmware/eeprom_measurement_recorder.elf.map": "a406374d5edbe8b367aea890c36b4e8ec017df45412a899f4952ec4f5d1fac30",
+      "firmware/eeprom_measurement_recorder.uf2": "ab4915c50bd5ecb3b4ce709dfc03de4f71450697af41b2794dd4ed3c69d82a47",
+      "firmware/eeprom_recorder.bin": "4dcbb95b51065e8510446a7c123527ed40d453975259c7b72ac2d98b4aff1824",
+      "firmware/eeprom_recorder.elf": "f1c4a22029816beadbf948f2ebd38df8b6d207d779ef643d3d0d8b8a56d22cf4",
+      "firmware/eeprom_recorder.elf.map": "1fcf3c1540fba0a30b86201057591e3dd63b38217cab19d84df7e894f7c8dc8a",
+      "firmware/eeprom_recorder.uf2": "69788e61e3c479fa0317139e24e26869b2513d0e961b96292e073412586b403e"
+    },
+    "firmware_sizes": {
+      "eeprom_controller_0": {
+        "bss": 3284,
+        "data": 0,
+        "text": 41420
+      },
+      "eeprom_controller_1": {
+        "bss": 3284,
+        "data": 0,
+        "text": 41676
+      },
+      "eeprom_host_busy": {
+        "bss": 86552,
+        "data": 0,
+        "text": 55380
+      },
+      "eeprom_host_fixed_busy": {
+        "bss": 86552,
+        "data": 0,
+        "text": 55380
+      },
+      "eeprom_host_fixed_instant": {
+        "bss": 86552,
+        "data": 0,
+        "text": 55380
+      },
+      "eeprom_host_instant": {
+        "bss": 86552,
+        "data": 0,
+        "text": 55380
+      },
+      "eeprom_host_probe": {
+        "bss": 7360,
+        "data": 0,
+        "text": 42836
+      },
+      "eeprom_host_stale": {
+        "bss": 86552,
+        "data": 0,
+        "text": 55380
+      },
+      "eeprom_host_stopped": {
+        "bss": 86552,
+        "data": 0,
+        "text": 55420
+      },
+      "eeprom_measurement_recorder": {
+        "bss": 163360,
+        "data": 0,
+        "text": 42756
+      },
+      "eeprom_recorder": {
+        "bss": 83340,
+        "data": 0,
+        "text": 41412
+      }
+    },
+    "firmware_targets": [
+      "eeprom_host_instant",
+      "eeprom_host_busy",
+      "eeprom_host_stale",
+      "eeprom_host_fixed_instant",
+      "eeprom_host_fixed_busy",
+      "eeprom_controller_0",
+      "eeprom_controller_1",
+      "eeprom_recorder",
+      "eeprom_host_stopped",
+      "eeprom_measurement_recorder",
+      "eeprom_host_probe"
+    ],
+    "groups": {
+      "case_package": 20,
+      "collector": 43,
+      "evaluator": 25,
+      "measurement": 12,
+      "wiring": 14
+    },
+    "notice_files": 12,
+    "notice_firmware_files": 33,
+    "skipped": 0,
+    "static_pio": {
+      "assembled_words_hex": [
+        "2082",
+        "4008",
+        "0041",
+        "c030"
+      ],
+      "caveat": "Prior inspection probe_main hash predates query change. Current query/cleanup entrypoints separately source-reviewed, not executed on RP2040.",
+      "current_probe_main_sha256": "0b9ef22f4e0bb3ceb694e117421e1e8ead79c676a817b9217cb4659c05386dc0",
+      "current_recorder_main_sha256": "308e43b0762d1c944aa37cd0b2c892104715f45a2a70deaf5769e8c2f508c461",
+      "generated_header_and_measurement_capture_sources_match_prior_inspection": true
+    },
+    "total": 114,
+    "uf2_binary_identity": [
+      {
+        "binary_bytes": 51284,
+        "blocks": 201,
+        "target": "eeprom_host_instant",
+        "uf2_payload_matches_bin": true
+      },
+      {
+        "binary_bytes": 51284,
+        "blocks": 201,
+        "target": "eeprom_host_busy",
+        "uf2_payload_matches_bin": true
+      },
+      {
+        "binary_bytes": 51284,
+        "blocks": 201,
+        "target": "eeprom_host_stale",
+        "uf2_payload_matches_bin": true
+      },
+      {
+        "binary_bytes": 51284,
+        "blocks": 201,
+        "target": "eeprom_host_fixed_instant",
+        "uf2_payload_matches_bin": true
+      },
+      {
+        "binary_bytes": 51284,
+        "blocks": 201,
+        "target": "eeprom_host_fixed_busy",
+        "uf2_payload_matches_bin": true
+      },
+      {
+        "binary_bytes": 37324,
+        "blocks": 146,
+        "target": "eeprom_controller_0",
+        "uf2_payload_matches_bin": true
+      },
+      {
+        "binary_bytes": 37580,
+        "blocks": 147,
+        "target": "eeprom_controller_1",
+        "uf2_payload_matches_bin": true
+      },
+      {
+        "binary_bytes": 37316,
+        "blocks": 146,
+        "target": "eeprom_recorder",
+        "uf2_payload_matches_bin": true
+      },
+      {
+        "binary_bytes": 51324,
+        "blocks": 201,
+        "target": "eeprom_host_stopped",
+        "uf2_payload_matches_bin": true
+      },
+      {
+        "binary_bytes": 38660,
+        "blocks": 152,
+        "target": "eeprom_measurement_recorder",
+        "uf2_payload_matches_bin": true
+      },
+      {
+        "binary_bytes": 38740,
+        "blocks": 152,
+        "target": "eeprom_host_probe",
+        "uf2_payload_matches_bin": true
+      }
+    ]
+  },
+  "corrections": [
+    "Query identity only after port open completes, before every arm, to avoid startup-banner purge.",
+    "Validate grant/launch causality and values, unique master ACK, fault-path controller result and pending address.",
+    "Do not impose global event timestamp monotonicity on later-dequeued captured START/STOP events."
+  ],
+  "date": "2026-09-27",
+  "device_programmed": false,
+  "exploratory_failures": [
+    {
+      "failures": [
+        {
+          "actual": "rejected",
+          "case_id": "paired_instant",
+          "evaluation_sha256": "413c35f65cb0c5ff58d8d04d3cfcc57d744e1b6d19bb6575832ff8ca7ed0cf66",
+          "expected": "rejected",
+          "failure": "Synthetic origin or no-physical-claim boundary lost",
+          "id": "changed_raw_hash",
+          "mutation": "changed_raw_hash",
+          "origin": "synthetic, not measured; evaluator mutation fixture",
+          "rejection": "Changed raw stream: host",
+          "status": "fail"
+        },
+        {
+          "actual": "passed_trace_checks",
+          "case_id": "paired_instant",
+          "evaluation_sha256": "5583ac517b263343884ae2b8968e2f5267430ed1a7e34c62659e5d239644cb19",
+          "expected": "rejected",
+          "failure": "Unexpected evaluator result: passed_trace_checks",
+          "id": "duplicate_event",
+          "mutation": "duplicate_event",
+          "origin": "synthetic, not measured; evaluator mutation fixture",
+          "rejection": null,
+          "status": "fail"
+        },
+        {
+          "actual": "passed_trace_checks",
+          "case_id": "paired_instant",
+          "evaluation_sha256": "e26a0559a939eb2623f861d0a3dc9b2c61db00a02792ea0bba699c6d51256979",
+          "expected": "rejected",
+          "failure": "Unexpected evaluator result: passed_trace_checks",
+          "id": "grant_value_mismatch",
+          "mutation": "grant_value_mismatch",
+          "origin": "synthetic, not measured; evaluator mutation fixture",
+          "rejection": null,
+          "status": "fail"
+        }
+      ],
+      "path": "build/eeprom-evaluator-tests-dev01",
+      "status": "fail"
+    },
+    {
+      "failures": [
+        {
+          "actual": "passed_trace_checks",
+          "case_id": "paired_instant",
+          "evaluation_sha256": "2ada5fd0d66d7ff160c1e2514d8066ac9d2dc63a540ffc77bf41326e6886e3ec",
+          "expected": "rejected",
+          "failure": "Unexpected evaluator result: passed_trace_checks",
+          "id": "duplicate_event",
+          "mutation": "duplicate_event",
+          "origin": "synthetic, not measured; evaluator mutation fixture",
+          "rejection": null,
+          "status": "fail"
+        },
+        {
+          "actual": "passed_trace_checks",
+          "case_id": "paired_instant",
+          "evaluation_sha256": "672417233ae9299592db7ec82250f00bebd3009197abb2e00b5fdb72fcdee838",
+          "expected": "rejected",
+          "failure": "Unexpected evaluator result: passed_trace_checks",
+          "id": "grant_value_mismatch",
+          "mutation": "grant_value_mismatch",
+          "origin": "synthetic, not measured; evaluator mutation fixture",
+          "rejection": null,
+          "status": "fail"
+        },
+        {
+          "actual": "passed_trace_checks",
+          "case_id": "paired_instant",
+          "evaluation_sha256": "bba8089367a639a79f35e538e45a7d96ccfbd51594540dd7e3250d227e1f29a2",
+          "expected": "rejected",
+          "failure": "Unexpected evaluator result: passed_trace_checks",
+          "id": "grant_after_launch",
+          "mutation": "grant_after_launch",
+          "origin": "synthetic, not measured; evaluator mutation fixture",
+          "rejection": null,
+          "status": "fail"
+        },
+        {
+          "actual": "passed_trace_checks",
+          "case_id": "stopped_host",
+          "evaluation_sha256": "0646ede0d45ff970ab06aeb39a0790d7d74398e17e7f3f2d50faaa0d0e96ac88",
+          "expected": "rejected",
+          "failure": "Unexpected evaluator result: passed_trace_checks",
+          "id": "fault_controller_claims_read",
+          "mutation": "fault_controller_claims_read",
+          "origin": "synthetic, not measured; evaluator mutation fixture",
+          "rejection": null,
+          "status": "fail"
+        },
+        {
+          "actual": "passed_trace_checks",
+          "case_id": "stale_choice",
+          "evaluation_sha256": "2624e6113c4b66849f0c44e623e730166a46da5fb39bb6647517f8f6776b0e81",
+          "expected": "rejected",
+          "failure": "Unexpected evaluator result: passed_trace_checks",
+          "id": "fault_wrong_pending_address",
+          "mutation": "fault_wrong_pending_address",
+          "origin": "synthetic, not measured; evaluator mutation fixture",
+          "rejection": null,
+          "status": "fail"
+        }
+      ],
+      "path": "build/eeprom-evaluator-tests-dev02",
+      "status": "fail"
+    }
+  ],
+  "generated_pio_sha256": {
+    "capture.pio.h": "b4d5acf15a111b583f707860fa780c5b82209d30eb4d0a4580411c1325aa1b10",
+    "measurement_capture.pio.h": "c7e6f63c166ae5e51784c0cd188f01c8092aa9779e0ba91095e5142648ead280"
+  },
+  "generated_program_sha256": "0337f5fca5b3eb36c3a1db00a9dfafba6a8cad365d5e570b5e53f4625b6fc383",
+  "physical_device_accessed": false,
+  "physical_success_claimed": false,
+  "preserved": {
+    "all_unchanged": true,
+    "count": 124,
+    "files_sha256": {
+      ".github/workflows/gds.yaml": "48b3639e38518bb101d83acd8b5243a19298385ab41675498537ac891310d2c4",
+      "demo/eeprom-pico/CAPTURE.md": "c046dc5f5a5c1d57db6ac5593c679dd2c9e5869ed7a206f4493e7e2b975f5564",
+      "demo/eeprom-pico/CMakeLists.txt": "9ae26fe6fcf018648cb70fa812732fcf4c6334eb8187dfba9d7bf6d012563263",
+      "demo/eeprom-pico/CONTROLLER.md": "80d2e3efe0b23bb0be0c2a89834d997137baa8ab9e7e37799973ef5830151110",
+      "demo/eeprom-pico/README.md": "66c1534181dc2499a2d089fe9afc6b103dc955312860d6803d74f332ce38bcb5",
+      "demo/eeprom-pico/build.py": "cbbbf27a7ba4b365b08b8472874d49c425c0304b056f773282f6817fd9daaf98",
+      "demo/eeprom-pico/capture.c": "8092c65ea51bbaa2fff011c149f11e531cf030c7e96fcea205b453f8024733bc",
+      "demo/eeprom-pico/capture.h": "40c3582388f0a831d8e9d358514318626a5399f4e2689766038305287447ac6a",
+      "demo/eeprom-pico/capture.pio": "26741f7faca99bd35ef3451017da3e0dc3dc660f4f96c1d5ec1ef2dae0171f08",
+      "demo/eeprom-pico/controller_main.c": "96cee3f7a4a1caeca2b1eb49965c25d20834177295086ad076c32d4dbbbba222",
+      "demo/eeprom-pico/decode_capture.py": "e0b7bfb8f5af2f70a796c4b6cce238d84016971806fcf617b02b4ff05505cc95",
+      "demo/eeprom-pico/eeprom_session.c": "9c232a5153709509eb974ef3fd1eb90e8a36f5dea43501d0d093430fbe7e4245",
+      "demo/eeprom-pico/eeprom_session.h": "7ebfe8a59b3b1b8a11fa717fcfbe90a00a4e0da426d8919856e8440b1821e6eb",
+      "demo/eeprom-pico/generate_program.py": "633baf86636a23e2502f37605211158ed15d5a60d71caf11cdd94068693b259a",
+      "demo/eeprom-pico/host.c": "af0bc75c2d2db24ea8350e9bb3e2cd018a594697ec5e7f2e963d55a3ea1ca535",
+      "demo/eeprom-pico/host.h": "c3ba764f5186c36eb290de9bb947c5609243f3213e5a6c337af2902f9df7d9b6",
+      "demo/eeprom-pico/host_main.c": "730e1bf612139bded7d2c54a5cd9e211d0f05631111d8ca5e256cf78059fc957",
+      "demo/eeprom-pico/package_notices.py": "8ab2352cfb3963e8a4fbc23c22bf890ba1716237a742b71618317e0bccfb1d4d",
+      "demo/eeprom-pico/recorder_main.c": "a9805e62daaa61dcd036ad4e1a88ac0aba55aba1daf840e0194ac7895f3619c4",
+      "demo/eeprom-pico/rtl_bridge.c": "40eede96a1d5257c8ddae674c07778503bcf3ca6eb4eba21ee1ec2da77f0d6d7",
+      "demo/eeprom-pico/run_rtl.py": "a7691ba554669ecd1d989dd1017ab3ba9604d3acec8db0a80fcbb3c1e013446d",
+      "demo/eeprom-pico/session_test_bridge.c": "98e3912e0342698eb1b5caf55d25c5de3d61a811a25772b740a65aae112b3fc5",
+      "demo/eeprom-pico/test_capture.py": "79f16f036e5f282ce168891833346400a95722201c4aa6cfa96dcbbd7daf29ba",
+      "demo/eeprom-pico/test_host_rtl.py": "e1d3442945629bcf44a7c2627c4fd356b318dfa159758ebf5e0d8cdc945dc5f8",
+      "demo/eeprom-pico/test_session.py": "098c33edaae24f83599209f320971a8d8407beefc3e84e6240f03dcd1f4803a7",
+      "experiments/eeprom_breakpoint.py": "b3e786b8df36efbb1b5d49f4614369cce2cc2a8e571ae20082d39069569545d3",
+      "experiments/zephyr_i2c_source.py": "4c3d25424ed12c1050ab58b98d1fcb24cdeafab3a0365389cbf5122322712c48",
+      "fpga/README.md": "be7a1c173d4d094ec35b1aa79d662c5fc4a260829b7d9491e103e3d9a11841c8",
+      "fpga/check.py": "d8cc364cbedbbaaeb6d0f8eaf7b4a2b11ef2c9c2e6bd4647fb13a567a0cc6ce2",
+      "fpga/protocol_fpga.v": "7c65935770b4c8a542511244d5640c26f6ca6b0e1b9142d804c2158292fa6d73",
+      "fpga/tb_protocol_fpga.v": "4ba8b16d78feafc05b77f787d2832b26f4a4cb6e371dea07fc2a62006796318f",
+      "fpga/ulx3s/README.md": "298aae0fa557dc4ee931c5334f2fd14f69f5d82a5b87b002c6f8e54abf039c95",
+      "fpga/ulx3s/THIRD_PARTY.md": "4e4b0717cc6fe7a771f3ca83e3b28e052147e7186408b7c643460785869337d6",
+      "fpga/ulx3s/board-sources.json": "732c7bfe802cea631fb1ac5ef1241e5480850881942172903b1cbd00ea599b2b",
+      "fpga/ulx3s/build.py": "bdc4d52621f8640f3b436c6871eaa5c92f902dd18a81d8e2810b6f44693ba4f9",
+      "fpga/ulx3s/pin-map.json": "adf00cd6d540533280a38c23da9fc2f67173e7fd721cb1e95f874dbec19fdcde",
+      "fpga/ulx3s/runtime-lock.json": "cfb23d4edcf15aac0a698590b58b07a1031b67e9e1f3fa4eb441e1d92ef0719e",
+      "fpga/ulx3s/tb_ulx3s_io.v": "cacc2fef099715ed41e2310de837385e04adac99258ba02b7be1ba15fca91540",
+      "fpga/ulx3s/test_build.py": "dfebfa31d3ed3ae2dafcfd9c29a2ca47522ee526858728df050d92057610aede",
+      "fpga/ulx3s/ulx3s.lpf": "3439b6c46928173425d399f1a0dab5832fecfcdd1f3407cb2a8dd399c453b5d6",
+      "fpga/ulx3s/ulx3s_io.v": "fa0b9c8587d2a58d5d804e35338b5cc1e146c45728ff39dab34830ccd64dacbf",
+      "fpga/ulx3s/ulx3s_pll.v": "a24ed551fb5e26e95005b97d7c03ea578b8d63c999ca6a95feab81ed637656fe",
+      "fpga/ulx3s/ulx3s_top.v": "953a62c1a1935fbb7bd879056c12153ef8d1a11893cc48e4437ac854f4d9ff66",
+      "info.yaml": "0e69e88168efad00f47f2e6e749cea9c8aea3dac2440b91b63474e4e60cdb3a4",
+      "results/affine_population.json": "f954e20ea862e06c2b1aa503c80905af41b14d7335799ec68c96932da1f53307",
+      "results/byte_population_checks.json": "2a5e06d216ac9dc4f21a788747e7dfc4cd2f49b0ed241f6f3df5e672c18e8966",
+      "results/byte_population_mapping.json": "f071b173e6043e8b5f03aebd86694bae5d314fe34d3071eb9bba103f1c0eb7ef",
+      "results/byte_population_timing.json": "4f56af0b994eaa968651a813e439e97fcb517ec880bdb25548a49ad798a20198",
+      "results/c_host_rtl.json": "5b12a8937231d7cb8451872e651dcf185e89d21beb4484b989b11954a998b10a",
+      "results/device_comparison.json": "23b7734b2811db6f6d28a356bfb6e0079f5c6ca53addd84542330581284b6240",
+      "results/device_pin_gate.json": "7a5869b3372291d98b6624664c6cd352b64a239a1ff2643a6bf94f7a0ea9a128",
+      "results/eeprom_breakpoint.json": "60a2b27b042f3f791d6da95c621c4c8539ed3edfdb07dd04c8d10fb0d0432ec0",
+      "results/eeprom_pico_preparation.json": "7b302c53bab0e235761fdb82977bc36cea2c1ef8560f9cd8d744728abeaf3f51",
+      "results/fanout_repair_flow.json": "e24e4a96af9993022e473c574510f392e733f96f8a36da979ec48717f2a6c075",
+      "results/firmware_capability_gate.json": "5c509d7ea5fdd384d117eb74f544421a45c76302304f1764cd625ba1e1854530",
+      "results/frontier_capacity_gate.json": "9de1c34344c9a4d4c894e81e03df07b7ee950565928f02a4bb58b6cf4baeb63d",
+      "results/frontier_capacity_witness.json": "aacd0edab891c0fef78c94ba8061066d35f284077ec5f82e4a65aab1b5cef609",
+      "results/frontier_readout_gate.json": "f0792be8f4d507b85ea8ecd6103a63b461de82b605c57e19ab0c019c69b99d06",
+      "results/gate_protocol_local.json": "023bba622ddbdea434760b883681a6551fb5a5dc5f8ad2136b7518c401d867c0",
+      "results/gate_timing.json": "86eb703a8959ac9af298c015730f70ce6d21fdcdfa037a35110d5527cb4a192e",
+      "results/gate_timing_rtl_controls.json": "5f890785d0e235b92aad0b393e1162fd859af1136669fccfc9712618afcc84a5",
+      "results/generated_driver_regressions.json": "76878e7077bdecaf12e1bb4350220d229a3cc2cf06b0d836aa03ba21c1dc2139",
+      "results/hardware_demo_preparation.json": "f300ba5fb5fed69b636bb900682327e041dbf422dea03e6191f1e51790346a8f",
+      "results/i2c_target_checks.json": "4541846d803de7252b39524d2708d3a95febd1d892afbd3a8daae59b1e0b3b65",
+      "results/mlxbf_address_regression.json": "3f3e110fcdf4b1beb6ffce2f2ef6ba8c337cdd9a46d28d7d819c7ab5185081ae",
+      "results/physical_closure_ci.json": "6fa3e6afbd07cb53dfd6b47327b517a0bdd3ac73524e14e75ffb3a494fb8def8",
+      "results/physical_closure_local.json": "98666cbf66fe0183ceae1f08ab2a1a17da3206a4a3c9aca3104133a84a9f8a89",
+      "results/population_recovery_gate.json": "89fa627c6cdd01a283aad2c194343232e4095075a49620aab39c180d76fd9a2e",
+      "results/precheck_connectivity_diagnostic.json": "594450dc54b72bacef17f271f13e3dd0e44558aaee46551c5846550d8d3574f2",
+      "results/programmable_io_area.json": "6b01fc84512e99c39f4799cf1668affd6b5d62fc6cd0a6b0dd3161d014ab295c",
+      "results/programmable_io_checks.json": "7064ac8c609eb184c74993e041ab69c6b5c2fe4b2243b94438778e8ce05a80ce",
+      "results/programmable_io_initial_physical.json": "35e0bdcca725ee6df1333e84eab2da3d87fac11f915172b81b52283f600c084a",
+      "results/release_audit.json": "a5a40993a4c155eb15a1272ba3a947b3bb063c2367e87bbc05bb732ede0eed36",
+      "results/reviewer_eeprom_package.json": "6759646ac5824fb23015890a2d2502138c45664af9b15f936bccda9080459936",
+      "results/reviewer_eeprom_preflight.json": "91a3c55576ac09a7f989fc4e30d3af18c20be6d8b6175d8da1c4f1cbc9b2dea5",
+      "results/reviewer_package.json": "3160bb44f188950c4a9894a504ac6459baa08f013ee59b035d0c318a620ee647",
+      "results/route_length_repair_flow.json": "5af8d389000f9a789c34355f239a91e5e1818e16aa6d7e7b4f043038cef214b9",
+      "results/route_repair_ci_checks.json": "dfd5a38545d40f5af9bb73b129a42e638b7884ffa60b12d794abfcabb5d0479c",
+      "results/rtl_mutations.json": "1cce255ada5c903754b913d4b8ba3a72d8b09a5dd56919ea75d833a18fe172ee",
+      "results/semantic_breakpoint.json": "611fde5a0d62cb68e8f1019dc90f69ea2bb309e725a70a788f19cb811ee64b0c",
+      "results/semantic_breakpoint_prior_art.json": "158a2fc745c64aef93c81a30fec7894d46a13dacaba44efd5a50ce98e2ad4ad1",
+      "results/serial_origin_audit.json": "9a80cd95661eefae6408ed833f10a820cd038774915154989ebf4fddb88e9484",
+      "results/serial_origin_gate.json": "90e450f25e25ebc72043ea733557215e46c4090b3f874b3feb1eee42c993a90b",
+      "results/shared_pin_irq.json": "11387e5120d342967b9fe27c0819fcef6dfe3350017a944092dfd1063764a81e",
+      "results/spi_capability_gate.json": "a22ee19cada44aa6b3f3913115647ad1b4d947cb85af254baf23496ed869f13c",
+      "results/spi_datasheet.json": "d21049754c2c63e9268fdac228a885eab80e7969a800c4f4c5c8d8287a5b03a8",
+      "results/spi_g6_capability.json": "e053e170395c96e36bdad7a749ac4f9c772d3c10eac3f0bb8d8cac444c007665",
+      "results/spi_timing_contract.json": "310d1cb06a6ed98ca64865596b970ad79ffd7409812e20c3f07b5981e5b64003",
+      "results/stream_editor_gate.json": "0d9c1ec76c7b52e1bf3a198adde8a214263c31ef1ab303f3b171f87d05f67be1",
+      "results/submission_demo.json": "a15b8de74ab433a75707c8539a53b0279f8cb3f96ca96cba48bf9800d53df2ea",
+      "results/submission_demo_datasheet_labels.json": "f5f3872df734d0f35e42aa485d4607e11020ab12acffd7c9c546b81887a24d60",
+      "results/timing_baseline_controls.json": "55a09d3e1952c872bd75a695e66dce19ead0c704f6a865ba4a4ac183c80ad8c0",
+      "results/timing_comparison.json": "3f32c585478d40baaa0a3e1e5d2fb3223f1df2c15c6995c726fd47a3b50837de",
+      "results/timing_comparison_route_repair.json": "72c6059bb20288593540acb56daf593b9b50ced88154cd0fc35d124fc0dd2a92",
+      "results/timing_toolchain.json": "4ba610e86898f2b704799042eb3a7999752728a45bd240dde1bca87f0773466f",
+      "results/tmp117_compact_replay.json": "9f5803673b66dedb4dc5a8a15cb75f1359fc30075d699d3741776791e360a0b4",
+      "results/tmp117_conventional_area.json": "5dd7f6d936a445865bfd0fd7b9ab9e56dcc21f1ecce93e5f0ac475f255185a32",
+      "results/tmp117_conventional_rtl.json": "fe6628266905b6cdc0b8eef08fae33c566515d053ce351a14886afe0277fb7ff",
+      "results/tmp117_core_probe.json": "6ab6c770683a0674f1378b26a26ce90cc5f7f6454990c1225da258c383679083",
+      "results/tmp117_event_race.json": "288331f234846f3334567883939367da39de5b26b2278139667d5a6a5b8086b8",
+      "results/tmp117_isa_attempt.json": "bc1e673a2bb1cafb243cd4b4251a255635c2a0854ef9f6fb0864ac7c043fcc63",
+      "results/tmp117_isa_compact.json": "de7dc6aa5fe93208ef738b9fd359727645f8914fa29d330f744f61ed13c15d76",
+      "results/tmp117_isa_replay.json": "5629a6b5441cc0ad09651266e2489610261cded6cb265db4889f909ecf326beb",
+      "results/tmp117_lifecycle_attempt.json": "bdcfea6576d068e56c489d95591bb8becdff3235669c613de9b03e27b0ae7250",
+      "results/tmp117_long_timer_probe.json": "a6faa7eb89022ef011324f7163a22369fff609928a032e6d0965cd0d37cf15aa",
+      "results/tmp117_pin_gate.json": "cd6644b4cfb342e6f66d8c9d7022649b7a6ac7af766207cef47af19f0f2cb1fa",
+      "results/tmp117_read_clear.json": "0cde95ead908b8bdc1f656428d1b90439c869e7ab97efb7d2a31b5367f98409f",
+      "results/tmp117_sensor_gate.json": "fee234a06a529d3a5f22e55c95b400fcfce48db14e0e13ffb5338e0fab077a43",
+      "results/transaction_breakpoint.json": "ac086cbea826f11649133d712a49c0bb71e77d39efb86733c234bbb19039d3a8",
+      "results/uart_baseline_area.json": "10b6c54b3a36f423ea38d10967830190e14c0a839df5bb793f733b101b177be7",
+      "results/uart_baseline_initial_physical.json": "2ebc366893783802ad399f631d291cd9a02ac1cd06cfe44e849aa37f590f8425",
+      "results/uart_baseline_physical.json": "440ebb5447bf66108caa32e079fd5355f11cea07a2709ca14d8bfd0d6e016213",
+      "results/uart_ft232r.json": "3e08b6b203987841f3d162536c9204ab638685c60e45dec9abcf6785e301c5fc",
+      "results/uart_ft232r_testing.json": "861600dc59d0191b78e78b21440adaeb8ce634d80f0ee0e42833bfc18d6711d1",
+      "results/ulx3s_eeprom_build.json": "c89af39560484d32517ba17723b36d7aecab6e0c54fedeab5a12aa8c9d0bd1ca",
+      "results/workflow_comparison.json": "14282a9e3c8d019eeb55e13d45b983eb103ab636c4757ac08492873e13c8441f",
+      "results/zephyr_i2c_regression.json": "6a5e4412f343a5ec8e2b84ae603312d265d3680452521466ac68923fde632a92",
+      "src/config.json": "e9634783359ff3dd48a2e118a394484157dd53ccaa1551fd1de5db920c2d9bf1",
+      "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+      "src/project.v": "0219e0b86b9f9b606421147f8954c1590280523e5dc7bb503e81b0ba85f6d1d8",
+      "test/test_i2c_target.py": "ee4a374a3d09b31ed7be733a2f85cf1b02afe78e3d79fbb7ea3a90f7954d1c28",
+      "tools/check_i2c_target.py": "cc1f0ec5d45fa06edc75b2134b002a50939f9d12c1c7701da520f796d052caf8",
+      "tools/check_physical_reports.py": "567e2b31d7c4af9064cb89e3512d223e6fa0c357fe0f78402d90c9d2bbbfa8f4",
+      "tools/i2c_target_program.py": "504c493086ed6f3209e9b5964a36db4abeefce0b132b7361fce231e20fe67d31"
+    }
+  },
+  "purchase_made": false,
+  "purchase_ready": false,
+  "remaining": [
+    "Seller confirmation of exact compatible FPGA revision/part, soldered headers, connector arrangement and delivered cost before ordering.",
+    "Inspect actual assembly, continuity and 3.3 V rails; isolate stock FPGA signals until verified SRAM loading.",
+    "Measure relative clocks, GPIO/ACK service, capture age, physical I2C/USB behavior and all seven cases ten times.",
+    "Later port unchanged historical Zephyr helpers after physical smoke validation; present firmware is SDK smoke code."
+  ],
+  "reports_sha256": {
+    "build/eeprom-bringup-build-01/notices/manifest.json": "d1e924967e93aa3b42c5fb55ffd53a8ca4cb081faf80bd939b14d169d1d82586",
+    "build/eeprom-bringup-build-01/report.json": "e743fe644387f2531c5f3211591022e967430cf6d7299041ebb99273dfe3da74",
+    "build/eeprom-bringup-checks-01/case_package/tests.json": "41ef8730a2a5ae5788c82a42c52d16a59058ed9efbe64e1ab27c279479230bd1",
+    "build/eeprom-bringup-checks-01/collector/tests.json": "aae3eaf4772b389f050fea67a49d61beca509e409cb73d0c821fa2d8aa7168b0",
+    "build/eeprom-bringup-checks-01/evaluator/report.json": "1e3fa96a57315fc65d4c28234428b29208a98330d73366f525f673d26989be9a",
+    "build/eeprom-bringup-checks-01/measurement/report.json": "ef5ca8f5d3db5fb64e3bcb469d8287d7f237987abd1f71b34efbbaea5cec46e4",
+    "build/eeprom-bringup-checks-01/report.json": "a92895a8ded4ff490a31bb8be9faddf55db095f7e16a1a1801a107c46a193c91",
+    "build/eeprom-bringup-checks-01/wiring.json": "ff313b2f5f4c4219b3af3724f6dd32e1823050cbf6fca10a8c24c857b46ae4d1",
+    "build/eeprom-bringup-kits-01/report.json": "97ddeb008a8265952942b724fa62f622dc0df112b20c47d3fd4300f7fbfb8b76",
+    "build/eeprom-bringup-preparation-01/artifact-audit.json": "c4fcb290e0a6323e132cc718e7a232d6b70eb91144acefd4a62cd12165c2c883",
+    "build/eeprom-bringup-preparation-01/serial-runtime.json": "1b13cce104a2f8d0cac4abdbc5799d9bb88cf56d479a80ac19f47514e4c16530"
+  },
+  "schema": "eeprom-bringup-preparation-v1",
+  "scope": "Offline firmware, collector, trace evaluator and source-derived wiring preparation. Tests use synthetic data and owned local OS PTYs. No physical device accessed/programmed, no purchase or seller contact. Includes earlier failed evaluator evidence. Toolchains, vendor documents and unrelated uncommitted work excluded.",
+  "seller_contacted": false,
+  "source_commit": "ac7747af98e10267900aa5e9f90985f457c4efda",
+  "source_sha256": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "NOTICE": "934c7acc7221c2a8c4a4fd9fb5eb1209620fe16d8f570ff58b436838037581f7",
+    "demo/eeprom-bringup/CMakeLists.txt": "53980545f4d77322a41da5ebea18f653d6ffe17ec60c39002c94e6bf05a7b9bc",
+    "demo/eeprom-bringup/COLLECT.md": "15cd18c7391f02302f14de69c0cf11797a558d9a11ae95eeb39db48d6932d89d",
+    "demo/eeprom-bringup/README.md": "1af2fcb5a16edf7fd42b49fec7401f857ac577a68c0db7af195aa66d8c05adeb",
+    "demo/eeprom-bringup/build.py": "58b054701cd1c3d616355af3820c14872cd9c9bb37aff11a1242247f97b68b2c",
+    "demo/eeprom-bringup/cases.json": "20b7d47101537fe82539b013a411525f3e24ef9aa8b4039777141992d014d320",
+    "demo/eeprom-bringup/collect.py": "268bb31be22651b0af4b29bb3caa14ef6a1bada8eb08aaeebd97b9b35c2f0d84",
+    "demo/eeprom-bringup/controller_bringup_main.c": "52dc41fb404536d59a7da6849dbd542dbc16d316ce7c02100710257214e67be7",
+    "demo/eeprom-bringup/evaluate_trial.py": "55971d5c6ffd272e8158c4cef3e6973c37adff7d4ddf9a84994ed76b568c2fa5",
+    "demo/eeprom-bringup/host_bringup_main.c": "e5ad264f278d65091e433ea7fc10e31e922f1c87f1ea8f040859595d5d988e8d",
+    "demo/eeprom-bringup/measurement_CAPTURE.md": "ca7ba11b71ecc98e3593468420f8be798ee11bafde859bfbc2ba7c6f75d9a25c",
+    "demo/eeprom-bringup/measurement_capture.c": "98ec2abdb412c20c8fd8da0239cdf6b828e2e9917b35b97ae7a9995ab5a05036",
+    "demo/eeprom-bringup/measurement_capture.h": "48772b362689811f1b3ba010319729ed073588d1e8e834e516ca0ab00fb9c2eb",
+    "demo/eeprom-bringup/measurement_capture.pio": "c93b642cf647a08249c911bf6617029295834339e17a4c7a4476a321fd9b7c10",
+    "demo/eeprom-bringup/measurement_decode.py": "42718c46262e95de12d6f09c5d7545c4431af352b2839c34dafaab1dfe773aaf",
+    "demo/eeprom-bringup/measurement_recorder_main.c": "308e43b0762d1c944aa37cd0b2c892104715f45a2a70deaf5769e8c2f508c461",
+    "demo/eeprom-bringup/measurement_test.py": "86fee8c25f501ba747e7f2139e31c02b14a7ab8afcca14e4ba5be4f7cf169698",
+    "demo/eeprom-bringup/package_notices.py": "6d8618cfd95b694693e671c2e7076fdf959d96e5f666c008842a2d8bbe8066f7",
+    "demo/eeprom-bringup/prepare_case.py": "53a6805a02cd191f4a32f828d11035b34a271f6bd5225fbcbc88d55c0cf739f3",
+    "demo/eeprom-bringup/probe_main.c": "0b9ef22f4e0bb3ceb694e117421e1e8ead79c676a817b9217cb4659c05386dc0",
+    "demo/eeprom-bringup/requirements-serial.txt": "6db2d98f18f96670f6cc60104511dc1c6efc8cc37da02ec2f58c10bbc6f60580",
+    "demo/eeprom-bringup/run_checks.py": "8662762582d8e82e885e0cf52ee8b099a6aaa23e392440cfe7a2ca3b6cdb741e",
+    "demo/eeprom-bringup/test_collect.py": "f44a1fa09e52e903c4871ae46cba82f59dd4710b08886da6890907a1bf2a162e",
+    "demo/eeprom-bringup/test_evaluate.py": "f8abf3d9e7ff04b0b70c5fa79e4107d5ea3caaa0a918a8e1ea7d9ecfecf87d0e",
+    "demo/eeprom-bringup/test_prepare_case.py": "495fd66e9a5102796a1d98c501d9d6b1899ee8370589525f2196add9eb89657d",
+    "demo/eeprom-bringup/test_wiring.py": "6c6185ea1985df40ea4c259a1a5ae76575ab23f56920471e022f617360b049cf",
+    "demo/eeprom-bringup/wiring.json": "865f0fb96fa643662388feba3147f3d17f75ce44b446aadf0f3677cddb7726f6",
+    "demo/eeprom-pico/CAPTURE.md": "c046dc5f5a5c1d57db6ac5593c679dd2c9e5869ed7a206f4493e7e2b975f5564",
+    "demo/eeprom-pico/CMakeLists.txt": "9ae26fe6fcf018648cb70fa812732fcf4c6334eb8187dfba9d7bf6d012563263",
+    "demo/eeprom-pico/CONTROLLER.md": "80d2e3efe0b23bb0be0c2a89834d997137baa8ab9e7e37799973ef5830151110",
+    "demo/eeprom-pico/README.md": "66c1534181dc2499a2d089fe9afc6b103dc955312860d6803d74f332ce38bcb5",
+    "demo/eeprom-pico/build.py": "cbbbf27a7ba4b365b08b8472874d49c425c0304b056f773282f6817fd9daaf98",
+    "demo/eeprom-pico/capture.c": "8092c65ea51bbaa2fff011c149f11e531cf030c7e96fcea205b453f8024733bc",
+    "demo/eeprom-pico/capture.h": "40c3582388f0a831d8e9d358514318626a5399f4e2689766038305287447ac6a",
+    "demo/eeprom-pico/capture.pio": "26741f7faca99bd35ef3451017da3e0dc3dc660f4f96c1d5ec1ef2dae0171f08",
+    "demo/eeprom-pico/controller_main.c": "96cee3f7a4a1caeca2b1eb49965c25d20834177295086ad076c32d4dbbbba222",
+    "demo/eeprom-pico/decode_capture.py": "e0b7bfb8f5af2f70a796c4b6cce238d84016971806fcf617b02b4ff05505cc95",
+    "demo/eeprom-pico/eeprom_session.c": "9c232a5153709509eb974ef3fd1eb90e8a36f5dea43501d0d093430fbe7e4245",
+    "demo/eeprom-pico/eeprom_session.h": "7ebfe8a59b3b1b8a11fa717fcfbe90a00a4e0da426d8919856e8440b1821e6eb",
+    "demo/eeprom-pico/generate_program.py": "633baf86636a23e2502f37605211158ed15d5a60d71caf11cdd94068693b259a",
+    "demo/eeprom-pico/host.c": "af0bc75c2d2db24ea8350e9bb3e2cd018a594697ec5e7f2e963d55a3ea1ca535",
+    "demo/eeprom-pico/host.h": "c3ba764f5186c36eb290de9bb947c5609243f3213e5a6c337af2902f9df7d9b6",
+    "demo/eeprom-pico/host_main.c": "730e1bf612139bded7d2c54a5cd9e211d0f05631111d8ca5e256cf78059fc957",
+    "demo/eeprom-pico/package_notices.py": "8ab2352cfb3963e8a4fbc23c22bf890ba1716237a742b71618317e0bccfb1d4d",
+    "demo/eeprom-pico/recorder_main.c": "a9805e62daaa61dcd036ad4e1a88ac0aba55aba1daf840e0194ac7895f3619c4",
+    "demo/eeprom-pico/rtl_bridge.c": "40eede96a1d5257c8ddae674c07778503bcf3ca6eb4eba21ee1ec2da77f0d6d7",
+    "demo/eeprom-pico/run_rtl.py": "a7691ba554669ecd1d989dd1017ab3ba9604d3acec8db0a80fcbb3c1e013446d",
+    "demo/eeprom-pico/session_test_bridge.c": "98e3912e0342698eb1b5caf55d25c5de3d61a811a25772b740a65aae112b3fc5",
+    "demo/eeprom-pico/test_capture.py": "79f16f036e5f282ce168891833346400a95722201c4aa6cfa96dcbbd7daf29ba",
+    "demo/eeprom-pico/test_host_rtl.py": "e1d3442945629bcf44a7c2627c4fd356b318dfa159758ebf5e0d8cdc945dc5f8",
+    "demo/eeprom-pico/test_session.py": "098c33edaae24f83599209f320971a8d8407beefc3e84e6240f03dcd1f4803a7",
+    "demo/package_firmware_notices.py": "7c8235f75b0c0915f640834b08cc1f35c0efb2390df904d28b599f483884e9a7",
+    "demo/setup_tools.py": "450ab9daaa779e7bb9e92241ddb19a85147e5cade043d870fb9855a47528398e",
+    "docs/eeprom-bringup-plan.md": "4b46adb7abdc4477d3ff43fa259d0df890209874c2522fbc5a6022e8a6c26fb0",
+    "docs/eeprom-wiring-guide.md": "e979f1b2fb23ce8890e091b4a596d7336e645f17db675ad80a72dfc591c891fd",
+    "experiments/eeprom_breakpoint.py": "b3e786b8df36efbb1b5d49f4614369cce2cc2a8e571ae20082d39069569545d3",
+    "fpga/ulx3s/pin-map.json": "adf00cd6d540533280a38c23da9fc2f67173e7fd721cb1e95f874dbec19fdcde",
+    "tools/protocol_program.py": "34f2ccd64301666c9edc547b50023127f4a7ea2cdf6b378d28c0d5195b160c56",
+    "tools/uart_program.py": "17ea53e92102eb2ea312ca3022d5b11db229e1e68b20dde2fb0e62e954cfcb64"
+  },
+  "status": "passed_local_preparation",
+  "tools": {
+    "cmake_version": "cmake version 3.30.5",
+    "compiler_sha256": "df9ef0675933741317cf88ea067c7a2bf84d2e6953ae5971d02c2523d166db51",
+    "compiler_version": "arm-none-eabi-gcc (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623",
+    "pico_sdk_commit": "079c6f39023649b154152db30f1d781e884879bc",
+    "picotool_sha256": "9aaf33dee65de98ba2fd10f1f45b89b401c19d4c091f98f6a7c87f4bad6371ac",
+    "pyserial_version": "3.5",
+    "tinyusb_commit": "86ad6e56c1700e85f1c5678607a762cfe3aa2f47"
+  }
+}

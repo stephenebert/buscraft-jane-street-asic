@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "files_verified": 948,
+  "archive_sha256": "7996006a7a125c52e16a3b1d5a4e294614e8987707914278474609faf626a519",
+  "receipt_sha256": "a34091b2458366ce1e518770bc8db45d494ea5d4953124bda6d9ec17ce911146",
+  "source_commit": "5e537ad857f2fd96554e14f0e3de3108ee21ecc8",
+  "run_id": "38198023828",
+  "tool_commits": {
+    "build/official-action": "3412659307918422f3f0727917cf9b499aaca588",
+    "tt": "f6bf5c587fba4a4a8abd4c0a03234fccfbf6e61e"
+  },
+  "missing_paths": [
+    "test/tb.fst",
+    "test/output"
+  ],
+  "stage_outcomes": {
+    "audit": {
+      "conclusion": "success",
+      "outcome": "success",
+      "outputs": {}
+    },
+    "gates": {
+      "conclusion": "success",
+      "outcome": "success",
+      "outputs": {}
+    },
+    "gds": {
+      "conclusion": "success",
+      "outcome": "success",
+      "outputs": {}
+    },
+    "physical": {
+      "conclusion": "success",
+      "outcome": "success",
+      "outputs": {}
+    },
+    "precheck": {
+      "conclusion": "success",
+      "outcome": "success",
+      "outputs": {}
+    },
+    "transport": {
+      "conclusion": "success",
+      "outcome": "success",
+      "outputs": {
+        "tag": "hosted-flex-v3-38198023828-1"
+      }
+    }
+  },
+  "limits": [
+    "Functional gate tests without SDF delays",
+    "No board or silicon measurements"
+  ]
+}

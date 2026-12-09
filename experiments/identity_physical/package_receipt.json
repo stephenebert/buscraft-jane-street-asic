@@ -1,0 +1,64 @@
+{
+  "evidence": {
+    "build/identity-evidence-controls-02/result.json": "9ba730c3cc3fb768dd6d43e11e5d7c790ed3b798e476d17eb4e5087bf9453540",
+    "build/identity-evidence-package-03/package-receipt.json": "b26a64cd02b32a07711fdc778b51d470d095b309be0dfe9dc102fc52a578f552",
+    "build/identity-evidence-restored-02/restore-receipt.json": "798617815e0f44049c45a5defd96ba546971172ac7b272dc8dd2dba089aa9b94",
+    "build/identity-package-tests-04.log": "314b184de91a591c35abc223b8fa62befb5c405df143cf8dcd7eb09bd210d0cd"
+  },
+  "limits": [
+    "Byte and retained-result binding only; no new CAD or simulation.",
+    "Later main integration and adapter tests are separate release evidence."
+  ],
+  "offline_file_access_guard": {
+    "all_reads_within_restored_tree_or_published_manifest": true,
+    "candidate_rtl_sha256": {
+      "src/flex_core.v": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5",
+      "src/flex_loader.v": "6767da25c2a206116e5a3894d1fddc0edfca32e678a60ac2886901ccc2e3e117",
+      "src/flex_top.v": "5b23fa519bdc061b959e2396bd9f692ce8db9b7269a8c497ba1487e496d4192f"
+    },
+    "files": 6337,
+    "gate_tests": 11,
+    "netlist_sha256": "656710879ddec533854adedc08bdba80c3f0ff79e4cbef399f67e1408dad4de2",
+    "official_prechecks": 9,
+    "physical_audit_files": 107,
+    "physical_metric_checks": 28,
+    "precheck_artifacts": 199,
+    "read_accesses": 12728,
+    "schema": "buscraft-identity-evidence-v1",
+    "scope": "Offline byte integrity and recorded qualification binding; no fresh CAD, simulation, SDF, board or silicon test.",
+    "status": "passed"
+  },
+  "package": {
+    "archive_bytes": 121506187,
+    "bundle_sha256": "a9fb892fc0a40366b93d583e83296fb099a6b44a21f9b75cce468e427cc5eefe",
+    "candidate_rtl_sha256": {
+      "src/flex_core.v": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5",
+      "src/flex_loader.v": "6767da25c2a206116e5a3894d1fddc0edfca32e678a60ac2886901ccc2e3e117",
+      "src/flex_top.v": "5b23fa519bdc061b959e2396bd9f692ce8db9b7269a8c497ba1487e496d4192f"
+    },
+    "files": 6337,
+    "gate_tests": 11,
+    "logical_bytes": 1564092280,
+    "manifest_sha256": "ceed03e8ae50e8c06911b2ca0e27d1a32b4b9463f85e0da2bea08f3909518ea3",
+    "netlist_sha256": "656710879ddec533854adedc08bdba80c3f0ff79e4cbef399f67e1408dad4de2",
+    "official_prechecks": 9,
+    "physical_audit_files": 107,
+    "physical_metric_checks": 28,
+    "precheck_artifacts": 199,
+    "schema": "buscraft-identity-evidence-v1",
+    "scope": "Offline byte integrity and recorded qualification binding; no fresh CAD, simulation, SDF, board or silicon test.",
+    "status": "passed",
+    "unique_blob_bytes": 949173208
+  },
+  "package_controls_source_sha256": "14e34034d2b687bffba1e1af5b8878f43a308456df121eaf1945fdc4c747d3d1",
+  "previous_attempts": {
+    "build/identity-evidence-package-01": "Passed preliminary package before separate published-manifest enforcement.",
+    "build/identity-evidence-package-02": "Passed package/restore/tamper audit; superseded solely to bind the reported archive digest to the same opened stream and reject concurrent pathname replacement.",
+    "build/identity-package-build-01.log": "Pre-package schema observation: log_sha256 is a map in one retained receipt; fixed traversal, no evidence changes.",
+    "build/identity-package-tests-02.log": "Test fixture used one shared mock result dictionary; fixed fixture, production restore unchanged."
+  },
+  "schema": "buscraft-identity-package-receipt-v1",
+  "status": "passed",
+  "tamper_rejections": 3,
+  "unit_tests": 10
+}

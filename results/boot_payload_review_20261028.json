@@ -1,0 +1,57 @@
+{
+  "checker": {
+    "path": "tools/boot_payload.py",
+    "sha256": "9189fb6e365a91a1471df753c96620a19eb1d0f9184db6e956837c9375e2e824"
+  },
+  "classification": "Boot provenance checker acceptance defect; no existing application, RTL or physical failure demonstrated.",
+  "date": "2026-10-28",
+  "evidence": {
+    "bytes": 89698,
+    "file": "boot_payload_review_20261028_evidence.tar.gz",
+    "files": 96,
+    "manifest_sha256": "16dfaa0474069f419c404b645a4985ca66cb758eafa0f399001d8cbc8db11d8d",
+    "sha256": "4b5323ad6fd62d75bbc89bc651d203b437023c72ea3a3e154455f9ab175ae048"
+  },
+  "finding": "The historical byte reader accepts executable symlinks and ignores a second archive; confirmed using synthetic copied inputs.",
+  "historical_checker": {
+    "path": "experiments/linux_integration/provenance.py",
+    "sha256": "7149517ee7304655bad1631f2f272938ab449cb7b902d52288310bfdeeeb25e4",
+    "unchanged": true
+  },
+  "limits": [
+    "No fresh Linux boots, simulator runs or physical measurements in this review.",
+    "The small packet preserves metadata, expected manifests, code and synthetic controls; it omits real executable/initramfs bytes.",
+    "Historical pinned checkers are unchanged. Run the additive boot checker alongside their functional observers for fresh local runs.",
+    "The intentional stale-payload recovery control remains a functional failure with the expected diagnosis."
+  ],
+  "local_payload_audit": {
+    "boot_images": 36,
+    "expected_source": "Guest/module hashes from frozen manifests or build receipts; init bytes, modes and symlink targets from intended retained rootfs, not from decoded archive.",
+    "gpio": 24,
+    "receipt": "latest-payloads/summary.json",
+    "recovery": 5,
+    "regular_files": 223,
+    "sensor": 7,
+    "sha256": "386ffe5e479a5a87d5795f8f6a9ea6374f83fb129a0403a083745d551cf48269",
+    "symlink_targets": 432
+  },
+  "review_followup": {
+    "fixed": "Validate every member against already-seen directory ancestors, and reject directory-suffixed regular/symlink names.",
+    "found": "Independent review of revision 1 found a future parent directory, a symlink ancestor on an unlisted member, and directory suffixes on non-directory member names could be accepted.",
+    "independent_validation": "33 new checker tests independently rerun and passed.",
+    "prior_evidence": "revision-01/boot_payload_review_20261028_evidence.tar.gz",
+    "prior_evidence_sha256": "1eaeb3396c9357949fc420751cc9ba4a4c0ea4c6fe28b2da338b8fc42653af0a"
+  },
+  "review_revision": 2,
+  "schema": "boot-payload-review-v1",
+  "status": "passed",
+  "tests": {
+    "errors": 0,
+    "failures": 0,
+    "junit_sha256": "731b779fef7a7412a3f0531fae7e3f0004535d3fbdc087dfe8870b593619cfe7",
+    "log_sha256": "ec439237205126f2531acf83091d42247a5035bd751f960bc7f5ce5cc31fb9c9",
+    "new_tests": 33,
+    "skips": 0,
+    "targeted_total": 98
+  }
+}

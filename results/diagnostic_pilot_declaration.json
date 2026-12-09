@@ -1,0 +1,134 @@
+{
+  "arms": {
+    "baseline": [
+      "A1",
+      "A2"
+    ],
+    "breakpoint": [
+      "B1",
+      "B2"
+    ]
+  },
+  "dispatch_waves": [
+    [
+      "A1",
+      "B1"
+    ],
+    [
+      "B2",
+      "A2"
+    ]
+  ],
+  "frozen_files": {
+    "build/diagnostic-pilot-methodology-01/prelaunch-review.json": "5c0489646ceadc0774b6ef5239ab846c8d2ef26bb05a62bdec9d2981a49dc6d8",
+    "docs/diagnostic-pilot-plan.md": "60d97922fdf1f380f23dd57b6cfbd8983729daaa50996c096c9aec0bcfc78a03",
+    "experiments/diagnostic_pilot_prompt.txt": "b72c107938348a74b632ec7466f36e70e62619db1cccb4edd2b990fa0f7d35b8",
+    "tools/diagnostic_report_pilot.py": "3180137c39e75bd8a34cc607308c011512a9ef4b1eac7aa7ce7ca8cf2bda7206"
+  },
+  "history_policy": "Each newly spawned participant uses fork_turns=none.",
+  "limitations": [
+    "Report access, no live tool interaction or new RTL run.",
+    "Four same-model AI agents; not human productivity or statistical generalization.",
+    "Instruction-based blinding on shared filesystem; access audit relies on participant declarations.",
+    "Authors know source case outcomes; evaluation, not case discovery, is prospective."
+  ],
+  "manifest": {
+    "answer_key_sha256": "0d5049df2aa56ad5f131cca8c0d08406c130e2dd53b1f7c061e28858c2a3574d",
+    "builder_sha256": "3180137c39e75bd8a34cc607308c011512a9ef4b1eac7aa7ce7ca8cf2bda7206",
+    "case_bindings": {
+      "C07": {
+        "additional": "paired_fixed_busy_0",
+        "common": "fixed_fixed_busy"
+      },
+      "C12": {
+        "additional": "stuck_busy_fixed",
+        "common": "stuck_busy_fixed"
+      },
+      "C31": {
+        "additional": "paired_old_busy_0",
+        "common": "fixed_old_busy"
+      },
+      "C44": {
+        "additional": "normal_sleep_old",
+        "common": "normal_sleep_old"
+      },
+      "H02": {
+        "withheld": "ready_before_read_fixed"
+      },
+      "H19": {
+        "withheld": "normal_sleep_fixed"
+      },
+      "H28": {
+        "withheld": "stale_choice_rejected"
+      },
+      "H36": {
+        "withheld": "paired_old_instant_4096"
+      }
+    },
+    "common_sha256": "1d37793782eec3a2db94f1d3b3f7816c247632247749a9133d8dfbe90ab6c2f5",
+    "evidence_source_commit": "32d4ccb9e2078ff45f69417aff20820809711abb",
+    "input_sha256": {
+      "build/reset-reviewer-01/result/eeprom/drivers/ATTRIBUTION.txt": "dfcae32a060fb8bb8ffcf15e9edd96ec4e3bd44b7da42fcc8a26eab21afb05e4",
+      "build/reset-reviewer-01/result/eeprom/drivers/LICENSE.Apache-2.0": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08",
+      "build/reset-reviewer-01/result/eeprom/drivers/fixed/at24_driver_extracted.inc": "9cb337457097042c8ea5c5e5a7b8750f2fed399945ac906b3cc00cf0b7877a54",
+      "build/reset-reviewer-01/result/eeprom/drivers/old/at24_driver_extracted.inc": "6b9d29112006ffeaa79f78f997611743e9a3c2042eb557487f5260e7c064bf84",
+      "build/reset-reviewer-01/result/eeprom/report.json": "d7d78cc92381adef968fcb20b4cbaf042de37275cc3fe61f1981ec4b76618a3b",
+      "build/reset-reviewer-01/result/eeprom/traces/fixed_fixed_busy.json": "783b339384543e91dc227993bdcb736cae90e1fd42a55d125777ceec19b62065",
+      "build/reset-reviewer-01/result/eeprom/traces/fixed_fixed_instant.json": "1f1ebfc588ebeb81071004c70b68ece36fb70682a0a70099850975e5f32568f5",
+      "build/reset-reviewer-01/result/eeprom/traces/fixed_old_busy.json": "efc421c3623d93e6f7970eb6863e5aebea3ffdcf53b9cbb48dd1d61e8c8d5160",
+      "build/reset-reviewer-01/result/eeprom/traces/fixed_old_instant.json": "8e49c305d3214b49432a36586dfe8fc45a258f7bdf11f0c058f6e446ec1b84f2",
+      "build/reset-reviewer-01/result/eeprom/traces/normal_sleep_fixed.json": "5f91014e136d88224cf7552fee7464a55a21f61f79245da9766bf0ff08fa2b92",
+      "build/reset-reviewer-01/result/eeprom/traces/normal_sleep_old.json": "ed13239785566294572060a40f21abfcbc68c996d403b0a8972f1ec397297019",
+      "build/reset-reviewer-01/result/eeprom/traces/paired_fixed_busy_0.json": "f893ab6eec5470aa2440e896d551dc4ec1ad2ab30bdd98dacf89acfe9cf64337",
+      "build/reset-reviewer-01/result/eeprom/traces/paired_old_busy_0.json": "3508be40b67b967c943678f3e77d07d27517b2bee968041bb89b5073bb782297",
+      "build/reset-reviewer-01/result/eeprom/traces/paired_old_instant_4096.json": "c26a260cc253e233eabde8be69a108d455ff732066522e3a6931853f898716bc",
+      "build/reset-reviewer-01/result/eeprom/traces/ready_before_read_fixed.json": "ac89530a79f706e01591c7ae34506b97c5e6d7442f9004f4713c7ea0d0b1fb12",
+      "build/reset-reviewer-01/result/eeprom/traces/stale_choice_rejected.json": "80fc9b2aa0d90e7d8aa943b0fd326d7a58e3c430b901e2d12e660a2f6e672498",
+      "build/reset-reviewer-01/result/eeprom/traces/stuck_busy_fixed.json": "eb59c3f2339fba5d2fc2073893b8b5d9ed0e09fc12d6f36252c57ac20f19a568",
+      "experiments/eeprom_breakpoint.py": "b3e786b8df36efbb1b5d49f4614369cce2cc2a8e571ae20082d39069569545d3"
+    },
+    "packets": {
+      "A1": {
+        "arm": "baseline",
+        "bytes": 27780,
+        "path": "build/diagnostic-pilot-01/A1/packet.md",
+        "sha256": "1d37793782eec3a2db94f1d3b3f7816c247632247749a9133d8dfbe90ab6c2f5"
+      },
+      "A2": {
+        "arm": "baseline",
+        "bytes": 27780,
+        "path": "build/diagnostic-pilot-01/A2/packet.md",
+        "sha256": "1d37793782eec3a2db94f1d3b3f7816c247632247749a9133d8dfbe90ab6c2f5"
+      },
+      "B1": {
+        "arm": "breakpoint",
+        "bytes": 29456,
+        "path": "build/diagnostic-pilot-01/B1/packet.md",
+        "sha256": "3a58d4fb766f8a76c8791a333f4e5ea7de112f0e650ee3bca8c5be32e4c31432"
+      },
+      "B2": {
+        "arm": "breakpoint",
+        "bytes": 29456,
+        "path": "build/diagnostic-pilot-01/B2/packet.md",
+        "sha256": "3a58d4fb766f8a76c8791a333f4e5ea7de112f0e650ee3bca8c5be32e4c31432"
+      }
+    },
+    "preparation_base_commit": "1d8a01ddbcdc9e59efbba1961b3311095c6fd84b",
+    "schema": "diagnostic-report-pilot-inputs-v1",
+    "scope": "Report-assisted AI diagnostic pilot; no new RTL execution or live emulator comparison.",
+    "source_report_verified_by_existing_viewer": true
+  },
+  "manifest_sha256": "4bff69763eff3208af3997a9bea79931edd325b22e5f282c444d5475e07b2fb9",
+  "model_policy": "Same inherited parent model/settings, no explicit override; exact served model identity is not exposed by collaboration tool.",
+  "participants_dispatched": false,
+  "schema": "diagnostic-pilot-preregistration-v1",
+  "scoring": {
+    "favorable": "breakpoint mean strictly higher and no additional wrong next actions; no protocol invalidity",
+    "input_byte_cap": 40000,
+    "primary_maximum_per_participant": 16,
+    "prose_word_cap": 450,
+    "secondary_evidence_maximum": 4
+  },
+  "source_base": "1d8a01ddbcdc9e59efbba1961b3311095c6fd84b",
+  "status": "frozen_before_dispatch"
+}

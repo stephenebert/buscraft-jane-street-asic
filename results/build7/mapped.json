@@ -1,0 +1,90 @@
+{
+  "scope": "Zero-delay ECP5 synthesis netlist, ideal PLL clock and lock, behavioral DP16KD port A",
+  "netlist_sha256": "0ce29ab5e1976d8da4d38b9d169d9c1b168ad24bcccfb9524932681a4f184a2c",
+  "mapped_verilog_sha256": "3f5a2eeae54f879177ed5d6c11707032a8936c502b14f5bbe9922726426cb4a0",
+  "models_sha256": "5c9be5b8d85a2db848b260ecb2432949f6e08a7425118ce5792686fa014f2551",
+  "script_sha256": "062335f70d772bac10380e32dee25e13db6a37d4ef5ffe50d49029a85f77a991",
+  "library_sha256": {
+    "../simcells.v": "63918d5fd356ffcda0780eccfa4304a9888603a5266bbc1c812bf5a9bdd65b3c",
+    "common_sim.vh": "3d55fcb1b659f9a99e081d0e8cd3e0a74fb8d659644103db9ad10b04a64ce75d",
+    "ccu2c_sim.vh": "178b1310b2e70768114e1c795118529055799df1ad650a09d0613b3856a81ccc",
+    "cells_sim_ecp5.v": "c1ddb9de055c6c2a2225215ffd6ded48c884d12d5c7321eaf1a2f417d4f23ce0",
+    "cells_bb_ecp5.v": "7631d36505f84d9a353ba7042e98999abcf4fe1f4f4041f0404255d4606e0680"
+  },
+  "reference_sha256": "716022a4ca846c3406199bb86b8d439721822d8fe205f2cbd907b51c641df490",
+  "cell_counts": {
+    "TRELLIS_FF": 3052,
+    "LUT4": 9756,
+    "PFUMX": 1083,
+    "CCU2C": 228,
+    "L6MUX21": 219,
+    "DP16KD": 5,
+    "EHXPLLL": 1,
+    "$_TBUF_": 8
+  },
+  "samples_per_case": 48440,
+  "engine_word_checks_per_case": 4,
+  "results": {
+    "healthy": {
+      "words": [
+        "923456",
+        "923456",
+        "923456",
+        "61c387",
+        "61c387",
+        "61c387",
+        "923456"
+      ],
+      "alarms": [],
+      "spi_crc": "5b8b8907ac5f00ebf37ade2dc948",
+      "uart": "c75b358b8089010755acaa5f000096ebfff37f7af0de0f2d42c91848",
+      "bad_pairs": 0,
+      "simultaneous_samples": [],
+      "waveform_sha256": "c456d33831b8948daa9d2cdcedfb5c6b5085d579f76b24b65f1c8e55a2dabc84"
+    },
+    "stale": {
+      "words": [
+        "923456",
+        "923456",
+        "923456",
+        "923456",
+        "61c387",
+        "61c387",
+        "923456"
+      ],
+      "alarms": [
+        [
+          25911,
+          26104
+        ]
+      ],
+      "spi_crc": "5b8b8907ac5f00ebf37ade2dc948",
+      "uart": "c75b358b8089010755acaa5f000096ebfff37f7af0de0f2d42c91848",
+      "bad_pairs": 0,
+      "simultaneous_samples": [
+        25943,
+        25983,
+        26023,
+        26063
+      ],
+      "waveform_sha256": "799b7439779aad254399907ae95ceefbdafbea7af31454ab34272cac8b06f0e0"
+    },
+    "wrong-address": {
+      "words": [
+        "923456",
+        "923456",
+        "923456",
+        "61c387",
+        "61c387",
+        "61c387",
+        "923456"
+      ],
+      "alarms": [],
+      "spi_crc": "5b8b8907ac5f00ebf37ade2dc948",
+      "uart": "00000000000000000000000000000000000000000000000000000000",
+      "bad_pairs": 13,
+      "simultaneous_samples": [],
+      "waveform_sha256": "b4928b4737310768623930d4736ffc9c3d5a3bcdc01415e2c07ab0548f1d0f36"
+    }
+  }
+}

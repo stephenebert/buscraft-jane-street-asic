@@ -1,0 +1,112 @@
+{
+  "base_commit": "d61ff593cd2d48b21fd410b872185afedfe58ea6",
+  "date": "2026-11-05",
+  "evidence_packet": {
+    "bytes": 4199291,
+    "path": "results/current_core_verification_20261105_evidence.tar.gz",
+    "sha256": "33e1b5e29312e8af7c872d3fe0f0bbccf642ee5b810e6a9e7214eaad52b1d185"
+  },
+  "formal": {
+    "bytes": 2026,
+    "distinct_mutants_claimed": false,
+    "mutation_executions": 12,
+    "proof_jobs": 10,
+    "report_member": "formal/attempt-04/result.json",
+    "retained_attempts": [
+      "attempt-01",
+      "attempt-02",
+      "attempt-03",
+      "attempt-04"
+    ],
+    "sha256": "fee495527752ab5d24d41e448d7fa090aab1aa9771f91e013145c8d0637093aa",
+    "witnesses": 13
+  },
+  "frozen_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "inventory": {
+    "bytes": 338460,
+    "path": "results/current_core_verification_20261105_manifest.json",
+    "sha256": "9f66b273394353fbca139cba03f50c7e36d665e5d5b1a5fbbfb413a2d5fb98eb"
+  },
+  "limits": [
+    "Constructed-state instruction replay is not complete state-space, reset-reachability or arbitrary program verification.",
+    "Formal ownership abstracts core outputs; watchdog and STOP properties retain their explicit binary-state preconditions.",
+    "Mutation controls demonstrate sensitivity to the named injected defects, not general coverage.",
+    "Local Yosys/Icarus/Python dependencies were reused, not rebuilt.",
+    "No new Linux or hosted implementation run. Functional checks have no SDF delays or board/silicon measurements."
+  ],
+  "oracle": {
+    "bytes": 25460,
+    "control_cases": 32,
+    "coverage": {
+      "byte_cases": 262144,
+      "control_cases": 32,
+      "encoding_cases": 1048576,
+      "encoding_invalid_cases": 871568,
+      "encoding_legal_cases": 177008,
+      "transfer_cases": 512
+    },
+    "instruction_transitions": 1311232,
+    "mutants_detected": 12,
+    "report_member": "oracle/report.json",
+    "sha256": "019e10aeb1232cd70e9709efbd4c16e379c6f4daa66dc7454703de1b384e6661"
+  },
+  "production_rtl_sha256": {
+    "src/flex_core.v": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5",
+    "src/flex_loader.v": "6767da25c2a206116e5a3894d1fddc0edfca32e678a60ac2886901ccc2e3e117",
+    "src/flex_top.v": "5b23fa519bdc061b959e2396bd9f692ce8db9b7269a8c497ba1487e496d4192f"
+  },
+  "runner_tests": {
+    "formal_preparation_and_trace": 12,
+    "oracle_runner": 30,
+    "scope": "Focused runner/observer controls; separate from simulator/proof executions."
+  },
+  "schema": "buscraft-current-core-verification-v1",
+  "source_bindings": {
+    "experiments/current_core_transition/core_transition_tb.v": {
+      "bytes": 15259,
+      "packet_member": "source/experiments/current_core_transition/core_transition_tb.v",
+      "sha256": "3582732c4ce709afb5c935597b3b61e04602d7f43b21aac4d62d9564ec7ea0f3"
+    },
+    "experiments/current_core_transition/plan.json": {
+      "bytes": 5131,
+      "packet_member": "source/experiments/current_core_transition/plan.json",
+      "sha256": "dc397a1afe2e7274dc16670fdcee03052bac095691ea952a74b8d0e4a9403fde"
+    },
+    "experiments/current_core_transition/run.py": {
+      "bytes": 11303,
+      "packet_member": "source/experiments/current_core_transition/run.py",
+      "sha256": "53a7e09715f535c1b3a69a9814ff1f9e9f5df2327bef7e3f83ec1157676785ef"
+    },
+    "experiments/formal_current_diagnostic/fixtures/byte-witness-current.csv": {
+      "bytes": 21496,
+      "packet_member": "source/experiments/formal_current_diagnostic/fixtures/byte-witness-current.csv",
+      "sha256": "28fc7f49c813d4f33b1cb99bbf3fd3b66fecac98ce5d69a74508c5b211718b86"
+    },
+    "experiments/formal_current_diagnostic/fixtures/byte-witness-current.json": {
+      "bytes": 637,
+      "packet_member": "source/experiments/formal_current_diagnostic/fixtures/byte-witness-current.json",
+      "sha256": "052cea891229b32a6bb7e9129e2510809a819f02ce9caa4c2e7d082d176011c8"
+    },
+    "experiments/formal_current_diagnostic/plan.json": {
+      "bytes": 8148,
+      "packet_member": "source/experiments/formal_current_diagnostic/plan.json",
+      "sha256": "5790841ef842a34f4c1fbbdc371cd8e51cf4b3c6eb84a07852d45bbd5e87c734"
+    },
+    "experiments/formal_current_diagnostic/run.py": {
+      "bytes": 18372,
+      "packet_member": "source/experiments/formal_current_diagnostic/run.py",
+      "sha256": "917652ebbeb796cd11aac5172b3dda8a28b41499df95eea51201d9c1040e97e4"
+    },
+    "test/test_current_core_transition_runner.py": {
+      "bytes": 9649,
+      "packet_member": "source/test/test_current_core_transition_runner.py",
+      "sha256": "3b8ce9e05bb20dddf80265dc7dc9178d8e3731087844ded00aa848095483833e"
+    },
+    "test/test_formal_current_diagnostic.py": {
+      "bytes": 6591,
+      "packet_member": "source/test/test_formal_current_diagnostic.py",
+      "sha256": "5ac17b0b31c86ee7d5ea1d02e7949e3df6457a222795d39cc68329787d50bfd9"
+    }
+  },
+  "status": "passed"
+}

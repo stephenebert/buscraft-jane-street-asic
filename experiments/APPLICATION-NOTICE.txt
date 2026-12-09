@@ -1,0 +1,37 @@
+Application experiment attribution
+=================================
+
+The root NOTICE is an exact input of the retained board build fixtures. Later
+software experiment attributions are collected here so those build receipts
+remain reproducible. All appended attribution text is retained verbatim below.
+Execution-time notices remain unchanged in the archived experiment sources.
+File-level SPDX identifiers and upstream copyright headers remain authoritative.
+
+The additive application repairs modify two pinned Linux software sources,
+not the fabricated design. experiments/short_pulse_repair/patch.py embeds a
+GPL-2.0-only derivative of the interrupt predicate in pinctrl-mcp23s08.c at
+884af72c90016cfccd5717439c86b48702cbf184. Its generated complete source keeps
+the upstream authors' notices. experiments/max31855_repair/
+iio-utils-specific-first.patch modifies Linux tools/iio/iio_utils.c at
+50bdc4d44110acb5f45670227b16b9fbbaf08527, Copyright (c) 2008 Jonathan Cameron,
+under GPL-2.0-only. Reconstructed source retains that header. The repair
+evidence preserves corresponding sources, changes and applicable license
+texts. Compiled Linux modules, utility executables and boot images remain
+excluded from the observation archives. Project tooling keeps its individual
+file-level license identifiers.
+
+The both-edge follow-up in experiments/both_edge_repair/ adds an experimental
+GPIO event-level callback to the pinned Linux 5.13-rc1 kernel and modifies the
+MCP23S08 driver at 884af72c90016cfccd5717439c86b48702cbf184. The generated
+kernel and driver sources retain upstream notices; driver_irq.c and
+cdev_event_level.c are GPL-2.0-only. The event callback is an experimental
+kernel interface, not an upstream API. Original and patched source files and
+the generated patch are retained with the observation evidence.
+
+experiments/max31855_fault_display/ builds a separate sensor-aware derivative
+of Linux tools/iio/iio_generic_buffer.c at
+50bdc4d44110acb5f45670227b16b9fbbaf08527, Copyright (c) 2008 Jonathan Cameron.
+Its generated main, decoder and linked Linux helper are GPL-2.0-only and keep
+their applicable notices. The original generic example is unchanged. Both
+follow-up observation archives include license texts and corresponding source
+changes, but exclude compiled kernels, modules, boot images and executables.

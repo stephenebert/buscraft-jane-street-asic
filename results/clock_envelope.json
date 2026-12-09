@@ -1,0 +1,111 @@
+{
+  "audit": {
+    "audit_sha256": "206af92faa095e2a2b1d6e8042b1bfa334557db6a4080ed541b3dde9687041a7",
+    "baseline_reproduced": true,
+    "candidate_20ns_closed": false,
+    "interpretation": "Retain 20 MHz qualification. Faster static candidate is not a new release or rated Fmax.",
+    "only_effective_constraint_change": "Clock period 50 ns to 20 ns",
+    "rows": [
+      {
+        "corner": "nom_fast_1p32V_m40C",
+        "explicit_register_setup_slack_ns": 44.153824,
+        "flow_register_setup_summary_ns": 49.046783,
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.1434171155761075,
+        "listed_setup_paths_starting_at_input": 1002,
+        "listed_worst_setup_paths": 1002,
+        "period_ns": 50,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 28.50212058154816,
+        "timing_closed_under_recorded_constraints": true
+      },
+      {
+        "corner": "nom_slow_1p08V_125C",
+        "explicit_register_setup_slack_ns": 35.951687,
+        "flow_register_setup_summary_ns": 48.053226,
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.6909463197160405,
+        "listed_setup_paths_starting_at_input": 1002,
+        "listed_worst_setup_paths": 1002,
+        "period_ns": 50,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 26.681607012346458,
+        "timing_closed_under_recorded_constraints": true
+      },
+      {
+        "corner": "nom_typ_1p20V_25C",
+        "explicit_register_setup_slack_ns": 41.142315,
+        "flow_register_setup_summary_ns": 48.691208,
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.34333648007554846,
+        "listed_setup_paths_starting_at_input": 1002,
+        "listed_worst_setup_paths": 1002,
+        "period_ns": 50,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 27.83828002467804,
+        "timing_closed_under_recorded_constraints": true
+      },
+      {
+        "corner": "nom_fast_1p32V_m40C",
+        "explicit_register_setup_slack_ns": 14.153824,
+        "flow_register_setup_summary_ns": 19.046789,
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.1434171155761075,
+        "listed_setup_paths_starting_at_input": 1002,
+        "listed_worst_setup_paths": 1002,
+        "period_ns": 20,
+        "setup_violating_endpoints": 24,
+        "setup_worst_slack_ns": -1.4978747555150054,
+        "timing_closed_under_recorded_constraints": false
+      },
+      {
+        "corner": "nom_slow_1p08V_125C",
+        "explicit_register_setup_slack_ns": 5.951687,
+        "flow_register_setup_summary_ns": 18.053223,
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.6909463197160405,
+        "listed_setup_paths_starting_at_input": 1002,
+        "listed_worst_setup_paths": 1002,
+        "period_ns": 20,
+        "setup_violating_endpoints": 24,
+        "setup_worst_slack_ns": -3.318388324716707,
+        "timing_closed_under_recorded_constraints": false
+      },
+      {
+        "corner": "nom_typ_1p20V_25C",
+        "explicit_register_setup_slack_ns": 11.142316,
+        "flow_register_setup_summary_ns": 18.69121,
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.34333648007554846,
+        "listed_setup_paths_starting_at_input": 1002,
+        "listed_worst_setup_paths": 1002,
+        "period_ns": 20,
+        "setup_violating_endpoints": 24,
+        "setup_worst_slack_ns": -2.1617153123851267,
+        "timing_closed_under_recorded_constraints": false
+      }
+    ],
+    "run_result_sha256": "c873690922ee9f3b6805ffccd774b3ebd80ff8f4f9b1e1543dc60fc0dbd7d21c",
+    "runner_sha256": "ae9c6f75f96f929fbdcf5bfc9e0149db723b808a75308f7daff987d269301d7f",
+    "schema": "clock-envelope-audit-v1",
+    "status": "completed"
+  },
+  "baseline_commit": "39baefd6d366a2acd9d109141b951e8599530738",
+  "evidence": {
+    "bytes": 27583485,
+    "files": 182,
+    "inventory_sha256": "cf3039c643acc9c068e2cab4ad8e2b0626e4bac89cda457fcb49903788b4c607",
+    "path": "results/clock_envelope_evidence.tar.gz",
+    "sha256": "43f9a0b8dcf5e4aff69a927067722d5959ead75a4b38542cd2250db0a2c547d1"
+  },
+  "limits": [
+    "Recorded three PVT corners use nominal RC only",
+    "20 ns candidate failed; supported release remains 20 MHz",
+    "Existing routed block re-analysis, not fresh placement/routing",
+    "No SDF simulation, physical board test, silicon measurement, or Fmax claim",
+    "Runtime dependencies were cached; no fresh installation tested"
+  ],
+  "production_rtl_changed": false,
+  "schema": "clock-envelope-evidence-v1",
+  "status": "completed"
+}

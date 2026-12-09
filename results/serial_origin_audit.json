@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "date": "2026-09-23",
+  "passed": true,
+  "scope": "Read-only semantic audit of saved gate plus six bounded asymmetric executable-model runs",
+  "source_sha256": {
+    "docs/serial-origin-experiment-plan.md": "af9567d7fe790894601cb26f865668d90b105dc15349cac02cdea63eb4484774",
+    "experiments/serial_origin_audit.py": "782479aada3420e86f2c063309166a97a753dd4d031821654a80f736e7a53096",
+    "experiments/serial_origin_gate.py": "4d4bb5308b2629ac365c98db76b247fbac71d1bcc99c5bd2d28b7808f93ff80c",
+    "experiments/serial_origin_model.py": "44ddbf7501248c0f6696839d5f66c7fec41a2322db3c9b58003111a45d2fdcb0",
+    "results/serial_origin_gate.json": "90e450f25e25ebc72043ea733557215e46c4090b3f874b3feb1eee42c993a90b",
+    "tools/program_timing.py": "5cf2adc824a915d314a1ee77a76192107b0693ba77ca2a92940daf960708d5d4",
+    "tools/protocol_program.py": "34f2ccd64301666c9edc547b50023127f4a7ea2cdf6b378d28c0d5195b160c56",
+    "tools/spi_timing_contract.py": "80e7bbff0ce0b2a29c7c0fe2a543c007ffb193bc98856566196f3b292683f577"
+  },
+  "exported_query_checks": [
+    {
+      "case": "duplicate_sample",
+      "variant": "corrected",
+      "first_query_event_count": 13,
+      "first_query_payload_bits": 208,
+      "completed_event_count": 21,
+      "completed_payload_bits": 264,
+      "passed": true
+    },
+    {
+      "case": "duplicate_sample",
+      "variant": "faulty",
+      "first_query_event_count": 13,
+      "first_query_payload_bits": 208,
+      "completed_event_count": 21,
+      "completed_payload_bits": 264,
+      "passed": true
+    },
+    {
+      "case": "stale_frame",
+      "variant": "corrected",
+      "first_query_event_count": 22,
+      "first_query_payload_bits": 388,
+      "completed_event_count": 30,
+      "completed_payload_bits": 444,
+      "passed": true
+    },
+    {
+      "case": "stale_frame",
+      "variant": "faulty",
+      "first_query_event_count": 21,
+      "first_query_payload_bits": 384,
+      "completed_event_count": 29,
+      "completed_payload_bits": 440,
+      "passed": true
+    },
+    {
+      "case": "missing_reverse",
+      "variant": "corrected",
+      "first_query_event_count": 13,
+      "first_query_payload_bits": 208,
+      "completed_event_count": 21,
+      "completed_payload_bits": 264,
+      "passed": true
+    },
+    {
+      "case": "missing_reverse",
+      "variant": "faulty",
+      "first_query_event_count": 13,
+      "first_query_payload_bits": 208,
+      "completed_event_count": 21,
+      "completed_payload_bits": 264,
+      "passed": true
+    }
+  ],
+  "asymmetric_executions": [
+    {
+      "case": "duplicate_sample",
+      "faulty": false,
+      "commands": [
+        150
+      ],
+      "program_words_sha256": "798d766bd27a4e9a3d4a2c520c69cff62e0e922837cb80c17d8077dc931c4a5d",
+      "ticks": 457,
+      "consumed_stage_checks": 457,
+      "input_epoch_checks": 8,
+      "tag_to_numeric_vector_checks": 1828,
+      "observed_response": 150,
+      "passed": true
+    },
+    {
+      "case": "duplicate_sample",
+      "faulty": true,
+      "commands": [
+        150
+      ],
+      "program_words_sha256": "21c6234c5e260541f093a84227da8c6b56543a0b7e7a6a44138bfe2ea0c513bc",
+      "ticks": 457,
+      "consumed_stage_checks": 457,
+      "input_epoch_checks": 8,
+      "tag_to_numeric_vector_checks": 1828,
+      "observed_response": 134,
+      "passed": true
+    },
+    {
+      "case": "stale_frame",
+      "faulty": false,
+      "commands": [
+        150,
+        105
+      ],
+      "program_words_sha256": "9b0472cf91cc6700766faa723536253b9545cf80ef382172ab2e91e42ac77471",
+      "ticks": 689,
+      "consumed_stage_checks": 689,
+      "input_epoch_checks": 16,
+      "tag_to_numeric_vector_checks": 2756,
+      "observed_response": 105,
+      "passed": true
+    },
+    {
+      "case": "stale_frame",
+      "faulty": true,
+      "commands": [
+        150,
+        105
+      ],
+      "program_words_sha256": "ed5d8472fc9f2a9974744f0b5a378ce39828ad013b978cd9ab6f256ccf068135",
+      "ticks": 689,
+      "consumed_stage_checks": 689,
+      "input_epoch_checks": 16,
+      "tag_to_numeric_vector_checks": 2756,
+      "observed_response": 150,
+      "passed": true
+    },
+    {
+      "case": "missing_reverse",
+      "faulty": false,
+      "commands": [
+        150
+      ],
+      "program_words_sha256": "440bb1df406817de0d03e90148b89da602c5ff862e7a94a817b62494ec7a7700",
+      "ticks": 457,
+      "consumed_stage_checks": 457,
+      "input_epoch_checks": 8,
+      "tag_to_numeric_vector_checks": 1828,
+      "observed_response": 150,
+      "passed": true
+    },
+    {
+      "case": "missing_reverse",
+      "faulty": true,
+      "commands": [
+        150
+      ],
+      "program_words_sha256": "ea6eadab56a9d5318264e169f00dc0c244226648481624551b4b3925b53dcd45",
+      "ticks": 457,
+      "consumed_stage_checks": 457,
+      "input_epoch_checks": 8,
+      "tag_to_numeric_vector_checks": 1828,
+      "observed_response": 105,
+      "passed": true
+    }
+  ],
+  "totals": {
+    "executions": 6,
+    "exported_variants": 6,
+    "consumed_stage_checks": 3206,
+    "input_epoch_checks": 64,
+    "tag_to_numeric_vector_checks": 12824
+  },
+  "limitations": [
+    "Uses the existing executable interpreter and fixed waveform generator; not independent RTL validation.",
+    "Input epochs are independently derived from resolved pin history with ideal fixed two-cycle sampling.",
+    "The checked waveform keeps acquired values consistent within each pin/frame/edge epoch. These labels are not unique physical sample identities and need not distinguish arbitrary changes within an epoch.",
+    "No host writes, resume, counter exhaustion, metastability, asynchronous uncertainty or additional protocols are exercised by these six runs.",
+    "Checks direct bit lineage only, not branch/control dependence or electrical pad causality.",
+    "No area, timing, storage-circuit or originality advantage follows from these checks."
+  ]
+}

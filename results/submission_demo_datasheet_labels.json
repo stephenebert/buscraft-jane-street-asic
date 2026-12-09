@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "scope": "Compact SPI digital timing demo; behavioral RTL without SDF",
+  "source_sha256": {
+    "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+    "src/project.v": "0219e0b86b9f9b606421147f8954c1590280523e5dc7bb503e81b0ba85f6d1d8",
+    "test/tb.v": "81a34c4aeff0a7c68e8d7282dc19ffd03ac11956e2cfe92b0eab86a2875e871f",
+    "test/Makefile": "f069672ed55efcb60ed85362b4f39c564c3383f83e830d399fffa166a21bb692",
+    "test/test_programmable_output.py": "ecdc61a6e0a7bcda484a41c68ac3ad11b19184766434047f989ff6fb320afd76",
+    "tools/uart_program.py": "17ea53e92102eb2ea312ca3022d5b11db229e1e68b20dde2fb0e62e954cfcb64",
+    "tools/protocol_program.py": "34f2ccd64301666c9edc547b50023127f4a7ea2cdf6b378d28c0d5195b160c56",
+    "tools/spi_timing_contract.py": "80e7bbff0ce0b2a29c7c0fe2a543c007ffb193bc98856566196f3b292683f577",
+    "tools/program_timing.py": "5cf2adc824a915d314a1ee77a76192107b0693ba77ca2a92940daf960708d5d4",
+    "tools/check_spi_timing.py": "660d6a40aa4c1359b462b2c889c2657c634f228487215df9233b8087526e8c6e",
+    "tools/spi_timing_program.py": "3f17359125d64816ba7ceb5ff3497fefe3e8c58bbca873e805337d812f48a83a",
+    "tools/check_program_timing.py": "afd8db2f3a63311850e2aee25ace21f38fbf9dd951d2a2c9fa1d1957cf2319fb",
+    "test/test_spi_timing_contract.py": "703d730992fc8ebf157bbd122e8de152b7eeadd0db481db0e37cd229067d2855",
+    "test/test_uart_timing_contract.py": "16e219a407d5aa7c97a822d08fba2a4d325ef4d48a84bf8c3a6e3f81720b85e5",
+    "tools/check_gate_timing.py": "7aa6fcb0cfaa7be903a2d2c2fb1171d1b543614fe13df907cfd0883eb28b5556",
+    "examples/timing/spi_original_hold5.json": "086e3c05c11e81296649d82a9ed1dfd1fb0af8c14334306b384f2b17707e9787",
+    "examples/timing/spi_reordered_hold5.json": "6457996ba87fad5a96d97255a3797aad71d822aa62a50774f4fe55534939a890"
+  },
+  "python": "3.9.6",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "cocotb": "2.0.1",
+  "iverilog": "Icarus Verilog version 14.0 (devel) (s20260301-474-g5591c2dde-dirty)",
+  "official_source_commit": "83f1680998634a575d4104996077c355111b876d",
+  "official_record_sha256": "6fa3e6afbd07cb53dfd6b47327b517a0bdd3ac73524e14e75ffb3a494fb8def8",
+  "scenes": [
+    {
+      "name": "original_hold5",
+      "label": "Original program",
+      "verdict": "satisfied",
+      "replay": {
+        "cases": 2,
+        "counterexamples_reproduced": 0,
+        "violations": []
+      },
+      "required_hold_ns": 250,
+      "response": 1,
+      "contract_sha256": "e0b63737d19544aa5a28023458e553bddf37550adafa7d0e4e83614a816c725f",
+      "sample_hold_ns": 400.0
+    },
+    {
+      "name": "reordered_hold1",
+      "label": "Reordered program",
+      "verdict": "satisfied",
+      "replay": {
+        "cases": 2,
+        "counterexamples_reproduced": 0,
+        "violations": []
+      },
+      "required_hold_ns": 50,
+      "response": 1,
+      "contract_sha256": "b3ecc8ec9481aee24a062f496ecdd3beb9e3b34624ba46bfaa475f1b3ef7387b",
+      "sample_hold_ns": 200.0
+    },
+    {
+      "name": "reordered_hold5",
+      "label": "Reordered program",
+      "verdict": "counterexample",
+      "replay": {
+        "cases": 1,
+        "counterexamples_reproduced": 1,
+        "violations": [
+          {
+            "id": "820bdd7042ac67c441babed2",
+            "requirements": [
+              "hold"
+            ]
+          }
+        ]
+      },
+      "required_hold_ns": 250,
+      "response": 1,
+      "contract_sha256": "9557e79d189782cca9a2d7f5a1c77bbe0ab94c260aec8dd7c749d3d691f1aadf",
+      "sample_hold_ns": 200.0
+    }
+  ],
+  "demo_input_sha256": {
+    "demo/timing/run.py": "de3533be3f020d5cd09a7753c4d04872f01bfbc6177c0a3472932f03717d138b",
+    "demo/timing/Dockerfile": "1c587a993f2ed005d34042704559eeb8f31df75c0a8eef4c7d623cf4284b98a8",
+    "demo/timing/run.sh": "f1ca922a2f4d0cee4292ed60dc346c4b1f9e3db5b2428d4f4960dad5f74056c5",
+    "demo/timing/README.md": "648f2e0f6cef3fa67b6de9e174edc4a24ec6aeeeb5c8487c5c71b3fc47615511",
+    "demo/timing/contracts/reordered_hold1.json": "b3ecc8ec9481aee24a062f496ecdd3beb9e3b34624ba46bfaa475f1b3ef7387b",
+    "demo/timing/contracts/original_hold5.json": "e0b63737d19544aa5a28023458e553bddf37550adafa7d0e4e83614a816c725f",
+    "demo/timing/contracts/reordered_hold5.json": "9557e79d189782cca9a2d7f5a1c77bbe0ab94c260aec8dd7c749d3d691f1aadf"
+  },
+  "witness": {
+    "response": 1,
+    "bit_index": 6,
+    "sample_ns": 9000.0,
+    "next_transition_ns": 9200.0,
+    "observed_hold_ns": 200.0,
+    "required_hold_ns": 250
+  },
+  "detached_replay": {
+    "cases": 1,
+    "counterexamples_reproduced": 1,
+    "violations": [
+      {
+        "id": "820bdd7042ac67c441babed2",
+        "requirements": [
+          "hold"
+        ]
+      }
+    ]
+  },
+  "negative_control": {
+    "passed": true,
+    "changed_expected_hold_units": [
+      64,
+      63
+    ],
+    "recomputed_hashes": true,
+    "mismatch": {
+      "id": "820bdd7042ac67c441babed2",
+      "field": "hold_units",
+      "expected": [
+        1024,
+        864,
+        704,
+        544,
+        384,
+        224,
+        63,
+        128
+      ],
+      "actual": [
+        1024,
+        864,
+        704,
+        544,
+        384,
+        224,
+        64,
+        128
+      ]
+    }
+  },
+  "elapsed_seconds": 21.445,
+  "artifacts_sha256": {
+    "original_hold5.log": "0d32e48cf89109666ac4e5723dcfb585bedf243e85053dd70c6b4d18f8f79f5a",
+    "index.html": "27f30961171adec4e5b931b878dd31833c0b36ed10601f607fc02b7d62cc60a7",
+    "negative.log": "9d3d55133f9e86fd34e956b2f9aadbb5345acf722bcfa1b61e1cf5e43e233c3f",
+    "altered-bundle.json": "749b84852cc0a8ce3ed73287e49f2cbc4b8eeeb6138a28c2593847378c28684d",
+    "reordered_hold5.log": "929b2671bedcbd839e19f9b0bd6f985f66feb12eaceddd0803ecb8309eb628bd",
+    "detached.log": "7503be4090b795a8204b55f3b80fb8fb4f22b4b1f57ec855177d21a1e583ce40",
+    "reordered_hold1.log": "8b9650130200a2255fcd6bde9bdd98d1b5dea22d934ca4b81bb18d7041b21080",
+    "detached/report.json": "0ba16217fa20f3cdbb9c77cfa1ed7142b92a8e4f7e850a0f2f34dbcddff433fa",
+    "detached/replay/results.xml": "ee65ad38559ce7ffaa389babce6c191965869dbf35b55632512ffbce368909d6",
+    "detached/replay/tb.vcd": "05726250916ecfe6bb5a01a55cea9e64a37db2a5e1616a9436518a948958707c",
+    "detached/replay/cases.json": "ed80c8a9619adf67782a73e982c2fbeff8b8ffa5da9ced68b021e903ac4e7d5f",
+    "detached/replay/rtl-metrics.json": "ee581e614dd40c752dccb30eec25ba949adb936b2f5a73b23248da57eab92ad0",
+    "detached/replay/simulation.log": "26d876c9e4832e41772502e1e553d224340e5e5964ae0272dcb4daf1c849b447",
+    "detached/replay/sim_build/sim.vvp": "27b5d9ee8cdab68dd1964467e880591b2a5aa65e15ec7d95ec8902062a7db25b",
+    "detached/replay/sim_build/cmds.f": "46969f38f339d3fde8758e37f30c904f5d53cd1861f1136925c1fb53e8763e94",
+    "reordered_hold1/report.json": "114f23685e949429cc77a3a66deecd9f29b605604ca740a79be3df1d3e6a4cc5",
+    "reordered_hold1/bundle.json": "da1f59dca587b22d7d411014f30aac17b50fa74f9073adf4407d4baf0963283a",
+    "reordered_hold1/replay/results.xml": "00d97e762ae09c943f0f0d551942efe145cb4b17b697cab48d343642b508bc1f",
+    "reordered_hold1/replay/tb.vcd": "79e73cc357cb06ce108c8d05230fd82ad806989c987df9b503742765fc63728c",
+    "reordered_hold1/replay/cases.json": "da1f59dca587b22d7d411014f30aac17b50fa74f9073adf4407d4baf0963283a",
+    "reordered_hold1/replay/rtl-metrics.json": "fc6a620cdb1e0be8ad643a2d3f64bbc4d0c21062a12932feafec80cb9a10ca56",
+    "reordered_hold1/replay/simulation.log": "6c02b545fd5f11e5155d9f6de45465963b36ff5265e96dc99a5247b7f7431cfa",
+    "reordered_hold1/replay/sim_build/sim.vvp": "f48019ffe14c87199e706739a399620d2413710c7e82e16b55895704120b1300",
+    "reordered_hold1/replay/sim_build/cmds.f": "46969f38f339d3fde8758e37f30c904f5d53cd1861f1136925c1fb53e8763e94",
+    "negative/report.json": "88e3e95a87d6289d05418f919a0e99a839168ee5e3f2ff1cebd655934883eea9",
+    "negative/replay/results.xml": "93777dba973de1d97a6ff74bddd6039ee298e5443c83360efab080475ae3c7d6",
+    "negative/replay/tb.vcd": "40ba58c6dbb5d3b8a8dd67c74fb7ec7f652f883e5eb693ea147e140c31ff72a2",
+    "negative/replay/cases.json": "749b84852cc0a8ce3ed73287e49f2cbc4b8eeeb6138a28c2593847378c28684d",
+    "negative/replay/rtl-metrics.json": "4203592092cb786262be4a5af1d38b094f28b45639ede76bca5a05844e118a65",
+    "negative/replay/simulation.log": "3286993f4c900fe9632958f7dfbe33d156e08831485bb975c8ef6c403f2e72c1",
+    "negative/replay/sim_build/sim.vvp": "0ff20137cec4934054c9e0ba56a562f0942fa16d8282c85c922ac337b742768c",
+    "negative/replay/sim_build/cmds.f": "46969f38f339d3fde8758e37f30c904f5d53cd1861f1136925c1fb53e8763e94",
+    "original_hold5/report.json": "07d4c106e4dfd9bf77082a3a3f5f09173ed5e5e98c1467b3b65e248f5bdd9028",
+    "original_hold5/bundle.json": "6fbeb6191012561ea20d69e7cb9129f164b114c7a2e3e8d28d2b92c067036448",
+    "original_hold5/replay/results.xml": "44b7d75de78719cea5c8133f0f74bde22c8c5abefa317b6f60bb601a445e17fe",
+    "original_hold5/replay/tb.vcd": "518727261088f05b4bf38017733efe5cca729ab7b3a10af749b29b21c494cc52",
+    "original_hold5/replay/cases.json": "6fbeb6191012561ea20d69e7cb9129f164b114c7a2e3e8d28d2b92c067036448",
+    "original_hold5/replay/rtl-metrics.json": "dcfca23d99fbcf1fe354327600f379ff89997d479ed32fe711e1c24edde46bed",
+    "original_hold5/replay/simulation.log": "2104c3f621cfb511a49b7aa39acae863781a5375f2afc2dc23f1714b04fe1a69",
+    "original_hold5/replay/sim_build/sim.vvp": "cdb8a12c2c4cb16f3c156b14b2452046201edc88b8e2845fe316639a50549f46",
+    "original_hold5/replay/sim_build/cmds.f": "46969f38f339d3fde8758e37f30c904f5d53cd1861f1136925c1fb53e8763e94",
+    "reordered_hold5/report.json": "cb5eaafefe5f0abe08b38d5dab0ae7b9e68bd8063098ac346030fa9d4eea5d3a",
+    "reordered_hold5/bundle.json": "ed80c8a9619adf67782a73e982c2fbeff8b8ffa5da9ced68b021e903ac4e7d5f",
+    "reordered_hold5/replay/results.xml": "58e7bdf5c6e9dbf101567e9ea19c650b0019b2452a07c1830ae8a4c09287a5a9",
+    "reordered_hold5/replay/tb.vcd": "8a8ace6df40a05792f2e747a77ef0fdc9f75920e4592ac4d5a1de14113686460",
+    "reordered_hold5/replay/cases.json": "ed80c8a9619adf67782a73e982c2fbeff8b8ffa5da9ced68b021e903ac4e7d5f",
+    "reordered_hold5/replay/rtl-metrics.json": "ee581e614dd40c752dccb30eec25ba949adb936b2f5a73b23248da57eab92ad0",
+    "reordered_hold5/replay/simulation.log": "a179f81994c527359a2654482f9a8f134e2a80988705ea9cf23fa9890ca60f31",
+    "reordered_hold5/replay/sim_build/sim.vvp": "2606d974c9015129220ad1023f12cf1dd7c4e927181d734218a3e164ba80bb0e",
+    "reordered_hold5/replay/sim_build/cmds.f": "46969f38f339d3fde8758e37f30c904f5d53cd1861f1136925c1fb53e8763e94"
+  }
+}

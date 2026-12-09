@@ -1,0 +1,47 @@
+{
+  "schema": "recovery-review-figures-v1",
+  "kind": "explanatory diagrams from retained simulation results",
+  "dimensions_inches": {
+    "recovery-sequence": [
+      6.5,
+      4.55
+    ],
+    "recovery-integration": [
+      6.5,
+      4.18
+    ]
+  },
+  "png_dpi": 200,
+  "linux_execution_commit": "896934c6304dca89d082ebb9a4922c88e9a0f0d5",
+  "rtl_execution_commit": "22f31ea277fcb83b361ebfd0d85670b1f7985829",
+  "source_sha256": {
+    "results/stalled_host_linux_clean.json": "72cc92efdc2d1d96c89f2ec082a944a2cb0c35fd74b3fd8c8b954b602b738971",
+    "results/stalled_host.json": "55a9805947a7c9494269e1f91d99b146c38ccfb2c8be2408cdbfc2f796a3b79d"
+  },
+  "generator_sha256": "4ed6486118f3e21824a7666b07b5718c5e4f124c5276980a97e9af3b9d6658c1",
+  "figures": {
+    "recovery-sequence": {
+      "caption": "Recovery after the approval client disconnects. One 16 ms budget begins at the first SCL hold and persists across progress. The final held ACK is released at +16.000050 ms; the controller samples NACK and Linux receives EIO. A stale approval cannot revive the operation. After explicit rearm, the retry succeeds while the peer UART trace remains identical to its isolated reference. This is a conceptual sequence from a Linux/RTL simulation, not a physical waveform or calibrated Linux wall time.",
+      "sha256": {
+        "png": "c9dd0d8bea22cfc49ee95c766586c785aa883c950cb8f4b8e16f09d7dd968051",
+        "svg": "c4d48340f8a6ae9c599cfadc581e575d7af5ca19b90b5373efeac375910b7540"
+      }
+    },
+    "recovery-integration": {
+      "caption": "Recovery within unchanged Buscraft hardware. Engine 0 runs the unchanged 11-word UART program while engine 1 runs a 50-word controlled ACK target. The existing watchdog enforces one 16 ms operation budget across progress. All eight planned RTL contract cases pass; expiry releases the bus, stale approval cannot revive the operation, and explicit rearm permits a successful retry. The complete peer UART trace matches its isolated reference. These are bounded digital cases, not physical measurements.",
+      "sha256": {
+        "png": "0322aa8a40d6d962781fc2e811b1020a5e66ba517dbd22099d6775580cbc06c9",
+        "svg": "8589c09ffb14c9b9d2f65ed5f69534f4cd8bc7c22adc357260308d07525d12c2"
+      }
+    }
+  },
+  "limits": [
+    "Conceptual sequence, not a measured waveform or linear time axis.",
+    "Chip clock, chip power and independent I2C controller continue after the approval client disconnects.",
+    "EIO is the virtual adapter's mapping; physical controllers can report different errors or time out sooner.",
+    "The 16 ms budget is instrument policy, not an I2C requirement.",
+    "The UART check covers full output/enable traces from 100 us through 50 ms.",
+    "The eight RTL cases exercise a controlled ACK target, not a complete I2C device implementation.",
+    "No SDF, board or silicon measurement is added."
+  ]
+}

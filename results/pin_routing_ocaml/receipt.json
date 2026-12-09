@@ -1,0 +1,90 @@
+{
+  "engines": [
+    {
+      "archive": "results/pin_routing_ocaml/engine0.tar.gz",
+      "cases_per_candidate": 120,
+      "engine": 0,
+      "invalid_controls": {
+        "address_128": 2,
+        "existing_output": 2
+      },
+      "original_commands_sha256": "5f6faf9f3a2061f2066b072833a3993270c85aa03ef6f198eec9666e7a7b1afd",
+      "original_passed": 96,
+      "original_receipt_sha256": "2a4147bd7d75f201018f435b6a6cbfb77fe445907deb1c3b3896ca46fd214db9",
+      "original_source_head": "a098d3ef66945756c700235023190f562f2dc6ef",
+      "pin_mapping": [
+        6,
+        1,
+        4,
+        3
+      ],
+      "repaired_passed": 120,
+      "writable_mask": 4
+    },
+    {
+      "archive": "results/pin_routing_ocaml/engine1.tar.gz",
+      "cases_per_candidate": 120,
+      "engine": 1,
+      "invalid_controls": {
+        "address_128": 2,
+        "existing_output": 2
+      },
+      "original_commands_sha256": "aa7b8a2a61a363a1e22e012304131ba4cd132636f0a0b743827e0eb5cda6ff74",
+      "original_passed": 96,
+      "original_receipt_sha256": "f1c6a2f7ded0bf7112e0152a0522ee5ff792fd5ee806fbccfee6497e039b21e0",
+      "original_source_head": "a098d3ef66945756c700235023190f562f2dc6ef",
+      "pin_mapping": [
+        2,
+        5,
+        0,
+        7
+      ],
+      "repaired_passed": 120,
+      "writable_mask": 4
+    }
+  ],
+  "hardware_profile": "flex-v3",
+  "recipe": {
+    "address": 32,
+    "data_byte": 1,
+    "fall_in_byte": 3,
+    "pointer": 14
+  },
+  "schema": "pin-routing-ocaml-retained-v1",
+  "scope": "Retained real OCaml client execution and raw digital RTL observations; local cached runtime, no physical hardware or fresh dependency build.",
+  "source_sha256": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "demo/ocaml-trigger/example.ml": "107a398d2220eda359aeb8ba1ca7265d46440be7f8b92774bc409a4a871aa69f",
+    "demo/ocaml-trigger/trigger.ml": "f5637acb3d150030bb76a01eae460d3df7161716b2300480cecf541ea479f583",
+    "demo/ocaml-trigger/trigger.mli": "e7d1f053634736b08fe58783a37b6fd61fc24474321bd0dad7a4dc3ed00a42d7",
+    "demo/ocaml-trigger/verify.py": "9c344538277cfe200409501a9d1e1a017b66b1d3f2a79329650993f2b819a92d",
+    "demo/reviewer/Dockerfile": "c332232f75382775031117fbc951fa11c87e81dbaa327b95e283fb5eae78240e",
+    "demo/reviewer/install-runtime.py": "b000ffc34906825a319d3578888444b59e97a36c6d1a135ca454a3812bfce4d2",
+    "demo/reviewer/runtime-manifest.json": "3e9a5cfa8334aceeea671f97f9e725b3bf11b5aa0fb08cc87dfd905c67144668",
+    "demo/reviewer/vvp-base-python.sh": "6d3ec1a26104df28e9d01d85a82d4867f549c9d789e78b053e4642d1bb77c129",
+    "experiments/flexibility/rtl/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+    "experiments/flexibility/rtl/flex_loader.v": "4556dc4d8e4946fca0c967f9bc4947cf2b5b91e08541cda28c7eb6ae585b659c",
+    "experiments/flexibility/rtl/flex_top.v": "790f28557f54be22a43e61c9b57b1cc773017ed632da00a90fe52e995a6b9495",
+    "experiments/recipe_preflight/audit.py": "4e9171d1025fcfee04920afa3e1ad280a724d6c325b78775afda3e74443bc12a",
+    "experiments/recipe_preflight/flex_bench.py": "2f38e8f5116065c97d432327cbf9252bbfcd939a98a0b8b82fac0aed52f39c7b",
+    "experiments/recipe_preflight/plan.json": "ffdd0ad525cb92e315ad923e957b7a65d7ee5a30659a18874289b337d47bd9a9",
+    "experiments/recipe_preflight/routing_bench.py": "bd37eb24ba19f86033e56510f9e734152178571ee359ee968bf3ba01515d57aa",
+    "experiments/recipe_preflight/runner.py": "3d55d4c1449f19c061ed0a274452360eb23c3408366b1da3d5258347f73d2eb9",
+    "experiments/recipe_preflight/stimulus.py": "a007016a81bf21fbdc34a3d58250aa591cb0acb77022896a70aa921ccba245e6",
+    "experiments/robust_trigger/audit.py": "76af838959280c82987e9ab11c2e5608d315600a65f241bc0c7e15ddfd103cba",
+    "experiments/robust_trigger/program.py": "1d21251834313cff74a41af0066395ca858efffee79c8f062fdcd9ca855f032c",
+    "experiments/robust_trigger/run.py": "6b4d3f4565414b918eb0befa73ad5c94f1902a92a9b88a7d5973cad930f09df8",
+    "experiments/robust_trigger/stimulus.py": "f53093fad50e1153443ea53c2038fd9b4a1cf156b2b43ecd9c60e29abd7f4f8a",
+    "experiments/transaction_lifetime/program.py": "44afae9333b29252052ca53b70657fc6bf75f0590a18265cf82bba3f61d39bee",
+    "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+    "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+    "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46",
+    "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+    "src/project.v": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c",
+    "tools/hardware_profile.py": "c885c368c111ee942f518ca0606c5bb25adac8b5fe73d6f4e02e36363d697513",
+    "tools/protocol_program.py": "c464e838dddcd0b67448f6b59bd59886baa15974688a1670d935a101a5cedf51",
+    "tools/qualify_trigger.py": "df30f3b84b96ce08497466567fa4da1616c3242be2faf855c3abc4127cd7554f"
+  },
+  "status": "passed",
+  "total_raw_histories": 480
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "robust-trigger-native-source-lock-v1",
+  "scope": "Complete historical Linux driver source files and their GPL-2.0 license, for unchanged handler extraction by experiments/mcp23017_autonomous/native.py",
+  "files": {
+    "linux-old.c": {
+      "revision": "50bdc4d44110acb5f45670227b16b9fbbaf08527",
+      "sha256": "2169d84cd90e4c9278962098188886a198b220aad6e74e9ae0cd970e2124c6e3",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/50bdc4d44110acb5f45670227b16b9fbbaf08527/drivers/pinctrl/pinctrl-mcp23s08.c"
+    },
+    "linux-race-fix.c": {
+      "revision": "897120d41e7afd9da435cb00041a142aeeb53c07",
+      "sha256": "d393d4293f8b560662884cf8058f6c7354568167c5476947799a2082bd881bfa",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/897120d41e7afd9da435cb00041a142aeeb53c07/drivers/pinctrl/pinctrl-mcp23s08.c"
+    },
+    "linux-complete-fix.c": {
+      "revision": "884af72c90016cfccd5717439c86b48702cbf184",
+      "sha256": "a97d31530c474c17ee28d983740322c5c357e5a58be8bd2ed3bf30574004b884",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/884af72c90016cfccd5717439c86b48702cbf184/drivers/pinctrl/pinctrl-mcp23s08.c"
+    },
+    "Linux-GPL-2.0.txt": {
+      "revision": "884af72c90016cfccd5717439c86b48702cbf184",
+      "sha256": "f6b78c087c3ebdf0f3c13415070dd480a3f35d8fc76f3d02180a407c1c812f79",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/884af72c90016cfccd5717439c86b48702cbf184/LICENSES/preferred/GPL-2.0"
+    }
+  }
+}

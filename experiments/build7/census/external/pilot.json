@@ -1,0 +1,134 @@
+{
+  "altered_recordings_detected": 4,
+  "captures": {
+    "mdio": {
+      "altered_read": "READ:  6DC6 PHYAD: 01 REGAD: 16",
+      "annotations": [
+        {
+          "decoder": "mdio",
+          "end_ns": 65700,
+          "start_ns": 1700,
+          "text": "WRITE: EDC6 PHYAD: 01 REGAD: 16"
+        },
+        {
+          "decoder": "mdio",
+          "end_ns": 130700,
+          "start_ns": 66700,
+          "text": "READ:  FFFF PHYAD: 02 REGAD: 16 ERROR"
+        },
+        {
+          "decoder": "mdio",
+          "end_ns": 195700,
+          "start_ns": 131700,
+          "text": "READ:  EDC6 PHYAD: 01 REGAD: 16"
+        },
+        {
+          "decoder": "mdio",
+          "end_ns": 260700,
+          "start_ns": 196700,
+          "text": "WRITE: C6ED PHYAD: 01 REGAD: 16"
+        },
+        {
+          "decoder": "mdio",
+          "end_ns": 325700,
+          "start_ns": 261700,
+          "text": "READ:  C6ED PHYAD: 01 REGAD: 16"
+        },
+        {
+          "decoder": "mdio",
+          "end_ns": 390700,
+          "start_ns": 326700,
+          "text": "WRITE: 0000 PHYAD: 01 REGAD: 16"
+        },
+        {
+          "decoder": "mdio",
+          "end_ns": 455700,
+          "start_ns": 391700,
+          "text": "READ:  0000 PHYAD: 01 REGAD: 16"
+        },
+        {
+          "decoder": "mdio",
+          "end_ns": 520700,
+          "start_ns": 456700,
+          "text": "WRITE: FFFF PHYAD: 01 REGAD: 16"
+        },
+        {
+          "decoder": "mdio",
+          "end_ns": 585700,
+          "start_ns": 521700,
+          "text": "READ:  FFFF PHYAD: 01 REGAD: 16"
+        }
+      ],
+      "trace_sha256": {
+        "gates": "96d50a1f5bff9c44aa3060b23461d6dcc7d62b526092e81d8ed43644784dbe03",
+        "rtl": "96d50a1f5bff9c44aa3060b23461d6dcc7d62b526092e81d8ed43644784dbe03"
+      }
+    },
+    "mdio-alt": {
+      "altered_read": "READ:  7A94 PHYAD: 01 REGAD: 16",
+      "annotations": [
+        {
+          "decoder": "mdio",
+          "end_ns": 65700,
+          "start_ns": 1700,
+          "text": "WRITE: FA94 PHYAD: 01 REGAD: 16"
+        },
+        {
+          "decoder": "mdio",
+          "end_ns": 130700,
+          "start_ns": 66700,
+          "text": "READ:  FFFF PHYAD: 02 REGAD: 16 ERROR"
+        },
+        {
+          "decoder": "mdio",
+          "end_ns": 195700,
+          "start_ns": 131700,
+          "text": "READ:  FA94 PHYAD: 01 REGAD: 16"
+        },
+        {
+          "decoder": "mdio",
+          "end_ns": 260700,
+          "start_ns": 196700,
+          "text": "WRITE: 94FA PHYAD: 01 REGAD: 16"
+        },
+        {
+          "decoder": "mdio",
+          "end_ns": 325700,
+          "start_ns": 261700,
+          "text": "READ:  94FA PHYAD: 01 REGAD: 16"
+        },
+        {
+          "decoder": "mdio",
+          "end_ns": 390700,
+          "start_ns": 326700,
+          "text": "WRITE: 0000 PHYAD: 01 REGAD: 16"
+        },
+        {
+          "decoder": "mdio",
+          "end_ns": 455700,
+          "start_ns": 391700,
+          "text": "READ:  0000 PHYAD: 01 REGAD: 16"
+        },
+        {
+          "decoder": "mdio",
+          "end_ns": 520700,
+          "start_ns": 456700,
+          "text": "WRITE: FFFF PHYAD: 01 REGAD: 16"
+        },
+        {
+          "decoder": "mdio",
+          "end_ns": 585700,
+          "start_ns": 521700,
+          "text": "READ:  FFFF PHYAD: 01 REGAD: 16"
+        }
+      ],
+      "trace_sha256": {
+        "gates": "a48899a54358514f7bbb5b8658af88d6808f53c744d322e06e85f905744d05e6",
+        "rtl": "a48899a54358514f7bbb5b8658af88d6808f53c744d322e06e85f905744d05e6"
+      }
+    }
+  },
+  "collision_rejected": true,
+  "launch_checks": 49,
+  "synthetic_swim_sync": true
+}

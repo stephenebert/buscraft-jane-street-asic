@@ -1,0 +1,826 @@
+{
+  "alternate": [
+    {
+      "ack": "node",
+      "crc": "77EB",
+      "data": "AB",
+      "fault": null,
+      "first_differing_id_bit": null,
+      "frame": 1,
+      "id": "223",
+      "start": "rx",
+      "stuffed_positions": [
+        17,
+        31,
+        38
+      ],
+      "winner": "peer"
+    },
+    {
+      "ack": "node",
+      "crc": "7BE8",
+      "data": "33",
+      "fault": null,
+      "first_differing_id_bit": 1,
+      "frame": 2,
+      "id": "155",
+      "start": "race",
+      "stuffed_positions": [
+        17,
+        31,
+        39
+      ],
+      "winner": "peer"
+    },
+    {
+      "ack": "peer",
+      "crc": "59F0",
+      "data": "0E",
+      "fault": null,
+      "first_differing_id_bit": null,
+      "frame": 3,
+      "id": "555",
+      "start": "retry",
+      "stuffed_positions": [
+        17,
+        39,
+        44
+      ],
+      "winner": "node"
+    },
+    {
+      "ack": "node",
+      "crc": "5310",
+      "data": "DC",
+      "fault": null,
+      "first_differing_id_bit": 11,
+      "frame": 4,
+      "id": "554",
+      "start": "race",
+      "stuffed_positions": [
+        15
+      ],
+      "winner": "peer"
+    },
+    {
+      "ack": "peer",
+      "crc": "2273",
+      "data": "96",
+      "fault": null,
+      "first_differing_id_bit": null,
+      "frame": 5,
+      "id": "555",
+      "start": "retry",
+      "stuffed_positions": [
+        17
+      ],
+      "winner": "node"
+    },
+    {
+      "ack": null,
+      "crc": "4314",
+      "data": "C7",
+      "fault": "bad_crc",
+      "first_differing_id_bit": null,
+      "frame": 6,
+      "id": "258",
+      "start": "rx",
+      "stuffed_positions": [
+        14
+      ],
+      "winner": "peer"
+    },
+    {
+      "ack": "peer",
+      "crc": "0F71",
+      "data": "79",
+      "fault": null,
+      "first_differing_id_bit": 2,
+      "frame": 7,
+      "id": "555",
+      "start": "race",
+      "stuffed_positions": [
+        17
+      ],
+      "winner": "node"
+    },
+    {
+      "ack": null,
+      "crc": "0F71",
+      "data": "79",
+      "fault": "no_ack",
+      "first_differing_id_bit": null,
+      "frame": 8,
+      "id": "555",
+      "start": "tx",
+      "stuffed_positions": [
+        17
+      ],
+      "winner": "node"
+    },
+    {
+      "ack": "peer",
+      "crc": "0F71",
+      "data": "79",
+      "fault": null,
+      "first_differing_id_bit": null,
+      "frame": 9,
+      "id": "555",
+      "start": "retry",
+      "stuffed_positions": [
+        17
+      ],
+      "winner": "node"
+    },
+    {
+      "ack": null,
+      "crc": "6FC0",
+      "data": "20",
+      "fault": "bad_crc",
+      "first_differing_id_bit": 3,
+      "frame": 10,
+      "id": "455",
+      "start": "race",
+      "stuffed_positions": [
+        17,
+        28,
+        37,
+        44
+      ],
+      "winner": "peer"
+    },
+    {
+      "ack": "peer",
+      "crc": "0F71",
+      "data": "79",
+      "fault": null,
+      "first_differing_id_bit": null,
+      "frame": 11,
+      "id": "555",
+      "start": "retry",
+      "stuffed_positions": [
+        17
+      ],
+      "winner": "node"
+    },
+    {
+      "ack": "node",
+      "crc": "1460",
+      "data": "08",
+      "fault": null,
+      "first_differing_id_bit": null,
+      "frame": 12,
+      "id": "123",
+      "start": "rx",
+      "stuffed_positions": [
+        17,
+        30,
+        44
+      ],
+      "winner": "peer"
+    },
+    {
+      "ack": "peer",
+      "crc": "2BFF",
+      "data": "AD",
+      "fault": null,
+      "first_differing_id_bit": null,
+      "frame": 13,
+      "id": "555",
+      "start": "tx",
+      "stuffed_positions": [
+        17,
+        38,
+        44
+      ],
+      "winner": "node"
+    }
+  ],
+  "bit_rate": 125000,
+  "clock_hz": 50000000,
+  "comparison": {
+    "alternate": {
+      "auxiliary_shifted_records": 560,
+      "bus_records": 381,
+      "max_auxiliary_shift_ps": 20000,
+      "settled_records": 4505
+    },
+    "primary": {
+      "auxiliary_shifted_records": 564,
+      "bus_records": 381,
+      "max_auxiliary_shift_ps": 20000,
+      "settled_records": 4539
+    }
+  },
+  "engines": [
+    {
+      "engine": 0,
+      "hex_sha256": "e00deffa0f0af3f9f657bf20f992867a621e6dcd23f83e41a60a455b19d93251",
+      "route": "3A98",
+      "words": 288
+    },
+    {
+      "engine": 1,
+      "hex_sha256": "b6409684043d77505161c4064cc7c04aa45a75c287e97cc0cb9924bfdce3638d",
+      "route": "BC21",
+      "words": 140
+    },
+    {
+      "engine": 2,
+      "hex_sha256": "2e0800b52b2c542e5749bee1f0ea9f9f1bb9c4223f1aa80436df4fe23502f73a",
+      "route": "076D",
+      "words": 159
+    },
+    {
+      "engine": 3,
+      "hex_sha256": "d07d1a5f7bfee967b35d1894c7f28658adc24c75530ade6d72b220fde5d5aa3b",
+      "route": "E321",
+      "words": 222
+    }
+  ],
+  "files": {
+    "../../../examples/build7/buses/can_ack.py": "7c9a9674b82ba6da1558560268147cedc17adceeaa27fbf6262de3fac707205f",
+    "../../hx711_timing/loader_tasks.vh": "de1a95e2a278dd7e83bce3975d0e4d045861162ab314e10803c958eb11b26e12",
+    "can_tb.sv": "9bc8e49a3121f72cc42cd86da3f609f97ce4d545c7c9d3b42f23695fc47579af",
+    "check.py": "4aadfd73719eb27e08a1703c3de7acdef7a2f85585a0e181d383953e067d43cd",
+    "collect.py": "c409dc93faab7a1fa869e72cfb0224e4d3dd80bae62ef0285e72703c4b7b8115",
+    "firmware.py": "05eea688be89a374e6dc909f8a23b6f7e861b3638ce1e8cd2542f23856357a41",
+    "run.py": "d987545727c35c60e572cbc5b7f3e05d02cc5965e03f6c645caff0edf0399ad3"
+  },
+  "host_crc_map_values": 256,
+  "hosted_commit": "d4c9104f1636c4fc74d7002ef7b7c588ccdb73af",
+  "netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "primary": [
+    {
+      "ack": "node",
+      "crc": "19ED",
+      "data": "11",
+      "fault": null,
+      "first_differing_id_bit": null,
+      "frame": 1,
+      "id": "223",
+      "start": "rx",
+      "stuffed_positions": [
+        17
+      ],
+      "winner": "peer"
+    },
+    {
+      "ack": "node",
+      "crc": "3AC7",
+      "data": "A1",
+      "fault": null,
+      "first_differing_id_bit": 1,
+      "frame": 2,
+      "id": "155",
+      "start": "race",
+      "stuffed_positions": [
+        17
+      ],
+      "winner": "peer"
+    },
+    {
+      "ack": "peer",
+      "crc": "37F6",
+      "data": "B4",
+      "fault": null,
+      "first_differing_id_bit": null,
+      "frame": 3,
+      "id": "555",
+      "start": "retry",
+      "stuffed_positions": [
+        17,
+        37
+      ],
+      "winner": "node"
+    },
+    {
+      "ack": "node",
+      "crc": "6767",
+      "data": "5A",
+      "fault": null,
+      "first_differing_id_bit": 11,
+      "frame": 4,
+      "id": "554",
+      "start": "race",
+      "stuffed_positions": [
+        15
+      ],
+      "winner": "peer"
+    },
+    {
+      "ack": "peer",
+      "crc": "635C",
+      "data": "04",
+      "fault": null,
+      "first_differing_id_bit": null,
+      "frame": 5,
+      "id": "555",
+      "start": "retry",
+      "stuffed_positions": [
+        17,
+        25
+      ],
+      "winner": "node"
+    },
+    {
+      "ack": null,
+      "crc": "4314",
+      "data": "C7",
+      "fault": "bad_crc",
+      "first_differing_id_bit": null,
+      "frame": 6,
+      "id": "258",
+      "start": "rx",
+      "stuffed_positions": [
+        14
+      ],
+      "winner": "peer"
+    },
+    {
+      "ack": "peer",
+      "crc": "3B06",
+      "data": "FF",
+      "fault": null,
+      "first_differing_id_bit": 2,
+      "frame": 7,
+      "id": "555",
+      "start": "race",
+      "stuffed_positions": [
+        17,
+        24,
+        41
+      ],
+      "winner": "node"
+    },
+    {
+      "ack": null,
+      "crc": "3B06",
+      "data": "FF",
+      "fault": "no_ack",
+      "first_differing_id_bit": null,
+      "frame": 8,
+      "id": "555",
+      "start": "tx",
+      "stuffed_positions": [
+        17,
+        24,
+        41
+      ],
+      "winner": "node"
+    },
+    {
+      "ack": "peer",
+      "crc": "3B06",
+      "data": "FF",
+      "fault": null,
+      "first_differing_id_bit": null,
+      "frame": 9,
+      "id": "555",
+      "start": "retry",
+      "stuffed_positions": [
+        17,
+        24,
+        41
+      ],
+      "winner": "node"
+    },
+    {
+      "ack": null,
+      "crc": "6FC0",
+      "data": "20",
+      "fault": "bad_crc",
+      "first_differing_id_bit": 3,
+      "frame": 10,
+      "id": "455",
+      "start": "race",
+      "stuffed_positions": [
+        17,
+        28,
+        37,
+        44
+      ],
+      "winner": "peer"
+    },
+    {
+      "ack": "peer",
+      "crc": "3B06",
+      "data": "FF",
+      "fault": null,
+      "first_differing_id_bit": null,
+      "frame": 11,
+      "id": "555",
+      "start": "retry",
+      "stuffed_positions": [
+        17,
+        24,
+        41
+      ],
+      "winner": "node"
+    },
+    {
+      "ack": "node",
+      "crc": "58E0",
+      "data": "CD",
+      "fault": null,
+      "first_differing_id_bit": null,
+      "frame": 12,
+      "id": "123",
+      "start": "rx",
+      "stuffed_positions": [
+        17,
+        43
+      ],
+      "winner": "peer"
+    },
+    {
+      "ack": "peer",
+      "crc": "677F",
+      "data": "68",
+      "fault": null,
+      "first_differing_id_bit": null,
+      "frame": 13,
+      "id": "555",
+      "start": "tx",
+      "stuffed_positions": [
+        17,
+        41
+      ],
+      "winner": "node"
+    }
+  ],
+  "propagation": {
+    "inputs": {
+      "RM_IHPSG13_1P_512x16_c2_bm_bist.v": "fc8a03068bc692d3db8e836446b0376a7bbf97ef1cbfda8fd1f29d77255eba01",
+      "RM_IHPSG13_1P_core_behavioral_bm_bist.v": "d0a6258f8e9c93d1d5b1f78c0a1d66f30d28b1ad8037e5e07f53d1a4e3670b12",
+      "gates.v": "047fcf6bd3ef8f2d6a6339db3b2cca13db821759f986a7747e8d762d772112d2",
+      "sg13cmos5l_stdcell.v": "485945f1b167daa68354548f46c95bdbff7d931516fc5b4edd47f2e2cd555735",
+      "sg13cmos5l_udp.v": "5491a3edf7468792b5222e7abe057e0583a407c01b2086d4fd44a55b6cf88055",
+      "sram.v": "87427252028b2c1a5257207da37d27e108e8a64408e483fae44eb2db89e07187",
+      "tt_um_stephen_ebert_flex6.nl.v": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a"
+    },
+    "views": {
+      "nom_fast_1p32V_m40C": {
+        "adapted": "84dbe656843d13c081a8a08d0b4585b979ab651164f0543bd07f278753641580",
+        "arcs": {
+          "INTERCONNECT": 62854,
+          "IOPATH": 87969
+        },
+        "omitted_macro_checks": [
+          266,
+          266,
+          266,
+          266,
+          266
+        ],
+        "original": "b7051feb85dee8e83a0734150db856049512f6438a29e37e3a388d08bf2d4197",
+        "skipped_sections": 3044
+      },
+      "nom_slow_1p08V_125C": {
+        "adapted": "d3fbc243a56fc5dad3b27919e1625870a8b2b137a16eb11ef0c407bcdeb048d7",
+        "arcs": {
+          "INTERCONNECT": 62854,
+          "IOPATH": 87969
+        },
+        "omitted_macro_checks": [
+          266,
+          266,
+          266,
+          266,
+          266
+        ],
+        "original": "8e623712a5d5d0195eeeb3ddb32a6b1ccab7752da13a0eeae891c4d17638a9ef",
+        "skipped_sections": 3044
+      },
+      "nom_typ_1p20V_25C": {
+        "adapted": "a2c7f64ad47b29aca559370467ff1e93ec5ffeb769387dcb8a82da3ad7673730",
+        "arcs": {
+          "INTERCONNECT": 62854,
+          "IOPATH": 87969
+        },
+        "omitted_macro_checks": [
+          266,
+          266,
+          266,
+          266,
+          266
+        ],
+        "original": "6fe1744f86f85780792c8693e2fc846c3356d624a4b4fcab6761eaaf8ea9fe6d",
+        "skipped_sections": 3044
+      }
+    }
+  },
+  "qualification_sha256": "078cdfc2d79274c8cb2bf43053d4be08d5007b3e6753d91bdad30ac95a5c6ef5",
+  "run_id": 47674780883,
+  "runs": {
+    "alternate-gates": {
+      "checks": {
+        "max_tx_edge_displacement_ps": 0,
+        "mutations_rejected": {
+          "drive_after_loss": "TX drove after loss or during receive",
+          "erase_first_ack": "missing or unsolicited local ACK"
+        },
+        "node_ack_offsets_ps": [
+          {
+            "assertion_ps": 390000,
+            "release_ps": 7710000
+          },
+          {
+            "assertion_ps": 360000,
+            "release_ps": 7680000
+          },
+          {
+            "assertion_ps": 360000,
+            "release_ps": 7680000
+          },
+          {
+            "assertion_ps": 340000,
+            "release_ps": 7660000
+          }
+        ],
+        "rows": 4805,
+        "starts_ps": [
+          128000000,
+          648190000,
+          1184370000,
+          1704510000,
+          2224690000,
+          2728690000,
+          3232830000,
+          3736990000,
+          4269170000,
+          4773310000,
+          5317490000,
+          5821490000,
+          6341630000
+        ]
+      },
+      "sha256": "9f58bfd7ec2d788d47caa8e969bc61633b4b6f47bcf80258481b6c8bfa0222ef"
+    },
+    "alternate-rtl": {
+      "checks": {
+        "max_tx_edge_displacement_ps": 0,
+        "mutations_rejected": {
+          "drive_after_loss": "TX drove after loss or during receive",
+          "erase_first_ack": "missing or unsolicited local ACK"
+        },
+        "node_ack_offsets_ps": [
+          {
+            "assertion_ps": 390000,
+            "release_ps": 7710000
+          },
+          {
+            "assertion_ps": 360000,
+            "release_ps": 7680000
+          },
+          {
+            "assertion_ps": 360000,
+            "release_ps": 7680000
+          },
+          {
+            "assertion_ps": 340000,
+            "release_ps": 7660000
+          }
+        ],
+        "rows": 4524,
+        "starts_ps": [
+          128000000,
+          648190000,
+          1184370000,
+          1704510000,
+          2224690000,
+          2728690000,
+          3232830000,
+          3736990000,
+          4269170000,
+          4773310000,
+          5317490000,
+          5821490000,
+          6341630000
+        ]
+      },
+      "sha256": "253b539e3c62040f7ba9151557faef17da551ed14ffc5f21afe88f084f6b3301"
+    },
+    "gates": {
+      "checks": {
+        "max_tx_edge_displacement_ps": 0,
+        "mutations_rejected": {
+          "drive_after_loss": "TX drove after loss or during receive",
+          "erase_first_ack": "missing or unsolicited local ACK"
+        },
+        "node_ack_offsets_ps": [
+          {
+            "assertion_ps": 390000,
+            "release_ps": 7710000
+          },
+          {
+            "assertion_ps": 360000,
+            "release_ps": 7680000
+          },
+          {
+            "assertion_ps": 360000,
+            "release_ps": 7680000
+          },
+          {
+            "assertion_ps": 340000,
+            "release_ps": 7660000
+          }
+        ],
+        "rows": 4829,
+        "starts_ps": [
+          128000000,
+          632190000,
+          1128370000,
+          1640510000,
+          2136690000,
+          2648690000,
+          3152830000,
+          3672990000,
+          4221170000,
+          4741310000,
+          5285490000,
+          5805490000,
+          6317630000
+        ]
+      },
+      "sha256": "74cc5d127c2c393d30fcf43943d562f1e923b493e284ed22d193ff744c5a26ea"
+    },
+    "nom_fast_1p32V_m40C": {
+      "checks": {
+        "max_tx_edge_displacement_ps": 150,
+        "mutations_rejected": {
+          "drive_after_loss": "TX drove after loss or during receive",
+          "erase_first_ack": "missing or unsolicited local ACK"
+        },
+        "node_ack_offsets_ps": [
+          {
+            "assertion_ps": 392030,
+            "release_ps": 7712100
+          },
+          {
+            "assertion_ps": 360430,
+            "release_ps": 7680500
+          },
+          {
+            "assertion_ps": 360430,
+            "release_ps": 7680500
+          },
+          {
+            "assertion_ps": 340430,
+            "release_ps": 7660500
+          }
+        ],
+        "rows": 4829,
+        "starts_ps": [
+          128000000,
+          632191600,
+          1128371600,
+          1640511600,
+          2136691600,
+          2648691600,
+          3152831600,
+          3672991600,
+          4221171600,
+          4741311600,
+          5285491600,
+          5805491600,
+          6317631600
+        ]
+      },
+      "sha256": "d6b36636a312807d5076b9c4b147e4e6348c3f6fd1decd098beb5ff43c5e7d36"
+    },
+    "nom_slow_1p08V_125C": {
+      "checks": {
+        "max_tx_edge_displacement_ps": 360,
+        "mutations_rejected": {
+          "drive_after_loss": "TX drove after loss or during receive",
+          "erase_first_ack": "missing or unsolicited local ACK"
+        },
+        "node_ack_offsets_ps": [
+          {
+            "assertion_ps": 394940,
+            "release_ps": 7715140
+          },
+          {
+            "assertion_ps": 361070,
+            "release_ps": 7681270
+          },
+          {
+            "assertion_ps": 361070,
+            "release_ps": 7681270
+          },
+          {
+            "assertion_ps": 341070,
+            "release_ps": 7661270
+          }
+        ],
+        "rows": 4829,
+        "starts_ps": [
+          128000000,
+          632193870,
+          1128373870,
+          1640513870,
+          2136693870,
+          2648693870,
+          3152833870,
+          3672993870,
+          4221173870,
+          4741313870,
+          5285493870,
+          5805493870,
+          6317633870
+        ]
+      },
+      "sha256": "2dc59c0edffe1c9dca4a4820811a3faa22cdca5b9c513ac8f28b2550bb9ae165"
+    },
+    "nom_typ_1p20V_25C": {
+      "checks": {
+        "max_tx_edge_displacement_ps": 230,
+        "mutations_rejected": {
+          "drive_after_loss": "TX drove after loss or during receive",
+          "erase_first_ack": "missing or unsolicited local ACK"
+        },
+        "node_ack_offsets_ps": [
+          {
+            "assertion_ps": 393060,
+            "release_ps": 7713190
+          },
+          {
+            "assertion_ps": 360640,
+            "release_ps": 7680770
+          },
+          {
+            "assertion_ps": 360640,
+            "release_ps": 7680770
+          },
+          {
+            "assertion_ps": 340640,
+            "release_ps": 7660770
+          }
+        ],
+        "rows": 4829,
+        "starts_ps": [
+          128000000,
+          632192420,
+          1128372420,
+          1640512420,
+          2136692420,
+          2648692420,
+          3152832420,
+          3672992420,
+          4221172420,
+          4741312420,
+          5285492420,
+          5805492420,
+          6317632420
+        ]
+      },
+      "sha256": "c342f9add3b2821ce84f7210649e5b22fb95521fd34d0782f4c82ae998652c0c"
+    },
+    "rtl": {
+      "checks": {
+        "max_tx_edge_displacement_ps": 0,
+        "mutations_rejected": {
+          "drive_after_loss": "TX drove after loss or during receive",
+          "erase_first_ack": "missing or unsolicited local ACK"
+        },
+        "node_ack_offsets_ps": [
+          {
+            "assertion_ps": 390000,
+            "release_ps": 7710000
+          },
+          {
+            "assertion_ps": 360000,
+            "release_ps": 7680000
+          },
+          {
+            "assertion_ps": 360000,
+            "release_ps": 7680000
+          },
+          {
+            "assertion_ps": 340000,
+            "release_ps": 7660000
+          }
+        ],
+        "rows": 4558,
+        "starts_ps": [
+          128000000,
+          632190000,
+          1128370000,
+          1640510000,
+          2136690000,
+          2648690000,
+          3152830000,
+          3672990000,
+          4221170000,
+          4741310000,
+          5285490000,
+          5805490000,
+          6317630000
+        ]
+      },
+      "sha256": "3230f41d506ddfcbb1233cc42340dd21add79aec5cfd783c2e4cc52fa32ecc85"
+    }
+  },
+  "simulator": "Icarus Verilog runtime version 14.0 (devel) (s20260301-474-g5591c2dde-dirty)"
+}

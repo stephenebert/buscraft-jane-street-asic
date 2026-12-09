@@ -1,0 +1,308 @@
+{
+  "schema": "mcp23017-autonomous-plan-v1",
+  "date": "2026-10-03",
+  "question": "Can the unchanged programmable ASIC trigger a legal GPIO event during an ordinary serial read, causing the authentic old IRQ handler to lose the event while the complete repair delivers it?",
+  "chip_role": "Autonomous GPIO stimulus beside an external peripheral, not an on-chip MCP23017 model.",
+  "device_role": "Separate bounded behavioral MCP23017 peer: BANK=0, sequential two-byte reads, GPA0 change interrupts only, Port B inactive, active-low IRQ, no clock stretching.",
+  "preconditions": "Configured device and driver start with GPIO=0 and cached_gpio=0; INTCAP initial value is an explicit fixture value, not a claimed power-on reset value. Device configuration and the Linux IRQ core are outside the test.",
+  "service_fixture": "Initial service represents another device on the shared level IRQ. Thereafter at most one extra invocation requires actual pending expander IRQ and unlocked handler. Native C excerpts are unchanged; mutex and transport are explicit shims.",
+  "variants": [
+    "old",
+    "race_fix",
+    "complete_fix"
+  ],
+  "conditions": [
+    "no_event",
+    "before_handler",
+    "during_intfb"
+  ],
+  "half_period_clocks": [
+    100,
+    26
+  ],
+  "phase_ps": [
+    0,
+    25000
+  ],
+  "core_period_ps": 50000,
+  "case_count": 36,
+  "trigger": "Match address 0x40 and pointer 0x0e, then repeated START/address 0x41 and ACKs; count Port A bits and ACK then three Port B bits, assert GPA0 and hold. No host command after arming.",
+  "required_outcomes": {
+    "no_event": "All deliver zero. Old and complete fix return unlocked; intermediate race fix retains its authentic lock leak.",
+    "before_handler": "All deliver one, clear pending IRQ and unlock.",
+    "during_intfb": "First serialized INTF word is zero. Old clears late event without delivery; complete fix preserves IRQ after first return then delivers exactly once. Intermediate fix retains pending IRQ and locked mutex."
+  },
+  "wire_requirements": [
+    "Decode full START/address/pointer/repeated START/address/two data bytes/ACK/NACK/STOP and match each native read result.",
+    "Late GPIO event follows all INTFA bits and occurs during INTFB, avoiding undocumented within-byte INTF snapshot semantics.",
+    "ASIC drives only GPA0, never SDA/SCL/IRQ. Peer drives only SDA/IRQ, never SCL. Controller has fixed ordinary bus cadence with no debugger-added holds.",
+    "Input-to-IRQ delay at most 600 ns; INTCAPA/GPIOA clear at final-data-bit falling edge within 600 ns. Port B reads do not clear Port A.",
+    "Record and reject host command/data/reset/enable changes after arming and before final observation. No ASIC fault or watchdog expiry.",
+    "Event remains asserted until after final observation. No physical, analog, full-device or full-Linux claim.",
+    "At half period 100 clocks, HIGH >= 4000 ns and LOW >= 4700 ns; at 26 clocks, HIGH >= 600 ns and LOW >= 1300 ns. Actual byte-boundary LOW may be longer. The fast cadence is approximately 384.6 kHz, not 400 kHz."
+  ],
+  "comparator": "Ordinary event-aware pin stimulus with the same peer and source can reproduce this ordering. No exclusive capability or diagnosis-speed advantage is expected or claimed by this correctness gate.",
+  "rejection": "Do not promote the application if authentic old/fixed outcomes do not separate, if the event needs a host decision or bus pause, if the event occurs in ambiguous INTFA timing, or if independent wire audit disagrees. Preserve failed runs. Harness repairs require a fresh output and the unchanged matrix; do not retune expected outcomes.",
+  "limits": [
+    "Behavioral peripheral, not measured MCP23017 silicon",
+    "Handler excerpts, not full kernel",
+    "No physical board or comparative user study",
+    "No new bug discovery or new general event-trigger primitive"
+  ],
+  "cases": [
+    {
+      "id": "old-no_event-h100-p0",
+      "variant": "old",
+      "condition": "no_event",
+      "half_period_clocks": 100,
+      "phase_ns": 0.0
+    },
+    {
+      "id": "old-no_event-h100-p25000",
+      "variant": "old",
+      "condition": "no_event",
+      "half_period_clocks": 100,
+      "phase_ns": 25.0
+    },
+    {
+      "id": "old-no_event-h26-p0",
+      "variant": "old",
+      "condition": "no_event",
+      "half_period_clocks": 26,
+      "phase_ns": 0.0
+    },
+    {
+      "id": "old-no_event-h26-p25000",
+      "variant": "old",
+      "condition": "no_event",
+      "half_period_clocks": 26,
+      "phase_ns": 25.0
+    },
+    {
+      "id": "old-before_handler-h100-p0",
+      "variant": "old",
+      "condition": "before_handler",
+      "half_period_clocks": 100,
+      "phase_ns": 0.0
+    },
+    {
+      "id": "old-before_handler-h100-p25000",
+      "variant": "old",
+      "condition": "before_handler",
+      "half_period_clocks": 100,
+      "phase_ns": 25.0
+    },
+    {
+      "id": "old-before_handler-h26-p0",
+      "variant": "old",
+      "condition": "before_handler",
+      "half_period_clocks": 26,
+      "phase_ns": 0.0
+    },
+    {
+      "id": "old-before_handler-h26-p25000",
+      "variant": "old",
+      "condition": "before_handler",
+      "half_period_clocks": 26,
+      "phase_ns": 25.0
+    },
+    {
+      "id": "old-during_intfb-h100-p0",
+      "variant": "old",
+      "condition": "during_intfb",
+      "half_period_clocks": 100,
+      "phase_ns": 0.0
+    },
+    {
+      "id": "old-during_intfb-h100-p25000",
+      "variant": "old",
+      "condition": "during_intfb",
+      "half_period_clocks": 100,
+      "phase_ns": 25.0
+    },
+    {
+      "id": "old-during_intfb-h26-p0",
+      "variant": "old",
+      "condition": "during_intfb",
+      "half_period_clocks": 26,
+      "phase_ns": 0.0
+    },
+    {
+      "id": "old-during_intfb-h26-p25000",
+      "variant": "old",
+      "condition": "during_intfb",
+      "half_period_clocks": 26,
+      "phase_ns": 25.0
+    },
+    {
+      "id": "race_fix-no_event-h100-p0",
+      "variant": "race_fix",
+      "condition": "no_event",
+      "half_period_clocks": 100,
+      "phase_ns": 0.0
+    },
+    {
+      "id": "race_fix-no_event-h100-p25000",
+      "variant": "race_fix",
+      "condition": "no_event",
+      "half_period_clocks": 100,
+      "phase_ns": 25.0
+    },
+    {
+      "id": "race_fix-no_event-h26-p0",
+      "variant": "race_fix",
+      "condition": "no_event",
+      "half_period_clocks": 26,
+      "phase_ns": 0.0
+    },
+    {
+      "id": "race_fix-no_event-h26-p25000",
+      "variant": "race_fix",
+      "condition": "no_event",
+      "half_period_clocks": 26,
+      "phase_ns": 25.0
+    },
+    {
+      "id": "race_fix-before_handler-h100-p0",
+      "variant": "race_fix",
+      "condition": "before_handler",
+      "half_period_clocks": 100,
+      "phase_ns": 0.0
+    },
+    {
+      "id": "race_fix-before_handler-h100-p25000",
+      "variant": "race_fix",
+      "condition": "before_handler",
+      "half_period_clocks": 100,
+      "phase_ns": 25.0
+    },
+    {
+      "id": "race_fix-before_handler-h26-p0",
+      "variant": "race_fix",
+      "condition": "before_handler",
+      "half_period_clocks": 26,
+      "phase_ns": 0.0
+    },
+    {
+      "id": "race_fix-before_handler-h26-p25000",
+      "variant": "race_fix",
+      "condition": "before_handler",
+      "half_period_clocks": 26,
+      "phase_ns": 25.0
+    },
+    {
+      "id": "race_fix-during_intfb-h100-p0",
+      "variant": "race_fix",
+      "condition": "during_intfb",
+      "half_period_clocks": 100,
+      "phase_ns": 0.0
+    },
+    {
+      "id": "race_fix-during_intfb-h100-p25000",
+      "variant": "race_fix",
+      "condition": "during_intfb",
+      "half_period_clocks": 100,
+      "phase_ns": 25.0
+    },
+    {
+      "id": "race_fix-during_intfb-h26-p0",
+      "variant": "race_fix",
+      "condition": "during_intfb",
+      "half_period_clocks": 26,
+      "phase_ns": 0.0
+    },
+    {
+      "id": "race_fix-during_intfb-h26-p25000",
+      "variant": "race_fix",
+      "condition": "during_intfb",
+      "half_period_clocks": 26,
+      "phase_ns": 25.0
+    },
+    {
+      "id": "complete_fix-no_event-h100-p0",
+      "variant": "complete_fix",
+      "condition": "no_event",
+      "half_period_clocks": 100,
+      "phase_ns": 0.0
+    },
+    {
+      "id": "complete_fix-no_event-h100-p25000",
+      "variant": "complete_fix",
+      "condition": "no_event",
+      "half_period_clocks": 100,
+      "phase_ns": 25.0
+    },
+    {
+      "id": "complete_fix-no_event-h26-p0",
+      "variant": "complete_fix",
+      "condition": "no_event",
+      "half_period_clocks": 26,
+      "phase_ns": 0.0
+    },
+    {
+      "id": "complete_fix-no_event-h26-p25000",
+      "variant": "complete_fix",
+      "condition": "no_event",
+      "half_period_clocks": 26,
+      "phase_ns": 25.0
+    },
+    {
+      "id": "complete_fix-before_handler-h100-p0",
+      "variant": "complete_fix",
+      "condition": "before_handler",
+      "half_period_clocks": 100,
+      "phase_ns": 0.0
+    },
+    {
+      "id": "complete_fix-before_handler-h100-p25000",
+      "variant": "complete_fix",
+      "condition": "before_handler",
+      "half_period_clocks": 100,
+      "phase_ns": 25.0
+    },
+    {
+      "id": "complete_fix-before_handler-h26-p0",
+      "variant": "complete_fix",
+      "condition": "before_handler",
+      "half_period_clocks": 26,
+      "phase_ns": 0.0
+    },
+    {
+      "id": "complete_fix-before_handler-h26-p25000",
+      "variant": "complete_fix",
+      "condition": "before_handler",
+      "half_period_clocks": 26,
+      "phase_ns": 25.0
+    },
+    {
+      "id": "complete_fix-during_intfb-h100-p0",
+      "variant": "complete_fix",
+      "condition": "during_intfb",
+      "half_period_clocks": 100,
+      "phase_ns": 0.0
+    },
+    {
+      "id": "complete_fix-during_intfb-h100-p25000",
+      "variant": "complete_fix",
+      "condition": "during_intfb",
+      "half_period_clocks": 100,
+      "phase_ns": 25.0
+    },
+    {
+      "id": "complete_fix-during_intfb-h26-p0",
+      "variant": "complete_fix",
+      "condition": "during_intfb",
+      "half_period_clocks": 26,
+      "phase_ns": 0.0
+    },
+    {
+      "id": "complete_fix-during_intfb-h26-p25000",
+      "variant": "complete_fix",
+      "condition": "during_intfb",
+      "half_period_clocks": 26,
+      "phase_ns": 25.0
+    }
+  ],
+  "peer_initial_capture": 165,
+  "between_register_and_query_idle_clocks": 100
+}

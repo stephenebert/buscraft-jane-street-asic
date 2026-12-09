@@ -1,0 +1,91 @@
+[
+  {
+    "name": "fixture-build",
+    "command": [
+      "make",
+      "-C",
+      "/kernel-work/build",
+      "ARCH=arm64",
+      "M=/work/build/flex-race-01/fixture-source/race_window",
+      "modules"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "guest-build",
+    "command": [
+      "gcc",
+      "-static",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "/work/experiments/race_window/guest.c",
+      "/work/experiments/linux_physical_profile/outputs.c",
+      "-Wl,--wrap=ioctl",
+      "-o",
+      "/work/build/flex-race-01/guest"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "matrix",
+    "command": [
+      "/usr/local/bin/python3",
+      "-B",
+      "-m",
+      "experiments.race_window.run",
+      "--output",
+      "/work/build/flex-race-01/matrix",
+      "--artifacts",
+      "/inputs",
+      "--fixture",
+      "/work/build/flex-race-01/kernel_fixture.ko",
+      "--guest",
+      "/work/build/flex-race-01/guest",
+      "--hardware-profile",
+      "flex-v2",
+      "--engine",
+      "0",
+      "--plan",
+      "/work/experiments/race_window/plan.json",
+      "--frozen-plan",
+      "/work/build/flex-race-01/freeze.json",
+      "--jobs",
+      "2",
+      "--timeout",
+      "240"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "original-audit",
+    "command": [
+      "/usr/local/bin/python3",
+      "-B",
+      "-m",
+      "experiments.race_window.audit",
+      "/work/build/flex-race-01/matrix",
+      "--output",
+      "/work/build/flex-race-01/original-audit.json"
+    ],
+    "exit_code": 1
+  },
+  {
+    "name": "console-adapter-audit-and-controls",
+    "command": [
+      "/usr/local/bin/python3",
+      "-B",
+      "-m",
+      "experiments.race_window.audit_console",
+      "/work/build/flex-race-01/matrix",
+      "--original-report",
+      "/work/build/flex-race-01/original-audit.json",
+      "--output",
+      "/work/build/flex-race-01/audit.json",
+      "--controls-output",
+      "/work/build/flex-race-01/controls.json"
+    ],
+    "exit_code": 0
+  }
+]

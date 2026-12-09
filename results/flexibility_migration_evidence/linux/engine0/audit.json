@@ -1,0 +1,368 @@
+{
+  "schema": "full-linux-rtl-audit-v1",
+  "status": "passed",
+  "hardware_profile": "flex-v2",
+  "engine": 0,
+  "cases": [
+    {
+      "variant": "old",
+      "condition": "none",
+      "hardware_profile": "flex-v2",
+      "engine": 0,
+      "notifications": 0,
+      "mutex_read_completed": true,
+      "parent_irqs": 1,
+      "pending_irq": 0,
+      "configuration_transfers": 9,
+      "handler_reads": [
+        {
+          "pointer": 14,
+          "data": [
+            0,
+            0
+          ]
+        },
+        {
+          "pointer": 16,
+          "data": [
+            0,
+            0
+          ]
+        },
+        {
+          "pointer": 18,
+          "data": [
+            0,
+            0
+          ]
+        }
+      ],
+      "observed_frames": 17,
+      "public_pin_rows": 1259,
+      "actual_loaded_words": 4,
+      "event_time_ps": null,
+      "evidence_sha256": {
+        "console.log": "ceead7841f2baa2b3b0d490c0cd4203784b91eefbd6b1a21d00f323a6a9e1447",
+        "wire/observations.json": "2b82fd5136e1d5bffdc8bf618fca9cb095f93d1799819ca6749f5ba18313d05e",
+        "execution.json": "7f4e3b6cd48f8c2f7e24f04c64a90a233a921c950113356f2a144942b4199f89"
+      }
+    },
+    {
+      "variant": "old",
+      "condition": "before",
+      "hardware_profile": "flex-v2",
+      "engine": 0,
+      "notifications": 1,
+      "mutex_read_completed": true,
+      "parent_irqs": 1,
+      "pending_irq": 0,
+      "configuration_transfers": 9,
+      "handler_reads": [
+        {
+          "pointer": 14,
+          "data": [
+            1,
+            0
+          ]
+        },
+        {
+          "pointer": 16,
+          "data": [
+            1,
+            0
+          ]
+        },
+        {
+          "pointer": 18,
+          "data": [
+            1,
+            0
+          ]
+        }
+      ],
+      "observed_frames": 17,
+      "public_pin_rows": 1278,
+      "actual_loaded_words": 5,
+      "event_time_ps": 3790925003,
+      "evidence_sha256": {
+        "console.log": "ef4680d793de6e7ba64e677a42eaaead1f9b17b675f08365df5e52c1a1a2b852",
+        "wire/observations.json": "c53de53d978bffb353fa43311687539c8f3b797e61d368b0ba9ed812fdb3e4ff",
+        "execution.json": "c92debd1541191beb54729dc7abd9d0c805136f963837543d8fad93248662277"
+      }
+    },
+    {
+      "variant": "old",
+      "condition": "late",
+      "hardware_profile": "flex-v2",
+      "engine": 0,
+      "notifications": 0,
+      "mutex_read_completed": true,
+      "parent_irqs": 1,
+      "pending_irq": 0,
+      "configuration_transfers": 9,
+      "handler_reads": [
+        {
+          "pointer": 14,
+          "data": [
+            0,
+            0
+          ]
+        },
+        {
+          "pointer": 16,
+          "data": [
+            1,
+            0
+          ]
+        },
+        {
+          "pointer": 18,
+          "data": [
+            1,
+            0
+          ]
+        }
+      ],
+      "observed_frames": 17,
+      "public_pin_rows": 2340,
+      "actual_loaded_words": 64,
+      "event_time_ps": 4339475003,
+      "evidence_sha256": {
+        "console.log": "43a091908c34ab4dd6e1d98b1d9af1a6b9962f9e2d249962f185689612765fdb",
+        "wire/observations.json": "f459f07063d502ff7f7a196baaf90518a8351c5698b86e22511b046cff0554a8",
+        "execution.json": "15a0fe226d6311ca0ff201c88e804f4d1554bb5828c9083b0ba3c04ccf8f132d"
+      }
+    },
+    {
+      "variant": "race_fix",
+      "condition": "none",
+      "hardware_profile": "flex-v2",
+      "engine": 0,
+      "notifications": 0,
+      "mutex_read_completed": false,
+      "parent_irqs": 1,
+      "pending_irq": 0,
+      "configuration_transfers": 9,
+      "handler_reads": [
+        {
+          "pointer": 14,
+          "data": [
+            0,
+            0
+          ]
+        }
+      ],
+      "observed_frames": 11,
+      "public_pin_rows": 953,
+      "actual_loaded_words": 4,
+      "event_time_ps": null,
+      "evidence_sha256": {
+        "console.log": "556c9aced1a8f5d6ee670ad551f84341f52b4d93bb12358bcada27291fbb5a5a",
+        "wire/observations.json": "01d7dd982210e5b7b8af91affdcf795a9675121722602ccd9a2d16b0595a6239",
+        "execution.json": "054c478c624550e8ac58fdfe252f2e9545abe44ede0d3e2e46700424aeefccdc"
+      }
+    },
+    {
+      "variant": "race_fix",
+      "condition": "before",
+      "hardware_profile": "flex-v2",
+      "engine": 0,
+      "notifications": 1,
+      "mutex_read_completed": true,
+      "parent_irqs": 1,
+      "pending_irq": 0,
+      "configuration_transfers": 9,
+      "handler_reads": [
+        {
+          "pointer": 14,
+          "data": [
+            1,
+            0
+          ]
+        },
+        {
+          "pointer": 16,
+          "data": [
+            1,
+            0
+          ]
+        },
+        {
+          "pointer": 18,
+          "data": [
+            1,
+            0
+          ]
+        }
+      ],
+      "observed_frames": 17,
+      "public_pin_rows": 1278,
+      "actual_loaded_words": 5,
+      "event_time_ps": 3790925003,
+      "evidence_sha256": {
+        "console.log": "abe7943df091a5c002401bcf4668500dbf566315bbdfd17d431517d3aee46fd8",
+        "wire/observations.json": "c53de53d978bffb353fa43311687539c8f3b797e61d368b0ba9ed812fdb3e4ff",
+        "execution.json": "67b81f98bfb89dfcb06ab370013bf5f022322ca01fca0998a969871a9bc3a742"
+      }
+    },
+    {
+      "variant": "race_fix",
+      "condition": "late",
+      "hardware_profile": "flex-v2",
+      "engine": 0,
+      "notifications": 0,
+      "mutex_read_completed": false,
+      "parent_irqs": 2,
+      "pending_irq": 1,
+      "configuration_transfers": 9,
+      "handler_reads": [
+        {
+          "pointer": 14,
+          "data": [
+            0,
+            0
+          ]
+        }
+      ],
+      "observed_frames": 11,
+      "public_pin_rows": 2034,
+      "actual_loaded_words": 64,
+      "event_time_ps": 4339475003,
+      "evidence_sha256": {
+        "console.log": "f7279fdf29e571d1e4c892dd7729c23a26a997ff77da047083a4dd1da4519cf2",
+        "wire/observations.json": "99fe90605a003d6addcdcdad39c282e639cf5b87c669d68b0d08934764c4c622",
+        "execution.json": "3b0991b03e8b60cec3127f9e429037b2de6553a58c1dceb8651db7c3083cec33"
+      }
+    },
+    {
+      "variant": "complete_fix",
+      "condition": "none",
+      "hardware_profile": "flex-v2",
+      "engine": 0,
+      "notifications": 0,
+      "mutex_read_completed": true,
+      "parent_irqs": 1,
+      "pending_irq": 0,
+      "configuration_transfers": 9,
+      "handler_reads": [
+        {
+          "pointer": 14,
+          "data": [
+            0,
+            0
+          ]
+        }
+      ],
+      "observed_frames": 13,
+      "public_pin_rows": 1055,
+      "actual_loaded_words": 4,
+      "event_time_ps": null,
+      "evidence_sha256": {
+        "console.log": "2be784b8bccb6529952b6f85d9417fcdc11beddf32fd963bf33b0bb3ae974505",
+        "wire/observations.json": "3145cda51dc9ce4f31ccbf8dedd118ca7ab44d1957e7f860c50ecf70566d3257",
+        "execution.json": "593e659d122817a1d5e79343284d70751551231a6101eb13b76e6e53441ff4b7"
+      }
+    },
+    {
+      "variant": "complete_fix",
+      "condition": "before",
+      "hardware_profile": "flex-v2",
+      "engine": 0,
+      "notifications": 1,
+      "mutex_read_completed": true,
+      "parent_irqs": 1,
+      "pending_irq": 0,
+      "configuration_transfers": 9,
+      "handler_reads": [
+        {
+          "pointer": 14,
+          "data": [
+            1,
+            0
+          ]
+        },
+        {
+          "pointer": 16,
+          "data": [
+            1,
+            0
+          ]
+        },
+        {
+          "pointer": 18,
+          "data": [
+            1,
+            0
+          ]
+        }
+      ],
+      "observed_frames": 17,
+      "public_pin_rows": 1278,
+      "actual_loaded_words": 5,
+      "event_time_ps": 3790925003,
+      "evidence_sha256": {
+        "console.log": "2836448813e15923cd12c9b91f4032be34d9849f8734e1275bf28e5cef1a992c",
+        "wire/observations.json": "c53de53d978bffb353fa43311687539c8f3b797e61d368b0ba9ed812fdb3e4ff",
+        "execution.json": "a7479dced534b70228862c2ac90680fb69b0ce4d3f118624d9a5603c69326cd7"
+      }
+    },
+    {
+      "variant": "complete_fix",
+      "condition": "late",
+      "hardware_profile": "flex-v2",
+      "engine": 0,
+      "notifications": 1,
+      "mutex_read_completed": true,
+      "parent_irqs": 2,
+      "pending_irq": 0,
+      "configuration_transfers": 9,
+      "handler_reads": [
+        {
+          "pointer": 14,
+          "data": [
+            0,
+            0
+          ]
+        },
+        {
+          "pointer": 14,
+          "data": [
+            1,
+            0
+          ]
+        },
+        {
+          "pointer": 16,
+          "data": [
+            1,
+            0
+          ]
+        },
+        {
+          "pointer": 18,
+          "data": [
+            1,
+            0
+          ]
+        }
+      ],
+      "observed_frames": 19,
+      "public_pin_rows": 2442,
+      "actual_loaded_words": 64,
+      "event_time_ps": 4339475003,
+      "evidence_sha256": {
+        "console.log": "4a39b4b74acae2767fb6829fb07ea39bdf2f22c75f9977a2baa129b5d9562e59",
+        "wire/observations.json": "3b5c9a0a5a4856c56931604c15fc09161974f4e5455ded0e5ed7b4ac1cd3539b",
+        "execution.json": "9e6e26e5e2286418e49f95d2356b0d93b46da2cd7d1d707980937acddf42492b"
+      }
+    }
+  ],
+  "scope": "Complete Linux driver and real IRQ/userspace execution coupled to actual RTL; ideal virtual peripheral and explicitly decoupled time.",
+  "not_established": [
+    "physical Linux board",
+    "manufactured silicon",
+    "calibrated timing across guest and chip",
+    "all traffic or schedules",
+    "human preference"
+  ]
+}

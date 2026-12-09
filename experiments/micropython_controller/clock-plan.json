@@ -1,0 +1,39 @@
+{
+  "schema": "final-8x4-clock-controller-plan-v2",
+  "date": "2026-11-24",
+  "base_plan": "experiments/micropython_controller/plan.json",
+  "base_plan_sha256": "695eff80ad5d63c7522a0c2e3f412d414c61cac157c82bf475a526c78a9041a6",
+  "clock_profile": "experimental-40mhz-v1",
+  "frequency_hz": 40000000,
+  "core_period_ps": 25000,
+  "active_limit_us": 24000,
+  "watchdog_us": 26208,
+  "additional_cases": [
+    "profile_deadline_before_watchdog"
+  ],
+  "case_count": 14,
+  "qualification": [
+    "CPython",
+    "reviewed MicroPython Unix256KiB",
+    "reviewed MicroPython Unix128KiB"
+  ],
+  "acceptance": [
+    "The public clock advances one cycle per 25 ns while PWM is enabled.",
+    "Every 40 MHz controller identity receipt specifies the clock profile, frequency and deadline.",
+    "With no event after 24.1 ms, the controller rejects the trial at its 24 ms deadline while hardware still runs before its 26.208 ms watchdog.",
+    "UART uses 256 core clocks per bit. Output edges decode to a 6.4 us bit period during both SPI sensor frames.",
+    "All 13 base cases pass. Both clock profiles compile the same three frozen production RTL files."
+  ],
+  "limits": [
+    "Historical 20 MHz and 40 MHz recordings retain their original RTL identities.",
+    "Digital RTL fixture, not routed/SDF timing or silicon qualification.",
+    "Unix interpreter with250ns modeled API operations is not an RP2040 CPU/USB latency model.",
+    "Pinned SDK chooses80MHz RP2040 CPU for40MHz project PWM versus120MHz CPU for20MHz; this fixture does not qualify that physical scheduling."
+  ],
+  "rtl_revision": "final-8x4-build-4",
+  "compiled_production_files": [
+    "src/flex_core.v",
+    "src/flex_loader.v",
+    "src/flex_top.v"
+  ]
+}

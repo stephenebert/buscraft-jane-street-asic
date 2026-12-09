@@ -1,0 +1,47 @@
+{
+  "schema": "spi-recovery-routed-restoration-v1",
+  "status": "passed",
+  "evidence_sha256": "dc575dd483703f14b67b05add1ce7c738fd027fa535873f6bc681a93814e49f2",
+  "summary_sha256": "e2bd166b336d65aa1cfe871e5a241fbcd3d96c2861b5e2c47c5c935bc27e7054",
+  "verified_archive_files": 1366,
+  "source_files_verified": 19,
+  "current_production_rtl_matches": true,
+  "current_source_differences": {
+    "NOTICE": {
+      "captured_sha256": "713382af35a8ab1eb5615e5747a205e787abdc2ea019875515ec1b804a1c7d3b",
+      "current_sha256": "f5ff2a41e38db7a6ce7401ace1c62d3ec40b061c79d04eae946b9c895a0a859c"
+    },
+    "tools/protocol_program.py": {
+      "captured_sha256": "c464e838dddcd0b67448f6b59bd59886baa15974688a1670d935a101a5cedf51",
+      "current_sha256": "d4dd09cd497a12d2b757168dca2f8775b53990b6d5e5b586f80883c939d63da1"
+    }
+  },
+  "current_helpers_executed": false,
+  "qualified_netlist_sha256": "a2e9e592a68e114d3f5daf34e1c95585e80f6bb964d04e5b526b6b6575c2d061",
+  "cell_models_verified": 3,
+  "raw_runs_reaudited_per_implementation": 47,
+  "uart_pairs_reaudited_per_implementation": 8,
+  "exact_public_trace_pairs": 55,
+  "raw_byte_identical_pairs": 55,
+  "acceptance_per_implementation": {
+    "rtl": {
+      "runs": 8,
+      "cases": 3072,
+      "complete_echoes": 2552,
+      "worst_release_observed_ns": 399,
+      "uart_frames_concurrent": 3184,
+      "uart_frames_isolated": 3184
+    },
+    "gates": {
+      "runs": 8,
+      "cases": 3072,
+      "complete_echoes": 2552,
+      "worst_release_observed_ns": 399,
+      "uart_frames_concurrent": 3184,
+      "uart_frames_isolated": 3184
+    }
+  },
+  "simulation_rerun": false,
+  "physical_flow_rerun": false,
+  "scope": "Verified retained archive and source bindings, regenerated captured stimulus and re-audited raw public observations. Current helper differences are reported, not executed or qualified; no simulator or physical flow executed."
+}

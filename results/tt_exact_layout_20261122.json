@@ -1,0 +1,223 @@
+{
+  "schema": "buscraft-exact-8x4-tinytapeout-review-v1",
+  "id": 45071088536,
+  "head_sha": "0c2e361c05c43bf7b45f55fbfb5206d6c0064ac0",
+  "run_attempt": 1,
+  "html_url": "https://github.com/stephenebert/buscraft/actions/runs/45071088536",
+  "status": "completed",
+  "conclusion": "success",
+  "jobs": {
+    "layout_asset": {
+      "result": "success",
+      "job_id": 137357962344,
+      "started_at": "2026-11-22T21:15:41Z",
+      "completed_at": "2026-11-22T21:15:57Z"
+    },
+    "gds": {
+      "result": "success",
+      "job_id": 137358052959,
+      "started_at": "2026-11-22T21:15:59Z",
+      "completed_at": "2026-11-22T21:18:44Z"
+    },
+    "precheck": {
+      "result": "success",
+      "job_id": 137358884772,
+      "started_at": "2026-11-22T21:18:47Z",
+      "completed_at": "2026-11-22T22:14:30Z"
+    }
+  },
+  "activity": "Official custom GDS packaging of a locally hardened layout and hosted official precheck.",
+  "artifacts": {
+    "precheck_reports": {
+      "id": 14775661045,
+      "size_in_bytes": 6888,
+      "digest": "sha256:93c0657874a2f3225de1b8b444c3d8e18f53a870fd248da49f79a245e79e975d"
+    },
+    "reviewed-layout": {
+      "id": 14773531740,
+      "size_in_bytes": 17884744,
+      "digest": "sha256:37abb068b3ee4cedec973fe9ddf2cc5e2c649698127778202070c27639c3f1a9"
+    },
+    "gds_render": {
+      "id": 14773356604,
+      "size_in_bytes": 17253820,
+      "digest": "sha256:dd2a9f8ab4a76c7057190d6d5a22d5ee775b5ce2f23ba2969bf0b267ba5beb20"
+    },
+    "tt_submission": {
+      "id": 14773101946,
+      "size_in_bytes": 5613430,
+      "digest": "sha256:0a77668086664a4760529f7acc080d4828791194d374db365c1dbc06b770e11f"
+    }
+  },
+  "workflow_pins": {
+    "tt-gds-action": "e7a50f8f46f9f8df4b2c9935bfeb1cbc6b6ae4f6",
+    "tt-support-tools": "0922544e6c7f6126047c3fba720b0437fa32a1b8",
+    "precheck_ihp_pdk": "89d42ee6d2fd9b50b86a1aada6fee6673c3e6008"
+  },
+  "archive": {
+    "release": "buscraft-review-8x4-2026-11-20",
+    "asset": "buscraft-8x4-layout.tar.gz",
+    "sha256": "e7f2f9c21c5e126081c28f2a4ffa2e98a9ad64427e10b49de09f31b8b915dc71",
+    "release_fabrication_source": "aaa84f5ec843263c904763b2558dfcdc01c125e6"
+  },
+  "received_views_sha256": {
+    ".gds": "e7d6eeac3574ed37b21dac4cc7f1f929cc2e481646013d9e5e9e9fb9b6b787e5",
+    ".lef": "0216e913a751279e3a8dffd58622af4ce6824fa103d67e099d036f375cadf0ad",
+    ".oas": "68b5e22f55fee21bcd9f366d17b7d39244b62e9a523712811c4a5f1e49678f3b",
+    ".v": "440b56f90a1263222de0717d242922063084ef7611dd86c9cfddf9b3eb7936de"
+  },
+  "package_commit": {
+    "app": "custom_gds action",
+    "repo": "https://github.com/stephenebert/buscraft",
+    "commit": "0c2e361c05c43bf7b45f55fbfb5206d6c0064ac0",
+    "workflow_url": "https://github.com/stephenebert/buscraft/actions/runs/45071088536"
+  },
+  "package_pdk": {
+    "PDK": "ihp-sg13cmos5l"
+  },
+  "independent_transfer_check": {
+    "GDS_LEF_netlist": "byte-identical to the reviewed release",
+    "corrupted_GDS_control": "rejected when one byte was changed"
+  },
+  "local_functional_gate_retest": {
+    "status": "passed",
+    "mode": "functional, no SDF",
+    "cases": [
+      "both_engines_reach_upper_half_and_final_word",
+      "stopped_clock_reset_invalidates_both_programs",
+      "peer_loading_pause_and_fault_do_not_change_running_trace",
+      "routes_permissions_and_conflict_preserve_peer",
+      "stopped_clock_reset_restores_default_routes",
+      "byte_operations_and_clock_contract"
+    ],
+    "netlist_sha256": "440b56f90a1263222de0717d242922063084ef7611dd86c9cfddf9b3eb7936de",
+    "xml_sha256": "c3e811073f68467ced99c4fcdc96a0fbc20be55a0eb272f66858422d0ee8d483"
+  },
+  "independent_local_precheck": {
+    "checks": [
+      "Analog pin check",
+      "Boundary check",
+      "Cell name check",
+      "KLayout Checks",
+      "KLayout SG13CMOS5L DRC",
+      "KLayout pin label overlapping drawing",
+      "KLayout zero area",
+      "Layer check",
+      "Pin check",
+      "Verilog syntax check"
+    ],
+    "counts": {
+      "errors": 0,
+      "failures": 0,
+      "passed": 10,
+      "skipped": 0
+    },
+    "xml_sha256": "10cf5e446b5851918aaafda4350ee727fc66fad0970851ad88d031199b71a9c7"
+  },
+  "old_attempt": {
+    "id": 45070954836,
+    "stage": "private draft transport",
+    "status": "failed before packaging; read-only integration token received HTTP 403"
+  },
+  "hosted_postcheck_limitation": "The dispatched postcheck logged one malformed SHA-256 line for the GDS. Independent byte comparison of the received GDS, LEF and netlist against the hash-pinned release passed. The corrected comparison passed on the downloaded hosted artifact and rejected a one-byte GDS change.",
+  "archived_hardening_receipt": {
+    "clock_ns": 25,
+    "metrics_checked": 28,
+    "status": "passed",
+    "scope": "prior local source-to-GDS evidence, not rerun on the hosted runner"
+  },
+  "scope": "The original mask was built locally with the recorded timing repair. This run did not harden RTL afresh, test a board, manufacture silicon or obtain organizer approval.",
+  "hosted_precheck": {
+    "report_archive": "results/tt_exact_layout_precheck_20261122.zip",
+    "results_xml_sha256": "b01724f49dec4a9c050fd166f2b6e93490efbbd7ec507faa74a3358b9e098f64",
+    "cases": [
+      {
+        "name": "KLayout pin label overlapping drawing",
+        "seconds": 1.59,
+        "issues": []
+      },
+      {
+        "name": "KLayout SG13CMOS5L DRC",
+        "seconds": 3033.47,
+        "issues": []
+      },
+      {
+        "name": "KLayout zero area",
+        "seconds": 3.47,
+        "issues": []
+      },
+      {
+        "name": "KLayout Checks",
+        "seconds": 0.32,
+        "issues": []
+      },
+      {
+        "name": "Pin check",
+        "seconds": 0.24,
+        "issues": []
+      },
+      {
+        "name": "Boundary check",
+        "seconds": 0.21,
+        "issues": []
+      },
+      {
+        "name": "Layer check",
+        "seconds": 0.16,
+        "issues": []
+      },
+      {
+        "name": "Cell name check",
+        "seconds": 0.09,
+        "issues": []
+      },
+      {
+        "name": "Analog pin check",
+        "seconds": 0.0,
+        "issues": []
+      },
+      {
+        "name": "Verilog syntax check",
+        "seconds": 25.02,
+        "issues": []
+      }
+    ],
+    "rule_reports": {
+      "drc_pin_label_purposes_overlapping_drawing.xml": {
+        "top_cell": "tt_um_stephen_ebert_flex",
+        "markers": 0,
+        "categories": 0,
+        "sha256": "f979626d53d2f968aa0a89994d26a2fe56355d0c09146e901822ebf1e7339113"
+      },
+      "drc_zero_area.xml": {
+        "top_cell": "tt_um_stephen_ebert_flex",
+        "markers": 0,
+        "categories": 0,
+        "sha256": "0c7192be9e8bf3afe8480761066b80d05242cfb43c9bfa3c0ff1d3e1279c691d"
+      },
+      "drc_sg13cmos5l.xml": {
+        "top_cell": "tt_um_stephen_ebert_flex",
+        "markers": 0,
+        "categories": 332,
+        "sha256": "682a55eefa718ed7d08ee73ab1d34aabe2030c3a8d8d5e78ff6de4565fac1c16"
+      }
+    },
+    "status": "pass",
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "oas_conversion": {
+    "tool": "KLayout 0.30.8",
+    "file_sha256": "68b5e22f55fee21bcd9f366d17b7d39244b62e9a523712811c4a5f1e49678f3b",
+    "database_unit_um": 0.001,
+    "named_cells": 52,
+    "layers": 19,
+    "instance_total_gds": 320793,
+    "labels_total_gds": 271,
+    "cell_layers_checked": 988,
+    "differing_cell_layers": 0,
+    "geometry_tolerance_dbu": 0,
+    "equivalence": "Geometry, labels and expanded placements agree after normalizing GDS/OAS element representations. The two formats do not have the same object encoding."
+  }
+}

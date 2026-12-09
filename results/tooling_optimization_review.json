@@ -1,0 +1,64 @@
+{
+  "schema": "tooling-optimization-review-v1",
+  "status": "passed",
+  "engineering_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "base_commit": "1620488f4576a199c9fb0f648feb24345b6e7b3a",
+  "changes": [
+    "SPI restoration uses explicit checks that survive Python optimization",
+    "MCP bring-up refuses optimized execution before creating output or launching tools"
+  ],
+  "source_sha256": {
+    "experiments/spi_recovery/check_evidence.py": "d5de9dfd8fed9df8cfbae00d86dd1068a7c9e63a902c95fb271fa35b65f84cc7",
+    "demo/mcp23017-bringup/run_rtl.py": "57f598c9c6b1c0f9470d64852bf2621176b6e8ba1e5029183c78a4785e39370d",
+    "test/test_optimized_evidence_guards.py": "b97e119340c5402c789986af2d23d181bbbb6d7abbeff0481b47bb8f3d91243d",
+    "test/test_supplement_evidence_guards.py": "abf966352b76d0945e64d4e810f0be14962b5e03cb54fbd26e1a4ffc31d98407",
+    ".github/workflows/test.yaml": "a3b0242573d9539f3e9e4b4fefaa18f8db090a9852ffba3d739f2e816693a769"
+  },
+  "tests": {
+    "command": "python3 -B -m unittest test.test_optimized_evidence_guards test.test_supplement_evidence_guards -v",
+    "cases": 17,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "subprocess_scenarios_in_new_tests": 29,
+    "modes": [
+      "normal",
+      "-O",
+      "-OO",
+      "PYTHONOPTIMIZE=1",
+      "PYTHONOPTIMIZE=2"
+    ],
+    "python": "3.9.6 (default, Apr 30 2025, 02:07:17) \n[Clang 17.0.0 (clang-1700.0.13.5)]",
+    "dependency_setup": "Reused installed Python; standard-library tests, no new dependency setup"
+  },
+  "receipts": {
+    "focused-tests.log": {
+      "path": "results/tooling_optimization/focused-tests.log",
+      "sha256": "29326b4d0896709c2faff7cb7bce46866ef269a283a6024ab096a1c8e09185b8",
+      "bytes": 2172
+    },
+    "current-root-normal.json": {
+      "path": "results/tooling_optimization/current-root-normal.json",
+      "sha256": "60ca233a28d034372ab26b96d8337468922dfecc65b30239fc5f850757c6e072",
+      "bytes": 1005
+    },
+    "current-root-optimized.json": {
+      "path": "results/tooling_optimization/current-root-optimized.json",
+      "sha256": "60ca233a28d034372ab26b96d8337468922dfecc65b30239fc5f850757c6e072",
+      "bytes": 1005
+    }
+  },
+  "restoration": {
+    "ordinary_and_optimized_json_identical": true,
+    "raw_runs_reaudited": 47,
+    "uart_pairs_reaudited": 8,
+    "negative_controls_rejected": 2
+  },
+  "production_rtl_matches_baseline": true,
+  "historical_archives_unchanged": true,
+  "limits": [
+    "Re-audits retained observations; no new RTL/gate simulation or Linux boot.",
+    "No physical flow rerun, SDF simulation, board or silicon measurement.",
+    "The original tooling_review.json remains a receipt for its own tested sources."
+  ]
+}

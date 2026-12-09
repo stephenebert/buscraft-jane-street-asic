@@ -1,0 +1,177 @@
+{
+  "schema": "review-followup-clean-verification-v1",
+  "status": "passed",
+  "source_tree": "d49eb8fc6f6a167acfd531d854097664218dbcc8",
+  "source_base": "03f5ce1aa6effc188fa78b4e8f728244adbf7c43",
+  "scope": "Fresh export of staged Git source tree: Python-only evidence restoration, offline API checks and 19 focused tests in the cached simulator runtime. No fresh solver, RTL, physical flow or dependency install.",
+  "commands": [
+    {
+      "command": [
+        "python3",
+        "-B",
+        "tools/check_submission_index.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.443,
+      "log": "01.log",
+      "log_sha256": "70eff0aec5afb466c6e5dba84843ccd9f44faaf0037822420b5c34e652810791",
+      "saved_output": "{\n  \"schema\": \"submission-index-check-v1\",\n  \"status\": \"passed\",\n  \"scope\": \"Integrity of indexed files and retained source snapshots; no restoration auditor or simulator executed.\",\n  \"artifacts_verified\": 45,\n  \"historical_records\": 4,\n  \"retained_source_files_verified\": 317,\n  \"baseline_archive\": \"not_supplied_optional_external\",\n  \"simulation_rerun\": false,\n  \"physical_flow_rerun\": false,\n  \"clean_rehearsal_checked\": true,\n  \"fresh_dependency_execution_performed\": false\n}\n"
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "tools/check_routing_submission.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.272,
+      "log": "02.log",
+      "log_sha256": "1e5f843df3ddc2e6eadaa75b910d7a43a7d925ebbfdb02c05d44864d259b6f8d",
+      "saved_output": "{\n  \"hardware_profile\": \"flex-v3\",\n  \"metadata_sha256\": \"b8a9fbe09b38dd143811f13dcf09e6df77e6556ecda1076e61212ceb5a8b7cb3\",\n  \"physical_flow_rerun\": false,\n  \"physical_manifest_sha256\": \"ed89d7ca0032fe587449e8ec323b625f9c9c1b3fbc03b88fcde8e49ead893ce4\",\n  \"qualification_sha256\": \"2e71a7d75eaaf3d043d230d85daac361359e1462788c604deec864e072260e67\",\n  \"rtl_sha256\": {\n    \"experiments/pin_routing/rtl/flex_loader.v\": \"0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325\",\n    \"experiments/pin_routing/rtl/flex_top.v\": \"6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46\",\n    \"src/flex_core.v\": \"8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4\",\n    \"src/flex_loader.v\": \"0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325\",\n    \"src/flex_top.v\": \"6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46\"\n  },\n  \"schema\": \"routing-submission-binding-v1\",\n  \"scope\": \"Exact qualified RTL, prechecked configurable pins and unchanged physical constraints; no new physical flow.\",\n  \"source_config_sha256\": \"74e13f66d823374ab215dead3f1938a61696695219fea27e53ebc771dd1250d7\",\n  \"status\": \"passed\",\n  \"top_module\": \"tt_um_stephen_ebert_flex\"\n}\n"
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "experiments/jtag_flex/check_evidence.py",
+        "--output",
+        "build/jtag-restored"
+      ],
+      "exit_code": 0,
+      "seconds": 1.382,
+      "log": "03.log",
+      "log_sha256": "beb99d528b6c9ed84ef2107547ef83e8435d902c5c870b21d3131083a7308e28",
+      "saved_output": "{\"archive_sha256\": \"0102411ca47939ca64772ebe13529e93bfa5430c0eb9b497b6c66d0ebb2a03ce\", \"files_checked\": 149, \"recomputed_audits\": 18, \"rtl_executed\": false, \"schema\": \"jtag-flex-restoration-v1\", \"scope\": \"Restored source/observations, checked hashes and reran the saved pin/readback auditor; no new RTL simulation.\", \"source_repeat_identical\": true, \"status\": \"passed\"}\n"
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "experiments/formal_followup/verify.py",
+        "--output",
+        "build/formal-restored"
+      ],
+      "exit_code": 0,
+      "seconds": 0.211,
+      "log": "04.log",
+      "log_sha256": "1cbeb36a8c73400531fb8c96346ec2c5a7dbb83ff89542b09fa2348959050578",
+      "saved_output": "{\n  \"archive_sha256\": \"c6117abebd5167397897cb3750c6483523c0f41909ba086fe3625134ab774fa8\",\n  \"checks\": {\n    \"induction_base_case_counterexamples\": 4,\n    \"transition_counterexamples\": 1,\n    \"unbounded_inductive_proofs\": 2,\n    \"universal_transition_proofs\": 1\n  },\n  \"diagnostic_runs_retained\": 3,\n  \"files_verified\": 417,\n  \"saved_source_replays_checked\": 1,\n  \"schema\": \"formal-followup-restoration-v1\",\n  \"scope\": \"Hashes, model derivations and saved proof/counterexample outcomes rechecked; no new solver execution or physical qualification.\",\n  \"simulator_executed\": false,\n  \"solver_executed\": false,\n  \"status\": \"passed\"\n}\n"
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "experiments.asic_board_loader.check_profile_evidence",
+        "--output",
+        "build/board-restored"
+      ],
+      "exit_code": 0,
+      "seconds": 1.244,
+      "log": "05.log",
+      "log_sha256": "31182e69084adb669814b64bf47158f75b417ecfec2aefd4997c66514e41233f",
+      "saved_output": "{\n  \"schema\": \"board-profile-selection-restoration-v1\",\n  \"status\": \"passed\",\n  \"archive_sha256\": \"1e08e52458d5adef219d02d1d325ba8b01bf0ff7896d9126b7b85760126925b3\",\n  \"files_checked\": 699,\n  \"rtl_pin_audits_passed\": 5,\n  \"simulator_executed\": false,\n  \"physical_board_accessed\": false,\n  \"scope\": \"Saved-source identities, saved test outcomes and independent public-pin decoders\"\n}\n"
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "experiments/clock_envelope/restore.py",
+        "--output",
+        "build/clock-restored"
+      ],
+      "exit_code": 0,
+      "seconds": 1.193,
+      "log": "06.log",
+      "log_sha256": "3bb6c1603cb2cac3abf5fe0891f8a3e4cade8269ec55cc43d2cd2efad652a658",
+      "saved_output": "{\n  \"schema\": \"clock-envelope-restoration-v1\",\n  \"status\": \"passed\",\n  \"archive_sha256\": \"43f9a0b8dcf5e4aff69a927067722d5959ead75a4b38542cd2250db0a2c547d1\",\n  \"files_checked\": 182,\n  \"baseline_reproduced_in_saved_run\": true,\n  \"candidate_20ns_closed_in_saved_run\": false,\n  \"solver_executed\": false,\n  \"scope\": \"Archive identities and recorded STA observations only\"\n}\n"
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "experiments.asic_board_loader.test_profile_selection",
+        "-v"
+      ],
+      "exit_code": 0,
+      "seconds": 0.037,
+      "log": "07.log",
+      "log_sha256": "cc191cf6a1577f3090709a705a410d9cdb3180bf1a6029d286b86c7a0cf8b15c",
+      "saved_output": "test_explicit_profiles_select_their_documented_drive_mask (experiments.asic_board_loader.test_profile_selection.ProfileSelectionTests) ... ok\ntest_missing_or_mismatched_profiles_fail_before_io (experiments.asic_board_loader.test_profile_selection.ProfileSelectionTests) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.005s\n\nOK\n"
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "demo/asic-startup/test_startup.py",
+        "--output",
+        "build/startup-offline"
+      ],
+      "exit_code": 0,
+      "seconds": 0.036,
+      "log": "08.log",
+      "log_sha256": "3a9861bee08facfdc983748cdd57eda95e646848fcd411bc52a63e07a5b192da",
+      "saved_output": "passed: 14/14 offline cases\n"
+    },
+    {
+      "command": [
+        "docker",
+        "run",
+        "--rm",
+        "--network",
+        "none",
+        "--cpus",
+        "2",
+        "--memory",
+        "4g",
+        "--mount",
+        "type=bind,src=<clean-source>,dst=/work,readonly",
+        "--mount",
+        "type=bind,src=<clean-source>/build,dst=/work/build",
+        "-w",
+        "/work",
+        "protocol-ci-flex-v3:20261011",
+        "python3",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "experiments/asic_board_loader/test_profile_selection.py",
+        "experiments/asic_board_loader/test_source_contract.py",
+        "experiments/asic_board_loader/test_audit.py",
+        "experiments/continuous_board/test_audit.py",
+        "experiments/continuous_board/test_source_contract.py",
+        "experiments/continuous_board/test_permissions.py",
+        "test/test_routing_submission_binding.py",
+        "test/test_routing_submission.py"
+      ],
+      "exit_code": 0,
+      "seconds": 7.59,
+      "log": "09.log",
+      "log_sha256": "8e2cf9b8daa915218a04e3bcfc0c138a27380a622d20643df160ac01be1726ea",
+      "saved_output": "...................                                                      [100%]\n19 passed in 7.33s\n"
+    }
+  ],
+  "runtime": "sha256:88ecfbbfa34110432173944c0148251e0f47216b21cece7b6e03aef4583a344f",
+  "tested_commit": "82beefd7ea064ce21c6baeb5dff4ee4c6750ee75",
+  "date": "2026-10-11",
+  "clean_source_kind": "Fresh git archive of the exact committed source tree; generated build directories were initially absent.",
+  "result_counts": {
+    "check_commands_passed": 9,
+    "focused_tests_passed": 19,
+    "startup_api_witnesses_passed": 14,
+    "profile_refusals_before_io": 16,
+    "explicit_profile_startups": 3
+  },
+  "path_presentation": "The command list replaces the local clean source path with <clean-source>; log text and hashes are unchanged.",
+  "limits": [
+    "Restoration re-audits saved observations and solver results; no new RTL, solver or physical-flow execution in this final check.",
+    "The 19 focused tests reuse the pinned local runtime; this is not fresh dependency installation.",
+    "The actual new JTAG/formal replays, board RTL and six STA executions have separate source-bound records.",
+    "Production flex-v3 RTL, selected top, constraints and frozen release are unchanged."
+  ]
+}

@@ -1,0 +1,2832 @@
+{
+  "audit": {
+    "audit_sha256": "f5d57a4327927001a220413e299647a35dc9627664e13f7d3678aeeae2129276",
+    "cap_control_rejected_all_corners": true,
+    "engineering_verdict": {
+      "main_cases": 12,
+      "negative_control_cases": 3,
+      "reasons": [],
+      "status": "accepted"
+    },
+    "integrity_status": "verified",
+    "limits": [
+      "Block-level timing sensitivity, not external pad or PCB capacitance ratings.",
+      "A fixed input slew uses a different source model from the control; a slack delta is not attributed solely to slower drive.",
+      "No new physical flow, SDF simulation, board or silicon measurement, or increased supported clock.",
+      "Local cached runtime; no image pull, network, install or spending.",
+      "Retained driving-cell baseline may produce input slews below the 0.0186 ns table minimum; baseline out-of-table observations are reported, not repaired or hidden."
+    ],
+    "main_cases_pass": true,
+    "plan_sha256": "7935b551ee8fd48ef68c48cf69e0a498c9e602de16cd81be530f4ae370f9f74e",
+    "prediction_discrepancies": [],
+    "reference_archive_sha256": "43f9a0b8dcf5e4aff69a927067722d5959ead75a4b38542cd2250db0a2c547d1",
+    "rows": [
+      {
+        "actual_input_port_slew_ns_range": [
+          0.010964,
+          0.014885
+        ],
+        "actual_output_total_cap_pf_range": [
+          0.006804007,
+          0.04584052
+        ],
+        "all_clocks_propagated": true,
+        "case": "control",
+        "changed_interfaces_inside_tables": true,
+        "corner": "nom_fast_1p32V_m40C",
+        "diagnostic_only": false,
+        "electrical_violations": {
+          "max_cap": 0,
+          "max_fanout": 0,
+          "max_slew": 0
+        },
+        "endpoint_table_exceptions": [
+          {
+            "object": "input1/A",
+            "observed": [
+              0.01412,
+              0.014388,
+              0.011443,
+              0.011676
+            ],
+            "port": "ena",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input2/A",
+            "observed": [
+              0.014148,
+              0.014415,
+              0.011465,
+              0.011698
+            ],
+            "port": "rst_n",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input3/A",
+            "observed": [
+              0.013875,
+              0.014144,
+              0.011243,
+              0.011476
+            ],
+            "port": "ui_in[0]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input4/A",
+            "observed": [
+              0.013833,
+              0.014102,
+              0.011209,
+              0.011443
+            ],
+            "port": "ui_in[1]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input5/A",
+            "observed": [
+              0.014105,
+              0.014372,
+              0.01143,
+              0.011663
+            ],
+            "port": "ui_in[2]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input6/A",
+            "observed": [
+              0.014621,
+              0.014885,
+              0.011851,
+              0.012081
+            ],
+            "port": "ui_in[3]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input7/A",
+            "observed": [
+              0.014574,
+              0.014839,
+              0.011813,
+              0.012044
+            ],
+            "port": "ui_in[4]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input8/A",
+            "observed": [
+              0.014346,
+              0.014612,
+              0.011627,
+              0.011859
+            ],
+            "port": "ui_in[5]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input9/A",
+            "observed": [
+              0.013971,
+              0.01424,
+              0.011321,
+              0.011555
+            ],
+            "port": "ui_in[6]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input10/A",
+            "observed": [
+              0.014106,
+              0.014374,
+              0.011432,
+              0.011664
+            ],
+            "port": "ui_in[7]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input11/A",
+            "observed": [
+              0.013766,
+              0.014036,
+              0.011154,
+              0.011389
+            ],
+            "port": "uio_in[0]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input12/A",
+            "observed": [
+              0.013729,
+              0.013999,
+              0.011137,
+              0.011359
+            ],
+            "port": "uio_in[1]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input13/A",
+            "observed": [
+              0.013576,
+              0.013835,
+              0.011001,
+              0.011225
+            ],
+            "port": "uio_in[2]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input14/A",
+            "observed": [
+              0.013532,
+              0.013791,
+              0.010965,
+              0.011189
+            ],
+            "port": "uio_in[3]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input15/A",
+            "observed": [
+              0.013572,
+              0.013831,
+              0.010998,
+              0.011222
+            ],
+            "port": "uio_in[4]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input16/A",
+            "observed": [
+              0.013651,
+              0.013909,
+              0.011062,
+              0.011285
+            ],
+            "port": "uio_in[5]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input17/A",
+            "observed": [
+              0.013599,
+              0.013858,
+              0.01102,
+              0.011244
+            ],
+            "port": "uio_in[6]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input18/A",
+            "observed": [
+              0.01385,
+              0.014119,
+              0.011222,
+              0.011456
+            ],
+            "port": "uio_in[7]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          }
+        ],
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.1434171155761075,
+        "input_transition_ns": null,
+        "meets_recorded_static_constraints": true,
+        "output_load_pf": 0.006,
+        "prediction_matched": true,
+        "same_annotation_and_constraint_coverage": true,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 28.50212058154816
+      },
+      {
+        "actual_input_port_slew_ns_range": [
+          0.026868,
+          0.035094
+        ],
+        "actual_output_total_cap_pf_range": [
+          0.006804007,
+          0.04584052
+        ],
+        "all_clocks_propagated": true,
+        "case": "control",
+        "changed_interfaces_inside_tables": true,
+        "corner": "nom_slow_1p08V_125C",
+        "diagnostic_only": false,
+        "electrical_violations": {
+          "max_cap": 0,
+          "max_fanout": 0,
+          "max_slew": 0
+        },
+        "endpoint_table_exceptions": [],
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.6909463197160405,
+        "input_transition_ns": null,
+        "meets_recorded_static_constraints": true,
+        "output_load_pf": 0.006,
+        "prediction_matched": true,
+        "same_annotation_and_constraint_coverage": true,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 26.681607012346458
+      },
+      {
+        "actual_input_port_slew_ns_range": [
+          0.016874,
+          0.021873
+        ],
+        "actual_output_total_cap_pf_range": [
+          0.006804007,
+          0.04584052
+        ],
+        "all_clocks_propagated": true,
+        "case": "control",
+        "changed_interfaces_inside_tables": true,
+        "corner": "nom_typ_1p20V_25C",
+        "diagnostic_only": false,
+        "electrical_violations": {
+          "max_cap": 0,
+          "max_fanout": 0,
+          "max_slew": 0
+        },
+        "endpoint_table_exceptions": [
+          {
+            "object": "input1/A",
+            "observed": [
+              0.020753,
+              0.021102,
+              0.017575,
+              0.017837
+            ],
+            "port": "ena",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input2/A",
+            "observed": [
+              0.020795,
+              0.021144,
+              0.017607,
+              0.017869
+            ],
+            "port": "rst_n",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input3/A",
+            "observed": [
+              0.020372,
+              0.020724,
+              0.017284,
+              0.017548
+            ],
+            "port": "ui_in[0]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input4/A",
+            "observed": [
+              0.020307,
+              0.020659,
+              0.017235,
+              0.017499
+            ],
+            "port": "ui_in[1]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input5/A",
+            "observed": [
+              0.020729,
+              0.021078,
+              0.017557,
+              0.017819
+            ],
+            "port": "ui_in[2]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input6/A",
+            "observed": [
+              0.021527,
+              0.021873,
+              0.018166,
+              0.018424
+            ],
+            "port": "ui_in[3]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input7/A",
+            "observed": [
+              0.021455,
+              0.021801,
+              0.018111,
+              0.01837
+            ],
+            "port": "ui_in[4]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input8/A",
+            "observed": [
+              0.021102,
+              0.02145,
+              0.017842,
+              0.018102
+            ],
+            "port": "ui_in[5]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input9/A",
+            "observed": [
+              0.020522,
+              0.020873,
+              0.017399,
+              0.017662
+            ],
+            "port": "ui_in[6]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input10/A",
+            "observed": [
+              0.020731,
+              0.021081,
+              0.017558,
+              0.017821
+            ],
+            "port": "ui_in[7]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input11/A",
+            "observed": [
+              0.020204,
+              0.020557,
+              0.017156,
+              0.01742
+            ],
+            "port": "uio_in[0]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input12/A",
+            "observed": [
+              0.020147,
+              0.0205,
+              0.017112,
+              0.017377
+            ],
+            "port": "uio_in[1]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input13/A",
+            "observed": [
+              0.019903,
+              0.020246,
+              0.016926,
+              0.017183
+            ],
+            "port": "uio_in[2]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input14/A",
+            "observed": [
+              0.019834,
+              0.020178,
+              0.016874,
+              0.017131
+            ],
+            "port": "uio_in[3]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input15/A",
+            "observed": [
+              0.019896,
+              0.02024,
+              0.016922,
+              0.017178
+            ],
+            "port": "uio_in[4]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input16/A",
+            "observed": [
+              0.020006,
+              0.02036,
+              0.017015,
+              0.01727
+            ],
+            "port": "uio_in[5]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input17/A",
+            "observed": [
+              0.019927,
+              0.020281,
+              0.016954,
+              0.017209
+            ],
+            "port": "uio_in[6]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input18/A",
+            "observed": [
+              0.020334,
+              0.020686,
+              0.017255,
+              0.017519
+            ],
+            "port": "uio_in[7]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          }
+        ],
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.34333648007554846,
+        "input_transition_ns": null,
+        "meets_recorded_static_constraints": true,
+        "output_load_pf": 0.006,
+        "prediction_matched": true,
+        "same_annotation_and_constraint_coverage": true,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 27.83828002467804
+      },
+      {
+        "actual_input_port_slew_ns_range": [
+          0.010964,
+          0.014885
+        ],
+        "actual_output_total_cap_pf_range": [
+          0.020804007,
+          0.059840519
+        ],
+        "all_clocks_propagated": true,
+        "case": "load",
+        "changed_interfaces_inside_tables": true,
+        "corner": "nom_fast_1p32V_m40C",
+        "diagnostic_only": false,
+        "electrical_violations": {
+          "max_cap": 0,
+          "max_fanout": 0,
+          "max_slew": 0
+        },
+        "endpoint_table_exceptions": [
+          {
+            "object": "input1/A",
+            "observed": [
+              0.01412,
+              0.014388,
+              0.011443,
+              0.011676
+            ],
+            "port": "ena",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input2/A",
+            "observed": [
+              0.014148,
+              0.014415,
+              0.011465,
+              0.011698
+            ],
+            "port": "rst_n",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input3/A",
+            "observed": [
+              0.013875,
+              0.014144,
+              0.011243,
+              0.011476
+            ],
+            "port": "ui_in[0]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input4/A",
+            "observed": [
+              0.013833,
+              0.014102,
+              0.011209,
+              0.011443
+            ],
+            "port": "ui_in[1]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input5/A",
+            "observed": [
+              0.014105,
+              0.014372,
+              0.01143,
+              0.011663
+            ],
+            "port": "ui_in[2]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input6/A",
+            "observed": [
+              0.014621,
+              0.014885,
+              0.011851,
+              0.012081
+            ],
+            "port": "ui_in[3]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input7/A",
+            "observed": [
+              0.014574,
+              0.014839,
+              0.011813,
+              0.012044
+            ],
+            "port": "ui_in[4]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input8/A",
+            "observed": [
+              0.014346,
+              0.014612,
+              0.011627,
+              0.011859
+            ],
+            "port": "ui_in[5]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input9/A",
+            "observed": [
+              0.013971,
+              0.01424,
+              0.011321,
+              0.011555
+            ],
+            "port": "ui_in[6]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input10/A",
+            "observed": [
+              0.014106,
+              0.014374,
+              0.011432,
+              0.011664
+            ],
+            "port": "ui_in[7]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input11/A",
+            "observed": [
+              0.013766,
+              0.014036,
+              0.011154,
+              0.011389
+            ],
+            "port": "uio_in[0]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input12/A",
+            "observed": [
+              0.013729,
+              0.013999,
+              0.011137,
+              0.011359
+            ],
+            "port": "uio_in[1]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input13/A",
+            "observed": [
+              0.013576,
+              0.013835,
+              0.011001,
+              0.011225
+            ],
+            "port": "uio_in[2]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input14/A",
+            "observed": [
+              0.013532,
+              0.013791,
+              0.010965,
+              0.011189
+            ],
+            "port": "uio_in[3]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input15/A",
+            "observed": [
+              0.013572,
+              0.013831,
+              0.010998,
+              0.011222
+            ],
+            "port": "uio_in[4]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input16/A",
+            "observed": [
+              0.013651,
+              0.013909,
+              0.011062,
+              0.011285
+            ],
+            "port": "uio_in[5]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input17/A",
+            "observed": [
+              0.013599,
+              0.013858,
+              0.01102,
+              0.011244
+            ],
+            "port": "uio_in[6]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input18/A",
+            "observed": [
+              0.01385,
+              0.014119,
+              0.011222,
+              0.011456
+            ],
+            "port": "uio_in[7]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          }
+        ],
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.1434171155761075,
+        "input_transition_ns": null,
+        "meets_recorded_static_constraints": true,
+        "output_load_pf": 0.02,
+        "prediction_matched": true,
+        "same_annotation_and_constraint_coverage": true,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 28.485406839573546
+      },
+      {
+        "actual_input_port_slew_ns_range": [
+          0.026868,
+          0.035094
+        ],
+        "actual_output_total_cap_pf_range": [
+          0.020804007,
+          0.059840519
+        ],
+        "all_clocks_propagated": true,
+        "case": "load",
+        "changed_interfaces_inside_tables": true,
+        "corner": "nom_slow_1p08V_125C",
+        "diagnostic_only": false,
+        "electrical_violations": {
+          "max_cap": 0,
+          "max_fanout": 0,
+          "max_slew": 0
+        },
+        "endpoint_table_exceptions": [],
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.6909463197160405,
+        "input_transition_ns": null,
+        "meets_recorded_static_constraints": true,
+        "output_load_pf": 0.02,
+        "prediction_matched": true,
+        "same_annotation_and_constraint_coverage": true,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 26.643184412823565
+      },
+      {
+        "actual_input_port_slew_ns_range": [
+          0.016874,
+          0.021873
+        ],
+        "actual_output_total_cap_pf_range": [
+          0.020804007,
+          0.059840519
+        ],
+        "all_clocks_propagated": true,
+        "case": "load",
+        "changed_interfaces_inside_tables": true,
+        "corner": "nom_typ_1p20V_25C",
+        "diagnostic_only": false,
+        "electrical_violations": {
+          "max_cap": 0,
+          "max_fanout": 0,
+          "max_slew": 0
+        },
+        "endpoint_table_exceptions": [
+          {
+            "object": "input1/A",
+            "observed": [
+              0.020753,
+              0.021102,
+              0.017575,
+              0.017837
+            ],
+            "port": "ena",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input2/A",
+            "observed": [
+              0.020795,
+              0.021144,
+              0.017607,
+              0.017869
+            ],
+            "port": "rst_n",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input3/A",
+            "observed": [
+              0.020372,
+              0.020724,
+              0.017284,
+              0.017548
+            ],
+            "port": "ui_in[0]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input4/A",
+            "observed": [
+              0.020307,
+              0.020659,
+              0.017235,
+              0.017499
+            ],
+            "port": "ui_in[1]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input5/A",
+            "observed": [
+              0.020729,
+              0.021078,
+              0.017557,
+              0.017819
+            ],
+            "port": "ui_in[2]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input6/A",
+            "observed": [
+              0.021527,
+              0.021873,
+              0.018166,
+              0.018424
+            ],
+            "port": "ui_in[3]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input7/A",
+            "observed": [
+              0.021455,
+              0.021801,
+              0.018111,
+              0.01837
+            ],
+            "port": "ui_in[4]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input8/A",
+            "observed": [
+              0.021102,
+              0.02145,
+              0.017842,
+              0.018102
+            ],
+            "port": "ui_in[5]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input9/A",
+            "observed": [
+              0.020522,
+              0.020873,
+              0.017399,
+              0.017662
+            ],
+            "port": "ui_in[6]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input10/A",
+            "observed": [
+              0.020731,
+              0.021081,
+              0.017558,
+              0.017821
+            ],
+            "port": "ui_in[7]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input11/A",
+            "observed": [
+              0.020204,
+              0.020557,
+              0.017156,
+              0.01742
+            ],
+            "port": "uio_in[0]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input12/A",
+            "observed": [
+              0.020147,
+              0.0205,
+              0.017112,
+              0.017377
+            ],
+            "port": "uio_in[1]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input13/A",
+            "observed": [
+              0.019903,
+              0.020246,
+              0.016926,
+              0.017183
+            ],
+            "port": "uio_in[2]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input14/A",
+            "observed": [
+              0.019834,
+              0.020178,
+              0.016874,
+              0.017131
+            ],
+            "port": "uio_in[3]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input15/A",
+            "observed": [
+              0.019896,
+              0.02024,
+              0.016922,
+              0.017178
+            ],
+            "port": "uio_in[4]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input16/A",
+            "observed": [
+              0.020006,
+              0.02036,
+              0.017015,
+              0.01727
+            ],
+            "port": "uio_in[5]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input17/A",
+            "observed": [
+              0.019927,
+              0.020281,
+              0.016954,
+              0.017209
+            ],
+            "port": "uio_in[6]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input18/A",
+            "observed": [
+              0.020334,
+              0.020686,
+              0.017255,
+              0.017519
+            ],
+            "port": "uio_in[7]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          }
+        ],
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.34333648007554846,
+        "input_transition_ns": null,
+        "meets_recorded_static_constraints": true,
+        "output_load_pf": 0.02,
+        "prediction_matched": true,
+        "same_annotation_and_constraint_coverage": true,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 27.813144574689645
+      },
+      {
+        "actual_input_port_slew_ns_range": [
+          0.5,
+          0.5
+        ],
+        "actual_output_total_cap_pf_range": [
+          0.006804007,
+          0.04584052
+        ],
+        "all_clocks_propagated": true,
+        "case": "slew",
+        "changed_interfaces_inside_tables": true,
+        "corner": "nom_fast_1p32V_m40C",
+        "diagnostic_only": false,
+        "electrical_violations": {
+          "max_cap": 0,
+          "max_fanout": 0,
+          "max_slew": 0
+        },
+        "endpoint_table_exceptions": [],
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.1434171155761075,
+        "input_transition_ns": 0.5,
+        "meets_recorded_static_constraints": true,
+        "output_load_pf": 0.006,
+        "prediction_matched": true,
+        "same_annotation_and_constraint_coverage": true,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 28.41501692146471
+      },
+      {
+        "actual_input_port_slew_ns_range": [
+          0.5,
+          0.5
+        ],
+        "actual_output_total_cap_pf_range": [
+          0.006804007,
+          0.04584052
+        ],
+        "all_clocks_propagated": true,
+        "case": "slew",
+        "changed_interfaces_inside_tables": true,
+        "corner": "nom_slow_1p08V_125C",
+        "diagnostic_only": false,
+        "electrical_violations": {
+          "max_cap": 0,
+          "max_fanout": 0,
+          "max_slew": 0
+        },
+        "endpoint_table_exceptions": [],
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.6909463197160405,
+        "input_transition_ns": 0.5,
+        "meets_recorded_static_constraints": true,
+        "output_load_pf": 0.006,
+        "prediction_matched": true,
+        "same_annotation_and_constraint_coverage": true,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 26.530835168624563
+      },
+      {
+        "actual_input_port_slew_ns_range": [
+          0.5,
+          0.5
+        ],
+        "actual_output_total_cap_pf_range": [
+          0.006804007,
+          0.04584052
+        ],
+        "all_clocks_propagated": true,
+        "case": "slew",
+        "changed_interfaces_inside_tables": true,
+        "corner": "nom_typ_1p20V_25C",
+        "diagnostic_only": false,
+        "electrical_violations": {
+          "max_cap": 0,
+          "max_fanout": 0,
+          "max_slew": 0
+        },
+        "endpoint_table_exceptions": [],
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.34333648007554846,
+        "input_transition_ns": 0.5,
+        "meets_recorded_static_constraints": true,
+        "output_load_pf": 0.006,
+        "prediction_matched": true,
+        "same_annotation_and_constraint_coverage": true,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 27.722298130639725
+      },
+      {
+        "actual_input_port_slew_ns_range": [
+          0.5,
+          0.5
+        ],
+        "actual_output_total_cap_pf_range": [
+          0.020804007,
+          0.059840519
+        ],
+        "all_clocks_propagated": true,
+        "case": "combined",
+        "changed_interfaces_inside_tables": true,
+        "corner": "nom_fast_1p32V_m40C",
+        "diagnostic_only": false,
+        "electrical_violations": {
+          "max_cap": 0,
+          "max_fanout": 0,
+          "max_slew": 0
+        },
+        "endpoint_table_exceptions": [],
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.1434171155761075,
+        "input_transition_ns": 0.5,
+        "meets_recorded_static_constraints": true,
+        "output_load_pf": 0.02,
+        "prediction_matched": true,
+        "same_annotation_and_constraint_coverage": true,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 28.398301403133203
+      },
+      {
+        "actual_input_port_slew_ns_range": [
+          0.5,
+          0.5
+        ],
+        "actual_output_total_cap_pf_range": [
+          0.020804007,
+          0.059840519
+        ],
+        "all_clocks_propagated": true,
+        "case": "combined",
+        "changed_interfaces_inside_tables": true,
+        "corner": "nom_slow_1p08V_125C",
+        "diagnostic_only": false,
+        "electrical_violations": {
+          "max_cap": 0,
+          "max_fanout": 0,
+          "max_slew": 0
+        },
+        "endpoint_table_exceptions": [],
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.6909463197160405,
+        "input_transition_ns": 0.5,
+        "meets_recorded_static_constraints": true,
+        "output_load_pf": 0.02,
+        "prediction_matched": true,
+        "same_annotation_and_constraint_coverage": true,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 26.49241256910167
+      },
+      {
+        "actual_input_port_slew_ns_range": [
+          0.5,
+          0.5
+        ],
+        "actual_output_total_cap_pf_range": [
+          0.020804007,
+          0.059840519
+        ],
+        "all_clocks_propagated": true,
+        "case": "combined",
+        "changed_interfaces_inside_tables": true,
+        "corner": "nom_typ_1p20V_25C",
+        "diagnostic_only": false,
+        "electrical_violations": {
+          "max_cap": 0,
+          "max_fanout": 0,
+          "max_slew": 0
+        },
+        "endpoint_table_exceptions": [],
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.34333648007554846,
+        "input_transition_ns": 0.5,
+        "meets_recorded_static_constraints": true,
+        "output_load_pf": 0.02,
+        "prediction_matched": true,
+        "same_annotation_and_constraint_coverage": true,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 27.69716268065133
+      },
+      {
+        "actual_input_port_slew_ns_range": [
+          0.010964,
+          0.014885
+        ],
+        "actual_output_total_cap_pf_range": [
+          0.500804007,
+          0.539840519
+        ],
+        "all_clocks_propagated": true,
+        "case": "cap-control",
+        "changed_interfaces_inside_tables": false,
+        "corner": "nom_fast_1p32V_m40C",
+        "diagnostic_only": true,
+        "electrical_violations": {
+          "max_cap": 18,
+          "max_fanout": 0,
+          "max_slew": 9
+        },
+        "endpoint_table_exceptions": [
+          {
+            "object": "uio_oe[0]",
+            "observed": [
+              0.510245085
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_oe[1]",
+            "observed": [
+              0.513316512
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_oe[2]",
+            "observed": [
+              0.506299615
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_oe[3]",
+            "observed": [
+              0.524116933
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_oe[4]",
+            "observed": [
+              0.510188818
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_oe[5]",
+            "observed": [
+              0.511415124
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_oe[6]",
+            "observed": [
+              0.509106398
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_oe[7]",
+            "observed": [
+              0.500804007
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_out[0]",
+            "observed": [
+              0.516573906
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_out[1]",
+            "observed": [
+              0.52085638
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_out[2]",
+            "observed": [
+              0.518424988
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_out[3]",
+            "observed": [
+              0.504591167
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_out[4]",
+            "observed": [
+              0.509671807
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_out[5]",
+            "observed": [
+              0.523182154
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_out[6]",
+            "observed": [
+              0.512360871
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_out[7]",
+            "observed": [
+              0.522022128
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uo_out[0]",
+            "observed": [
+              0.503645182
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uo_out[5]",
+            "observed": [
+              0.52886343
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "input1/A",
+            "observed": [
+              0.01412,
+              0.014388,
+              0.011443,
+              0.011676
+            ],
+            "port": "ena",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input2/A",
+            "observed": [
+              0.014148,
+              0.014415,
+              0.011465,
+              0.011698
+            ],
+            "port": "rst_n",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input3/A",
+            "observed": [
+              0.013875,
+              0.014144,
+              0.011243,
+              0.011476
+            ],
+            "port": "ui_in[0]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input4/A",
+            "observed": [
+              0.013833,
+              0.014102,
+              0.011209,
+              0.011443
+            ],
+            "port": "ui_in[1]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input5/A",
+            "observed": [
+              0.014105,
+              0.014372,
+              0.01143,
+              0.011663
+            ],
+            "port": "ui_in[2]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input6/A",
+            "observed": [
+              0.014621,
+              0.014885,
+              0.011851,
+              0.012081
+            ],
+            "port": "ui_in[3]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input7/A",
+            "observed": [
+              0.014574,
+              0.014839,
+              0.011813,
+              0.012044
+            ],
+            "port": "ui_in[4]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input8/A",
+            "observed": [
+              0.014346,
+              0.014612,
+              0.011627,
+              0.011859
+            ],
+            "port": "ui_in[5]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input9/A",
+            "observed": [
+              0.013971,
+              0.01424,
+              0.011321,
+              0.011555
+            ],
+            "port": "ui_in[6]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input10/A",
+            "observed": [
+              0.014106,
+              0.014374,
+              0.011432,
+              0.011664
+            ],
+            "port": "ui_in[7]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input11/A",
+            "observed": [
+              0.013766,
+              0.014036,
+              0.011154,
+              0.011389
+            ],
+            "port": "uio_in[0]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input12/A",
+            "observed": [
+              0.013729,
+              0.013999,
+              0.011137,
+              0.011359
+            ],
+            "port": "uio_in[1]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input13/A",
+            "observed": [
+              0.013576,
+              0.013835,
+              0.011001,
+              0.011225
+            ],
+            "port": "uio_in[2]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input14/A",
+            "observed": [
+              0.013532,
+              0.013791,
+              0.010965,
+              0.011189
+            ],
+            "port": "uio_in[3]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input15/A",
+            "observed": [
+              0.013572,
+              0.013831,
+              0.010998,
+              0.011222
+            ],
+            "port": "uio_in[4]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input16/A",
+            "observed": [
+              0.013651,
+              0.013909,
+              0.011062,
+              0.011285
+            ],
+            "port": "uio_in[5]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input17/A",
+            "observed": [
+              0.013599,
+              0.013858,
+              0.01102,
+              0.011244
+            ],
+            "port": "uio_in[6]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input18/A",
+            "observed": [
+              0.01385,
+              0.014119,
+              0.011222,
+              0.011456
+            ],
+            "port": "uio_in[7]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          }
+        ],
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.1434171155761075,
+        "input_transition_ns": null,
+        "meets_recorded_static_constraints": false,
+        "output_load_pf": 0.5,
+        "prediction_matched": true,
+        "same_annotation_and_constraint_coverage": true,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 26.805927125624738
+      },
+      {
+        "actual_input_port_slew_ns_range": [
+          0.026868,
+          0.035094
+        ],
+        "actual_output_total_cap_pf_range": [
+          0.500804007,
+          0.539840519
+        ],
+        "all_clocks_propagated": true,
+        "case": "cap-control",
+        "changed_interfaces_inside_tables": false,
+        "corner": "nom_slow_1p08V_125C",
+        "diagnostic_only": true,
+        "electrical_violations": {
+          "max_cap": 18,
+          "max_fanout": 0,
+          "max_slew": 18
+        },
+        "endpoint_table_exceptions": [
+          {
+            "object": "uio_oe[0]",
+            "observed": [
+              0.510245085
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_oe[1]",
+            "observed": [
+              0.513316512
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_oe[2]",
+            "observed": [
+              0.506299615
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_oe[3]",
+            "observed": [
+              0.524116933
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_oe[4]",
+            "observed": [
+              0.510188818
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_oe[5]",
+            "observed": [
+              0.511415124
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_oe[6]",
+            "observed": [
+              0.509106398
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_oe[7]",
+            "observed": [
+              0.500804007
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_out[0]",
+            "observed": [
+              0.516573906
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_out[1]",
+            "observed": [
+              0.52085638
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_out[2]",
+            "observed": [
+              0.518424988
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_out[3]",
+            "observed": [
+              0.504591167
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_out[4]",
+            "observed": [
+              0.509671807
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_out[5]",
+            "observed": [
+              0.523182154
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_out[6]",
+            "observed": [
+              0.512360871
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_out[7]",
+            "observed": [
+              0.522022128
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uo_out[0]",
+            "observed": [
+              0.503645182
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uo_out[5]",
+            "observed": [
+              0.52886343
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          }
+        ],
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.6909463197160405,
+        "input_transition_ns": null,
+        "meets_recorded_static_constraints": false,
+        "output_load_pf": 0.5,
+        "prediction_matched": true,
+        "same_annotation_and_constraint_coverage": true,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 22.45815330603887
+      },
+      {
+        "actual_input_port_slew_ns_range": [
+          0.016874,
+          0.021873
+        ],
+        "actual_output_total_cap_pf_range": [
+          0.500804007,
+          0.539840519
+        ],
+        "all_clocks_propagated": true,
+        "case": "cap-control",
+        "changed_interfaces_inside_tables": false,
+        "corner": "nom_typ_1p20V_25C",
+        "diagnostic_only": true,
+        "electrical_violations": {
+          "max_cap": 18,
+          "max_fanout": 0,
+          "max_slew": 9
+        },
+        "endpoint_table_exceptions": [
+          {
+            "object": "uio_oe[0]",
+            "observed": [
+              0.510245085
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_oe[1]",
+            "observed": [
+              0.513316512
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_oe[2]",
+            "observed": [
+              0.506299615
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_oe[3]",
+            "observed": [
+              0.524116933
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_oe[4]",
+            "observed": [
+              0.510188818
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_oe[5]",
+            "observed": [
+              0.511415124
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_oe[6]",
+            "observed": [
+              0.509106398
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_oe[7]",
+            "observed": [
+              0.500804007
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_out[0]",
+            "observed": [
+              0.516573906
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_out[1]",
+            "observed": [
+              0.52085638
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_out[2]",
+            "observed": [
+              0.518424988
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_out[3]",
+            "observed": [
+              0.504591167
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_out[4]",
+            "observed": [
+              0.509671807
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_out[5]",
+            "observed": [
+              0.523182154
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_out[6]",
+            "observed": [
+              0.512360871
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uio_out[7]",
+            "observed": [
+              0.522022128
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uo_out[0]",
+            "observed": [
+              0.503645182
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "uo_out[5]",
+            "observed": [
+              0.52886343
+            ],
+            "quantity": "total_output_capacitance_pf",
+            "table_range": [
+              0.001,
+              0.3
+            ]
+          },
+          {
+            "object": "input1/A",
+            "observed": [
+              0.020753,
+              0.021102,
+              0.017575,
+              0.017837
+            ],
+            "port": "ena",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input2/A",
+            "observed": [
+              0.020795,
+              0.021144,
+              0.017607,
+              0.017869
+            ],
+            "port": "rst_n",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input3/A",
+            "observed": [
+              0.020372,
+              0.020724,
+              0.017284,
+              0.017548
+            ],
+            "port": "ui_in[0]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input4/A",
+            "observed": [
+              0.020307,
+              0.020659,
+              0.017235,
+              0.017499
+            ],
+            "port": "ui_in[1]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input5/A",
+            "observed": [
+              0.020729,
+              0.021078,
+              0.017557,
+              0.017819
+            ],
+            "port": "ui_in[2]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input6/A",
+            "observed": [
+              0.021527,
+              0.021873,
+              0.018166,
+              0.018424
+            ],
+            "port": "ui_in[3]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input7/A",
+            "observed": [
+              0.021455,
+              0.021801,
+              0.018111,
+              0.01837
+            ],
+            "port": "ui_in[4]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input8/A",
+            "observed": [
+              0.021102,
+              0.02145,
+              0.017842,
+              0.018102
+            ],
+            "port": "ui_in[5]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input9/A",
+            "observed": [
+              0.020522,
+              0.020873,
+              0.017399,
+              0.017662
+            ],
+            "port": "ui_in[6]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input10/A",
+            "observed": [
+              0.020731,
+              0.021081,
+              0.017558,
+              0.017821
+            ],
+            "port": "ui_in[7]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input11/A",
+            "observed": [
+              0.020204,
+              0.020557,
+              0.017156,
+              0.01742
+            ],
+            "port": "uio_in[0]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input12/A",
+            "observed": [
+              0.020147,
+              0.0205,
+              0.017112,
+              0.017377
+            ],
+            "port": "uio_in[1]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input13/A",
+            "observed": [
+              0.019903,
+              0.020246,
+              0.016926,
+              0.017183
+            ],
+            "port": "uio_in[2]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input14/A",
+            "observed": [
+              0.019834,
+              0.020178,
+              0.016874,
+              0.017131
+            ],
+            "port": "uio_in[3]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input15/A",
+            "observed": [
+              0.019896,
+              0.02024,
+              0.016922,
+              0.017178
+            ],
+            "port": "uio_in[4]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input16/A",
+            "observed": [
+              0.020006,
+              0.02036,
+              0.017015,
+              0.01727
+            ],
+            "port": "uio_in[5]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input17/A",
+            "observed": [
+              0.019927,
+              0.020281,
+              0.016954,
+              0.017209
+            ],
+            "port": "uio_in[6]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          },
+          {
+            "object": "input18/A",
+            "observed": [
+              0.020334,
+              0.020686,
+              0.017255,
+              0.017519
+            ],
+            "port": "uio_in[7]",
+            "quantity": "input_receiver_transition_ns",
+            "table_range": [
+              0.0186,
+              2.5074
+            ]
+          }
+        ],
+        "hold_violating_endpoints": 0,
+        "hold_worst_slack_ns": 0.34333648007554846,
+        "input_transition_ns": null,
+        "meets_recorded_static_constraints": false,
+        "output_load_pf": 0.5,
+        "prediction_matched": true,
+        "same_annotation_and_constraint_coverage": true,
+        "setup_violating_endpoints": 0,
+        "setup_worst_slack_ns": 25.141260451778628
+      }
+    ],
+    "run_result_sha256": "c387f638f3e1a11824b65811f437e2aa05cc8147d4dbf3befaae2a3c17d7dd4c",
+    "schema": "io-timing-envelope-audit-v2",
+    "sta_jobs": 15,
+    "status": "completed"
+  },
+  "engineering_verdict": {
+    "main_cases": 12,
+    "negative_control_cases": 3,
+    "reasons": [],
+    "status": "accepted"
+  },
+  "evidence": {
+    "bytes": 54739,
+    "files": 29,
+    "inventory_sha256": "c266289e6450384cad4a1912f7817cecb02767345fef8ea95f3760636fd711a2",
+    "path": "results/io_timing_envelope_followup_evidence.tar.gz",
+    "sha256": "7f021916124a431842adb21551df2d183384ae01659c642ec294e845e4ea50a4"
+  },
+  "integrity_status": "verified",
+  "limits": [
+    "Block-level timing sensitivity, not external pad or PCB capacitance ratings.",
+    "A fixed input slew uses a different source model from the control; a slack delta is not attributed solely to slower drive.",
+    "No new physical flow, SDF simulation, board or silicon measurement, or increased supported clock.",
+    "Local cached runtime; no image pull, network, install or spending.",
+    "Retained driving-cell baseline may produce input slews below the 0.0186 ns table minimum; baseline out-of-table observations are reported, not repaired or hidden.",
+    "Current checkout and local Git objects checked against retained qualification; the historical I/O packet did not capture production RTL/config bytes. This follow-up does not claim those bytes were captured during the original run."
+  ],
+  "original_evidence": {
+    "bytes": 38989290,
+    "files": 409,
+    "inventory_sha256": "521ed78a75e52dab5e1816c220646dedc3d53db77fac6692e746863589f8da1d",
+    "path": "results/io_timing_envelope_evidence.tar.gz",
+    "sha256": "abb4e08787e7710f28bb22b4089594c91284fc2dd8f4002e987c32e357af7ba1"
+  },
+  "original_summary_sha256": "9d0ed048e7a54f5ef1d03864a981d65d6803d3a3e819e378d3197c58be852e85",
+  "schema": "io-timing-envelope-followup-v1",
+  "solver_executed": false,
+  "source_binding": {
+    "baseline_commit": "39baefd6d366a2acd9d109141b951e8599530738",
+    "checker_sha256": {
+      "tools/check_flex_submission.py": "598b3fea69fd7a062815b42e98ec35a8924282940367c739c221dec11b64a416",
+      "tools/check_physical_reports.py": "567e2b31d7c4af9064cb89e3512d223e6fa0c357fe0f78402d90c9d2bbbfa8f4",
+      "tools/check_routing_evidence.py": "c1196053a0187134aa9b6c98535efa06b66f6e5bb774d65c9712ec8c25adf48c",
+      "tools/check_routing_submission.py": "a3ef49ea6c1c9165a30ed130ac564d919122d7864bfbac2856f61531f330997f"
+    },
+    "clock_period_ns": 50,
+    "current_source_sha256": {
+      "info.yaml": "b8a9fbe09b38dd143811f13dcf09e6df77e6556ecda1076e61212ceb5a8b7cb3",
+      "src/config.json": "74e13f66d823374ab215dead3f1938a61696695219fea27e53ebc771dd1250d7",
+      "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+      "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+      "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46"
+    },
+    "git_source_objects": {
+      "39baefd6d366a2acd9d109141b951e8599530738": {
+        "info.yaml": {
+          "matches_current_bytes": true,
+          "matches_current_settings": true,
+          "sha256": "b8a9fbe09b38dd143811f13dcf09e6df77e6556ecda1076e61212ceb5a8b7cb3"
+        },
+        "src/config.json": {
+          "matches_current_bytes": false,
+          "matches_current_settings": true,
+          "sha256": "6ba05a21eb3e3f00b0c0632aaaef60b5f8b06083eec882305dbfdc8841b010b8"
+        },
+        "src/flex_core.v": {
+          "matches_current_bytes": true,
+          "matches_current_settings": true,
+          "sha256": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4"
+        },
+        "src/flex_loader.v": {
+          "matches_current_bytes": true,
+          "matches_current_settings": true,
+          "sha256": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325"
+        },
+        "src/flex_top.v": {
+          "matches_current_bytes": true,
+          "matches_current_settings": true,
+          "sha256": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46"
+        }
+      },
+      "588a591ed6155367d7d59fcfb9aa0bbacf685cdc": {
+        "info.yaml": {
+          "matches_current_bytes": true,
+          "matches_current_settings": true,
+          "sha256": "b8a9fbe09b38dd143811f13dcf09e6df77e6556ecda1076e61212ceb5a8b7cb3"
+        },
+        "src/config.json": {
+          "matches_current_bytes": true,
+          "matches_current_settings": true,
+          "sha256": "74e13f66d823374ab215dead3f1938a61696695219fea27e53ebc771dd1250d7"
+        },
+        "src/flex_core.v": {
+          "matches_current_bytes": true,
+          "matches_current_settings": true,
+          "sha256": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4"
+        },
+        "src/flex_loader.v": {
+          "matches_current_bytes": true,
+          "matches_current_settings": true,
+          "sha256": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325"
+        },
+        "src/flex_top.v": {
+          "matches_current_bytes": true,
+          "matches_current_settings": true,
+          "sha256": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46"
+        }
+      }
+    },
+    "qualified_netlist_sha256": "a2e9e592a68e114d3f5daf34e1c95585e80f6bb964d04e5b526b6b6575c2d061",
+    "qualified_nominal_spef_sha256": "8cbf007ff7b15852225316572c47bc306b597cdcd4bd85dfde5daa318ab98cdc",
+    "qualified_submission": {
+      "hardware_profile": "flex-v3",
+      "metadata_sha256": "b8a9fbe09b38dd143811f13dcf09e6df77e6556ecda1076e61212ceb5a8b7cb3",
+      "physical_flow_rerun": false,
+      "physical_manifest_sha256": "ed89d7ca0032fe587449e8ec323b625f9c9c1b3fbc03b88fcde8e49ead893ce4",
+      "qualification_sha256": "2e71a7d75eaaf3d043d230d85daac361359e1462788c604deec864e072260e67",
+      "rtl_sha256": {
+        "experiments/pin_routing/rtl/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+        "experiments/pin_routing/rtl/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46",
+        "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+        "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+        "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46"
+      },
+      "schema": "routing-submission-binding-v1",
+      "scope": "Exact qualified RTL, prechecked configurable pins and unchanged physical constraints; no new physical flow.",
+      "source_config_sha256": "74e13f66d823374ab215dead3f1938a61696695219fea27e53ebc771dd1250d7",
+      "status": "passed",
+      "top_module": "tt_um_stephen_ebert_flex"
+    },
+    "recorded_study_source_commit": "588a591ed6155367d7d59fcfb9aa0bbacf685cdc",
+    "schema": "io-timing-source-binding-v1",
+    "scope": "Current checkout and local Git objects checked against retained qualification; the historical I/O packet did not capture production RTL/config bytes. This follow-up does not claim those bytes were captured during the original run.",
+    "status": "verified",
+    "supported_release_clock_hz": 20000000
+  }
+}

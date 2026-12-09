@@ -1,0 +1,63 @@
+{
+  "schema": "mcp23017-purchase-review-v1",
+  "checked_date": "2026-10-02",
+  "status": "parts_selected_pending_supplier_assembly_confirmation",
+  "physical_qualification": false,
+  "order_placed": false,
+  "supplier_contacted_by_assistant": false,
+  "supplier_inquiry_owner": "Stephen will send the prepared inquiry himself, per user reply.",
+  "needs_another_jane_street_question": false,
+  "competition_question_reason": "Existing organizer reply permits documented startup and names target platform; remaining issue is vendor assembly.",
+  "source_compatibility": {
+    "path": "results/mcp23017_v318_purchase_source_review.json",
+    "sha256": "20b81d050baba702b05b8b27fa11a5ccc4cf9aa99bfd2a77e679d37d54405b8e",
+    "selected_signals": 32,
+    "header_contacts": 80,
+    "actual_offered_revision_confirmed": false,
+    "headers_fitted_confirmed": false
+  },
+  "connector_audit": {
+    "path": "build/mcp23017-fixture-connectors-02/report.json",
+    "sha256": "31051f7e87cb823e83e0bb6a69a062de74f3651c34b3ebd8e3254612e0f9e8af",
+    "topology_states": 32,
+    "negative_controls": 24,
+    "source_sha256": {
+      "hardware/mcp23017-fixture/connectors.json": "ddce8e764f7d2e8d5e1e3bb8379acc8664dcbfa5bb04186174605a4d30972c87",
+      "demo/mcp23017-bringup/wiring.json": "cefcce98072a640a5ced4bd5e4181bf95c5cb9e4db46d70f1fd2836680ef6ee9",
+      "tools/check_mcp_fixture_connectors.py": "35d7d471b0dccc77d2af10203fbd37a7f3d922f66444c6d236dd2c5f0b3cdd70"
+    },
+    "scope": "Trial/calibration connectivity and disconnect topology only; no physical or analog acceptance."
+  },
+  "connector_docs_sha256": {
+    "hardware/mcp23017-fixture/CONTACTS.md": "033bb6250cebe7dacfa89ec422e62345904ce4b6541ece65f586f4980d671182",
+    "hardware/mcp23017-fixture/README.md": "d57e0e28c185b330b234c6256fd4f9df8ff1769de06e056f4ac64c330441c472"
+  },
+  "observed_offers": {
+    "path": "build/mcp23017-purchase-review-01/offers.json",
+    "sha256": "23fc2086a4a2af062f3201ce3358bf20d1657e9f033f5d2f6c495abe374e6eed"
+  },
+  "priced_subtotal_usd": {
+    "fpga": 275,
+    "fpga_listed_us_shipping": 8,
+    "pico_h_quantity3": 15,
+    "carriers_and_connector_assemblies": 399.2,
+    "micro_usb_data_cables_quantity4": 11.8,
+    "conditional_header_ribbons_quantity2": 8,
+    "total": 717.0,
+    "optional_meter_if_needed": 21.5
+  },
+  "exclusions": [
+    "Header fitting",
+    "Junctions/resistors/hookup wire",
+    "Base/labels/strain relief/assembly tools",
+    "USB hub or computer adapter",
+    "Analog measurement equipment",
+    "Other shipping and tax"
+  ],
+  "unresolved": [
+    "Seller identification of actual v3.1.7 or standard v3.1.8 board, correct FPGA, standard3.3V setting, and soldered J1/J2 assembly",
+    "Matching cable gender/clearance follows actual fitted-header offer",
+    "Existing USB connection and tool inventory; final delivered quote"
+  ],
+  "preserved_evidence": "All existing board/MCU/native build input hashes and70 protected files remain unchanged; historical kits are not regenerated for this separate connector plan."
+}

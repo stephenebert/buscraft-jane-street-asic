@@ -1,0 +1,970 @@
+{
+  "schema": "at24-candidate-regression-completion-v1",
+  "date": "2026-10-02",
+  "status": "completed",
+  "scope": "External candidate files compiled as native helpers, tested against public-pin ASIC RTL; bounded supported historical AT24 interface.",
+  "source_identity": {
+    "base_commit": "27c74db5d1ed197007abc76c4ea0bf5a77cb14e8",
+    "basis": "Exact copied file hashes bind the new working harness; base commit predates these additions.",
+    "source_sha256": {
+      "tools/check_at24_candidate.py": "564fa4055025343db0e34ff4a50d407590aa2dcdaafb7b7c5fef9a1f6094e01a",
+      "tools/at24_candidate_contract.py": "c9f3b9a84fa7926bdb4289ac735404811edaedbc324934d59786e2b1e8457682",
+      "tools/audit_eeprom_breakpoint_traces.py": "c8d71d7d8c012591db96522d4e80afbfb52e29bacc57454c9aae96ca04b4e254",
+      "experiments/at24_candidate_source.py": "c86e85181e4ba793a8daf5de4563bc1cd7c715e938186919b7f87d3548a63fa8",
+      "experiments/at24_driver_source.py": "f5636eb984239d45334ba4579b906fda3e1f633ee97d69f80703a97aeba17c91",
+      "experiments/at24_driver_shim.c": "e5b2220fec8b7dff225c7396bd3a119c34774926f4ac944f7e911f1d7a09379b",
+      "experiments/eeprom_breakpoint.py": "b3e786b8df36efbb1b5d49f4614369cce2cc2a8e571ae20082d39069569545d3",
+      "test/test_at24_candidate_rtl.py": "df78db4cdfae3261bcf484bdfe787366f3e47f101b7e10e9ce80000a7312889d",
+      "test/test_eeprom_breakpoint.py": "687c60a83d871fa8489ef5e1db0874b429bba03e9a56f33682e202e22e2789c8",
+      "test/test_programmable_output.py": "8cbcb2ce30e0adc11169c13f26fe96317df033ac67530716dfc3e5308b0346b6",
+      "tools/protocol_program.py": "34f2ccd64301666c9edc547b50023127f4a7ea2cdf6b378d28c0d5195b160c56",
+      "tools/uart_program.py": "17ea53e92102eb2ea312ca3022d5b11db229e1e68b20dde2fb0e62e954cfcb64",
+      "test/tb.v": "81a34c4aeff0a7c68e8d7282dc19ffd03ac11956e2cfe92b0eab86a2875e871f",
+      "src/project.v": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c",
+      "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a"
+    }
+  },
+  "runs": [
+    {
+      "name": "fixed-v2",
+      "path": "build/at24-candidate-preflight-20261002/fixed-v2",
+      "candidate_sha256": "b71966010a9aec3865c13943a5b6f31d18fcbf1aaf46b193182cbcd97318da0f",
+      "status": "passed",
+      "exit_code": 0,
+      "report_sha256": "83eb31a9d9d4cd801da3d367db8199c174b0c0b7c03b7cc3de0148bf02111658",
+      "host_finish_sha256": "4f5a47bf6216544e1e70494a1cc22ccae808fbdb6b20a42c18d236f88199b366",
+      "image_id": "sha256:2fbd68977bceccd743a0b95d69bd5724f2841938afe0c20fb9c6ffbaf9f6c003",
+      "elapsed_seconds": 36.672,
+      "cases": [
+        {
+          "id": "instant_ready",
+          "passed": true,
+          "verdict": "passed",
+          "failures": [],
+          "driver_final": {
+            "op": "final",
+            "variant": "candidate",
+            "write_ret": 1,
+            "read_called": true,
+            "read_ret": 0,
+            "read_byte": 202,
+            "write_attempts": 1,
+            "read_attempts": 1,
+            "sleep_calls": 0,
+            "requests": 6,
+            "virtual_ms": 0
+          },
+          "read_results": [
+            {
+              "result": 0,
+              "byte": 202,
+              "reply_cycle": 15406
+            }
+          ],
+          "first_disagreement": {
+            "cycle": 8721,
+            "kind": "ack",
+            "candidates": [
+              [
+                "instant",
+                0
+              ],
+              [
+                "busy",
+                1
+              ]
+            ],
+            "selected": "instant",
+            "proposal_id": 7,
+            "authorized_cycle": 8721,
+            "launch_cycle": 8729,
+            "observed_byte": 160
+          },
+          "trace_sha256": "a52e236cb967ce9b730a39e3918285b788c1494a4c966ae331f34f7ffcabdc79"
+        },
+        {
+          "id": "normal_wakeup",
+          "passed": true,
+          "verdict": "passed",
+          "failures": [],
+          "driver_final": {
+            "op": "final",
+            "variant": "candidate",
+            "write_ret": 1,
+            "read_called": true,
+            "read_ret": 0,
+            "read_byte": 202,
+            "write_attempts": 1,
+            "read_attempts": 3,
+            "sleep_calls": 2,
+            "requests": 12,
+            "virtual_ms": 2
+          },
+          "read_results": [
+            {
+              "result": -5,
+              "byte": 0,
+              "reply_cycle": 9306
+            },
+            {
+              "result": -5,
+              "byte": 0,
+              "reply_cycle": 31819
+            },
+            {
+              "result": 0,
+              "byte": 202,
+              "reply_cycle": 60432
+            }
+          ],
+          "first_disagreement": {
+            "cycle": 8721,
+            "kind": "ack",
+            "candidates": [
+              [
+                "instant",
+                0
+              ],
+              [
+                "busy",
+                1
+              ]
+            ],
+            "selected": "busy",
+            "proposal_id": 7,
+            "authorized_cycle": 8721,
+            "launch_cycle": 8729,
+            "observed_byte": 160
+          },
+          "trace_sha256": "6ce718341630a9ba1879f0ba65da616a0cb0ba485b68b8fd8bab39cf19bd18e9"
+        },
+        {
+          "id": "delayed_wakeup",
+          "passed": true,
+          "verdict": "passed",
+          "failures": [],
+          "driver_final": {
+            "op": "final",
+            "variant": "candidate",
+            "write_ret": 1,
+            "read_called": true,
+            "read_ret": 0,
+            "read_byte": 202,
+            "write_attempts": 1,
+            "read_attempts": 2,
+            "sleep_calls": 1,
+            "requests": 9,
+            "virtual_ms": 5
+          },
+          "read_results": [
+            {
+              "result": -5,
+              "byte": 0,
+              "reply_cycle": 9306
+            },
+            {
+              "result": 0,
+              "byte": 202,
+              "reply_cycle": 117919
+            }
+          ],
+          "first_disagreement": {
+            "cycle": 8721,
+            "kind": "ack",
+            "candidates": [
+              [
+                "instant",
+                0
+              ],
+              [
+                "busy",
+                1
+              ]
+            ],
+            "selected": "busy",
+            "proposal_id": 7,
+            "authorized_cycle": 8721,
+            "launch_cycle": 8729,
+            "observed_byte": 160
+          },
+          "trace_sha256": "79cd157c85242270e28de791641896c34bd419d93870e95125a726d124828057"
+        },
+        {
+          "id": "permanently_busy",
+          "passed": true,
+          "verdict": "passed",
+          "failures": [],
+          "driver_final": {
+            "op": "final",
+            "variant": "candidate",
+            "write_ret": 1,
+            "read_called": true,
+            "read_ret": -5,
+            "read_byte": 53,
+            "write_attempts": 1,
+            "read_attempts": 2,
+            "sleep_calls": 1,
+            "requests": 9,
+            "virtual_ms": 5
+          },
+          "read_results": [
+            {
+              "result": -5,
+              "byte": 0,
+              "reply_cycle": 9306
+            },
+            {
+              "result": -5,
+              "byte": 0,
+              "reply_cycle": 111819
+            }
+          ],
+          "first_disagreement": {
+            "cycle": 8721,
+            "kind": "ack",
+            "candidates": [
+              [
+                "instant",
+                0
+              ],
+              [
+                "busy",
+                1
+              ]
+            ],
+            "selected": "busy",
+            "proposal_id": 7,
+            "authorized_cycle": 8721,
+            "launch_cycle": 8729,
+            "observed_byte": 160
+          },
+          "trace_sha256": "0543349515d49c03b7252e95b796779d96598cb32ab58bbbb2840f9f14658b8d"
+        }
+      ]
+    },
+    {
+      "name": "old-v2",
+      "path": "build/at24-candidate-preflight-20261002/old-v2",
+      "candidate_sha256": "c57280992cf90c786409770d64fb432e02a785e0acf6b4b4e709f969fda39197",
+      "status": "rejected",
+      "exit_code": 1,
+      "report_sha256": "22f2b09885c0a93dce0907d3c215efeaadb5030087fa28a708f86819f1bea5de",
+      "host_finish_sha256": "e50e49b052ffd4f9684673d45d103ce9dd7ff4a4c6efaa5070bc4e77b5f30ab2",
+      "image_id": "sha256:2fbd68977bceccd743a0b95d69bd5724f2841938afe0c20fb9c6ffbaf9f6c003",
+      "elapsed_seconds": 35.922,
+      "cases": [
+        {
+          "id": "instant_ready",
+          "passed": true,
+          "verdict": "passed",
+          "failures": [],
+          "driver_final": {
+            "op": "final",
+            "variant": "candidate",
+            "write_ret": 1,
+            "read_called": true,
+            "read_ret": 0,
+            "read_byte": 202,
+            "write_attempts": 1,
+            "read_attempts": 1,
+            "sleep_calls": 0,
+            "requests": 4,
+            "virtual_ms": 0
+          },
+          "read_results": [
+            {
+              "result": 0,
+              "byte": 202,
+              "reply_cycle": 15406
+            }
+          ],
+          "first_disagreement": {
+            "cycle": 8721,
+            "kind": "ack",
+            "candidates": [
+              [
+                "instant",
+                0
+              ],
+              [
+                "busy",
+                1
+              ]
+            ],
+            "selected": "instant",
+            "proposal_id": 7,
+            "authorized_cycle": 8721,
+            "launch_cycle": 8729,
+            "observed_byte": 160
+          },
+          "trace_sha256": "5280d5e2032480da9bffa3e7ecac950d189a87acf77cda80e458ae1d55f3b2d7"
+        },
+        {
+          "id": "normal_wakeup",
+          "passed": true,
+          "verdict": "passed",
+          "failures": [],
+          "driver_final": {
+            "op": "final",
+            "variant": "candidate",
+            "write_ret": 1,
+            "read_called": true,
+            "read_ret": 0,
+            "read_byte": 202,
+            "write_attempts": 1,
+            "read_attempts": 3,
+            "sleep_calls": 2,
+            "requests": 10,
+            "virtual_ms": 2
+          },
+          "read_results": [
+            {
+              "result": -5,
+              "byte": 0,
+              "reply_cycle": 9306
+            },
+            {
+              "result": -5,
+              "byte": 0,
+              "reply_cycle": 31819
+            },
+            {
+              "result": 0,
+              "byte": 202,
+              "reply_cycle": 60432
+            }
+          ],
+          "first_disagreement": {
+            "cycle": 8721,
+            "kind": "ack",
+            "candidates": [
+              [
+                "instant",
+                0
+              ],
+              [
+                "busy",
+                1
+              ]
+            ],
+            "selected": "busy",
+            "proposal_id": 7,
+            "authorized_cycle": 8721,
+            "launch_cycle": 8729,
+            "observed_byte": 160
+          },
+          "trace_sha256": "90acc7c4336b6a8b1dac99a0732f7a32d1854bf6e6f4b0d3703b36ba1982e586"
+        },
+        {
+          "id": "delayed_wakeup",
+          "passed": false,
+          "verdict": "behavioral_failure",
+          "failures": [
+            {
+              "code": "candidate_behavior",
+              "category": "behavioral",
+              "message": "candidate did not retry successfully after the delayed wakeup; a valid read of CA is required"
+            }
+          ],
+          "driver_final": {
+            "op": "final",
+            "variant": "candidate",
+            "write_ret": 1,
+            "read_called": true,
+            "read_ret": -5,
+            "read_byte": 53,
+            "write_attempts": 1,
+            "read_attempts": 1,
+            "sleep_calls": 1,
+            "requests": 6,
+            "virtual_ms": 5
+          },
+          "read_results": [
+            {
+              "result": -5,
+              "byte": 0,
+              "reply_cycle": 9306
+            }
+          ],
+          "first_disagreement": {
+            "cycle": 8721,
+            "kind": "ack",
+            "candidates": [
+              [
+                "instant",
+                0
+              ],
+              [
+                "busy",
+                1
+              ]
+            ],
+            "selected": "busy",
+            "proposal_id": 7,
+            "authorized_cycle": 8721,
+            "launch_cycle": 8729,
+            "observed_byte": 160
+          },
+          "trace_sha256": "fd291979a7aadf3ea9792baa6d8abff0ee10ab3542a9f5a508e89528600f9717"
+        },
+        {
+          "id": "permanently_busy",
+          "passed": true,
+          "verdict": "passed",
+          "failures": [],
+          "driver_final": {
+            "op": "final",
+            "variant": "candidate",
+            "write_ret": 1,
+            "read_called": true,
+            "read_ret": -5,
+            "read_byte": 53,
+            "write_attempts": 1,
+            "read_attempts": 1,
+            "sleep_calls": 1,
+            "requests": 6,
+            "virtual_ms": 5
+          },
+          "read_results": [
+            {
+              "result": -5,
+              "byte": 0,
+              "reply_cycle": 9306
+            }
+          ],
+          "first_disagreement": {
+            "cycle": 8721,
+            "kind": "ack",
+            "candidates": [
+              [
+                "instant",
+                0
+              ],
+              [
+                "busy",
+                1
+              ]
+            ],
+            "selected": "busy",
+            "proposal_id": 7,
+            "authorized_cycle": 8721,
+            "launch_cycle": 8729,
+            "observed_byte": 160
+          },
+          "trace_sha256": "cd8fe983e0719b3a9988afbc8078c664cd4ea5e72f3128a13bb4f6d0fe9c29a6"
+        }
+      ]
+    },
+    {
+      "name": "reverted-v2",
+      "path": "build/at24-candidate-preflight-20261002/reverted-v2",
+      "candidate_sha256": "5efc4bde2512b6ff1ef3060c2fb3cb0e4ef7fdc741d7a0ee89f38c4a92bafc61",
+      "status": "rejected",
+      "exit_code": 1,
+      "report_sha256": "ddfe2569431961656661f08c68e6f5e80afa472c6a8b5ef35f2c3e4ea6c1354a",
+      "host_finish_sha256": "0c41e29b13e25129a3afcb482f34f4d393925bdb50415c306d43c82dc8500293",
+      "image_id": "sha256:2fbd68977bceccd743a0b95d69bd5724f2841938afe0c20fb9c6ffbaf9f6c003",
+      "elapsed_seconds": 37.676,
+      "cases": [
+        {
+          "id": "instant_ready",
+          "passed": true,
+          "verdict": "passed",
+          "failures": [],
+          "driver_final": {
+            "op": "final",
+            "variant": "candidate",
+            "write_ret": 1,
+            "read_called": true,
+            "read_ret": 0,
+            "read_byte": 202,
+            "write_attempts": 1,
+            "read_attempts": 1,
+            "sleep_calls": 0,
+            "requests": 5,
+            "virtual_ms": 0
+          },
+          "read_results": [
+            {
+              "result": 0,
+              "byte": 202,
+              "reply_cycle": 15406
+            }
+          ],
+          "first_disagreement": {
+            "cycle": 8721,
+            "kind": "ack",
+            "candidates": [
+              [
+                "instant",
+                0
+              ],
+              [
+                "busy",
+                1
+              ]
+            ],
+            "selected": "instant",
+            "proposal_id": 7,
+            "authorized_cycle": 8721,
+            "launch_cycle": 8729,
+            "observed_byte": 160
+          },
+          "trace_sha256": "00d2b1aa3db3c9bfac90d38cf315defbc1b47ac53b727757b4c5eb1be15c4ef2"
+        },
+        {
+          "id": "normal_wakeup",
+          "passed": true,
+          "verdict": "passed",
+          "failures": [],
+          "driver_final": {
+            "op": "final",
+            "variant": "candidate",
+            "write_ret": 1,
+            "read_called": true,
+            "read_ret": 0,
+            "read_byte": 202,
+            "write_attempts": 1,
+            "read_attempts": 3,
+            "sleep_calls": 2,
+            "requests": 11,
+            "virtual_ms": 2
+          },
+          "read_results": [
+            {
+              "result": -5,
+              "byte": 0,
+              "reply_cycle": 9306
+            },
+            {
+              "result": -5,
+              "byte": 0,
+              "reply_cycle": 31819
+            },
+            {
+              "result": 0,
+              "byte": 202,
+              "reply_cycle": 60432
+            }
+          ],
+          "first_disagreement": {
+            "cycle": 8721,
+            "kind": "ack",
+            "candidates": [
+              [
+                "instant",
+                0
+              ],
+              [
+                "busy",
+                1
+              ]
+            ],
+            "selected": "busy",
+            "proposal_id": 7,
+            "authorized_cycle": 8721,
+            "launch_cycle": 8729,
+            "observed_byte": 160
+          },
+          "trace_sha256": "8fadb962f33ac48823e58e41027b39ea2078ec5663d9ba7868e932fe57ac060b"
+        },
+        {
+          "id": "delayed_wakeup",
+          "passed": false,
+          "verdict": "behavioral_failure",
+          "failures": [
+            {
+              "code": "candidate_behavior",
+              "category": "behavioral",
+              "message": "candidate did not retry successfully after the delayed wakeup; a valid read of CA is required"
+            }
+          ],
+          "driver_final": {
+            "op": "final",
+            "variant": "candidate",
+            "write_ret": 1,
+            "read_called": true,
+            "read_ret": -5,
+            "read_byte": 53,
+            "write_attempts": 1,
+            "read_attempts": 1,
+            "sleep_calls": 1,
+            "requests": 7,
+            "virtual_ms": 5
+          },
+          "read_results": [
+            {
+              "result": -5,
+              "byte": 0,
+              "reply_cycle": 9306
+            }
+          ],
+          "first_disagreement": {
+            "cycle": 8721,
+            "kind": "ack",
+            "candidates": [
+              [
+                "instant",
+                0
+              ],
+              [
+                "busy",
+                1
+              ]
+            ],
+            "selected": "busy",
+            "proposal_id": 7,
+            "authorized_cycle": 8721,
+            "launch_cycle": 8729,
+            "observed_byte": 160
+          },
+          "trace_sha256": "7b034fc29f4a43b469027a744cc8fed3fe1bdc24162066b4ef5a0e80ceb010c6"
+        },
+        {
+          "id": "permanently_busy",
+          "passed": true,
+          "verdict": "passed",
+          "failures": [],
+          "driver_final": {
+            "op": "final",
+            "variant": "candidate",
+            "write_ret": 1,
+            "read_called": true,
+            "read_ret": -5,
+            "read_byte": 53,
+            "write_attempts": 1,
+            "read_attempts": 1,
+            "sleep_calls": 1,
+            "requests": 7,
+            "virtual_ms": 5
+          },
+          "read_results": [
+            {
+              "result": -5,
+              "byte": 0,
+              "reply_cycle": 9306
+            }
+          ],
+          "first_disagreement": {
+            "cycle": 8721,
+            "kind": "ack",
+            "candidates": [
+              [
+                "instant",
+                0
+              ],
+              [
+                "busy",
+                1
+              ]
+            ],
+            "selected": "busy",
+            "proposal_id": 7,
+            "authorized_cycle": 8721,
+            "launch_cycle": 8729,
+            "observed_byte": 160
+          },
+          "trace_sha256": "6b83a72873f0ca5fb16c810f2da0f3f70496a8453d6ce3add0c5b2e472c6597b"
+        }
+      ]
+    },
+    {
+      "name": "false-success-v2",
+      "path": "build/at24-candidate-preflight-20261002/false-success-v2",
+      "candidate_sha256": "ae0d71b5c82067beb871dfc31bca10ac5b224594af372f91df6d96424abb4eb1",
+      "status": "rejected",
+      "exit_code": 1,
+      "report_sha256": "6df8cd499daaf0714f7f8970f97f8b5b7f3a3001cf1845cc66fb8ab919004d11",
+      "host_finish_sha256": "803beeb9d02aae7ecbfdcc74969335184c50d37e15a1699e6942b787d922e955",
+      "image_id": "sha256:2fbd68977bceccd743a0b95d69bd5724f2841938afe0c20fb9c6ffbaf9f6c003",
+      "elapsed_seconds": 39.326,
+      "cases": [
+        {
+          "id": "instant_ready",
+          "passed": true,
+          "verdict": "passed",
+          "failures": [],
+          "driver_final": {
+            "op": "final",
+            "variant": "candidate",
+            "write_ret": 1,
+            "read_called": true,
+            "read_ret": 0,
+            "read_byte": 202,
+            "write_attempts": 1,
+            "read_attempts": 1,
+            "sleep_calls": 0,
+            "requests": 6,
+            "virtual_ms": 0
+          },
+          "read_results": [
+            {
+              "result": 0,
+              "byte": 202,
+              "reply_cycle": 15406
+            }
+          ],
+          "first_disagreement": {
+            "cycle": 8721,
+            "kind": "ack",
+            "candidates": [
+              [
+                "instant",
+                0
+              ],
+              [
+                "busy",
+                1
+              ]
+            ],
+            "selected": "instant",
+            "proposal_id": 7,
+            "authorized_cycle": 8721,
+            "launch_cycle": 8729,
+            "observed_byte": 160
+          },
+          "trace_sha256": "a52e236cb967ce9b730a39e3918285b788c1494a4c966ae331f34f7ffcabdc79"
+        },
+        {
+          "id": "normal_wakeup",
+          "passed": true,
+          "verdict": "passed",
+          "failures": [],
+          "driver_final": {
+            "op": "final",
+            "variant": "candidate",
+            "write_ret": 1,
+            "read_called": true,
+            "read_ret": 0,
+            "read_byte": 202,
+            "write_attempts": 1,
+            "read_attempts": 3,
+            "sleep_calls": 2,
+            "requests": 12,
+            "virtual_ms": 2
+          },
+          "read_results": [
+            {
+              "result": -5,
+              "byte": 0,
+              "reply_cycle": 9306
+            },
+            {
+              "result": -5,
+              "byte": 0,
+              "reply_cycle": 31819
+            },
+            {
+              "result": 0,
+              "byte": 202,
+              "reply_cycle": 60432
+            }
+          ],
+          "first_disagreement": {
+            "cycle": 8721,
+            "kind": "ack",
+            "candidates": [
+              [
+                "instant",
+                0
+              ],
+              [
+                "busy",
+                1
+              ]
+            ],
+            "selected": "busy",
+            "proposal_id": 7,
+            "authorized_cycle": 8721,
+            "launch_cycle": 8729,
+            "observed_byte": 160
+          },
+          "trace_sha256": "6ce718341630a9ba1879f0ba65da616a0cb0ba485b68b8fd8bab39cf19bd18e9"
+        },
+        {
+          "id": "delayed_wakeup",
+          "passed": true,
+          "verdict": "passed",
+          "failures": [],
+          "driver_final": {
+            "op": "final",
+            "variant": "candidate",
+            "write_ret": 1,
+            "read_called": true,
+            "read_ret": 0,
+            "read_byte": 202,
+            "write_attempts": 1,
+            "read_attempts": 2,
+            "sleep_calls": 1,
+            "requests": 9,
+            "virtual_ms": 5
+          },
+          "read_results": [
+            {
+              "result": -5,
+              "byte": 0,
+              "reply_cycle": 9306
+            },
+            {
+              "result": 0,
+              "byte": 202,
+              "reply_cycle": 117919
+            }
+          ],
+          "first_disagreement": {
+            "cycle": 8721,
+            "kind": "ack",
+            "candidates": [
+              [
+                "instant",
+                0
+              ],
+              [
+                "busy",
+                1
+              ]
+            ],
+            "selected": "busy",
+            "proposal_id": 7,
+            "authorized_cycle": 8721,
+            "launch_cycle": 8729,
+            "observed_byte": 160
+          },
+          "trace_sha256": "79cd157c85242270e28de791641896c34bd419d93870e95125a726d124828057"
+        },
+        {
+          "id": "permanently_busy",
+          "passed": false,
+          "verdict": "behavioral_failure",
+          "failures": [
+            {
+              "code": "candidate_behavior",
+              "category": "behavioral",
+              "message": "candidate final read status is not supported by its last observed read"
+            }
+          ],
+          "driver_final": {
+            "op": "final",
+            "variant": "candidate",
+            "write_ret": 1,
+            "read_called": true,
+            "read_ret": 0,
+            "read_byte": 53,
+            "write_attempts": 1,
+            "read_attempts": 2,
+            "sleep_calls": 1,
+            "requests": 9,
+            "virtual_ms": 5
+          },
+          "read_results": [
+            {
+              "result": -5,
+              "byte": 0,
+              "reply_cycle": 9306
+            },
+            {
+              "result": -5,
+              "byte": 0,
+              "reply_cycle": 111819
+            }
+          ],
+          "first_disagreement": {
+            "cycle": 8721,
+            "kind": "ack",
+            "candidates": [
+              [
+                "instant",
+                0
+              ],
+              [
+                "busy",
+                1
+              ]
+            ],
+            "selected": "busy",
+            "proposal_id": 7,
+            "authorized_cycle": 8721,
+            "launch_cycle": 8729,
+            "observed_byte": 160
+          },
+          "trace_sha256": "24479c5aff20d5da11503c1a7dccc02e5e602f22e0a0ff090a0268f20914e28c"
+        }
+      ]
+    }
+  ],
+  "unit_tests": {
+    "passed": 22,
+    "failed": 0,
+    "skipped": 0,
+    "log": "build/at24-candidate-preflight-20261002/unit-tests.log",
+    "log_sha256": "c701491c350c9800d3ff4b7543799a6dc23f7803ea82982c7733717890e39d15"
+  },
+  "independent_audit": {
+    "passed_checks": 477,
+    "path": "build/at24-candidate-preflight-20261002/independent-audit.json",
+    "sha256": "7d4b81076bba88c038baa545e385a44b97e6d8324c39ea16fb270a3458c75d9f"
+  },
+  "retained_initial_attempts": [
+    {
+      "path": "build/at24-candidate-preflight-20261002/fixed",
+      "report_sha256": "218f3e312d5c8ef50fa1bc4a519ccf9c0572a30343c5d56c9e7e2109099e0978",
+      "status": "error",
+      "reason": "Recorder emitted integer status bits; contract correctly required booleans. Fixed only recorder normalization; reran fresh."
+    },
+    {
+      "path": "build/at24-candidate-preflight-20261002/old",
+      "report_sha256": "1b058f33ab76a66af068a4accd44cf599580b9385e9e4b27f1291b8c8b93eca7",
+      "status": "error",
+      "reason": "Recorder emitted integer status bits; contract correctly required booleans. Fixed only recorder normalization; reran fresh."
+    },
+    {
+      "path": "build/at24-candidate-preflight-20261002/reverted",
+      "report_sha256": "15f8fe64b59e672a2a8d7665285d1b5beca31b47f68d8b3db634c5cd453d23fe",
+      "status": "error",
+      "reason": "Recorder emitted integer status bits; contract correctly required booleans. Fixed only recorder normalization; reran fresh."
+    },
+    {
+      "path": "build/at24-candidate-preflight-20261002/false-success",
+      "report_sha256": "8eec8a636da135e9a554fb3541b7169168566a5d87afdc0656720a26a2e996c1",
+      "status": "error",
+      "reason": "Recorder emitted integer status bits; contract correctly required booleans. Fixed only recorder normalization; reran fresh."
+    }
+  ],
+  "preserved_inputs_sha256": {
+    "experiments/zephyr_i2c_source.py": "4c3d25424ed12c1050ab58b98d1fcb24cdeafab3a0365389cbf5122322712c48",
+    "results/i2c_target_checks.json": "4541846d803de7252b39524d2708d3a95febd1d892afbd3a8daae59b1e0b3b65",
+    "test/test_i2c_target.py": "ee4a374a3d09b31ed7be733a2f85cf1b02afe78e3d79fbb7ea3a90f7954d1c28",
+    "tools/check_i2c_target.py": "cc1f0ec5d45fa06edc75b2134b002a50939f9d12c1c7701da520f796d052caf8",
+    "tools/i2c_target_program.py": "504c493086ed6f3209e9b5964a36db4abeefce0b132b7361fce231e20fe67d31",
+    "src/project.v": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c",
+    "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+    "experiments/at24_driver_source.py": "f5636eb984239d45334ba4579b906fda3e1f633ee97d69f80703a97aeba17c91",
+    "experiments/at24_driver_shim.c": "e5b2220fec8b7dff225c7396bd3a119c34774926f4ac944f7e911f1d7a09379b",
+    "experiments/eeprom_breakpoint.py": "b3e786b8df36efbb1b5d49f4614369cce2cc2a8e571ae20082d39069569545d3",
+    "test/test_eeprom_breakpoint.py": "687c60a83d871fa8489ef5e1db0874b429bba03e9a56f33682e202e22e2789c8",
+    "tools/audit_eeprom_breakpoint_traces.py": "c8d71d7d8c012591db96522d4e80afbfb52e29bacc57454c9aae96ca04b4e254",
+    "results/live_debugging_pilot.json": "fd6810570adc853a9fab71d1fd5a536d53402f3992e4a70a1402369a1b0993c4"
+  },
+  "evidence_archive": {
+    "path": "build/at24-candidate-evidence-20261002.zip",
+    "sha256": "2a6d8db325f90ddf25207c1f49d63ee1e93b4f251951ef3e2246bd319a331f1e",
+    "bytes": 12260852,
+    "members": 368,
+    "verified_all_member_hashes": true,
+    "excluded": [
+      "sim_build generated simulator products",
+      "Docker/CAD runtime image; build from committed reviewer Dockerfile"
+    ]
+  },
+  "practical_outcome": "A developer can supply edits to the supported EEPROM helpers and detect the missed-retry regression and a false-success repair using decoded bus evidence.",
+  "limits": [
+    "Three isolated native C helpers and platform shims; not a full Zephyr build or target CPU.",
+    "Only edits inside the three supported helpers of the pinned driver are accepted.",
+    "One-byte write/read at address 0x50, offset 3, value 0xCA; 2 ms modeled programming.",
+    "Requested sleeps must be 1 ms; fixture supplies 1 or 5 ms wake-up under a 13.1 ms core budget.",
+    "Host-assisted bounded I2C frontend with scripted model selection; no physical measurement.",
+    "Pass means these four contracts hold, not general driver correctness or superior debugging.",
+    "No new human productivity or comparative debugging advantage established; both prior comparison ties retained.",
+    "Originality and award selection are not established by this regression tool."
+  ]
+}

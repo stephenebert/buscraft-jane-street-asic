@@ -1,0 +1,153 @@
+{
+  "schema": "protocol-emulator-reviewer-runtime-v4",
+  "platform": "linux/arm64",
+  "python": {
+    "version": "3.11.14",
+    "executable": "/usr/local/bin/python"
+  },
+  "base_image": {
+    "reference": "python:3.11.14-slim-bookworm@sha256:65a93d69fa75478d554f4ad27c85c1e69fa184956261b4301ebaf6dbb0a3543d",
+    "index_digest": "sha256:65a93d69fa75478d554f4ad27c85c1e69fa184956261b4301ebaf6dbb0a3543d",
+    "arm64_manifest_digest": "sha256:6458ba7e4e6e69a237c8f02ad8af42dae7ae086225f2d07b8c57cdcfe75f025b",
+    "source": "https://github.com/docker-library/python/tree/90e9ca41dc404ee7d22c09b894823e8925227c17/3.11/slim-bookworm"
+  },
+  "debian": {
+    "snapshot": "20260919T000000Z",
+    "sources": [
+      "https://snapshot.debian.org/archive/debian/20260919T000000Z",
+      "https://snapshot.debian.org/archive/debian-security/20260919T000000Z"
+    ],
+    "packages": {
+      "git": "1:2.39.5-0+deb12u3",
+      "git-man": "1:2.39.5-0+deb12u3",
+      "ca-certificates": "20230311+deb12u1",
+      "gcc": "4:12.2.0-3",
+      "g++": "4:12.2.0-3",
+      "libc6-dev": "2.36-9+deb12u14",
+      "make": "4.3-4.1"
+    },
+    "git_arm64_deb_sha256": "435176549a9f5c8bbadaa126b64a036b38ea34ad9f3eb128dc40b8407a5b5620",
+    "git_safe_directory": "/work"
+  },
+  "oss_cad_suite": {
+    "release": "2026-09-19",
+    "version_file": "20260919",
+    "release_url": "https://github.com/YosysHQ/oss-cad-suite-build/releases/tag/2026-09-19",
+    "asset_id": 574264626,
+    "url": "https://github.com/YosysHQ/oss-cad-suite-build/releases/download/2026-09-19/oss-cad-suite-linux-arm64-20260919.tgz",
+    "bytes": 679415393,
+    "sha256": "ab8c4ca6f26e34af451d7ee9fbac3eaf301e638146f5cfc2aa105d22c552e1a4",
+    "install_directory": "/opt/oss-cad-suite",
+    "required_tools": [
+      "iverilog",
+      "vvp",
+      "yosys",
+      "yosys-smtbmc",
+      "yices-smt2"
+    ]
+  },
+  "runtime_manifest_path": "/opt/reviewer/runtime-manifest.json",
+  "installed_versions_path": "/opt/reviewer/installed-versions.json",
+  "network_scope": "Build-time dependency installation only; reviewer executions are offline.",
+  "python_packages": [
+    {
+      "name": "setuptools",
+      "version": "80.9.0",
+      "filename": "setuptools-80.9.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/a3/dc/17031897dae0efacfea57dfd3a82fdd2a2aeb58e0ff71b77b87e44edc772/setuptools-80.9.0-py3-none-any.whl",
+      "sha256": "062d34222ad13e0cc312a4c02d73f059e86a4acbfbdea8f8f76b28c99f306922",
+      "bytes": 1201486
+    },
+    {
+      "name": "wheel",
+      "version": "0.45.1",
+      "filename": "wheel-0.45.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/0b/2c/87f3254fd8ffd29e4c02732eee68a83a1d3c346ae39bc6822dcbcb697f2b/wheel-0.45.1-py3-none-any.whl",
+      "sha256": "708e7481cc80179af0e556bbf0cc00b8444c7321e2700b8d8580231d13017248",
+      "bytes": 72494
+    },
+    {
+      "name": "find-libpython",
+      "version": "0.5.1",
+      "filename": "find_libpython-0.5.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/34/1f/1d6079f4f0540aaa368aa20d89d98eda42f081c397a822c547340e32d1e3/find_libpython-0.5.1-py3-none-any.whl",
+      "sha256": "723a8cfe6fed255a1f58b53c62ed556fb340ec0d456e9863ebc01a5cc047607d",
+      "bytes": 9201
+    },
+    {
+      "name": "cocotb",
+      "version": "2.0.1",
+      "filename": "cocotb-2.0.1.tar.gz",
+      "url": "https://files.pythonhosted.org/packages/28/f1/40b6086c1bba60cc7c59ff40815b35a5c364711d1ee86c878a296b0a963b/cocotb-2.0.1.tar.gz",
+      "sha256": "69887748412ff43e98f8579ad6c0da1f6ff19a94d0c3b4d6da472d8e86784e82",
+      "bytes": 318250
+    }
+  ],
+  "eeprom_driver_sources": {
+    "directory": "/opt/reviewer/eeprom-sources",
+    "files": {
+      "LICENSE.Apache-2.0": {
+        "url": "https://raw.githubusercontent.com/zephyrproject-rtos/zephyr/62a13fb03b84ab618e6f2a26e36b90d2fcddfb83/LICENSE",
+        "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+      },
+      "old/eeprom_at2x.c": {
+        "url": "https://raw.githubusercontent.com/zephyrproject-rtos/zephyr/41279af8a416e45b26a08550a3fe882d4aabba5a/drivers/eeprom/eeprom_at2x.c",
+        "sha256": "c57280992cf90c786409770d64fb432e02a785e0acf6b4b4e709f969fda39197"
+      },
+      "fixed/eeprom_at2x.c": {
+        "url": "https://raw.githubusercontent.com/zephyrproject-rtos/zephyr/62a13fb03b84ab618e6f2a26e36b90d2fcddfb83/drivers/eeprom/eeprom_at2x.c",
+        "sha256": "b71966010a9aec3865c13943a5b6f31d18fcbf1aaf46b193182cbcd97318da0f"
+      }
+    }
+  },
+  "mcp23017_sources": {
+    "directory": "/opt/reviewer/mcp23017-sources",
+    "files": {
+      "mcp23x17-before-pinctrl-mcp23s08.c": {
+        "url": "https://raw.githubusercontent.com/torvalds/linux/b445f6237744df5e8d4f56f8733b2108c611220a/drivers/pinctrl/pinctrl-mcp23s08.c",
+        "sha256": "1b5b35140592a43abafd5e2fae164f81049b69ce0cfaf685b579a618354fdd6b"
+      },
+      "mcp23x17-after-pinctrl-mcp23s08.c": {
+        "url": "https://raw.githubusercontent.com/torvalds/linux/b9b7fb29433b906635231d0a111224efa009198c/drivers/pinctrl/pinctrl-mcp23s08.c",
+        "sha256": "2169d84cd90e4c9278962098188886a198b220aad6e74e9ae0cd970e2124c6e3"
+      },
+      "mcp23x17-after-regmap.c": {
+        "url": "https://raw.githubusercontent.com/torvalds/linux/b9b7fb29433b906635231d0a111224efa009198c/drivers/base/regmap/regmap.c",
+        "sha256": "6252e7a08cf68ab14601de37aeeb42d01008d13efd12bc6575a6c7647eeb777b"
+      },
+      "mcp23x17-after-regmap-debugfs.c": {
+        "url": "https://raw.githubusercontent.com/torvalds/linux/b9b7fb29433b906635231d0a111224efa009198c/drivers/base/regmap/regmap-debugfs.c",
+        "sha256": "a579c532fc8f453f28b333d9495d5415e0d0463676eed80885a14821a5233251"
+      },
+      "mcp23x17-after-regmap.h": {
+        "url": "https://raw.githubusercontent.com/torvalds/linux/b9b7fb29433b906635231d0a111224efa009198c/include/linux/regmap.h",
+        "sha256": "2d9471d49798a7b524927f5d0cb878b76cba2b781a09ed7bfd1f783d5b199174"
+      },
+      "LICENSE.GPL-2.0": {
+        "url": "https://raw.githubusercontent.com/torvalds/linux/884af72c90016cfccd5717439c86b48702cbf184/LICENSES/preferred/GPL-2.0",
+        "sha256": "f6b78c087c3ebdf0f3c13415070dd480a3f35d8fc76f3d02180a407c1c812f79"
+      }
+    }
+  },
+  "mcp23017_autonomous_sources": {
+    "directory": "/opt/reviewer/mcp23017-autonomous-sources",
+    "files": {
+      "linux-old.c": {
+        "url": "https://raw.githubusercontent.com/torvalds/linux/50bdc4d44110acb5f45670227b16b9fbbaf08527/drivers/pinctrl/pinctrl-mcp23s08.c",
+        "sha256": "2169d84cd90e4c9278962098188886a198b220aad6e74e9ae0cd970e2124c6e3"
+      },
+      "linux-race-fix.c": {
+        "url": "https://raw.githubusercontent.com/torvalds/linux/897120d41e7afd9da435cb00041a142aeeb53c07/drivers/pinctrl/pinctrl-mcp23s08.c",
+        "sha256": "d393d4293f8b560662884cf8058f6c7354568167c5476947799a2082bd881bfa"
+      },
+      "linux-complete-fix.c": {
+        "url": "https://raw.githubusercontent.com/torvalds/linux/884af72c90016cfccd5717439c86b48702cbf184/drivers/pinctrl/pinctrl-mcp23s08.c",
+        "sha256": "a97d31530c474c17ee28d983740322c5c357e5a58be8bd2ed3bf30574004b884"
+      },
+      "Linux-GPL-2.0.txt": {
+        "url": "https://raw.githubusercontent.com/torvalds/linux/884af72c90016cfccd5717439c86b48702cbf184/LICENSES/preferred/GPL-2.0",
+        "sha256": "f6b78c087c3ebdf0f3c13415070dd480a3f35d8fc76f3d02180a407c1c812f79"
+      }
+    }
+  }
+}

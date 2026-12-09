@@ -1,0 +1,186 @@
+{
+  "source_head": "01722a8e1a463ff4157c3dcb5552b41dd14d93f6",
+  "core_sha256": "96dc23c7b820e167226baeadf480ddf430d054e8e45cb51a4752117d6703d9e9",
+  "physical_audit_sha256": "4284f860e6dd30d7957fd630caf51d478c11c4eb33b2ac49d1bdf331d5350ba4",
+  "exports_sha256": {
+    "gds": "b13bcabee38d87f9afa4d2dadaa5d23c44bfa98e1b6ba6c783beff006875843e",
+    "lef": "b403ac83756e54a7d91599c60e1b3a33750b06502bf2ad7f28bdaa622c03a1ed",
+    "netlist": "2b74c0d33fc9285feecc415f2d3d1f1efee068af0c64ac82f4f25c1a335fd5db",
+    "sdc": "96106f03c7aa8ebed87a873e68db5609449d28b601fea4e2bfd1cb834be034b0",
+    "spef": "db538f18d397d068dc787062818a890ef142809715ba50714ec75bc132db039a"
+  },
+  "physical_checks": 28,
+  "prechecks": [
+    "Analog pin check",
+    "Boundary check",
+    "Cell name check",
+    "KLayout Checks",
+    "KLayout SG13CMOS5L DRC",
+    "KLayout pin label overlapping drawing",
+    "KLayout zero area",
+    "Layer check",
+    "Pin check",
+    "Verilog syntax check"
+  ],
+  "gate_tests": {
+    "bound_to_final_export": true,
+    "cases": [
+      "both_engines_reach_upper_half_and_final_word",
+      "stopped_clock_reset_invalidates_both_programs",
+      "peer_loading_pause_and_fault_do_not_change_running_trace",
+      "routes_permissions_and_conflict_preserve_peer",
+      "stopped_clock_reset_restores_default_routes",
+      "byte_operations_and_clock_contract"
+    ],
+    "counts": {
+      "errors": 0,
+      "failures": 0,
+      "passed": 6,
+      "skipped": 0
+    },
+    "early_run": "gate-early",
+    "final_views_sha256": {
+      "netlist": "2b74c0d33fc9285feecc415f2d3d1f1efee068af0c64ac82f4f25c1a335fd5db"
+    },
+    "mode": "functional, no SDF",
+    "netlist_sha256": "2b74c0d33fc9285feecc415f2d3d1f1efee068af0c64ac82f4f25c1a335fd5db",
+    "status": "passed",
+    "xml_sha256": "032ec54d8a2952d43b2721d9e2b765d93d559a9f04df2e4f0d2e10565e504ca6"
+  },
+  "stdcell_area_um2": 589107,
+  "area_including_fill_um2": 1208170,
+  "prepared": true,
+  "corners": {
+    "fast_1p32V_m40C": {
+      "input_slack_ns": 14.99406,
+      "output_slack_ns": 12.94895,
+      "liberty": "af12d75a72d19648fa690027d29843fbae550aa91f4e40dd3339c7116d6e425d",
+      "upper_bound_ns": 97.05699,
+      "margin_to_100ns": 2.94301
+    },
+    "typ_1p20V_25C": {
+      "input_slack_ns": 15.06591,
+      "output_slack_ns": 12.08261,
+      "liberty": "34163f3e7de9f854afac57332ba06f1739b78e7ac35660a8a5ddd39c570124ad",
+      "upper_bound_ns": 97.85148,
+      "margin_to_100ns": 2.14852
+    },
+    "slow_1p08V_125C": {
+      "input_slack_ns": 15.20629,
+      "output_slack_ns": 10.50852,
+      "liberty": "3ee222c580ba33acb2131ac2bf224ff8ee9700751835b73aaec72b670bb31d3c",
+      "upper_bound_ns": 99.28519,
+      "margin_to_100ns": 0.71481
+    }
+  },
+  "workloads": {
+    "hx711-functional": {
+      "status": "met_sampled_deadlines",
+      "receipt_sha256": "5a9e330fdaa9b096abae7185b0e5f8012067da582c52b7d89d0ec7bf7adacaca",
+      "measurements": {
+        "frames": "25",
+        "edges": "625",
+        "transitions": "625",
+        "min_ns": "70.999",
+        "max_ns": "94.999",
+        "missed_100ns": "0",
+        "missed_late": "0"
+      },
+      "waveform": {
+        "worst_ns": 94.999,
+        "missed": 0,
+        "edges": 625,
+        "pin_trace_sha256": "ce09320067c1e2a3479e3d76b4584ffa60eeec4f606bfd7d3baff737f6e316b5"
+      },
+      "simulation_log_sha256": "fa14f78af0c1759cd1dc4af77b7b15537b08e0ab32e27319530ddf3e5d3ca63b"
+    },
+    "hx711-nom_fast_1p32V_m40C": {
+      "status": "met_sampled_deadlines",
+      "receipt_sha256": "e599241ec04abfca7c193a3eb99b70959c6a227c98709f6d88f944030bc67a04",
+      "measurements": {
+        "frames": "25",
+        "edges": "625",
+        "transitions": "625",
+        "min_ns": "71.684",
+        "max_ns": "95.723",
+        "missed_100ns": "0",
+        "missed_late": "0"
+      },
+      "waveform": {
+        "worst_ns": 95.723,
+        "missed": 0,
+        "edges": 625,
+        "pin_trace_sha256": "f4ff4c0d0ce5ef022f1cf3f9510fdfc25cbdb4f2750bb648998cef6b26525313"
+      },
+      "simulation_log_sha256": "e1ce22702f637497d74889e887c3cad8858d4716d9110ab05097170f3c82dc42"
+    },
+    "hx711-nom_slow_1p08V_125C": {
+      "status": "met_sampled_deadlines",
+      "receipt_sha256": "e337981a647661badc0a10562cad8d4af4d6d81883070fcee9f0a584d549bb13",
+      "measurements": {
+        "frames": "25",
+        "edges": "625",
+        "transitions": "625",
+        "min_ns": "73.963",
+        "max_ns": "98.042",
+        "missed_100ns": "0",
+        "missed_late": "0"
+      },
+      "waveform": {
+        "worst_ns": 98.042,
+        "missed": 0,
+        "edges": 625,
+        "pin_trace_sha256": "071173f00cce6b6667905962043f823dba443b938778e9b35c235b0cb580749a"
+      },
+      "simulation_log_sha256": "54c42ed4f8e11ac3378f20cc13d8029fa75011f9bd3c47090c777d8163102ebe"
+    },
+    "hx711-nom_typ_1p20V_25C": {
+      "status": "met_sampled_deadlines",
+      "receipt_sha256": "68701e08c3f1284e7938c1b08e6437f803e1b1a9b20308768f0ea0e70f5e3cca",
+      "measurements": {
+        "frames": "25",
+        "edges": "625",
+        "transitions": "625",
+        "min_ns": "72.543",
+        "max_ns": "96.592",
+        "missed_100ns": "0",
+        "missed_late": "0"
+      },
+      "waveform": {
+        "worst_ns": 96.592,
+        "missed": 0,
+        "edges": 625,
+        "pin_trace_sha256": "803d10b058cfb64a5c9c7c20266d6add94a3d6bf98ada072afd44abe1b4ab401"
+      },
+      "simulation_log_sha256": "e26da4de7e6f9fd0ca538bcccc5fe9a3a2edeba601f85291b61ce4152b4e1d26"
+    },
+    "spi-functional": {
+      "status": "met_sampled_deadlines",
+      "receipt_sha256": "9c6464bceb2b0a908cd1851e4371030a65d8b93f04f0da0106c4bdfa2678d1f2",
+      "measurements": {
+        "frames": "25",
+        "bits": "200",
+        "phases": "25",
+        "worst_ns": "94.999",
+        "misses_100ns": "0",
+        "sample_errors": "0",
+        "bad_bytes": "0"
+      },
+      "simulation_log_sha256": "52d80aba48acc55148d1ba09af81b2730236bcce28e671116f94b85932c270a0"
+    },
+    "spi-nom_slow_1p08V_125C": {
+      "status": "met_sampled_deadlines",
+      "receipt_sha256": "8072a5fa3294761769e8e088f3857b4a2aa1050a0654c0f7003f135fd02f255d",
+      "measurements": {
+        "frames": "25",
+        "bits": "200",
+        "phases": "25",
+        "worst_ns": "98.042",
+        "misses_100ns": "0",
+        "sample_errors": "0",
+        "bad_bytes": "0"
+      },
+      "simulation_log_sha256": "c72d6d3e40f09bad5f9afb42ab9e6679ae884d8d47ae2690ee2dbe468660d17c"
+    }
+  }
+}

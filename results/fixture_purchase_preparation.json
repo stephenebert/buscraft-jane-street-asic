@@ -1,0 +1,141 @@
+{
+  "base_commit": "c750bd475621a9eb406366518d31f5cbe0173bf1",
+  "board_source_review_manifest": {
+    "path": "build/ulx3s-v318-review-01/manifest.json",
+    "sha256": "e586d055e84878fe3e2fee53a6d2b4ad896891e819a888c41d066ed7f12a7ed5"
+  },
+  "budget": {
+    "connectors_carriers_and_two_header_breakouts": 346.7,
+    "currency": "USD",
+    "earlier_fpga_offer_plus_US_shipping": 283.0,
+    "excludes": [
+      "three Pico H boards",
+      "WAGO junctions",
+      "resistors",
+      "hookup wire",
+      "USB cables/hub",
+      "meter",
+      "assembly tools/base",
+      "additional shipping/tax",
+      "any header-fitting charge"
+    ],
+    "not_a_cart_or_spending_approval": true,
+    "old_350_to_450_whole_fixture_estimate_superseded_for_this_selection": true,
+    "partial_subtotal": 637.7,
+    "two_conditional_ribbon_cables": 8.0
+  },
+  "checker": {
+    "path": "tools/check_fixture_connectors.py",
+    "sha256": "d45127e1a570e40ea7c7908e850dfeac9688e3400c496e91d7ccedb3063e6eb7"
+  },
+  "checker_report": {
+    "path": "build/fixture-connectors-02/report.json",
+    "sha256": "31be56d98e33f98b12cb18e7d01b44f9519cc055b0232bcccb81eda6c1b2c470"
+  },
+  "connector_research": {
+    "path": "build/fixture-connector-research-01/research-report.json",
+    "sha256": "047b55487e3c8a593a30264193abcc977fdf3a8eca1fed7ef40dbdfcc05eb2a9"
+  },
+  "decision": {
+    "blocking_external_fact": "The offered 85F FPGA unit and fitted J1/J2 headers; final header cable branch follows that offer.",
+    "chosen_topology": "Three assembled Pico socket carriers; role-distinct 37/25/15/9-pin two-row D-sub pairs; 12 fixed junction blocks; separate ground; FPGA-local reset pull-down.",
+    "complete_order_ready": false,
+    "require_obsolete_v317_stock": false,
+    "v318_standard_board_source_compatible_purchase_candidate": true
+  },
+  "device_accessed": false,
+  "documentation_correction": "Official Pico datasheet distinguishes ADC-capable GP26-29 reverse-diode behavior from ordinary GP0-25; the old controller/recorder backfeed generalization was corrected. All-board isolation remains a conservative operating choice.",
+  "documents": [
+    {
+      "path": "docs/eeprom-fixture-connectors.md",
+      "sha256": "19ebc332908d66d66bea3f1136a60f718f95efb2fc3365573c5a0d041492d769"
+    },
+    {
+      "path": "docs/eeprom-purchase-brief.md",
+      "sha256": "ce780db93649f9335313cd6973af22c7f83a3f42cd05c503ae9f78ab3b742e5b"
+    },
+    {
+      "path": "docs/ulx3s-supplier-question.md",
+      "sha256": "1e025c1de2a159e0dbc0c8ef71de923a07e5fe9452b71e2ce385807154289e0c"
+    },
+    {
+      "path": "docs/ulx3s-v318-compatibility-review.md",
+      "sha256": "17a2d3ef6ccffd55ac83e2f137bc19f978dde6d46df67d00604f75ae61784e33"
+    },
+    {
+      "path": "docs/fixture-connector-research.md",
+      "sha256": "382bbe18a4b79de88c6c1dc7365208aed2267404801236f6450dc6921405e644"
+    },
+    {
+      "path": "docs/eeprom-bench-checklist.md",
+      "sha256": "ce51f17c031838b25c17f200ba851f882e6fc91078a8ced2a762723e807c6166"
+    },
+    {
+      "path": "hardware/eeprom-fixture/CONTACTS.md",
+      "sha256": "3658fe23d2720b21f06fea37d1c4a3d3210335226a8af6f9f162a21a0d5846bb"
+    }
+  ],
+  "github_jobs_started": false,
+  "independent_review": {
+    "path": "build/fixture-independent-review-01/integrated-plan-review.json",
+    "sha256": "aa54741502230fa1d64f99c3168b39b9938b49bcb1f72e32184395aa02d323e6"
+  },
+  "junction_review": {
+    "path": "build/fixture-independent-review-01/junction-review.json",
+    "sha256": "43d2c81b5acbb2da1753915131d5fe8d5f90dc257ecdc0c6ec44cebec5366282"
+  },
+  "limitations": [
+    "Source topology checks do not prove manufactured-board operation or copper connectivity.",
+    "Vendor dimensions support a proposed mating arrangement; no physical fit, continuity or retention inspection has occurred.",
+    "The source-reviewed v3.1.8 remains a separately recorded board revision; historical v3.1.7 evidence is unchanged.",
+    "The conductive graph excludes common ground and resistor impedance; no leakage/hotplug safety certification is claimed.",
+    "Observed supplier prices/stock, including search-index results, are not a reservation or address-specific quotation.",
+    "No funds have been spent, no messages sent, and no public release or remote compute used."
+  ],
+  "logical_validation": {
+    "contacts": {
+      "controller": 4,
+      "fpga": 24,
+      "host": 27,
+      "recorder": 8
+    },
+    "disconnect_states": 16,
+    "fixed_ground_endpoints": 5,
+    "physical_measurement": false,
+    "rejected_mutations": 7,
+    "resistor_placements": 3,
+    "total_contacts": 63
+  },
+  "physical_input_sha256_unchanged": {
+    "info.yaml": "0e69e88168efad00f47f2e6e749cea9c8aea3dac2440b91b63474e4e60cdb3a4",
+    "src/config.json": "e9634783359ff3dd48a2e118a394484157dd53ccaa1551fd1de5db920c2d9bf1",
+    "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+    "src/project.v": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c",
+    "tools/check_physical_reports.py": "567e2b31d7c4af9064cb89e3512d223e6fa0c357fe0f78402d90c9d2bbbfa8f4"
+  },
+  "plan": {
+    "path": "hardware/eeprom-fixture/connectors.json",
+    "sha256": "047d4ae163a848fbf30a0e9fc178d205d626012a7ed53c751e8db76409fe304f"
+  },
+  "prior_release_archive_unchanged": {
+    "bytes": 106208174,
+    "members": 585,
+    "path": "build/release-candidate-01/package/protocol-emulator-release-candidate-0eac18a.zip",
+    "sha256": "0e19ca91eda19bb096a5c023af57831fb6960186659e5b03752469388e7bb178"
+  },
+  "production_RTL_or_firmware_changed": false,
+  "protected_work_sha256_unchanged": {
+    "experiments/zephyr_i2c_source.py": "4c3d25424ed12c1050ab58b98d1fcb24cdeafab3a0365389cbf5122322712c48",
+    "results/i2c_target_checks.json": "4541846d803de7252b39524d2708d3a95febd1d892afbd3a8daae59b1e0b3b65",
+    "test/test_i2c_target.py": "ee4a374a3d09b31ed7be733a2f85cf1b02afe78e3d79fbb7ea3a90f7954d1c28",
+    "tools/check_i2c_target.py": "cc1f0ec5d45fa06edc75b2134b002a50939f9d12c1c7701da520f796d052caf8",
+    "tools/i2c_target_program.py": "504c493086ed6f3209e9b5964a36db4abeefce0b132b7361fce231e20fe67d31"
+  },
+  "purchased": false,
+  "pushed": false,
+  "qualification_flow_rerun": false,
+  "recorded_at_utc": "2026-09-30T02:50:39.840285+00:00",
+  "schema": "fixture-purchase-preparation-v1",
+  "seller_contacted": false,
+  "status": "connector_design_checked_supplier_assembly_offer_pending"
+}

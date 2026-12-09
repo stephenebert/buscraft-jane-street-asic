@@ -1,0 +1,30 @@
+{
+  "archive_binary_bytes_verified": false,
+  "archive_sha256": "a14fc5b0b038243b025ab4f08483fe2d0ea8e7a362526c48a33a7e5292f63b08",
+  "auditor_sha256": "c4f668fad96fae9f9cbb2613403346858bd4f693e54f443faf92ff1fae74ef86",
+  "baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "case_metrics_match_full_local_audit": true,
+  "execution_integrity": true,
+  "full_local_audit_sha256": "96651e36ddde3ee41531c2475952967aed81211c1cb44b6f801eece6ac569a57",
+  "index_sha256": "61329b10f138ee438dcda8cb33507d8380807c72b5162a0437dd22e536577a0c",
+  "limits": [
+    "RTL time freezes between SPI requests; not real-controller or wall-clock timing",
+    "Constant preloaded profiles; no analog, SDF, electrical or silicon measurement",
+    "Source-predicted acquisition behavior, not a new Linux bug or superiority claim",
+    "Archived replay checks retained observations, not fresh Linux or RTL execution",
+    "Executable bytes verified locally are omitted; archived binary hashes only check consistency",
+    "Pinned Linux 5.13-rc1 execution; recent mainline comparison is source inspection only",
+    "Scale lookup follow-up was designed after observing the discrepancy"
+  ],
+  "manifest_sha256": "5ded8754a3fd9ee35364544ea365481b06f2339e34ffd3646aa5b167c3ee2197",
+  "original_local_binary_bytes_verified": true,
+  "packager_sha256": "4ec7cdbcd193194fe5203084c889d0240e3a2592edb23ea59c742c55d963eba1",
+  "prediction_discrepancies": 7,
+  "prediction_errors_match_full_local_audit": true,
+  "prediction_matched": false,
+  "restored_audit_exit_status": 1,
+  "restored_audit_sha256": "f10ddd3150580c22fa61c5473411806d853809035749b6cc83208da5939adbf7",
+  "schema": "max31855-linux-packaged-observations-verification-v1",
+  "status": "saved observations verified; original prediction failure retained",
+  "verified_archive_files": 531
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "formal-safety-restoration-v1",
+  "status": "passed",
+  "archive_sha256": "d6026dc963d80293b8d4af93282e8621e30982df8894f376741824eb632ea283",
+  "files_verified": 1063,
+  "checks": {
+    "ownership": {
+      "inductive_proofs": 1,
+      "bounded_model_witnesses": 6,
+      "detected_mutations": 2
+    },
+    "watchdog": {
+      "universal_transition_proofs": 5,
+      "rtl_simulation_witnesses": 6,
+      "detected_mutations": 4
+    }
+  },
+  "saved_source_replays_checked": 2,
+  "solver_executed": false,
+  "simulator_executed": false,
+  "scope": "File identities and saved solver/witness outcomes only; no new proof or physical qualification."
+}

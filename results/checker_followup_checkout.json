@@ -1,0 +1,188 @@
+{
+  "schema": "checker-followup-clean-checkout-v1",
+  "status": "passed",
+  "verified_source_commit": "3599ec4dd0eab5732fa25da3f10d9974140fc179",
+  "checkout_clean_before_and_after": true,
+  "python_version": "3.9.6",
+  "checks": [
+    {
+      "name": "hardware-binding",
+      "exit_code": 0,
+      "log_sha256": "1e5f843df3ddc2e6eadaa75b910d7a43a7d925ebbfdb02c05d44864d259b6f8d",
+      "result": {
+        "hardware_profile": "flex-v3",
+        "metadata_sha256": "b8a9fbe09b38dd143811f13dcf09e6df77e6556ecda1076e61212ceb5a8b7cb3",
+        "physical_flow_rerun": false,
+        "physical_manifest_sha256": "ed89d7ca0032fe587449e8ec323b625f9c9c1b3fbc03b88fcde8e49ead893ce4",
+        "qualification_sha256": "2e71a7d75eaaf3d043d230d85daac361359e1462788c604deec864e072260e67",
+        "rtl_sha256": {
+          "experiments/pin_routing/rtl/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+          "experiments/pin_routing/rtl/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46",
+          "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+          "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+          "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46"
+        },
+        "schema": "routing-submission-binding-v1",
+        "scope": "Exact qualified RTL, prechecked configurable pins and unchanged physical constraints; no new physical flow.",
+        "source_config_sha256": "74e13f66d823374ab215dead3f1938a61696695219fea27e53ebc771dd1250d7",
+        "status": "passed",
+        "top_module": "tt_um_stephen_ebert_flex"
+      },
+      "collection": "Completed in first clean-checkout attempt; receipt collection repaired afterward.",
+      "documented_command": [
+        "python3",
+        "-B",
+        "tools/check_routing_submission.py"
+      ]
+    },
+    {
+      "name": "submission-index",
+      "exit_code": 0,
+      "log_sha256": "d25b0f2de015c6de4cb7512b90ba1e5d28348d096121afe48e82258522e8caa7",
+      "result": {
+        "schema": "submission-index-check-v1",
+        "status": "passed",
+        "scope": "Integrity of indexed files and retained source snapshots; no restoration auditor or simulator executed.",
+        "artifacts_verified": 76,
+        "historical_records": 4,
+        "retained_source_files_verified": 376,
+        "baseline_archive": "not_supplied_optional_external",
+        "simulation_rerun": false,
+        "physical_flow_rerun": false,
+        "clean_rehearsal_checked": true,
+        "hardware_limits": {
+          "families_checked": 5,
+          "source_files_verified": 59,
+          "sdf_inventories": 6,
+          "sdf_rejection_controls": 19,
+          "io_observations": 15,
+          "io_engineering_verdict": "accepted",
+          "historical_checkout_source": "9ad75cffca386afaf77ff4ce99d84e369085b46f",
+          "historical_checkout_is_current_execution": false,
+          "solver_executed": false
+        },
+        "fresh_dependency_execution_performed": false
+      },
+      "collection": "Completed in first clean-checkout attempt; receipt collection repaired afterward.",
+      "documented_command": [
+        "python3",
+        "-B",
+        "tools/check_submission_index.py"
+      ]
+    },
+    {
+      "name": "sdf-restoration",
+      "exit_code": 0,
+      "log_sha256": "869736ee97e3bbcc065a2a9c8f922f4d9b78a774e8dbb3451b098315ff3045d9",
+      "result": {
+        "archive_rejection_controls": [
+          {
+            "case": "traversal",
+            "status": "rejected_as_expected"
+          },
+          {
+            "case": "absolute",
+            "status": "rejected_as_expected"
+          },
+          {
+            "case": "symlink",
+            "status": "rejected_as_expected"
+          },
+          {
+            "case": "hardlink",
+            "status": "rejected_as_expected"
+          },
+          {
+            "case": "duplicate",
+            "status": "rejected_as_expected"
+          }
+        ],
+        "checked_files": 42,
+        "followup_archive_sha256": "0ca1987257e5063bcf874f52fe14d295ab130c603cabc7b69453b6ba3757efac",
+        "historical_incorrect_acceptances_reproduced": 10,
+        "inventory_cases": 6,
+        "limits": [
+          "Structural inventory, not full SDF numeric-delay semantics or library arc coverage.",
+          "No simulator annotation or SDF timing-check execution was performed.",
+          "128 disconnected clock-load outputs remain explicitly recorded per file.",
+          "Existing gate tests are functional without SDF. No board or silicon measurements."
+        ],
+        "original_archive_sha256": "bf8b90c19ec41b79da3f8d915d39720c812b04f19cc8f5cc672ae4cda68337d5",
+        "report_sha256": "cf9031f2c692fa680ccbb9f133e580f5e9c8c39da35eee4e5e7ef5e4d8fa076b",
+        "sdf_rejection_controls": 19,
+        "status": "passed_with_documented_limits"
+      },
+      "collection": "Completed in first clean-checkout attempt; receipt collection repaired afterward.",
+      "documented_command": [
+        "python3",
+        "-B",
+        "experiments/sdf_inventory/verify.py",
+        "--output",
+        "build/sdf-inventory-review"
+      ]
+    },
+    {
+      "name": "io-restoration",
+      "exit_code": 0,
+      "seconds": 7.281,
+      "log_sha256": "4c41e6289b43cb2373bda905068885b9ce80292bd1ed0358598117e45fa71c27",
+      "result": {
+        "schema": "io-timing-envelope-restoration-v2",
+        "integrity_status": "verified",
+        "engineering_verdict": {
+          "status": "accepted",
+          "reasons": [],
+          "main_cases": 12,
+          "negative_control_cases": 3
+        },
+        "archive_sha256": "abb4e08787e7710f28bb22b4089594c91284fc2dd8f4002e987c32e357af7ba1",
+        "reference_archive_sha256": "43f9a0b8dcf5e4aff69a927067722d5959ead75a4b38542cd2250db0a2c547d1",
+        "packet_files_checked": 409,
+        "sta_observations_audited": 15,
+        "source_binding_sha256": "2d64cf77e786551e65764f50d751a6257a41b0ccaa8db1488c8ede83d1c75343",
+        "audit_sha256": "a3ae6e3cbac82fa872b1e66593a68c359193ee53d3601a55dfa7c4b0db9d90f4",
+        "solver_executed": false,
+        "scope": "Saved observation audit and current qualified source binding; no new timing run."
+      },
+      "documented_command": [
+        "python3",
+        "-B",
+        "experiments/io_timing_envelope/restore.py",
+        "--output",
+        "build/io-timing-envelope-review"
+      ]
+    },
+    {
+      "name": "unit-regressions",
+      "exit_code": 0,
+      "seconds": 11.447,
+      "log_sha256": "097039cc4f109608068af79758aa4517e6aa07c52c681c276a0c78b5776d193d",
+      "documented_command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "test.test_uart_program",
+        "test.test_protocol_program",
+        "test.test_assembler_guards",
+        "test.test_firmware_validation",
+        "test.test_submission_index_hardware_limits"
+      ]
+    }
+  ],
+  "collector_history": {
+    "stage": "receipt collection after successful SDF command",
+    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+    "cause": "The collector treated progress messages followed by JSON as a single JSON document. The child command returned 0 and wrote verification.json.",
+    "resolution": "Read the SDF verification.json, compare it with the JSON after the six progress lines, retain the log, then execute the remaining I/O and unit commands. No audit outcome or acceptance condition changed.",
+    "collector_sha256": "767573302f937c2d305c774bdb196d44baf1bb245cb96b9761ac9167f97d5106"
+  },
+  "scope": "Fresh local full-history source checkout with shared Git objects. Python/Git only; corrected saved-evidence audits and unit regressions. No fresh dependency installation, solver, simulator, hosted build or silicon test.",
+  "evidence": {
+    "path": "results/checker_followup_checkout_evidence.tar.gz",
+    "bytes": 5365,
+    "sha256": "8d6b7243dc7034acd513fe4b71c18c4205cccf7fe0300c00a42755728fdb880a",
+    "files": 11
+  },
+  "focused_unit_tests": 38
+}

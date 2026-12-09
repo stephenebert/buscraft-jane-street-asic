@@ -1,0 +1,129 @@
+{
+  "cases": {
+    "clean": {
+      "dac_load_ns": [
+        12410,
+        24950,
+        37490,
+        50030,
+        62570,
+        75110,
+        87650,
+        100190,
+        112730
+      ],
+      "peer_sha256": "de24893ae9276c4f35f8af79a0242aaeae0cf2e5455702195062d68d7fcb593a",
+      "pins_sha256": "e0aa10ab5cd5dd642133686668a6d0ff77ba2f5a37c06e70880df7b0d798db91",
+      "rejected_mutations": {
+        "altered_dac": "DAC payload or count",
+        "altered_last_echo": "echo payload",
+        "missing_marker": "status onset"
+      },
+      "responses": [
+        {
+          "at_ns": 12670,
+          "echo": "93e5",
+          "latency_ns": 110
+        },
+        {
+          "at_ns": 33150,
+          "echo": "4001",
+          "latency_ns": 110
+        },
+        {
+          "at_ns": 53630,
+          "echo": "00ff",
+          "latency_ns": 110
+        },
+        {
+          "at_ns": 74110,
+          "echo": "f3a8",
+          "latency_ns": 110
+        },
+        {
+          "at_ns": 94590,
+          "echo": "a56c",
+          "latency_ns": 110
+        }
+      ],
+      "rows": 637,
+      "ws_clocks": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ]
+    },
+    "fault": {
+      "dac_load_ns": [
+        12410,
+        24950,
+        37490,
+        50030,
+        62570,
+        75110,
+        87650,
+        100190,
+        112730
+      ],
+      "peer_sha256": "cfd7bef0c368646f995436d4665c1651e0cdf81aebdd4e6ee741b9965d4c5b39",
+      "pins_sha256": "0d0914de21ff580055bcc760514afef115289099b30eb785bf83e508f5560a16",
+      "rejected_mutations": {
+        "altered_dac": "DAC payload or count",
+        "altered_last_echo": "echo payload",
+        "missing_marker": "status onset",
+        "missing_reject": "missing status"
+      },
+      "responses": [
+        {
+          "at_ns": 12670,
+          "echo": "93e5",
+          "latency_ns": 110
+        },
+        {
+          "at_ns": 32490,
+          "error": true,
+          "latency_ns": 90
+        },
+        {
+          "at_ns": 53630,
+          "echo": "00ff",
+          "latency_ns": 110
+        },
+        {
+          "at_ns": 74090,
+          "error": true,
+          "latency_ns": 90
+        },
+        {
+          "at_ns": 94590,
+          "echo": "a56c",
+          "latency_ns": 110
+        }
+      ],
+      "rows": 625,
+      "ws_clocks": [
+        16,
+        15,
+        16,
+        17,
+        16
+      ]
+    }
+  },
+  "clock_hz": 50000000,
+  "dac_events": 271,
+  "dac_sha256": "5efd99962bb8b4c7b535a827c6bccdf60f5781e61a0aadd0318dc5e19a8bcad2",
+  "netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "physical_sha256": "e1a42fe8c4ed2d062817f7da7b08c6d33c0fa2fefa40129512a7f6a4d928221f",
+  "rx": {
+    "sha256": "fd51901a7e6187953ffb2922fa16c5957ed10e03f7202f47c9be59e67a778b88",
+    "words": 43
+  },
+  "sdf": false,
+  "tx": {
+    "sha256": "8638c7134c9fe48a9a50a295f26763d7ae81590f3803b5c42e5a560604578099",
+    "words": 30
+  }
+}

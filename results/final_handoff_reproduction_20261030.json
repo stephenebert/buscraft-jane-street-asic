@@ -1,0 +1,70 @@
+{
+  "schema": "buscraft-final-handoff-reproduction-v1",
+  "status": "passed",
+  "review_release": "buscraft-review-2026-10-30-formal",
+  "review_source_commit": "0a56819b0bb2778e1b973f7a9dee9f013fa12259",
+  "application_release": "buscraft-40mhz-review-2026-10-30",
+  "application_source_commit": "70a83593471526f08ad9c439b912162fde2e211c",
+  "formal": {
+    "freshly_downloaded_assets": 14,
+    "all_downloaded_assets_match_live_server_hashes": true,
+    "source_zip_asset": "buscraft-formal-review-source.zip",
+    "source_zip_sha256": "82901949d2ac18c850c414371d2bb17c1670ecfa07dd5620c66c5b192e51ff02",
+    "source_files_checked": 2450,
+    "archive_files_checked": 886,
+    "fresh_outside_git_extract": true,
+    "saved_result_verification": "passed",
+    "new_solver_execution": false
+  },
+  "linux": {
+    "fresh_outside_git_extract": true,
+    "source_files_checked": 2437,
+    "source_zip_asset": "buscraft40-source.zip",
+    "source_zip_sha256": "6d2f95fab8c2f712f0c5cd2d0da3b8c14fc19cb6a22bbe23c7bdbdb8f81967b9",
+    "large_input_transport": "Existing local bytes individually rehashed against live GitHub asset digests and freshly downloaded checksums; not downloaded again.",
+    "fresh_guest_and_rtl_build": true,
+    "fresh_linux_boots": 5,
+    "positive_cases": 4,
+    "negative_controls": 1,
+    "negative_control_id": "stale-payload-control",
+    "required_rejection": "retry payload is not fresh",
+    "actual_clock_period_ps": 25000,
+    "matched_busy_isolated_uart_cases": 5,
+    "uart_edges_per_case": 7797,
+    "complete_uart_frames_per_case_lower_bound": 779,
+    "sources_unchanged": true
+  },
+  "dependencies": {
+    "host_python": "3.12.14, reused interpreter",
+    "runtime_image": "sha256:a993fde856264fa5c57cc7cb545c2de53fb6e10c2ba3213defb78f3209d2f2f3",
+    "runtime_receipt_sha256": "3c3b444ec8a2bbc61c31e6001a7404bca22b9d8cd3b478cca59de020a9cfa780",
+    "runtime_built_this_rehearsal": false,
+    "runtime_receipt_restored_from_verified_packet": true,
+    "live_runtime_tools_rechecked": true,
+    "kernel_rebuilt": false,
+    "kernel_sha256": "c5311a6eabfaaf5b87e375c9eefad241fc338393e8de2cd2139caa740c2af544",
+    "fixture_module_rebuilt": false,
+    "fixture_module_sha256": "70690936f32c567e878bedec16c31082cc3c5ec59a4860c13e52ffd6c1ed22de"
+  },
+  "evidence_archive": {
+    "name": "reproduction-evidence.tar.gz",
+    "bytes": 14409265,
+    "sha256": "d332444d3602858bf88e1e61f452a71c96f23741ca69cd27be152f82ab602060",
+    "members_verified": 263,
+    "symlinks_preserved": 60,
+    "result_member": "handoff/result.json",
+    "result_sha256": "517e9adeb1977765098a3867a2090549b96db48e75a7239722a6d216129eeefb",
+    "recovery_report_member": "recovery/report.json",
+    "recovery_report_sha256": "a31b185712ec37af0d8baf22d7e9a6fe426c855145839c80458b2bb9ca339857",
+    "recovery_audit_member": "recovery/audit.json",
+    "recovery_audit_sha256": "893370c200fcccb70fe75c7af359ea3bc041f5d5d522e8a4b197d8af43967322",
+    "commands_member": "handoff/commands.json"
+  },
+  "scope": "Downloaded release and fresh application-execution rehearsal. No source change, CAD, solver or dependency rebuild.",
+  "limits": [
+    "No CAD, solver or dependency build in this rehearsal.",
+    "Runtime image is reused from the previously qualified no-cache build and rechecked live.",
+    "Kernel and fixture module are restored verified build products.",
+    "Functional digital execution without SDF; no board or silicon measurements."
+  ]
+}

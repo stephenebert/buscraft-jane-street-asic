@@ -1,0 +1,297 @@
+{
+  "schema": "short-pulse-waveform-data-v1",
+  "case": "complete_fix-delay_0010us_pulse_1200us",
+  "source_release_commit": "77a9b51b567452cd4cc8b4399906e92a78171d80",
+  "baseline_commit": "39baefd6d366a2acd9d109141b951e8599530738",
+  "driver": {
+    "variant": "complete_fix",
+    "commit": "884af72c90016cfccd5717439c86b48702cbf184",
+    "source_sha256": "a97d31530c474c17ee28d983740322c5c357e5a58be8bd2ed3bf30574004b884"
+  },
+  "renderer": {
+    "script": "docs/figures/short-pulse/create_figure.py",
+    "script_sha256": "a4c1b747c4b2d23cf467af1517a1f720bb3c08a941759d5ea5d64ccb9de6f6a5",
+    "python": "3.9.6",
+    "matplotlib": "3.9.4",
+    "size_inches": [
+      6.5,
+      5.25
+    ],
+    "png_dpi": 240
+  },
+  "inputs": {
+    "report": "results/short_pulse_linux.json",
+    "report_sha256": "293f4a53f5cfe7301f0f978150c0640bbd292b881fa05aed06e9b7d65ae7af11",
+    "archive": "results/short_pulse_linux_evidence.tar.gz",
+    "archive_sha256": "955e58e957983aa24d11c3c982a8d2baacc35a50c4f83ff6061edc43081d7456",
+    "members": {
+      "matrix/complete_fix-delay_0010us_pulse_1200us/wire/observations.json": {
+        "sha256": "b148ff48b6430befe7203d68d08db19fa5315f149500de8fdc74e10545f91e61",
+        "bytes": 2909900
+      },
+      "matrix/complete_fix-delay_0010us_pulse_1200us/wire/uart-isolated.json": {
+        "sha256": "60b6e813f8cb2633a473ef5e81bc67f69b3a3dbd78c5d4084cc67533f1331495",
+        "bytes": 1509962
+      },
+      "matrix/complete_fix-delay_0010us_pulse_1200us/console.log": {
+        "sha256": "77d84fe446f46ea60dbf72d8d723293b1b9ace8435b1570b159c81d6f6f1d754",
+        "bytes": 84899
+      },
+      "audit.json": {
+        "sha256": "9b78046f9cf06cdf648e1990d489800d602fea7c7090c80bdb70dc1d7b332ae9",
+        "bytes": 120199
+      },
+      "matrix/plan.json": {
+        "sha256": "e872ecacf8b399bd2a76a4e747c80e2170a3c0661451ae2f748fcc398e5332ce",
+        "bytes": 25142
+      }
+    }
+  },
+  "clock": {
+    "core_period_ps": 50000,
+    "uart_bit_period_ps": 6400000
+  },
+  "time_axis": {
+    "origin_ps": 5231100003,
+    "origin": "first INTFA read-address ACK / whole-byte snapshot",
+    "window_us": [
+      0,
+      1850
+    ],
+    "scale": "linear; no cuts, shifted intervals or compressed gaps",
+    "timestamp_units": "integer picoseconds"
+  },
+  "plotted": {
+    "gpa0": [
+      [
+        5231100003,
+        0
+      ],
+      [
+        5241275003,
+        1
+      ],
+      [
+        6441275003,
+        0
+      ],
+      [
+        7081100003,
+        0
+      ]
+    ],
+    "irq_n": [
+      [
+        5231100003,
+        1
+      ],
+      [
+        5241275003,
+        0
+      ],
+      [
+        6386200003,
+        1
+      ],
+      [
+        6441275003,
+        0
+      ],
+      [
+        6921250003,
+        1
+      ],
+      [
+        7081100003,
+        1
+      ]
+    ],
+    "register_reads": [
+      {
+        "name": "INTCAPA",
+        "address": 16,
+        "returned_bit0": 1,
+        "snapshot_ps": 6301200003,
+        "clear_ps": 6386200003,
+        "peer_snapshot_ps": 6301200001,
+        "wire_recorder_offset_ps": 2
+      },
+      {
+        "name": "GPIOA",
+        "address": 18,
+        "returned_bit0": 0,
+        "snapshot_ps": 6836250003,
+        "clear_ps": 6921250003,
+        "peer_snapshot_ps": 6836250001,
+        "wire_recorder_offset_ps": 2
+      }
+    ],
+    "uart_frames": [
+      {
+        "start_ps": 5187125003,
+        "end_ps": 5251125003,
+        "value": 82
+      },
+      {
+        "start_ps": 5251225003,
+        "end_ps": 5315225003,
+        "value": 81
+      },
+      {
+        "start_ps": 5315325003,
+        "end_ps": 5379325003,
+        "value": 32
+      },
+      {
+        "start_ps": 5379425003,
+        "end_ps": 5443425003,
+        "value": 82
+      },
+      {
+        "start_ps": 5443525003,
+        "end_ps": 5507525003,
+        "value": 69
+      },
+      {
+        "start_ps": 5507625003,
+        "end_ps": 5571625003,
+        "value": 65
+      },
+      {
+        "start_ps": 5571725003,
+        "end_ps": 5635725003,
+        "value": 68
+      },
+      {
+        "start_ps": 5635825003,
+        "end_ps": 5699825003,
+        "value": 89
+      },
+      {
+        "start_ps": 5699925003,
+        "end_ps": 5763925003,
+        "value": 13
+      },
+      {
+        "start_ps": 5764025003,
+        "end_ps": 5828025003,
+        "value": 10
+      },
+      {
+        "start_ps": 5828175003,
+        "end_ps": 5892175003,
+        "value": 73
+      },
+      {
+        "start_ps": 5892275003,
+        "end_ps": 5956275003,
+        "value": 82
+      },
+      {
+        "start_ps": 5956375003,
+        "end_ps": 6020375003,
+        "value": 81
+      },
+      {
+        "start_ps": 6020475003,
+        "end_ps": 6084475003,
+        "value": 32
+      },
+      {
+        "start_ps": 6084575003,
+        "end_ps": 6148575003,
+        "value": 82
+      },
+      {
+        "start_ps": 6148675003,
+        "end_ps": 6212675003,
+        "value": 69
+      },
+      {
+        "start_ps": 6212775003,
+        "end_ps": 6276775003,
+        "value": 65
+      },
+      {
+        "start_ps": 6276875003,
+        "end_ps": 6340875003,
+        "value": 68
+      },
+      {
+        "start_ps": 6340975003,
+        "end_ps": 6404975003,
+        "value": 89
+      },
+      {
+        "start_ps": 6405075003,
+        "end_ps": 6469075003,
+        "value": 13
+      },
+      {
+        "start_ps": 6469175003,
+        "end_ps": 6533175003,
+        "value": 10
+      },
+      {
+        "start_ps": 6533325003,
+        "end_ps": 6597325003,
+        "value": 73
+      },
+      {
+        "start_ps": 6597425003,
+        "end_ps": 6661425003,
+        "value": 82
+      },
+      {
+        "start_ps": 6661525003,
+        "end_ps": 6725525003,
+        "value": 81
+      },
+      {
+        "start_ps": 6725625003,
+        "end_ps": 6789625003,
+        "value": 32
+      },
+      {
+        "start_ps": 6789725003,
+        "end_ps": 6853725003,
+        "value": 82
+      },
+      {
+        "start_ps": 6853825003,
+        "end_ps": 6917825003,
+        "value": 69
+      },
+      {
+        "start_ps": 6917925003,
+        "end_ps": 6981925003,
+        "value": 65
+      },
+      {
+        "start_ps": 6982025003,
+        "end_ps": 7046025003,
+        "value": 68
+      },
+      {
+        "start_ps": 7046125003,
+        "end_ps": 7110125003,
+        "value": 89
+      }
+    ],
+    "uart_representation": "Decoded frame intervals, not voltage waveform; boundary frames clipped"
+  },
+  "outcome": {
+    "notifications": 0,
+    "post_read_done": true,
+    "pending": 0,
+    "uart_complete_frames": 193,
+    "uart_full_trace_duration_ps": 12395300000,
+    "uart_full_trace_equals_isolated": true
+  },
+  "scope": [
+    "RTL simulation with ideal digital MCP23017 model and pinned historical repaired driver",
+    "Whole-byte snapshot/read-clear instants are explicit peripheral model assumptions",
+    "Linux CPU/IPC waiting advances no chip time; bus/query operations advance both engines",
+    "No current-Linux defect claim, physical minimum pulse width, SDF or silicon result"
+  ]
+}

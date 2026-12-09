@@ -1,0 +1,842 @@
+{
+  "gates-short-one-shot": {
+    "manifest": {
+      "driver_sha256": "8fd15972462ff6104152d39f0d6b1581061e904fc3d72059f655f20ca0a083f6",
+      "image_sha256": "f481e393c00717da35341630b58f9394a2d26aeeaab8046cbbfaeb7225335834",
+      "fixture_sha256": "e49e0863fb7af2e7e35fc4ca756e881f042dde2ab8d844f5465f0af7e57a1054",
+      "initrd_sha256": "1e7ac06e7afda6b8eca6838803c235a73a4fb8baa538cdccff4f259e23ec91f0",
+      "guest_init_sha256": "ebe326a181e7613bbe0effe70b9a44ffae85603406e195fb5e9b692a4af51b68",
+      "dtb_sha256": "cf1123793aaad235f8a4e7d7d19977b94ed5b3f9ad242ed5074f8e62410ced04",
+      "profile": "one-shot",
+      "implementation": "gates",
+      "clock_ns": 25,
+      "half_cycles": 100,
+      "poll_cycles": 650,
+      "fast_conversion": true,
+      "prepared": true,
+      "monitor_enabled": true,
+      "vm_paused_during_conversion_poll": true,
+      "firmware_inputs": {
+        "a128": 1193046,
+        "b32": 14795655,
+        "a64": 5448135,
+        "stale_b_once": true
+      },
+      "firmware_words": 77,
+      "monitor_words": 72,
+      "firmware_sha256": "84951ff877b64ff2f4b9ef105a78ea6d24731a85dd507ad6f48596b97b0555cd",
+      "monitor_sha256": "3e98aafd87a4d48864fdaeb3c85ce9f8fa49d22e481a22d8715ccf0280755000",
+      "compiled_sim_sha256": "4ff7fcb7756a109086548feafc3803c951a376c4ceb799c118af5c36ffc92d92",
+      "rtl_sha256": {},
+      "gate_sources_sha256": {
+        "sg13cmos5l_udp.v": "5491a3edf7468792b5222e7abe057e0583a407c01b2086d4fd44a55b6cf88055",
+        "sg13cmos5l_stdcell.v": "485945f1b167daa68354548f46c95bdbff7d931516fc5b4edd47f2e2cd555735",
+        "tt_um_stephen_ebert_flex.nl.v": "c317725c4ce3e4a1f6edc17c7be701c05ed2a07f5564078b03c6fd2144cc5680"
+      },
+      "hardware_commit": "7618e9259abf21a20e74d1504e342b2a3f5e75df",
+      "hosted_run": 45102735164,
+      "delay_annotation": false,
+      "runtime_image": "sha256:7d05ca9eaa9251de4bdcc00abf357c9c7e5fa8b860bbc763aa0a2d416decb21e",
+      "qemu_version": "QEMU emulator version 7.2.22 (Debian 1:7.2+dfsg-7+deb12u18+b3)",
+      "harness_sha256": {
+        "experiments/hx711_linux/run.py": "21bc6c93faf31729a6c21a8b7c57aa64bf85c572dc45c90d690ec2e3a857d7b3",
+        "experiments/hx711_linux/guest_init.sh": "ebe326a181e7613bbe0effe70b9a44ffae85603406e195fb5e9b692a4af51b68",
+        "experiments/hx711_monitor/bridge.py": "9464f762895436cfa6e83559729bee6113e8e77a44e7147853bc7d804a6919ec",
+        "experiments/hx711_monitor/bridge.v": "fcb7bee85eb844f99a7f6d065240eaeae30d0e3695ed4c9e087d2f07acf547dd",
+        "experiments/hx711_monitor/firmware.py": "14a4cfba42c69b30c3dfe2396253ec8d13093c6801aecef01d1eef73d09296f7",
+        "experiments/hx711_monitor/linux/run.py": "3d141488cee53cb4a86dfb438bcd73f0a0996a59bdfd1358ddef3ed5f9f844e7",
+        "experiments/hx711_timing/firmware.py": "1b5bae1551d1077b07c8de784fb8fd2dffd941ac48335f0f094fd52606d4dcce",
+        "experiments/hx711_timing/loader_tasks.vh": "de1a95e2a278dd7e83bce3975d0e4d045861162ab314e10803c958eb11b26e12",
+        "experiments/linux_integration/prepare_guest.py": "8dcbfbe11c381a29cf92d1f8d508aeeb91a2dd051a7ade0e6344e0558147abfe",
+        "tools/protocol_program.py": "1df09eb38c505d6ad833dfca4c7b451b0d5940c0402bc1dd836edf61b0fe7c81"
+      },
+      "launch_sha256": "309e147718277b2c64eb1de5c738a4b6db29b3127ba3590ab24c7a5e32907cba",
+      "qemu": [
+        "qemu-system-aarch64",
+        "-machine",
+        "virt",
+        "-cpu",
+        "cortex-a57",
+        "-m",
+        "256",
+        "-smp",
+        "2",
+        "-display",
+        "none",
+        "-monitor",
+        "none",
+        "-nic",
+        "none",
+        "-no-reboot",
+        "-kernel",
+        "/kernel/Image",
+        "-initrd",
+        "/out/gates-short-one-shot/initrd.cpio.gz",
+        "-append",
+        "console=hvc0 rdinit=/init panic=1",
+        "-dtb",
+        "/out/gates-short-one-shot/virt.dtb",
+        "-chardev",
+        "socket,id=pins,path=/tmp/tmp5kg09qua/pins.sock",
+        "-serial",
+        "chardev:pins",
+        "-device",
+        "virtio-serial-device",
+        "-chardev",
+        "file,id=console,path=/out/gates-short-one-shot/console.log",
+        "-device",
+        "virtconsole,chardev=console",
+        "-qmp",
+        "unix:/tmp/tmp5kg09qua/qmp.sock,server=off"
+      ],
+      "simulator": [
+        "/opt/oss-cad-suite/bin/vvp",
+        "/out/gates-short-one-shot/bridge.vvp",
+        "+IMAGE=/out/gates-short-one-shot/firmware.hex",
+        "+WORDS=77",
+        "+MONITOR=/out/gates-short-one-shot/monitor.hex",
+        "+MWORDS=72",
+        "+ENABLED=1",
+        "+TRACE=/out/gates-short-one-shot/pins.csv",
+        "+ALARM=/out/gates-short-one-shot/alarm.csv"
+      ]
+    },
+    "audit": {
+      "execution_pass": true,
+      "profile": "one-shot",
+      "channel_attribution_matches_independent_stimulus": false,
+      "displays": [
+        {
+          "channel": "a",
+          "sysfs_scale_mv_per_lsb": "0.000001536",
+          "cached_mv": "1.832518656",
+          "per_read_mv": "1.832518656"
+        },
+        {
+          "channel": "a",
+          "sysfs_scale_mv_per_lsb": "0.000001536",
+          "cached_mv": "1.832518656",
+          "per_read_mv": "1.832518656"
+        },
+        {
+          "channel": "b",
+          "sysfs_scale_mv_per_lsb": "0.000006145",
+          "cached_mv": "1.832518656",
+          "per_read_mv": "7.331267670"
+        },
+        {
+          "channel": "b",
+          "sysfs_scale_mv_per_lsb": "0.000006145",
+          "cached_mv": "-3.043677696",
+          "per_read_mv": "-12.176692345"
+        },
+        {
+          "channel": "a",
+          "sysfs_scale_mv_per_lsb": "0.000001536",
+          "cached_mv": "1.832518656",
+          "per_read_mv": "1.832518656"
+        }
+      ],
+      "expected_app_codes": [
+        9581654,
+        9581654,
+        6407047,
+        6407047,
+        9581654
+      ],
+      "actual_app_codes": [
+        9581654,
+        9581654,
+        9581654,
+        6407047,
+        9581654
+      ],
+      "gpio_operations": 567,
+      "sampled_gpios": 205,
+      "public_pin_rows": 453,
+      "gpio_pin_disagreements": 0,
+      "total_clocks": 178,
+      "controller_high_ps": [
+        2500000
+      ],
+      "controller_period_ps": [
+        5000000
+      ],
+      "applications": [
+        {
+          "channel": "a",
+          "retval": 9581654,
+          "wire_frames": [
+            {
+              "pulse_count": 25,
+              "wire_hex": "123456",
+              "source_channel": "a",
+              "first_rise_ps": 137925001,
+              "last_rise_ps": 257925001
+            }
+          ]
+        },
+        {
+          "channel": "a",
+          "retval": 9581654,
+          "wire_frames": [
+            {
+              "pulse_count": 25,
+              "wire_hex": "123456",
+              "source_channel": "a",
+              "first_rise_ps": 295425001,
+              "last_rise_ps": 415425001
+            }
+          ]
+        },
+        {
+          "channel": "b",
+          "retval": 9581654,
+          "wire_frames": [
+            {
+              "pulse_count": 26,
+              "wire_hex": "123456",
+              "source_channel": "a",
+              "first_rise_ps": 452925001,
+              "last_rise_ps": 577925001
+            },
+            {
+              "pulse_count": 26,
+              "wire_hex": "123456",
+              "source_channel": "b",
+              "first_rise_ps": 615425001,
+              "last_rise_ps": 740425001
+            }
+          ]
+        },
+        {
+          "channel": "b",
+          "retval": 6407047,
+          "wire_frames": [
+            {
+              "pulse_count": 26,
+              "wire_hex": "e1c387",
+              "source_channel": "b",
+              "first_rise_ps": 777925001,
+              "last_rise_ps": 902925001
+            }
+          ]
+        },
+        {
+          "channel": "a",
+          "retval": 9581654,
+          "wire_frames": [
+            {
+              "pulse_count": 25,
+              "wire_hex": "e1c387",
+              "source_channel": "b",
+              "first_rise_ps": 940425001,
+              "last_rise_ps": 1060425001
+            },
+            {
+              "pulse_count": 25,
+              "wire_hex": "123456",
+              "source_channel": "a",
+              "first_rise_ps": 1097925001,
+              "last_rise_ps": 1217925001
+            }
+          ]
+        }
+      ],
+      "checks": {
+        "guest_complete": true,
+        "upstream_driver_bound": true,
+        "driver_sequence": true,
+        "pulse_counts": true,
+        "guest_midscale_referenced_displays": true,
+        "controller_clock": true,
+        "one_gpio_sample_per_pulse": true,
+        "every_gpio_operation_matches_public_pins": true,
+        "all_reads_have_expected_wire_source": true,
+        "last_conversion_equals_sysfs": true,
+        "control_matches_prediction": true,
+        "only_dout_enabled": true,
+        "transport": true
+      }
+    },
+    "alarm": {
+      "alarmed_wire_frames": [
+        4
+      ],
+      "pulse_width_ps": [
+        4825000
+      ],
+      "alarmed_application_reads": [
+        3
+      ],
+      "alarmed_discarded_wire_frames": []
+    },
+    "captures_sha256": {
+      "gpio.csv": "32ce42268d76547510a5a06168ba1805f6c139b839c25052dfa6ccf7bc0d9a1e",
+      "pins.csv": "c5549f7cb2cbe49937fe7385ceb5382a293c36e4205a3517dddbe9f54589a62c",
+      "alarm.csv": "47d00c3dd4ebea00e8878520c5fd8e1d240baa3e4dacf5ddf9fb3c566350590f",
+      "console.log": "c441e11c4f4bc3c267fa2e8ab4df4d5ab2ed4353fb8fc6d86a82c722e1e877fe",
+      "pauses.csv": "e4c9225430e5ea58f2bc68c6c1e5184c2a729f015cf5fb7cc5a61254c8fb59ce"
+    }
+  },
+  "rtl-short-one-shot": {
+    "manifest": {
+      "driver_sha256": "8fd15972462ff6104152d39f0d6b1581061e904fc3d72059f655f20ca0a083f6",
+      "image_sha256": "f481e393c00717da35341630b58f9394a2d26aeeaab8046cbbfaeb7225335834",
+      "fixture_sha256": "e49e0863fb7af2e7e35fc4ca756e881f042dde2ab8d844f5465f0af7e57a1054",
+      "initrd_sha256": "da084bfd78b16d4055d3b3e6af5298865d52b0bae326b16cad9686bb57f604db",
+      "guest_init_sha256": "ebe326a181e7613bbe0effe70b9a44ffae85603406e195fb5e9b692a4af51b68",
+      "dtb_sha256": "8d94031e3e4dfa84106fbd6d2ebe2b8581850a246b4c9ec13022b0b643675088",
+      "profile": "one-shot",
+      "implementation": "rtl",
+      "clock_ns": 25,
+      "half_cycles": 100,
+      "poll_cycles": 650,
+      "fast_conversion": true,
+      "prepared": true,
+      "monitor_enabled": true,
+      "vm_paused_during_conversion_poll": true,
+      "firmware_inputs": {
+        "a128": 1193046,
+        "b32": 14795655,
+        "a64": 5448135,
+        "stale_b_once": true
+      },
+      "firmware_words": 77,
+      "monitor_words": 72,
+      "firmware_sha256": "84951ff877b64ff2f4b9ef105a78ea6d24731a85dd507ad6f48596b97b0555cd",
+      "monitor_sha256": "3e98aafd87a4d48864fdaeb3c85ce9f8fa49d22e481a22d8715ccf0280755000",
+      "compiled_sim_sha256": "d6fe8101215031c899be17c5fd05192acc58cd0e9950d7fbf54eff1557af091c",
+      "rtl_sha256": {
+        "src/flex_core.v": "96dc23c7b820e167226baeadf480ddf430d054e8e45cb51a4752117d6703d9e9",
+        "src/flex_loader.v": "cfaf5d3c233aa6ce1c08df80a16f878a179bcf9beb7f03c22c054bb272262b2b",
+        "src/flex_top.v": "5b23fa519bdc061b959e2396bd9f692ce8db9b7269a8c497ba1487e496d4192f"
+      },
+      "gate_sources_sha256": {},
+      "hardware_commit": "7618e9259abf21a20e74d1504e342b2a3f5e75df",
+      "hosted_run": 45102735164,
+      "delay_annotation": false,
+      "runtime_image": "sha256:7d05ca9eaa9251de4bdcc00abf357c9c7e5fa8b860bbc763aa0a2d416decb21e",
+      "qemu_version": "QEMU emulator version 7.2.22 (Debian 1:7.2+dfsg-7+deb12u18+b3)",
+      "harness_sha256": {
+        "experiments/hx711_linux/run.py": "21bc6c93faf31729a6c21a8b7c57aa64bf85c572dc45c90d690ec2e3a857d7b3",
+        "experiments/hx711_linux/guest_init.sh": "ebe326a181e7613bbe0effe70b9a44ffae85603406e195fb5e9b692a4af51b68",
+        "experiments/hx711_monitor/bridge.py": "9464f762895436cfa6e83559729bee6113e8e77a44e7147853bc7d804a6919ec",
+        "experiments/hx711_monitor/bridge.v": "fcb7bee85eb844f99a7f6d065240eaeae30d0e3695ed4c9e087d2f07acf547dd",
+        "experiments/hx711_monitor/firmware.py": "14a4cfba42c69b30c3dfe2396253ec8d13093c6801aecef01d1eef73d09296f7",
+        "experiments/hx711_monitor/linux/run.py": "3d141488cee53cb4a86dfb438bcd73f0a0996a59bdfd1358ddef3ed5f9f844e7",
+        "experiments/hx711_timing/firmware.py": "1b5bae1551d1077b07c8de784fb8fd2dffd941ac48335f0f094fd52606d4dcce",
+        "experiments/hx711_timing/loader_tasks.vh": "de1a95e2a278dd7e83bce3975d0e4d045861162ab314e10803c958eb11b26e12",
+        "experiments/linux_integration/prepare_guest.py": "8dcbfbe11c381a29cf92d1f8d508aeeb91a2dd051a7ade0e6344e0558147abfe",
+        "tools/protocol_program.py": "1df09eb38c505d6ad833dfca4c7b451b0d5940c0402bc1dd836edf61b0fe7c81"
+      },
+      "launch_sha256": "430a0aae4291dee40dd9c1153d814474e65c117c534d1a6e583e8577f0d9e323",
+      "qemu": [
+        "qemu-system-aarch64",
+        "-machine",
+        "virt",
+        "-cpu",
+        "cortex-a57",
+        "-m",
+        "256",
+        "-smp",
+        "2",
+        "-display",
+        "none",
+        "-monitor",
+        "none",
+        "-nic",
+        "none",
+        "-no-reboot",
+        "-kernel",
+        "/kernel/Image",
+        "-initrd",
+        "/out/rtl-short-one-shot/initrd.cpio.gz",
+        "-append",
+        "console=hvc0 rdinit=/init panic=1",
+        "-dtb",
+        "/out/rtl-short-one-shot/virt.dtb",
+        "-chardev",
+        "socket,id=pins,path=/tmp/tmp155pou0o/pins.sock",
+        "-serial",
+        "chardev:pins",
+        "-device",
+        "virtio-serial-device",
+        "-chardev",
+        "file,id=console,path=/out/rtl-short-one-shot/console.log",
+        "-device",
+        "virtconsole,chardev=console",
+        "-qmp",
+        "unix:/tmp/tmp155pou0o/qmp.sock,server=off"
+      ],
+      "simulator": [
+        "/opt/oss-cad-suite/bin/vvp",
+        "/out/rtl-short-one-shot/bridge.vvp",
+        "+IMAGE=/out/rtl-short-one-shot/firmware.hex",
+        "+WORDS=77",
+        "+MONITOR=/out/rtl-short-one-shot/monitor.hex",
+        "+MWORDS=72",
+        "+ENABLED=1",
+        "+TRACE=/out/rtl-short-one-shot/pins.csv",
+        "+ALARM=/out/rtl-short-one-shot/alarm.csv"
+      ]
+    },
+    "audit": {
+      "execution_pass": true,
+      "profile": "one-shot",
+      "channel_attribution_matches_independent_stimulus": false,
+      "displays": [
+        {
+          "channel": "a",
+          "sysfs_scale_mv_per_lsb": "0.000001536",
+          "cached_mv": "1.832518656",
+          "per_read_mv": "1.832518656"
+        },
+        {
+          "channel": "a",
+          "sysfs_scale_mv_per_lsb": "0.000001536",
+          "cached_mv": "1.832518656",
+          "per_read_mv": "1.832518656"
+        },
+        {
+          "channel": "b",
+          "sysfs_scale_mv_per_lsb": "0.000006145",
+          "cached_mv": "1.832518656",
+          "per_read_mv": "7.331267670"
+        },
+        {
+          "channel": "b",
+          "sysfs_scale_mv_per_lsb": "0.000006145",
+          "cached_mv": "-3.043677696",
+          "per_read_mv": "-12.176692345"
+        },
+        {
+          "channel": "a",
+          "sysfs_scale_mv_per_lsb": "0.000001536",
+          "cached_mv": "1.832518656",
+          "per_read_mv": "1.832518656"
+        }
+      ],
+      "expected_app_codes": [
+        9581654,
+        9581654,
+        6407047,
+        6407047,
+        9581654
+      ],
+      "actual_app_codes": [
+        9581654,
+        9581654,
+        9581654,
+        6407047,
+        9581654
+      ],
+      "gpio_operations": 567,
+      "sampled_gpios": 205,
+      "public_pin_rows": 453,
+      "gpio_pin_disagreements": 0,
+      "total_clocks": 178,
+      "controller_high_ps": [
+        2500000
+      ],
+      "controller_period_ps": [
+        5000000
+      ],
+      "applications": [
+        {
+          "channel": "a",
+          "retval": 9581654,
+          "wire_frames": [
+            {
+              "pulse_count": 25,
+              "wire_hex": "123456",
+              "source_channel": "a",
+              "first_rise_ps": 137925001,
+              "last_rise_ps": 257925001
+            }
+          ]
+        },
+        {
+          "channel": "a",
+          "retval": 9581654,
+          "wire_frames": [
+            {
+              "pulse_count": 25,
+              "wire_hex": "123456",
+              "source_channel": "a",
+              "first_rise_ps": 295425001,
+              "last_rise_ps": 415425001
+            }
+          ]
+        },
+        {
+          "channel": "b",
+          "retval": 9581654,
+          "wire_frames": [
+            {
+              "pulse_count": 26,
+              "wire_hex": "123456",
+              "source_channel": "a",
+              "first_rise_ps": 452925001,
+              "last_rise_ps": 577925001
+            },
+            {
+              "pulse_count": 26,
+              "wire_hex": "123456",
+              "source_channel": "b",
+              "first_rise_ps": 615425001,
+              "last_rise_ps": 740425001
+            }
+          ]
+        },
+        {
+          "channel": "b",
+          "retval": 6407047,
+          "wire_frames": [
+            {
+              "pulse_count": 26,
+              "wire_hex": "e1c387",
+              "source_channel": "b",
+              "first_rise_ps": 777925001,
+              "last_rise_ps": 902925001
+            }
+          ]
+        },
+        {
+          "channel": "a",
+          "retval": 9581654,
+          "wire_frames": [
+            {
+              "pulse_count": 25,
+              "wire_hex": "e1c387",
+              "source_channel": "b",
+              "first_rise_ps": 940425001,
+              "last_rise_ps": 1060425001
+            },
+            {
+              "pulse_count": 25,
+              "wire_hex": "123456",
+              "source_channel": "a",
+              "first_rise_ps": 1097925001,
+              "last_rise_ps": 1217925001
+            }
+          ]
+        }
+      ],
+      "checks": {
+        "guest_complete": true,
+        "upstream_driver_bound": true,
+        "driver_sequence": true,
+        "pulse_counts": true,
+        "guest_midscale_referenced_displays": true,
+        "controller_clock": true,
+        "one_gpio_sample_per_pulse": true,
+        "every_gpio_operation_matches_public_pins": true,
+        "all_reads_have_expected_wire_source": true,
+        "last_conversion_equals_sysfs": true,
+        "control_matches_prediction": true,
+        "only_dout_enabled": true,
+        "transport": true
+      }
+    },
+    "alarm": {
+      "alarmed_wire_frames": [
+        4
+      ],
+      "pulse_width_ps": [
+        4825000
+      ],
+      "alarmed_application_reads": [
+        3
+      ],
+      "alarmed_discarded_wire_frames": []
+    },
+    "captures_sha256": {
+      "gpio.csv": "32ce42268d76547510a5a06168ba1805f6c139b839c25052dfa6ccf7bc0d9a1e",
+      "pins.csv": "c5549f7cb2cbe49937fe7385ceb5382a293c36e4205a3517dddbe9f54589a62c",
+      "alarm.csv": "47d00c3dd4ebea00e8878520c5fd8e1d240baa3e4dacf5ddf9fb3c566350590f",
+      "console.log": "c441e11c4f4bc3c267fa2e8ab4df4d5ab2ed4353fb8fc6d86a82c722e1e877fe",
+      "pauses.csv": "6a3181ed972bc11ac4866a1f9b2f7a6536c941bef5f286fbf09a219cda7db254"
+    }
+  },
+  "rtl-full-one-shot": {
+    "manifest": {
+      "driver_sha256": "8fd15972462ff6104152d39f0d6b1581061e904fc3d72059f655f20ca0a083f6",
+      "image_sha256": "f481e393c00717da35341630b58f9394a2d26aeeaab8046cbbfaeb7225335834",
+      "fixture_sha256": "e49e0863fb7af2e7e35fc4ca756e881f042dde2ab8d844f5465f0af7e57a1054",
+      "initrd_sha256": "7c666ffa61e20fcfc309cb15868e087015c41babaef3a5f0dd0a33800149839f",
+      "guest_init_sha256": "ebe326a181e7613bbe0effe70b9a44ffae85603406e195fb5e9b692a4af51b68",
+      "dtb_sha256": "9416bcf7c59f2bfeca77cbce3bc9703bf333f808789415680f2ca141cfc4cfeb",
+      "profile": "one-shot",
+      "implementation": "rtl",
+      "clock_ns": 25,
+      "half_cycles": 100,
+      "poll_cycles": 400000,
+      "fast_conversion": false,
+      "prepared": true,
+      "monitor_enabled": true,
+      "vm_paused_during_conversion_poll": true,
+      "firmware_inputs": {
+        "a128": 1193046,
+        "b32": 14795655,
+        "a64": 5448135,
+        "stale_b_once": true
+      },
+      "firmware_words": 83,
+      "monitor_words": 72,
+      "firmware_sha256": "2a2856a1108e01d180096f28d6bee593dc0a2135fb3c0408c10219cec69bae6a",
+      "monitor_sha256": "3e98aafd87a4d48864fdaeb3c85ce9f8fa49d22e481a22d8715ccf0280755000",
+      "compiled_sim_sha256": "33ad6c667028b6488c41502f71a3f6d5f8c23c4624ded016ce9c477da08717ce",
+      "rtl_sha256": {
+        "src/flex_core.v": "96dc23c7b820e167226baeadf480ddf430d054e8e45cb51a4752117d6703d9e9",
+        "src/flex_loader.v": "cfaf5d3c233aa6ce1c08df80a16f878a179bcf9beb7f03c22c054bb272262b2b",
+        "src/flex_top.v": "5b23fa519bdc061b959e2396bd9f692ce8db9b7269a8c497ba1487e496d4192f"
+      },
+      "gate_sources_sha256": {},
+      "hardware_commit": "7618e9259abf21a20e74d1504e342b2a3f5e75df",
+      "hosted_run": 45102735164,
+      "delay_annotation": false,
+      "runtime_image": "sha256:7d05ca9eaa9251de4bdcc00abf357c9c7e5fa8b860bbc763aa0a2d416decb21e",
+      "qemu_version": "QEMU emulator version 7.2.22 (Debian 1:7.2+dfsg-7+deb12u18+b3)",
+      "harness_sha256": {
+        "experiments/hx711_linux/run.py": "21bc6c93faf31729a6c21a8b7c57aa64bf85c572dc45c90d690ec2e3a857d7b3",
+        "experiments/hx711_linux/guest_init.sh": "ebe326a181e7613bbe0effe70b9a44ffae85603406e195fb5e9b692a4af51b68",
+        "experiments/hx711_monitor/bridge.py": "9464f762895436cfa6e83559729bee6113e8e77a44e7147853bc7d804a6919ec",
+        "experiments/hx711_monitor/bridge.v": "fcb7bee85eb844f99a7f6d065240eaeae30d0e3695ed4c9e087d2f07acf547dd",
+        "experiments/hx711_monitor/firmware.py": "14a4cfba42c69b30c3dfe2396253ec8d13093c6801aecef01d1eef73d09296f7",
+        "experiments/hx711_monitor/linux/run.py": "3d141488cee53cb4a86dfb438bcd73f0a0996a59bdfd1358ddef3ed5f9f844e7",
+        "experiments/hx711_timing/firmware.py": "1b5bae1551d1077b07c8de784fb8fd2dffd941ac48335f0f094fd52606d4dcce",
+        "experiments/hx711_timing/loader_tasks.vh": "de1a95e2a278dd7e83bce3975d0e4d045861162ab314e10803c958eb11b26e12",
+        "experiments/linux_integration/prepare_guest.py": "8dcbfbe11c381a29cf92d1f8d508aeeb91a2dd051a7ade0e6344e0558147abfe",
+        "tools/protocol_program.py": "1df09eb38c505d6ad833dfca4c7b451b0d5940c0402bc1dd836edf61b0fe7c81"
+      },
+      "launch_sha256": "430a0aae4291dee40dd9c1153d814474e65c117c534d1a6e583e8577f0d9e323",
+      "qemu": [
+        "qemu-system-aarch64",
+        "-machine",
+        "virt",
+        "-cpu",
+        "cortex-a57",
+        "-m",
+        "256",
+        "-smp",
+        "2",
+        "-display",
+        "none",
+        "-monitor",
+        "none",
+        "-nic",
+        "none",
+        "-no-reboot",
+        "-kernel",
+        "/kernel/Image",
+        "-initrd",
+        "/out/rtl-full-one-shot/initrd.cpio.gz",
+        "-append",
+        "console=hvc0 rdinit=/init panic=1",
+        "-dtb",
+        "/out/rtl-full-one-shot/virt.dtb",
+        "-chardev",
+        "socket,id=pins,path=/tmp/tmp717ion95/pins.sock",
+        "-serial",
+        "chardev:pins",
+        "-device",
+        "virtio-serial-device",
+        "-chardev",
+        "file,id=console,path=/out/rtl-full-one-shot/console.log",
+        "-device",
+        "virtconsole,chardev=console",
+        "-qmp",
+        "unix:/tmp/tmp717ion95/qmp.sock,server=off"
+      ],
+      "simulator": [
+        "/opt/oss-cad-suite/bin/vvp",
+        "/out/rtl-full-one-shot/bridge.vvp",
+        "+IMAGE=/out/rtl-full-one-shot/firmware.hex",
+        "+WORDS=83",
+        "+MONITOR=/out/rtl-full-one-shot/monitor.hex",
+        "+MWORDS=72",
+        "+ENABLED=1",
+        "+TRACE=/out/rtl-full-one-shot/pins.csv",
+        "+ALARM=/out/rtl-full-one-shot/alarm.csv"
+      ]
+    },
+    "audit": {
+      "execution_pass": true,
+      "profile": "one-shot",
+      "channel_attribution_matches_independent_stimulus": false,
+      "displays": [
+        {
+          "channel": "a",
+          "sysfs_scale_mv_per_lsb": "0.000001536",
+          "cached_mv": "1.832518656",
+          "per_read_mv": "1.832518656"
+        },
+        {
+          "channel": "a",
+          "sysfs_scale_mv_per_lsb": "0.000001536",
+          "cached_mv": "1.832518656",
+          "per_read_mv": "1.832518656"
+        },
+        {
+          "channel": "b",
+          "sysfs_scale_mv_per_lsb": "0.000006145",
+          "cached_mv": "1.832518656",
+          "per_read_mv": "7.331267670"
+        },
+        {
+          "channel": "b",
+          "sysfs_scale_mv_per_lsb": "0.000006145",
+          "cached_mv": "-3.043677696",
+          "per_read_mv": "-12.176692345"
+        },
+        {
+          "channel": "a",
+          "sysfs_scale_mv_per_lsb": "0.000001536",
+          "cached_mv": "1.832518656",
+          "per_read_mv": "1.832518656"
+        }
+      ],
+      "expected_app_codes": [
+        9581654,
+        9581654,
+        6407047,
+        6407047,
+        9581654
+      ],
+      "actual_app_codes": [
+        9581654,
+        9581654,
+        9581654,
+        6407047,
+        9581654
+      ],
+      "gpio_operations": 568,
+      "sampled_gpios": 206,
+      "public_pin_rows": 453,
+      "gpio_pin_disagreements": 0,
+      "total_clocks": 178,
+      "controller_high_ps": [
+        2500000
+      ],
+      "controller_period_ps": [
+        5000000
+      ],
+      "applications": [
+        {
+          "channel": "a",
+          "retval": 9581654,
+          "wire_frames": [
+            {
+              "pulse_count": 25,
+              "wire_hex": "123456",
+              "source_channel": "a",
+              "first_rise_ps": 20126175001,
+              "last_rise_ps": 20246175001
+            }
+          ]
+        },
+        {
+          "channel": "a",
+          "retval": 9581654,
+          "wire_frames": [
+            {
+              "pulse_count": 25,
+              "wire_hex": "123456",
+              "source_channel": "a",
+              "first_rise_ps": 40251175001,
+              "last_rise_ps": 40371175001
+            }
+          ]
+        },
+        {
+          "channel": "b",
+          "retval": 9581654,
+          "wire_frames": [
+            {
+              "pulse_count": 26,
+              "wire_hex": "123456",
+              "source_channel": "a",
+              "first_rise_ps": 60376175001,
+              "last_rise_ps": 60501175001
+            },
+            {
+              "pulse_count": 26,
+              "wire_hex": "123456",
+              "source_channel": "b",
+              "first_rise_ps": 80506175001,
+              "last_rise_ps": 80631175001
+            }
+          ]
+        },
+        {
+          "channel": "b",
+          "retval": 6407047,
+          "wire_frames": [
+            {
+              "pulse_count": 26,
+              "wire_hex": "e1c387",
+              "source_channel": "b",
+              "first_rise_ps": 100636175001,
+              "last_rise_ps": 100761175001
+            }
+          ]
+        },
+        {
+          "channel": "a",
+          "retval": 9581654,
+          "wire_frames": [
+            {
+              "pulse_count": 25,
+              "wire_hex": "e1c387",
+              "source_channel": "b",
+              "first_rise_ps": 120766175001,
+              "last_rise_ps": 120886175001
+            },
+            {
+              "pulse_count": 25,
+              "wire_hex": "123456",
+              "source_channel": "a",
+              "first_rise_ps": 140891175001,
+              "last_rise_ps": 141011175001
+            }
+          ]
+        }
+      ],
+      "checks": {
+        "guest_complete": true,
+        "upstream_driver_bound": true,
+        "driver_sequence": true,
+        "pulse_counts": true,
+        "guest_midscale_referenced_displays": true,
+        "controller_clock": true,
+        "one_gpio_sample_per_pulse": true,
+        "every_gpio_operation_matches_public_pins": true,
+        "all_reads_have_expected_wire_source": true,
+        "last_conversion_equals_sysfs": true,
+        "control_matches_prediction": true,
+        "only_dout_enabled": true,
+        "transport": true
+      }
+    },
+    "alarm": {
+      "alarmed_wire_frames": [
+        4
+      ],
+      "pulse_width_ps": [
+        4825000
+      ],
+      "alarmed_application_reads": [
+        3
+      ],
+      "alarmed_discarded_wire_frames": []
+    },
+    "captures_sha256": {
+      "gpio.csv": "ce4cc381b5b198e6af447f88d22b9c49f9a04639f5383dfcd0742a657e8128fe",
+      "pins.csv": "4a516ca345a50026b1e82e6778eca2bd6e77152d23205f189d1519b45c3dfbe4",
+      "alarm.csv": "c7938b240a1a3e93241c303419bd50d5e82ae3d026f90945eb72ef9ac759b73c",
+      "console.log": "c441e11c4f4bc3c267fa2e8ab4df4d5ab2ed4353fb8fc6d86a82c722e1e877fe",
+      "pauses.csv": "3c698358a3f77a55b90c9c229768a38e0822da5849262da434ab04d7c7ff155b"
+    }
+  }
+}

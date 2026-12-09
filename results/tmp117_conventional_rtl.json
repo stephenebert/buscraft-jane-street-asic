@@ -1,0 +1,1969 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "scope": "Independent pin-level RTL gate for the ordinary fixed restricted-TMP117 comparator",
+  "contract": {
+    "core_hz": 20000000,
+    "scl_hz": 100000,
+    "old_temperature": 0,
+    "new_temperature": 62336,
+    "conversion_clocks": 310000,
+    "input_phase": "External controller edges at core falling edges; consuming edge is first rising sample plus2 clocks",
+    "input_sync": "Two stages, then old second-stage consumed",
+    "event_order": "Completion precedes a coincident read; read then clears ready",
+    "interface": "Direct protocol pins and fixed setup ports, not the programmable chip loader"
+  },
+  "cases": [
+    {
+      "id": "correct-idle",
+      "outcome": "completed",
+      "examined_status": [
+        9220
+      ],
+      "conversion_commit_ns": 371125,
+      "deadline_ns": 15871125,
+      "stalled": false,
+      "faulty": false,
+      "evidence": {
+        "passed": true,
+        "elapsed_core_clocks": 338223,
+        "acks": [
+          {
+            "time_ns": 103500,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 193500,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 283500,
+            "byte": 12,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 373500,
+            "byte": 4,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 493500,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 583500,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 688500,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 988500,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 1078500,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 1198500,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 16023650,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 16113650,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 16218650,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 16518650,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 16608650,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 16713650,
+            "byte": 145,
+            "acknowledged": true
+          }
+        ],
+        "reads": [
+          {
+            "snapshot_ns": 686125,
+            "expected": 3076,
+            "actual": 3076,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 1196125,
+            "expected": 0,
+            "actual": 0,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 16216275,
+            "expected": 9220,
+            "actual": 9220,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 16711275,
+            "expected": 62336,
+            "actual": 62336,
+            "short": false,
+            "extended": false
+          }
+        ],
+        "alerts": [
+          {
+            "time_ns": 15871125,
+            "value": 0,
+            "scl": 1
+          },
+          {
+            "time_ns": 16216275,
+            "value": 1,
+            "scl": 1
+          }
+        ],
+        "expected_alerts": [
+          {
+            "time_ns": 15871125,
+            "value": 0
+          },
+          {
+            "time_ns": 16216275,
+            "value": 1
+          }
+        ],
+        "data_bits_sampled": 64,
+        "violations": []
+      }
+    },
+    {
+      "id": "correct-stalled",
+      "outcome": "completed",
+      "examined_status": [
+        9220
+      ],
+      "conversion_commit_ns": 17282275,
+      "deadline_ns": 32782275,
+      "stalled": true,
+      "faulty": false,
+      "evidence": {
+        "passed": true,
+        "elapsed_core_clocks": 334323,
+        "acks": [
+          {
+            "time_ns": 17014650,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 17104650,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 17194650,
+            "byte": 12,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 17284650,
+            "byte": 4,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 17404650,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 17494650,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 17599650,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 17899650,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 17989650,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 18109650,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 32584750,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 32674750,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 32934800,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 33234800,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 33324800,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 33429800,
+            "byte": 145,
+            "acknowledged": true
+          }
+        ],
+        "reads": [
+          {
+            "snapshot_ns": 17597275,
+            "expected": 3076,
+            "actual": 3076,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 18107275,
+            "expected": 0,
+            "actual": 0,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 32932425,
+            "expected": 9220,
+            "actual": 9220,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 33427425,
+            "expected": 62336,
+            "actual": 62336,
+            "short": false,
+            "extended": false
+          }
+        ],
+        "alerts": [
+          {
+            "time_ns": 32782275,
+            "value": 0,
+            "scl": 0
+          },
+          {
+            "time_ns": 32932425,
+            "value": 1,
+            "scl": 1
+          }
+        ],
+        "expected_alerts": [
+          {
+            "time_ns": 32782275,
+            "value": 0
+          },
+          {
+            "time_ns": 32932425,
+            "value": 1
+          }
+        ],
+        "data_bits_sampled": 64,
+        "violations": []
+      }
+    },
+    {
+      "id": "faulty-double-read",
+      "outcome": "timeout",
+      "examined_status": [
+        1028,
+        1028,
+        1028
+      ],
+      "conversion_commit_ns": 33998425,
+      "deadline_ns": 49498425,
+      "stalled": false,
+      "faulty": true,
+      "evidence": {
+        "passed": true,
+        "elapsed_core_clocks": 358023,
+        "acks": [
+          {
+            "time_ns": 33730800,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 33820800,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 33910800,
+            "byte": 12,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 34000800,
+            "byte": 4,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 34120800,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 34210800,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 34315800,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 34615800,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 34705800,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 34825800,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 49650950,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 49740950,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 49845950,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 50145950,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 50235950,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 50340950,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 50640950,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 50730950,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 50835950,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 51135950,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 51225950,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 51330950,
+            "byte": 145,
+            "acknowledged": true
+          }
+        ],
+        "reads": [
+          {
+            "snapshot_ns": 34313425,
+            "expected": 3076,
+            "actual": 3076,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 34823425,
+            "expected": 0,
+            "actual": 0,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 49843575,
+            "expected": 9220,
+            "actual": 9220,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 50338575,
+            "expected": 1028,
+            "actual": 1028,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 50833575,
+            "expected": 1028,
+            "actual": 1028,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 51328575,
+            "expected": 1028,
+            "actual": 1028,
+            "short": false,
+            "extended": false
+          }
+        ],
+        "alerts": [
+          {
+            "time_ns": 49498425,
+            "value": 0,
+            "scl": 1
+          },
+          {
+            "time_ns": 49843575,
+            "value": 1,
+            "scl": 1
+          }
+        ],
+        "expected_alerts": [
+          {
+            "time_ns": 49498425,
+            "value": 0
+          },
+          {
+            "time_ns": 49843575,
+            "value": 1
+          }
+        ],
+        "data_bits_sampled": 96,
+        "violations": []
+      }
+    },
+    {
+      "id": "temperature-boundary--2",
+      "offset_clocks": -2,
+      "pointer": 0,
+      "deadline_ns": 67399575,
+      "snapshot_ns": 67399475,
+      "evidence": {
+        "passed": true,
+        "elapsed_core_clocks": 341218,
+        "acks": [
+          {
+            "time_ns": 51631950,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 51721950,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 51811950,
+            "byte": 12,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 51901950,
+            "byte": 4,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 52021950,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 52111950,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 67401850,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 67701850,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 67791850,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 67896850,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 68196850,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 68286850,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 68391850,
+            "byte": 145,
+            "acknowledged": true
+          }
+        ],
+        "reads": [
+          {
+            "snapshot_ns": 67399475,
+            "expected": 0,
+            "actual": 0,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 67894475,
+            "expected": 9220,
+            "actual": 9220,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 68389475,
+            "expected": 62336,
+            "actual": 62336,
+            "short": false,
+            "extended": false
+          }
+        ],
+        "alerts": [
+          {
+            "time_ns": 67399575,
+            "value": 0,
+            "scl": 1
+          },
+          {
+            "time_ns": 67894475,
+            "value": 1,
+            "scl": 1
+          }
+        ],
+        "expected_alerts": [
+          {
+            "time_ns": 67399575,
+            "value": 0
+          },
+          {
+            "time_ns": 67894475,
+            "value": 1
+          }
+        ],
+        "data_bits_sampled": 48,
+        "violations": []
+      }
+    },
+    {
+      "id": "temperature-boundary--1",
+      "offset_clocks": -1,
+      "pointer": 0,
+      "deadline_ns": 84460475,
+      "snapshot_ns": 84460425,
+      "evidence": {
+        "passed": true,
+        "elapsed_core_clocks": 341219,
+        "acks": [
+          {
+            "time_ns": 68692850,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 68782850,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 68872850,
+            "byte": 12,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 68962850,
+            "byte": 4,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 69082850,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 69172850,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 84462800,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 84762800,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 84852800,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 84957800,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 85257800,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 85347800,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 85452800,
+            "byte": 145,
+            "acknowledged": true
+          }
+        ],
+        "reads": [
+          {
+            "snapshot_ns": 84460425,
+            "expected": 0,
+            "actual": 0,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 84955425,
+            "expected": 9220,
+            "actual": 9220,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 85450425,
+            "expected": 62336,
+            "actual": 62336,
+            "short": false,
+            "extended": false
+          }
+        ],
+        "alerts": [
+          {
+            "time_ns": 84460475,
+            "value": 0,
+            "scl": 1
+          },
+          {
+            "time_ns": 84955425,
+            "value": 1,
+            "scl": 1
+          }
+        ],
+        "expected_alerts": [
+          {
+            "time_ns": 84460475,
+            "value": 0
+          },
+          {
+            "time_ns": 84955425,
+            "value": 1
+          }
+        ],
+        "data_bits_sampled": 48,
+        "violations": []
+      }
+    },
+    {
+      "id": "temperature-boundary-+0",
+      "offset_clocks": 0,
+      "pointer": 0,
+      "deadline_ns": 101521425,
+      "snapshot_ns": 101521425,
+      "evidence": {
+        "passed": true,
+        "elapsed_core_clocks": 341220,
+        "acks": [
+          {
+            "time_ns": 85753800,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 85843800,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 85933800,
+            "byte": 12,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 86023800,
+            "byte": 4,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 86143800,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 86233800,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 101523800,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 101823800,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 101913800,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 102018800,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 102318800,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 102408800,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 102513800,
+            "byte": 145,
+            "acknowledged": true
+          }
+        ],
+        "reads": [
+          {
+            "snapshot_ns": 101521425,
+            "expected": 62336,
+            "actual": 62336,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 102016425,
+            "expected": 1028,
+            "actual": 1028,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 102511425,
+            "expected": 62336,
+            "actual": 62336,
+            "short": false,
+            "extended": false
+          }
+        ],
+        "alerts": [],
+        "expected_alerts": [],
+        "data_bits_sampled": 48,
+        "violations": []
+      }
+    },
+    {
+      "id": "temperature-boundary-+1",
+      "offset_clocks": 1,
+      "pointer": 0,
+      "deadline_ns": 118582425,
+      "snapshot_ns": 118582475,
+      "evidence": {
+        "passed": true,
+        "elapsed_core_clocks": 341221,
+        "acks": [
+          {
+            "time_ns": 102814800,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 102904800,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 102994800,
+            "byte": 12,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 103084800,
+            "byte": 4,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 103204800,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 103294800,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 118584850,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 118884850,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 118974850,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 119079850,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 119379850,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 119469850,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 119574850,
+            "byte": 145,
+            "acknowledged": true
+          }
+        ],
+        "reads": [
+          {
+            "snapshot_ns": 118582475,
+            "expected": 62336,
+            "actual": 62336,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 119077475,
+            "expected": 1028,
+            "actual": 1028,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 119572475,
+            "expected": 62336,
+            "actual": 62336,
+            "short": false,
+            "extended": false
+          }
+        ],
+        "alerts": [
+          {
+            "time_ns": 118582425,
+            "value": 0,
+            "scl": 1
+          },
+          {
+            "time_ns": 118582475,
+            "value": 1,
+            "scl": 1
+          }
+        ],
+        "expected_alerts": [
+          {
+            "time_ns": 118582425,
+            "value": 0
+          },
+          {
+            "time_ns": 118582475,
+            "value": 1
+          }
+        ],
+        "data_bits_sampled": 48,
+        "violations": []
+      }
+    },
+    {
+      "id": "temperature-boundary-+2",
+      "offset_clocks": 2,
+      "pointer": 0,
+      "deadline_ns": 135643475,
+      "snapshot_ns": 135643575,
+      "evidence": {
+        "passed": true,
+        "elapsed_core_clocks": 341222,
+        "acks": [
+          {
+            "time_ns": 119875850,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 119965850,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 120055850,
+            "byte": 12,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 120145850,
+            "byte": 4,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 120265850,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 120355850,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 135645950,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 135945950,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 136035950,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 136140950,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 136440950,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 136530950,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 136635950,
+            "byte": 145,
+            "acknowledged": true
+          }
+        ],
+        "reads": [
+          {
+            "snapshot_ns": 135643575,
+            "expected": 62336,
+            "actual": 62336,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 136138575,
+            "expected": 1028,
+            "actual": 1028,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 136633575,
+            "expected": 62336,
+            "actual": 62336,
+            "short": false,
+            "extended": false
+          }
+        ],
+        "alerts": [
+          {
+            "time_ns": 135643475,
+            "value": 0,
+            "scl": 1
+          },
+          {
+            "time_ns": 135643575,
+            "value": 1,
+            "scl": 1
+          }
+        ],
+        "expected_alerts": [
+          {
+            "time_ns": 135643475,
+            "value": 0
+          },
+          {
+            "time_ns": 135643575,
+            "value": 1
+          }
+        ],
+        "data_bits_sampled": 48,
+        "violations": []
+      }
+    },
+    {
+      "id": "configuration-boundary-tie",
+      "offset_clocks": 0,
+      "pointer": 1,
+      "deadline_ns": 152704575,
+      "snapshot_ns": 152704575,
+      "evidence": {
+        "passed": true,
+        "elapsed_core_clocks": 341220,
+        "acks": [
+          {
+            "time_ns": 136936950,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 137026950,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 137116950,
+            "byte": 12,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 137206950,
+            "byte": 4,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 137326950,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 137416950,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 152706950,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 153006950,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 153096950,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 153201950,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 153501950,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 153591950,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 153696950,
+            "byte": 145,
+            "acknowledged": true
+          }
+        ],
+        "reads": [
+          {
+            "snapshot_ns": 152704575,
+            "expected": 9220,
+            "actual": 9220,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 153199575,
+            "expected": 1028,
+            "actual": 1028,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 153694575,
+            "expected": 62336,
+            "actual": 62336,
+            "short": false,
+            "extended": false
+          }
+        ],
+        "alerts": [],
+        "expected_alerts": [],
+        "data_bits_sampled": 48,
+        "violations": []
+      }
+    },
+    {
+      "id": "conversion-during-word",
+      "deadline_ns": 169765575,
+      "snapshot_ns": 169675575,
+      "evidence": {
+        "passed": true,
+        "elapsed_core_clocks": 339420,
+        "acks": [
+          {
+            "time_ns": 153997950,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 154087950,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 154177950,
+            "byte": 12,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 154267950,
+            "byte": 4,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 154387950,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 154477950,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 169677950,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 169977950,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 170067950,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 170172950,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 170472950,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 170562950,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 170667950,
+            "byte": 145,
+            "acknowledged": true
+          }
+        ],
+        "reads": [
+          {
+            "snapshot_ns": 169675575,
+            "expected": 0,
+            "actual": 0,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 170170575,
+            "expected": 9220,
+            "actual": 9220,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 170665575,
+            "expected": 62336,
+            "actual": 62336,
+            "short": false,
+            "extended": false
+          }
+        ],
+        "alerts": [
+          {
+            "time_ns": 169765575,
+            "value": 0,
+            "scl": 1
+          },
+          {
+            "time_ns": 170170575,
+            "value": 1,
+            "scl": 1
+          }
+        ],
+        "expected_alerts": [
+          {
+            "time_ns": 169765575,
+            "value": 0
+          },
+          {
+            "time_ns": 170170575,
+            "value": 1
+          }
+        ],
+        "data_bits_sampled": 48,
+        "violations": []
+      }
+    },
+    {
+      "id": "rejected-and-partial-writes",
+      "controls": [
+        "wrong address",
+        "unsupported pointer",
+        "unsupported configuration",
+        "temperature write",
+        "partial configuration STOP"
+      ],
+      "evidence": {
+        "passed": true,
+        "elapsed_core_clocks": 46220,
+        "acks": [
+          {
+            "time_ns": 170968950,
+            "byte": 146,
+            "acknowledged": false
+          },
+          {
+            "time_ns": 171088950,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 171178950,
+            "byte": 2,
+            "acknowledged": false
+          },
+          {
+            "time_ns": 171298950,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 171388950,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 171478950,
+            "byte": 12,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 171568950,
+            "byte": 5,
+            "acknowledged": false
+          },
+          {
+            "time_ns": 171688950,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 171778950,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 171868950,
+            "byte": 85,
+            "acknowledged": false
+          },
+          {
+            "time_ns": 171988950,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 172078950,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 172168950,
+            "byte": 12,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 172288950,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 172378950,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 172483950,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 172783950,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 172873950,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 172978950,
+            "byte": 145,
+            "acknowledged": true
+          }
+        ],
+        "reads": [
+          {
+            "snapshot_ns": 172481575,
+            "expected": 1028,
+            "actual": 1028,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 172976575,
+            "expected": 0,
+            "actual": 0,
+            "short": false,
+            "extended": false
+          }
+        ],
+        "alerts": [],
+        "expected_alerts": [],
+        "data_bits_sampled": 32,
+        "violations": []
+      }
+    },
+    {
+      "id": "short-read-and-extension",
+      "controls": [
+        "extra configuration byte NACK",
+        "early read NACK",
+        "unsupported third read byte"
+      ],
+      "evidence": {
+        "passed": true,
+        "elapsed_core_clocks": 348123,
+        "acks": [
+          {
+            "time_ns": 173279950,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 173369950,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 173459950,
+            "byte": 12,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 173549950,
+            "byte": 4,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 173639950,
+            "byte": 85,
+            "acknowledged": false
+          },
+          {
+            "time_ns": 189200100,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 189290100,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 189395100,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 189605100,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 189695100,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 189800100,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 190190100,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 190280100,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 190385100,
+            "byte": 145,
+            "acknowledged": true
+          }
+        ],
+        "reads": [
+          {
+            "snapshot_ns": 189392725,
+            "expected": 9220,
+            "actual": 36,
+            "short": true,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 189797725,
+            "expected": 1028,
+            "actual": 1028,
+            "short": false,
+            "extended": true
+          },
+          {
+            "snapshot_ns": 190382725,
+            "expected": 62336,
+            "actual": 62336,
+            "short": false,
+            "extended": false
+          }
+        ],
+        "alerts": [
+          {
+            "time_ns": 189047575,
+            "value": 0,
+            "scl": 1
+          },
+          {
+            "time_ns": 189392725,
+            "value": 1,
+            "scl": 1
+          }
+        ],
+        "expected_alerts": [
+          {
+            "time_ns": 189047575,
+            "value": 0
+          },
+          {
+            "time_ns": 189392725,
+            "value": 1
+          }
+        ],
+        "data_bits_sampled": 48,
+        "violations": []
+      }
+    },
+    {
+      "id": "parallel-setup-and-active-write-guard",
+      "old_temperature": 4660,
+      "new_temperature": 43981,
+      "conversion_clocks": 65539,
+      "ignored_active_setup_write": 65535,
+      "evidence": {
+        "passed": true,
+        "elapsed_core_clocks": 103688,
+        "acks": [
+          {
+            "time_ns": 190687400,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 190777400,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 190882400,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 191182400,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 191272400,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 191362400,
+            "byte": 12,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 191452400,
+            "byte": 4,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 194879500,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 194969500,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 195074500,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 195374500,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 195464500,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 195569500,
+            "byte": 145,
+            "acknowledged": true
+          }
+        ],
+        "reads": [
+          {
+            "snapshot_ns": 190880025,
+            "expected": 4660,
+            "actual": 4660,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 195072125,
+            "expected": 9220,
+            "actual": 9220,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 195567125,
+            "expected": 43981,
+            "actual": 43981,
+            "short": false,
+            "extended": false
+          }
+        ],
+        "alerts": [
+          {
+            "time_ns": 194726975,
+            "value": 0,
+            "scl": 1
+          },
+          {
+            "time_ns": 195072125,
+            "value": 1,
+            "scl": 1
+          }
+        ],
+        "expected_alerts": [
+          {
+            "time_ns": 194726975,
+            "value": 0
+          },
+          {
+            "time_ns": 195072125,
+            "value": 1
+          }
+        ],
+        "data_bits_sampled": 48,
+        "violations": []
+      }
+    },
+    {
+      "id": "short-timer-polarity-and-dr-control",
+      "conversion_clocks": 17,
+      "controls": [
+        "active-high ready and read-clear",
+        "DR-disabled ready remains readable without ALERT"
+      ],
+      "evidence": {
+        "passed": true,
+        "elapsed_core_clocks": 45336,
+        "acks": [
+          {
+            "time_ns": 195871300,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 195961300,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 196051300,
+            "byte": 12,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 196141300,
+            "byte": 12,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 196261300,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 196351300,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 196456300,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 196756300,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 196846300,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 196936300,
+            "byte": 12,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 197026300,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 197146300,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 197236300,
+            "byte": 1,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 197341300,
+            "byte": 145,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 197641300,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 197731300,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 197836300,
+            "byte": 145,
+            "acknowledged": true
+          }
+        ],
+        "reads": [
+          {
+            "snapshot_ns": 196453925,
+            "expected": 9228,
+            "actual": 9228,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 197338925,
+            "expected": 9216,
+            "actual": 9216,
+            "short": false,
+            "extended": false
+          },
+          {
+            "snapshot_ns": 197833925,
+            "expected": 62336,
+            "actual": 62336,
+            "short": false,
+            "extended": false
+          }
+        ],
+        "alerts": [
+          {
+            "time_ns": 196138925,
+            "value": 0,
+            "scl": 1
+          },
+          {
+            "time_ns": 196139775,
+            "value": 1,
+            "scl": 1
+          },
+          {
+            "time_ns": 196453925,
+            "value": 0,
+            "scl": 1
+          },
+          {
+            "time_ns": 197023925,
+            "value": 1,
+            "scl": 1
+          }
+        ],
+        "expected_alerts": [
+          {
+            "time_ns": 196138925,
+            "value": 0
+          },
+          {
+            "time_ns": 196139775,
+            "value": 1
+          },
+          {
+            "time_ns": 196453925,
+            "value": 0
+          },
+          {
+            "time_ns": 197023925,
+            "value": 1
+          }
+        ],
+        "data_bits_sampled": 48,
+        "violations": []
+      }
+    },
+    {
+      "id": "final-disabled-write-immediate-enable",
+      "configured_temperature": 22136,
+      "disabled_accepting_edges": 1,
+      "additional_disabled_settling_edges": 0,
+      "evidence": {
+        "passed": true,
+        "elapsed_core_clocks": 9925,
+        "acks": [
+          {
+            "time_ns": 198137550,
+            "byte": 144,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 198227550,
+            "byte": 0,
+            "acknowledged": true
+          },
+          {
+            "time_ns": 198332550,
+            "byte": 145,
+            "acknowledged": true
+          }
+        ],
+        "reads": [
+          {
+            "snapshot_ns": 198330175,
+            "expected": 22136,
+            "actual": 22136,
+            "short": false,
+            "extended": false
+          }
+        ],
+        "alerts": [],
+        "expected_alerts": [],
+        "data_bits_sampled": 16,
+        "violations": []
+      }
+    }
+  ],
+  "source_sha256": {
+    "experiments/rtl/tmp117_conventional_target.v": "646ad8bb733e86c23ef5e8352578ebf94a8557a659f941b62da647a1543a4afe",
+    "test/test_tmp117_conventional_rtl.py": "aad7fc54bf6fa2174f9ec4f719b6351ce87b7e5c79f5895b16b967ebe0c60361",
+    "tools/check_tmp117_conventional_rtl.py": "7dd3c66371293f79e804f65c4f6c1a885ac9aec84f54eb327e2024149fb32a99"
+  },
+  "sources_unchanged": true,
+  "xml_passed": true,
+  "evidence_passed": true,
+  "returncode": 0,
+  "timed_out": false,
+  "exception": null,
+  "total_core_clocks": 3970601,
+  "limitations": [
+    "Restricted fixed-function comparator, not the programmable chip or complete TMP117",
+    "Twelve primary cases use one compiled old/new pair and full conversion duration",
+    "A setup-port case uses1234/abcd and65539 clocks; a separate POL/DR control uses17 clocks; neither is a chip host-loader test",
+    "Digital pin/synchronizer behavior only; no pad, analog, silicon, area or originality claim",
+    "One fixed external/core phase; no jitter or metastability model"
+  ],
+  "python": "3.9.6",
+  "cocotb": "2.0.1",
+  "artifacts": {
+    "build/tmp117-conventional-rtl/results.xml": "94b56f0a6b4535af496ee82dfd82666e54d2f31e771b97f6847b283278dbc2ef",
+    "build/tmp117-conventional-rtl/rtl-metrics.json": "c0f9b32414d2e4651f540891fbf3732d5edbff7e3440ddd9b57fdb3d6f887040",
+    "build/tmp117-conventional-rtl/simulation.log": "85107ad4e75f07f89cbf833b0ba076ccbb51b8c8ae1548790679ad2478f60f56",
+    "build/tmp117-conventional-rtl/Makefile": "1f5e60fb8387faa63e641d64e1dfefbc9356c271390a530cb613b980720b2e69"
+  },
+  "elapsed_seconds": 8.415
+}

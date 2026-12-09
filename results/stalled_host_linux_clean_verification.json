@@ -1,0 +1,27 @@
+{
+  "archive_sha256": "b25644cab4e97bc2afb9a9bcff361db5dabf8a75200e7277e609da5beee68914",
+  "binding": {
+    "cached_runtime": "sha256:92d326dc2de358160ce738faaa34195b69c66a04c8993d04bf71a0fb74e5758b",
+    "freeze_sha256": "3fab87b37782f723cbdb381343aa89a3d61933288a5db0d8ec300929a0b0ca8b",
+    "kernel_sha256": "96a572d72050fbbfd10a01137ded8452013a332aa16bd2772ee1115561831d9a",
+    "source_files": 31
+  },
+  "cases": [
+    {
+      "id": "healthy",
+      "status": "passed"
+    },
+    {
+      "id": "lost-third",
+      "status": "passed"
+    }
+  ],
+  "external_kernel_rechecked": false,
+  "observer_controls_rerun": 22,
+  "omitted_boot_binaries_rechecked": false,
+  "qemu_boot_rerun": false,
+  "restored_files": 58,
+  "schema": "stalled-host-linux-evidence-v1",
+  "simulation_rerun": false,
+  "status": "verified"
+}

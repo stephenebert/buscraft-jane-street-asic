@@ -1,0 +1,219 @@
+{
+  "schema": "transaction-lifetime-repair-completion-v1",
+  "date": "2026-10-04",
+  "status": "all_frozen_repair_gates_passed",
+  "discovery": "Source-guided hypothesis confirmed on original firmware by independent raw-wire checking; not automatic discovery or a planted fault.",
+  "original_comparison": {
+    "record": {
+      "path": "results/transaction_lifetime_original.json",
+      "sha256": "5785580d41ca2b208742d1fba8ef635e5b22fe12e43fd5283b0a862435e2546e"
+    },
+    "ours_passed": 2,
+    "ours_failed": 2,
+    "tempo_passed": 4,
+    "tempo_failed": 0,
+    "scope": "Four legal traces at one cadence and phase. Original112-case scope did not include qualified short reads."
+  },
+  "candidate": {
+    "compiler": {
+      "path": "experiments/transaction_lifetime/program.py",
+      "sha256": "44afae9333b29252052ca53b70657fc6bf75f0590a18265cf82bba3f61d39bee"
+    },
+    "program_words": {
+      "mcp": 64,
+      "changed": 57
+    },
+    "supported_data_byte_indices": [
+      0,
+      1
+    ],
+    "production_rtl_changed": false,
+    "method": "Check controller ACK before entering second data byte; use compact pointer recognition to fit64words.",
+    "runtime_limits": "Frozen recipes have pointer MSB zero. MSB-one branch has source argument/compile checks, not dynamic qualification here."
+  },
+  "repair_plan": {
+    "path": "experiments/transaction_lifetime/repair-plan.json",
+    "sha256": "580b3d0648062581a113ee57a525e8ce20447e0d99f9bf287700581f7de28abb"
+  },
+  "passing_cases": 220,
+  "failed_cases": 0,
+  "gates": {
+    "qualification": {
+      "run": "build/transaction-lifetime-repair-qual-01",
+      "audit": {
+        "path": "build/transaction-lifetime-repair-audit-02/qualification.json",
+        "sha256": "36c27c8694b053a85a61e4a53b2ee3579935efc39d7d60c332e2a3d0462d3e70"
+      },
+      "passed_cases": 112,
+      "failed_cases": 0,
+      "controls": {
+        "coherent_premature_event": {
+          "rejected": true,
+          "reason": "event is outside selected target data-edge window",
+          "execution": "in-memory copy only"
+        }
+      },
+      "execution": {
+        "path": "build/transaction-lifetime-repair-qual-01/execution.json",
+        "sha256": "0a93d23f817acb664a7df57d7e281f14c86d75378c434e70871886f3c661cc11"
+      },
+      "observations": {
+        "path": "build/transaction-lifetime-repair-qual-01/observations.json",
+        "sha256": "be89cc72a7d4ac1d8b3d40499078b34c69f153bff193f3898680069eb0e5c158"
+      },
+      "source_manifest": {
+        "path": "build/transaction-lifetime-repair-qual-01/source-manifest.json",
+        "sha256": "12a26d38bde84741f7f428a3691c7f0d6845a26161990ba5fff14888613e5c54"
+      }
+    },
+    "lifetime": {
+      "run": "build/transaction-lifetime-repair-lifetime-01",
+      "audit": {
+        "path": "build/transaction-lifetime-repair-audit-02/lifetime.json",
+        "sha256": "5844d2653ad1b2526bf2b324468aae1aa39798a72250ee5a514dafc9ae3c524f"
+      },
+      "passed_cases": 24,
+      "failed_cases": 0,
+      "controls": {
+        "stale_counter_event_after_short_read": {
+          "rejected": true,
+          "reason": [
+            "unexpected_event",
+            "wrong_final_event_level"
+          ],
+          "execution": "in-memory copy only"
+        }
+      },
+      "execution": {
+        "path": "build/transaction-lifetime-repair-lifetime-01/execution.json",
+        "sha256": "55678ba263699a16f435de729f13650715c27fc7f4dac09fb15619fe57af2f64"
+      },
+      "observations": {
+        "path": "build/transaction-lifetime-repair-lifetime-01/observations.json",
+        "sha256": "ef4a4384900ad1bf3dead187874f0a9c75d35e4ffba43390ef13c1a739dd80a3"
+      },
+      "source_manifest": {
+        "path": "build/transaction-lifetime-repair-lifetime-01/source-manifest.json",
+        "sha256": "12a26d38bde84741f7f428a3691c7f0d6845a26161990ba5fff14888613e5c54"
+      }
+    },
+    "native": {
+      "run": "build/transaction-lifetime-repair-native-01",
+      "audit": {
+        "path": "build/transaction-lifetime-repair-audit-02/native.json",
+        "sha256": "c4b0a563c37ef65094622c4548b7a3a9d58615ad7fffe99915829dd637185326"
+      },
+      "passed_cases": 84,
+      "failed_cases": 0,
+      "controls": {
+        "coherent_wrong_native_delivery": {
+          "rejected": true,
+          "reason": "wrong native handler outcome",
+          "execution": "in-memory copy only"
+        }
+      },
+      "execution": {
+        "path": "build/transaction-lifetime-repair-native-01/execution.json",
+        "sha256": "15a5026a882e652db13687595083908760f660631285c4cf7b8d6095ddfd0450"
+      },
+      "observations": {
+        "path": "build/transaction-lifetime-repair-native-01/observations.json",
+        "sha256": "36fbd5397eb6b1a2bb349492c3c0f1f9bf8edcbb0a7ddae128e1d1c1325cb82a"
+      },
+      "source_manifest": {
+        "path": "build/transaction-lifetime-repair-native-01/source-manifest.json",
+        "sha256": "12a26d38bde84741f7f428a3691c7f0d6845a26161990ba5fff14888613e5c54"
+      }
+    }
+  },
+  "native_evidence": {
+    "decoded_register_reads": 336,
+    "whole_case_public_rows": 38940,
+    "native_public_rows": 33516,
+    "latency_ps_range": [
+      200000,
+      225000
+    ],
+    "native_phase_residues_ps": {
+      "0": [
+        2
+      ],
+      "25000": [
+        25002
+      ]
+    }
+  },
+  "actual_native_qualification_receipt": {
+    "path": "build/transaction-lifetime-repair-native-01/qualification-audit.json",
+    "sha256": "d04e8583e12eee258207a9a88cb72942d8789a6e905c6467a6d8d42f5a3a84dc"
+  },
+  "audit_history": "Initial failure audit01 rejected a metadata lookup; initial02 accepted8legal traces with functional failures retained. Repairaudit01 qualification/lifetime passed; audit02 strengthened provenance and acceptedall220; actualnative authorizationused01receipt. No repair simulation failure or retry.",
+  "comparison_conclusion": "Real firmware repair and reproducible regression. No novel verification algorithm or overall Loom/Tempo superiority is established. Automatic discovery/reduction remains prospective.",
+  "new_sources_docs_and_original_result": [
+    {
+      "path": "experiments/transaction_lifetime/README.md",
+      "sha256": "b398f6959a53ec788c7b15d62c3ef34d731bb0fb514cd51030579f94fdee3aea"
+    },
+    {
+      "path": "experiments/transaction_lifetime/audit.py",
+      "sha256": "22f8dff77bff4a711a8bd8e058acd7a1f5836bd0c7263d1ea1d09d1365c63127"
+    },
+    {
+      "path": "experiments/transaction_lifetime/plan.json",
+      "sha256": "a2f14e7832154019e8e024e2370ff1f5dada506381504713cd49c6772a9dd773"
+    },
+    {
+      "path": "experiments/transaction_lifetime/program.py",
+      "sha256": "44afae9333b29252052ca53b70657fc6bf75f0590a18265cf82bba3f61d39bee"
+    },
+    {
+      "path": "experiments/transaction_lifetime/repair-plan.json",
+      "sha256": "580b3d0648062581a113ee57a525e8ce20447e0d99f9bf287700581f7de28abb"
+    },
+    {
+      "path": "experiments/transaction_lifetime/repair_audit.py",
+      "sha256": "172a017a3a1831508f44ef1bcd9f65a85c1c2059fc8766eea5c7b1197a5ee27d"
+    },
+    {
+      "path": "experiments/transaction_lifetime/repair_run.py",
+      "sha256": "8dba99718076f462b87664cfe30366bbda65c5422ae440da14886518ca33350e"
+    },
+    {
+      "path": "experiments/transaction_lifetime/run.py",
+      "sha256": "7380cdfcdb903a71dca3376dd90ebbbb194f86cf1d50f2fa9f9117fb77d150b0"
+    },
+    {
+      "path": "docs/transaction-lifetime-review.md",
+      "sha256": "93d4f1205da33feba3feb975d5b8416068c14679e61f6834821438bbd2192e23"
+    },
+    {
+      "path": "docs/verification-strengthening-review.md",
+      "sha256": "c503f5d7cea82e758ddd16d094e38f9219cd03121708f7119b82db3de6951d00"
+    },
+    {
+      "path": "results/transaction_lifetime_original.json",
+      "sha256": "5785580d41ca2b208742d1fba8ef635e5b22fe12e43fd5283b0a862435e2546e"
+    }
+  ],
+  "preservation": {
+    "preexisting_nonignored_files": 801,
+    "changed": [],
+    "head_and_index": {
+      "head": "57e7800fa83984e30e338a04f7ab76926b85974c",
+      "index": "9a1e4c364b90e1d581a3b46fd29f80f01dd060c4"
+    },
+    "earlier_causal_experiment_artifacts_unchanged": true,
+    "old_release_archive": {
+      "path": "build/reviewer-robust-release-01.tar.gz",
+      "sha256": "975055530a6df792ab47774fc43ad3b74c2035ea1e7716acab445d89336b15d8"
+    },
+    "completion": "build/transaction-lifetime-preservation-01/completion.json"
+  },
+  "limits": [
+    "Digital RTL; native excerpts and configured peripheral model, not full Linux or silicon.",
+    "Two recipes and finite rates/phases; no universal input-timing coverage.",
+    "The known discovery case is not an unseen benchmark for a future algorithm.",
+    "The candidate has not replaced the current reviewer package.",
+    "Existing original results, compiler, RTL and release remain unchanged."
+  ]
+}

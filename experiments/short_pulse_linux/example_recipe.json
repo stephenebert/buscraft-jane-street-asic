@@ -1,0 +1,29 @@
+{
+  "schema": "short-pulse-recipe-v1",
+  "cases": [
+    {
+      "id": "required-1500us",
+      "driver": "complete_fix",
+      "delay_us": 10,
+      "mode": "pulse",
+      "width_us": 1500,
+      "expected_notifications": 1
+    },
+    {
+      "id": "required-1800us",
+      "driver": "complete_fix",
+      "delay_us": 10,
+      "mode": "pulse",
+      "width_us": 1800,
+      "expected_notifications": 1
+    },
+    {
+      "id": "observe-late-1800us",
+      "driver": "old",
+      "delay_us": 1300,
+      "mode": "pulse",
+      "width_us": 1800,
+      "observed_only": true
+    }
+  ]
+}

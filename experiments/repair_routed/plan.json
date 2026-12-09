@@ -1,0 +1,23 @@
+{
+  "schema": "repair-routed-plan-v1",
+  "purpose": "Replay the currently shipped repaired trigger firmware on the exact October routed CMOS5L circuit and compare fresh RTL using unchanged independent public-wire acceptance.",
+  "recipe": {"address": 32, "pointer": 14, "data_byte": 1, "fall_in_byte": 3},
+  "variants": ["repaired", "original_control"],
+  "implementations": ["rtl", "routed"],
+  "cases_per_variant_implementation": 120,
+  "expected_repaired_words": 64,
+  "expected_original_words": 61,
+  "acceptance": [
+    "All 120 repaired cases independently qualify on both RTL and routed circuit.",
+    "All raw public-port traces and independent classifications match between RTL and routed circuit for each firmware variant.",
+    "The original firmware control fails at least one lifetime case on both implementations; preserve all failures.",
+    "Only the three pinned cell models, exact routed netlist, and public wrapper compile for the routed execution.",
+    "No source, compiler, independent oracle or physical input changes during execution."
+  ],
+  "limits": [
+    "Functional mapped-cell simulation using FUNCTIONAL cell models without SDF back annotation; no extracted-delay or new static timing proof.",
+    "One recipe, 120 declared ideal digital histories at a 20 MHz core; no general equivalence or arbitrary-bus proof.",
+    "The existing physical audit supplies separate placement, routing and static timing evidence; no board, pad, analog or manufactured silicon validation.",
+    "The original61-word defect is an already known negative control, not a new discovery or superiority claim."
+  ]
+}

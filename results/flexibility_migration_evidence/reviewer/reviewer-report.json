@@ -1,0 +1,146 @@
+{
+  "artifacts": {
+    "architecture.log": "7e56c5b9fe38b29aae9eb7bd347510f5f8dc850b12258bc308165e6344b5f3da",
+    "container-config.json": "072e95d87f89d70240048ab0cd59cece3527ef2534ee008264ead83d208f3944",
+    "container-image.json": "f6a60eaaa83e6a42ddcf0e1545e9fcf6ef220a4d2d67d12589c4d82c672bdec2",
+    "host.log": "738441f74f31271d27e96722626c70c33b169875789fff2a1266cb916b7948d3",
+    "index.html": "aa6e9ac4ce87b27a0e316e43b816850683709803cff35746d450f11e55442e25",
+    "installed-versions.json": "c836829d2163aa28c372c30e27e9ffd4c7dde1e98a3cbdda71b4400865cbf0d8",
+    "isa.log": "36af6274a7ad61fe6f479d3851d715ceace6820ba7697e5b3b5f7dc7fcfabe4d",
+    "physical-binding.json": "3cc8710c559ad746cc52e41f7e6ef3be7b8b23b6083ec7dd5011823bdb5abb42",
+    "recipe-engine0.log": "4d01ece7ec28ab71a7f66655023071d45ffc271bd613ba841e5623e9291d2865",
+    "recipe-engine1.log": "4d01ece7ec28ab71a7f66655023071d45ffc271bd613ba841e5623e9291d2865",
+    "runtime-manifest.json": "3e9a5cfa8334aceeea671f97f9e725b3bf11b5aa0fb08cc87dfd905c67144668",
+    "source-manifest.json": "0dec320f6d870da3d9a54258a1d3167669029b7d8c0d6d98614bc6f02c85bb73",
+    "timing.log": "63cef1a05607c7c15941c0dabc8dcac57de603e9a671f2d42d2f5d52efead94e"
+  },
+  "chapters": {
+    "architecture": {
+      "report_sha256": "550dc61d5efc1a75db8deef260007735574586e0cea3e54b05c1ba513b3a425b",
+      "status": "pass"
+    },
+    "host": {
+      "report_sha256": "59d5f7dd9b306c07eb0ca14ad28813cda7ca4875d2c5edde18e375b7b8164e95",
+      "status": "pass"
+    },
+    "isa": {
+      "report_sha256": "dc57fae8f65ad2c3fc6c33a413c8989af8ff296382fa2915c3be2de7513b9a01",
+      "status": "pass"
+    },
+    "recipe-engine0": {
+      "report_sha256": "5f7e2a29b91101204b7fa7bd63eb56e8fc2ea8c6c3da1d9397889fee064fd7d4",
+      "status": "passed"
+    },
+    "recipe-engine1": {
+      "report_sha256": "524f2a502d1027d2c8d950e924b7e01390ed3292bee3811efd2063a4e09589a1",
+      "status": "passed"
+    },
+    "timing": {
+      "report_sha256": "09c0021367c694b0b24bef21f22d1854c27596b510059e26ae4bc69e1a151dbc",
+      "status": "passed"
+    }
+  },
+  "commands": {
+    "architecture": [
+      "/usr/local/bin/python3",
+      "-B",
+      "/work/experiments/flexibility/run.py",
+      "--output",
+      "/work/build/reviewer-output/result/architecture",
+      "--iverilog",
+      "/opt/oss-cad-suite/bin/iverilog",
+      "--vvp",
+      "/opt/oss-cad-suite/bin/vvp"
+    ],
+    "host": [
+      "/usr/local/bin/python3",
+      "-B",
+      "/work/experiments/flexibility/check_host.py",
+      "--output",
+      "/work/build/reviewer-output/result/host",
+      "--iverilog",
+      "/opt/oss-cad-suite/bin/iverilog",
+      "--vvp",
+      "/opt/oss-cad-suite/bin/vvp"
+    ],
+    "isa": [
+      "/usr/local/bin/python3",
+      "-B",
+      "/work/experiments/flexibility/check_isa.py",
+      "--output",
+      "/work/build/reviewer-output/result/isa",
+      "--iverilog",
+      "/opt/oss-cad-suite/bin/iverilog",
+      "--vvp",
+      "/opt/oss-cad-suite/bin/vvp"
+    ],
+    "recipe-engine0": [
+      "/usr/local/bin/python3",
+      "-B",
+      "/work/experiments/recipe_preflight/reviewer.py",
+      "--output",
+      "/work/build/reviewer-output/result/recipe-engine0",
+      "--hardware-profile",
+      "flex-v2",
+      "--engine",
+      "0"
+    ],
+    "recipe-engine1": [
+      "/usr/local/bin/python3",
+      "-B",
+      "/work/experiments/recipe_preflight/reviewer.py",
+      "--output",
+      "/work/build/reviewer-output/result/recipe-engine1",
+      "--hardware-profile",
+      "flex-v2",
+      "--engine",
+      "1"
+    ],
+    "timing": [
+      "/usr/local/bin/python3",
+      "-B",
+      "/work/tools/check_flex_timing_migration.py",
+      "--output-dir",
+      "/work/build/reviewer-output/result/timing"
+    ]
+  },
+  "environment": {
+    "eeprom_icarus_bin": "/opt/reviewer/icarus-bin",
+    "eeprom_source_cache": "/opt/reviewer/eeprom-sources",
+    "host_venv_absent": true,
+    "image_id": "sha256:877c7c19763ce76ddb78155e0e85ee2f8b057ac739a9bd33d6382235929c2937",
+    "mcp23017_autonomous_source_cache": "/opt/reviewer/mcp23017-autonomous-sources",
+    "mcp23017_source_cache": "/opt/reviewer/mcp23017-sources",
+    "network": "none",
+    "platform": "linux/arm64",
+    "prior_builds_hidden": true,
+    "python_packages": {
+      "cocotb": "2.0.1",
+      "find-libpython": "0.5.1",
+      "setuptools": "80.9.0",
+      "wheel": "0.45.1"
+    },
+    "root_read_only": true,
+    "runtime_manifest_sha256": "3e9a5cfa8334aceeea671f97f9e725b3bf11b5aa0fb08cc87dfd905c67144668",
+    "source_read_only": true,
+    "suite_path": "/opt/oss-cad-suite"
+  },
+  "hardware_profile": "flex-v2",
+  "physical_binding": {
+    "hardware_profile": "flex-v2",
+    "manifest_sha256": "d51507f26c15390210ec30518bf549d382f92f80fbb566eed292e0710de7aee7",
+    "rerun": false,
+    "retained_artifacts_verified": 59,
+    "rtl_sha256": {
+      "experiments/flexibility/rtl/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+      "experiments/flexibility/rtl/flex_loader.v": "4556dc4d8e4946fca0c967f9bc4947cf2b5b91e08541cda28c7eb6ae585b659c",
+      "experiments/flexibility/rtl/flex_top.v": "790f28557f54be22a43e61c9b57b1cc773017ed632da00a90fe52e995a6b9495"
+    },
+    "scope": "Binds unchanged RTL to retained extracted timing and official precheck. No new layout, SDF or silicon test.",
+    "summary_sha256": "db5def93da07c81ffc4acb5afb8d17ec801bbb4e3597604e97a4f2ad8c896123"
+  },
+  "revision": "0308298d1332ed24d6277cc482996894620f365e",
+  "schema": "flex-reviewer-v1",
+  "sources_unchanged": true,
+  "status": "complete"
+}

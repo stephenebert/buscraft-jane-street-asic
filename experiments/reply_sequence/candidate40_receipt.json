@@ -1,0 +1,95 @@
+{
+  "controls": [
+    {
+      "errors": {
+        "high_phase_stability": 532,
+        "reply_bit": 532,
+        "sample_setup_hold": 532
+      },
+      "image": "no_advance",
+      "rejected": true
+    },
+    {
+      "errors": {
+        "high_phase_stability": 527,
+        "reply_bit": 527,
+        "sample_setup_hold": 527
+      },
+      "image": "advance_abort",
+      "rejected": true
+    },
+    {
+      "errors": {
+        "high_phase_stability": 100,
+        "reply_bit": 100,
+        "sample_setup_hold": 100
+      },
+      "image": "wrong_data",
+      "rejected": true
+    },
+    {
+      "errors": {
+        "high_phase_stability": 129,
+        "reply_bit": 129,
+        "sample_setup_hold": 129
+      },
+      "image": "advance_extra",
+      "rejected": true
+    },
+    {
+      "errors": {
+        "watchdog_inventory": 1
+      },
+      "image": "no_watchdog",
+      "rejected": true
+    }
+  ],
+  "maximum_release_ns": 150,
+  "restarts": 24,
+  "result_sha256": "f73d8686ff51893537e6c1a0628d389fb0b63ffa92664cc9e1215fbef84ef19d",
+  "sampled_bits": 27456,
+  "schema": "reply-sequence-candidate40-v1",
+  "simulations": 89,
+  "source_hashes": {
+    "experiments/max31855/audit.py": "ededc6d1471e21c55d598de33725cafd3b58e80e5218992014e57acfb387b59a",
+    "experiments/max31855/run.py": "285683aa1a6144a9f924985df68b0a73d1ec3457136c1650b90b16b3f3dd1445",
+    "experiments/reply_sequence/audit.py": "3349f4475c6641fced7a4a466e8e619b3442ecd2d5d812953a58fd41d36d1bb3",
+    "experiments/reply_sequence/plan.md": "5616ae5724fe19ca87aea21bfac00c3a27472a21b579bb7fb20a39f475c99c92",
+    "experiments/reply_sequence/plan40.md": "9f5f289150b2274e591f290dbbf2bbed28a9de92e34edefd33272bdb04e81263",
+    "experiments/reply_sequence/program.py": "aaa64dd04c173f842a092e0dc2638945fc3ed74005f05a5b16a6e7ec61ed78dc",
+    "experiments/reply_sequence/run.py": "07a0c9af7446bd6e67c6989c20519d254940b49761c7f062088204071ccf87c5",
+    "experiments/reply_sequence/test_program.py": "616ce21d48e364f1eb25ce248d5770f862ec42a41699f10daad9fc157c8535b5",
+    "experiments/reply_sequence/testbench.v": "114e0e084850b8e22388ad247f44887f26583faf666653d8fee4aa3760dcd0fb",
+    "experiments/reply_sequence/timing_profiles.json": "0b577ffc3fbeb73e4644d33ce7252e3310226093de20f75e63096f844a9f2fe4",
+    "src/flex_core.v": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5",
+    "src/flex_loader.v": "6767da25c2a206116e5a3894d1fddc0edfca32e678a60ac2886901ccc2e3e117",
+    "src/flex_top.v": "5b23fa519bdc061b959e2396bd9f692ce8db9b7269a8c497ba1487e496d4192f",
+    "tools/hardware_profile.py": "fa6df3060dad22474fe3a9cba044c366cb84d3b69b14bb64cba8c309e9945f91",
+    "tools/protocol_program.py": "9c4afc98f5239593de2d045d1b4675b4014be11642ba1d38d8c12bd47278542b",
+    "tools/uart_program.py": "c69c6ed1b686aad4c6c12f29a5a1eb6e2c5b76c2238b8e16c8d4fec88a0b7c32"
+  },
+  "status": "passed",
+  "timing": {
+    "clock_period_ns": 25,
+    "phase_offsets_ns": [
+      1,
+      13,
+      24
+    ],
+    "profile": "reply-sequence-40mhz-scaled-v1",
+    "spi_half_clocks": 128,
+    "temporary_stall_clocks": 4096,
+    "uart_period_clocks": 256,
+    "watchdog_units": 128,
+    "watchdog_wait_clocks": 34000
+  },
+  "timing_verification_sha256": "7753ec93f4310999eb92a943d098a9f46f8772034dc75bb18f60a7f46c1e6e0a",
+  "transactions": 1080,
+  "uart_frames": 3228,
+  "uart_pairs": 42,
+  "watchdog_ns": [
+    819287,
+    819289,
+    819300
+  ]
+}

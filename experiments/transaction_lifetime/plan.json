@@ -1,0 +1,52 @@
+{
+  "schema": "transaction-lifetime-gate-v1",
+  "date": "2026-10-04",
+  "status": "declared_before_experiment_implementation_and_execution",
+  "question": "Does a qualified read trigger expire when a legal short read ends before the selected byte, and recover for a later matching transaction?",
+  "relationship_to_novelty": "A concrete real-fault discovery gate for a prospective automatic legal-witness workflow; no new-method or overall competitor superiority claim.",
+  "scope": {
+    "implementations": [
+      "ours",
+      "tempo"
+    ],
+    "recipe": {
+      "id": "mcp",
+      "address": 32,
+      "pointer": 14,
+      "data_byte": 1,
+      "fall_in_byte": 3,
+      "output_pin": 2,
+      "output_level": 1
+    },
+    "half_period_ps": 5000000,
+    "phase_ps": 0,
+    "traces": [
+      "full_target",
+      "short_then_idle",
+      "short_then_unrelated",
+      "short_then_target"
+    ],
+    "cases": 8,
+    "production_changes_allowed": false,
+    "original_firmware_changes_allowed": false
+  },
+  "trace_definition": "A short read contains the complete acknowledged pointer-write/repeated-START/read-address header, one data byte, controller NACK, and STOP. Subsequent full reads have two data bytes with ACK then NACK and STOP. Unrelated read uses address XOR 2 and the same pointer.",
+  "acceptance": [
+    "Full target: exactly one GPIO rise after the third falling edge of its second data byte and before the next rising edge.",
+    "Short then idle: no GPIO event.",
+    "Short then unrelated: no GPIO event.",
+    "Short then target: exactly one GPIO event in the later full target expected window, with no earlier event.",
+    "Independent raw-wire decoder establishes legal framing, ACK/NACK, trace identity and target edge rather than trusting stimulus annotations.",
+    "Host programming remains quiescent and no protocol bus output is enabled during observation.",
+    "Compare both retained firmware implementations on identical stimuli; preserve every failure."
+  ],
+  "stopping_rules": [
+    "If all original cases pass, stop this candidate.",
+    "If failure requires malformed traffic, production changes or altered original firmware, reject the proposed counterexample.",
+    "A failure requires a separately recorded repair plan; never change the frozen original sources/results."
+  ],
+  "primary_legality_sources": [
+    "https://www.nxp.com/docs/en/user-guide/UM10204.pdf",
+    "https://ww1.microchip.com/downloads/en/DeviceDoc/20001952C.pdf"
+  ]
+}

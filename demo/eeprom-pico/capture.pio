@@ -1,0 +1,9 @@
+; Project-owned finite, input-only sampler. See CAPTURE.md for timing bounds.
+.program eeprom_capture
+; capture.c patches this GPIO operand; X already holds sample_count - 1.
+wait 1 gpio 2
+sample:
+in pins, 2
+jmp x-- sample
+; Relative IRQ is this state machine's flag. Never clear it while enabled.
+irq wait 0 rel

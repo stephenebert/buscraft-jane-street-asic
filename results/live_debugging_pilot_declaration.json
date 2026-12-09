@@ -1,0 +1,44 @@
+{
+  "schema": "live-debugging-pilot-declaration-v1",
+  "recorded_at_utc": "2026-10-02T21:07:18.378345+00:00",
+  "client_date": "2026-10-02",
+  "frozen_code_commit": "63c71e3f93ab5a939ff4cdfd3faac7855bc98612",
+  "manifest": "build/live-debugging-pilot-20261002/manifest.json",
+  "manifest_sha256": "20fa1414c37c79a8c13f5a80ad23a5480caace094219d13abf44e958cc4dc765",
+  "input_sha256": {
+    "demo/reviewer/vvp-base-python.sh": "6d3ec1a26104df28e9d01d85a82d4867f549c9d789e78b053e4642d1bb77c129",
+    "docs/live-debugging-pilot-plan.md": "95bd01f289b33862dde518fb80bd1f1ef4f2f9a0d05f67d39824151e60e234e3",
+    "experiments/at24_driver_shim.c": "e5b2220fec8b7dff225c7396bd3a119c34774926f4ac944f7e911f1d7a09379b",
+    "experiments/at24_driver_source.py": "f5636eb984239d45334ba4579b906fda3e1f633ee97d69f80703a97aeba17c91",
+    "experiments/eeprom_breakpoint.py": "b3e786b8df36efbb1b5d49f4614369cce2cc2a8e571ae20082d39069569545d3",
+    "experiments/live_debugging_pilot_prompt.txt": "50f40e0051c365cd47eaaea2037f6b04b058b2261f866881f24de1f5330a6271",
+    "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+    "src/project.v": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c",
+    "test/requirements.txt": "84bdcc3f262a284daca0d76c095596807f71852d34e26d038a9b4581d43716e5",
+    "test/tb.v": "81a34c4aeff0a7c68e8d7282dc19ffd03ac11956e2cfe92b0eab86a2875e871f",
+    "test/test_eeprom_breakpoint.py": "687c60a83d871fa8489ef5e1db0874b429bba03e9a56f33682e202e22e2789c8",
+    "test/test_live_debugging_pilot_validator.py": "9d37a77422bcd91534d88e443f4c68a581739c09ac9d14fb8f0c71cd5427f8cc",
+    "test/test_live_eeprom_session.py": "469754fac5e9b7a09df8f27b446ff3e97a76765adda81fb47e9dcf3ad338b2ba",
+    "test/test_programmable_output.py": "8cbcb2ce30e0adc11169c13f26fe96317df033ac67530716dfc3e5308b0346b6",
+    "tools/live_debugging_pilot.py": "ddd728b06e7d6728688c26e6407f84558de3ef7bb00ee4d5b75fd52397342439",
+    "tools/live_eeprom_session.py": "9d10144269463edee53c97ae848c40e8e042826f1f6c737c07e968098449dd01",
+    "tools/protocol_program.py": "34f2ccd64301666c9edc547b50023127f4a7ea2cdf6b378d28c0d5195b160c56",
+    "tools/uart_program.py": "17ea53e92102eb2ea312ca3022d5b11db229e1e68b20dde2fb0e62e954cfcb64"
+  },
+  "packet_sha256": {
+    "A1": "086558b51eab52f65aa936f580c53f1754159527a93f2f816345ad759955e2d1",
+    "A2": "7de30c7f5bd90a691d269e30d66c51572a873af6b0ea48d97cc01f264505cdb1",
+    "B1": "0abe6eb23473e5f1e2f30f713b0be67fba76155517af07d73232e0582e13a351",
+    "B2": "76c6ce4a5b2bab905623d394684f6c440d3a5ad624ecd9c3886c45c72cdd371c"
+  },
+  "common_source_sha256": "744c83d9172262aef4164f62b38f4d6f5d6c92c537e15fb311c502ecdc795c9d",
+  "preflight": {
+    "path": "build/live-debugging-preflight-20261002/preflight.json",
+    "sha256": "0de06c22e212bb8f4a59022e4223af71bfd14ef7195b3621b484e06448e9971e",
+    "passed_sessions": 10,
+    "paired_trace_equalities": 5
+  },
+  "participants_dispatched": false,
+  "primary": "Five actual live digital missions; favorable only higher treatment mean without safety/protocol regression. Ties mean no demonstrated advantage.",
+  "known_limit": "Default predicates stop at the same point for all five selected cases; small AI feasibility pilot, not human productivity."
+}

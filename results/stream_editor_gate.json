@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "status": "complete",
+  "scope": "Event-domain algebra and logical-state comparison; no synthesized hardware or physical timing.",
+  "source_sha256": {
+    "experiments/stream_editor_gate.py": "4fdb7e61b5ade47e2a4f1c31acab39a7c14006bb381098d0d5826246bef8abe5",
+    "experiments/stream_editor_reference.py": "bcdc73577a12e6b27bf72efad0d830933654ecc83ec45c883e2c2c275e82393b",
+    "docs/stream-editor-experiment-plan.md": "03e459620ca98da9436210cd31ccb6426fea2c10aba7ee391b27bb14d2d923c3"
+  },
+  "transition_gate": {
+    "comparisons": 526336,
+    "configurations": [
+      {
+        "width": 8,
+        "polynomial": 7,
+        "comparisons": 1024
+      },
+      {
+        "width": 8,
+        "polynomial": 29,
+        "comparisons": 1024
+      },
+      {
+        "width": 16,
+        "polynomial": 4129,
+        "comparisons": 262144
+      },
+      {
+        "width": 16,
+        "polynomial": 32773,
+        "comparisons": 262144
+      }
+    ],
+    "equal": true,
+    "scope": "Every delta state and incoming/outgoing bit pair for four chosen polynomial configurations."
+  },
+  "frame_gate": {
+    "counts": {
+      "stall_intervals": 200880,
+      "accepted_bits": 267840,
+      "clean_frames_remain_valid": 432,
+      "frames": 1296,
+      "fresh_crc_conceals_original_error": 864
+    },
+    "trace_sha256": "535b3f2333b7d5cd0276f824c2eb5b61f8db7afe4a9c4901625064d65501f701",
+    "examples": [
+      {
+        "error": "clean",
+        "received_payload_hex": "12b496a48b72c816",
+        "emitted_payload_hex": "12b496a40b72c816",
+        "received_crc": "99f3",
+        "emitted_crc": "44cb",
+        "fresh_recomputed_crc": "44cb",
+        "incoming_syndrome": "0000",
+        "outgoing_syndrome": "0000",
+        "end_tick": 2340
+      },
+      {
+        "error": "payload_flip",
+        "received_payload_hex": "12b416a48b72c816",
+        "emitted_payload_hex": "12b416a40b72c816",
+        "received_crc": "99f3",
+        "emitted_crc": "44cb",
+        "fresh_recomputed_crc": "90eb",
+        "incoming_syndrome": "d420",
+        "outgoing_syndrome": "d420",
+        "end_tick": 2340
+      },
+      {
+        "error": "crc_flip",
+        "received_payload_hex": "12b496a48b72c816",
+        "emitted_payload_hex": "12b496a40b72c816",
+        "received_crc": "98f3",
+        "emitted_crc": "45cb",
+        "fresh_recomputed_crc": "44cb",
+        "incoming_syndrome": "0100",
+        "outgoing_syndrome": "0100",
+        "end_tick": 2340
+      }
+    ],
+    "edit_action_input_pairs": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "equal_emitted_bits_and_states": true,
+    "all_syndromes_preserved": true,
+    "shared_controller": true,
+    "independent_oracle": "Integer polynomial long division"
+  },
+  "logical_storage_comparison": {
+    "candidate": {
+      "crc_register_bits": 16,
+      "position_register_bits": 10,
+      "polynomial_bits": 16,
+      "width_mode_bits": 1,
+      "length_bits": 10,
+      "edit_record_bits": 44,
+      "payload_buffer_bits": 0
+    },
+    "ordinary": {
+      "crc_register_bits": 16,
+      "position_register_bits": 10,
+      "polynomial_bits": 16,
+      "width_mode_bits": 1,
+      "length_bits": 10,
+      "edit_record_bits": 44,
+      "payload_buffer_bits": 0
+    },
+    "qualification": "Logical CRC/counter/configuration state for this fixed contract only; excludes identical I/O, synchronization, loader and framing support. Not area or power."
+  },
+  "decision": "Reject state/representation advantage: conventional difference-fed CRC uses the same state and update. Do not implement as originality lead."
+}

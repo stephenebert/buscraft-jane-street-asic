@@ -1,0 +1,115 @@
+{
+  "schema": "tooling-review-v1",
+  "status": "passed",
+  "review_date": "2026-10-12",
+  "base_commit": "f648fa85111b4f7c31532821359023a96fbf4a45",
+  "engineering_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "tested_source_sha256": {
+    ".github/workflows/test.yaml": "a18d2454b94296fe0ed244e387a4361ae34b6dc73d7013849db5ca6d4cd54c08",
+    "demo/recipe-portable/run.py": "46cda8b0ddfdbecfa728ab4537ff29d581d2ba98a7318a7bb11047fd3c4fd624",
+    "experiments/jtag_flex/check_evidence.py": "07f375e1c618f3f7b4b9dd74b5c2774b9254b687a105be10cb20e330ab7126aa",
+    "experiments/linux_integration/kernel_fixture.c": "235512aecf059c63546241af89bd2b4958c20116ddc4fe68aa24708d656af15d",
+    "experiments/spi_recovery/check_evidence.py": "ec27901a26960da1cf588281a9bcbcebd2a24dbcaa9019de50babb3e619b5149",
+    "experiments/spi_recovery/check_routed_evidence.py": "45679adc66f807b33b9dfcd43b249375dece11afdbab23c2f99c7d9abf93109b",
+    "test/fixtures/protocol_program_c464e838.py.txt": "c464e838dddcd0b67448f6b59bd59886baa15974688a1670d935a101a5cedf51",
+    "test/test_assembler_guards.py": "da9f6698aa64b1986fefd6a9ad145deb256c553b9f0d130f88ee1befd5e56ccb",
+    "test/test_flex_timing_profile.py": "f3db60addc8c3ef542d309a5b80ef8679360f964873f719e9bf38ae490b4bacf",
+    "test/test_linux_fixture_reply.py": "c3c4ba1356e73549aeca60e0c4b4bbb1ba03bfdfd47ab6f7dea3c6a45e7abe40",
+    "test/test_recipe_portable.py": "2d2a2e859f9fb3023fd43af32bd741e309f0a16ce1f11f936cb31b65dfa96cf8",
+    "test/test_recipe_reviewer.py": "f9fc5fce8df7ec1fb9ade7b823c0123e0599c561758baec22588732f0adf92d0",
+    "test/test_recipe_source_preflight.py": "49f7a4fc949e391a062d0f0d0f295dff7a253b389463dd7d7abf96b78cb8d36d",
+    "test/test_rtl_test_results.py": "d5c62a7d625f7ea71bcd6019557a58f937bd5954f6dbd4ce7bb96ddbde668194",
+    "test/test_spi_routed_source_binding.py": "3cfe76bab511f2885ec756d1a222aee0af4ac7176cb655b4025ea3f96ac85c05",
+    "test/test_supplement_evidence_guards.py": "abf966352b76d0945e64d4e810f0be14962b5e03cb54fbd26e1a4ffc31d98407",
+    "tools/check_rtl_test_results.py": "3219a10b161600d134250abfcb7b4dc15aeb723cee446f8b6a8496debd2cb087",
+    "tools/protocol_program.py": "d4dd09cd497a12d2b757168dca2f8775b53990b6d5e5b586f80883c939d63da1",
+    "tools/qualify_trigger.py": "f8c8b08ec48de86dbed3dcb29a4cefc0c2a882a2a73d65b9ecd05b2b4208148a",
+    "tools/recipe_source.py": "08502cee0bbcfed360a87f85e966d07b7604b72ce1312fa02a9a006f2652c4db"
+  },
+  "tests": {
+    "cases": 336,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "scope": "CPU tools, compiled fixture reply-handler regression, and retained-evidence rejection tests"
+  },
+  "receipts": {
+    "generated-programs.json": {
+      "path": "results/tooling_review/generated-programs.json",
+      "sha256": "1cfbefb38fd7e1036bd46a3a77240da25e6c20e37cb0bd57d997449d09e1bd70",
+      "bytes": 3698
+    },
+    "jtag-restoration.json": {
+      "path": "results/tooling_review/jtag-restoration.json",
+      "sha256": "9da6f67ae4a05e6a310b29a37123f8aa186fa61b3416ecf1141692c535f43d5b",
+      "bytes": 591
+    },
+    "routing-binding.json": {
+      "path": "results/tooling_review/routing-binding.json",
+      "sha256": "1e5f843df3ddc2e6eadaa75b910d7a43a7d925ebbfdb02c05d44864d259b6f8d",
+      "bytes": 1203
+    },
+    "spi-restoration.json": {
+      "path": "results/tooling_review/spi-restoration.json",
+      "sha256": "60ca233a28d034372ab26b96d8337468922dfecc65b30239fc5f850757c6e072",
+      "bytes": 1005
+    },
+    "spi-routed-restoration.json": {
+      "path": "results/tooling_review/spi-routed-restoration.json",
+      "sha256": "da7baa0258312d206f2eb3f666858cf0031e7181195cc1baef40ef8cdd80a855",
+      "bytes": 1904
+    },
+    "tests.log": {
+      "path": "results/tooling_review/tests.log",
+      "sha256": "93337a5f24df519d35bf88fcef62eaff1faa2144f5be0a46c5518e802e16ddc1",
+      "bytes": 556
+    },
+    "tests.xml": {
+      "path": "results/tooling_review/tests.xml",
+      "sha256": "2c2d7aa37df64e44c5ccf1e6ae742ca63f6e5fde245c1bf06befd48ef93d670d",
+      "bytes": 48034
+    },
+    "clean-checkout-tests.xml": {
+      "path": "results/tooling_review/clean-checkout-tests.xml",
+      "sha256": "b535d21cd05efde0babe8436ef75dda299b8027c9bbb32edb9ffd4ad9ce72ecf",
+      "bytes": 48034
+    },
+    "clean-checkout-tests.log": {
+      "path": "results/tooling_review/clean-checkout-tests.log",
+      "sha256": "0429b4ea5eefcbac91e8bd6696f69c671e5adf50cdd456c14ae72dc029a63865",
+      "bytes": 562
+    }
+  },
+  "production_rtl_matches_baseline": true,
+  "physical_config_unchanged_in_this_review": true,
+  "original_engineering_archives_unchanged": true,
+  "google_doc": {
+    "document_id": "1YWG4OjiItKprfjN7A1YHqzXT2sXu2-jmdojb2RSPITc",
+    "revision": "AHj4eMRBs-PjpoC5MxGdLSzofDJSFMbi13CtYljCdhFwF8Ntdvxdtitq602wQ5fZE1oOTdzkeB06y0VFTR9PuME3NI2LVj-aXqVRogXsNUc",
+    "read_only": true,
+    "legacy_eight_fault_claim_present": false,
+    "video_submission_link_present": false,
+    "pdf_sha256": "c38cafc2cf197014dc4a47d0ec742caa733118f0b11067c2f10bf1954e874e2d"
+  },
+  "decisions": {
+    "host_link": "Retain controlled-reset attach and fail-closed recovery contract",
+    "extra_application": "Defer optional loopback; retain current engineering scope",
+    "video": "Withdrawn from current submission; retained in Git history"
+  },
+  "limits": [
+    "No new complete Linux boot or RTL/gate simulation in this review.",
+    "Historical source-bound recipe qualification runs from its documented qualified checkout.",
+    "SPI restoration reports current helper drift; it does not qualify those helpers.",
+    "Existing functional gates have no SDF; no board or silicon measurements."
+  ],
+  "clean_checkout": {
+    "source_commit": "a674f536d27b928b148e51c01bc69bf88b66b0ab",
+    "tests": 336,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "tracked_and_untracked_source_clean_before_and_after": true,
+    "dependencies": "Reused installed Python/pytest and C compiler; not a fresh dependency setup",
+    "network_required": false
+  }
+}

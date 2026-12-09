@@ -1,0 +1,2872 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "kind": "bounded current-ISA pin-level transaction attempt; incomplete stateful sensor",
+  "read_program": {
+    "words": 63,
+    "labels": {
+      "start": 2,
+      "address_bit": 6,
+      "reject": 14,
+      "write_address": 15,
+      "pointer_bit": 21,
+      "pointer_accepted": 28,
+      "read_address": 34,
+      "high_bit": 40,
+      "low_bit": 50
+    },
+    "hex_words": [
+      "1000",
+      "b000",
+      "8004",
+      "8005",
+      "8000",
+      "6008",
+      "8001",
+      "8005",
+      "9000",
+      "7006",
+      "a090",
+      "300f",
+      "a091",
+      "3022",
+      "0001",
+      "8001",
+      "f00c",
+      "8005",
+      "8001",
+      "f008",
+      "6008",
+      "8001",
+      "8005",
+      "9000",
+      "7015",
+      "a000",
+      "301c",
+      "0001",
+      "8001",
+      "f00c",
+      "8005",
+      "8001",
+      "f008",
+      "3002",
+      "8001",
+      "f00c",
+      "8005",
+      "8001",
+      "4030",
+      "6008",
+      "8001",
+      "500c",
+      "8005",
+      "7028",
+      "8001",
+      "f008",
+      "8005",
+      "c10e",
+      "4081",
+      "6008",
+      "8001",
+      "500c",
+      "8005",
+      "7032",
+      "8001",
+      "f008",
+      "8005",
+      "c00e",
+      "8001",
+      "8000",
+      "8005",
+      "8004",
+      "0000"
+    ]
+  },
+  "configuration_write_program": {
+    "words": 62,
+    "labels": {
+      "byte_0": 6,
+      "accepted_0": 13,
+      "byte_1": 19,
+      "accepted_1": 26,
+      "byte_2": 32,
+      "accepted_2": 39,
+      "byte_3": 45,
+      "accepted_3": 52
+    },
+    "hex_words": [
+      "1000",
+      "b000",
+      "8004",
+      "8005",
+      "8000",
+      "6008",
+      "8001",
+      "8005",
+      "9000",
+      "7006",
+      "a090",
+      "300d",
+      "0001",
+      "8001",
+      "f00c",
+      "8005",
+      "8001",
+      "f008",
+      "6008",
+      "8001",
+      "8005",
+      "9000",
+      "7013",
+      "a001",
+      "301a",
+      "0001",
+      "8001",
+      "f00c",
+      "8005",
+      "8001",
+      "f008",
+      "6008",
+      "8001",
+      "8005",
+      "9000",
+      "7020",
+      "a00c",
+      "3027",
+      "0001",
+      "8001",
+      "f00c",
+      "8005",
+      "8001",
+      "f008",
+      "6008",
+      "8001",
+      "8005",
+      "9000",
+      "702d",
+      "a004",
+      "3034",
+      "0001",
+      "8001",
+      "f00c",
+      "8005",
+      "8001",
+      "f008",
+      "8001",
+      "8000",
+      "8005",
+      "8004",
+      "0000"
+    ]
+  },
+  "dual_pointer_read_program": {
+    "words": 63,
+    "labels": {
+      "start": 2,
+      "address_bit": 6,
+      "reject": 14,
+      "address_accepted": 15,
+      "pointer_bit": 24,
+      "read_address": 34,
+      "high_bit": 42,
+      "low_bit": 54
+    },
+    "hex_words": [
+      "1000",
+      "b000",
+      "8004",
+      "8005",
+      "8000",
+      "6007",
+      "8001",
+      "8005",
+      "9000",
+      "7006",
+      "a048",
+      "300f",
+      "a0c8",
+      "300f",
+      "0001",
+      "8001",
+      "8005",
+      "c122",
+      "8001",
+      "f00c",
+      "8005",
+      "8001",
+      "f008",
+      "6008",
+      "8001",
+      "8005",
+      "9000",
+      "7018",
+      "8001",
+      "f00c",
+      "8005",
+      "8001",
+      "f008",
+      "3002",
+      "8001",
+      "f00c",
+      "8005",
+      "8001",
+      "4024",
+      "a048",
+      "4030",
+      "6008",
+      "8001",
+      "500c",
+      "8005",
+      "702a",
+      "8001",
+      "f008",
+      "8005",
+      "c10e",
+      "4020",
+      "a048",
+      "4081",
+      "6008",
+      "8001",
+      "500c",
+      "8005",
+      "7036",
+      "8001",
+      "f008",
+      "8005",
+      "c00e",
+      "0000"
+    ]
+  },
+  "dual_pointer_read_cases": {
+    "cases": 24,
+    "results": [
+      {
+        "temperature": 3201,
+        "configuration": 9220,
+        "pointer": 0,
+        "phase_units": 0,
+        "scl_half_clocks": 25,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 3201,
+          "read_bits": 16,
+          "final_rx": 72,
+          "visited_words": 60,
+          "examined_core_clocks": 2533,
+          "stalls": []
+        }
+      },
+      {
+        "temperature": 3201,
+        "configuration": 9220,
+        "pointer": 0,
+        "phase_units": 0,
+        "scl_half_clocks": 100,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 3201,
+          "read_bits": 16,
+          "final_rx": 72,
+          "visited_words": 60,
+          "examined_core_clocks": 9733,
+          "stalls": []
+        }
+      },
+      {
+        "temperature": 3201,
+        "configuration": 9220,
+        "pointer": 0,
+        "phase_units": 1,
+        "scl_half_clocks": 25,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 3201,
+          "read_bits": 16,
+          "final_rx": 72,
+          "visited_words": 60,
+          "examined_core_clocks": 2533,
+          "stalls": []
+        }
+      },
+      {
+        "temperature": 3201,
+        "configuration": 9220,
+        "pointer": 0,
+        "phase_units": 1,
+        "scl_half_clocks": 100,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 3201,
+          "read_bits": 16,
+          "final_rx": 72,
+          "visited_words": 60,
+          "examined_core_clocks": 9733,
+          "stalls": []
+        }
+      },
+      {
+        "temperature": 3201,
+        "configuration": 9220,
+        "pointer": 1,
+        "phase_units": 0,
+        "scl_half_clocks": 25,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 9220,
+          "read_bits": 16,
+          "final_rx": 200,
+          "visited_words": 60,
+          "examined_core_clocks": 2533,
+          "stalls": []
+        }
+      },
+      {
+        "temperature": 3201,
+        "configuration": 9220,
+        "pointer": 1,
+        "phase_units": 0,
+        "scl_half_clocks": 100,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 9220,
+          "read_bits": 16,
+          "final_rx": 200,
+          "visited_words": 60,
+          "examined_core_clocks": 9733,
+          "stalls": []
+        }
+      },
+      {
+        "temperature": 3201,
+        "configuration": 9220,
+        "pointer": 1,
+        "phase_units": 1,
+        "scl_half_clocks": 25,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 9220,
+          "read_bits": 16,
+          "final_rx": 200,
+          "visited_words": 60,
+          "examined_core_clocks": 2533,
+          "stalls": []
+        }
+      },
+      {
+        "temperature": 3201,
+        "configuration": 9220,
+        "pointer": 1,
+        "phase_units": 1,
+        "scl_half_clocks": 100,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 9220,
+          "read_bits": 16,
+          "final_rx": 200,
+          "visited_words": 60,
+          "examined_core_clocks": 9733,
+          "stalls": []
+        }
+      },
+      {
+        "temperature": 62336,
+        "configuration": 1028,
+        "pointer": 0,
+        "phase_units": 0,
+        "scl_half_clocks": 25,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 62336,
+          "read_bits": 16,
+          "final_rx": 72,
+          "visited_words": 60,
+          "examined_core_clocks": 2533,
+          "stalls": []
+        }
+      },
+      {
+        "temperature": 62336,
+        "configuration": 1028,
+        "pointer": 0,
+        "phase_units": 0,
+        "scl_half_clocks": 100,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 62336,
+          "read_bits": 16,
+          "final_rx": 72,
+          "visited_words": 60,
+          "examined_core_clocks": 9733,
+          "stalls": []
+        }
+      },
+      {
+        "temperature": 62336,
+        "configuration": 1028,
+        "pointer": 0,
+        "phase_units": 1,
+        "scl_half_clocks": 25,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 62336,
+          "read_bits": 16,
+          "final_rx": 72,
+          "visited_words": 60,
+          "examined_core_clocks": 2533,
+          "stalls": []
+        }
+      },
+      {
+        "temperature": 62336,
+        "configuration": 1028,
+        "pointer": 0,
+        "phase_units": 1,
+        "scl_half_clocks": 100,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 62336,
+          "read_bits": 16,
+          "final_rx": 72,
+          "visited_words": 60,
+          "examined_core_clocks": 9733,
+          "stalls": []
+        }
+      },
+      {
+        "temperature": 62336,
+        "configuration": 1028,
+        "pointer": 1,
+        "phase_units": 0,
+        "scl_half_clocks": 25,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 1028,
+          "read_bits": 16,
+          "final_rx": 200,
+          "visited_words": 60,
+          "examined_core_clocks": 2533,
+          "stalls": []
+        }
+      },
+      {
+        "temperature": 62336,
+        "configuration": 1028,
+        "pointer": 1,
+        "phase_units": 0,
+        "scl_half_clocks": 100,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 1028,
+          "read_bits": 16,
+          "final_rx": 200,
+          "visited_words": 60,
+          "examined_core_clocks": 9733,
+          "stalls": []
+        }
+      },
+      {
+        "temperature": 62336,
+        "configuration": 1028,
+        "pointer": 1,
+        "phase_units": 1,
+        "scl_half_clocks": 25,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 1028,
+          "read_bits": 16,
+          "final_rx": 200,
+          "visited_words": 60,
+          "examined_core_clocks": 2533,
+          "stalls": []
+        }
+      },
+      {
+        "temperature": 62336,
+        "configuration": 1028,
+        "pointer": 1,
+        "phase_units": 1,
+        "scl_half_clocks": 100,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 1028,
+          "read_bits": 16,
+          "final_rx": 200,
+          "visited_words": 60,
+          "examined_core_clocks": 9733,
+          "stalls": []
+        }
+      },
+      {
+        "temperature": 12800,
+        "configuration": 3076,
+        "pointer": 0,
+        "phase_units": 0,
+        "scl_half_clocks": 25,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 12800,
+          "read_bits": 16,
+          "final_rx": 72,
+          "visited_words": 60,
+          "examined_core_clocks": 2533,
+          "stalls": []
+        }
+      },
+      {
+        "temperature": 12800,
+        "configuration": 3076,
+        "pointer": 0,
+        "phase_units": 0,
+        "scl_half_clocks": 100,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 12800,
+          "read_bits": 16,
+          "final_rx": 72,
+          "visited_words": 60,
+          "examined_core_clocks": 9733,
+          "stalls": []
+        }
+      },
+      {
+        "temperature": 12800,
+        "configuration": 3076,
+        "pointer": 0,
+        "phase_units": 1,
+        "scl_half_clocks": 25,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 12800,
+          "read_bits": 16,
+          "final_rx": 72,
+          "visited_words": 60,
+          "examined_core_clocks": 2533,
+          "stalls": []
+        }
+      },
+      {
+        "temperature": 12800,
+        "configuration": 3076,
+        "pointer": 0,
+        "phase_units": 1,
+        "scl_half_clocks": 100,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 12800,
+          "read_bits": 16,
+          "final_rx": 72,
+          "visited_words": 60,
+          "examined_core_clocks": 9733,
+          "stalls": []
+        }
+      },
+      {
+        "temperature": 12800,
+        "configuration": 3076,
+        "pointer": 1,
+        "phase_units": 0,
+        "scl_half_clocks": 25,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 3076,
+          "read_bits": 16,
+          "final_rx": 200,
+          "visited_words": 60,
+          "examined_core_clocks": 2533,
+          "stalls": []
+        }
+      },
+      {
+        "temperature": 12800,
+        "configuration": 3076,
+        "pointer": 1,
+        "phase_units": 0,
+        "scl_half_clocks": 100,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 3076,
+          "read_bits": 16,
+          "final_rx": 200,
+          "visited_words": 60,
+          "examined_core_clocks": 9733,
+          "stalls": []
+        }
+      },
+      {
+        "temperature": 12800,
+        "configuration": 3076,
+        "pointer": 1,
+        "phase_units": 1,
+        "scl_half_clocks": 25,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 3076,
+          "read_bits": 16,
+          "final_rx": 200,
+          "visited_words": 60,
+          "examined_core_clocks": 2533,
+          "stalls": []
+        }
+      },
+      {
+        "temperature": 12800,
+        "configuration": 3076,
+        "pointer": 1,
+        "phase_units": 1,
+        "scl_half_clocks": 100,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 3076,
+          "read_bits": 16,
+          "final_rx": 200,
+          "visited_words": 60,
+          "examined_core_clocks": 9733,
+          "stalls": []
+        }
+      }
+    ],
+    "unsupported_pointer2_alias": {
+      "passed": true,
+      "fault": false,
+      "running": false,
+      "pc": 63,
+      "released": true,
+      "safe_open_drain": true,
+      "sample_count": 21,
+      "sample_failures": [],
+      "read_word": 3201,
+      "read_bits": 16,
+      "final_rx": 72,
+      "visited_words": 60,
+      "examined_core_clocks": 9733,
+      "stalls": []
+    },
+    "limitation": "Pointer must be 0/1; other pointers alias by low bit. Target halts after final NACK and releases before controller STOP."
+  },
+  "strict_dual_pointer_construction": {
+    "words": 72,
+    "capacity_words": 64,
+    "labels": {
+      "start": 2,
+      "address_bit": 6,
+      "reject": 14,
+      "address_accepted": 15,
+      "pointer_bit": 24,
+      "pointer_accepted": 33,
+      "read_address": 39,
+      "high_bit": 47,
+      "low_bit": 59
+    },
+    "branch_fixups": [
+      {
+        "index": 9,
+        "opcode": "loop",
+        "target": "address_bit",
+        "pin": 0,
+        "level": 0
+      },
+      {
+        "index": 11,
+        "opcode": "jmp",
+        "target": "address_accepted",
+        "pin": 0,
+        "level": 0
+      },
+      {
+        "index": 13,
+        "opcode": "jmp",
+        "target": "address_accepted",
+        "pin": 0,
+        "level": 0
+      },
+      {
+        "index": 17,
+        "opcode": "jpin",
+        "target": "read_address",
+        "pin": 0,
+        "level": 1
+      },
+      {
+        "index": 27,
+        "opcode": "loop",
+        "target": "pointer_bit",
+        "pin": 0,
+        "level": 0
+      },
+      {
+        "index": 29,
+        "opcode": "jmp",
+        "target": "pointer_accepted",
+        "pin": 0,
+        "level": 0
+      },
+      {
+        "index": 31,
+        "opcode": "jmp",
+        "target": "pointer_accepted",
+        "pin": 0,
+        "level": 0
+      },
+      {
+        "index": 38,
+        "opcode": "jmp",
+        "target": "start",
+        "pin": 0,
+        "level": 0
+      },
+      {
+        "index": 50,
+        "opcode": "loop",
+        "target": "high_bit",
+        "pin": 0,
+        "level": 0
+      },
+      {
+        "index": 54,
+        "opcode": "jpin",
+        "target": "reject",
+        "pin": 0,
+        "level": 1
+      },
+      {
+        "index": 62,
+        "opcode": "loop",
+        "target": "low_bit",
+        "pin": 0,
+        "level": 0
+      },
+      {
+        "index": 66,
+        "opcode": "jpin",
+        "target": "reject",
+        "pin": 0,
+        "level": 0
+      }
+    ],
+    "non_branch_hex_words": {
+      "0": "1000",
+      "1": "b000",
+      "2": "8004",
+      "3": "8005",
+      "4": "8000",
+      "5": "6007",
+      "6": "8001",
+      "7": "8005",
+      "8": "9000",
+      "10": "a048",
+      "12": "a0c8",
+      "14": "0001",
+      "15": "8001",
+      "16": "8005",
+      "18": "8001",
+      "19": "f00c",
+      "20": "8005",
+      "21": "8001",
+      "22": "f008",
+      "23": "6008",
+      "24": "8001",
+      "25": "8005",
+      "26": "9000",
+      "28": "a000",
+      "30": "a001",
+      "32": "0001",
+      "33": "8001",
+      "34": "f00c",
+      "35": "8005",
+      "36": "8001",
+      "37": "f008",
+      "39": "8001",
+      "40": "f00c",
+      "41": "8005",
+      "42": "8001",
+      "43": "4024",
+      "44": "a048",
+      "45": "4030",
+      "46": "6008",
+      "47": "8001",
+      "48": "500c",
+      "49": "8005",
+      "51": "8001",
+      "52": "f008",
+      "53": "8005",
+      "55": "4020",
+      "56": "a048",
+      "57": "4081",
+      "58": "6008",
+      "59": "8001",
+      "60": "500c",
+      "61": "8005",
+      "63": "8001",
+      "64": "f008",
+      "65": "8005",
+      "67": "8001",
+      "68": "8000",
+      "69": "8005",
+      "70": "8004",
+      "71": "0000"
+    },
+    "executable_on_current_core": false,
+    "failure": "Assembler.finish rejects more than 64 words; no extended-PC execution is used."
+  },
+  "framing_read_cases": {
+    "cases": 48,
+    "results": [
+      {
+        "pointer": 0,
+        "word": 3201,
+        "phase_units": 0,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 0,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 3201,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 2533,
+          "stalls": []
+        }
+      },
+      {
+        "pointer": 0,
+        "word": 3201,
+        "phase_units": 0,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 311000,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 3201,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 313533,
+          "stalls": [
+            {
+              "start_units": 1314,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "pointer": 0,
+        "word": 3201,
+        "phase_units": 0,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 0,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 3201,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 9733,
+          "stalls": []
+        }
+      },
+      {
+        "pointer": 0,
+        "word": 3201,
+        "phase_units": 0,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 311000,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 3201,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 320733,
+          "stalls": [
+            {
+              "start_units": 5064,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "pointer": 0,
+        "word": 3201,
+        "phase_units": 1,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 0,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 3201,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 2533,
+          "stalls": []
+        }
+      },
+      {
+        "pointer": 0,
+        "word": 3201,
+        "phase_units": 1,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 311000,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 3201,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 313533,
+          "stalls": [
+            {
+              "start_units": 1315,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "pointer": 0,
+        "word": 3201,
+        "phase_units": 1,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 0,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 3201,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 9733,
+          "stalls": []
+        }
+      },
+      {
+        "pointer": 0,
+        "word": 3201,
+        "phase_units": 1,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 311000,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 3201,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 320733,
+          "stalls": [
+            {
+              "start_units": 5065,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "pointer": 0,
+        "word": 62336,
+        "phase_units": 0,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 0,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 62336,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 2533,
+          "stalls": []
+        }
+      },
+      {
+        "pointer": 0,
+        "word": 62336,
+        "phase_units": 0,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 311000,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 62336,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 313533,
+          "stalls": [
+            {
+              "start_units": 1314,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "pointer": 0,
+        "word": 62336,
+        "phase_units": 0,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 0,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 62336,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 9733,
+          "stalls": []
+        }
+      },
+      {
+        "pointer": 0,
+        "word": 62336,
+        "phase_units": 0,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 311000,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 62336,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 320733,
+          "stalls": [
+            {
+              "start_units": 5064,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "pointer": 0,
+        "word": 62336,
+        "phase_units": 1,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 0,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 62336,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 2533,
+          "stalls": []
+        }
+      },
+      {
+        "pointer": 0,
+        "word": 62336,
+        "phase_units": 1,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 311000,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 62336,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 313533,
+          "stalls": [
+            {
+              "start_units": 1315,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "pointer": 0,
+        "word": 62336,
+        "phase_units": 1,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 0,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 62336,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 9733,
+          "stalls": []
+        }
+      },
+      {
+        "pointer": 0,
+        "word": 62336,
+        "phase_units": 1,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 311000,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 62336,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 320733,
+          "stalls": [
+            {
+              "start_units": 5065,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "pointer": 0,
+        "word": 12800,
+        "phase_units": 0,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 0,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 12800,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 2533,
+          "stalls": []
+        }
+      },
+      {
+        "pointer": 0,
+        "word": 12800,
+        "phase_units": 0,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 311000,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 12800,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 313533,
+          "stalls": [
+            {
+              "start_units": 1314,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "pointer": 0,
+        "word": 12800,
+        "phase_units": 0,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 0,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 12800,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 9733,
+          "stalls": []
+        }
+      },
+      {
+        "pointer": 0,
+        "word": 12800,
+        "phase_units": 0,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 311000,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 12800,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 320733,
+          "stalls": [
+            {
+              "start_units": 5064,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "pointer": 0,
+        "word": 12800,
+        "phase_units": 1,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 0,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 12800,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 2533,
+          "stalls": []
+        }
+      },
+      {
+        "pointer": 0,
+        "word": 12800,
+        "phase_units": 1,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 311000,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 12800,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 313533,
+          "stalls": [
+            {
+              "start_units": 1315,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "pointer": 0,
+        "word": 12800,
+        "phase_units": 1,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 0,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 12800,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 9733,
+          "stalls": []
+        }
+      },
+      {
+        "pointer": 0,
+        "word": 12800,
+        "phase_units": 1,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 311000,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 12800,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 320733,
+          "stalls": [
+            {
+              "start_units": 5065,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "pointer": 1,
+        "word": 9220,
+        "phase_units": 0,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 0,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 9220,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 2533,
+          "stalls": []
+        }
+      },
+      {
+        "pointer": 1,
+        "word": 9220,
+        "phase_units": 0,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 311000,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 9220,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 313533,
+          "stalls": [
+            {
+              "start_units": 1314,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "pointer": 1,
+        "word": 9220,
+        "phase_units": 0,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 0,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 9220,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 9733,
+          "stalls": []
+        }
+      },
+      {
+        "pointer": 1,
+        "word": 9220,
+        "phase_units": 0,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 311000,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 9220,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 320733,
+          "stalls": [
+            {
+              "start_units": 5064,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "pointer": 1,
+        "word": 9220,
+        "phase_units": 1,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 0,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 9220,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 2533,
+          "stalls": []
+        }
+      },
+      {
+        "pointer": 1,
+        "word": 9220,
+        "phase_units": 1,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 311000,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 9220,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 313533,
+          "stalls": [
+            {
+              "start_units": 1315,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "pointer": 1,
+        "word": 9220,
+        "phase_units": 1,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 0,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 9220,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 9733,
+          "stalls": []
+        }
+      },
+      {
+        "pointer": 1,
+        "word": 9220,
+        "phase_units": 1,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 311000,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 9220,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 320733,
+          "stalls": [
+            {
+              "start_units": 5065,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "pointer": 1,
+        "word": 1028,
+        "phase_units": 0,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 0,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 1028,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 2533,
+          "stalls": []
+        }
+      },
+      {
+        "pointer": 1,
+        "word": 1028,
+        "phase_units": 0,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 311000,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 1028,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 313533,
+          "stalls": [
+            {
+              "start_units": 1314,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "pointer": 1,
+        "word": 1028,
+        "phase_units": 0,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 0,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 1028,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 9733,
+          "stalls": []
+        }
+      },
+      {
+        "pointer": 1,
+        "word": 1028,
+        "phase_units": 0,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 311000,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 1028,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 320733,
+          "stalls": [
+            {
+              "start_units": 5064,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "pointer": 1,
+        "word": 1028,
+        "phase_units": 1,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 0,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 1028,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 2533,
+          "stalls": []
+        }
+      },
+      {
+        "pointer": 1,
+        "word": 1028,
+        "phase_units": 1,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 311000,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 1028,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 313533,
+          "stalls": [
+            {
+              "start_units": 1315,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "pointer": 1,
+        "word": 1028,
+        "phase_units": 1,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 0,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 1028,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 9733,
+          "stalls": []
+        }
+      },
+      {
+        "pointer": 1,
+        "word": 1028,
+        "phase_units": 1,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 311000,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 1028,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 320733,
+          "stalls": [
+            {
+              "start_units": 5065,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "pointer": 1,
+        "word": 3076,
+        "phase_units": 0,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 0,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 3076,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 2533,
+          "stalls": []
+        }
+      },
+      {
+        "pointer": 1,
+        "word": 3076,
+        "phase_units": 0,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 311000,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 3076,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 313533,
+          "stalls": [
+            {
+              "start_units": 1314,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "pointer": 1,
+        "word": 3076,
+        "phase_units": 0,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 0,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 3076,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 9733,
+          "stalls": []
+        }
+      },
+      {
+        "pointer": 1,
+        "word": 3076,
+        "phase_units": 0,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 311000,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 3076,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 320733,
+          "stalls": [
+            {
+              "start_units": 5064,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "pointer": 1,
+        "word": 3076,
+        "phase_units": 1,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 0,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 3076,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 2533,
+          "stalls": []
+        }
+      },
+      {
+        "pointer": 1,
+        "word": 3076,
+        "phase_units": 1,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 311000,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 3076,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 313533,
+          "stalls": [
+            {
+              "start_units": 1315,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "pointer": 1,
+        "word": 3076,
+        "phase_units": 1,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 0,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 3076,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 9733,
+          "stalls": []
+        }
+      },
+      {
+        "pointer": 1,
+        "word": 3076,
+        "phase_units": 1,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 311000,
+        "words": 63,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 63,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 21,
+          "sample_failures": [],
+          "read_word": 3076,
+          "read_bits": 16,
+          "final_rx": 145,
+          "visited_words": 61,
+          "examined_core_clocks": 320733,
+          "stalls": [
+            {
+              "start_units": 5065,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "framing_write_cases": {
+    "cases": 8,
+    "results": [
+      {
+        "phase_units": 0,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 0,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 62,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 4,
+          "sample_failures": [],
+          "read_word": null,
+          "read_bits": 0,
+          "final_rx": 4,
+          "visited_words": 58,
+          "examined_core_clocks": 2008,
+          "stalls": []
+        }
+      },
+      {
+        "phase_units": 0,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 311000,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 62,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 4,
+          "sample_failures": [],
+          "read_word": null,
+          "read_bits": 0,
+          "final_rx": 4,
+          "visited_words": 58,
+          "examined_core_clocks": 313008,
+          "stalls": [
+            {
+              "start_units": 2214,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "phase_units": 0,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 0,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 62,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 4,
+          "sample_failures": [],
+          "read_word": null,
+          "read_bits": 0,
+          "final_rx": 4,
+          "visited_words": 58,
+          "examined_core_clocks": 7633,
+          "stalls": []
+        }
+      },
+      {
+        "phase_units": 0,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 311000,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 62,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 4,
+          "sample_failures": [],
+          "read_word": null,
+          "read_bits": 0,
+          "final_rx": 4,
+          "visited_words": 58,
+          "examined_core_clocks": 318633,
+          "stalls": [
+            {
+              "start_units": 8664,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "phase_units": 1,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 0,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 62,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 4,
+          "sample_failures": [],
+          "read_word": null,
+          "read_bits": 0,
+          "final_rx": 4,
+          "visited_words": 58,
+          "examined_core_clocks": 2008,
+          "stalls": []
+        }
+      },
+      {
+        "phase_units": 1,
+        "scl_half_clocks": 25,
+        "stretch_clocks": 311000,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 62,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 4,
+          "sample_failures": [],
+          "read_word": null,
+          "read_bits": 0,
+          "final_rx": 4,
+          "visited_words": 58,
+          "examined_core_clocks": 313008,
+          "stalls": [
+            {
+              "start_units": 2215,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "phase_units": 1,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 0,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 62,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 4,
+          "sample_failures": [],
+          "read_word": null,
+          "read_bits": 0,
+          "final_rx": 4,
+          "visited_words": 58,
+          "examined_core_clocks": 7633,
+          "stalls": []
+        }
+      },
+      {
+        "phase_units": 1,
+        "scl_half_clocks": 100,
+        "stretch_clocks": 311000,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 62,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 4,
+          "sample_failures": [],
+          "read_word": null,
+          "read_bits": 0,
+          "final_rx": 4,
+          "visited_words": 58,
+          "examined_core_clocks": 318633,
+          "stalls": [
+            {
+              "start_units": 8665,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "negative_controls": {
+    "wrong_write_address": {
+      "passed": false,
+      "fault": true,
+      "running": false,
+      "pc": 15,
+      "released": true,
+      "safe_open_drain": true,
+      "sample_count": 21,
+      "sample_failures": [
+        {
+          "time_units": 3764,
+          "kind": "target_ack",
+          "name": "write_address",
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 7364,
+          "kind": "target_ack",
+          "name": "pointer",
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 11564,
+          "kind": "target_ack",
+          "name": "read_address",
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 11964,
+          "kind": "read",
+          "name": "high",
+          "bit": 0,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 12364,
+          "kind": "read",
+          "name": "high",
+          "bit": 1,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 12764,
+          "kind": "read",
+          "name": "high",
+          "bit": 2,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 13164,
+          "kind": "read",
+          "name": "high",
+          "bit": 3,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 14364,
+          "kind": "read",
+          "name": "high",
+          "bit": 6,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 14764,
+          "kind": "read",
+          "name": "high",
+          "bit": 7,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 15964,
+          "kind": "read",
+          "name": "low",
+          "bit": 1,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 16364,
+          "kind": "read",
+          "name": "low",
+          "bit": 2,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 16764,
+          "kind": "read",
+          "name": "low",
+          "bit": 3,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 17164,
+          "kind": "read",
+          "name": "low",
+          "bit": 4,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 17564,
+          "kind": "read",
+          "name": "low",
+          "bit": 5,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 17964,
+          "kind": "read",
+          "name": "low",
+          "bit": 6,
+          "expected": 0,
+          "observed": 1
+        }
+      ],
+      "read_word": 65535,
+      "read_bits": 16,
+      "final_rx": 146,
+      "visited_words": 13,
+      "examined_core_clocks": 9733,
+      "stalls": []
+    },
+    "wrong_pointer": {
+      "passed": false,
+      "fault": true,
+      "running": false,
+      "pc": 28,
+      "released": true,
+      "safe_open_drain": true,
+      "sample_count": 21,
+      "sample_failures": [
+        {
+          "time_units": 7364,
+          "kind": "target_ack",
+          "name": "pointer",
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 11564,
+          "kind": "target_ack",
+          "name": "read_address",
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 11964,
+          "kind": "read",
+          "name": "high",
+          "bit": 0,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 12364,
+          "kind": "read",
+          "name": "high",
+          "bit": 1,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 12764,
+          "kind": "read",
+          "name": "high",
+          "bit": 2,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 13164,
+          "kind": "read",
+          "name": "high",
+          "bit": 3,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 14364,
+          "kind": "read",
+          "name": "high",
+          "bit": 6,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 14764,
+          "kind": "read",
+          "name": "high",
+          "bit": 7,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 15964,
+          "kind": "read",
+          "name": "low",
+          "bit": 1,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 16364,
+          "kind": "read",
+          "name": "low",
+          "bit": 2,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 16764,
+          "kind": "read",
+          "name": "low",
+          "bit": 3,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 17164,
+          "kind": "read",
+          "name": "low",
+          "bit": 4,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 17564,
+          "kind": "read",
+          "name": "low",
+          "bit": 5,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 17964,
+          "kind": "read",
+          "name": "low",
+          "bit": 6,
+          "expected": 0,
+          "observed": 1
+        }
+      ],
+      "read_word": 65535,
+      "read_bits": 16,
+      "final_rx": 1,
+      "visited_words": 24,
+      "examined_core_clocks": 9733,
+      "stalls": []
+    },
+    "nack_first_read_byte": {
+      "passed": false,
+      "fault": true,
+      "running": false,
+      "pc": 15,
+      "released": true,
+      "safe_open_drain": true,
+      "sample_count": 21,
+      "sample_failures": [
+        {
+          "time_units": 15964,
+          "kind": "read",
+          "name": "low",
+          "bit": 1,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 16364,
+          "kind": "read",
+          "name": "low",
+          "bit": 2,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 16764,
+          "kind": "read",
+          "name": "low",
+          "bit": 3,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 17164,
+          "kind": "read",
+          "name": "low",
+          "bit": 4,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 17564,
+          "kind": "read",
+          "name": "low",
+          "bit": 5,
+          "expected": 0,
+          "observed": 1
+        },
+        {
+          "time_units": 17964,
+          "kind": "read",
+          "name": "low",
+          "bit": 6,
+          "expected": 0,
+          "observed": 1
+        }
+      ],
+      "read_word": 3327,
+      "read_bits": 16,
+      "final_rx": 145,
+      "visited_words": 47,
+      "examined_core_clocks": 9733,
+      "stalls": []
+    },
+    "ack_final_read_byte": {
+      "passed": false,
+      "fault": true,
+      "running": false,
+      "pc": 15,
+      "released": true,
+      "safe_open_drain": true,
+      "sample_count": 21,
+      "sample_failures": [],
+      "read_word": 3201,
+      "read_bits": 16,
+      "final_rx": 145,
+      "visited_words": 57,
+      "examined_core_clocks": 9733,
+      "stalls": []
+    },
+    "wrong_configuration_low_byte": {
+      "passed": false,
+      "fault": true,
+      "running": false,
+      "pc": 52,
+      "released": true,
+      "safe_open_drain": true,
+      "sample_count": 4,
+      "sample_failures": [
+        {
+          "time_units": 14564,
+          "kind": "target_ack",
+          "name": "byte_3",
+          "expected": 0,
+          "observed": 1
+        }
+      ],
+      "read_word": null,
+      "read_bits": 0,
+      "final_rx": 5,
+      "visited_words": 48,
+      "examined_core_clocks": 7633,
+      "stalls": []
+    }
+  },
+  "execution_contract": {
+    "core_hz": 20000000,
+    "pins": {
+      "sda": 0,
+      "scl": 1,
+      "alert": 2
+    },
+    "initial_bus": "idle, both synchronizer stages high",
+    "host_actions_after_start": 0,
+    "added_registers": 0,
+    "new_opcodes": 0,
+    "half_clock_phase_units": 2,
+    "core_model": "ProgramMachine",
+    "timing_scope": "100-clock symmetric phases model 100 kHz digital traffic. The 25-clock symmetric phases are a 400 kHz ISA stress case only: their 1.25 us low time is below TMP117's 1.3 us Fast-mode minimum, so they are not claimed TMP117-compliant. Neither case proves pad timing.",
+    "observations": "Resolved open-drain pins; controller samples in SCL-high midpoint.",
+    "no_watchdog": "Blocking waits may wait indefinitely; long stalls are deliberately allowed.",
+    "transaction_contract": "Bounded pointer write/repeated START/read16/controller ACK then NACK/STOP, or fixed configuration write/STOP; no malformed midbyte STOP recovery."
+  },
+  "state_and_integration": {
+    "framing_state": [
+      "PC identifies address, pointer and transmit stage",
+      "COUNT counts 7 or 8 bits",
+      "RX holds the latest received byte",
+      "TX holds the shifting response byte",
+      "SDA output latch stays zero; output enable implements open drain"
+    ],
+    "optimizations": [
+      "Address receive loop shared across write and read addresses",
+      "First transmit SHIFT replaces read-address ACK without an extra release instruction",
+      "Dual-pointer variant retains pointer low bit in RX[7] while receiving seven address bits; R/W uses JPIN",
+      "Compile-time fixed pointer and result avoid invented runtime storage",
+      "All input and output byte loops are compact, 4-instruction bodies"
+    ],
+    "unresolved": [
+      "Both pointers with unsupported-pointer rejection and repeated transaction operation",
+      "One-shot config state, 16-bit old/new result, ready/read-clear and ALERT",
+      "310,000-clock conversion update during every possible SCL stall",
+      "Reusable transaction loop and recovery beyond the bounded scripts"
+    ],
+    "precise_conflict": "The concrete 63-word reads and 62-word checked-write construction use nearly all 64 words before runtime sensor state or concurrent timing is added. A shared 7-bit address receiver retains the selected pointer in RX without added storage; with strict pointer rejection and explicit STOP observation that particular construction is 72 words, while its bounded 63-word variant runs. COUNT is used by byte loops, so the earlier 42-word balanced polling timer cannot simply share COUNT with them. Their failure to compose is not an ISA impossibility proof.",
+    "no_total_by_naive_sum": true,
+    "further_possible_optimizations": "A different event-loop dispatch, PC-encoded device state, or declared fourth-pin state may compress this construction. They remain unimplemented and cannot be ruled out by these counts."
+  },
+  "conclusion": "Complete bounded I2C transactions are executable on the current ISA. A complete stateful TMP117 subset in one unchanged 64-word image has not been implemented; no new hardware is justified by this partial construction alone.",
+  "does_not_establish": [
+    "A full TMP117 or complete selected sensor subset",
+    "Impossible implementation by every 64-word program",
+    "Real conversion timing in the ISA framing routines",
+    "RTL, analog I2C compliance, physical fit, originality or selection"
+  ],
+  "sources_sha256": {
+    "experiments/tmp117_isa_attempt.py": "e0e40fb0cc6529aec0f522de9fb8c84a9ce957ac437f3c926f3cadf2b38c393a",
+    "tools/program_timing.py": "5cf2adc824a915d314a1ee77a76192107b0693ba77ca2a92940daf960708d5d4",
+    "tools/spi_timing_contract.py": "80e7bbff0ce0b2a29c7c0fe2a543c007ffb193bc98856566196f3b292683f577",
+    "tools/protocol_program.py": "34f2ccd64301666c9edc547b50023127f4a7ea2cdf6b378d28c0d5195b160c56"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "archive": {
+    "bytes": 3278236,
+    "filename": "application_jtag_paths_evidence.tar.gz",
+    "files": 1065,
+    "inventory_sha256": "ad95be1e398c23796e72e0874dae5cfffac7be8636878ce84743b506591a2fb8",
+    "sha256": "567afa5b3b3b156bf9c71627262529d15463546a2656ebce48d434dcf5dfc4d1"
+  },
+  "audit_gap": "The inherited checker collapsed duplicate tags and ignored ordering. The new checker requires exactly seven result records in order. Original evidence is unchanged.",
+  "base_commit": "e561c8c0cffc35b8dfee58167e3c4757d46f8915",
+  "frozen_hardware_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "limits": [
+    "Synthetic single TAP, not a commercial target or Linux JTAG stack.",
+    "No SDF, board, electrical or silicon validation.",
+    "This is new RTL execution using existing local tool binaries, not a fresh dependency build."
+  ],
+  "omitted": "Compiled test.vvp and Python caches; source, tool identities, commands, logs and raw observations retained.",
+  "primary": {
+    "positive_sessions": 32,
+    "short_reset_negative_controls": 2
+  },
+  "repeat": "Saved source recompiled and reran all 32 positive sessions and 2 controls; pin and readback hashes match.",
+  "retained_failures": [
+    "Initial derived-fixture declaration-order compile error; repaired only fixture derivation.",
+    "Four-clock reset controls return incorrect IDCODE as predicted.",
+    "First restoration rejected differing per-run log hashes. Raw observations were identical; compare those while independently verifying each log receipt."
+  ],
+  "schema": "buscraft-jtag-application-evidence-v1",
+  "status": "passed",
+  "verification": "Final current verifier also binds the retained compile/simulation commands and immutable firmware. It strengthens observation replay without relabelling the original execution source snapshot."
+}

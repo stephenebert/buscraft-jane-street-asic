@@ -1,0 +1,976 @@
+{
+  "schema": "short-pulse-reusable-supplement-v1",
+  "report": {
+    "schema": "short-pulse-reusable-audit-v1",
+    "status": "qualified",
+    "hardware_profile": "flex-v3",
+    "engine": 1,
+    "cases": [
+      {
+        "hardware_profile": "flex-v3",
+        "engine": 1,
+        "variant": "old",
+        "case_id": "observe-late-1800us",
+        "condition": "late",
+        "delay_us": 1300.0,
+        "qualification": "passed",
+        "observed": {
+          "notifications": 1,
+          "post_read_done": true,
+          "pending": 0,
+          "mutex_blocked": false,
+          "event_ids": 2,
+          "capture_sequence": [
+            1,
+            0
+          ],
+          "final_capture": 0,
+          "final_gpio": 0
+        },
+        "predicted": {},
+        "discrepancies": [],
+        "event_time_ps": 6544775003,
+        "falling_time_ps": 8344775003,
+        "actual_pulse_width_ps": 1800000000,
+        "anchor_time_ps": 5244600003,
+        "actual_delta_ps": 1300175000,
+        "first_intf_bytes": [
+          0,
+          0
+        ],
+        "boundaries_ps": {
+          "first_intfa_snapshot": 5244600003,
+          "first_intfa_terminal_fall": 5329600003,
+          "first_intfb_snapshot": 5339600003,
+          "first_intfb_terminal_fall": 5424600003,
+          "first_intf_transfer_end": 5454650001,
+          "first_intcapa_snapshot": 5779650003,
+          "first_intcapa_clear": 5864650003,
+          "first_intcapb_snapshot": 5874650003,
+          "first_intcapb_clear": 5959650003,
+          "first_intcap_transfer_end": 5989700001,
+          "first_gpioa_snapshot": 6314700003,
+          "first_gpioa_clear": 6399700003,
+          "first_gpiob_snapshot": 6409700003,
+          "first_gpiob_clear": 6494700003,
+          "first_gpio_transfer_end": 6524750001
+        },
+        "boundaries_relative_ps": {
+          "first_intfa_snapshot": 0,
+          "first_intfa_terminal_fall": 85000000,
+          "first_intfb_snapshot": 95000000,
+          "first_intfb_terminal_fall": 180000000,
+          "first_intf_transfer_end": 210049998,
+          "first_intcapa_snapshot": 535050000,
+          "first_intcapa_clear": 620050000,
+          "first_intcapb_snapshot": 630050000,
+          "first_intcapb_clear": 715050000,
+          "first_intcap_transfer_end": 745099998,
+          "first_gpioa_snapshot": 1070100000,
+          "first_gpioa_clear": 1155100000,
+          "first_gpiob_snapshot": 1165100000,
+          "first_gpiob_clear": 1250100000,
+          "first_gpio_transfer_end": 1280149998
+        },
+        "parent_irqs": 3,
+        "actual_loaded_words": 70,
+        "program_sha256": "7152ad5dac961ae7ca3a97c84c95beb2653e803bc8c9f789c030f70544df8116",
+        "query_count": 1000,
+        "query_time_ps": 5000000000,
+        "observed_frames": 31,
+        "public_pin_rows": 7127,
+        "handler_reads": [
+          {
+            "pointer": 14,
+            "data": [
+              0,
+              0
+            ]
+          },
+          {
+            "pointer": 16,
+            "data": [
+              0,
+              0
+            ]
+          },
+          {
+            "pointer": 18,
+            "data": [
+              0,
+              0
+            ]
+          },
+          {
+            "pointer": 14,
+            "data": [
+              1,
+              0
+            ]
+          },
+          {
+            "pointer": 16,
+            "data": [
+              1,
+              0
+            ]
+          },
+          {
+            "pointer": 18,
+            "data": [
+              1,
+              0
+            ]
+          },
+          {
+            "pointer": 14,
+            "data": [
+              1,
+              0
+            ]
+          },
+          {
+            "pointer": 16,
+            "data": [
+              0,
+              0
+            ]
+          },
+          {
+            "pointer": 18,
+            "data": [
+              0,
+              0
+            ]
+          }
+        ],
+        "clear_events": [
+          {
+            "register": 16,
+            "t_ps": 5864650003,
+            "before": 0,
+            "after": 0
+          },
+          {
+            "register": 17,
+            "t_ps": 5959650003,
+            "before": 0,
+            "after": 0
+          },
+          {
+            "register": 18,
+            "t_ps": 6399700003,
+            "before": 0,
+            "after": 0
+          },
+          {
+            "register": 19,
+            "t_ps": 6494700003,
+            "before": 0,
+            "after": 0
+          },
+          {
+            "register": 16,
+            "t_ps": 7494800003,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "register": 17,
+            "t_ps": 7589800003,
+            "before": 0,
+            "after": 0
+          },
+          {
+            "register": 18,
+            "t_ps": 8029850003,
+            "before": 0,
+            "after": 0
+          },
+          {
+            "register": 19,
+            "t_ps": 8124850003,
+            "before": 0,
+            "after": 0
+          },
+          {
+            "register": 16,
+            "t_ps": 9289950003,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "register": 17,
+            "t_ps": 9384950003,
+            "before": 0,
+            "after": 0
+          },
+          {
+            "register": 18,
+            "t_ps": 9825000003,
+            "before": 0,
+            "after": 0
+          },
+          {
+            "register": 19,
+            "t_ps": 9920000003,
+            "before": 0,
+            "after": 0
+          },
+          {
+            "register": 18,
+            "t_ps": 15145050003,
+            "before": 0,
+            "after": 0
+          },
+          {
+            "register": 19,
+            "t_ps": 15240050003,
+            "before": 0,
+            "after": 0
+          }
+        ],
+        "captures": [
+          {
+            "t_ps": 6544775003,
+            "value": 1
+          },
+          {
+            "t_ps": 8344775003,
+            "value": 0
+          }
+        ],
+        "uart": {
+          "status": "passed",
+          "duration_ps": 15084050000,
+          "normalized_transition_rows": 1629,
+          "actual_program_words": 101,
+          "program_sha256": "2ef0bfa29ae9a146978dbd7050535865dfa78ed318686696ee25c53dc3cd4bbe",
+          "complete_frames": 235,
+          "decoded_hex": "4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a49525120",
+          "partial_final_frame": true,
+          "first_start_ps": 925002,
+          "end_ps": 15084050000
+        },
+        "startup_output_enable": {
+          "arm_completed_ps": 4914600001,
+          "first_event_oe_ps": 4914675003,
+          "startup_latency_ps": 75002,
+          "maximum_latency_ps": 100002,
+          "initial_undriven_low_rows": 1
+        },
+        "console_suffix_changes": 0,
+        "prediction_mode": "observed_only",
+        "expectation_outcome": "observed_only",
+        "evidence_sha256": {
+          "console.log": "a946ae579b2c21ee372be63571fe9cbee0ac61857239e79218db31ea533690ae",
+          "wire/observations.json": "388a122f5bc8d5b01215f0de87ee8ad812af788b16f434812bae99a67b1b16ac",
+          "wire/uart-isolated.json": "d43c79779f2bc6afc7810c04eb75e20f310d8bbbaf9f6c178898eb7b5c4eb33f",
+          "execution.json": "c3da60a6b9446bca2e055ccdd602e45f456415cf3c4367c1789e05ec4c661705",
+          "commands.json": "2ec67cabb3ac35aad0bc6eedca7ada51e42f8815b24f72378ed5cb64ed759613",
+          "initramfs.cpio.gz": "a547ff6650885af46df78713064259214d192ac772b4fbb56fc77df13eeee9e0"
+        }
+      },
+      {
+        "hardware_profile": "flex-v3",
+        "engine": 1,
+        "variant": "complete_fix",
+        "case_id": "required-1500us",
+        "condition": "late",
+        "delay_us": 10.0,
+        "qualification": "passed",
+        "observed": {
+          "notifications": 0,
+          "post_read_done": true,
+          "pending": 0,
+          "mutex_blocked": false,
+          "event_ids": 0,
+          "capture_sequence": [
+            1,
+            0
+          ],
+          "final_capture": 0,
+          "final_gpio": 0
+        },
+        "predicted": {
+          "notifications": 1
+        },
+        "discrepancies": [
+          {
+            "field": "notifications",
+            "predicted": 1,
+            "observed": 0
+          }
+        ],
+        "event_time_ps": 5244275003,
+        "falling_time_ps": 6744275003,
+        "actual_pulse_width_ps": 1500000000,
+        "anchor_time_ps": 5234100003,
+        "actual_delta_ps": 10175000,
+        "first_intf_bytes": [
+          0,
+          0
+        ],
+        "boundaries_ps": {
+          "first_intfa_snapshot": 5234100003,
+          "first_intfa_terminal_fall": 5319100003,
+          "first_intfb_snapshot": 5329100003,
+          "first_intfb_terminal_fall": 5414100003,
+          "first_intf_transfer_end": 5444150001,
+          "first_intcapa_snapshot": 6304200003,
+          "first_intcapa_clear": 6389200003,
+          "first_intcapb_snapshot": 6399200003,
+          "first_intcapb_clear": 6484200003,
+          "first_intcap_transfer_end": 6514250001,
+          "first_gpioa_snapshot": 6839250003,
+          "first_gpioa_clear": 6924250003,
+          "first_gpiob_snapshot": 6934250003,
+          "first_gpiob_clear": 7019250003,
+          "first_gpio_transfer_end": 7049300001
+        },
+        "boundaries_relative_ps": {
+          "first_intfa_snapshot": 0,
+          "first_intfa_terminal_fall": 85000000,
+          "first_intfb_snapshot": 95000000,
+          "first_intfb_terminal_fall": 180000000,
+          "first_intf_transfer_end": 210049998,
+          "first_intcapa_snapshot": 1070100000,
+          "first_intcapa_clear": 1155100000,
+          "first_intcapb_snapshot": 1165100000,
+          "first_intcapb_clear": 1250100000,
+          "first_intcap_transfer_end": 1280149998,
+          "first_gpioa_snapshot": 1605150000,
+          "first_gpioa_clear": 1690150000,
+          "first_gpiob_snapshot": 1700150000,
+          "first_gpiob_clear": 1785150000,
+          "first_gpio_transfer_end": 1815199998
+        },
+        "parent_irqs": 2,
+        "actual_loaded_words": 63,
+        "program_sha256": "170ac1f46d15baa78600a4281f923b5df7e87d8db7bf97950d9d9514b817902d",
+        "query_count": 1000,
+        "query_time_ps": 5000000000,
+        "observed_frames": 21,
+        "public_pin_rows": 6204,
+        "handler_reads": [
+          {
+            "pointer": 14,
+            "data": [
+              0,
+              0
+            ]
+          },
+          {
+            "pointer": 14,
+            "data": [
+              1,
+              0
+            ]
+          },
+          {
+            "pointer": 16,
+            "data": [
+              1,
+              0
+            ]
+          },
+          {
+            "pointer": 18,
+            "data": [
+              0,
+              0
+            ]
+          }
+        ],
+        "clear_events": [
+          {
+            "register": 16,
+            "t_ps": 6389200003,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "register": 17,
+            "t_ps": 6484200003,
+            "before": 0,
+            "after": 0
+          },
+          {
+            "register": 18,
+            "t_ps": 6924250003,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "register": 19,
+            "t_ps": 7019250003,
+            "before": 0,
+            "after": 0
+          },
+          {
+            "register": 18,
+            "t_ps": 12459300003,
+            "before": 0,
+            "after": 0
+          },
+          {
+            "register": 19,
+            "t_ps": 12554300003,
+            "before": 0,
+            "after": 0
+          }
+        ],
+        "captures": [
+          {
+            "t_ps": 5244275003,
+            "value": 1
+          },
+          {
+            "t_ps": 6744275003,
+            "value": 0
+          }
+        ],
+        "uart": {
+          "status": "passed",
+          "duration_ps": 12398300000,
+          "normalized_transition_rows": 1342,
+          "actual_program_words": 101,
+          "program_sha256": "2ef0bfa29ae9a146978dbd7050535865dfa78ed318686696ee25c53dc3cd4bbe",
+          "complete_frames": 193,
+          "decoded_hex": "4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a495251205245",
+          "partial_final_frame": true,
+          "first_start_ps": 925002,
+          "end_ps": 12398300000
+        },
+        "startup_output_enable": {
+          "arm_completed_ps": 4904100001,
+          "first_event_oe_ps": 4904175003,
+          "startup_latency_ps": 75002,
+          "maximum_latency_ps": 100002,
+          "initial_undriven_low_rows": 1
+        },
+        "console_suffix_changes": 0,
+        "prediction_mode": "predeclared",
+        "expectation_outcome": "mismatch",
+        "evidence_sha256": {
+          "console.log": "a0d2d9709398828e9eb8b5aa6d632f9a68b30f1e1ce406b391e1e3d42f39a13f",
+          "wire/observations.json": "f902292fbc5c13ac7cb7bd0c64e49fbc532f1694af59629bc6426b0778a8f2d7",
+          "wire/uart-isolated.json": "966225df44f08511e250645f1ee57f12509ea958d927c1cfd9c61a75faaffb48",
+          "execution.json": "943599740d47555618e1908541e418b38f631d03e603b6426c2b770f4fd88233",
+          "commands.json": "8c2f3042edce6f210e0b12aa3f879043baafb56a3c73caa02ea0aa5f731942ad",
+          "initramfs.cpio.gz": "e73e121210eaf7890dfd469b3a8dd9da7983f69145f368ee85f22c78b3bdb506"
+        }
+      },
+      {
+        "hardware_profile": "flex-v3",
+        "engine": 1,
+        "variant": "complete_fix",
+        "case_id": "required-1800us",
+        "condition": "late",
+        "delay_us": 10.0,
+        "qualification": "passed",
+        "observed": {
+          "notifications": 1,
+          "post_read_done": true,
+          "pending": 0,
+          "mutex_blocked": false,
+          "event_ids": 2,
+          "capture_sequence": [
+            1,
+            0
+          ],
+          "final_capture": 0,
+          "final_gpio": 0
+        },
+        "predicted": {
+          "notifications": 1
+        },
+        "discrepancies": [],
+        "event_time_ps": 5245775003,
+        "falling_time_ps": 7045775003,
+        "actual_pulse_width_ps": 1800000000,
+        "anchor_time_ps": 5235600003,
+        "actual_delta_ps": 10175000,
+        "first_intf_bytes": [
+          0,
+          0
+        ],
+        "boundaries_ps": {
+          "first_intfa_snapshot": 5235600003,
+          "first_intfa_terminal_fall": 5320600003,
+          "first_intfb_snapshot": 5330600003,
+          "first_intfb_terminal_fall": 5415600003,
+          "first_intf_transfer_end": 5445650001,
+          "first_intcapa_snapshot": 6305700003,
+          "first_intcapa_clear": 6390700003,
+          "first_intcapb_snapshot": 6400700003,
+          "first_intcapb_clear": 6485700003,
+          "first_intcap_transfer_end": 6515750001,
+          "first_gpioa_snapshot": 6840750003,
+          "first_gpioa_clear": 6925750003,
+          "first_gpiob_snapshot": 6935750003,
+          "first_gpiob_clear": 7020750003,
+          "first_gpio_transfer_end": 7050800001
+        },
+        "boundaries_relative_ps": {
+          "first_intfa_snapshot": 0,
+          "first_intfa_terminal_fall": 85000000,
+          "first_intfb_snapshot": 95000000,
+          "first_intfb_terminal_fall": 180000000,
+          "first_intf_transfer_end": 210049998,
+          "first_intcapa_snapshot": 1070100000,
+          "first_intcapa_clear": 1155100000,
+          "first_intcapb_snapshot": 1165100000,
+          "first_intcapb_clear": 1250100000,
+          "first_intcap_transfer_end": 1280149998,
+          "first_gpioa_snapshot": 1605150000,
+          "first_gpioa_clear": 1690150000,
+          "first_gpiob_snapshot": 1700150000,
+          "first_gpiob_clear": 1785150000,
+          "first_gpio_transfer_end": 1815199998
+        },
+        "parent_irqs": 3,
+        "actual_loaded_words": 64,
+        "program_sha256": "7edc4bf7653de23ebba8dbcffc90975a38805074ee298de146fa5b03b05f77a1",
+        "query_count": 1000,
+        "query_time_ps": 5000000000,
+        "observed_frames": 27,
+        "public_pin_rows": 6701,
+        "handler_reads": [
+          {
+            "pointer": 14,
+            "data": [
+              0,
+              0
+            ]
+          },
+          {
+            "pointer": 14,
+            "data": [
+              1,
+              0
+            ]
+          },
+          {
+            "pointer": 16,
+            "data": [
+              1,
+              0
+            ]
+          },
+          {
+            "pointer": 18,
+            "data": [
+              1,
+              0
+            ]
+          },
+          {
+            "pointer": 14,
+            "data": [
+              1,
+              0
+            ]
+          },
+          {
+            "pointer": 16,
+            "data": [
+              0,
+              0
+            ]
+          },
+          {
+            "pointer": 18,
+            "data": [
+              0,
+              0
+            ]
+          }
+        ],
+        "clear_events": [
+          {
+            "register": 16,
+            "t_ps": 6390700003,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "register": 17,
+            "t_ps": 6485700003,
+            "before": 0,
+            "after": 0
+          },
+          {
+            "register": 18,
+            "t_ps": 6925750003,
+            "before": 0,
+            "after": 0
+          },
+          {
+            "register": 19,
+            "t_ps": 7020750003,
+            "before": 0,
+            "after": 0
+          },
+          {
+            "register": 16,
+            "t_ps": 7995850003,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "register": 17,
+            "t_ps": 8090850003,
+            "before": 0,
+            "after": 0
+          },
+          {
+            "register": 18,
+            "t_ps": 8530900003,
+            "before": 0,
+            "after": 0
+          },
+          {
+            "register": 19,
+            "t_ps": 8625900003,
+            "before": 0,
+            "after": 0
+          },
+          {
+            "register": 18,
+            "t_ps": 14065950003,
+            "before": 0,
+            "after": 0
+          },
+          {
+            "register": 19,
+            "t_ps": 14160950003,
+            "before": 0,
+            "after": 0
+          }
+        ],
+        "captures": [
+          {
+            "t_ps": 5245775003,
+            "value": 1
+          },
+          {
+            "t_ps": 7045775003,
+            "value": 0
+          }
+        ],
+        "uart": {
+          "status": "passed",
+          "duration_ps": 14004950000,
+          "normalized_transition_rows": 1515,
+          "actual_program_words": 101,
+          "program_sha256": "2ef0bfa29ae9a146978dbd7050535865dfa78ed318686696ee25c53dc3cd4bbe",
+          "complete_frames": 218,
+          "decoded_hex": "4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a4952512052454144590d0a495251205245414459",
+          "partial_final_frame": true,
+          "first_start_ps": 925002,
+          "end_ps": 14004950000
+        },
+        "startup_output_enable": {
+          "arm_completed_ps": 4905600001,
+          "first_event_oe_ps": 4905675003,
+          "startup_latency_ps": 75002,
+          "maximum_latency_ps": 100002,
+          "initial_undriven_low_rows": 1
+        },
+        "console_suffix_changes": 0,
+        "prediction_mode": "predeclared",
+        "expectation_outcome": "matched",
+        "evidence_sha256": {
+          "console.log": "aba5e66877c9e13904462e7236040c965888c8f2dce3f27e2172889ac2f02eb0",
+          "wire/observations.json": "91425b0c2060cb7255997b0763966a114bd2e98a78df5f6004e13795dbdb2954",
+          "wire/uart-isolated.json": "b16307f3e0bb6618e2d002c9291c64a2097d58f534aab22319497a6a762e2d43",
+          "execution.json": "1288aa4d68240221cadbefb2dd82611d66b3c8a194effc65d84509456bfbf748",
+          "commands.json": "a40b2982b53fc7ef0c83c6d21a419ee89a2784b33d23c50803e28a80daa96dca",
+          "initramfs.cpio.gz": "e73e121210eaf7890dfd469b3a8dd9da7983f69145f368ee85f22c78b3bdb506"
+        }
+      }
+    ],
+    "qualification_failures": [],
+    "prediction_discrepancies": [
+      {
+        "case": "complete_fix-required-1500us",
+        "field": "notifications",
+        "predicted": 1,
+        "observed": 0
+      }
+    ],
+    "prediction_comparison": "discrepancies",
+    "predeclared_cases": 2,
+    "observed_only_cases": 1,
+    "recipe_sha256": "f80df51a0f6ddb54e47681cf0b9a1c791013891733c01d8abfb36198e8084aa8",
+    "plan_sha256": "e5559313e3fe71de7cc33b06a2fefc646d63c2c9d2931a56fe51ff502942874e",
+    "source_manifest_sha256": "9bae8afbe4480e04155f12674997c86caa1eadfb32bd4c2598d006c64ac790d9",
+    "programs_sha256": "d6a825deae400bf361062f9c8590974f9ff75be08d843ed47e0bc91b823e61bb",
+    "qualified_cases": 3,
+    "uart_comparisons": 3,
+    "complete_uart_frames": 646,
+    "runtime_image": "sha256:001a5f02271f00a6b9dc994eac27a76957695e1c2fa6b195137a0df80e32a97e",
+    "source_parent_commit": "e33eb3da00f7c28ad5b237d333f464c6a1647e96",
+    "source_identity_note": "The parent commit is context; exact executed files, including new files, are bound by the frozen source manifest.",
+    "observation_reaudit_only": false,
+    "omitted_boot_binaries_rechecked": true,
+    "observer_corrections": {
+      "frozen_before_this_execution": true,
+      "startup_adapter_sha256": "989d4170d220fbaf529a3a3d353e057560c04cb658f4e4dbe5e758c08c21666f",
+      "console_normalizer_sha256": "9663eefbda050034b71950961bfcee104545e7d647366c936ed2621b3258190d",
+      "console_normalizations": [],
+      "development_origin": "Reviewed corrections developed after original twenty-case execution; original failures retained there."
+    },
+    "limits": [
+      "A newly discovered upstream defect",
+      "A corrected short-pulse Linux driver",
+      "Universal GPIO pulse capture or physical pulse-width limits",
+      "Silicon/pad/board/SDF qualification",
+      "Faster debugging, developer preference, a new verification algorithm or overall superiority",
+      "Selection odds"
+    ]
+  },
+  "controls": {
+    "schema": "short-pulse-reusable-evidence-controls-v1",
+    "status": "passed",
+    "baseline_recipe_sha256": "f80df51a0f6ddb54e47681cf0b9a1c791013891733c01d8abfb36198e8084aa8",
+    "negative_controls": [
+      {
+        "name": "remove actual falling edge across public aliases",
+        "rejected": true,
+        "reason": "wire IRQ violates independently reconstructed read-clear contract"
+      },
+      {
+        "name": "claim one extra core cycle of pulse width",
+        "rejected": true,
+        "reason": "actual pulse width differs from frozen recipe"
+      },
+      {
+        "name": "pulse outside requested anchor interval",
+        "rejected": true,
+        "reason": "actual P2 delay outside frozen interval"
+      },
+      {
+        "name": "event DIR later than two startup clocks",
+        "rejected": true,
+        "reason": "event DIR later than two startup clocks plus recorder settle"
+      },
+      {
+        "name": "release event output after DIR",
+        "rejected": true,
+        "reason": "event output released after initial DIR"
+      },
+      {
+        "name": "high input during startup prologue",
+        "rejected": true,
+        "reason": "wire IRQ violates independently reconstructed read-clear contract"
+      },
+      {
+        "name": "drive outside declared ownership",
+        "rejected": true,
+        "reason": "ASIC drove outside declared physical output ownership"
+      },
+      {
+        "name": "trigger program differs from public loader",
+        "rejected": true,
+        "reason": "public loaded program mismatch"
+      },
+      {
+        "name": "UART program differs from public loader",
+        "rejected": true,
+        "reason": "UART firmware differs from actual public-loader image"
+      },
+      {
+        "name": "UART route mislabeled",
+        "rejected": true,
+        "reason": "incorrect peer UART routes"
+      },
+      {
+        "name": "alter isolated UART output value",
+        "rejected": true,
+        "reason": "UART busy/isolated public value, OE, edge timing or duration differs"
+      },
+      {
+        "name": "drop isolated UART enable",
+        "rejected": true,
+        "reason": "UART busy/isolated public value, OE, edge timing or duration differs"
+      },
+      {
+        "name": "move isolated UART edge one picosecond",
+        "rejected": true,
+        "reason": "UART busy/isolated public value, OE, edge timing or duration differs"
+      },
+      {
+        "name": "shift UART comparison epoch one core clock",
+        "rejected": true,
+        "reason": "UART normalization epochs not aligned to actual public-loader START"
+      },
+      {
+        "name": "shorten UART reference duration",
+        "rejected": true,
+        "reason": "trace endpoint not recorded"
+      },
+      {
+        "name": "alter UART enable at final endpoint",
+        "rejected": true,
+        "reason": "UART busy/isolated public value, OE, edge timing or duration differs"
+      },
+      {
+        "name": "spoof application notification count",
+        "rejected": true,
+        "reason": "userspace/finish summary mismatch"
+      },
+      {
+        "name": "remove actual ordinary GPIO-read completion",
+        "rejected": true,
+        "reason": "post-read lacks successful actual GPIO transfer"
+      },
+      {
+        "name": "remove kernel IRQ completion before query clocks",
+        "rejected": true,
+        "reason": "missing/duplicate guest clock instrumentation"
+      },
+      {
+        "name": "change actual query duration",
+        "rejected": true,
+        "reason": "nonmonotonic RPC time"
+      },
+      {
+        "name": "omit requested boot",
+        "rejected": true,
+        "reason": "recipe inventory missing, duplicated or unexpected"
+      },
+      {
+        "name": "ignore changed binary inputs",
+        "rejected": true,
+        "reason": "execution incomplete or inputs changed"
+      },
+      {
+        "name": "ignore changed declarations",
+        "rejected": true,
+        "reason": "execution incomplete or inputs changed"
+      },
+      {
+        "name": "edit frozen user recipe",
+        "rejected": true,
+        "reason": "recipe/plan differs from pre-execution freeze"
+      },
+      {
+        "name": "revise frozen prediction after execution",
+        "rejected": true,
+        "reason": "recipe/plan differs from pre-execution freeze"
+      },
+      {
+        "name": "replace frozen program catalog",
+        "rejected": true,
+        "reason": "firmware catalog differs from freeze"
+      },
+      {
+        "name": "replace frozen guest source",
+        "rejected": true,
+        "reason": "source snapshot drift: experiments/short_pulse_linux/guest.c"
+      },
+      {
+        "name": "replace actual driver binary",
+        "rejected": true,
+        "reason": [
+          {
+            "case": "complete_fix-required-1500us",
+            "error": "rootfs/archive binary mismatch: pinctrl-mcp23s08.ko"
+          }
+        ]
+      },
+      {
+        "name": "compiled delay differs from user recipe",
+        "rejected": true,
+        "reason": "compiled timing differs from request"
+      },
+      {
+        "name": "drop requested prediction from compiled plan",
+        "rejected": true,
+        "reason": "compiled prediction differs from declared recipe"
+      },
+      {
+        "name": "mislabel fixed historical driver source",
+        "rejected": true,
+        "reason": "fixed fixture fact or limit changed: source_variants"
+      },
+      {
+        "name": "unknown text appended after complete RPC JSON",
+        "rejected": true,
+        "reason": "unrecognized trailing console text after complete RPC JSON"
+      },
+      {
+        "name": "additional text after exact known printk suffix",
+        "rejected": true,
+        "reason": "unrecognized trailing console text after complete RPC JSON"
+      }
+    ],
+    "rejected_count": 33,
+    "positive_controls": [
+      {
+        "name": "qualified contrary prediction remains a mismatch",
+        "passed": true
+      },
+      {
+        "name": "explicit observation-only has no success prediction",
+        "passed": true
+      },
+      {
+        "name": "exact known suffix after LI_REQUEST",
+        "passed": true
+      },
+      {
+        "name": "exact known suffix after LI_RESPONSE",
+        "passed": true
+      }
+    ],
+    "scope": "Specified evidence-corruption controls; no additional DUT execution or malicious-host-proof attestation."
+  },
+  "baseline_preservation": {
+    "status": "passed",
+    "baseline_commit": "39baefd6d366a2acd9d109141b951e8599530738",
+    "sha256": {
+      "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+      "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+      "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46",
+      "experiments/short_pulse_linux/plan.json": "e872ecacf8b399bd2a76a4e747c80e2170a3c0661451ae2f748fcc398e5332ce",
+      "experiments/short_pulse_linux/example_recipe.json": "f80df51a0f6ddb54e47681cf0b9a1c791013891733c01d8abfb36198e8084aa8",
+      "results/short_pulse_linux.json": "293f4a53f5cfe7301f0f978150c0640bbd292b881fa05aed06e9b7d65ae7af11",
+      "results/short_pulse_linux_evidence.tar.gz": "955e58e957983aa24d11c3c982a8d2baacc35a50c4f83ff6061edc43081d7456",
+      "results/short_pulse_reusable.json": "a7141ba09eaa28052d94b5e3da0aaba8aa64c78e000212de78c4fc488ac327aa",
+      "results/short_pulse_reusable_evidence.tar.gz": "452253a6574ec7ed45c31803da27fb06c9091a84fb1b735561b55b7371df7019",
+      "results/spi_recovery_evidence.tar.gz": "b9d094dbb4286e627bcf0831768d4a080f3557b128d0d1997df04dae2506b44f",
+      "results/spi_recovery_routed_evidence.tar.gz": "dc575dd483703f14b67b05add1ce7c738fd027fa535873f6bc681a93814e49f2",
+      "build/routing-final-package-01/protocol-emulator-flex-v3-39baefd6d366.zip": "d7e6675fb0837b4dd650025b5cd2ba1ab12f6e312deb533230bb3ace84021d85"
+    },
+    "rtl_matches_baseline_commit": true,
+    "original_plan_and_results_unchanged": true
+  },
+  "intent": {
+    "started_utc": "2026-10-10T21:29:06.643565+00:00",
+    "source_before": "5a636cb8ecf4c9cf183aa18b3f304d2acb84fe75",
+    "dependency_source": "c23ef8aecb6926b8cb5cf50fa44df7f374e9a855",
+    "fresh_runtime": true,
+    "fresh_empty_kernel_volume": true,
+    "pinned_base_blobs_may_be_cached": true,
+    "recipe_sha256": "f80df51a0f6ddb54e47681cf0b9a1c791013891733c01d8abfb36198e8084aa8",
+    "expected_recipe_exit": 2,
+    "expected_requirements": {
+      "required-1500us": "unmet, observed notifications 0 vs required 1",
+      "required-1800us": "met, observed notifications 1",
+      "observe-late-1800us": "observed only"
+    },
+    "qualification_required": "All three Linux wire cases qualified and complete UART traces match isolated references; retain any discrepancy.",
+    "limits": "No new physical flow, SDF, board or silicon measurements."
+  },
+  "evidence": {
+    "archive": "short_pulse_clean_evidence.tar.gz",
+    "bytes": 620548,
+    "sha256": "59b0afd3ca931fa7536077a9d26328cef5734b6508f67e53133d96638bd59338",
+    "files": 155,
+    "audit_sha256": "d7b837bb1e34e83584732647244f6687e028f69359845675d8a1af764bdf5edd",
+    "controls_sha256": "86ce65910cf1b98d18ad7e8a90b6aec8767f6fdda1f0e5dfab4196adc2807eca"
+  }
+}

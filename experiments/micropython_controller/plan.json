@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "frozen_before_qualification": true,
+  "date": "2026-10-17",
+  "purpose": "Run unchanged deployable controller modules in MicroPython Unix against public pins of unchanged RTL; verify runtime compatibility and controller failure handling.",
+  "runtime": {
+    "release": "v1.26.1",
+    "commit": "647c8b96cae7e202c7a020395b7cfe65e5b8ce04",
+    "port": "unix standard",
+    "build_override": "MICROPY_PY_FFI=0",
+    "reason": "Pinned stable source; the reviewed Tiny Tapeout SDK does not pin a MicroPython VM. This is not identification of final board firmware. FFI is unused by deployment code and omitted because this build image lacks libffi headers."
+  },
+  "qualification": [
+    "MicroPython 256 KiB heap",
+    "MicroPython 128 KiB heap",
+    "CPython comparison"
+  ],
+  "cases": [
+    "timely_event_then_late_finish",
+    "slow_host_no_event_watchdog",
+    "changed_frequency_rejected",
+    "unloaded_arm_rejected_before_io",
+    "continuous_ack_timeout",
+    "json_arm_then_local_monitor_then_finish",
+    "actual_pico_drive_released_peer_continues",
+    "max31855_room",
+    "max31855_open",
+    "timer_wrap",
+    "invalid_images_before_io",
+    "json_invalid_requests",
+    "output_failure_shutdown"
+  ],
+  "acceptance": [
+    "All 13 cases finish under each runtime with controller hashes unchanged from the repaired snapshot and frozen RTL hashes unchanged",
+    "Load receipts and publicly decoded loader images match independently generated MCP, MAX31855 and UART programs",
+    "MAX31855 room/open bytes originate at RTL SO with exact 32-bit values",
+    "UART peer emits BC at the configured bit period during each sensor application",
+    "Reset/PWM handover, bounded ACK timeout, ownership failure isolation, output failure shutdown and modular timer wrap checks hold",
+    "Continuous modeled clock advances throughout explicit host delays; every API operation adds 250 ns",
+    "Runtime comparisons agree on application words and case results"
+  ],
+  "negative_control": "A separately reported 32 KiB import/run probe may reject insufficient heap. Its result will not be represented as qualification at 32 KiB.",
+  "limits": [
+    "SDK-shaped facade replaces Tiny Tapeout SDK internals and hardware-specific modules",
+    "Unix VM, not RP2350 execution or actual board firmware",
+    "Clock advances through explicit modeled durations; interpreter/OS wall time is not physical bus latency",
+    "MCP bus stimulus is a vector, not Linux; Linux is covered by the separate combined-system experiment",
+    "Digital RTL with no SDF, analog pads, package, USB or thermal model",
+    "128/256 KiB heap tests do not establish available physical-board RAM after SDK loading"
+  ],
+  "repair": "Qualification originally exposed unsupported dictionary-display unpacking in startup.py and loader.py. Preserve the original plan/source/failure; replace only those displays with ordered dict.update and qualify the repaired controller. Hardware remains unchanged."
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "recipe-preflight-plan-v1",
+  "frozen_before_first_simulation": true,
+  "question": "Can a developer change a supported I2C register trigger and obtain firmware plus independently checked pin evidence without editing the simulator?",
+  "production_change": false,
+  "public_recipe": {
+    "address": "integer 8..119; seven-bit address, without direction bit",
+    "pointer": "integer 0..255; one-byte register pointer",
+    "data_byte": "integer 0 or 1; zero-based read payload byte",
+    "fall_in_byte": "integer 1..8; falling clock edge within selected data byte"
+  },
+  "fixed_output": "P2 rises once; SDA/SCL observed on P0/P1; core clock 20 MHz",
+  "half_period_ps": [5000000, 1300000],
+  "phase_ps": [0, 25000, 37500],
+  "robust_prefixes": ["none", "other_address", "other_register", "address_nack", "pointer_nack", "partial_stop", "restart_other_address"],
+  "target_present": [false, true],
+  "lifetime_conditions": ["short_idle", "short_unrelated_stop", "short_target_stop", "short_unrelated_restart", "short_target_restart", "full_target"],
+  "cases_per_recipe": 120,
+  "acceptance": "All 120 actual RTL/public-loader cases complete. An independent decoder reconstructs legal frames from raw public ports and finds the earliest requested edge. Exactly one persistent event must occur strictly after that falling edge and before the next rising edge, or no event if no requested edge exists. Source, recipe, firmware and raw observations must agree. No qualified.hex is issued on failure.",
+  "controls": [
+    "The unchanged repaired compiler must qualify the existing MCP address 32/pointer 14/byte 1/fall 3 recipe.",
+    "The original known-defective byte-1 compiler must be rejected by transaction-lifetime cases.",
+    "Firmware compiled for the wrong pointer must be rejected against the requested recipe.",
+    "A malformed or out-of-range input must be rejected, not silently coerced.",
+    "Missing or altered raw evidence and a recipe mismatch must fail independent re-audit."
+  ],
+  "adaptation_evaluation": {
+    "tasks": "Four task specifications frozen separately before execution, covering both pointer MSBs, both byte selections and edge positions 1 and 8.",
+    "treatment": "Public recipe CLI.",
+    "baseline": "Capable Python script with the same compiler, simulator, oracle, qualify API and recipe documentation. Reusable wrappers allowed.",
+    "primary": "First submitted recipe/program correctly fulfills the explicitly stated task; count repairs and incorrect acceptances.",
+    "secondary": "Whether each path returns reproducible evidence and useful failure diagnostics.",
+    "success_for_comparative_claim": "A repeatable correctness or repair advantage on these tasks without unequal information. Otherwise report a tie or loss.",
+    "scope": "Small AI/operator feasibility comparison, not a blinded human productivity study or comparison of all GitHub projects. Time and number of shell commands are not treated as a productivity advantage.",
+    "retain_unfavorable_results": true
+  },
+  "nonclaims": ["Universal correctness", "Analog or manufactured operation", "Indefinite arming beyond the existing 52.416 ms watchdog", "Arbitrary mid-byte abort recovery", "Full sensor emulation", "Novel verification algorithm", "Overall superiority or selection probability"]
+}

@@ -1,0 +1,21 @@
+{
+  "controls": {
+    "duplicate-result": "Host result order or count differs",
+    "reordered-results": "Host result order or count differs",
+    "wrong-idcode-byte": "IDCODE host readback differs"
+  },
+  "expected_host_tags": [
+    10,
+    11,
+    12,
+    13,
+    20,
+    30,
+    31
+  ],
+  "original_plan_sha256": "7703e08d7b836361653cbff882571d340874820fb410a257bde3fc0de39fe0e7",
+  "reason": "After the initial 32 passing sessions, review found that the inherited auditor collapsed duplicate result tags and ignored result order. Preserve that run and strengthen the next run before executing it.",
+  "retained_initial_run": "jtag-run-02",
+  "retained_preparation_failure": "jtag-run-01: fixture declaration order rejected by Icarus; production RTL unchanged",
+  "schema": "buscraft-jtag-application-addendum-v1"
+}

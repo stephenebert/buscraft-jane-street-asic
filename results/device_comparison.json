@@ -1,0 +1,445 @@
+{
+  "passed": true,
+  "evidence": "Python cycle models only; no new RTL or mapped area",
+  "control": {
+    "sensor": {
+      "cases": 147456,
+      "maximum_prepare_clocks": {
+        "rules": 1,
+        "cpu": 24,
+        "scan": 4
+      },
+      "worst_case_inputs": {
+        "rules": {
+          "event": 0,
+          "address": 0,
+          "value": 0,
+          "busy": 0
+        },
+        "cpu": {
+          "event": 1,
+          "address": 1,
+          "value": 0,
+          "busy": 0
+        },
+        "scan": {
+          "event": 0,
+          "address": 2,
+          "value": 0,
+          "busy": 0
+        }
+      },
+      "executed_fetch_cycles": {
+        "rules": 147456,
+        "cpu": 2293749,
+        "scan": 589779
+      },
+      "eligibility_budget": 100,
+      "eligibility_margin": {
+        "rules": 99,
+        "cpu": 76,
+        "scan": 96
+      },
+      "accounting": {
+        "rules": {
+          "program_words": 4,
+          "word_bits": 64,
+          "used_program_bits": 256,
+          "capacity_words": 4,
+          "capacity_program_bits": 256,
+          "live_rule_field_capacity_bits": 244,
+          "captured_context_bits": 28,
+          "result_bits": 5,
+          "busy_bits": 1,
+          "comparison_width_bits": 28,
+          "parallel_comparators": 4,
+          "excludes": "Diagnostic cycle counter, loader, action datapath and physical implementation"
+        },
+        "cpu": {
+          "program_words": 28,
+          "instructions": 21,
+          "immediate_words": 7,
+          "word_bits": 16,
+          "used_program_bits": 448,
+          "capacity_words": 64,
+          "capacity_program_bits": 1024,
+          "captured_context_bits": 28,
+          "accumulator_bits": 16,
+          "pc_bits": 6,
+          "equality_flag_bits": 1,
+          "immediate_phase_bits": 2,
+          "result_bits": 5,
+          "busy_bits": 1,
+          "comparison_width_bits": 16,
+          "parallel_comparators": 1,
+          "excludes": "Diagnostic cycle counter, loader, action datapath and physical implementation"
+        },
+        "scan": {
+          "program_words": 4,
+          "word_bits": 64,
+          "used_program_bits": 256,
+          "capacity_words": 4,
+          "capacity_program_bits": 256,
+          "live_rule_field_capacity_bits": 244,
+          "captured_context_bits": 28,
+          "result_bits": 5,
+          "busy_bits": 1,
+          "comparison_width_bits": 28,
+          "parallel_comparators": 1,
+          "excludes": "Diagnostic cycle counter, loader, action datapath and physical implementation",
+          "pc_bits": 2,
+          "fetch_mux_inputs": 4
+        }
+      }
+    },
+    "fifo": {
+      "cases": 16384,
+      "maximum_prepare_clocks": {
+        "rules": 1,
+        "cpu": 14,
+        "scan": 4
+      },
+      "worst_case_inputs": {
+        "rules": {
+          "event": 0,
+          "address": 0,
+          "value": 0,
+          "busy": 0
+        },
+        "cpu": {
+          "event": 0,
+          "address": 2,
+          "value": 0,
+          "busy": 0
+        },
+        "scan": {
+          "event": 0,
+          "address": 2,
+          "value": 0,
+          "busy": 0
+        }
+      },
+      "executed_fetch_cycles": {
+        "rules": 16384,
+        "cpu": 229232,
+        "scan": 65488
+      },
+      "eligibility_budget": 100,
+      "eligibility_margin": {
+        "rules": 99,
+        "cpu": 86,
+        "scan": 96
+      },
+      "accounting": {
+        "rules": {
+          "program_words": 4,
+          "word_bits": 64,
+          "used_program_bits": 256,
+          "capacity_words": 4,
+          "capacity_program_bits": 256,
+          "live_rule_field_capacity_bits": 244,
+          "captured_context_bits": 28,
+          "result_bits": 5,
+          "busy_bits": 1,
+          "comparison_width_bits": 28,
+          "parallel_comparators": 4,
+          "excludes": "Diagnostic cycle counter, loader, action datapath and physical implementation"
+        },
+        "cpu": {
+          "program_words": 18,
+          "instructions": 14,
+          "immediate_words": 4,
+          "word_bits": 16,
+          "used_program_bits": 288,
+          "capacity_words": 64,
+          "capacity_program_bits": 1024,
+          "captured_context_bits": 28,
+          "accumulator_bits": 16,
+          "pc_bits": 6,
+          "equality_flag_bits": 1,
+          "immediate_phase_bits": 2,
+          "result_bits": 5,
+          "busy_bits": 1,
+          "comparison_width_bits": 16,
+          "parallel_comparators": 1,
+          "excludes": "Diagnostic cycle counter, loader, action datapath and physical implementation"
+        },
+        "scan": {
+          "program_words": 4,
+          "word_bits": 64,
+          "used_program_bits": 256,
+          "capacity_words": 4,
+          "capacity_program_bits": 256,
+          "live_rule_field_capacity_bits": 244,
+          "captured_context_bits": 28,
+          "result_bits": 5,
+          "busy_bits": 1,
+          "comparison_width_bits": 28,
+          "parallel_comparators": 1,
+          "excludes": "Diagnostic cycle counter, loader, action datapath and physical implementation",
+          "pc_bits": 2,
+          "fetch_mux_inputs": 4
+        }
+      }
+    }
+  },
+  "inventory": {
+    "common": {
+      "action_memory_capacity": 1024,
+      "data_registers": 128,
+      "timer_reload": 19,
+      "timer_countdown": 19,
+      "timer_bundle_selector": 3,
+      "start_timer_config": 1,
+      "output_lookup_config": 32,
+      "fifo_storage": 128,
+      "fifo_head": 3,
+      "fifo_tail": 3,
+      "fifo_count": 4,
+      "fifo_overflow": 1,
+      "fifo_reserved_head_valid": 1,
+      "response_register": 16,
+      "pending_input_word": 16,
+      "serial_pending": 1
+    },
+    "framing": {
+      "mode": 1,
+      "i2c_address": 7,
+      "i2c_pointer_values": 16,
+      "i2c_writable_pointer_bitmap": 2,
+      "i2c_input_meta_sync_previous": 6,
+      "i2c_fsm": 4,
+      "i2c_pointer": 8,
+      "i2c_receive_byte": 8,
+      "i2c_receive_bits": 4,
+      "i2c_receive_kind": 3,
+      "i2c_ack": 1,
+      "i2c_engine_pending": 1,
+      "i2c_after_ack": 3,
+      "i2c_write_high": 8,
+      "i2c_read_word": 16,
+      "i2c_read_byte": 1,
+      "i2c_send_bits": 4,
+      "i2c_master_ack": 1,
+      "i2c_sda_drive": 1,
+      "spi_input_meta_sync_previous": 9,
+      "spi_fsm": 3,
+      "spi_drive": 1,
+      "spi_command": 8,
+      "spi_command_bits": 4,
+      "spi_read_word": 16,
+      "spi_data_bits": 5,
+      "spi_address": 1,
+      "spi_miso_latch": 1
+    },
+    "common_plus_framing_bits": 1542,
+    "control": {
+      "rules": {
+        "program": 256,
+        "captured_context": 28,
+        "selected_bundle_accept_ready": 5,
+        "active": 1
+      },
+      "scan": {
+        "program": 256,
+        "captured_context": 28,
+        "selected_bundle_accept_ready": 5,
+        "active": 1,
+        "pc": 2
+      },
+      "cpu": {
+        "program": 448,
+        "captured_context": 28,
+        "selected_bundle_accept_ready": 5,
+        "active": 1,
+        "accumulator": 16,
+        "pc": 6,
+        "equal": 1,
+        "immediate_phase": 2
+      }
+    },
+    "total_architectural_bits": {
+      "rules": 1832,
+      "scan": 1834,
+      "cpu": 2049
+    },
+    "control_program_capacity_bits": {
+      "rules": 256,
+      "scan": 256,
+      "cpu_exact": 448,
+      "cpu_power_of_two": 512
+    },
+    "common_logic_not_area_measured": [
+      "I2C and SPI serialization/state machines and selectable framing",
+      "Two action-bundle read paths, three operation lanes per path, source muxes and mask ALUs",
+      "Register write arbitration and timer-before-bus collision forwarding",
+      "FIFO admission, pointer/count updates, reservation and response capture",
+      "19-bit countdown, reload selection, output lookup and raw-CS MISO output-enable mask",
+      "Disabled-only setup decoder and serial setup transport; the models load words directly"
+    ],
+    "control_logic_not_area_measured": {
+      "rules": "Four parallel 28-bit masked comparisons and priority selection",
+      "scan": "Four-to-one 64-bit instruction fetch mux, one 28-bit masked comparator, two-bit row PC",
+      "cpu": "Instruction fetch/decode, context mux, 16-bit AND/compare, accumulator and PC control"
+    },
+    "limitations": [
+      "Architectural budget is neither mapped flip-flop count nor complete chip area",
+      "Reserved instruction bits may be optimized out in RTL and are included in payload capacities",
+      "Configuration/registers are loaded while stopped; restarting requires reloading initial state",
+      "Loader state, pads, clock/reset distribution, routing, timing closure and power remain unmeasured",
+      "The common wire fixtures cover configured I2C/SPI only; new wire protocols and replacement of the existing programmable pin core are not demonstrated",
+      "Python clock counters and diagnostic histories are test instrumentation, not hardware state"
+    ]
+  },
+  "images": {
+    "sensor": {
+      "rules": [
+        "19000000000007ff",
+        "1a000000800007ff",
+        "1b0600009fff9fff",
+        "1c02000097ff9fff"
+      ],
+      "cpu": [
+        "1000",
+        "3000",
+        "07ff",
+        "801a",
+        "4000",
+        "0008",
+        "801b",
+        "4000",
+        "0009",
+        "5019",
+        "1000",
+        "3000",
+        "9800",
+        "5019",
+        "2000",
+        "4000",
+        "0060",
+        "8018",
+        "3000",
+        "07ff",
+        "4000",
+        "0020",
+        "5019",
+        "700c",
+        "700b",
+        "7000",
+        "7009",
+        "700a"
+      ],
+      "bundles": [
+        "00000000000000000000000000000000",
+        "0200000000000080004ca103fffc4802",
+        "0200000000000080004ca103fffc4902",
+        "02000000000003fffc4c830030304c21",
+        "02000000000003fffc4c840030304c21",
+        "02000000000000b00049a103fffc4881"
+      ],
+      "registers": [
+        3200,
+        3201,
+        1028,
+        9216,
+        0,
+        0,
+        0,
+        0
+      ],
+      "period": 310000,
+      "expiry_bundle": 5,
+      "start_timer": false,
+      "output": "873222d2"
+    },
+    "fifo": {
+      "rules": [
+        "19000000000007ff",
+        "1a000000800007ff",
+        "1b000000200007ff",
+        "18000000a00007ff"
+      ],
+      "cpu": [
+        "1000",
+        "3000",
+        "07ff",
+        "8010",
+        "4000",
+        "0008",
+        "8011",
+        "4000",
+        "0002",
+        "800e",
+        "4000",
+        "000a",
+        "500f",
+        "7008",
+        "700b",
+        "7000",
+        "7009",
+        "700a"
+      ],
+      "bundles": [
+        "00000000000000000000000000000000",
+        "010000000000000000000003fffc4c85",
+        "010000000000000000000003fffc4d82",
+        "010000000000000000000003fffc4c86",
+        "0303fffc4c8303fffdd00103fffc4807"
+      ],
+      "registers": [
+        4660,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "period": 310000,
+      "expiry_bundle": 4,
+      "start_timer": true,
+      "output": "5509090d"
+    }
+  },
+  "pin_report": {
+    "path": "results/device_pin_gate.json",
+    "sha256": "7a5869b3372291d98b6624664c6cd352b64a239a1ff2643a6bf94f7a0ea9a128",
+    "summary": {
+      "sensor_lifecycles": 8,
+      "sensor_boundaries": 6,
+      "sensor_negative_controls": 7,
+      "fifo_cases": 8,
+      "dispatcher_instances_per_case": 3,
+      "simulated_clocks_per_dispatcher": 5448435,
+      "max_prepare_cycles": {
+        "rules": 1,
+        "cpu": 24,
+        "scan": 4
+      }
+    }
+  },
+  "decision": {
+    "disposition": "stop_parallel_rule_representation_before_RTL",
+    "reason": "The ordinary sequential scanner uses the same 256 program bits and meets the 100-clock deadline in at most four clocks on both workloads",
+    "unproved": "Neither total mapped area nor original advantage was established",
+    "preserved": "Reusable workload, executable images and adversarial regression tests; production chip unchanged"
+  },
+  "source_sha256": {
+    "experiments/device_behavior.py": "82c9f622abff8da071169de355c688d0bf7ca9eb26ec44af783a54fc72e56db8",
+    "experiments/device_dispatch.py": "25bbdfb1d001f9dcbc0c05e38989cbece9d5a04d319803ea93d34af1f4a46757",
+    "experiments/device_rule_scan.py": "23458025e8afb9b01817581a2810d4469ee42aaa081748c55b161b2432e95163",
+    "experiments/device_frontends.py": "f776dbbb34bfbe20c03426995e91cee957903da9dcaa13c5fc6e44190f5e1c61",
+    "experiments/device_pin_gate.py": "f8bf8d61542959e59b175fb4da6e74eb7e32ad6a58f16f2e24dbb72a8a9bcdca",
+    "experiments/device_comparison.py": "070049bcd04911218eac983ce63c92523530229f9cfaf5cecf75576189d784a9",
+    "test/test_device_dispatch.py": "28312b50c2f929c3d454b6b194da55569c1ea3039ee568a885820d7867679177",
+    "test/test_device_behavior.py": "6904bab56f506fb46534969f467485b0bca537b39e4421698a2d599a0c2e5a8c",
+    "docs/programmed-device-contract.md": "e226ba57adbf4fc836982d675097e0cd5a39987a1067ed21c04be007902a707e",
+    "docs/programmed-device-prior-art.md": "a895bf98ceb4d8e0e2b19a1ba527887324f151d50eda0c4bfb86bcbea2344987"
+  },
+  "seconds": 1.652,
+  "evidence_mutation_controls": {
+    "stale_scanner": "pin report is stale for experiments/device_rule_scan.py",
+    "missing_scanner": "pin report does not cover all controllers within the deadline"
+  }
+}

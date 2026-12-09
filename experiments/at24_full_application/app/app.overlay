@@ -1,0 +1,19 @@
+&eeprom0 { status = "disabled"; };
+/ {
+    aliases { eeprom-0 = &at24_test; };
+    test_i2c: i2c {
+        compatible = "test,at24-i2c";
+        label = "AT24_TEST_I2C";
+        #address-cells = <1>;
+        #size-cells = <0>;
+        at24_test: eeprom@50 {
+            compatible = "atmel,at24";
+            reg = <0x50>;
+            label = "AT24_TEST";
+            size = <16>;
+            pagesize = <1>;
+            address-width = <8>;
+            timeout = <4>;
+        };
+    };
+};

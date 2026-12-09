@@ -1,0 +1,36 @@
+{
+  "archive_rejection_controls": [
+    {
+      "case": "traversal",
+      "status": "rejected_as_expected"
+    },
+    {
+      "case": "absolute",
+      "status": "rejected_as_expected"
+    },
+    {
+      "case": "symlink",
+      "status": "rejected_as_expected"
+    },
+    {
+      "case": "hardlink",
+      "status": "rejected_as_expected"
+    },
+    {
+      "case": "duplicate",
+      "status": "rejected_as_expected"
+    }
+  ],
+  "archive_sha256": "bf8b90c19ec41b79da3f8d915d39720c812b04f19cc8f5cc672ae4cda68337d5",
+  "checked_files": 30,
+  "inventory_cases": 6,
+  "limits": [
+    "Structural inventory, not full SDF numeric-delay semantics or library arc coverage.",
+    "No simulator annotation or SDF timing-check execution was performed.",
+    "128 disconnected clock-load outputs remain explicitly recorded per file.",
+    "Existing gate tests are functional without SDF. No board or silicon measurements."
+  ],
+  "report_sha256": "fe570d357315fc81af210bc451155ef0b37421e5a367a6cf49cbe3ad294557b2",
+  "sdf_rejection_controls": 7,
+  "status": "passed_with_documented_limits"
+}

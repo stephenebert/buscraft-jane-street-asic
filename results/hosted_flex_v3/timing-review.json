@@ -1,0 +1,540 @@
+{
+  "schema": "hosted-independent-raw-timing-review-v1",
+  "status": "passed",
+  "run_id": 38198023828,
+  "source_commit": "5e537ad857f2fd96554e14f0e3de3108ee21ecc8",
+  "errors": [],
+  "corners": {
+    "nom_fast_1p32V_m40C": {
+      "metrics": {
+        "design__max_fanout_violation__count": 0,
+        "design__max_slew_violation__count": 0,
+        "design__max_cap_violation__count": 0,
+        "timing__setup_vio__count": 0,
+        "timing__hold_vio__count": 0,
+        "timing__unannotated_net_filtered__count": 0,
+        "timing__setup__ws": 28.50212058154816,
+        "timing__hold__ws": 0.1434171155761075
+      },
+      "check_setup_messages": "",
+      "unpropagated_clocks": [],
+      "unconstrained_path_labels": [],
+      "raw_unannotated_drivers": 128,
+      "partially_unannotated_drivers": 0,
+      "unannotated_outputs_confirmed_disconnected": 128,
+      "fresh_raw_metrics_match_final": false,
+      "clock_report_header": "Clock: clk\nSources: clk \nGenerated: no\nVirtual: yes\nPropagated: no\nPeriod: 50.000000",
+      "clock_network_is_propagated_in_paths": true,
+      "raw_sta_warnings_errors": [],
+      "annotation_filter_warning": "[WARNING ORD-0039] .openroad ignored with -python",
+      "files": [
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_fast_1p32V_m40C/checks.rpt",
+          "bytes": 12682,
+          "sha256": "604286f81675a38f708bb0e584eeb7594bc47a30515483661219f754aed0cd2b"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_fast_1p32V_m40C/clock.rpt",
+          "bytes": 1252,
+          "sha256": "b45083730ec7733bca79f1267d7820bfd89b1827ac42a0568e6f9093711687c5"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_fast_1p32V_m40C/filter_unannotated.log",
+          "bytes": 4850,
+          "sha256": "ca2d1e3948c9d22753207ab7fe1b462fa3ede5850633eca6dff3b6720387b5a8"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_fast_1p32V_m40C/filter_unannotated.process_stats.json",
+          "bytes": 504,
+          "sha256": "ab3010ca8f1e33973963f366aab858116f35381b38aa218befe165b29f149012"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_fast_1p32V_m40C/filter_unannotated_metrics.json",
+          "bytes": 273,
+          "sha256": "8e3c94e824a9e122e2fd89f7e1593a7d2a28f4516d3b9a3aa5dbb254f231226f"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_fast_1p32V_m40C/max.rpt",
+          "bytes": 10310175,
+          "sha256": "1840ccafe4d90be0133cfd4e61f130dab55754c75150d4e084c2c6b450dd1385"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_fast_1p32V_m40C/min.rpt",
+          "bytes": 8357373,
+          "sha256": "f6619cfd0a288208a7c475495396a6f312af6a6dfdf051e6906e3f9406d2bb5b"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_fast_1p32V_m40C/power.rpt",
+          "bytes": 1097,
+          "sha256": "14bf33d4e7282f6fc6e7fba0663a90dc50c49c37e1aa32fcfbd4c6e6688f5ce2"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_fast_1p32V_m40C/skew.max.rpt",
+          "bytes": 426,
+          "sha256": "30d42e991111b43b604494da0b0d60866aa11f5a3502c6ff25109fb5c2cb148c"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_fast_1p32V_m40C/skew.min.rpt",
+          "bytes": 426,
+          "sha256": "76bd0aadc553788a8e09116bcddf9c00afeeb34c577416ec9877c9af3e8d56a2"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_fast_1p32V_m40C/sta.log",
+          "bytes": 18688639,
+          "sha256": "7006fc8c5e2bd9cbf3f9faefb1b563d608feb60db07d399bb0bedc4606a22880"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_fast_1p32V_m40C/sta.process_stats.json",
+          "bytes": 504,
+          "sha256": "483ab38979a0b4f34a2be342b781fe835115dc31a0f73ac9a7dc0aade0e81c05"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_fast_1p32V_m40C/tns.max.rpt",
+          "bytes": 208,
+          "sha256": "37bdc0909494acda2c807ba42abf7b15de60738b88c250577dc3a47bf696ffe2"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_fast_1p32V_m40C/tns.min.rpt",
+          "bytes": 207,
+          "sha256": "e5656e1f43125ef6ff54e853735a1c06c0ba8f6dee85e92b13b9e6334096ece4"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_fast_1p32V_m40C/unpropagated.rpt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_fast_1p32V_m40C/violator_list.rpt",
+          "bytes": 168,
+          "sha256": "ad509148993d884e4fbf3729f30640d97ff8d99713fef0ad5813096f1f83b9d7"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_fast_1p32V_m40C/wns.max.rpt",
+          "bytes": 208,
+          "sha256": "37e951be5261239870df97551a4786abe41efeac6719ad6f99e91d0591d4df69"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_fast_1p32V_m40C/wns.min.rpt",
+          "bytes": 205,
+          "sha256": "3440103d68e23237bfbcd6f33796011b014f6986efd9b38891a5b2da82f78bd6"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_fast_1p32V_m40C/ws.max.rpt",
+          "bytes": 213,
+          "sha256": "9c4308a3ec8171c093e2605856916f4305161efd77121161d3e61759582cb728"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_fast_1p32V_m40C/ws.min.rpt",
+          "bytes": 213,
+          "sha256": "bdc964db89c7965b5b701658660ab2830dd1bd75dd26d42c0d3128b879bcdc3d"
+        }
+      ]
+    },
+    "nom_slow_1p08V_125C": {
+      "metrics": {
+        "design__max_fanout_violation__count": 0,
+        "design__max_slew_violation__count": 0,
+        "design__max_cap_violation__count": 0,
+        "timing__setup_vio__count": 0,
+        "timing__hold_vio__count": 0,
+        "timing__unannotated_net_filtered__count": 0,
+        "timing__setup__ws": 26.681607012346458,
+        "timing__hold__ws": 0.6909463197160405
+      },
+      "check_setup_messages": "",
+      "unpropagated_clocks": [],
+      "unconstrained_path_labels": [],
+      "raw_unannotated_drivers": 128,
+      "partially_unannotated_drivers": 0,
+      "unannotated_outputs_confirmed_disconnected": 128,
+      "fresh_raw_metrics_match_final": false,
+      "clock_report_header": "Clock: clk\nSources: clk \nGenerated: no\nVirtual: yes\nPropagated: no\nPeriod: 50.000000",
+      "clock_network_is_propagated_in_paths": true,
+      "raw_sta_warnings_errors": [],
+      "annotation_filter_warning": "[WARNING ORD-0039] .openroad ignored with -python",
+      "files": [
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_slow_1p08V_125C/checks.rpt",
+          "bytes": 12682,
+          "sha256": "a801da4231b25151af63a6c30a51dd0eebed07861f9c64f4f8a58db6e712d3c1"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_slow_1p08V_125C/clock.rpt",
+          "bytes": 1252,
+          "sha256": "31747097ff2e9e2dd6832385cbbca8946fe6053546733852b9128847a5c5c097"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_slow_1p08V_125C/filter_unannotated.log",
+          "bytes": 4850,
+          "sha256": "ca2d1e3948c9d22753207ab7fe1b462fa3ede5850633eca6dff3b6720387b5a8"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_slow_1p08V_125C/filter_unannotated.process_stats.json",
+          "bytes": 504,
+          "sha256": "bb15ec79fcda4836c5d1129c58782801a3666ff9fe3b2e1b6586165f55761518"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_slow_1p08V_125C/filter_unannotated_metrics.json",
+          "bytes": 273,
+          "sha256": "27720f05d46c7c0d6064e328a5bdfd6a103890b8220b57e930f5f93cfa877269"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_slow_1p08V_125C/max.rpt",
+          "bytes": 10363627,
+          "sha256": "a03496c74054255bd81ae5ed7a279596b3df7c8e39d3d18e4468af266ed411a0"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_slow_1p08V_125C/min.rpt",
+          "bytes": 8355191,
+          "sha256": "99da12c9d43ff7d6efd353bced774b279a13589ce8af18222098c8ab2b4b6f57"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_slow_1p08V_125C/power.rpt",
+          "bytes": 1097,
+          "sha256": "4920615626c3b9a02e2f6e6b03a22e4f77bdf6838986df4af7fa241ff9ef917b"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_slow_1p08V_125C/skew.max.rpt",
+          "bytes": 426,
+          "sha256": "ec7e065eee9136a2a8aeeb6bbe71914de7ce1f8c474cbefc2629b20a4e988a65"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_slow_1p08V_125C/skew.min.rpt",
+          "bytes": 426,
+          "sha256": "60d1bf52ab0ceed57c4053d11db8c33c9c23755ac579607feaa1c91167792723"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_slow_1p08V_125C/sta.log",
+          "bytes": 18739910,
+          "sha256": "800b84bc5793fedde3f1160d275640d63fcf4740538f2d0399114e817d37ecfb"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_slow_1p08V_125C/sta.process_stats.json",
+          "bytes": 503,
+          "sha256": "52d068a0915a728170af14fdb381ea89e8937e656a6f6df40822ad2ab46ce2c8"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_slow_1p08V_125C/tns.max.rpt",
+          "bytes": 208,
+          "sha256": "910d325e289fc947422eb654f4a35a10b89d69bb6b105113a7b7ad911cb0c236"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_slow_1p08V_125C/tns.min.rpt",
+          "bytes": 207,
+          "sha256": "69f1377a158760b68030e7daa27495bdfd21cac95ddb63942d3bb7baa085118d"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_slow_1p08V_125C/unpropagated.rpt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_slow_1p08V_125C/violator_list.rpt",
+          "bytes": 168,
+          "sha256": "ad509148993d884e4fbf3729f30640d97ff8d99713fef0ad5813096f1f83b9d7"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_slow_1p08V_125C/wns.max.rpt",
+          "bytes": 208,
+          "sha256": "6b7f24b16ecd6570fb42046c19a48befa6702f04158670ed9d0f29ef7d9f087a"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_slow_1p08V_125C/wns.min.rpt",
+          "bytes": 205,
+          "sha256": "7fc691e74801f4e2e8d44f71368230d31da5c20de6fd4218dfe92b84f875a993"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_slow_1p08V_125C/ws.max.rpt",
+          "bytes": 214,
+          "sha256": "d7f66df8836d8ea2fc3f54aae0a73b85bf19f5adc4a359ed37d07172ad1316e5"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_slow_1p08V_125C/ws.min.rpt",
+          "bytes": 213,
+          "sha256": "6e4b920bd673cddd7287af14d8ad19316717d58417214097e9fb6f4b1d0ce2f9"
+        }
+      ]
+    },
+    "nom_typ_1p20V_25C": {
+      "metrics": {
+        "design__max_fanout_violation__count": 0,
+        "design__max_slew_violation__count": 0,
+        "design__max_cap_violation__count": 0,
+        "timing__setup_vio__count": 0,
+        "timing__hold_vio__count": 0,
+        "timing__unannotated_net_filtered__count": 0,
+        "timing__setup__ws": 27.83828002467804,
+        "timing__hold__ws": 0.34333648007554846
+      },
+      "check_setup_messages": "",
+      "unpropagated_clocks": [],
+      "unconstrained_path_labels": [],
+      "raw_unannotated_drivers": 128,
+      "partially_unannotated_drivers": 0,
+      "unannotated_outputs_confirmed_disconnected": 128,
+      "fresh_raw_metrics_match_final": true,
+      "clock_report_header": "Clock: clk\nSources: clk \nGenerated: no\nVirtual: yes\nPropagated: no\nPeriod: 50.000000",
+      "clock_network_is_propagated_in_paths": true,
+      "raw_sta_warnings_errors": [],
+      "annotation_filter_warning": "[WARNING ORD-0039] .openroad ignored with -python",
+      "files": [
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_typ_1p20V_25C/checks.rpt",
+          "bytes": 12676,
+          "sha256": "95911ccd07876b987c78e9d1a4869a85b0abfcb48382a582c260ee372c237053"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_typ_1p20V_25C/clock.rpt",
+          "bytes": 1252,
+          "sha256": "3725bc8eb093624cd639717fa74073041e7db8f0f385f01b4be1b042ea9d5baa"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_typ_1p20V_25C/filter_unannotated.log",
+          "bytes": 4850,
+          "sha256": "ca2d1e3948c9d22753207ab7fe1b462fa3ede5850633eca6dff3b6720387b5a8"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_typ_1p20V_25C/filter_unannotated.process_stats.json",
+          "bytes": 504,
+          "sha256": "4b809589da4d92bb98a0dcacf3a533667122ec07015c50b797fe8e819a236969"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_typ_1p20V_25C/filter_unannotated_metrics.json",
+          "bytes": 269,
+          "sha256": "29a552499908bc0fbce3939c77b14928495002b9c09ddae9a69c07df15c843ad"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_typ_1p20V_25C/max.rpt",
+          "bytes": 10366171,
+          "sha256": "26afde20545fd7ed676de21d8b8b77025109eb0dee9be13523c10584508c3e9f"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_typ_1p20V_25C/min.rpt",
+          "bytes": 8354288,
+          "sha256": "dcf04a94c33315dd5b273e036cf3d8160cc6f8655652eb0e3187836e1040badb"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_typ_1p20V_25C/power.rpt",
+          "bytes": 1095,
+          "sha256": "f5ec7170b9aaf2e2abecafb7380ce6af447d31b9b0c2781d8c25772226747af1"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_typ_1p20V_25C/skew.max.rpt",
+          "bytes": 424,
+          "sha256": "cc8f3dd070d603939741b091fcc9cd721592ea0809c7b0cfff1aa3ec5c858d52"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_typ_1p20V_25C/skew.min.rpt",
+          "bytes": 424,
+          "sha256": "874a67a1b1884a1a76c808fda5da9f04e74a13bb7dffda482d8cc91a6c3bd48f"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_typ_1p20V_25C/sta.log",
+          "bytes": 18741472,
+          "sha256": "b28c4085749f07fec4a062c78d0c54e9b81ab6bc9f50cb413baec9e0ef31b6e2"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_typ_1p20V_25C/sta.process_stats.json",
+          "bytes": 504,
+          "sha256": "c6045f8f2f74fe8070cab77201b3ce62fceaa0f0f2ddee25f33d649f8ec15776"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_typ_1p20V_25C/tns.max.rpt",
+          "bytes": 206,
+          "sha256": "32a2dba6973bb9efb8782220996c2a6fe9d1804ae57aeff4854474c4e0acc032"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_typ_1p20V_25C/tns.min.rpt",
+          "bytes": 205,
+          "sha256": "5589e786bd8336380434f23b9d1bd04a0db8275692c7416278782fa5b4d9fe51"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_typ_1p20V_25C/unpropagated.rpt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_typ_1p20V_25C/violator_list.rpt",
+          "bytes": 168,
+          "sha256": "ad509148993d884e4fbf3729f30640d97ff8d99713fef0ad5813096f1f83b9d7"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_typ_1p20V_25C/wns.max.rpt",
+          "bytes": 206,
+          "sha256": "91904e5490ecf3b353ddc3d11aef8f788438717768fd06c68c20f6e439899090"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_typ_1p20V_25C/wns.min.rpt",
+          "bytes": 203,
+          "sha256": "22f976f87e5735f4c3f6eed9daf443e69514a656c82ba88cfdda80894b0e3d3f"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_typ_1p20V_25C/ws.max.rpt",
+          "bytes": 211,
+          "sha256": "9bb26cfeb99a918009b8b618ef27a00119f26ac0f31a6f164bbef1ea2324deb7"
+        },
+        {
+          "path": "runs/wokwi/57-openroad-stapostpnr/nom_typ_1p20V_25C/ws.min.rpt",
+          "bytes": 212,
+          "sha256": "4e22d56db056443cadb74e1191ea2fb8945f71f3670ab33a554eaaced93a9cf1"
+        }
+      ]
+    }
+  },
+  "limits": [
+    "Offline interpretation of captured reports, not a fresh solver run or exhaustive proof.",
+    "Nominal extracted interconnect RC and three cell PVT corners; no RC process extremes.",
+    "Generic block constraints model reset/input timing; not arbitrary reset release, metastability, analog pads, package or board qualification.",
+    "Register-only Fmax reports do not raise the supported 20 MHz release clock.",
+    "Netgen LVS uses DEF/LEF extraction, not transistor extraction from final GDS.",
+    "The five gate tests are functional without SDF; no board or silicon measurements exist."
+  ],
+  "flow": {
+    "resolved": {
+      "path": "runs/wokwi/resolved.json",
+      "bytes": 19481,
+      "sha256": "a8094ab995557157f0c80deb1bd840460c28a695c240f34619b4277b9316476d"
+    },
+    "final_metrics": {
+      "path": "runs/wokwi/final/metrics.json",
+      "bytes": 9997,
+      "sha256": "57f969565d8f000eba83ed0461222d8fceb213dc6e9c65a4150efae806b34ee5"
+    },
+    "timing_stage": "57-openroad-stapostpnr",
+    "period_ns": 50,
+    "supported_clock_hz": 20000000,
+    "interconnect_corners": [
+      "nom_*"
+    ],
+    "tool_default_violation_corners": [
+      "*typ*"
+    ],
+    "independent_check_corners": [
+      "nom_fast_1p32V_m40C",
+      "nom_slow_1p08V_125C",
+      "nom_typ_1p20V_25C"
+    ]
+  },
+  "aggregate_physical_metrics": {
+    "magic__drc_error__count": 0,
+    "route__drc_errors": 0,
+    "design__lvs_error__count": 0,
+    "route__antenna_violation__count": 0
+  },
+  "constraints": {
+    "sdc": {
+      "path": "runs/wokwi/final/sdc/tt_um_stephen_ebert_flex.sdc",
+      "bytes": 8404,
+      "sha256": "873662b625c21cf7ab6665280cab29fd163524ee32dd07d43f5745c47ad4b69e"
+    },
+    "timed_inputs": [
+      "ena",
+      "rst_n",
+      "ui_in[0]",
+      "ui_in[1]",
+      "ui_in[2]",
+      "ui_in[3]",
+      "ui_in[4]",
+      "ui_in[5]",
+      "ui_in[6]",
+      "ui_in[7]",
+      "uio_in[0]",
+      "uio_in[1]",
+      "uio_in[2]",
+      "uio_in[3]",
+      "uio_in[4]",
+      "uio_in[5]",
+      "uio_in[6]",
+      "uio_in[7]"
+    ],
+    "timed_outputs": [
+      "uio_oe[0]",
+      "uio_oe[1]",
+      "uio_oe[2]",
+      "uio_oe[3]",
+      "uio_oe[4]",
+      "uio_oe[5]",
+      "uio_oe[6]",
+      "uio_oe[7]",
+      "uio_out[0]",
+      "uio_out[1]",
+      "uio_out[2]",
+      "uio_out[3]",
+      "uio_out[4]",
+      "uio_out[5]",
+      "uio_out[6]",
+      "uio_out[7]",
+      "uo_out[0]",
+      "uo_out[1]",
+      "uo_out[2]",
+      "uo_out[3]",
+      "uo_out[4]",
+      "uo_out[5]",
+      "uo_out[6]",
+      "uo_out[7]"
+    ],
+    "input_delay_ns": 10,
+    "output_delay_ns": 10,
+    "clock_uncertainty_ns": 0.25,
+    "output_load_pf": 0.006,
+    "early_derate": 0.95,
+    "late_derate": 1.05,
+    "false_multicycle_clock_group_disable_exceptions": [],
+    "netlist": {
+      "path": "runs/wokwi/final/nl/tt_um_stephen_ebert_flex.nl.v",
+      "bytes": 5602872,
+      "sha256": "a2e9e592a68e114d3f5daf34e1c95585e80f6bb964d04e5b526b6b6575c2d061"
+    }
+  },
+  "clock_header_explanation": {
+    "observation": "clock.rpt says Virtual: yes and Propagated: no, while unpropagated.rpt is empty, final SDC requests propagation and path reports show propagated network latency.",
+    "explanation": "Same-version LibreLane 3.1.0.dev3 corner.tcl assigns is_virtual instead of is_propagated in its display-only property block. The independent unpropagated report reads is_propagated correctly.",
+    "source_path": "librelane/scripts/openroad/sta/corner.tcl",
+    "source_sha256": "e0096884c1929ed80506366ecc3e809c78c8493180e366fc095e2b09f5c36f53",
+    "source_is_same_version_local_inspection_copy": true,
+    "acceptance_basis": "Actual SDC, empty direct-property unpropagated report and propagated path/network latencies, not the misleading clock header."
+  },
+  "physical_raw_checks": {
+    "magic_drc_source": "GDS",
+    "netgen_lvs_source": "DEF/LEF extraction with library SPICE",
+    "drc_env": {
+      "path": "runs/wokwi/64-magic-drc/_env.tcl",
+      "bytes": 5521,
+      "sha256": "d2b415f9116f0077e869f3cac7db33f5d8c8217e066d59e2db7b5df424f50f8f"
+    },
+    "extraction_env": {
+      "path": "runs/wokwi/66-magic-spiceextraction/_env.tcl",
+      "bytes": 5876,
+      "sha256": "c54bd4d46ba6789af16d484c341846fb76e5690b120c032f7c34ab6c63396279"
+    }
+  },
+  "historical_comparison": {
+    "source": "results/pin_routing_evidence/physical_qualification.json",
+    "sha256": "2e71a7d75eaaf3d043d230d85daac361359e1462788c604deec864e072260e67",
+    "corners": {
+      "nom_fast_1p32V_m40C": {
+        "all_8_required_corner_metrics_equal": true,
+        "raw_annotation_count_equal": true,
+        "partial_annotation_count_equal": true,
+        "same_empty_coverage_messages": true,
+        "same_clock_load_output_exception": true
+      },
+      "nom_slow_1p08V_125C": {
+        "all_8_required_corner_metrics_equal": true,
+        "raw_annotation_count_equal": true,
+        "partial_annotation_count_equal": true,
+        "same_empty_coverage_messages": true,
+        "same_clock_load_output_exception": true
+      },
+      "nom_typ_1p20V_25C": {
+        "all_8_required_corner_metrics_equal": true,
+        "raw_annotation_count_equal": true,
+        "partial_annotation_count_equal": true,
+        "same_empty_coverage_messages": true,
+        "same_clock_load_output_exception": true
+      }
+    },
+    "equality_is_informational_not_a_freshness_proof": true
+  },
+  "strict_physical_check_count": 28
+}

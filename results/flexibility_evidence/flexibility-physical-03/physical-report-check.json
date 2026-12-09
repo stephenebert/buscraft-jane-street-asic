@@ -1,0 +1,12 @@
+{
+  "status": "rejected",
+  "returncode": 1,
+  "command": [
+    "python3",
+    "tools/check_physical_reports.py",
+    "build/flexibility-physical-03/runs/candidate"
+  ],
+  "final_metrics_sha256": "112498ba61f8daa37ce00bdc62130242e752f4ecf001fea317f1d0c1758ef2b4",
+  "checker_sha256": "567e2b31d7c4af9064cb89e3512d223e6fa0c357fe0f78402d90c9d2bbbfa8f4",
+  "observed_output": "Physical report check failed:\n  design__max_fanout_violation__count__corner:nom_fast_1p32V_m40C: expected finite numeric zero, got 8\n  design__max_fanout_violation__count__corner:nom_slow_1p08V_125C: expected finite numeric zero, got 8\n  design__max_fanout_violation__count__corner:nom_typ_1p20V_25C: expected finite numeric zero, got 8\n"
+}

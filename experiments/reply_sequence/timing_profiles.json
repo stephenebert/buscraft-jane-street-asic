@@ -1,0 +1,22 @@
+{
+  "20mhz": {
+    "profile": "reply-sequence-20mhz-scaled-v1",
+    "clock_period_ns": 50,
+    "spi_half_clocks": 64,
+    "watchdog_units": 64,
+    "uart_period_clocks": 128,
+    "watchdog_wait_clocks": 17000,
+    "temporary_stall_clocks": 2048,
+    "phase_offsets_ns": [1, 27, 49]
+  },
+  "40mhz": {
+    "profile": "reply-sequence-40mhz-scaled-v1",
+    "clock_period_ns": 25,
+    "spi_half_clocks": 128,
+    "watchdog_units": 128,
+    "uart_period_clocks": 256,
+    "watchdog_wait_clocks": 34000,
+    "temporary_stall_clocks": 4096,
+    "phase_offsets_ns": [1, 13, 24]
+  }
+}

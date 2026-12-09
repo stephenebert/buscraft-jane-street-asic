@@ -1,0 +1,49 @@
+{
+  "schema": "firmware-timeout-evidence-v1",
+  "status": "passed",
+  "engineering_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "source_parent_commit": "50b79aa487d9da9242ee39f80c5fb93484696fe4",
+  "scope": "retained_functional_rtl_and_unit_tests",
+  "archive": {
+    "path": "results/firmware_timeout_evidence.tar.gz",
+    "bytes": 1260518,
+    "sha256": "60468aa5e05137ff162024d583824b27c8ee7e5f4ac884bc7fbe507838365a30",
+    "files": 149,
+    "inventory_sha256": "eecee810678f4c71d7e4267408bef1c716671612007a491bdebedb264379c85f"
+  },
+  "rtl": {
+    "cases": 22,
+    "proven": 12,
+    "not_proven": 10,
+    "declaration_member": "rtl/declaration.json",
+    "result_member": "rtl/result.json"
+  },
+  "unit": {
+    "returncode": 0,
+    "tests": 29,
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "test.test_firmware_timeout",
+      "-v"
+    ],
+    "python": "3.9.6 (default, Apr 30 2025, 02:07:17) \n[Clang 17.0.0 (clang-1700.0.13.5)]",
+    "source_sha256": {
+      "test/test_firmware_timeout.py": "680bef9497a481dd3a9bae1d829529b0a4fe3e43111c7dfd964defd49f6285a6",
+      "tools/firmware_timeout.py": "8c46a76f5c3389bbcea934ab9c7818d2715b29c6c968b05205e5c6ba51dd3c7d"
+    },
+    "log_sha256": "5412e435290ad71a2544ff03c25f51038ed018c42510dbac7d5dd0cc113bc993"
+  },
+  "sdf_annotated": false,
+  "board_or_silicon_measured": false,
+  "history": "Fresh 22-case RTL execution after requiring exactly four HEX digits in each input word. The timeout algorithm and production RTL are unchanged. The earlier 20-case run and previous 22-case packet remain preserved; the prior tracked packet is available at commit 50b79aa487d9da9242ee39f80c5fb93484696fe4.",
+  "limits": [
+    "A finite bound allows HALT or FAULT; it does not imply successful protocol completion.",
+    "Continuous clock, unchanged program and ordinary RESUME only; host register rewrites are excluded.",
+    "Ten unproven programs include intentional continuous service; this is not a declaration of unsafe firmware.",
+    "The ACK checkpoint shim changes word 0; its bound does not certify the original whole-program START path.",
+    "Retained functional RTL observations have no SDF, pad/board model or silicon measurements."
+  ],
+  "supersedes_archive_sha256": "a5c9698488cfb3e8e2b73f0309fa4687102c23e8588d75557546ac61405750c1"
+}

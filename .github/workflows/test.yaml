@@ -1,0 +1,56 @@
+# Adapted from the official Tiny Tapeout template; runs only repository tests.
+name: Build 7 tests and pin recordings
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  submission:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Install simulation tools
+        run: |
+          sudo apt-get update && sudo apt-get install -y iverilog
+          pip install -r test/requirements.txt
+      - name: Test the 50 MHz submission through its public pins
+        run: |
+          make -C test
+          python3 -B tools/check_rtl_test_results.py test/results.xml --profile flex-quad-wide-v1
+          bash experiments/build7/test.sh
+          bash experiments/build7/readback.sh
+          bash experiments/build7/boundaries.sh
+          python3 -B experiments/build7/mutations.py
+          python3 -B -m experiments.build7.words build/word-check
+          PYTHONPATH=test:. python3 -B -m unittest test_program_upload test_protocol_program test_edge_identity test_build_clock test_quad_firmware test_clock_profiles
+          python3 -B -m pytest -q test/test_rtl_test_results.py
+      - name: Check concurrent buses, Modbus recovery and PS/2 parity
+        run: |
+          python3 -B -m examples.build7.bridge.run --out build/bridge
+          python3 -B -m examples.build7.buses.run --schedule all --out build/buses
+          python3 -B -m examples.build7.run --mhz 50 --counter-only --out build/modbus
+          python3 -B demo/ps2-quickstart/run.py --byte 0xA5
+          python3 -B demo/ps2-quickstart/run.py --byte 0xA5 --bad-parity
+
+      - name: Check Ethernet CRC across all four memory grant phases
+        run: PYTHONPATH=.:experiments/build7/ethernet_rx python3 -B experiments/build7/ethernet_rx/crctest/check.py
+
+      - name: Replay the firmware studies from the selected revision
+        run: |
+          python3 -B -m experiments.build7.reactive.run
+          python3 -B -m experiments.build7.reactive.supplement
+          python3 -B -m experiments.build7.reactive.commits
+          python3 -B -m experiments.build7.spi_uart.check
+          python3 -B -m experiments.build7.i2c_controller.check
+          python3 -B -m experiments.build7.controller_decode
+          python3 -B -m experiments.build7.can_arbitration.check
+          python3 -B -m experiments.build7.can_transceiver.check

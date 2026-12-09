@@ -1,0 +1,54 @@
+ time 1ns
+ capacitance 1pF
+ resistance 1kohm
+ voltage 1v
+ current 1uA
+ power 1pW
+ distance 1um
+Annotated 94697 pin activities.
+ANNOTATIONS
+vcd         94697
+unannotated     0
+Unannotated pins:
+CLOCK
+1.00000e+08 0.500 clock
+POWER
+{
+  "Sequential": {
+    "internal": 7.068774662912e-03,
+    "switching": 2.673574272194e-06,
+    "leakage": 1.419001591785e-06,
+    "total": 7.072866894305e-03
+  },
+  "Combinational": {
+    "internal": 1.268080668524e-04,
+    "switching": 1.395595609210e-04,
+    "leakage": 4.364223059383e-06,
+    "total": 2.707318635657e-04
+  },
+  "Clock": {
+    "internal": 2.301979577169e-03,
+    "switching": 2.036846708506e-03,
+    "leakage": 2.759564449661e-05,
+    "total": 4.366421606392e-03
+  },
+  "Macro": {
+    "internal": 8.664681809023e-05,
+    "switching": 0.000000000000e+00,
+    "leakage": 4.950384777658e-07,
+    "total": 8.714185969438e-05
+  },
+  "Pad": {
+    "internal": 0.000000000000e+00,
+    "switching": 0.000000000000e+00,
+    "leakage": 0.000000000000e+00,
+    "total": 0.000000000000e+00
+  },
+  "Total": {
+    "internal": 9.584155865014e-03,
+    "switching": 2.179082715884e-03,
+    "leakage": 3.387511605979e-05,
+    "total": 1.179711334407e-02
+  }
+}
+END_POWER

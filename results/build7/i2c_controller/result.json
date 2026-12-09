@@ -1,0 +1,407 @@
+{
+  "cases": {
+    "alternate": {
+      "image": "combined",
+      "image_sha256": "d86be23a3c8e1bfbd4cb2c93bf516724508a18c3090804bc1fd87b0a2b99522b",
+      "loader_sha256": "9327a51a623b9def299cb9cf7c34103fa8bac18177d2ec9bd574086fda88a741",
+      "observations": {
+        "min_rise_period_ns": 10120,
+        "min_sda_setup_ns": 4637,
+        "peer_only_scl_low_ns": [],
+        "rx": [
+          0,
+          255,
+          135
+        ],
+        "scl_high_ns": [
+          5080,
+          5100
+        ],
+        "scl_low_ns": [
+          5040,
+          5480
+        ],
+        "starts_ns": [
+          110,
+          198290
+        ],
+        "stop_ns": 578790,
+        "terminal": "pause",
+        "terminal_ns": 583890,
+        "wire": [
+          "90A 12A",
+          "91A 00A ffA 87N"
+        ]
+      },
+      "pins_sha256": "1321d0a20f8ef3d7dfd0d14233bf8f71fa07286b003ba123ea432bfb72de0623",
+      "rejected": {
+        "address_bit": "decoded bytes or ACKs",
+        "controller_fakes_target_ack": "wrong SDA owner",
+        "rx_bit": "RX differs from decoded data",
+        "short_high": "clock phase, period or SDA setup"
+      },
+      "words": 135
+    },
+    "combined": {
+      "image": "combined",
+      "image_sha256": "d86be23a3c8e1bfbd4cb2c93bf516724508a18c3090804bc1fd87b0a2b99522b",
+      "loader_sha256": "15b7d647536383a7e35ac374ab4a82b83060686606865eace13f7adacaab7081",
+      "observations": {
+        "min_rise_period_ns": 10120,
+        "min_sda_setup_ns": 4637,
+        "peer_only_scl_low_ns": [],
+        "rx": [
+          105,
+          163,
+          92
+        ],
+        "scl_high_ns": [
+          5080,
+          5100
+        ],
+        "scl_low_ns": [
+          5040,
+          5480
+        ],
+        "starts_ns": [
+          110,
+          198290
+        ],
+        "stop_ns": 578790,
+        "terminal": "pause",
+        "terminal_ns": 583890,
+        "wire": [
+          "90A 12A",
+          "91A 69A a3A 5cN"
+        ]
+      },
+      "pins_sha256": "ea282e9eff0085e8a9cd5eac1e0b34440d5dc40d7f1e9488fd691b4c98324b05",
+      "rejected": {
+        "address_bit": "decoded bytes or ACKs",
+        "controller_fakes_target_ack": "wrong SDA owner",
+        "rx_bit": "RX differs from decoded data",
+        "short_high": "clock phase, period or SDA setup"
+      },
+      "words": 135
+    },
+    "nack_address": {
+      "image": "read",
+      "image_sha256": "c4fb0cdb5ce0d33acf0f3c77904512265dca03d34334ed5dd23619947546c2d1",
+      "loader_sha256": "fda6d472363462f1f383b87ec69077676d852c1d4a60383ae61f4fd5df604943",
+      "observations": {
+        "min_rise_period_ns": 10140,
+        "min_sda_setup_ns": 5020,
+        "peer_only_scl_low_ns": [],
+        "rx": [],
+        "scl_high_ns": [
+          5080,
+          5080
+        ],
+        "scl_low_ns": [
+          5060,
+          5080
+        ],
+        "starts_ns": [
+          110
+        ],
+        "stop_ns": null,
+        "terminal": "fault",
+        "terminal_ns": 96430,
+        "wire": [
+          "91N"
+        ]
+      },
+      "pins_sha256": "c8dc42980fd19b984fe8a51ca3c074c87a0457c163769ae8d75ed9b0c928740a",
+      "rejected": {
+        "address_bit": "decoded bytes or ACKs",
+        "short_high": "clock phase, period or SDA setup"
+      },
+      "words": 47
+    },
+    "nack_data": {
+      "image": "write",
+      "image_sha256": "07cf08255fb28d69da0c206cc813a6cec21af8f31999a4f33feb978755857e4e",
+      "loader_sha256": "38e1244611b65328582f636879d546f75d2e0e72b5e80290e708c43c24e13a40",
+      "observations": {
+        "min_rise_period_ns": 10140,
+        "min_sda_setup_ns": 4657,
+        "peer_only_scl_low_ns": [],
+        "rx": [],
+        "scl_high_ns": [
+          5080,
+          5100
+        ],
+        "scl_low_ns": [
+          5060,
+          5080
+        ],
+        "starts_ns": [
+          110
+        ],
+        "stop_ns": null,
+        "terminal": "fault",
+        "terminal_ns": 187730,
+        "wire": [
+          "90A 12N"
+        ]
+      },
+      "pins_sha256": "6daafa1f298d3529c4ece201cc5157ab4021bf34b07975849b17ed972c206fc4",
+      "rejected": {
+        "address_bit": "decoded bytes or ACKs",
+        "short_high": "clock phase, period or SDA setup"
+      },
+      "words": 50
+    },
+    "nack_restart": {
+      "image": "combined",
+      "image_sha256": "d86be23a3c8e1bfbd4cb2c93bf516724508a18c3090804bc1fd87b0a2b99522b",
+      "loader_sha256": "e1b3b9f54f3b23f718fd894dd4d8bc7c4df75b579c4f45732aa6a5f172753269",
+      "observations": {
+        "min_rise_period_ns": 10140,
+        "min_sda_setup_ns": 4657,
+        "peer_only_scl_low_ns": [],
+        "rx": [],
+        "scl_high_ns": [
+          5080,
+          5100
+        ],
+        "scl_low_ns": [
+          5040,
+          5480
+        ],
+        "starts_ns": [
+          110,
+          198290
+        ],
+        "stop_ns": 304730,
+        "terminal": "fault",
+        "terminal_ns": 309750,
+        "wire": [
+          "90A 12A",
+          "91N"
+        ]
+      },
+      "pins_sha256": "a43ad37107b1bd4cbe0e1bd7ac584f90f784e086687612e055f9fda68e40fa3f",
+      "rejected": {
+        "address_bit": "decoded bytes or ACKs",
+        "missing_abort_stop": "STOP before terminal status",
+        "short_high": "clock phase, period or SDA setup"
+      },
+      "words": 135
+    },
+    "read": {
+      "image": "read",
+      "image_sha256": "c4fb0cdb5ce0d33acf0f3c77904512265dca03d34334ed5dd23619947546c2d1",
+      "loader_sha256": "63e2ce9a7d8a2f8fb0def27e398a376abb44a5074efff6efe91fe454e632a606",
+      "observations": {
+        "min_rise_period_ns": 10120,
+        "min_sda_setup_ns": 4637,
+        "peer_only_scl_low_ns": [],
+        "rx": [
+          150
+        ],
+        "scl_high_ns": [
+          5080,
+          5100
+        ],
+        "scl_low_ns": [
+          5040,
+          5080
+        ],
+        "starts_ns": [
+          110
+        ],
+        "stop_ns": 197790,
+        "terminal": "pause",
+        "terminal_ns": 202810,
+        "wire": [
+          "91A 96N"
+        ]
+      },
+      "pins_sha256": "0e0006ae84cd243338557bc98a52b3d88cebf9b2bd925d141feac90befa496c2",
+      "rejected": {
+        "address_bit": "decoded bytes or ACKs",
+        "controller_fakes_target_ack": "wrong SDA owner",
+        "rx_bit": "RX differs from decoded data",
+        "short_high": "clock phase, period or SDA setup"
+      },
+      "words": 47
+    },
+    "stretched": {
+      "image": "combined",
+      "image_sha256": "d86be23a3c8e1bfbd4cb2c93bf516724508a18c3090804bc1fd87b0a2b99522b",
+      "loader_sha256": "924abad4ccc2cb32fbc916a6cc3c7fa4a01291bc94f61bb6b0179531f4bca960",
+      "observations": {
+        "min_rise_period_ns": 10120,
+        "min_sda_setup_ns": 4637,
+        "peer_only_scl_low_ns": [
+          10843
+        ],
+        "rx": [
+          105,
+          163,
+          92
+        ],
+        "scl_high_ns": [
+          5080,
+          5100
+        ],
+        "scl_low_ns": [
+          5040,
+          15903
+        ],
+        "starts_ns": [
+          110,
+          198290
+        ],
+        "stop_ns": 589590,
+        "terminal": "pause",
+        "terminal_ns": 594690,
+        "wire": [
+          "90A 12A",
+          "91A 69A a3A 5cN"
+        ]
+      },
+      "pins_sha256": "7a39ddb54da134eba54bb2824b57eb9b3207a1401a1a3339e11a41988b19585c",
+      "rejected": {
+        "address_bit": "decoded bytes or ACKs",
+        "controller_fakes_target_ack": "wrong SDA owner",
+        "remove_stretch": "stretch duration",
+        "rx_bit": "RX differs from decoded data",
+        "short_high": "clock phase, period or SDA setup"
+      },
+      "words": 135
+    },
+    "write": {
+      "image": "write",
+      "image_sha256": "07cf08255fb28d69da0c206cc813a6cec21af8f31999a4f33feb978755857e4e",
+      "loader_sha256": "3e7b6fe9147fa5413d79d468ddcefb3fe6d70df4d19283c0d22f902e7b433ca6",
+      "observations": {
+        "min_rise_period_ns": 10140,
+        "min_sda_setup_ns": 4657,
+        "peer_only_scl_low_ns": [],
+        "rx": [
+          0
+        ],
+        "scl_high_ns": [
+          5080,
+          5100
+        ],
+        "scl_low_ns": [
+          5040,
+          5080
+        ],
+        "starts_ns": [
+          110
+        ],
+        "stop_ns": 197850,
+        "terminal": "pause",
+        "terminal_ns": 202870,
+        "wire": [
+          "90A 12A"
+        ]
+      },
+      "pins_sha256": "713592141162e69cbe5ae12d2cea308e607f1f418b2e5b70d75d4c01627bf83a",
+      "rejected": {
+        "address_bit": "decoded bytes or ACKs",
+        "controller_fakes_target_ack": "wrong SDA owner",
+        "rx_bit": "RX differs from decoded data",
+        "short_high": "clock phase, period or SDA setup"
+      },
+      "words": 50
+    }
+  },
+  "clock_hz": 50000000,
+  "combined_phase_probe": {
+    "397": {
+      "different_rows": 0,
+      "gates": {
+        "loader_sha256": "15b7d647536383a7e35ac374ab4a82b83060686606865eace13f7adacaab7081",
+        "pins_sha256": "f52cf3986a44acd7a91e1e206f9d78bb8334b9b4a96e198ca0b0aedb89ce2571",
+        "repeated_start_ns": 198270,
+        "rx": [
+          105,
+          163,
+          92
+        ],
+        "stop_ns": 578790
+      },
+      "identical": true,
+      "max_skew_ns": 0,
+      "rtl": {
+        "loader_sha256": "15b7d647536383a7e35ac374ab4a82b83060686606865eace13f7adacaab7081",
+        "pins_sha256": "f52cf3986a44acd7a91e1e206f9d78bb8334b9b4a96e198ca0b0aedb89ce2571",
+        "repeated_start_ns": 198270,
+        "rx": [
+          105,
+          163,
+          92
+        ],
+        "stop_ns": 578790
+      }
+    },
+    "400": {
+      "different_rows": 49,
+      "gates": {
+        "loader_sha256": "15b7d647536383a7e35ac374ab4a82b83060686606865eace13f7adacaab7081",
+        "pins_sha256": "fc59257f640412c87d36177fbf5604cc587bad350b841cf88ac5e334d17ae720",
+        "repeated_start_ns": 198270,
+        "rx": [
+          105,
+          163,
+          92
+        ],
+        "stop_ns": 578790
+      },
+      "identical": false,
+      "max_skew_ns": 20,
+      "rtl": {
+        "loader_sha256": "15b7d647536383a7e35ac374ab4a82b83060686606865eace13f7adacaab7081",
+        "pins_sha256": "a60cb52ce9804ac177540a1b68d36798f96194d67dcde3648c505ce43288c864",
+        "repeated_start_ns": 198290,
+        "rx": [
+          105,
+          163,
+          92
+        ],
+        "stop_ns": 578790
+      }
+    },
+    "403": {
+      "different_rows": 0,
+      "gates": {
+        "loader_sha256": "15b7d647536383a7e35ac374ab4a82b83060686606865eace13f7adacaab7081",
+        "pins_sha256": "ea282e9eff0085e8a9cd5eac1e0b34440d5dc40d7f1e9488fd691b4c98324b05",
+        "repeated_start_ns": 198290,
+        "rx": [
+          105,
+          163,
+          92
+        ],
+        "stop_ns": 578790
+      },
+      "identical": true,
+      "max_skew_ns": 0,
+      "rtl": {
+        "loader_sha256": "15b7d647536383a7e35ac374ab4a82b83060686606865eace13f7adacaab7081",
+        "pins_sha256": "ea282e9eff0085e8a9cd5eac1e0b34440d5dc40d7f1e9488fd691b4c98324b05",
+        "repeated_start_ns": 198290,
+        "rx": [
+          105,
+          163,
+          92
+        ],
+        "stop_ns": 578790
+      }
+    }
+  },
+  "models": [
+    "rtl",
+    "gates"
+  ],
+  "netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "nominal_captures_identical": true,
+  "peer_sha256": "fe1b7cae2904d9616218b50a76c8f19c144fd938d86f241478b136fba0777700",
+  "qualification_sha256": "078cdfc2d79274c8cb2bf43053d4be08d5007b3e6753d91bdad30ac95a5c6ef5",
+  "sdf": false
+}

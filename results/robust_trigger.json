@@ -1,0 +1,270 @@
+{
+  "schema": "robust-trigger-comparison-v1",
+  "status": "completed",
+  "completed_at_utc": "2026-10-04T04:40:39.476939+00:00",
+  "claim": "The bounded trigger tolerates the declared intervening traffic without host rearming.",
+  "comparative_result": "Correctness and driver-outcome tie. Our tested program uses fewer instruction bits; Tempo responds faster.",
+  "superiority_established": false,
+  "product_improvement_established": true,
+  "frozen_plan_sha256": "9de9c1c701de2488504257006c74116369d40b550a8807a20c34e71c1d98d01b",
+  "qualification": {
+    "ours": {
+      "audit": {
+        "path": "build/robust-trigger-independent-03/ours-audit.json",
+        "sha256": "713aa3160e46e93efb6ac3bbba286a57fc6ddc886c36dc581f8df011146afc10"
+      },
+      "directory": "build/robust-trigger-ours-03",
+      "passed_cases": 112,
+      "failed_cases": 0,
+      "words_per_engine": [
+        61
+      ],
+      "loaded_instruction_bits": 976,
+      "latency_ps_range": [
+        225000,
+        250000
+      ],
+      "firmware": {
+        "path": "build/robust-trigger-ours-03/firmware.json",
+        "sha256": "0bc7013f0f7e9257c8a86c2e36a764b62a84068c3cbf03ff15a323e36afb5f38"
+      },
+      "observations": {
+        "path": "build/robust-trigger-ours-03/observations.json",
+        "sha256": "087232728a04c189151d96400ad8753e40cabe8a9e786bdd718544b122cc2165"
+      }
+    },
+    "tempo": {
+      "audit": {
+        "path": "build/robust-trigger-independent-03/tempo-audit.json",
+        "sha256": "5f314745da66f6f64306f0a08ce74b3ec8ffcb88f20cf90f6ba0f132c5d57ac8"
+      },
+      "directory": "build/robust-trigger-tempo-qual-03",
+      "passed_cases": 112,
+      "failed_cases": 0,
+      "words_per_engine": [
+        12,
+        57
+      ],
+      "loaded_instruction_bits": 1656,
+      "latency_ps_range": [
+        125000,
+        130000
+      ],
+      "firmware": {
+        "path": "build/robust-trigger-tempo-qual-03/firmware.json",
+        "sha256": "3e6b0878977e0378fc2e98f4be1aa698d5d989881718a678542e57f647b232eb"
+      },
+      "observations": {
+        "path": "build/robust-trigger-tempo-qual-03/observations.json",
+        "sha256": "1e7589e65f6f460d0eededc3d57d8cd5020a179162d6060e850f282b55924cde"
+      }
+    }
+  },
+  "native": {
+    "ours": {
+      "audit": {
+        "path": "build/robust-trigger-independent-native-02/ours-audit.json",
+        "sha256": "b865f0e6e9e94a5ef43de6c3aa2353a046bf4a1ecf55c5e7c5865f01e1259e2c"
+      },
+      "directory": "build/robust-trigger-native-ours-02",
+      "passed_cases": 84,
+      "failed_cases": 0,
+      "decoded_register_reads": 336,
+      "latency_ps_range": [
+        200000,
+        225000
+      ],
+      "outcome_groups": [
+        {
+          "variant": "complete_fix",
+          "delivered": 1,
+          "irq": 0,
+          "lock": 0,
+          "calls": 2,
+          "reads": 6,
+          "cases": 28
+        },
+        {
+          "variant": "old",
+          "delivered": 0,
+          "irq": 0,
+          "lock": 0,
+          "calls": 1,
+          "reads": 5,
+          "cases": 28
+        },
+        {
+          "variant": "race_fix",
+          "delivered": 0,
+          "irq": 1,
+          "lock": 1,
+          "calls": 1,
+          "reads": 1,
+          "cases": 28
+        }
+      ],
+      "actual_native_edge_phase_residues_ps": {
+        "0": [
+          2
+        ],
+        "25000": [
+          25002
+        ]
+      },
+      "observations": {
+        "path": "build/robust-trigger-native-ours-02/observations.json",
+        "sha256": "bc770f7273ba92be77dd05ee77837b98ba1302389955b43996891fedff4acb88"
+      },
+      "scope": "Fixed clock epoch; isolated prefix, then unchanged coupled peer and native handlers"
+    },
+    "tempo": {
+      "audit": {
+        "path": "build/robust-trigger-independent-native-02/tempo-audit.json",
+        "sha256": "d8321046e8eb5911cd2c5d82b399dae01a53a7f5d617a73cd21faddb53c27ccb"
+      },
+      "directory": "build/robust-trigger-native-tempo-02",
+      "passed_cases": 84,
+      "failed_cases": 0,
+      "decoded_register_reads": 336,
+      "latency_ps_range": [
+        120000,
+        135000
+      ],
+      "outcome_groups": [
+        {
+          "variant": "complete_fix",
+          "delivered": 1,
+          "irq": 0,
+          "lock": 0,
+          "calls": 2,
+          "reads": 6,
+          "cases": 28
+        },
+        {
+          "variant": "old",
+          "delivered": 0,
+          "irq": 0,
+          "lock": 0,
+          "calls": 1,
+          "reads": 5,
+          "cases": 28
+        },
+        {
+          "variant": "race_fix",
+          "delivered": 0,
+          "irq": 1,
+          "lock": 1,
+          "calls": 1,
+          "reads": 1,
+          "cases": 28
+        }
+      ],
+      "actual_native_edge_phase_residues_ps": {
+        "0": [
+          2
+        ],
+        "25000": [
+          25002
+        ]
+      },
+      "observations": {
+        "path": "build/robust-trigger-native-tempo-02/observations.json",
+        "sha256": "895698b4f6719609fe934d0e26979d83e8328e433df042d6faf70eea3f845cf8"
+      },
+      "scope": "Fixed clock epoch; isolated prefix, then unchanged coupled peer and native handlers"
+    }
+  },
+  "qualification_unique_cases_per_engine": 112,
+  "native_unique_cases_per_engine": 84,
+  "replays_and_superseded_runs_not_counted_as_extra_cases": true,
+  "preserved_finding": "Native01 offsets canceled the two requested phases for our core. Those functional records are retained; full native02 fixed-epoch runs replace their phase-coverage claim.",
+  "source_sha256": {
+    "experiments/robust_trigger/LICENSE.GPL-2.0": "f6b78c087c3ebdf0f3c13415070dd480a3f35d8fc76f3d02180a407c1c812f79",
+    "experiments/robust_trigger/README.md": "22a0ca25e85b70e75b9a432eb4871b88a8c81fcc284622ce39f64df35434d5cf",
+    "experiments/robust_trigger/audit.py": "76af838959280c82987e9ab11c2e5608d315600a65f241bc0c7e15ddfd103cba",
+    "experiments/robust_trigger/native-source-lock.json": "a61382406b7baf64c7b5fbb1bfbdb734f53ed725b6dc55e61c2cccaf127546b0",
+    "experiments/robust_trigger/native_audit.py": "fecacdbf3fac1c9e1a0ed8ede8120bdfb7c844984c06c861e660d66f4e80db47",
+    "experiments/robust_trigger/native_bench.py": "04fc8c994d013f060902aa727e69b9db2d036afd1eaec77186b99978ddac25e4",
+    "experiments/robust_trigger/native_gate.py": "79302dbd236e073a7277977cafc29f9f83b14a9f3e5e2aa8d50c3afa656686fe",
+    "experiments/robust_trigger/plan.json": "9de9c1c701de2488504257006c74116369d40b550a8807a20c34e71c1d98d01b",
+    "experiments/robust_trigger/prepare_native_sources.py": "099ebede3ed725e13514ab17358a0a309e18a4d1c5fcea3d6113f93fd07d9313",
+    "experiments/robust_trigger/prepare_sources.py": "1bdd67b5c98c51bfbcbed7c086e9c6d7445676495fa62b1a69b5a35a00c165b5",
+    "experiments/robust_trigger/program.py": "1d21251834313cff74a41af0066395ca858efffee79c8f062fdcd9ca855f032c",
+    "experiments/robust_trigger/run.py": "6b4d3f4565414b918eb0befa73ad5c94f1902a92a9b88a7d5973cad930f09df8",
+    "experiments/robust_trigger/source-lock.json": "0a166eecf058be05a5311c6e2f384935b6b1fe8cd5255ece9f3424e7bad76624",
+    "experiments/robust_trigger/stimulus.py": "f53093fad50e1153443ea53c2038fd9b4a1cf156b2b43ecd9c60e29abd7f4f8a",
+    "experiments/robust_trigger/tempo_program.py": "ee33ba46f9b1db5b90740d1cc9ed88bcf96f6b3286a70e43f8110c91fd591d2f",
+    "docs/robust-trigger-review.md": "5c3851b52cc13ac100c127b5574fc315e8ac23f3d9e81932a1189a5ce4b002c5"
+  },
+  "supporting_evidence": [
+    {
+      "path": "build/robust-trigger-independent-02/controls.json",
+      "sha256": "5e1f63f1800b8feb1c5a3078432b6ce2ab24f08547385c3754e949754353b98b"
+    },
+    {
+      "path": "build/robust-trigger-independent-native-02/controls.json",
+      "sha256": "8cf1317dfcaed803828c52ca47093506bdf1bbc0f3802b0ed46d5f4b3b4527ae"
+    },
+    {
+      "path": "build/robust-trigger-independent-native-02/native01-supersession-complete.json",
+      "sha256": "70f17d3324a7c9210d644ddfc7bdcef2261bbfe25db219f9d53365a7a254d987"
+    },
+    {
+      "path": "build/robust-trigger-independent-native-02/schedule-math.json",
+      "sha256": "29e074004b6da9d1e60f3f2eb80178f28ce0ac3351535840218d34210bd74c09"
+    },
+    {
+      "path": "build/robust-trigger-independent-native-02/native-executable-equality.json",
+      "sha256": "134668ce5152f12ffc20875546fd790ff78ddcf2cd66556022025f1c75013633"
+    },
+    {
+      "path": "build/robust-trigger-independent-native-02/paired-native-outcomes.json",
+      "sha256": "f5608c806d3493a92ab8cb50ea769c026015e9560606e24a637b122e0ea12b54"
+    },
+    {
+      "path": "build/robust-trigger-preservation-01/portable-replay.json",
+      "sha256": "ad4a108c90b043ab886bca6b033121aeebb4e4872c4ff198dedf7e0137484844"
+    },
+    {
+      "path": "build/robust-trigger-plumbing-02/report.json",
+      "sha256": "b2990479ca0137333af77514d49b2c2cbbb87e9df8f7961bcaaca9578e691fd7"
+    },
+    {
+      "path": "build/robust-trigger-plumbing-03/comment-only.json",
+      "sha256": "59551f6fcc21929e7bcd56d053d4f4d40d8b43cdb9e020751673ca7d24e0a7f3"
+    },
+    {
+      "path": "build/robust-trigger-native-portability-03/checks.json",
+      "sha256": "f7f7223a9064bd38fa139eecfeb408dcf399fc6ff6e6c35e176a49c9ad1e9ab3"
+    },
+    {
+      "path": "build/robust-trigger-native-packaging-01/license-only.json",
+      "sha256": "5d39c74fb41e7649d54a70e4020582ab994c182847bd5432879036340da0292f"
+    },
+    {
+      "path": "build/robust-trigger-native-sources-01/fetch-receipt.json",
+      "sha256": "6383476879b0733beb1da660cd577a1132880abb4fadd3e882fb65e026887c9f"
+    },
+    {
+      "path": "build/robust-trigger-preservation-01/after.json",
+      "sha256": "3a68c64790e2771e43cb0db23a0335bece2af35c7b81cb7424f1b2b9c491d16b"
+    }
+  ],
+  "preservation": {
+    "status": "passed",
+    "preexisting_files_checked": 757,
+    "changed_files": [],
+    "main_head": "57e7800fa83984e30e338a04f7ab76926b85974c",
+    "index_tree": "9a1e4c364b90e1d581a3b46fd29f80f01dd060c4",
+    "existing_work_unchanged": true
+  },
+  "limitations": [
+    "One declared prefix per case; two recipes; single-controller ideal digital bus. No arbitrary stream or mid-byte-abort claim.",
+    "Our program has a 52.416 ms watchdog from initialization and only three unused instruction words.",
+    "Prefix replies are external wire stimulus; the same preconstructed peer connects at idle with unchanged state.",
+    "Native handler excerpts use explicit shims, not a running Linux kernel.",
+    "Storage and latency are properties of tested programs/clocks, not optimality, area, energy or developer-productivity rankings.",
+    "Production RTL and earlier evidence remain unchanged; no new routed replay, SDF, analog or manufactured-silicon evidence.",
+    "No universal uniqueness, overall GitHub superiority or award probability follows from this result."
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "status": "passed",
+  "hardware_profile": "legacy-v1",
+  "engine": 0,
+  "report": [
+    {
+      "name": "64_words_output_high",
+      "pins": {
+        "t_ps": 1102005364000,
+        "clk": 0,
+        "rst_n": 1,
+        "ena": 1,
+        "ui_in": 1,
+        "uio_in": 6,
+        "uo_out": 16,
+        "uio_out": 64,
+        "uio_oe": 72,
+        "pico_oe": 7,
+        "clock_owned": true
+      }
+    },
+    {
+      "name": "replacement_output_low",
+      "pins": {
+        "t_ps": 1198005820000,
+        "clk": 0,
+        "rst_n": 1,
+        "ena": 1,
+        "ui_in": 1,
+        "uio_in": 6,
+        "uo_out": 16,
+        "uio_out": 0,
+        "uio_oe": 72,
+        "pico_oe": 7,
+        "clock_owned": true
+      }
+    },
+    {
+      "name": "stop_releases_protocol_pins",
+      "pins": {
+        "t_ps": 1206005861000,
+        "clk": 0,
+        "rst_n": 1,
+        "ena": 1,
+        "ui_in": 0,
+        "uio_in": 7,
+        "uo_out": 0,
+        "uio_out": 8,
+        "uio_oe": 8,
+        "pico_oe": 7,
+        "clock_owned": true
+      }
+    },
+    {
+      "name": "stopped_clock_reset_masks_outputs",
+      "pins": {
+        "t_ps": 1210005867000,
+        "clk": 0,
+        "rst_n": 1,
+        "ena": 1,
+        "ui_in": 0,
+        "uio_in": 7,
+        "uo_out": 0,
+        "uio_out": 0,
+        "uio_oe": 0,
+        "pico_oe": 7,
+        "clock_owned": true
+      }
+    },
+    {
+      "name": "reset_reload_output_high",
+      "pins": {
+        "t_ps": 1336006473000,
+        "clk": 0,
+        "rst_n": 1,
+        "ena": 1,
+        "ui_in": 1,
+        "uio_in": 6,
+        "uo_out": 16,
+        "uio_out": 64,
+        "uio_oe": 72,
+        "pico_oe": 7,
+        "clock_owned": true
+      }
+    },
+    {
+      "name": "five_invalid_images_rejected_before_io"
+    },
+    {
+      "name": "short_image_invalid_tail_fault_cleanup",
+      "pins": {
+        "t_ps": 1396006770000,
+        "clk": 0,
+        "rst_n": 0,
+        "ena": 1,
+        "ui_in": 1,
+        "uio_in": 7,
+        "uo_out": 0,
+        "uio_out": 0,
+        "uio_oe": 0,
+        "pico_oe": 0,
+        "clock_owned": true
+      }
+    },
+    {
+      "name": "ack_timeout_rejected",
+      "error": "loader failed: ACK timeout after 16 manual clocks; cleanup errors: []"
+    },
+    {
+      "name": "ack_timeout_cleanup",
+      "pins": {
+        "t_ps": 1460007069000,
+        "clk": 0,
+        "rst_n": 0,
+        "ena": 1,
+        "ui_in": 0,
+        "uio_in": 7,
+        "uo_out": 0,
+        "uio_out": 0,
+        "uio_oe": 0,
+        "pico_oe": 0,
+        "clock_owned": true
+      }
+    },
+    {
+      "name": "wrong_drive_ownership_rejected",
+      "error": "loader failed: Pico drive mask does not match hardware profile; cleanup errors: []"
+    },
+    {
+      "name": "ownership_cleanup",
+      "pins": {
+        "t_ps": 1490007230000,
+        "clk": 0,
+        "rst_n": 0,
+        "ena": 1,
+        "ui_in": 0,
+        "uio_in": 0,
+        "uo_out": 0,
+        "uio_out": 0,
+        "uio_oe": 0,
+        "pico_oe": 0,
+        "clock_owned": true
+      }
+    },
+    {
+      "name": "changed_project_rejected",
+      "error": "loader failed: selected project changed; cleanup errors: []"
+    },
+    {
+      "name": "changed_project_cleanup",
+      "pins": {
+        "t_ps": 1520007387000,
+        "clk": 0,
+        "rst_n": 0,
+        "ena": 1,
+        "ui_in": 0,
+        "uio_in": 0,
+        "uo_out": 0,
+        "uio_out": 0,
+        "uio_oe": 0,
+        "pico_oe": 0,
+        "clock_owned": true
+      }
+    }
+  ]
+}

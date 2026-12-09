@@ -1,0 +1,3011 @@
+{
+  "sources": {
+    "src/flex_core.v": "789efacbf44d2e3ff11582a095cfdcbc270b65ddf800b597f26326e74430a278",
+    "src/flex_loader.v": "4db95f75833c462c280409747d881110bb2a7518555b1e417c86e4116a1bd96e",
+    "src/shared_sram.v": "8478f0a44459649f2ff43475cbd59e1ecfd88d50a2f84fcd205802d5b9e967ac",
+    "src/flex_top_6.v": "bfdd36eb58c992504663a2f395fcd244fae6c97b61cb651d732779e4cfaf9a04",
+    "test/models/ihp/RM_IHPSG13_1P_core_behavioral_bm_bist.v": "d0a6258f8e9c93d1d5b1f78c0a1d66f30d28b1ad8037e5e07f53d1a4e3670b12",
+    "test/models/ihp/RM_IHPSG13_1P_512x16_c2_bm_bist.v": "fc8a03068bc692d3db8e836446b0376a7bbf97ef1cbfda8fd1f29d77255eba01",
+    "experiments/hx711_timing/loader_tasks.vh": "de1a95e2a278dd7e83bce3975d0e4d045861162ab314e10803c958eb11b26e12",
+    "test/build7_reference/run.py": "70f1031c89cf1a9b92cb3cd5bc273a1c896069d7fab93695971e969e7979a736",
+    "test/build7_reference/model.py": "024f7ce56719ded535f9b6f565a856b42041468bf0a97c079c80a6548f6f27d9",
+    "test/build7_reference/trace.sv": "efcf0e4a3ba3f6820f65d03c4cbed1f14929a9c2a67584fbe61866db33bee8bf",
+    "experiments/build7/public_tb.sv": "9ed5557edba448e280392d564f8f710e9855733dffbfc623590956b4e81c915a",
+    "experiments/build7/boundaries_tb.sv": "53aa5d6687334a908e72bccd2bfe399aa35192d04275497f3fefc75bb1bb9fe1",
+    "experiments/build7/readback_tb.sv": "6eb7b4dc0cae3366fc87d8cbf9acb1c92ee2efbaee5d6b1a72f010818034b0df",
+    "test/build7_isa_proof/campaign.py": "a7cb073bf2b6570e5df7e4d44d5d4e765b2427ea86939bcd53e581ad99bda8f6"
+  },
+  "seed": 712506,
+  "groups": 4,
+  "edges": 1205,
+  "vectors_sha256": "f3fe371966a6504101209ab43d3ec08a5832695f2d55a46ae5807d06669ee639",
+  "counts": {
+    "public": 157,
+    "survived": 74,
+    "execution": 62,
+    "readback": 2,
+    "boundaries": 3
+  },
+  "mutations": [
+    {
+      "id": "core-001",
+      "line": 84,
+      "column": 13,
+      "rule": "invert guard",
+      "expression": "!rst_n",
+      "sha256": "054b5e5afc4013002a7f5a141041b6a845a4ad3a23c52f8a682506d121fb125b",
+      "detected_by": "public",
+      "symptom": "fixture assertion: unarmed outputs 0f/0f"
+    },
+    {
+      "id": "core-002",
+      "line": 85,
+      "column": 27,
+      "rule": "flip assignment bit 0",
+      "expression": "4'hf",
+      "sha256": "6054fdc0244cd5c297abb3b9266aa8cf52ef9826786e905bc2dee56b9fc5df9f",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "core-003",
+      "line": 86,
+      "column": 27,
+      "rule": "flip assignment bit 0",
+      "expression": "4'hf",
+      "sha256": "72b7161e9720e8774e461532f09839eb6e81e84a1ef0270f601aa9622e10b0e4",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "core-004",
+      "line": 88,
+      "column": 27,
+      "rule": "flip assignment bit 0",
+      "expression": "pin_inputs",
+      "sha256": "45d481eb473f8b679ca1a233c8ea6466c056b74533591c3c3e92c80b0cce42e9",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "core-005",
+      "line": 89,
+      "column": 27,
+      "rule": "flip assignment bit 0",
+      "expression": "input_meta",
+      "sha256": "16904e3a842f56b6c7591e1ff27432a331532433825d1cfb7b117c3e40151341",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "core-006",
+      "line": 113,
+      "column": 13,
+      "rule": "invert guard",
+      "expression": "SHARED_DATA && load_pending",
+      "sha256": "15d4e8088f956479aa86b0a79336010e4b7f9d3c0b5fccc5dbeb3514446f6beb",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "core-007",
+      "line": 114,
+      "column": 18,
+      "rule": "invert guard",
+      "expression": "paused",
+      "sha256": "32b00f152850b9f8eebbc14814f371a4236a20d65ba57761f17313a4073e5832",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "core-008",
+      "line": 116,
+      "column": 18,
+      "rule": "invert guard",
+      "expression": "wait_counter != 0",
+      "sha256": "99c8823befef93d537ecba472bff0b52c90757287eaeab0e713fb8a01c05f1fb",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "core-009",
+      "line": 119,
+      "column": 23,
+      "rule": "invert guard",
+      "expression": "instruction[11:10] == 2'b11 && (!data_slot || !data_write)",
+      "sha256": "5d3a5f50f8acb29f3fafe8a49a178a6cc60acdcd5f3d509e8c936cd5d4d3725c",
+      "detected_by": "public",
+      "symptom": "fixture assertion: unarmed outputs 00/00"
+    },
+    {
+      "id": "core-010",
+      "line": 121,
+      "column": 23,
+      "rule": "invert guard",
+      "expression": "loop_counter > 1",
+      "sha256": "34f8a39f8e73348538ed870a407fdc53a8ce0a696bb76a5a195f2f705621ea2d",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 34, engine 3 pc: 0x114 expected, 0x116 observed"
+    },
+    {
+      "id": "core-011",
+      "line": 123,
+      "column": 23,
+      "rule": "invert guard",
+      "expression": "input_sync[instruction[1:0]] != instruction[2] || (instruction[8] && !edge_armed)",
+      "sha256": "f16bcc240252da8cc68767d8b67a64e8b897ed88853bc420c7165f636496b322",
+      "detected_by": "public",
+      "symptom": "fixture assertion: unarmed outputs 0f/0f"
+    },
+    {
+      "id": "core-012",
+      "line": 125,
+      "column": 23,
+      "rule": "invert guard",
+      "expression": "received != instruction[7:0]",
+      "sha256": "5d4fd15a8398b0c5f4372eb9f020eaba012b92c989ef30facde4f33429dd612f",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 29, engine 0 pc: 0x107 expected, 0x106 observed"
+    },
+    {
+      "id": "core-013",
+      "line": 126,
+      "column": 23,
+      "rule": "invert guard",
+      "expression": "input_sync[instruction[7:6]] == instruction[8]",
+      "sha256": "84800391c8355b07cf619a34751c5ef6239aebc552b49cc6e7e540b0a1cf602b",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "core-014",
+      "line": 154,
+      "column": 21,
+      "rule": "flip assignment bit 0",
+      "expression": "4'h1",
+      "sha256": "15ce67534091297d09c7e827bf18c91dbe8c5065ee47a022c1f1e229ccc8ef19",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 0, pins: 0x55 expected, 0x0 observed"
+    },
+    {
+      "id": "core-015",
+      "line": 155,
+      "column": 27,
+      "rule": "flip assignment bit 0",
+      "expression": "4'd0",
+      "sha256": "0d2060290bf3e4595544adb6629c8272bb70bbe45b2dcad79d2ba8c7d58a6e72",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 0, oe: 0x0 expected, 0x55 observed"
+    },
+    {
+      "id": "core-016",
+      "line": 156,
+      "column": 25,
+      "rule": "flip assignment bit 0",
+      "expression": "8'd0",
+      "sha256": "9df56983e4b4ee7655b1be5e20cdfc6193f455039a31b1c8dccd4a3ad2a1779f",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 0, engine 0 rx: 0x0 expected, 0x1 observed"
+    },
+    {
+      "id": "core-017",
+      "line": 157,
+      "column": 24,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "078fc78be4acdf89aecd758c1f8aeccd31d767c58695bb8e19c3467834da9fa5",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=bcf1 vs bcf1 flags=86"
+    },
+    {
+      "id": "core-018",
+      "line": 158,
+      "column": 23,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "2a67f717b200de4836982a31bb1e2a59dc728b9b85bbddc05a65eca75f3a0d27",
+      "detected_by": "public",
+      "symptom": "fixture assertion: unarmed outputs 00/00"
+    },
+    {
+      "id": "core-019",
+      "line": 159,
+      "column": 21,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "45abd57e393073599f48693a164486a81b323b7c22da7f838b45eaa1ef796338",
+      "detected_by": "public",
+      "symptom": "fixture assertion: early load did not wait for initialization"
+    },
+    {
+      "id": "core-020",
+      "line": 160,
+      "column": 22,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "23daf0781128536fa408f4547895d010a0d402d09c0b18e26b1e755c5c1cce32",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=bcf1 vs bcf1 flags=86"
+    },
+    {
+      "id": "core-021",
+      "line": 161,
+      "column": 19,
+      "rule": "flip assignment bit 0",
+      "expression": "{(PROGRAM_ADDRESS_BITS+1){1'b0}}",
+      "sha256": "2b2235cc3d3d06b8fb73c0c8c7f7fa4d79c3e24601dba4a6408d0c9c76879abe",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "core-022",
+      "line": 162,
+      "column": 31,
+      "rule": "flip assignment bit 0",
+      "expression": "8'd0",
+      "sha256": "da906be05888d4286594d69f126277d97063987b37d9d3876a3d37eb44ae7c5e",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 0, engine 0 tx: 0x0 expected, 0x1 observed"
+    },
+    {
+      "id": "core-023",
+      "line": 163,
+      "column": 28,
+      "rule": "flip assignment bit 0",
+      "expression": "8'd0",
+      "sha256": "8a23b06dec6423e63651099dfa8ecd5846bcfa0ec7002037f3f872ecbfd365cd",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 0, engine 0 acc: 0x0 expected, 0x1 observed"
+    },
+    {
+      "id": "core-024",
+      "line": 164,
+      "column": 25,
+      "rule": "flip assignment bit 0",
+      "expression": "16'd0",
+      "sha256": "53d66e3da9aa142baa1e2237b1469af4514cf2a93c61926787af7343ebe973b1",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 0, engine 0 word: 0x0 expected, 0x1 observed"
+    },
+    {
+      "id": "core-025",
+      "line": 165,
+      "column": 29,
+      "rule": "flip assignment bit 0",
+      "expression": "8'd0",
+      "sha256": "11f30d73000c827a1b70c2eea60eb93712765251844ea52ed7817052942ddaaa",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 0, engine 0 count: 0x0 expected, 0x1 observed"
+    },
+    {
+      "id": "core-026",
+      "line": 166,
+      "column": 29,
+      "rule": "flip assignment bit 0",
+      "expression": "12'd0",
+      "sha256": "7adef245a4baa7635fd4e2ad1c236f9d7ae8f9cfa75ed20ea59344dd0fdcc10c",
+      "detected_by": "readback",
+      "symptom": "fixture assertion: late stop"
+    },
+    {
+      "id": "core-027",
+      "line": 167,
+      "column": 25,
+      "rule": "flip assignment bit 0",
+      "expression": "20'd0",
+      "sha256": "d1db4c960543ef24d91a1b7ad152d6f369c7edccbf55f707e9fb5d5a5904d288",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "core-028",
+      "line": 168,
+      "column": 27,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "c30e3aa9a7b71c89051fb14343947a2e074f90d09a35cc56dec2ee343a3484c9",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 0, engine 0 armed: 0x0 expected, 0x1 observed"
+    },
+    {
+      "id": "core-029",
+      "line": 169,
+      "column": 29,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "05e5eeb088eba7b8d61d11643f2fa6ad50eb66177f11a084fefe6342be430364",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "core-030",
+      "line": 177,
+      "column": 27,
+      "rule": "flip assignment bit 0",
+      "expression": "4'd0",
+      "sha256": "d94c3cab0b41a4c0fa5b807a186ac77b9c1a075ede4e2717a5102f197dbac3f4",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 66, oe: 0xcf expected, 0xdf observed"
+    },
+    {
+      "id": "core-031",
+      "line": 178,
+      "column": 24,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "e778d65a93c44c63c1fb9731dcb758f3d660160ebd136474c7847093be2d2072",
+      "detected_by": "public",
+      "symptom": "fixture assertion: expected execution fault"
+    },
+    {
+      "id": "core-032",
+      "line": 179,
+      "column": 23,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "ac1584f92aaca96a989a1a1db02fd8507d1a7c52c0f5d88e61334ec6cadf0879",
+      "detected_by": "public",
+      "symptom": "fixture assertion: expected execution fault"
+    },
+    {
+      "id": "core-033",
+      "line": 180,
+      "column": 21,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "f284ea7a662bd2080a8f9a57a4689295616f420b46ea4b13f39cf5301b66d7d3",
+      "detected_by": "public",
+      "symptom": "fixture assertion: expected execution fault"
+    },
+    {
+      "id": "core-034",
+      "line": 181,
+      "column": 22,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "52a3237b0aa5013135462fdc63d0254692fec8620c2ebeef017af32f6689fce0",
+      "detected_by": "public",
+      "symptom": "fixture assertion: fall-through past 511 failed to fault"
+    },
+    {
+      "id": "core-035",
+      "line": 182,
+      "column": 29,
+      "rule": "flip assignment bit 0",
+      "expression": "12'd0",
+      "sha256": "739dc0251dec9549440f0e08793eee1f92aa76eeff1bd8bba3905c85f5aa90a8",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 66, engine 2 delay: 0x0 expected, 0x1 observed"
+    },
+    {
+      "id": "core-036",
+      "line": 183,
+      "column": 25,
+      "rule": "flip assignment bit 0",
+      "expression": "20'd0",
+      "sha256": "0bc2b65f2b1d0a65287075b3922cbee85704c94f1cae6fead859bdfdcc6a3e22",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 66, engine 2 watchdog: 0x0 expected, 0x1 observed"
+    },
+    {
+      "id": "core-037",
+      "line": 184,
+      "column": 27,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "3980bb3114b4bb844c07bf35dc29273fe49c23a330e4ed4448bdae7a198109e4",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 66, engine 2 armed: 0x0 expected, 0x1 observed"
+    },
+    {
+      "id": "core-038",
+      "line": 185,
+      "column": 29,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "bda084cafd79afdb877d40e3375ec097924718d8a0aea2b106e049d54dc9a661",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 66, engine 2 pending: 0x0 expected, 0x1 observed"
+    },
+    {
+      "id": "core-039",
+      "line": 190,
+      "column": 13,
+      "rule": "invert guard",
+      "expression": "!rst_n",
+      "sha256": "9659adcdc409dde7820820368c325cf776431f6afd297b9d6e100a8a9ba67e94",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=0000 vs 30ff flags=04"
+    },
+    {
+      "id": "core-040",
+      "line": 191,
+      "column": 30,
+      "rule": "flip assignment bit 0",
+      "expression": "{PROGRAM_WORDS{1'b0}}",
+      "sha256": "f74ac0c2290cce7ef4b5ed82b27881737adf64b4b6bcdf1562c7ea5a6df3153a",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "core-041",
+      "line": 193,
+      "column": 22,
+      "rule": "invert guard",
+      "expression": "!enable",
+      "sha256": "ee053c28e6f90f49170e9394007288fd394e7d593e56db50ad4ca11a821d44ae",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=0000 vs 30ff flags=04"
+    },
+    {
+      "id": "core-042",
+      "line": 195,
+      "column": 22,
+      "rule": "invert guard",
+      "expression": "clear_program",
+      "sha256": "6602e62c9c6aff50292004a72cce30ef22599381f43636fb099065c0a8e122fa",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=0000 vs 30ff flags=04"
+    },
+    {
+      "id": "core-043",
+      "line": 196,
+      "column": 30,
+      "rule": "flip assignment bit 0",
+      "expression": "{PROGRAM_WORDS{1'b0}}",
+      "sha256": "71b0a62c18c6e0d22f1bb5d206b066c7f112be694244a977717638b14b5045bd",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "core-044",
+      "line": 199,
+      "column": 17,
+      "rule": "invert guard",
+      "expression": "program_write && !running",
+      "sha256": "71efecc4bccf93b46907b5b84ecf525988ab9193db8cd2de2d95d0ce92b79147",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=xxxx vs 0000 flags=06"
+    },
+    {
+      "id": "core-045",
+      "line": 200,
+      "column": 51,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "9207b295decde6dedb6d5fbd43c20ea3662e93ca8bdce604ea92118eea120a93",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=0000 vs 30ff flags=04"
+    },
+    {
+      "id": "core-046",
+      "line": 201,
+      "column": 17,
+      "rule": "invert guard",
+      "expression": "stop",
+      "sha256": "81759312064c2fe8f471334032c0e222dfb26354f5b7a3eecae12f9e373d0ab8",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "core-047",
+      "line": 204,
+      "column": 25,
+      "rule": "flip assignment bit 0",
+      "expression": "pins",
+      "sha256": "7c87f420a88ccfa656120e7892b3a5ae9413d0a5f0a5fd77f21de2ae0a7878b0",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "core-048",
+      "line": 205,
+      "column": 26,
+      "rule": "invert guard",
+      "expression": "start && !running",
+      "sha256": "b409ecb9990c99fdb3d99eba9dad1256c9ff8afe71b4c8889a2c2031f1d40abe",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=bcf1 vs bcf1 flags=a6"
+    },
+    {
+      "id": "core-049",
+      "line": 207,
+      "column": 28,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "14b66c07d19ece2931fba05ab703fc17910076fd6cbd29119cf11665b23c9085",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "core-050",
+      "line": 208,
+      "column": 26,
+      "rule": "invert guard",
+      "expression": "running",
+      "sha256": "e572109edd349309d0ef02ee03010cb6ee99a91139a6da8032c24cd2e550b490",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=bcf1 vs bcf1 flags=86"
+    },
+    {
+      "id": "core-051",
+      "line": 209,
+      "column": 23,
+      "rule": "flip assignment bit 0",
+      "expression": "next_pc",
+      "sha256": "f156d1285cb5e94feafe289d49df3269b582b3e5d3d8c15bb4cd3507f84b428b",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "core-052",
+      "line": 210,
+      "column": 21,
+      "rule": "invert guard",
+      "expression": "watchdog != 0",
+      "sha256": "6ba3c360c37747f5d664ddc017a7697473952491e9e05663cfc6af901650ce61",
+      "detected_by": "public",
+      "symptom": "fixture assertion: e=1 received=ed expected=00"
+    },
+    {
+      "id": "core-053",
+      "line": 210,
+      "column": 48,
+      "rule": "flip assignment bit 0",
+      "expression": "watchdog - 1'b1",
+      "sha256": "0aceefd3bf9c9eceab996dbce22db731e290d6afb3f673c50501b70fb3657fe7",
+      "detected_by": "public",
+      "symptom": "fixture assertion: e=1 received=ed expected=00"
+    },
+    {
+      "id": "core-054",
+      "line": 211,
+      "column": 21,
+      "rule": "invert guard",
+      "expression": "watchdog == 1",
+      "sha256": "0d2be2607b25068156c271b06c5e36e9b655f8954d5d4500e19541e9ba2847ee",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "core-055",
+      "line": 213,
+      "column": 30,
+      "rule": "invert guard",
+      "expression": "SHARED_DATA && load_pending",
+      "sha256": "9349b0cc09dff3cfea7bb002eb57e498b6dba123a431e06ee7196453fb577564",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "core-056",
+      "line": 216,
+      "column": 48,
+      "rule": "flip assignment bit 0",
+      "expression": "data_read",
+      "sha256": "84d4dcf53717c8765bc5cab1b70ea343e6588572215c2b94db576c4741674555",
+      "detected_by": "public",
+      "symptom": "fixture assertion: e=0 received=03 expected=02"
+    },
+    {
+      "id": "core-057",
+      "line": 217,
+      "column": 37,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "836bc42852e71d99185593800223ade19f8480b0f85beea0e9b012248218a8b7",
+      "detected_by": "public",
+      "symptom": "fixture assertion: expected pause e=0 status=27"
+    },
+    {
+      "id": "core-058",
+      "line": 218,
+      "column": 30,
+      "rule": "invert guard",
+      "expression": "paused",
+      "sha256": "1b24ceaf906fd279ab04c0d9a67976db07770a380623b13683d71a2036968542",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "core-059",
+      "line": 219,
+      "column": 25,
+      "rule": "invert guard",
+      "expression": "write_tx",
+      "sha256": "a1065956198fee6043467e5358b894be8d4eacc1ca467e7d49c4ff37f4d951fd",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 73, engine 1 tx: 0x11 expected, 0x0 observed"
+    },
+    {
+      "id": "core-060",
+      "line": 219,
+      "column": 53,
+      "rule": "flip assignment bit 0",
+      "expression": "host_data",
+      "sha256": "c8ebca8c57cbe72cfc5e8f41f0d31e8aa702de8d8fdf9baa6fc3fcfcf60cedf4",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "core-061",
+      "line": 220,
+      "column": 25,
+      "rule": "invert guard",
+      "expression": "write_count",
+      "sha256": "5b7da0a969d206e234594c7cd4399e69373b1eb85d30e3732300ba724a2c994a",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "core-062",
+      "line": 220,
+      "column": 54,
+      "rule": "flip assignment bit 0",
+      "expression": "host_data",
+      "sha256": "07138d2c37d97d5ed71a812360b4988d4a91b9f8e24ae4ad56cc8119d67696b7",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "core-063",
+      "line": 221,
+      "column": 25,
+      "rule": "invert guard",
+      "expression": "resume_execution",
+      "sha256": "c5f9760e9e2a6ee8bc3db08aadce7355562409995864d92016f812b9afcd2986",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "core-064",
+      "line": 221,
+      "column": 53,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "1c7617e538268e79dc93f62b7c4a5177103754b1f4c01c1b06c1586468838e14",
+      "detected_by": "public",
+      "symptom": "fixture assertion: fall-through past 511 failed to fault"
+    },
+    {
+      "id": "core-065",
+      "line": 222,
+      "column": 30,
+      "rule": "invert guard",
+      "expression": "wait_counter != 0",
+      "sha256": "8d8b787e1a73bd06b73697caeb0f7374bd88eea79fee170e2dac02287066ad6c",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "core-066",
+      "line": 223,
+      "column": 37,
+      "rule": "flip assignment bit 0",
+      "expression": "wait_counter - 1'b1",
+      "sha256": "0354077122223d171c423af8a52086d7ae3379372d41b4ce6d266a275385b01b",
+      "detected_by": "public",
+      "symptom": "fixture assertion: e=1 received=ed expected=00"
+    },
+    {
+      "id": "core-067",
+      "line": 224,
+      "column": 30,
+      "rule": "invert guard",
+      "expression": "pc[PROGRAM_ADDRESS_BITS] || !fetch_valid",
+      "sha256": "a7833bdaab4a6076896b24bc87b2aa5433119d6dee26aee9cbbbfed379c68353",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "core-068",
+      "line": 229,
+      "column": 33,
+      "rule": "invert guard",
+      "expression": "instruction[11:0] != 0",
+      "sha256": "2cc1f0e2a251df7be99086e3f4e6e85b7ae1cc1a91e5946a484d2256fb7c95ff",
+      "detected_by": "public",
+      "symptom": "fixture assertion: missing halt"
+    },
+    {
+      "id": "core-069",
+      "line": 231,
+      "column": 44,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "03c22ee52c3fb98f21851f341b99bd70115d12a7c6e44bcdcc2c2c13979987a3",
+      "detected_by": "public",
+      "symptom": "fixture assertion: missing halt"
+    },
+    {
+      "id": "core-070",
+      "line": 232,
+      "column": 41,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "4b9a67746268364fcbb898b9b21e75f9ff5796dfa6dcf73c92ce9914142ab8d8",
+      "detected_by": "public",
+      "symptom": "fixture assertion: missing halt"
+    },
+    {
+      "id": "core-071",
+      "line": 233,
+      "column": 47,
+      "rule": "flip assignment bit 0",
+      "expression": "4'd0",
+      "sha256": "9faab5a6ef2950a7b846acf490dcd9c85f1caad5d9ee6b668364ad3cc484bd87",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 108, oe: 0xc expected, 0xd observed"
+    },
+    {
+      "id": "core-072",
+      "line": 234,
+      "column": 45,
+      "rule": "flip assignment bit 0",
+      "expression": "20'd0",
+      "sha256": "91c623f9e70d7837ab1558fb48e6fb12c5e275365c87417963b58c3f049e0397",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 108, engine 0 watchdog: 0x0 expected, 0x1 observed"
+    },
+    {
+      "id": "core-073",
+      "line": 238,
+      "column": 33,
+      "rule": "invert guard",
+      "expression": "instruction[11:4] != 0",
+      "sha256": "778b89c4949f27b4cafa8fecd8ac73fc11fae035ffe13fcc8c4198a054d4fd3a",
+      "detected_by": "public",
+      "symptom": "fixture assertion: read-only alias drove pad"
+    },
+    {
+      "id": "core-074",
+      "line": 239,
+      "column": 42,
+      "rule": "flip assignment bit 0",
+      "expression": "instruction[3:0]",
+      "sha256": "53514d2bf9dd1faa4f40f7ca8c861299b569ba3b29470d3e3cc9cd2dc14f9883",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 39, pins: 0x28 expected, 0x68 observed"
+    },
+    {
+      "id": "core-075",
+      "line": 241,
+      "column": 47,
+      "rule": "flip assignment bit 0",
+      "expression": "instruction[11:0]",
+      "sha256": "417607fc7e58280fcf30b65133e96f9159f081691b22b6cdf489978dd888ca76",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 33, engine 1 delay: 0x6 expected, 0x7 observed"
+    },
+    {
+      "id": "core-076",
+      "line": 243,
+      "column": 33,
+      "rule": "invert guard",
+      "expression": "instruction[11:PROGRAM_ADDRESS_BITS] != 0",
+      "sha256": "514929228f14d62c5a7597b22ac7a44e7b9d87099ac3c12538cd81eb93116ea6",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "core-077",
+      "line": 247,
+      "column": 57,
+      "rule": "flip assignment bit 0",
+      "expression": "instruction[7:0]",
+      "sha256": "663a7babf5663c5bb5df8a6a8e1afbc3bc033d10d6e09cf5ee0ada93d3ac0c78",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 25, engine 2 tx: 0x6b expected, 0x6a observed"
+    },
+    {
+      "id": "core-078",
+      "line": 249,
+      "column": 41,
+      "rule": "invert guard",
+      "expression": "instruction[7:0] != 0",
+      "sha256": "dad13cbfacf1e20537feeb51006ff32d24d419abf26219952adbf6a69c119252",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 58, oe: 0xff expected, 0xf3 observed"
+    },
+    {
+      "id": "core-079",
+      "line": 250,
+      "column": 46,
+      "rule": "invert guard",
+      "expression": "instruction[9]",
+      "sha256": "2304dc0105f4d7d01dc3984114fb8b5e0d7ea1719feb5f88440bbe5a495a7398",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 58, engine 1 tx: 0x11 expected, 0x88 observed"
+    },
+    {
+      "id": "core-080",
+      "line": 251,
+      "column": 59,
+      "rule": "flip assignment bit 0",
+      "expression": "{received[0], received[1], received[2], received[3], received[4], received[5], received[6], received[7]}",
+      "sha256": "78697d38104d9af667225f4f7876b8c717302eb34b44a835130de1c6f3803292",
+      "detected_by": "execution",
+      "symptom": "trial 2, edge 104, engine 1 tx: 0x0 expected, 0x1 observed"
+    },
+    {
+      "id": "core-081",
+      "line": 254,
+      "column": 60,
+      "rule": "flip assignment bit 0",
+      "expression": "received",
+      "sha256": "646234eb8fd668de814554d209d810b48bb8fd66e9de6ec69654173c01772b5b",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 58, engine 1 tx: 0x11 expected, 0x10 observed"
+    },
+    {
+      "id": "core-082",
+      "line": 256,
+      "column": 54,
+      "rule": "flip assignment bit 0",
+      "expression": "instruction[7:0]",
+      "sha256": "c14b08082e12cd7d1374e39d118fc3f312f719f077dd9629ef786e8d0c42e541",
+      "detected_by": "public",
+      "symptom": "fixture assertion: e=0 received=03 expected=02"
+    },
+    {
+      "id": "core-083",
+      "line": 258,
+      "column": 41,
+      "rule": "invert guard",
+      "expression": "instruction[7:0] != 0",
+      "sha256": "f5a9806b27f4734d4b98dd09bc662dadb657415c91453ce80c8d7203586e04cb",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 54, oe: 0xff expected, 0xfc observed"
+    },
+    {
+      "id": "core-084",
+      "line": 259,
+      "column": 57,
+      "rule": "flip assignment bit 0",
+      "expression": "accumulator ^ received",
+      "sha256": "496c2a06703d8a7a9a09ee5499ebd69d0b661cbf81ab518583b00310a6732d7e",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 54, engine 0 acc: 0x4b expected, 0x4a observed"
+    },
+    {
+      "id": "core-085",
+      "line": 262,
+      "column": 41,
+      "rule": "invert guard",
+      "expression": "instruction[7:0] != 0",
+      "sha256": "02b91c2224be0b4bb63f4fb1b0d8aeb5a187a95a58b8684650b0ea9fb41b5a0d",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 56, oe: 0xff expected, 0xcf observed"
+    },
+    {
+      "id": "core-086",
+      "line": 263,
+      "column": 57,
+      "rule": "flip assignment bit 0",
+      "expression": "accumulator + received",
+      "sha256": "3f44fa99299607cf81764b4b27b5986d019865beadf36730ad1be12c65e48be2",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 56, engine 2 acc: 0x0 expected, 0x1 observed"
+    },
+    {
+      "id": "core-087",
+      "line": 265,
+      "column": 54,
+      "rule": "flip assignment bit 0",
+      "expression": "{accumulator[6:0], 1'b0} ^ (accumulator[7] ? instruction[7:0] : 8'd0)",
+      "sha256": "18d7812ee06e3387e28841e4ba390fe6e9e6dc06943ce414148d2bf88f28810f",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 26, engine 1 acc: 0xc0 expected, 0xc1 observed"
+    },
+    {
+      "id": "core-088",
+      "line": 267,
+      "column": 54,
+      "rule": "flip assignment bit 0",
+      "expression": "{1'b0, accumulator[7:1]} ^ (accumulator[0] ? instruction[7:0] : 8'd0)",
+      "sha256": "cc4cbb1958c1929ba66351b8027d0907d997fc0919f34c1a7aef78f65359b9d8",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 25, engine 1 acc: 0x60 expected, 0x61 observed"
+    },
+    {
+      "id": "core-089",
+      "line": 270,
+      "column": 41,
+      "rule": "invert guard",
+      "expression": "instruction[7:0] != 0",
+      "sha256": "6473c5b36367ea9a801d15f71f00370726396319fcd5134fe08a4f470a71630a",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 17, engine 3 fault: 0x0 expected, 0x1 observed"
+    },
+    {
+      "id": "core-090",
+      "line": 271,
+      "column": 60,
+      "rule": "flip assignment bit 0",
+      "expression": "accumulator",
+      "sha256": "68e6b4e6fe4bd7bbb02730fdde2d855a3fa6d016b13be2db0fd9adc098e1823d",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 17, engine 3 tx: 0xc0 expected, 0xc1 observed"
+    },
+    {
+      "id": "core-091",
+      "line": 274,
+      "column": 41,
+      "rule": "invert guard",
+      "expression": "instruction[7:0] != 0",
+      "sha256": "7d4b164306415395e1cb01608f5eaf62abb4f2fc2c3e908521b25c04f8337f35",
+      "detected_by": "public",
+      "symptom": "fixture assertion: unarmed outputs 00/00"
+    },
+    {
+      "id": "core-092",
+      "line": 275,
+      "column": 54,
+      "rule": "flip assignment bit 0",
+      "expression": "accumulator",
+      "sha256": "80d69b96cee9b08ede888f5c14336afe9ce2abfb574780859aee03818f83a839",
+      "detected_by": "public",
+      "symptom": "fixture assertion: e=0 received=03 expected=02"
+    },
+    {
+      "id": "core-093",
+      "line": 280,
+      "column": 60,
+      "rule": "flip assignment bit 0",
+      "expression": "16'd0",
+      "sha256": "ff2f4899ad3448570fa0e58e5cacd60e85e2dfa361e36ce1d0366c0ca2efb4f2",
+      "detected_by": "execution",
+      "symptom": "trial 1, edge 35, engine 0 word: 0x0 expected, 0x1 observed"
+    },
+    {
+      "id": "core-094",
+      "line": 281,
+      "column": 60,
+      "rule": "flip assignment bit 0",
+      "expression": "16'hffff",
+      "sha256": "b1014b437cae46763b4e851e425f17a96657b7066526fe290448abfd176d9041",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 13, engine 3 word: 0xffff expected, 0xfffe observed"
+    },
+    {
+      "id": "core-095",
+      "line": 282,
+      "column": 60,
+      "rule": "flip assignment bit 0",
+      "expression": "{accumulator, received}",
+      "sha256": "d435c6006ef4b73512edfea0146b58bc9aab8517f38ead0a649adb981fb4f6cb",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 31, engine 0 word: 0xd623 expected, 0xd622 observed"
+    },
+    {
+      "id": "core-096",
+      "line": 283,
+      "column": 75,
+      "rule": "flip assignment bit 0",
+      "expression": "word_acc",
+      "sha256": "6d85172ea348421faeac2fddb9ce1c13d43a964d469148545c2f0ded3060f721",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 16, engine 3 rx: 0xa3 expected, 0xa2 observed"
+    },
+    {
+      "id": "core-097",
+      "line": 284,
+      "column": 60,
+      "rule": "flip assignment bit 0",
+      "expression": "word_acc + {accumulator, received}",
+      "sha256": "d6218059b48b06cf225b3f2275d8161ed336d4715e81972c2b403af9f65cd87c",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 14, engine 3 word: 0x6202 expected, 0x6203 observed"
+    },
+    {
+      "id": "core-098",
+      "line": 285,
+      "column": 60,
+      "rule": "flip assignment bit 0",
+      "expression": "modbus_step(word_acc, received)",
+      "sha256": "de340006ef52514f87d9d27a451b0deb76638d0a596b07bd41e71f248b8042f1",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 15, engine 3 word: 0xc0a3 expected, 0xc0a2 observed"
+    },
+    {
+      "id": "core-099",
+      "line": 291,
+      "column": 46,
+      "rule": "invert guard",
+      "expression": "data_slot && !data_write",
+      "sha256": "9bfbafab6b3bbd78497ccb3bc72f37615695161d92dbd8cae99477349d762239",
+      "detected_by": "public",
+      "symptom": "fixture assertion: nonexclusive retirement"
+    },
+    {
+      "id": "core-100",
+      "line": 292,
+      "column": 57,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "ba06636e98b63895cf528e6a2cd65910d09998dca14c56cb9bd2ad4b36f79524",
+      "detected_by": "public",
+      "symptom": "fixture assertion: expected pause e=0 status=27"
+    },
+    {
+      "id": "core-101",
+      "line": 299,
+      "column": 33,
+      "rule": "invert guard",
+      "expression": "instruction[11:4] != 0",
+      "sha256": "4247dbca7c373f1e1327a152f52d7eaadde84f2d50a3c30d7c066077d40ac245",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 31, pins: 0x28 expected, 0x20 observed"
+    },
+    {
+      "id": "core-102",
+      "line": 301,
+      "column": 37,
+      "rule": "invert guard",
+      "expression": "instruction[2]",
+      "sha256": "dc73d09b6f6abfbbb8f7468b278cdd7091f6f305aa141338cf7c0e4b305be4bc",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 31, pins: 0x28 expected, 0x20 observed"
+    },
+    {
+      "id": "core-103",
+      "line": 306,
+      "column": 51,
+      "rule": "flip assignment bit 0",
+      "expression": "{1'b0, shift_register[7:1]}",
+      "sha256": "3faa9a529441e6a5b7fde5436480310fad3ab60ecc23462801af60b7047c6235",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 31, engine 1 tx: 0x30 expected, 0x31 observed"
+    },
+    {
+      "id": "core-104",
+      "line": 310,
+      "column": 33,
+      "rule": "invert guard",
+      "expression": "instruction[11:8] != 0 || instruction[7:0] == 0",
+      "sha256": "deb3f82889675537ee79bf451149972b216a3b6371f41688b4aaeb043762b4a3",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "core-105",
+      "line": 312,
+      "column": 50,
+      "rule": "flip assignment bit 0",
+      "expression": "instruction[7:0]",
+      "sha256": "898d59f7bba1a4f80f9ecc41e034ecd3684733faa3f93edf14941f7c7f159a0d",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 32, engine 3 count: 0x3 expected, 0x2 observed"
+    },
+    {
+      "id": "core-106",
+      "line": 315,
+      "column": 33,
+      "rule": "invert guard",
+      "expression": "instruction[11:PROGRAM_ADDRESS_BITS] != 0 || loop_counter == 0",
+      "sha256": "6900c0644b4991bea290a89e6f4013eaf757cc1e41874fc8fd6bd4884436cd0c",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "core-107",
+      "line": 318,
+      "column": 49,
+      "rule": "flip assignment bit 0",
+      "expression": "loop_counter - 1'b1",
+      "sha256": "dfe68348e7fbdfc78820c77668608ed2a7a4bd8b094db696f73b6a5dfe249217",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "core-108",
+      "line": 322,
+      "column": 33,
+      "rule": "invert guard",
+      "expression": "instruction[11:5] == 7'b0001000",
+      "sha256": "a2fb68241f4b8827f5f714e7befac5d6d47864a673bb996177cead16525c4a42",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 0, engine 0 armed: 0x0 expected, 0x1 observed"
+    },
+    {
+      "id": "core-109",
+      "line": 325,
+      "column": 37,
+      "rule": "invert guard",
+      "expression": "input_sync[instruction[1:0]] != instruction[2]",
+      "sha256": "786960003577df714f949beb20deabbe10a9b8817b5baac46dc9e300df06fd4b",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 19, engine 3 armed: 0x0 expected, 0x1 observed"
+    },
+    {
+      "id": "core-110",
+      "line": 326,
+      "column": 51,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "48f460ed451c9792ae4f11e07c1090cd94020591d4693b26eef172ddea8e68f5",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 22, engine 0 armed: 0x1 expected, 0x0 observed"
+    },
+    {
+      "id": "core-111",
+      "line": 327,
+      "column": 46,
+      "rule": "invert guard",
+      "expression": "edge_armed",
+      "sha256": "0f45b1d9b94a39f064023db8b46e9f6e800cbcc82b3e07c1f08567d25b56e924",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 19, pins: 0x55 expected, 0x15 observed"
+    },
+    {
+      "id": "core-112",
+      "line": 328,
+      "column": 63,
+      "rule": "flip assignment bit 0",
+      "expression": "shift_register[0]",
+      "sha256": "8889c3dd7134ac448a38255a10dfeaf7f30ec978598bc0d8f745ddfa9cc68c66",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 23, pins: 0x41 expected, 0x55 observed"
+    },
+    {
+      "id": "core-113",
+      "line": 329,
+      "column": 55,
+      "rule": "flip assignment bit 0",
+      "expression": "{1'b0, shift_register[7:1]}",
+      "sha256": "14655513927fc14db36569d619c7e8bea95282ae71c5d1527f3df6dd9e6ed7db",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 23, engine 1 tx: 0x60 expected, 0x61 observed"
+    },
+    {
+      "id": "core-114",
+      "line": 330,
+      "column": 51,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "a2f1ee4540fc60ec9c10f0c4d85246aca893f0f77e910cc6a1da14b3de1e3db8",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 23, engine 1 armed: 0x0 expected, 0x1 observed"
+    },
+    {
+      "id": "core-115",
+      "line": 332,
+      "column": 42,
+      "rule": "invert guard",
+      "expression": "instruction[11:3] != 0",
+      "sha256": "2ebe8a70e6a5a832f019e4a7551898c479f229ea89ea514fca3325d9fb0db94d",
+      "detected_by": "public",
+      "symptom": "fixture assertion: unarmed outputs 00/00"
+    },
+    {
+      "id": "core-116",
+      "line": 335,
+      "column": 33,
+      "rule": "invert guard",
+      "expression": "instruction[11:3] != 0",
+      "sha256": "c47dc4f2ee93fb9c9a1e04b8ffa30973cd339f02a9e7ac1531306ea27db26ee2",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 24, oe: 0xff expected, 0xc3 observed"
+    },
+    {
+      "id": "core-117",
+      "line": 336,
+      "column": 38,
+      "rule": "invert guard",
+      "expression": "instruction[2]",
+      "sha256": "40849f9fb5ab47052d56bea443bb29f3ceb269738cc7268d7fe79d90a94b76fe",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 24, engine 1 rx: 0x46 expected, 0x51 observed"
+    },
+    {
+      "id": "core-118",
+      "line": 337,
+      "column": 45,
+      "rule": "flip assignment bit 0",
+      "expression": "{input_sync[instruction[1:0]], received[7:1]}",
+      "sha256": "1fb50cb6441f403b910acd1ee10f112face3e22fc7544b270cf4f4a1a168e880",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 28, engine 0 rx: 0x23 expected, 0x22 observed"
+    },
+    {
+      "id": "core-119",
+      "line": 338,
+      "column": 46,
+      "rule": "flip assignment bit 0",
+      "expression": "{received[6:0], input_sync[instruction[1:0]]}",
+      "sha256": "c21ff301e45ae56535696b31c5b9d1a8b0e6aa719651541911140592bfa9665a",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 24, engine 1 rx: 0x46 expected, 0x47 observed"
+    },
+    {
+      "id": "core-120",
+      "line": 341,
+      "column": 33,
+      "rule": "invert guard",
+      "expression": "instruction[11:8] != 0",
+      "sha256": "bca740fb92d462495d7d8aa272c54adbd605bbb7115092d30edff565e27df740",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 29, oe: 0x5f expected, 0x5c observed"
+    },
+    {
+      "id": "core-121",
+      "line": 344,
+      "column": 33,
+      "rule": "invert guard",
+      "expression": "instruction[11:4] != 0",
+      "sha256": "fce81d1ee0b8d44fd53559786e289c70687c5577021cbb62959025f2324093d5",
+      "detected_by": "public",
+      "symptom": "fixture assertion: read-only alias drove pad"
+    },
+    {
+      "id": "core-122",
+      "line": 345,
+      "column": 48,
+      "rule": "flip assignment bit 0",
+      "expression": "instruction[3:0]",
+      "sha256": "25f5ee5343b68633444a4f31bba08633f0b6a7950ff45929af4453e3bb9a8044",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 18, oe: 0xc0 expected, 0x80 observed"
+    },
+    {
+      "id": "core-123",
+      "line": 350,
+      "column": 33,
+      "rule": "invert guard",
+      "expression": "(instruction[11:0] >> (PROGRAM_ADDRESS_BITS+3)) != 0",
+      "sha256": "73dab4fec7aaaf659e165b2c25aac35cc5b97ea3d86cf17b359ad1b8c626c984",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "core-124",
+      "line": 353,
+      "column": 33,
+      "rule": "invert guard",
+      "expression": "instruction[11:0] != 0",
+      "sha256": "31c7b27fb7d78624fb432d92b46077f0a3aae7e32611dc78a98a7074263a3306",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "core-125",
+      "line": 354,
+      "column": 44,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "9d721a544f0ed8beb09acd793eb81647be185e21e68765ae6f802fc610963f30",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "core-126",
+      "line": 356,
+      "column": 43,
+      "rule": "flip assignment bit 0",
+      "expression": "{instruction[11:0], 8'd0}",
+      "sha256": "98e7232f17c0f45664290920f14e3abd3a2b0aa03709b689f1533f788e930e3f",
+      "detected_by": "public",
+      "symptom": "fixture assertion: e=1 received=ed expected=00"
+    },
+    {
+      "id": "core-127",
+      "line": 358,
+      "column": 33,
+      "rule": "invert guard",
+      "expression": "instruction[11:4] != 0",
+      "sha256": "962429c1ad02f1e46b8287c6cbb3e7770a92b97b1c90b15a91d7e7cb4c05049d",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 30, pins: 0x20 expected, 0x0 observed"
+    },
+    {
+      "id": "core-128",
+      "line": 359,
+      "column": 38,
+      "rule": "invert guard",
+      "expression": "instruction[3]",
+      "sha256": "2387f041167e9e313888de4b3692f23f5da57a4e4be419f98699a88aa5d7ccc6",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 30, pins: 0x20 expected, 0x0 observed"
+    },
+    {
+      "id": "core-129",
+      "line": 360,
+      "column": 65,
+      "rule": "flip assignment bit 0",
+      "expression": "instruction[2]",
+      "sha256": "bf8c43fcde1a33b37a684de2fb1bf16bae35ae99fea29c2419ad605334075354",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 45, oe: 0xdf expected, 0xff observed"
+    },
+    {
+      "id": "core-130",
+      "line": 361,
+      "column": 60,
+      "rule": "flip assignment bit 0",
+      "expression": "instruction[2]",
+      "sha256": "9443349f0bd1c966fca04471e522d1e1741e08991976d5a8b82bc2a4fa880d6f",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 30, pins: 0x20 expected, 0x0 observed"
+    },
+    {
+      "id": "loader-001",
+      "line": 63,
+      "column": 22,
+      "rule": "flip assignment bit 0",
+      "expression": "frame_byte",
+      "sha256": "8602af7977832dd959c651334671fb941b09c225ab7b4f068834325625b1bd60",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-002",
+      "line": 64,
+      "column": 26,
+      "rule": "flip assignment bit 0",
+      "expression": "frame_low",
+      "sha256": "a82ce0ced71d1d6b8a780a0b104fa48353de784f1b0b706b322f9f06a849551e",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=0000 vs bcf1 flags=80"
+    },
+    {
+      "id": "loader-003",
+      "line": 65,
+      "column": 27,
+      "rule": "flip assignment bit 0",
+      "expression": "frame_high",
+      "sha256": "97ba281bef2d103b650d9a8cca41152fc53bd970a11cec160812f2a7cfdf8c33",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-004",
+      "line": 66,
+      "column": 24,
+      "rule": "flip assignment bit 0",
+      "expression": "load_address",
+      "sha256": "f4206ca39bd670c9cd9d65540d41d27c200c7b0b552e5a95030dc8668db81316",
+      "detected_by": "public",
+      "symptom": "fixture assertion: 513th sequential word accepted"
+    },
+    {
+      "id": "loader-005",
+      "line": 67,
+      "column": 20,
+      "rule": "flip assignment bit 0",
+      "expression": "staged_low",
+      "sha256": "159b677754b07d2a78be8a5ba1cdd487278dfac5955c9d5c55b2953c82ee5811",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-006",
+      "line": 68,
+      "column": 23,
+      "rule": "flip assignment bit 0",
+      "expression": "staged_valid",
+      "sha256": "d55ba7c68768862f08f6cdeb6cc4f0373563d4ea2a3b81859923531bfe1607b0",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-007",
+      "line": 69,
+      "column": 22,
+      "rule": "flip assignment bit 0",
+      "expression": "loader_error",
+      "sha256": "ec9cbb04700b08cd32f1840d0d08e84be3c8037e674cfb1e3043e2049a1469df",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=0000 vs 0000 flags=00"
+    },
+    {
+      "id": "loader-008",
+      "line": 70,
+      "column": 25,
+      "rule": "flip assignment bit 0",
+      "expression": "snapshot",
+      "sha256": "df52572249d1eaa07511c67e67120c578f947f1b3329cb6a0517911745e85489",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-009",
+      "line": 71,
+      "column": 31,
+      "rule": "flip assignment bit 0",
+      "expression": "snapshot_valid",
+      "sha256": "7d5a2ecebbf520a621007d704a22ef4577144799b4d5800798dcf123211585e2",
+      "detected_by": "public",
+      "symptom": "fixture assertion: e=0 received=02 expected=b2"
+    },
+    {
+      "id": "loader-010",
+      "line": 72,
+      "column": 26,
+      "rule": "flip assignment bit 0",
+      "expression": "read_high",
+      "sha256": "dccfe6e9e1f9668f77cec4f786b702bdc2bda2d5dbf1e48b6128ddbde704c72b",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-011",
+      "line": 73,
+      "column": 28,
+      "rule": "flip assignment bit 0",
+      "expression": "read_select",
+      "sha256": "3a3d5d1d64e8cb60ba175c478d360d303c01aec8a401a01b218b6ed19097ba47",
+      "detected_by": "public",
+      "symptom": "fixture assertion: e=0 received=02 expected=03"
+    },
+    {
+      "id": "loader-012",
+      "line": 74,
+      "column": 24,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "3845bc93462f568fe843079591e2e0d317beb15d1c30790f5222235bddb282a2",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=0000 vs bcf1 flags=04"
+    },
+    {
+      "id": "loader-013",
+      "line": 75,
+      "column": 27,
+      "rule": "flip assignment bit 0",
+      "expression": "diagnostic_snapshot",
+      "sha256": "e67e1fc944240a24299e23b828474704903f82c090f304f773b6b2bee303efa4",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=bcf0 vs bcf1 flags=06"
+    },
+    {
+      "id": "loader-014",
+      "line": 76,
+      "column": 35,
+      "rule": "flip assignment bit 0",
+      "expression": "diagnostic_current",
+      "sha256": "c96865b7310169b75d8967da3cbc95f5ac91cdeaeb071f19cdca2fa013e4f371",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=b0f0 vs bcf1 flags=00"
+    },
+    {
+      "id": "loader-015",
+      "line": 77,
+      "column": 38,
+      "rule": "flip assignment bit 0",
+      "expression": "diagnostic_word_valid",
+      "sha256": "a7df8224b94583023551969ac19e3bb942aa77354761dea25f11e783c365d7d3",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=bcf1 vs bcf1 flags=04"
+    },
+    {
+      "id": "loader-016",
+      "line": 78,
+      "column": 29,
+      "rule": "flip assignment bit 0",
+      "expression": "route_active",
+      "sha256": "21258e1c138579aeaa079c98a4d2247545713bae2696ae6ba4c407a446eafa2b",
+      "detected_by": "public",
+      "symptom": "fixture assertion: rejected route altered owner"
+    },
+    {
+      "id": "loader-017",
+      "line": 79,
+      "column": 29,
+      "rule": "flip assignment bit 0",
+      "expression": "route_shadow",
+      "sha256": "5891ec5ddb77a0a20703d794addf2519224b70fa20bc81ff9d6e1bf53e43d995",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-018",
+      "line": 80,
+      "column": 25,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "6356b1f417d2455c0158f3099c77417ec6fe63bc57a07f68918bcf97c23a4e0f",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=xxxx vs 0000 flags=06"
+    },
+    {
+      "id": "loader-019",
+      "line": 81,
+      "column": 25,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "02e9ccad7a476e893cd8097cf9915e59497e68fb0ca31741a594c99435679a60",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=0000 vs 30ff flags=04"
+    },
+    {
+      "id": "loader-020",
+      "line": 82,
+      "column": 17,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "754112c831cb3c313dac4a98a65336e192b9e71069df1caca19b62b59646818d",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=0000 vs bcf1 flags=80"
+    },
+    {
+      "id": "loader-021",
+      "line": 83,
+      "column": 16,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "6e7cdd4fa81bc13386e24bdb8ce508b078be43307465b3f96b0d6d091fff42d2",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "loader-022",
+      "line": 84,
+      "column": 28,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "08dfce6634dbe826551dae56cd04ce4d13ac835cf958ef4b36efefbb060a942a",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "loader-023",
+      "line": 85,
+      "column": 20,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "e6c92c8fa616c596b596e5ae2df41080c1cde08727abcea0830fdd46e13b5713",
+      "detected_by": "execution",
+      "symptom": "trial 0, edge 73, engine 1 tx: 0x11 expected, 0x0 observed"
+    },
+    {
+      "id": "loader-024",
+      "line": 86,
+      "column": 20,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "707bcb440610afa2569bd930d70361351b1ae19f2ef9ef05d46d2de282ccbbf7",
+      "detected_by": "public",
+      "symptom": "fixture assertion: fall-through past 511 failed to fault"
+    },
+    {
+      "id": "loader-025",
+      "line": 87,
+      "column": 23,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "ccd7a04e7e1984419de146a5547444b8c76043ecc039f7c019760cd3da421eff",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-026",
+      "line": 88,
+      "column": 24,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "a23cfa8630e3b0c4a32b6db60cceb0fc9e1d6650ae0411b38d605555e1664391",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-027",
+      "line": 89,
+      "column": 13,
+      "rule": "invert guard",
+      "expression": "request && enable && rst_n",
+      "sha256": "d8c4ecc3715617a1b7fc02fa8acc91641c53cdb049ba7f6ad0590d5db5652da1",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=0000 vs bcf1 flags=00"
+    },
+    {
+      "id": "loader-028",
+      "line": 92,
+      "column": 47,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "03323df2eedd3813657a1e4968b41b3d85a57659f1e1ce8afc7b1e20526cdb9b",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-029",
+      "line": 93,
+      "column": 34,
+      "rule": "flip assignment bit 0",
+      "expression": "{4'd0, nibble}",
+      "sha256": "e08baec1eaa4f46b30150a2657a500d3f1d950098e845fd5b98ba955bf77c219",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=0101 vs bcf1 flags=06"
+    },
+    {
+      "id": "loader-030",
+      "line": 94,
+      "column": 38,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "7cda58b12bdebfc100a486a3cf1654eb5d81bcb410c5d1871f84d2f3270f41e4",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=0000 vs bcf1 flags=80"
+    },
+    {
+      "id": "loader-031",
+      "line": 95,
+      "column": 39,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "0f905da06f0493e77930fc1f56c2fed45ae0b35c6b743df4455aa1af37d41e2e",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-032",
+      "line": 98,
+      "column": 47,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "4fcc3d4c049dbbb02e17d2e240bb17b8c6b5836c6c2f0746a99dd2e60442108f",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-033",
+      "line": 99,
+      "column": 25,
+      "rule": "invert guard",
+      "expression": "!frame_low",
+      "sha256": "6d29261d21dd4fb8d5d53d6dac1256eac44bd6912d2a1d590eb66d48a3141e87",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=0000 vs bcf1 flags=80"
+    },
+    {
+      "id": "loader-034",
+      "line": 100,
+      "column": 38,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "cb2fa4f108a70817b779932b7776b7c68b3399c5b53728bd3b92a4db42e587b1",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-035",
+      "line": 101,
+      "column": 43,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "9c8726bb773973c33775573ea6c1bcb616615f5e320ec34698152e5dad2c4585",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-036",
+      "line": 103,
+      "column": 38,
+      "rule": "flip assignment bit 0",
+      "expression": "{nibble, frame_byte[3:0]}",
+      "sha256": "77be5337d447cf53046d261140bc07f1869e6d99d1fe6a558892355a0cd43a24",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=0101 vs bcf1 flags=06"
+    },
+    {
+      "id": "loader-037",
+      "line": 104,
+      "column": 43,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "0635c949509a50c2f11079f76a326a3ae9e13500e2fd980faf8f611d83740ac0",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=0000 vs bcf1 flags=80"
+    },
+    {
+      "id": "loader-038",
+      "line": 110,
+      "column": 47,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "e3a6040718176ab41128d4f2691a0b8ecbc906ddba08407a0fc2f5a0ee19f8c4",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-039",
+      "line": 111,
+      "column": 38,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "7927625089a83a2d4530bff500ba658b0a495d52d86a542d529f64327657d7cf",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-040",
+      "line": 112,
+      "column": 39,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "ec308824e0c18b26808ff604ae582f96149a6f80f337f781238aa5845e032d37",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-041",
+      "line": 113,
+      "column": 25,
+      "rule": "invert guard",
+      "expression": "!frame_low || !frame_high || nibble[3:2] != 0",
+      "sha256": "e317738ccd087056d9875c618fb6e5bcf23fa459ec2a2521d268b119a019f7cf",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=0000 vs bcf1 flags=80"
+    },
+    {
+      "id": "loader-042",
+      "line": 114,
+      "column": 38,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "12e8854c54f40d44a438140d2f54da5a0bebc15da087bcb7a0e0cf4684fc4891",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-043",
+      "line": 117,
+      "column": 33,
+      "rule": "invert guard",
+      "expression": "running || (frame_byte >> PROGRAM_ADDRESS_BITS) != 0",
+      "sha256": "fe33c57fcca74503be4090db6d1414c9f920c853a45015459fa1ac59600c9771",
+      "detected_by": "public",
+      "symptom": "fixture assertion: write           0"
+    },
+    {
+      "id": "loader-044",
+      "line": 117,
+      "column": 100,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "8277c192bb863efedc6f9fc7d43e18c29ef2e2be3308e57f1f5d1b44890df9af",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-045",
+      "line": 119,
+      "column": 48,
+      "rule": "flip assignment bit 0",
+      "expression": "{{(PROGRAM_ADDRESS_BITS-7){1'b0}}, frame_byte}",
+      "sha256": "288c815ee5ad0ebffceb474c40d10437c305a3d5fe7c099b235d5801ca3c67fe",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=cf3f vs 7100 flags=07"
+    },
+    {
+      "id": "loader-046",
+      "line": 120,
+      "column": 47,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "7eb3c4b9dbd3b349c324bbe4b824479e3c11fb7c5e402e63307c0635edd565bc",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-047",
+      "line": 124,
+      "column": 33,
+      "rule": "invert guard",
+      "expression": "running && !paused",
+      "sha256": "7fcfa71997cd2748b54f0cc9273105f513cec0d2051f74ac48e9918f5e6b7fab",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=0000 vs 0000 flags=80"
+    },
+    {
+      "id": "loader-048",
+      "line": 124,
+      "column": 66,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "0a93c47a9c7f605c8042e5730ed5d71206b22b30c1c37e08f8d8634971d45711",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-049",
+      "line": 126,
+      "column": 44,
+      "rule": "flip assignment bit 0",
+      "expression": "frame_byte",
+      "sha256": "c0907369a90075caf05d81e865d99a1e50dbd1c6d966d8eb8e85bf38b503c2bf",
+      "detected_by": "public",
+      "symptom": "fixture assertion: 513th sequential word accepted"
+    },
+    {
+      "id": "loader-050",
+      "line": 127,
+      "column": 47,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "34ec981d7b65041082a582eef6c547eafdf4fa5179187556fd08b8795dd1fcf5",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=0000 vs 0000 flags=80"
+    },
+    {
+      "id": "loader-051",
+      "line": 131,
+      "column": 33,
+      "rule": "invert guard",
+      "expression": "running || !staged_valid || load_address[PROGRAM_ADDRESS_BITS]",
+      "sha256": "46c937a91618cd187bd3fae8ad2ac695db6e2fa17b59b571bf79e45a5011203e",
+      "detected_by": "public",
+      "symptom": "fixture assertion: write           0"
+    },
+    {
+      "id": "loader-052",
+      "line": 132,
+      "column": 46,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "749a75b6cfae017cd92c9c78a7f054c90301903a627ace6f28a35f8248c0678a",
+      "detected_by": "public",
+      "symptom": "fixture assertion: 513th sequential word accepted"
+    },
+    {
+      "id": "loader-053",
+      "line": 134,
+      "column": 49,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "c61f159a6f7481cb0c88b37338d4d76712e931f4609fa81f0c58d022bc14a3bb",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=0000 vs 30ff flags=04"
+    },
+    {
+      "id": "loader-054",
+      "line": 135,
+      "column": 47,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "aa8a5efe93ed5fca67c8671db9b9a6c62adfb29d014a6fac495ef300a5ca5da6",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-055",
+      "line": 136,
+      "column": 48,
+      "rule": "flip assignment bit 0",
+      "expression": "load_address + 1'b1",
+      "sha256": "45200f251f18147c7a0bf875cbd916271ed5568a7457d58d414bb9769890ecac",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=0000 vs 7100 flags=05"
+    },
+    {
+      "id": "loader-056",
+      "line": 142,
+      "column": 44,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "89b658900e83d1eb0b12c79d90f7bdacd16eac41ff4a060674b1104b144c857b",
+      "detected_by": "public",
+      "symptom": "fixture assertion: invalid route"
+    },
+    {
+      "id": "loader-057",
+      "line": 143,
+      "column": 50,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "57cc818d713e0b0e8fc3fa84e0894331025536052cca1dca3049c8d83246d84a",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=0000 vs 30ff flags=80"
+    },
+    {
+      "id": "loader-058",
+      "line": 144,
+      "column": 59,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "82a44ce66e568953310806bfc3dc0204e80015bade0087f4eecc4555b0179a3e",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-059",
+      "line": 145,
+      "column": 54,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "f2dc0b7fedb863d9406f6c04494ed9e65fb0374e21766293080d63378d9ac727",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-060",
+      "line": 146,
+      "column": 57,
+      "rule": "flip assignment bit 0",
+      "expression": "route_active",
+      "sha256": "826c127beddad3de3ce5d4ed418a3226f45d558eefd7883d483f7c2a58a85718",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-061",
+      "line": 149,
+      "column": 41,
+      "rule": "invert guard",
+      "expression": "running || loader_error",
+      "sha256": "b867a5462b9c5ce9200db01d78280dbd05e5567aa651956be0b4aa1ef5cddd6f",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "loader-062",
+      "line": 149,
+      "column": 79,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "4d536302cc75900fbd34980af02ec1af7c416f2cea2409055530f91b91c9692f",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-063",
+      "line": 151,
+      "column": 49,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "ff8a1595a0c5c0e44027861020400f02c1079c8052aad7ab8be0e5edbbcf9d6b",
+      "detected_by": "public",
+      "symptom": "fixture assertion: did not pause in upper page"
+    },
+    {
+      "id": "loader-064",
+      "line": 152,
+      "column": 63,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "f319c22fd01e0f2447f4c294b044f11c47d1d56f6ef74dd40ee08accdbfb5f77",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-065",
+      "line": 153,
+      "column": 58,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "3ab87e7763d8ea3e31baa6885f76609c63839220a6cb0c2e93aaefce57b7e24a",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-066",
+      "line": 157,
+      "column": 41,
+      "rule": "invert guard",
+      "expression": "running",
+      "sha256": "1e4c522d875f83dd93ba5dd8292716d0ab5a6459dfcab392853ce83a0ba3f57f",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=bcf1 vs bcf1 flags=86"
+    },
+    {
+      "id": "loader-067",
+      "line": 157,
+      "column": 63,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "851bdcc0c7299d9a9fcaf001feb87d0117b11be4522c041b2f6456d8e76e1d7c",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-068",
+      "line": 159,
+      "column": 57,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "3b2fcf2b906fda92a26ad0111201e6707403df7891dd3fdb39d3395760a8e07b",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=d000 vs 0000 flags=06"
+    },
+    {
+      "id": "loader-069",
+      "line": 160,
+      "column": 56,
+      "rule": "flip assignment bit 0",
+      "expression": "{(PROGRAM_ADDRESS_BITS+1){1'b0}}",
+      "sha256": "5de0ba4466c9adb16b763c7b3c32b066b9c2fca07b155f3a6b1f8f0f2619c9ed",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          2 op=00000026 data=0000 vs 12b6 flags=04"
+    },
+    {
+      "id": "loader-070",
+      "line": 161,
+      "column": 52,
+      "rule": "flip assignment bit 0",
+      "expression": "8'd0",
+      "sha256": "c2e5528095047d57b94aa67c64ee61f61315e8785f26dfbbcdebd7b0db3932f6",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-071",
+      "line": 162,
+      "column": 55,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "98aa43a6e4ab8555592284f5588bd3b743a298001d87686002581402e31a8b72",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-072",
+      "line": 163,
+      "column": 54,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "397350fea0106a600fb82691a9728d41608dc5cdf5aaa53a37825fb57338c9cb",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=bcf1 vs bcf1 flags=86"
+    },
+    {
+      "id": "loader-073",
+      "line": 164,
+      "column": 57,
+      "rule": "flip assignment bit 0",
+      "expression": "8'd0",
+      "sha256": "95aa940e6ca6135fd60a643beb7fab81c42cf0aebf2c08a7a6d27f8a6974fb7a",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-074",
+      "line": 165,
+      "column": 63,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "c1327cc7bd3fda475553aa7f9628f5ae565786a0884a5a7db06b408764b9bee8",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-075",
+      "line": 166,
+      "column": 58,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "1ef5c1a0c02da2e427bc6a94296495a5c01570fa580042208f8d013ac8e3b5d0",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-076",
+      "line": 167,
+      "column": 61,
+      "rule": "flip assignment bit 0",
+      "expression": "route_active",
+      "sha256": "6c947ed7adba31149e519a74e83bf7944f03d2042a53cfb108729068dca46fa1",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-077",
+      "line": 171,
+      "column": 41,
+      "rule": "invert guard",
+      "expression": "running && !paused",
+      "sha256": "e8ecf93f9be428e897521b7d2000deddb4a42f092610ad0d1f90bc86899db75b",
+      "detected_by": "public",
+      "symptom": "fixture assertion: e=0 received=00 expected=02"
+    },
+    {
+      "id": "loader-078",
+      "line": 171,
+      "column": 74,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "fed5e75a89fb5b04112e714a968e71608f15be9e0c1dae7558417bb3095f8eaf",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-079",
+      "line": 173,
+      "column": 57,
+      "rule": "flip assignment bit 0",
+      "expression": "received",
+      "sha256": "89e00b3affdf85e2682d723ccfa251bdb7e28e77b8810a7ffd6f29b2cbac1ea8",
+      "detected_by": "public",
+      "symptom": "fixture assertion: e=0 received=03 expected=02"
+    },
+    {
+      "id": "loader-080",
+      "line": 174,
+      "column": 63,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "740f02025bd06581b9800c8bfbfb7ddf0fdcac70bc28dd236836e19d280a2ebb",
+      "detected_by": "public",
+      "symptom": "fixture assertion: e=0 received=00 expected=02"
+    },
+    {
+      "id": "loader-081",
+      "line": 175,
+      "column": 58,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "ab7480381cf31bdb2a6455a4f7ef1068044bb2c88144ea278f12caf259af57d0",
+      "detected_by": "public",
+      "symptom": "fixture assertion: e=0 received=00 expected=02"
+    },
+    {
+      "id": "loader-082",
+      "line": 179,
+      "column": 41,
+      "rule": "invert guard",
+      "expression": "(running && !paused) || !snapshot_valid",
+      "sha256": "fd9fa3c5ce4c358f9d83a9162ddabdf71bca70678a74216611434a3428c906fe",
+      "detected_by": "public",
+      "symptom": "fixture assertion: e=0 received=22 expected=02"
+    },
+    {
+      "id": "loader-083",
+      "line": 180,
+      "column": 54,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "26b57782691c3d4c2f266a81e0e1e25e3a66befd622e316b4c07f80bf95e2751",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-084",
+      "line": 181,
+      "column": 59,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "9c561e6e25beef921b9997b9cfbf423c1965df6e7227663a7483085dd6867763",
+      "detected_by": "public",
+      "symptom": "fixture assertion: e=0 received=22 expected=02"
+    },
+    {
+      "id": "loader-085",
+      "line": 184,
+      "column": 41,
+      "rule": "invert guard",
+      "expression": "!paused || loader_error",
+      "sha256": "b2dceca115891bbafde3bb2abeb5d6318507c143fa3722adce889f84252e47aa",
+      "detected_by": "public",
+      "symptom": "fixture assertion: upper-page PC resume failed"
+    },
+    {
+      "id": "loader-086",
+      "line": 184,
+      "column": 79,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "27af7b9e81d4850560d7bd4b39201b72250eec73c64cea1e5481c229c050b795",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-087",
+      "line": 186,
+      "column": 60,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "904ccf9789cba4ec10cfb0bda87c3367153f5987054e37a1d2c1e096d0c21df8",
+      "detected_by": "public",
+      "symptom": "fixture assertion: fall-through past 511 failed to fault"
+    },
+    {
+      "id": "loader-088",
+      "line": 187,
+      "column": 63,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "989997057d6ee4a7454328474b5dc66796d9e2dae671c4b67924afe5a3c35858",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-089",
+      "line": 188,
+      "column": 58,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "0132472dc87768fc5ba1303a3b0367bb2b6468788a58c457cb254c25795e53dc",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-090",
+      "line": 192,
+      "column": 41,
+      "rule": "invert guard",
+      "expression": "!paused || loader_error || !staged_valid || (frame_byte == 8'h28 && !SRAM_PROGRAM) || (frame_byte == 7 && (staged_low >> PROGRAM_ADDRESS_BITS) != 0) || (frame_byte == 8 && staged_low == 0)",
+      "sha256": "13e9c52cfc2a873b386f72b568d974df91c95bf37729e46c4ae56fb8dde3e336",
+      "detected_by": "public",
+      "symptom": "fixture assertion: upper-page PC resume failed"
+    },
+    {
+      "id": "loader-091",
+      "line": 196,
+      "column": 54,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "3b69ff63d26f094f11ead6c8b88275b6bc5cf45ed5982ea638edbe0cdc9b1232",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-092",
+      "line": 198,
+      "column": 52,
+      "rule": "flip assignment bit 0",
+      "expression": "frame_byte == 6",
+      "sha256": "f42ef85941c8a6e443e61410846cec146b7ebf237d85171769f9f523684bd061",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-093",
+      "line": 199,
+      "column": 52,
+      "rule": "flip assignment bit 0",
+      "expression": "frame_byte == 7 || pc_upper_page",
+      "sha256": "661ac0c42001bc7df597468fb1d4620fbae7ad8e0058aa71d30ede53e91dbf17",
+      "detected_by": "public",
+      "symptom": "fixture assertion: upper-page PC resume failed"
+    },
+    {
+      "id": "loader-094",
+      "line": 200,
+      "column": 55,
+      "rule": "flip assignment bit 0",
+      "expression": "frame_byte == 8",
+      "sha256": "3a5a69b3eaad8d1a72060ea8bd6b5f0acd4a81e4eaa31d5b5bebf4e2ca505572",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-095",
+      "line": 201,
+      "column": 55,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "d83643ec6a58236c699ff8c111570898864b53146bd323888c6df4cd6ef022b3",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-096",
+      "line": 207,
+      "column": 51,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "f9279ff1f9d7cf6171bf33602330e6a7426875c3da7bcce298aa6b616f090007",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-097",
+      "line": 208,
+      "column": 41,
+      "rule": "invert guard",
+      "expression": "running || !staged_valid || staged_low[7:4] != 0",
+      "sha256": "6360a16c384b388f708c2b46cf7196f7ab51ef06dbe67fca267012b34614f7fb",
+      "detected_by": "public",
+      "symptom": "fixture assertion: invalid route"
+    },
+    {
+      "id": "loader-098",
+      "line": 209,
+      "column": 54,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "279ea9168a53bb0fa057b67f508606aeaa8278aed2d278f71a956e84bb938ac6",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-099",
+      "line": 211,
+      "column": 41,
+      "rule": "flip assignment bit 0",
+      "expression": "staged_low[3:0]",
+      "sha256": "4a67460d944d43a8e33d5794fdbe0e3d9232b8bd9685ff8ebbd926e8a5bf0bcd",
+      "detected_by": "public",
+      "symptom": "fixture assertion: route readback"
+    },
+    {
+      "id": "loader-100",
+      "line": 217,
+      "column": 41,
+      "rule": "invert guard",
+      "expression": "running || loader_error || route_conflict",
+      "sha256": "25977defeda018b477d84ee97d499fe22f197f5bfff7a7ab4d51a354d277c8cd",
+      "detected_by": "public",
+      "symptom": "fixture assertion: accepted conflicting route"
+    },
+    {
+      "id": "loader-101",
+      "line": 218,
+      "column": 54,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "adae62cf075d64626dbb559284442f45c1180032e32bc91d522b91e3639b6bee",
+      "detected_by": "public",
+      "symptom": "fixture assertion: accepted conflicting route"
+    },
+    {
+      "id": "loader-102",
+      "line": 220,
+      "column": 61,
+      "rule": "flip assignment bit 0",
+      "expression": "route_shadow",
+      "sha256": "3aa1fd38b7efe5cbb65a4b810573c9055ff4b85183400a70b4142f5aa5b93aaa",
+      "detected_by": "public",
+      "symptom": "fixture assertion: route readback"
+    },
+    {
+      "id": "loader-103",
+      "line": 221,
+      "column": 56,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "35838d0960b568cd44a083826b502fad006952d26d2c07034fa9d44d44470aff",
+      "detected_by": "public",
+      "symptom": "fixture assertion: invalid route"
+    },
+    {
+      "id": "loader-104",
+      "line": 228,
+      "column": 66,
+      "rule": "flip assignment bit 0",
+      "expression": "16'hbcf1",
+      "sha256": "b66486b7c1ad867f1a5ae89901c60cad6d6a30799fc50adf3c62cba1de193346",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=bcf0 vs bcf1 flags=06"
+    },
+    {
+      "id": "loader-105",
+      "line": 229,
+      "column": 66,
+      "rule": "flip assignment bit 0",
+      "expression": "QUAD ? 16'h0101 : 16'h0100",
+      "sha256": "1de08bbf5204736a743dbc73138e148b1c4857fd2a52aca739996dd3092ae9a5",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000021 data=0100 vs 0101 flags=06"
+    },
+    {
+      "id": "loader-106",
+      "line": 230,
+      "column": 66,
+      "rule": "flip assignment bit 0",
+      "expression": "QUAD ? 16'h0007 : SRAM_PROGRAM ? 16'h0005 : EXTENDED_PROGRAM ? 16'h0004 : 16'h0003",
+      "sha256": "009ae664d55e5d01590bae37fd7265001c3f4a70542f61c6a1a860180ab7edf3",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000022 data=0006 vs 0007 flags=06"
+    },
+    {
+      "id": "loader-107",
+      "line": 231,
+      "column": 66,
+      "rule": "flip assignment bit 0",
+      "expression": "QUAD ? 16'h03ff : SRAM_PROGRAM ? 16'h00ff : EXTENDED_PROGRAM ? 16'h007f : 16'h003f",
+      "sha256": "68de164939739d1a1d2bee64fc5db204f3f75a904162f212bb4d892297d7939d",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000023 data=03fe vs 03ff flags=06"
+    },
+    {
+      "id": "loader-108",
+      "line": 232,
+      "column": 66,
+      "rule": "flip assignment bit 0",
+      "expression": "PROGRAM_WORDS",
+      "sha256": "a4a8f79caee2a814a2db413d497f98f93f15068a076554431ee899c394503475",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000024 data=0201 vs 0200 flags=06"
+    },
+    {
+      "id": "loader-109",
+      "line": 233,
+      "column": 68,
+      "rule": "flip assignment bit 0",
+      "expression": "QUAD ? 16'h0701 : SRAM_PROGRAM ? 16'h0501 : EXTENDED_PROGRAM ? 16'h0005 : 16'h0004",
+      "sha256": "90abfaa0ca76220063915c8756e52284007693c89beb08542f9f42b6b22330e9",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000025 data=0700 vs 0701 flags=06"
+    },
+    {
+      "id": "loader-110",
+      "line": 235,
+      "column": 63,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "28b8a897d979eba31d50837955961b885f211058a6adca511fec4cda35c5eaf3",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=0000 vs bcf1 flags=00"
+    },
+    {
+      "id": "loader-111",
+      "line": 236,
+      "column": 66,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "70381791f07c797c4961d3bc6f2eb895a2b5f7fd313d8594c1dfefcae3e3908d",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=bcf1 vs bcf1 flags=04"
+    },
+    {
+      "id": "loader-112",
+      "line": 240,
+      "column": 41,
+      "rule": "invert guard",
+      "expression": "!SRAM_PROGRAM || running || loader_error || !staged_valid",
+      "sha256": "6b25af1351f0ba57792cd3f4c3b81d23de06ae1194e2c359d062b3838302d885",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=0000 vs 0000 flags=80"
+    },
+    {
+      "id": "loader-113",
+      "line": 241,
+      "column": 54,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "8a7e4c6d8da0a92d7fec6b94deb743bb036f6ddc3c578c299a504fc83fc5ecae",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-114",
+      "line": 243,
+      "column": 56,
+      "rule": "flip assignment bit 0",
+      "expression": "{2'b01, staged_low}",
+      "sha256": "4f52b72a01594775a57117f9d28b6e4717af10f1a0be1a18eec95d1a32dd460b",
+      "detected_by": "public",
+      "symptom": "fixture assertion: 513th sequential word accepted"
+    },
+    {
+      "id": "loader-115",
+      "line": 244,
+      "column": 55,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "ecaccd491509fe81a909e4be4cc7a31e457ccff478cc9e5783e609b927d9de63",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-116",
+      "line": 248,
+      "column": 41,
+      "rule": "invert guard",
+      "expression": "running || loader_error || load_address[PROGRAM_ADDRESS_BITS]",
+      "sha256": "28456f18295b6eb514c4f1d05ec15439deef30e829e674a9c02a857c8f287783",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=0000 vs 0000 flags=80"
+    },
+    {
+      "id": "loader-117",
+      "line": 249,
+      "column": 54,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "5775d0dc622e82dd900f1723db8305331e52a6b67f1283aade6ef99cbde15d1a",
+      "detected_by": "readback",
+      "symptom": "fixture assertion: 32 failed snapshots in 96 cases"
+    },
+    {
+      "id": "loader-118",
+      "line": 254,
+      "column": 56,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "75e1d39c062217bfd2340244bf7003e2d6cb56575481864ef6c5a039484cd4c4",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=0000 vs 0000 flags=00"
+    },
+    {
+      "id": "loader-119",
+      "line": 257,
+      "column": 55,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "fb8f9b1be460076443b53cee0a74554294718bfcb35c486dd81523aed3e07b34",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-120",
+      "line": 263,
+      "column": 25,
+      "rule": "invert guard",
+      "expression": "nibble > 10",
+      "sha256": "60b053852d63f6bb3f7f39475660f998e03300fd38777f6f7b37750ea1b4bbcf",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=0000 vs bcf1 flags=80"
+    },
+    {
+      "id": "loader-121",
+      "line": 264,
+      "column": 38,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b1",
+      "sha256": "4354d2bcb7b33684918c29d8364a0f16ebaadb7e47d80cb4b1091d867eb4780c",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-122",
+      "line": 265,
+      "column": 51,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "54dcebeac7c8f1e5971fda7fc09689a24c556c74ae2f07d1fab41c84f1b893be",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-123",
+      "line": 266,
+      "column": 49,
+      "rule": "flip assignment bit 0",
+      "expression": "nibble",
+      "sha256": "b9022fdd742c3d515c95936f24eec4c4a0521eadfd54274f632ea5dc432a2072",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=cb1f vs bcf1 flags=00"
+    },
+    {
+      "id": "loader-124",
+      "line": 273,
+      "column": 13,
+      "rule": "invert guard",
+      "expression": "!rst_n || !enable",
+      "sha256": "f2c1669f739ce1bbfe9b7f47f325a497fae14d349cbba840c0ce010277c42426",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=0000 vs bcf1 flags=00"
+    },
+    {
+      "id": "loader-125",
+      "line": 274,
+      "column": 27,
+      "rule": "flip assignment bit 0",
+      "expression": "8'd0",
+      "sha256": "9c1ded0ffac14056a3a1d4d6721983e535b6f4d280c10ab62106e34993be911b",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-126",
+      "line": 275,
+      "column": 26,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "e5798c05416972f28065cb94c1d4e3cdba06be9ba8416e9770b2cb5263fe2ca5",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-127",
+      "line": 276,
+      "column": 27,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "f4ecef6cc232bf15ae706a77e497fc70b129f5b5f37ecf2c08eed8a9cff89368",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-128",
+      "line": 277,
+      "column": 29,
+      "rule": "flip assignment bit 0",
+      "expression": "{(PROGRAM_ADDRESS_BITS+1){1'b0}}",
+      "sha256": "c441820e956770aedb9bd2e02048bd25a14ee1a7f5269a06a660538211b1e6af",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-129",
+      "line": 278,
+      "column": 27,
+      "rule": "flip assignment bit 0",
+      "expression": "8'd0",
+      "sha256": "f166e11ef5ade7f2553b1a4f26b34f009e04268aa08e2268e2072f35fad920e4",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-130",
+      "line": 279,
+      "column": 29,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "38847896667717c8128a8bf2bce1547c7ad123f61bc2c78c7d8edbd87f7c62df",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-131",
+      "line": 280,
+      "column": 29,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "d91309d0e5e5727143a049df987ef68108d4eb7618a97bcb37a330cf767e6c10",
+      "detected_by": "execution",
+      "symptom": "fixture assertion: invalid route"
+    },
+    {
+      "id": "loader-132",
+      "line": 281,
+      "column": 25,
+      "rule": "flip assignment bit 0",
+      "expression": "8'd0",
+      "sha256": "2e67a1ef0387cbb54f4168990dd6c87851154ce4ce8b5f8e41b3182701940125",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-133",
+      "line": 282,
+      "column": 31,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "7bdb78efd790291155cdebd9c129e6831f7722f88a419a3dafe0ce5fca8d6af5",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-134",
+      "line": 283,
+      "column": 26,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "104408d0145419614b9aa6575d7ea2c23be5cf7fd2f37a18d60d03e3a0e0d6ed",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-135",
+      "line": 284,
+      "column": 28,
+      "rule": "flip assignment bit 0",
+      "expression": "4'd0",
+      "sha256": "33060e84ab6a589b534c25f7904b3f4927343e528ebef37b7b01a4f727709b0d",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-136",
+      "line": 285,
+      "column": 36,
+      "rule": "flip assignment bit 0",
+      "expression": "16'd0",
+      "sha256": "78e4881a232fd63d77d05a48f87a42a3ec3cec459dbf6bd8daa1b4f0791e5e20",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-137",
+      "line": 286,
+      "column": 35,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "ab7bc8851818cef88681c143cecf8deedba5942cda8dda60b4c989153a6e4559",
+      "detected_by": "boundaries",
+      "symptom": "fixture assertion: stale snapshot after reset/disable"
+    },
+    {
+      "id": "loader-138",
+      "line": 287,
+      "column": 38,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "7669053b71f30a3a350662a9992008b9c20c93095cd6b686795eab90e1b9c618",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-139",
+      "line": 288,
+      "column": 33,
+      "rule": "flip assignment bit 0",
+      "expression": "4'd0",
+      "sha256": "a41211e6505f14e994bad81eac60726111d5748e9b45ea3372442c572f2bbf7d",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-140",
+      "line": 289,
+      "column": 29,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "03ad56b7be8ac5f5d3e77f7f9db0a2669784fac1e4d3d9572167a72dc79964d9",
+      "detected_by": "boundaries",
+      "symptom": "fixture assertion: stale snapshot after reset/disable"
+    },
+    {
+      "id": "loader-141",
+      "line": 290,
+      "column": 29,
+      "rule": "flip assignment bit 0",
+      "expression": "DEFAULT_ROUTE",
+      "sha256": "f7d479110910e66f6d99a6e3d46bc4fc62bd5d6f9938dab706f62e2b9e2c5a3d",
+      "detected_by": "public",
+      "symptom": "fixture assertion: rejected route altered owner"
+    },
+    {
+      "id": "loader-142",
+      "line": 291,
+      "column": 29,
+      "rule": "flip assignment bit 0",
+      "expression": "DEFAULT_ROUTE",
+      "sha256": "6b8f2e87462b9139e5ca34352658b9cf9b672100417be6257d7282df73f154de",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-143",
+      "line": 292,
+      "column": 22,
+      "rule": "invert guard",
+      "expression": "read_pending",
+      "sha256": "a924741801b148ffb6718d6ad91048309e61099114257aa3adbf65c8af1813b2",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=0000 vs bcf1 flags=00"
+    },
+    {
+      "id": "loader-144",
+      "line": 293,
+      "column": 29,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "d262da8bdaf4ddcdf517e673a300f64cb1f29a27aa298c2b3744487bc45f5372",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=2222 vs 0000 flags=04"
+    },
+    {
+      "id": "loader-145",
+      "line": 294,
+      "column": 36,
+      "rule": "flip assignment bit 0",
+      "expression": "program_read_data",
+      "sha256": "6b1c36a247d1f55ac2dc685db3d5d3a846558a6e700280fd56e0e163c55215d3",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=0001 vs 0000 flags=04"
+    },
+    {
+      "id": "loader-146",
+      "line": 295,
+      "column": 35,
+      "rule": "flip assignment bit 0",
+      "expression": "diagnostic_state == engine_state",
+      "sha256": "4ca98e715bec505adc0351ebb7b5e7d8bcb9404f474618eed495456212a50a38",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=0000 vs 0000 flags=00"
+    },
+    {
+      "id": "loader-147",
+      "line": 296,
+      "column": 38,
+      "rule": "flip assignment bit 0",
+      "expression": "program_read_valid",
+      "sha256": "a73c928c58a345df0a56070a7dfe41cd2986969d0f8b01338b1e0a04badc658c",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=0000 vs 0000 flags=06"
+    },
+    {
+      "id": "loader-148",
+      "line": 297,
+      "column": 22,
+      "rule": "invert guard",
+      "expression": "request",
+      "sha256": "9bba366297111265d916b043ab3b83117dbefff444813ade3bec422751700d7a",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=0000 vs bcf1 flags=00"
+    },
+    {
+      "id": "loader-149",
+      "line": 298,
+      "column": 29,
+      "rule": "flip assignment bit 0",
+      "expression": "request_read",
+      "sha256": "f6ed238bb72e0d96ad745dbe782ef8e07458c4c318a825b04937cc86a8c30432",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=0000 vs bcf1 flags=04"
+    },
+    {
+      "id": "loader-150",
+      "line": 299,
+      "column": 27,
+      "rule": "flip assignment bit 0",
+      "expression": "frame_next",
+      "sha256": "f3a523d05651a16cdf86728b69657451ef282ef34b6268f3a285aa54d4dd5524",
+      "detected_by": null,
+      "symptom": null
+    },
+    {
+      "id": "loader-151",
+      "line": 300,
+      "column": 26,
+      "rule": "flip assignment bit 0",
+      "expression": "frame_low_next",
+      "sha256": "2385431f94999047e1368996562e6f4b7585006a44e88bd2e28ab8b99cce846f",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=0000 vs bcf1 flags=80"
+    },
+    {
+      "id": "loader-152",
+      "line": 301,
+      "column": 27,
+      "rule": "flip assignment bit 0",
+      "expression": "frame_high_next",
+      "sha256": "a495cc226bd47c6b1cd5ae385bcc442519d5ba93079d2029e0c0339e3dcce16e",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=0000 vs bcf1 flags=80"
+    },
+    {
+      "id": "loader-153",
+      "line": 302,
+      "column": 29,
+      "rule": "flip assignment bit 0",
+      "expression": "address_next",
+      "sha256": "52cd1da5b1e7503e415e805a0c32d59caeee6aec927ce15c08cb0dcf40ed163e",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=xxxx vs 30ff flags=06"
+    },
+    {
+      "id": "loader-154",
+      "line": 303,
+      "column": 27,
+      "rule": "flip assignment bit 0",
+      "expression": "low_next",
+      "sha256": "cbfc2c338c679f5ec1e0f849a4834de5a9ea7cd9179add53ae3ab085bbb59984",
+      "detected_by": "public",
+      "symptom": "fixture assertion: 513th sequential word accepted"
+    },
+    {
+      "id": "loader-155",
+      "line": 304,
+      "column": 29,
+      "rule": "flip assignment bit 0",
+      "expression": "staged_next",
+      "sha256": "13b5766edb0e7fcf9386eb19ae2eaabd0be88cdf8eceed0d9a6761fee4012319",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=0000 vs 0000 flags=80"
+    },
+    {
+      "id": "loader-156",
+      "line": 305,
+      "column": 29,
+      "rule": "flip assignment bit 0",
+      "expression": "error_next",
+      "sha256": "230ff8e2b9ea34506fd90b26428ffbebdac6bda34a389f4ef366eeaa7bdff3b7",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=bcf1 vs bcf1 flags=86"
+    },
+    {
+      "id": "loader-157",
+      "line": 306,
+      "column": 25,
+      "rule": "flip assignment bit 0",
+      "expression": "snapshot_next",
+      "sha256": "c421afa10734b282c65872df7ef767b6c9ff6a60adbb29d83a72bef86a59db3d",
+      "detected_by": "public",
+      "symptom": "fixture assertion: e=0 received=03 expected=02"
+    },
+    {
+      "id": "loader-158",
+      "line": 307,
+      "column": 31,
+      "rule": "flip assignment bit 0",
+      "expression": "snapshot_valid_next",
+      "sha256": "6a3cc84ee3dd31e69f87b51dd7b9b105dbdd8a0f10ab672295bca53f7789e0cd",
+      "detected_by": "public",
+      "symptom": "fixture assertion: e=0 received=20 expected=02"
+    },
+    {
+      "id": "loader-159",
+      "line": 308,
+      "column": 26,
+      "rule": "flip assignment bit 0",
+      "expression": "read_high_next",
+      "sha256": "523d95d1038ba204a87b78b7aecfdca5af468dbf179aa38121a11c4cd3b16f39",
+      "detected_by": "public",
+      "symptom": "fixture assertion: e=0 received=20 expected=02"
+    },
+    {
+      "id": "loader-160",
+      "line": 309,
+      "column": 28,
+      "rule": "flip assignment bit 0",
+      "expression": "read_select_next",
+      "sha256": "19f67b676d6b253052faa2fdc9ce83ffa53525ba403fc155eff3a2af3742f0a6",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=cb1f vs bcf1 flags=00"
+    },
+    {
+      "id": "loader-161",
+      "line": 310,
+      "column": 36,
+      "rule": "flip assignment bit 0",
+      "expression": "diagnostic_next",
+      "sha256": "25760c83136c45f4138c0b8182e18a8c3d563c04d087e81d764f7479ecb56a63",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=0001 vs 0000 flags=04"
+    },
+    {
+      "id": "loader-162",
+      "line": 311,
+      "column": 35,
+      "rule": "flip assignment bit 0",
+      "expression": "diagnostic_present_next",
+      "sha256": "62af51652456511d5207e8003f3dbf0fbb5198a2a530058d2762cf650bc4ef47",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=0c01 vs bcf1 flags=06"
+    },
+    {
+      "id": "loader-163",
+      "line": 312,
+      "column": 38,
+      "rule": "flip assignment bit 0",
+      "expression": "diagnostic_word_valid_next",
+      "sha256": "4e97c5a4107f889261859b1309f55d413f7718f3f407cf457c195d07cd874552",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000026 data=0000 vs 0000 flags=06"
+    },
+    {
+      "id": "loader-164",
+      "line": 313,
+      "column": 33,
+      "rule": "flip assignment bit 0",
+      "expression": "engine_state",
+      "sha256": "a720ecc7ef5cb6ee9ff073cc59e5abf535e6d8343957e44d8456849aa61cf969",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=0000 vs bcf1 flags=00"
+    },
+    {
+      "id": "loader-165",
+      "line": 314,
+      "column": 29,
+      "rule": "flip assignment bit 0",
+      "expression": "route_active_next",
+      "sha256": "6f4654f0d89f7caa3b90ea09c53f9e21ae87963d25a55bd2c878e01b64f15159",
+      "detected_by": "public",
+      "symptom": "fixture assertion: rejected route altered owner"
+    },
+    {
+      "id": "loader-166",
+      "line": 315,
+      "column": 29,
+      "rule": "flip assignment bit 0",
+      "expression": "route_shadow_next",
+      "sha256": "79e53ad9bdd6754bcaaee92dc660cec0b4b6c190914f29e2378ba2e7dce6d1ee",
+      "detected_by": "public",
+      "symptom": "fixture assertion: route readback"
+    },
+    {
+      "id": "loader-167",
+      "line": 316,
+      "column": 22,
+      "rule": "invert guard",
+      "expression": "!diagnostic_current",
+      "sha256": "85e6ddf88de68ece6f4d2906dc6ec427c9b19007eada5ef29d6c5b97ef1f9bd0",
+      "detected_by": "public",
+      "symptom": "fixture assertion: diag e=          0 op=00000020 data=0000 vs bcf1 flags=00"
+    },
+    {
+      "id": "loader-168",
+      "line": 317,
+      "column": 35,
+      "rule": "flip assignment bit 0",
+      "expression": "1'b0",
+      "sha256": "9acfdaa79094cd2b925e52d0f2d73ddbfbd7d28c501df00d9df70a4e42583be9",
+      "detected_by": "boundaries",
+      "symptom": "fixture assertion: stale snapshot after reset/disable"
+    }
+  ]
+}

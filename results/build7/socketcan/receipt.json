@@ -1,0 +1,1077 @@
+{
+  "compiled_fixture": {
+    "engine0.hex": "cef8677ca5c7290bc5736d43b4f09a286b9627d26570bdbb511a594afa074348",
+    "engine1.hex": "b6409684043d77505161c4064cc7c04aa45a75c287e97cc0cb9924bfdce3638d",
+    "engine2.hex": "941d30be29e48f36824191c2e42f8a4cf96e783a176cf200a25be21f30608798",
+    "engine3.hex": "d07d1a5f7bfee967b35d1894c7f28658adc24c75530ade6d72b220fde5d5aa3b",
+    "setup.vh": "0492d105e1dcf78a8bd265a7be7a769f145b0da4b5cd80d0e0967a2d1e733728",
+    "socket_tb.sv": "a0ad01d5b10b4dceab7660736fb6e52fcc38828dd43e9e531c1cbb51ebc2773b"
+  },
+  "delay": {
+    "adapted": "d3fbc243a56fc5dad3b27919e1625870a8b2b137a16eb11ef0c407bcdeb048d7",
+    "arcs": {
+      "INTERCONNECT": 62854,
+      "IOPATH": 87969
+    },
+    "omitted_macro_checks": [
+      266,
+      266,
+      266,
+      266,
+      266
+    ],
+    "original": "8e623712a5d5d0195eeeb3ddb32a6b1ccab7752da13a0eeae891c4d17638a9ef",
+    "skipped_sections": 3044
+  },
+  "files": {
+    "fixture/engine0.hex": "cef8677ca5c7290bc5736d43b4f09a286b9627d26570bdbb511a594afa074348",
+    "fixture/engine1.hex": "b6409684043d77505161c4064cc7c04aa45a75c287e97cc0cb9924bfdce3638d",
+    "fixture/engine2.hex": "941d30be29e48f36824191c2e42f8a4cf96e783a176cf200a25be21f30608798",
+    "fixture/engine3.hex": "d07d1a5f7bfee967b35d1894c7f28658adc24c75530ade6d72b220fde5d5aa3b",
+    "fixture/setup.vh": "0492d105e1dcf78a8bd265a7be7a769f145b0da4b5cd80d0e0967a2d1e733728",
+    "fixture/socket_tb.sv": "3485a11e4470aa587230225d42b803dbf50a9106c61740fef90df1b5ff76b6d6",
+    "gates/adapter.txt": "2a22d76e7c4858e869f87fd9e3e166a3465221738fd17cb69e48f24c2c08cdcb",
+    "gates/events.csv": "f6568449603de00af2ca89ba015d6551d289c35e3e8aa3e67e226d0b5357d066",
+    "gates/guest/guest-build.json": "7695159b776f607142de3c29c764813339949b457ccfd5c36c35de11f18dd469",
+    "gates/guest/guest.txt": "047646ffe4d179f44b293a3a294f368f90450c68fdda3b2240015fb5bd90479d",
+    "gates/guest/stream.json": "027e542508099bd25e3c7ae9b874928b35b6965a007e1aba696eb4988a86b2b2",
+    "gates/session.json": "30c3b92c245d5736a85f139b981705000b63262106f05fe290e5171151b69a3a",
+    "rtl/adapter.txt": "2a22d76e7c4858e869f87fd9e3e166a3465221738fd17cb69e48f24c2c08cdcb",
+    "rtl/events.csv": "f6568449603de00af2ca89ba015d6551d289c35e3e8aa3e67e226d0b5357d066",
+    "rtl/guest/guest-build.json": "7695159b776f607142de3c29c764813339949b457ccfd5c36c35de11f18dd469",
+    "rtl/guest/guest.txt": "047646ffe4d179f44b293a3a294f368f90450c68fdda3b2240015fb5bd90479d",
+    "rtl/guest/stream.json": "027e542508099bd25e3c7ae9b874928b35b6965a007e1aba696eb4988a86b2b2",
+    "rtl/session.json": "ae7f08ea4a22fd45321f26fe41c971b799d09b513528828265dff28769c8e33f",
+    "slow/adapter.txt": "2a22d76e7c4858e869f87fd9e3e166a3465221738fd17cb69e48f24c2c08cdcb",
+    "slow/events.csv": "5dec85c8f1631bcf7fe8bb3b31ef090e29def788c8990a1a4bdd14406c982390",
+    "slow/session.json": "dd9aecd6d6cdff525c62c28f53a3a3370ea56951eb62bb32de412946ac03fe55"
+  },
+  "fixture": {
+    "engine0.hex": "cef8677ca5c7290bc5736d43b4f09a286b9627d26570bdbb511a594afa074348",
+    "engine1.hex": "b6409684043d77505161c4064cc7c04aa45a75c287e97cc0cb9924bfdce3638d",
+    "engine2.hex": "941d30be29e48f36824191c2e42f8a4cf96e783a176cf200a25be21f30608798",
+    "engine3.hex": "d07d1a5f7bfee967b35d1894c7f28658adc24c75530ade6d72b220fde5d5aa3b",
+    "setup.vh": "0492d105e1dcf78a8bd265a7be7a769f145b0da4b5cd80d0e0967a2d1e733728",
+    "socket_tb.sv": "3485a11e4470aa587230225d42b803dbf50a9106c61740fef90df1b5ff76b6d6"
+  },
+  "inputs": {
+    "RM_IHPSG13_1P_512x16_c2_bm_bist.v": "fc8a03068bc692d3db8e836446b0376a7bbf97ef1cbfda8fd1f29d77255eba01",
+    "RM_IHPSG13_1P_core_behavioral_bm_bist.v": "d0a6258f8e9c93d1d5b1f78c0a1d66f30d28b1ad8037e5e07f53d1a4e3670b12",
+    "gates.v": "047fcf6bd3ef8f2d6a6339db3b2cca13db821759f986a7747e8d762d772112d2",
+    "sg13cmos5l_stdcell.v": "485945f1b167daa68354548f46c95bdbff7d931516fc5b4edd47f2e2cd555735",
+    "sg13cmos5l_udp.v": "5491a3edf7468792b5222e7abe057e0583a407c01b2086d4fd44a55b6cf88055",
+    "sram.v": "87427252028b2c1a5257207da37d27e108e8a64408e483fae44eb2db89e07187",
+    "tt_um_stephen_ebert_flex6.nl.v": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a"
+  },
+  "runs": {
+    "gates": {
+      "data_edges": 710,
+      "feedback_edges": 712,
+      "frames": [
+        {
+          "ack": "node",
+          "crc": "30CC",
+          "data": "92",
+          "divergence": null,
+          "id": "223",
+          "kind": "seed",
+          "start_ps": 128000000,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": null,
+          "crc": "4A98",
+          "data": "FC",
+          "divergence": null,
+          "id": "258",
+          "kind": "corrupt",
+          "start_ps": 632000000,
+          "stuff": [
+            14,
+            24
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "1F83",
+          "data": "96",
+          "divergence": 1,
+          "id": "155",
+          "kind": "race",
+          "start_ps": 1144270000,
+          "stuff": [
+            17,
+            35,
+            42
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "1ED7",
+          "data": "37",
+          "divergence": null,
+          "id": "555",
+          "kind": "node_retry",
+          "start_ps": 1695410000,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "4618",
+          "data": "33",
+          "divergence": 2,
+          "id": "555",
+          "kind": "race",
+          "start_ps": 2199630000,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "1E98",
+          "data": "16",
+          "divergence": null,
+          "id": "755",
+          "kind": "adapter_retry",
+          "start_ps": 2703630000,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "6A5D",
+          "data": "F2",
+          "divergence": 11,
+          "id": "554",
+          "kind": "race",
+          "start_ps": 3207870000,
+          "stuff": [
+            15,
+            24
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "640B",
+          "data": "B3",
+          "divergence": null,
+          "id": "555",
+          "kind": "node_retry",
+          "start_ps": 3751010000,
+          "stuff": [
+            17,
+            38
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "363C",
+          "data": "57",
+          "divergence": 2,
+          "id": "555",
+          "kind": "race",
+          "start_ps": 4263230000,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "59D2",
+          "data": "40",
+          "divergence": null,
+          "id": "655",
+          "kind": "adapter_retry",
+          "start_ps": 4767230000,
+          "stuff": [
+            17,
+            27
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "263D",
+          "data": "95",
+          "divergence": 3,
+          "id": "455",
+          "kind": "race",
+          "start_ps": 5279470000,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "2C3D",
+          "data": "E5",
+          "divergence": null,
+          "id": "555",
+          "kind": "node_retry",
+          "start_ps": 5814610000,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "4D2A",
+          "data": "30",
+          "divergence": 2,
+          "id": "555",
+          "kind": "race",
+          "start_ps": 6318830000,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "7696",
+          "data": "07",
+          "divergence": null,
+          "id": "755",
+          "kind": "adapter_retry",
+          "start_ps": 6822830000,
+          "stuff": [
+            17,
+            25,
+            30
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "36A2",
+          "data": "15",
+          "divergence": 1,
+          "id": "155",
+          "kind": "race",
+          "start_ps": 7343070000,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "0C05",
+          "data": "A2",
+          "divergence": null,
+          "id": "555",
+          "kind": "node_retry",
+          "start_ps": 7878210000,
+          "stuff": [
+            17,
+            38
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "6F39",
+          "data": "B0",
+          "divergence": 2,
+          "id": "555",
+          "kind": "race",
+          "start_ps": 8390430000,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "5DF1",
+          "data": "2C",
+          "divergence": null,
+          "id": "655",
+          "kind": "adapter_retry",
+          "start_ps": 8894430000,
+          "stuff": [
+            17,
+            39
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "3AD4",
+          "data": "2E",
+          "divergence": 11,
+          "id": "554",
+          "kind": "race",
+          "start_ps": 9406670000,
+          "stuff": [
+            15
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "281E",
+          "data": "89",
+          "divergence": null,
+          "id": "555",
+          "kind": "node_retry",
+          "start_ps": 9941810000,
+          "stuff": [
+            17,
+            37
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "66B5",
+          "data": "8B",
+          "divergence": 2,
+          "id": "555",
+          "kind": "race",
+          "start_ps": 10454030000,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "38A8",
+          "data": "FA",
+          "divergence": null,
+          "id": "755",
+          "kind": "adapter_retry",
+          "start_ps": 10958030000,
+          "stuff": [
+            17,
+            24
+          ]
+        },
+        {
+          "ack": null,
+          "crc": "423B",
+          "data": "5F",
+          "divergence": null,
+          "id": "555",
+          "kind": "adapter_crc",
+          "start_ps": 11470270000,
+          "stuff": [
+            17,
+            28
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "423B",
+          "data": "5F",
+          "divergence": null,
+          "id": "555",
+          "kind": "node_retry",
+          "start_ps": 12010450000,
+          "stuff": [
+            17,
+            28
+          ]
+        }
+      ],
+      "max_boundary_offset_ps": 0,
+      "pins_sha256": "f6568449603de00af2ca89ba015d6551d289c35e3e8aa3e67e226d0b5357d066",
+      "rejected_edits": 6,
+      "replies": [
+        "t555137\r",
+        "t555133\r",
+        "t5551B3\r",
+        "t555157\r",
+        "t5551E5\r",
+        "t555130\r",
+        "t5551A2\r",
+        "t5551B0\r",
+        "t555189\r",
+        "t55518B\r",
+        "t55515F\r"
+      ],
+      "rows": 1480
+    },
+    "rtl": {
+      "data_edges": 710,
+      "feedback_edges": 712,
+      "frames": [
+        {
+          "ack": "node",
+          "crc": "30CC",
+          "data": "92",
+          "divergence": null,
+          "id": "223",
+          "kind": "seed",
+          "start_ps": 128000000,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": null,
+          "crc": "4A98",
+          "data": "FC",
+          "divergence": null,
+          "id": "258",
+          "kind": "corrupt",
+          "start_ps": 632000000,
+          "stuff": [
+            14,
+            24
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "1F83",
+          "data": "96",
+          "divergence": 1,
+          "id": "155",
+          "kind": "race",
+          "start_ps": 1144270000,
+          "stuff": [
+            17,
+            35,
+            42
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "1ED7",
+          "data": "37",
+          "divergence": null,
+          "id": "555",
+          "kind": "node_retry",
+          "start_ps": 1695410000,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "4618",
+          "data": "33",
+          "divergence": 2,
+          "id": "555",
+          "kind": "race",
+          "start_ps": 2199630000,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "1E98",
+          "data": "16",
+          "divergence": null,
+          "id": "755",
+          "kind": "adapter_retry",
+          "start_ps": 2703630000,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "6A5D",
+          "data": "F2",
+          "divergence": 11,
+          "id": "554",
+          "kind": "race",
+          "start_ps": 3207870000,
+          "stuff": [
+            15,
+            24
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "640B",
+          "data": "B3",
+          "divergence": null,
+          "id": "555",
+          "kind": "node_retry",
+          "start_ps": 3751010000,
+          "stuff": [
+            17,
+            38
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "363C",
+          "data": "57",
+          "divergence": 2,
+          "id": "555",
+          "kind": "race",
+          "start_ps": 4263230000,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "59D2",
+          "data": "40",
+          "divergence": null,
+          "id": "655",
+          "kind": "adapter_retry",
+          "start_ps": 4767230000,
+          "stuff": [
+            17,
+            27
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "263D",
+          "data": "95",
+          "divergence": 3,
+          "id": "455",
+          "kind": "race",
+          "start_ps": 5279470000,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "2C3D",
+          "data": "E5",
+          "divergence": null,
+          "id": "555",
+          "kind": "node_retry",
+          "start_ps": 5814610000,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "4D2A",
+          "data": "30",
+          "divergence": 2,
+          "id": "555",
+          "kind": "race",
+          "start_ps": 6318830000,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "7696",
+          "data": "07",
+          "divergence": null,
+          "id": "755",
+          "kind": "adapter_retry",
+          "start_ps": 6822830000,
+          "stuff": [
+            17,
+            25,
+            30
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "36A2",
+          "data": "15",
+          "divergence": 1,
+          "id": "155",
+          "kind": "race",
+          "start_ps": 7343070000,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "0C05",
+          "data": "A2",
+          "divergence": null,
+          "id": "555",
+          "kind": "node_retry",
+          "start_ps": 7878210000,
+          "stuff": [
+            17,
+            38
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "6F39",
+          "data": "B0",
+          "divergence": 2,
+          "id": "555",
+          "kind": "race",
+          "start_ps": 8390430000,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "5DF1",
+          "data": "2C",
+          "divergence": null,
+          "id": "655",
+          "kind": "adapter_retry",
+          "start_ps": 8894430000,
+          "stuff": [
+            17,
+            39
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "3AD4",
+          "data": "2E",
+          "divergence": 11,
+          "id": "554",
+          "kind": "race",
+          "start_ps": 9406670000,
+          "stuff": [
+            15
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "281E",
+          "data": "89",
+          "divergence": null,
+          "id": "555",
+          "kind": "node_retry",
+          "start_ps": 9941810000,
+          "stuff": [
+            17,
+            37
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "66B5",
+          "data": "8B",
+          "divergence": 2,
+          "id": "555",
+          "kind": "race",
+          "start_ps": 10454030000,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "38A8",
+          "data": "FA",
+          "divergence": null,
+          "id": "755",
+          "kind": "adapter_retry",
+          "start_ps": 10958030000,
+          "stuff": [
+            17,
+            24
+          ]
+        },
+        {
+          "ack": null,
+          "crc": "423B",
+          "data": "5F",
+          "divergence": null,
+          "id": "555",
+          "kind": "adapter_crc",
+          "start_ps": 11470270000,
+          "stuff": [
+            17,
+            28
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "423B",
+          "data": "5F",
+          "divergence": null,
+          "id": "555",
+          "kind": "node_retry",
+          "start_ps": 12010450000,
+          "stuff": [
+            17,
+            28
+          ]
+        }
+      ],
+      "max_boundary_offset_ps": 0,
+      "pins_sha256": "f6568449603de00af2ca89ba015d6551d289c35e3e8aa3e67e226d0b5357d066",
+      "rejected_edits": 6,
+      "replies": [
+        "t555137\r",
+        "t555133\r",
+        "t5551B3\r",
+        "t555157\r",
+        "t5551E5\r",
+        "t555130\r",
+        "t5551A2\r",
+        "t5551B0\r",
+        "t555189\r",
+        "t55518B\r",
+        "t55515F\r"
+      ],
+      "rows": 1480
+    },
+    "slow": {
+      "data_edges": 710,
+      "feedback_edges": 712,
+      "frames": [
+        {
+          "ack": "node",
+          "crc": "30CC",
+          "data": "92",
+          "divergence": null,
+          "id": "223",
+          "kind": "seed",
+          "start_ps": 128000000,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": null,
+          "crc": "4A98",
+          "data": "FC",
+          "divergence": null,
+          "id": "258",
+          "kind": "corrupt",
+          "start_ps": 632000000,
+          "stuff": [
+            14,
+            24
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "1F83",
+          "data": "96",
+          "divergence": 1,
+          "id": "155",
+          "kind": "race",
+          "start_ps": 1144274030,
+          "stuff": [
+            17,
+            35,
+            42
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "1ED7",
+          "data": "37",
+          "divergence": null,
+          "id": "555",
+          "kind": "node_retry",
+          "start_ps": 1695414030,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "4618",
+          "data": "33",
+          "divergence": 2,
+          "id": "555",
+          "kind": "race",
+          "start_ps": 2199634030,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "1E98",
+          "data": "16",
+          "divergence": null,
+          "id": "755",
+          "kind": "adapter_retry",
+          "start_ps": 2703634030,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "6A5D",
+          "data": "F2",
+          "divergence": 11,
+          "id": "554",
+          "kind": "race",
+          "start_ps": 3207874030,
+          "stuff": [
+            15,
+            24
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "640B",
+          "data": "B3",
+          "divergence": null,
+          "id": "555",
+          "kind": "node_retry",
+          "start_ps": 3751014030,
+          "stuff": [
+            17,
+            38
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "363C",
+          "data": "57",
+          "divergence": 2,
+          "id": "555",
+          "kind": "race",
+          "start_ps": 4263234030,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "59D2",
+          "data": "40",
+          "divergence": null,
+          "id": "655",
+          "kind": "adapter_retry",
+          "start_ps": 4767234030,
+          "stuff": [
+            17,
+            27
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "263D",
+          "data": "95",
+          "divergence": 3,
+          "id": "455",
+          "kind": "race",
+          "start_ps": 5279474030,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "2C3D",
+          "data": "E5",
+          "divergence": null,
+          "id": "555",
+          "kind": "node_retry",
+          "start_ps": 5814614030,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "4D2A",
+          "data": "30",
+          "divergence": 2,
+          "id": "555",
+          "kind": "race",
+          "start_ps": 6318834030,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "7696",
+          "data": "07",
+          "divergence": null,
+          "id": "755",
+          "kind": "adapter_retry",
+          "start_ps": 6822834030,
+          "stuff": [
+            17,
+            25,
+            30
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "36A2",
+          "data": "15",
+          "divergence": 1,
+          "id": "155",
+          "kind": "race",
+          "start_ps": 7343074030,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "0C05",
+          "data": "A2",
+          "divergence": null,
+          "id": "555",
+          "kind": "node_retry",
+          "start_ps": 7878214030,
+          "stuff": [
+            17,
+            38
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "6F39",
+          "data": "B0",
+          "divergence": 2,
+          "id": "555",
+          "kind": "race",
+          "start_ps": 8390434030,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "5DF1",
+          "data": "2C",
+          "divergence": null,
+          "id": "655",
+          "kind": "adapter_retry",
+          "start_ps": 8894434030,
+          "stuff": [
+            17,
+            39
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "3AD4",
+          "data": "2E",
+          "divergence": 11,
+          "id": "554",
+          "kind": "race",
+          "start_ps": 9406674030,
+          "stuff": [
+            15
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "281E",
+          "data": "89",
+          "divergence": null,
+          "id": "555",
+          "kind": "node_retry",
+          "start_ps": 9941814030,
+          "stuff": [
+            17,
+            37
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "66B5",
+          "data": "8B",
+          "divergence": 2,
+          "id": "555",
+          "kind": "race",
+          "start_ps": 10454034030,
+          "stuff": [
+            17
+          ]
+        },
+        {
+          "ack": "node",
+          "crc": "38A8",
+          "data": "FA",
+          "divergence": null,
+          "id": "755",
+          "kind": "adapter_retry",
+          "start_ps": 10958034030,
+          "stuff": [
+            17,
+            24
+          ]
+        },
+        {
+          "ack": null,
+          "crc": "423B",
+          "data": "5F",
+          "divergence": null,
+          "id": "555",
+          "kind": "adapter_crc",
+          "start_ps": 11470274030,
+          "stuff": [
+            17,
+            28
+          ]
+        },
+        {
+          "ack": "adapter",
+          "crc": "423B",
+          "data": "5F",
+          "divergence": null,
+          "id": "555",
+          "kind": "node_retry",
+          "start_ps": 12010454030,
+          "stuff": [
+            17,
+            28
+          ]
+        }
+      ],
+      "max_boundary_offset_ps": 270,
+      "pins_sha256": "5dec85c8f1631bcf7fe8bb3b31ef090e29def788c8990a1a4bdd14406c982390",
+      "rejected_edits": 6,
+      "replies": [
+        "t555137\r",
+        "t555133\r",
+        "t5551B3\r",
+        "t555157\r",
+        "t5551E5\r",
+        "t555130\r",
+        "t5551A2\r",
+        "t5551B0\r",
+        "t555189\r",
+        "t55518B\r",
+        "t55515F\r"
+      ],
+      "rows": 1480
+    }
+  },
+  "sources": {
+    "../../../results/build7/census/delay-inputs.json": "3f2d5d47ab6484e818f552b3b9413f34670eeb3b65924d410466329008243481",
+    "../../../tools/hardware_profile.py": "02a0aa89071340de04c481a52507d424997d29e3d5c72d730c4f4cd51f66785a",
+    "../../../tools/protocol_program.py": "e790f9ab70f3280b08c620cc882767dd438db432696fe7fb0372c6db8fd097be",
+    "../../hx711_timing/loader_tasks.vh": "de1a95e2a278dd7e83bce3975d0e4d045861162ab314e10803c958eb11b26e12",
+    "../../linux_integration/kernel.config": "48ad6031e8a2f8ba6174ccabce61fc03f24f1fd40e8ab30cfb32208aa84d2ceb",
+    "../blind/freeze.json": "3ce45bc5957b7fa34041af3024aaa5d3676ba73af16cc9b0532c73d16c38eda7",
+    "../blind/run.py": "8709c40a0ceab5b32b7f6cd1901bb17ed5f00f4c01ed404be7ee5e8cdcb669cb",
+    "../can_arbitration/check.py": "4aadfd73719eb27e08a1703c3de7acdef7a2f85585a0e181d383953e067d43cd",
+    "../can_arbitration/firmware.py": "05eea688be89a374e6dc909f8a23b6f7e861b3638ce1e8cd2542f23856357a41",
+    "../can_arbitration/run.py": "d987545727c35c60e572cbc5b7f3e05d02cc5965e03f6c645caff0edf0399ad3",
+    "../can_transceiver/can_tb.sv": "0776eee76f5f8ebff1ad75be1997181715b0b9de95e102035e0f905f14404e43",
+    "../can_transceiver/check.py": "49dbc22367de074d1563d63682867455f03be63ed1d94499dbbb2c10c405cb5d",
+    "../can_transceiver/firmware.py": "667a00f2b446dce6107c2b7158d7e04f89de5769d5abefdb22e32ac1b04fe4ec",
+    "../can_transceiver/run.py": "2e0ec7016ea894e4e8aaadfddd76e862b0b57cb6dee2a60317e08746e63a0e65",
+    "../census/views.py": "4c96ccbca72f6b0810d40e5c0faa4beed54cba5621ac7524593170df4b9d5b0a",
+    "../qualification-inputs.sha256": "4f889cc5b26b8362e62c7ed6aa70a16dfd3147fb2e3f18528627b6d6b5f1d02c",
+    "PLAN.md": "7a3a70582a05db176852884dde31e053561b3e948a7d5e8dc87223e0f077c8b7",
+    "adapter.vh": "0b8c5c5ed71c80e500a4946d827175155858f1d2869d041b2046d0a2271ef403",
+    "bench.py": "8546e3374035ca63de59847d4a30fde8913e3d0e8dad5940aa7b9d348d17044e",
+    "check.py": "d07cc31590c66f58cf0f1248375a85aaeed1b6d6152748ac1a97666f85c49846",
+    "collect.py": "eaa24d876b7562a9efa90114f8c9588e1147cba763db6829f8f456d7b45bb00a",
+    "guest/build.py": "c4661862eb888d114e7c13d428179461bdacf9f374a8497a128b78ba5f9e1b53",
+    "guest/check.py": "6461c053fe0967f3af753d8a40c9656688eae10038bc6407e970a91076f6841e",
+    "guest/controls.py": "0290b5aafe08feb032be4115114edb0f250e671874ce10738ce2d10b93d1a1ce",
+    "guest/init": "679439244b6ddc5cdd0da70fdf77315430e68c6e900297f6f396b8612b813373",
+    "guest/kernel.sh": "421a56ddecd9f0eebd70431f9d85fc4b45e05a19de8d6243d0b0d52311395f86",
+    "guest/relay.c": "e6206934c29438c392a932a2a3b69f95839b43998728179822f97ce5ac08084b",
+    "guest/rootfs.sh": "605ef6f8f7a147c093a8e4ce4e02486aeb2851c8b476dc936386623515abc450",
+    "guest/run.py": "167b10e094a6dc43b2e2df7fed4db50d4f8164d5b25859ee194bb3e3d32072d4",
+    "lock.json": "400de79aee9363e4736bb25b6091dfc417a051b04230409ef56a523a3b606dda",
+    "run.py": "a0dca6c685a4af601580b620d3ce5c8414afe55db9227a3b0071dfffdf7f67eb",
+    "trial.py": "d4bd00a0c7140063ca09c043a3ca2b8a942d26d33f1fe47fcbcd064ce59ee7ed"
+  }
+}

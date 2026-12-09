@@ -1,0 +1,609 @@
+{
+  "schema": "witness-reduction-completion-v1",
+  "date": "2026-10-04",
+  "status": "both_reducers_independently_accepted",
+  "contribution": "Automatic legal-history reduction preserves a real known firmware fault and exports independently checked original-failure/repaired-pass evidence. Established reduction methods; no novel-method or overall superiority claim.",
+  "discovery": "Exact unpadded short_then_unrelated history from transaction-lifetime-01; defect identified by earlier source review, not automatic discovery.",
+  "plan": {
+    "path": "experiments/witness_reduction/plan.json",
+    "sha256": "29a122d2c6cc0394042ad848fc13343a73a8887f54ee67009b5813432acbd3f6"
+  },
+  "prior_bug_result": {
+    "path": "results/transaction_lifetime_original.json",
+    "sha256": "5785580d41ca2b208742d1fba8ef635e5b22fe12e43fd5283b0a862435e2546e"
+  },
+  "prior_repair_result": {
+    "path": "results/transaction_lifetime_repair.json",
+    "sha256": "5594a1ea568004d06bfca6e1eb758ea06ab84f79f92a203c1a8eaa589d3cae14"
+  },
+  "seed": [
+    {
+      "kind": "read",
+      "address": 32,
+      "pointer": 14,
+      "data": [
+        0
+      ]
+    },
+    {
+      "kind": "read",
+      "address": 34,
+      "pointer": 14,
+      "data": [
+        0,
+        0
+      ]
+    }
+  ],
+  "final_actions": [
+    {
+      "kind": "read",
+      "address": 32,
+      "pointer": 14,
+      "data": [
+        0
+      ]
+    },
+    {
+      "kind": "probe",
+      "address": 34
+    }
+  ],
+  "initial_size": {
+    "clocked_bits": 81,
+    "actions": 2,
+    "frames": 4
+  },
+  "final_size": {
+    "clocked_bits": 45,
+    "actions": 2,
+    "frames": 3
+  },
+  "clocked_bits_removed": 36,
+  "program_identities": {
+    "original": {
+      "words": 61,
+      "program_sha256": "088a76b03b45abb249685d78fde07d0880be8eae28de1f29ee9b70f0b2311cae"
+    },
+    "repaired": {
+      "words": 64,
+      "program_sha256": "2871ad9dde2a1f9d5f7771623e27d781a74b24905dd3aa0786b17ae79aeb0dd6"
+    }
+  },
+  "source_files": [
+    {
+      "path": "experiments/witness_reduction/plan.json",
+      "sha256": "29a122d2c6cc0394042ad848fc13343a73a8887f54ee67009b5813432acbd3f6"
+    },
+    {
+      "path": "experiments/witness_reduction/grammar.py",
+      "sha256": "c879e24ac2e14d85b5e8586dd4ab390e959873e7b0dd506b8e257de3cd096f53"
+    },
+    {
+      "path": "experiments/witness_reduction/reduce.py",
+      "sha256": "d14f0ed53b0f5f655d33bdc7d451296a887b92787ddc06f3d0c8ece2c99cf6fd"
+    },
+    {
+      "path": "experiments/witness_reduction/replay.py",
+      "sha256": "dd9c07192bbece82ce69f85914829b46f68b9d7c2d139e4c861dde3d376cba2b"
+    },
+    {
+      "path": "experiments/witness_reduction/audit.py",
+      "sha256": "a5df8f71588216c3b8fb8a0b45d9b1b73dbfbf0c6507758f11f98e21dcd47ca4"
+    }
+  ],
+  "review": {
+    "path": "docs/witness-reduction-review.md",
+    "sha256": "9d4b0a75f01e547c5be7c31312632964b399dfe1b00660766d07ab55d9a037d4"
+  },
+  "runs": {
+    "ordinary": {
+      "run": "build/witness-reduction-ordinary-01",
+      "execution_attempts": 1,
+      "audit_attempts": 1,
+      "audit": {
+        "path": "build/witness-reduction-audit-01/ordinary.json",
+        "sha256": "7177ebc652205941c0888c2e7fbc0ba45b9c773e1300c7558f0b144c954e0520"
+      },
+      "result": {
+        "path": "build/witness-reduction-ordinary-01/result.json",
+        "sha256": "91435f520f28b43415e1e5a236403ffffe0628605ceef0bfe7e47e3b85c80e0c"
+      },
+      "execution": {
+        "path": "build/witness-reduction-ordinary-01/execution.json",
+        "sha256": "f773cf7112f18015c548933978b17318e035b3cb306f2770bfd6c38491df9d6e"
+      },
+      "requests": {
+        "path": "build/witness-reduction-ordinary-01/requests.jsonl",
+        "sha256": "8010e7ba9ea7a3e995b2e6aa6726b464676c529bf48322376dde6982a498f4a3"
+      },
+      "source_manifest": {
+        "path": "build/witness-reduction-ordinary-01/source-manifest.json",
+        "sha256": "c0ccafca69cc850fc2fce12539552b70e2cfc0cba9b64faaa547719e6b3b3c0c"
+      },
+      "source_snapshot_files": 21,
+      "initial_size": {
+        "clocked_bits": 81,
+        "actions": 2,
+        "frames": 4
+      },
+      "final_size": {
+        "clocked_bits": 45,
+        "actions": 2,
+        "frames": 3
+      },
+      "accepted_steps": [
+        {
+          "operation": {
+            "kind": "shorten",
+            "index": 1
+          },
+          "request_id": "req000007",
+          "size": {
+            "clocked_bits": 72,
+            "actions": 2,
+            "frames": 4
+          }
+        },
+        {
+          "operation": {
+            "kind": "probe",
+            "index": 1
+          },
+          "request_id": "req000013",
+          "size": {
+            "clocked_bits": 45,
+            "actions": 2,
+            "frames": 3
+          }
+        }
+      ],
+      "costs": {
+        "search_replays": 10,
+        "search_cache_hits": 8,
+        "certification_replays": 0,
+        "certification_cache_hits": 4,
+        "repair_replays": 1,
+        "repair_cache_hits": 0,
+        "search_seconds": 13.328609459,
+        "certification_seconds": 0.00012016700000039293,
+        "repair_seconds": 0.6059214169999994,
+        "total_replays": 11,
+        "total_requests": 23,
+        "total_cache_hits": 12,
+        "wall_seconds": 13.968051,
+        "uncached_execution_seconds": 13.934273751000001
+      },
+      "certification": [
+        {
+          "operation": {
+            "kind": "delete",
+            "index": 0
+          },
+          "size": {
+            "clocked_bits": 9,
+            "actions": 1,
+            "frames": 1
+          },
+          "request_id": "req000020",
+          "classification": "pass"
+        },
+        {
+          "operation": {
+            "kind": "delete",
+            "index": 1
+          },
+          "size": {
+            "clocked_bits": 36,
+            "actions": 1,
+            "frames": 2
+          },
+          "request_id": "req000021",
+          "classification": "pass"
+        },
+        {
+          "operation": {
+            "kind": "probe",
+            "index": 0
+          },
+          "size": {
+            "clocked_bits": 18,
+            "actions": 2,
+            "frames": 2
+          },
+          "request_id": "req000022",
+          "classification": "pass"
+        }
+      ],
+      "all_three_smaller_neighbors_quiet": true,
+      "one_minimal_under_declared_operations": true,
+      "original": {
+        "classification": "same_fault",
+        "raw_csv": {
+          "path": "build/witness-reduction-ordinary-01/cases/case000008/raw/witness.csv",
+          "sha256": "874154b9e9d45601023244656eeac2b56efa79538ce6f430acccc6e75a31cb02"
+        },
+        "hex": {
+          "path": "build/witness-reduction-ordinary-01/cases/case000008/programs/mcp-0.hex",
+          "sha256": "b0c256861e27ef0450cbe97eca9841dd061805f288c83dbab0daa427ee7b99cc"
+        },
+        "fault_signature": {
+          "name": "short_read_stale_counter_second_address_bit",
+          "short_read_action": 0,
+          "following_action": 1,
+          "following_kind": "probe",
+          "preceding_stop_ps": 410000001,
+          "event_ps": 460225001,
+          "address_frame_index": 2,
+          "address_bit_number": 2,
+          "event_window_ps": [
+            460000001,
+            465000001
+          ],
+          "event_latency_ps": 225000,
+          "no_earlier_event": true
+        },
+        "public_rows": 121
+      },
+      "repaired": {
+        "classification": "pass",
+        "raw_csv": {
+          "path": "build/witness-reduction-ordinary-01/cases/case000011/raw/witness.csv",
+          "sha256": "abd57d8643b1ffed512f3c652f075d840f0c2a150f9bc336487d58c45e1c49e0"
+        },
+        "hex": {
+          "path": "build/witness-reduction-ordinary-01/cases/case000011/programs/mcp-0.hex",
+          "sha256": "756ddfdf63f3590d97e638acf3086c1479fe54e3c63467d67714f14fd3a0d17c"
+        },
+        "event_rises_ps": [],
+        "final_event": 0,
+        "public_rows": 120
+      },
+      "corruption_controls": {
+        "coherent_wrong_event_window": {
+          "rejected": true,
+          "expected": "other_failure",
+          "observed": "other_failure",
+          "event_ps": 470000002,
+          "execution": "in-memory copy only"
+        },
+        "altered_decoded_payload": {
+          "rejected": true,
+          "expected": "invalid",
+          "observed": "invalid",
+          "reason": "decoded transcript differs from grammar actions",
+          "execution": "in-memory copy only"
+        },
+        "coherent_repaired_stale_event": {
+          "rejected": true,
+          "expected": "non-pass",
+          "observed": "same_fault",
+          "event_ps": 460225001,
+          "execution": "in-memory copy only"
+        },
+        "each_final_action_alone": {
+          "passed": true,
+          "cases": [
+            {
+              "action_index": 0,
+              "request_id": "req000021",
+              "classification": "pass",
+              "event_count": 0
+            },
+            {
+              "action_index": 1,
+              "request_id": "req000020",
+              "classification": "pass",
+              "event_count": 0
+            }
+          ],
+          "execution": "existing certification evidence"
+        }
+      }
+    },
+    "event_priority": {
+      "run": "build/witness-reduction-event-01",
+      "execution_attempts": 1,
+      "audit_attempts": 1,
+      "audit": {
+        "path": "build/witness-reduction-audit-01/event_priority.json",
+        "sha256": "a950979047ab87007e72e2bb748fdbc23747a48046e0caa3951de2a598fd9414"
+      },
+      "result": {
+        "path": "build/witness-reduction-event-01/result.json",
+        "sha256": "c379ae672c40edfbe838a8c75e45dec22ae72749cccdeb94fe3e8cfdf99a04fc"
+      },
+      "execution": {
+        "path": "build/witness-reduction-event-01/execution.json",
+        "sha256": "d088717a7708753fb25db65ce384bd22aad1b226a95c177d750506cc51920881"
+      },
+      "requests": {
+        "path": "build/witness-reduction-event-01/requests.jsonl",
+        "sha256": "fda7caaa43dcc656d551e4ee05ae2fcdfcc1bee64dedd11af7f42fe860f109c7"
+      },
+      "source_manifest": {
+        "path": "build/witness-reduction-event-01/source-manifest.json",
+        "sha256": "c0ccafca69cc850fc2fce12539552b70e2cfc0cba9b64faaa547719e6b3b3c0c"
+      },
+      "source_snapshot_files": 21,
+      "initial_size": {
+        "clocked_bits": 81,
+        "actions": 2,
+        "frames": 4
+      },
+      "final_size": {
+        "clocked_bits": 45,
+        "actions": 2,
+        "frames": 3
+      },
+      "accepted_steps": [
+        {
+          "operation": {
+            "kind": "probe",
+            "index": 1
+          },
+          "request_id": "req000002",
+          "size": {
+            "clocked_bits": 45,
+            "actions": 2,
+            "frames": 3
+          }
+        }
+      ],
+      "costs": {
+        "search_replays": 5,
+        "search_cache_hits": 0,
+        "certification_replays": 0,
+        "certification_cache_hits": 4,
+        "repair_replays": 1,
+        "repair_cache_hits": 0,
+        "search_seconds": 3.138222124,
+        "certification_seconds": 0.0001195010000003549,
+        "repair_seconds": 0.618781625,
+        "total_replays": 6,
+        "total_requests": 10,
+        "total_cache_hits": 4,
+        "wall_seconds": 3.804376875,
+        "uncached_execution_seconds": 3.757003749
+      },
+      "certification": [
+        {
+          "operation": {
+            "kind": "delete",
+            "index": 0
+          },
+          "size": {
+            "clocked_bits": 9,
+            "actions": 1,
+            "frames": 1
+          },
+          "request_id": "req000007",
+          "classification": "pass"
+        },
+        {
+          "operation": {
+            "kind": "delete",
+            "index": 1
+          },
+          "size": {
+            "clocked_bits": 36,
+            "actions": 1,
+            "frames": 2
+          },
+          "request_id": "req000008",
+          "classification": "pass"
+        },
+        {
+          "operation": {
+            "kind": "probe",
+            "index": 0
+          },
+          "size": {
+            "clocked_bits": 18,
+            "actions": 2,
+            "frames": 2
+          },
+          "request_id": "req000009",
+          "classification": "pass"
+        }
+      ],
+      "all_three_smaller_neighbors_quiet": true,
+      "one_minimal_under_declared_operations": true,
+      "original": {
+        "classification": "same_fault",
+        "raw_csv": {
+          "path": "build/witness-reduction-event-01/cases/case000002/raw/witness.csv",
+          "sha256": "874154b9e9d45601023244656eeac2b56efa79538ce6f430acccc6e75a31cb02"
+        },
+        "hex": {
+          "path": "build/witness-reduction-event-01/cases/case000002/programs/mcp-0.hex",
+          "sha256": "b0c256861e27ef0450cbe97eca9841dd061805f288c83dbab0daa427ee7b99cc"
+        },
+        "fault_signature": {
+          "name": "short_read_stale_counter_second_address_bit",
+          "short_read_action": 0,
+          "following_action": 1,
+          "following_kind": "probe",
+          "preceding_stop_ps": 410000001,
+          "event_ps": 460225001,
+          "address_frame_index": 2,
+          "address_bit_number": 2,
+          "event_window_ps": [
+            460000001,
+            465000001
+          ],
+          "event_latency_ps": 225000,
+          "no_earlier_event": true
+        },
+        "public_rows": 121
+      },
+      "repaired": {
+        "classification": "pass",
+        "raw_csv": {
+          "path": "build/witness-reduction-event-01/cases/case000006/raw/witness.csv",
+          "sha256": "abd57d8643b1ffed512f3c652f075d840f0c2a150f9bc336487d58c45e1c49e0"
+        },
+        "hex": {
+          "path": "build/witness-reduction-event-01/cases/case000006/programs/mcp-0.hex",
+          "sha256": "756ddfdf63f3590d97e638acf3086c1479fe54e3c63467d67714f14fd3a0d17c"
+        },
+        "event_rises_ps": [],
+        "final_event": 0,
+        "public_rows": 120
+      },
+      "corruption_controls": {
+        "coherent_wrong_event_window": {
+          "rejected": true,
+          "expected": "other_failure",
+          "observed": "other_failure",
+          "event_ps": 470000002,
+          "execution": "in-memory copy only"
+        },
+        "altered_decoded_payload": {
+          "rejected": true,
+          "expected": "invalid",
+          "observed": "invalid",
+          "reason": "decoded transcript differs from grammar actions",
+          "execution": "in-memory copy only"
+        },
+        "coherent_repaired_stale_event": {
+          "rejected": true,
+          "expected": "non-pass",
+          "observed": "same_fault",
+          "event_ps": 460225001,
+          "execution": "in-memory copy only"
+        },
+        "each_final_action_alone": {
+          "passed": true,
+          "cases": [
+            {
+              "action_index": 0,
+              "request_id": "req000008",
+              "classification": "pass",
+              "event_count": 0
+            },
+            {
+              "action_index": 1,
+              "request_id": "req000007",
+              "classification": "pass",
+              "event_count": 0
+            }
+          ],
+          "execution": "existing certification evidence"
+        }
+      }
+    }
+  },
+  "comparison": {
+    "same_legal_grammar": true,
+    "same_fault_oracle": true,
+    "same_size_order": [
+      "clocked_bits",
+      "actions"
+    ],
+    "same_replay_budget": 40,
+    "caches_shared_between_algorithms": false,
+    "search_replays": {
+      "ordinary": 10,
+      "event_priority": 5
+    },
+    "total_replays": {
+      "ordinary": 11,
+      "event_priority": 6
+    },
+    "all_actual_replays": 17,
+    "same_final_size": true,
+    "execution_order": [
+      "ordinary",
+      "event_priority"
+    ],
+    "host_cold_cache_controlled": false,
+    "elapsed_times_descriptive_only": true,
+    "certification_accounting": "Each reducer reused its own executed final witness and three smaller neighbors: zero new simulations and four recorded cache requests. Repair required one additional replay per reducer.",
+    "conclusion": "Both algorithms reach the same 45-bit one-minimal witness. Counts and elapsed times describe one known development seed and do not establish algorithmic or performance superiority.",
+    "competitor_execution": false,
+    "bounded_competitor_context": "Adds an implemented automatic reducer beyond the paths examined in the earlier Loom source review, which found no automatic reduction there. No claim about all Loom tooling or current capabilities."
+  },
+  "preservation": {
+    "manifest": {
+      "path": "build/witness-reduction-preservation-01/before.json",
+      "sha256": "d2322eb119b243111e27cab91899ad799940934f7fcde4b5a6fcdc7dd76e0aae"
+    },
+    "preexisting_files": 813,
+    "changed": [],
+    "head_and_index_record": {
+      "path": "build/witness-reduction-preservation-01/git.json",
+      "sha256": "de9b1fea8f640382825c8696a0123b839007866164d9f0f31a8af3c275780863"
+    },
+    "production_rtl_changed": false,
+    "original_and_repair_compilers_changed": false,
+    "existing_reviewer_release_changed": false,
+    "old_release_archive": {
+      "path": "build/reviewer-robust-release-01.tar.gz",
+      "sha256": "975055530a6df792ab47774fc43ad3b74c2035ea1e7716acab445d89336b15d8"
+    },
+    "prior_results_changed": false
+  },
+  "reviewer_packet": {
+    "status": "copied_source_replays_and_archive_verification_accepted",
+    "directory": "build/witness-reduction-reviewer-01",
+    "receipt": {
+      "path": "build/witness-reduction-packet-validation-01.json",
+      "sha256": "f09daf111ae9086061ef8b7842f8981fb0afc7403f439ffab00caee10ed64bfc"
+    },
+    "archive": {
+      "path": "build/witness-reduction-reviewer-01.tar.gz",
+      "sha256": "f33068669978b72bab0097267e9dceb2f6eb42e4e9542f979a8d2f1e61749fa2",
+      "bytes": 464728
+    },
+    "manifest": {
+      "path": "build/witness-reduction-reviewer-01/MANIFEST.json",
+      "sha256": "0d9463ac6e257c71ce3116d6779292990031915b476941f5e6160fe312827412"
+    },
+    "archive_inputs_verified": 364,
+    "copied_source_working_directory": "/tmp",
+    "copied_source_replay": {
+      "ordinary": {
+        "path": "build/witness-reduction-reviewer-01/project/build/witness-reduction-audits-copied-source-01/ordinary.json",
+        "sha256": "2a9f62bbb7291321d182295e717f4f2dd578ce2a22166bb03fba8bbe49454e15",
+        "status": "accepted",
+        "total_replays": 11,
+        "final_size": {
+          "clocked_bits": 45,
+          "actions": 2,
+          "frames": 3
+        }
+      },
+      "event_priority": {
+        "path": "build/witness-reduction-reviewer-01/project/build/witness-reduction-audits-copied-source-01/event_priority.json",
+        "sha256": "38cb4cab97b39eb3b7b68634ded0c916ed405bf3a133975594c4312726383b1d",
+        "status": "accepted",
+        "total_replays": 6,
+        "final_size": {
+          "clocked_bits": 45,
+          "actions": 2,
+          "frames": 3
+        }
+      }
+    },
+    "additional_uncached_replays": 17,
+    "scope": "Exported source replays on same laptop and existing pinned Linux ARM64 runtime; no fresh-machine installation claim.",
+    "same_pinned_runtime_reused": true,
+    "fresh_machine_installation_tested": false,
+    "existing_reviewer_release_replaced": false,
+    "interpretation": "Successful reproduction from exported source, not new discovery cases or extra independent algorithm evaluation."
+  },
+  "limits": [
+    "Resolved-wire firmware/RTL pilot; no native driver execution in this experiment.",
+    "No unseen-fault evaluation or automatic discovery.",
+    "One hundred kHz, one phase and fixed recipe only.",
+    "One-minimal under the declared operations; no globally shortest waveform claim.",
+    "No competitor code executes; no overall superiority or novel reduction algorithm claim.",
+    "No physical hardware execution or production RTL change.",
+    "Serial ordinary-first host execution without cold host/runtime cache control; elapsed times are descriptive only.",
+    "The seed was already known during reducer development and is not an unseen benchmark.",
+    "Only the final single-operation neighborhood is certified; no globally shortest waveform claim.",
+    "No change to the existing reviewer release or its default firmware."
+  ],
+  "executed_replays_including_packet_validation": 34
+}

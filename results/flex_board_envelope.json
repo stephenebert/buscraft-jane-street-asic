@@ -1,0 +1,60 @@
+{
+  "baseline_commit": "39baefd6d366a2acd9d109141b951e8599530738",
+  "complete_uart_frames_main": 936,
+  "complete_uart_frames_reference": 936,
+  "evidence": {
+    "archive": "results/flex_board_envelope_evidence.tar.gz",
+    "bytes": 4120811,
+    "files": 861,
+    "inventory_sha256": "d54dedfc13d39612b1c2401ae2bbb98c0bd7e6a9d33b9912351aafa2796c6e13",
+    "sha256": "1b911220061195a8e84522156034f08bbf06e8fd5651095750ce806ceb884bf1"
+  },
+  "executed_source_files": 31,
+  "executed_source_manifest_sha256": "e8dea84fdfbed84347892f176a30c4825ed39ad02fb967231e3bb44ee9ebad47",
+  "limitations": [
+    "Declared RC thresholds and propagation delays are assumptions, not characterized pads.",
+    "Functional cell models without SDF; no analog, package, supply or metastability model.",
+    "No physical board, Linux scheduling, USB link or MicroPython execution in this fixture.",
+    "Deployment checks use isolated CPython imports and source-derived pin ownership.",
+    "A restored audit rechecks saved observations and does not rerun the simulator."
+  ],
+  "main_counts": {
+    "accepted": 48,
+    "electrically_rejected": 24,
+    "total": 72
+  },
+  "main_histories": 72,
+  "margin_definitions": {
+    "aggregation": "Independent minima across accepted cases; minima need not occur in the same case.",
+    "minimum_accepted_gpio_after_opening_ps": "Time from opening SCL falling edge to projected GPIO recognition.",
+    "minimum_accepted_gpio_margin_ps": "Time from projected GPIO recognition to selected closing SCL rising edge; not distance to both window boundaries.",
+    "minimum_accepted_irq_margin_ps": "Time from projected IRQ recognition to the selected end-of-flag-byte falling edge."
+  },
+  "minimum_accepted_gpio_after_opening_ps": 775000,
+  "minimum_accepted_gpio_margin_ps": 5856436,
+  "minimum_accepted_irq_margin_ps": 58950000,
+  "negative_controls": 9,
+  "omissions": [
+    "Six compiled simulation.vvp files; compile receipts retain their hashes.",
+    "Native simulator executables; tool hashes and version logs are retained.",
+    "Python cache files."
+  ],
+  "provenance": {
+    "compile_receipts": 6,
+    "execution_receipts": 144,
+    "frozen_rtl": {
+      "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+      "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+      "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46"
+    },
+    "model_files": 3,
+    "netlist_sha256": "a2e9e592a68e114d3f5daf34e1c95585e80f6bb964d04e5b526b6b6575c2d061"
+  },
+  "reviewed_auditor_sha256": "d6aa856edfaab09e155c7c6227d069fca13b160d08563a135ee951a57c25deb2",
+  "rtl_routed_pairs": 72,
+  "schema": "flex-board-envelope-evidence-v1",
+  "scope": "Synthetic line-delay sensitivity only; no SDF, pad, analog, physical board, Linux scheduling or silicon qualification.",
+  "status": "passed",
+  "uart_reference_pairs": 72,
+  "uart_references": 72
+}

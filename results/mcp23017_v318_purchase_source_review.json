@@ -1,0 +1,501 @@
+{
+  "schema": "mcp23017-ulx3s-v318-purchase-source-review-v1",
+  "date": "2026-10-02",
+  "status": "source_compatible_for_purchase_candidate",
+  "physical_qualification": false,
+  "shipped_revision_confirmed": false,
+  "headers_fitted_confirmed": false,
+  "baseline_revision": "cc1817d28f9d111e109465ecef8577c49e9a100f",
+  "candidate_revision": "5a7ff5e47734ab576d0197d6e63bf518390ebda6",
+  "previous_review_sha256": "dd0c3e9cf4c236c52e612cf149001d8c396badfdd01a76f6a98bdb9586ec7f8e",
+  "source_sha256": {
+    "fpga/ulx3s-mcp/pin-map.json": "07f429b64a29bd98e061de9d0b01714dc35ae097931954ab127ad2f86765df51",
+    "build/ulx3s-v318-review-01/v317/ulx3s.kicad_pcb": "ed466a96910662050574606206d0c0215459230aa80fbe9eed651aeddfcbb806",
+    "build/ulx3s-v318-review-01/v318/ulx3s.kicad_pcb": "fa1fcf192cfc060bc5a6829ba2a0773725dc889784f59e031ec8567f11d31777",
+    "build/ulx3s-v318-review-01/v318/doc/ECP5U85Pinout.csv": "c97b21eca6f07893c6e4643a74221436c889c2580238537e9f679a7731ca45a3",
+    "build/ulx3s-v318-review-01/review_sources.py": "b1fae5eef8dabe93d1c9db22ff01544c1c6c70ed4afb1b949017d9a44646788f"
+  },
+  "selected_signals": [
+    {
+      "signal": "loader_data[0]",
+      "ball": "B11",
+      "net": "GP0",
+      "endpoints_v317": [
+        "J1.6",
+        "U1.B11"
+      ],
+      "endpoints_v318": [
+        "J1.6",
+        "U1.B11"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "loader_data[1]",
+      "ball": "C11",
+      "net": "GN0",
+      "endpoints_v317": [
+        "J1.5",
+        "U1.C11"
+      ],
+      "endpoints_v318": [
+        "J1.5",
+        "U1.C11"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "loader_data[2]",
+      "ball": "A10",
+      "net": "GP1",
+      "endpoints_v317": [
+        "J1.8",
+        "U1.A10"
+      ],
+      "endpoints_v318": [
+        "J1.8",
+        "U1.A10"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "loader_data[3]",
+      "ball": "A11",
+      "net": "GN1",
+      "endpoints_v317": [
+        "J1.7",
+        "U1.A11"
+      ],
+      "endpoints_v318": [
+        "J1.7",
+        "U1.A11"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "loader_data[4]",
+      "ball": "A9",
+      "net": "GP2",
+      "endpoints_v317": [
+        "J1.10",
+        "U1.A9"
+      ],
+      "endpoints_v318": [
+        "J1.10",
+        "U1.A9"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "loader_data[5]",
+      "ball": "B10",
+      "net": "GN2",
+      "endpoints_v317": [
+        "J1.9",
+        "U1.B10"
+      ],
+      "endpoints_v318": [
+        "J1.9",
+        "U1.B10"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "loader_data[6]",
+      "ball": "B9",
+      "net": "GP3",
+      "endpoints_v317": [
+        "J1.12",
+        "U1.B9"
+      ],
+      "endpoints_v318": [
+        "J1.12",
+        "U1.B9"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "loader_data[7]",
+      "ball": "C10",
+      "net": "GN3",
+      "endpoints_v317": [
+        "J1.11",
+        "U1.C10"
+      ],
+      "endpoints_v318": [
+        "J1.11",
+        "U1.C10"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "loader_request",
+      "ball": "A7",
+      "net": "GP4",
+      "endpoints_v317": [
+        "J1.14",
+        "U1.A7"
+      ],
+      "endpoints_v318": [
+        "J1.14",
+        "U1.A7"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "loader_command[0]",
+      "ball": "A8",
+      "net": "GN4",
+      "endpoints_v317": [
+        "J1.13",
+        "U1.A8"
+      ],
+      "endpoints_v318": [
+        "J1.13",
+        "U1.A8"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "loader_command[1]",
+      "ball": "C8",
+      "net": "GP5",
+      "endpoints_v317": [
+        "J1.16",
+        "U1.C8"
+      ],
+      "endpoints_v318": [
+        "J1.16",
+        "U1.C8"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "loader_acknowledge",
+      "ball": "B8",
+      "net": "GN5",
+      "endpoints_v317": [
+        "J1.15",
+        "U1.B8"
+      ],
+      "endpoints_v318": [
+        "J1.15",
+        "U1.B8"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "status[0]",
+      "ball": "C6",
+      "net": "GP6",
+      "endpoints_v317": [
+        "J1.18",
+        "U1.C6"
+      ],
+      "endpoints_v318": [
+        "J1.18",
+        "U1.C6"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "status[1]",
+      "ball": "C7",
+      "net": "GN6",
+      "endpoints_v317": [
+        "J1.17",
+        "U1.C7"
+      ],
+      "endpoints_v318": [
+        "J1.17",
+        "U1.C7"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "status[2]",
+      "ball": "A6",
+      "net": "GP7",
+      "endpoints_v317": [
+        "J1.24",
+        "U1.A6"
+      ],
+      "endpoints_v318": [
+        "J1.24",
+        "U1.A6"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "status[3]",
+      "ball": "B6",
+      "net": "GN7",
+      "endpoints_v317": [
+        "J1.23",
+        "U1.B6"
+      ],
+      "endpoints_v318": [
+        "J1.23",
+        "U1.B6"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "status[4]",
+      "ball": "A4",
+      "net": "GP8",
+      "endpoints_v317": [
+        "J1.26",
+        "U1.A4"
+      ],
+      "endpoints_v318": [
+        "J1.26",
+        "U1.A4"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "status[5]",
+      "ball": "A5",
+      "net": "GN8",
+      "endpoints_v317": [
+        "J1.25",
+        "U1.A5"
+      ],
+      "endpoints_v318": [
+        "J1.25",
+        "U1.A5"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "status[6]",
+      "ball": "A2",
+      "net": "GP9",
+      "endpoints_v317": [
+        "J1.28",
+        "U1.A2"
+      ],
+      "endpoints_v318": [
+        "J1.28",
+        "U1.A2"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "status[7]",
+      "ball": "B1",
+      "net": "GN9",
+      "endpoints_v317": [
+        "J1.27",
+        "U1.B1"
+      ],
+      "endpoints_v318": [
+        "J1.27",
+        "U1.B1"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "reset_n",
+      "ball": "C4",
+      "net": "GP10",
+      "endpoints_v317": [
+        "J1.30",
+        "U1.C4"
+      ],
+      "endpoints_v318": [
+        "J1.30",
+        "U1.C4"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "clock_probe",
+      "ball": "B4",
+      "net": "GN10",
+      "endpoints_v317": [
+        "J1.29",
+        "U1.B4"
+      ],
+      "endpoints_v318": [
+        "J1.29",
+        "U1.B4"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "sda",
+      "ball": "H18",
+      "net": "GP18",
+      "endpoints_v317": [
+        "J2.14",
+        "U1.H18"
+      ],
+      "endpoints_v318": [
+        "J2.14",
+        "U1.H18"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "scl",
+      "ball": "H17",
+      "net": "GN18",
+      "endpoints_v317": [
+        "J2.13",
+        "U1.H17"
+      ],
+      "endpoints_v318": [
+        "J2.13",
+        "U1.H17"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "clk25",
+      "ball": "G2",
+      "net": "CLK_25MHz",
+      "endpoints_v317": [
+        "U1.G2",
+        "Y1.3"
+      ],
+      "endpoints_v318": [
+        "U1.G2",
+        "Y1.3"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "wifi_en",
+      "ball": "J5",
+      "net": "WIFI_EN",
+      "endpoints_v317": [
+        "R34.2",
+        "R35.1",
+        "U1.J5"
+      ],
+      "endpoints_v318": [
+        "R34.2",
+        "R35.1",
+        "U1.J5"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "sdram_clk",
+      "ball": "F19",
+      "net": "SDRAM_CLK",
+      "endpoints_v317": [
+        "U1.F19",
+        "U2.38"
+      ],
+      "endpoints_v318": [
+        "U1.F19",
+        "U2.38"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "sdram_cke",
+      "ball": "F20",
+      "net": "SDRAM_CKE",
+      "endpoints_v317": [
+        "U1.F20",
+        "U2.37"
+      ],
+      "endpoints_v318": [
+        "U1.F20",
+        "U2.37"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "sdram_csn",
+      "ball": "P20",
+      "net": "SDRAM_nCS",
+      "endpoints_v317": [
+        "U1.P20",
+        "U2.19"
+      ],
+      "endpoints_v318": [
+        "U1.P20",
+        "U2.19"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "shutdown",
+      "ball": "G16",
+      "net": "SHUTDOWN",
+      "endpoints_v317": [
+        "D15.2",
+        "R13.1",
+        "U1.G16"
+      ],
+      "endpoints_v318": [
+        "D15.2",
+        "R13.1",
+        "U1.G16"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "irq_n",
+      "ball": "F17",
+      "net": "GP19",
+      "endpoints_v317": [
+        "J2.16",
+        "U1.F17"
+      ],
+      "endpoints_v318": [
+        "J2.16",
+        "U1.F17"
+      ],
+      "matching": true
+    },
+    {
+      "signal": "policy",
+      "ball": "G18",
+      "net": "GN19",
+      "endpoints_v317": [
+        "J2.15",
+        "U1.G18"
+      ],
+      "endpoints_v318": [
+        "J2.15",
+        "U1.G18"
+      ],
+      "matching": true
+    }
+  ],
+  "headers": [
+    {
+      "reference": "J1",
+      "pads": 40,
+      "pad_mapping_matches": true,
+      "geometry_matches": true,
+      "assembly_properties": {
+        "Note": "Leave empty",
+        "Sheetfile": "gpio.kicad_sch",
+        "Sheetname": "gpio"
+      }
+    },
+    {
+      "reference": "J2",
+      "pads": 40,
+      "pad_mapping_matches": true,
+      "geometry_matches": true,
+      "assembly_properties": {
+        "Note": "Leave empty",
+        "Sheetfile": "gpio.kicad_sch",
+        "Sheetname": "gpio"
+      }
+    }
+  ],
+  "limits": [
+    "Authored pad/net topology and geometry only; no copper/DRC, physical fit or actual board inspection.",
+    "Existing v3.1.7 FPGA qualification is unchanged.",
+    "Bank power/programming topology was checked in prior pinned review; actual rail population and soldered headers need confirmation."
+  ]
+}

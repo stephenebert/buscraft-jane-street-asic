@@ -1,0 +1,78 @@
+{
+  "schema": "witness-reduction-plan-v1",
+  "status": "frozen before implementation and execution; known-defect development pilot",
+  "recipe": {
+    "id": "mcp",
+    "address": 32,
+    "pointer": 14,
+    "data_byte": 1,
+    "fall_in_byte": 3,
+    "output_pin": 2,
+    "output_level": 1
+  },
+  "half_period_ps": 5000000,
+  "phase_ps": 0,
+  "seed": [
+    {
+      "kind": "read",
+      "address": 32,
+      "pointer": 14,
+      "data": [
+        0
+      ]
+    },
+    {
+      "kind": "read",
+      "address": 34,
+      "pointer": 14,
+      "data": [
+        0,
+        0
+      ]
+    }
+  ],
+  "seed_origin": "Exact unpadded short_then_unrelated history from transaction-lifetime-01; defect identified by earlier source review, not automatic discovery.",
+  "grammar": {
+    "read": "START, addressW ACK, pointer ACK, repeated START, addressR ACK, one or two data bytes, ACK except final NACK, STOP",
+    "probe": "START, addressW NACK, STOP",
+    "address_scope": "ordinary 7-bit addresses 8..119; this pilot preserves existing addresses",
+    "empty": "legal idle history, no event expected",
+    "inter_action_idle_half_periods": 4,
+    "final_idle_half_periods": 10
+  },
+  "operations": [
+    "delete any one complete action",
+    "remove last data byte from a two-byte read, making previous data byte final NACK",
+    "replace read with address-only NACKed probe at unchanged address"
+  ],
+  "size_order": [
+    "clocked_bits",
+    "actions"
+  ],
+  "same_fault": "Exactly one persistent rising event, after a fully matched one-data-byte target read ended with controller NACK and STOP; event occurs strictly after the second address-bit fall and before the third rise of the immediately following unrelated action; no valid target event precedes it. All decoded traffic, timing and public ownership must be valid.",
+  "algorithms": {
+    "ordinary": "Hierarchical ddmin of whole actions, followed by greedy grammar transforms in source order (shorten then probe); restart deletion and transforms after each accepted shrink; separate cache. Fixed-point final single-operation certification.",
+    "event_priority": "Greedy identical neighbor relation; try replacements/shortening at the observed failure action first, then deletions, then remaining transforms; restart after accepted shrink; separate cache. Fixed-point final single-operation certification."
+  },
+  "budget": {
+    "maximum_uncached_replays_per_algorithm": 40,
+    "same_oracle": true,
+    "same_operations": true,
+    "cache_shared_between_algorithms": false
+  },
+  "success": "Both reducers preserve the precise legal public-wire failure. Final minimized history fails with unchanged original firmware and passes with the existing repair; every strictly smaller single-operation neighbor is checked. Export full executable source snapshot, loaded HEX and independently checked raw pin evidence.",
+  "comparison": "Report actual search replay counts, cache hits, elapsed time and final size, including rejected attempts. Certification and repaired replays are counted separately and in totals. This single known development seed cannot establish an algorithmic or overall competitor advantage; no performance threshold is used for a win claim.",
+  "negative_controls": [
+    "each final action alone is quiet",
+    "coherently inserted event outside the frozen fault signature is rejected as same_fault",
+    "altered decoded payload disagrees with declared history and is invalid",
+    "coherently inserted stale event in repaired final replay fails the pass requirement"
+  ],
+  "limits": [
+    "Resolved-wire firmware/RTL pilot; no native driver execution in this experiment.",
+    "No unseen-fault evaluation or automatic discovery.",
+    "One hundred kHz, one phase and fixed recipe only.",
+    "One-minimal under the declared operations; no globally shortest waveform claim.",
+    "No competitor code executes; no overall superiority or novel reduction algorithm claim."
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schema": "buscraft-revalidation-repairs-v1",
+  "tested_commit": "9fe0aa80db5a562dad1f4f83c2c468822c949865",
+  "hardware_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "repairs": [
+    {
+      "id": "C1",
+      "issue": "An interrupted low-level portable transaction could leave the link marked usable.",
+      "resolution": "Invalidate on BaseException and rethrow, without resetting or retrying implicitly.",
+      "commit": "46a78b6",
+      "verification": "Regression covers KeyboardInterrupt and SystemExit; public traces and firmware identities remain unchanged."
+    },
+    {
+      "id": "C2",
+      "issue": "Optimized Python could remove assertion-based MicroPython evidence checks.",
+      "resolution": "Refuse optimized execution before auditing evidence.",
+      "commit": "46a78b6",
+      "verification": "Normal corruption rejection and explicit -O refusal tested."
+    },
+    {
+      "id": "R4",
+      "issue": "The race-window shell wrapper rejected its documented current hardware profile.",
+      "resolution": "Accept supported profiles, freeze current pin mapping and write ownership, and reject incomplete routing declarations before executing a simulator. The independent auditor remains unchanged.",
+      "verification": "Seven wrapper/preflight tests pass normally and with optimized Python. After repair, both complete 30-case matrices passed independent audits, 46 rejection controls and 12 positive controls. The original complete failed audit and explicitly stopped 12-case duplicate are retained.",
+      "commits": [
+        "46a78b6",
+        "9fe0aa8"
+      ]
+    },
+    {
+      "id": "R1-R3",
+      "issue": "Historical reproduction commands did not consistently name the required source revision or create their output parent.",
+      "resolution": "Document exact source clones, output setup, and restoration before fresh execution. Preserve all frozen source guards.",
+      "commit": "4cd0e3b",
+      "verification": "Frozen reviewer, historical SPI and formal replays executed from their exact snapshots."
+    },
+    {
+      "id": "B1",
+      "issue": "The board source-contract check assumed two controller implementations stayed textually identical after bounded-memory repairs.",
+      "resolution": "Bind the reviewed replacement bodies independently, compare remaining syntax, and reject unreviewed decorators.",
+      "commits": [
+        "4fb2b2e",
+        "67f9499"
+      ],
+      "verification": "Normal/optimized guard tests and deliberate body/decorator mutations."
+    },
+    {
+      "id": "D1",
+      "issue": "HTTP 429 prevented fresh source acquisition and blocked the documented Linux rebuild.",
+      "resolution": "Add an explicit checksum-verified source-cache recovery mode, with separate schemas and no fresh-download claim. Freeze imported checker sources, reject contradictory acquisition metadata, and propagate the binding to dependent wrappers.",
+      "commits": [
+        "fb12cd9",
+        "aed219a",
+        "c7cb8cb",
+        "15934b3",
+        "acb1e4d"
+      ],
+      "verification": "All 25 dependency phases passed with fresh binary rebuilds. Original failure preserved; current software suite has 1,614 passing cases."
+    }
+  ],
+  "scope": "Host software, evidence guards, reproduction wrappers and instructions. Production RTL unchanged. Historical failures remain preserved.",
+  "original_findings_sha256": "56f30689f20f07a633b69cc3016902b03650480f7bd3975606d31bce87fc37ad"
+}

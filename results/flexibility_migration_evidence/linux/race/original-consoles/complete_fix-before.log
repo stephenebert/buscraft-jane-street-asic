@@ -1,0 +1,735 @@
+Booting Linux on physical CPU 0x0000000000 [0x411fd070]
+Linux version 5.13.0-rc1 (root@7fc97913b2a3) (gcc (Debian 12.2.0-14+deb12u1) 12.2.0, GNU ld (GNU Binutils for Debian) 2.40) #1 SMP Mon Oct 5 04:59:06 UTC 2026
+Machine model: linux,dummy-virt
+Zone ranges:
+  Normal   [mem 0x0000000040000000-0x000000004fffffff]
+Movable zone start for each node
+Early memory node ranges
+  node   0: [mem 0x0000000040000000-0x000000004fffffff]
+Initmem setup node 0 [mem 0x0000000040000000-0x000000004fffffff]
+psci: probing for conduit method from DT.
+psci: PSCIv1.1 detected in firmware.
+psci: Using standard PSCI v0.2 function IDs
+psci: Trusted OS migration not required
+psci: SMC Calling Convention v1.0
+percpu: Embedded 22 pages/cpu s49728 r8192 d32192 u90112
+Detected PIPT I-cache on CPU0
+CPU features: kernel page table isolation disabled by kernel configuration
+CPU features: detected: Spectre-v2
+CPU features: detected: Spectre-v4
+Built 1 zonelists, mobility grouping on.  Total pages: 64512
+Kernel command line: console=ttyAMA0 rdinit=/init panic=1
+Dentry cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+Inode-cache hash table entries: 16384 (order: 5, 131072 bytes, linear)
+mem auto-init: stack:off, heap alloc:off, heap free:off
+Memory: 250464K/262144K available (2432K kernel code, 578K rwdata, 892K rodata, 320K init, 210K bss, 11680K reserved, 0K cma-reserved)
+SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+rcu: Hierarchical RCU implementation.
+rcu: RCU calculated value of scheduler-enlistment delay is 10 jiffies.
+NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+Root IRQ handler: gic_handle_irq
+arch_timer: cp15 timer(s) running at 62.50MHz (virt).
+clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+sched_clock: 56 bits at 62MHz, resolution 16ns, wraps every 4398046511096ns
+Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=625000)
+pid_max: default: 4096 minimum: 301
+Mount-cache hash table entries: 512 (order: 0, 4096 bytes, linear)
+Mountpoint-cache hash table entries: 512 (order: 0, 4096 bytes, linear)
+/cpus/cpu-map: empty cluster
+rcu: Hierarchical SRCU implementation.
+smp: Bringing up secondary CPUs ...
+Detected PIPT I-cache on CPU1
+CPU1: Booted secondary processor 0x0000000001 [0x411fd070]
+smp: Brought up 1 node, 2 CPUs
+SMP: Total of 2 processors activated.
+CPU features: detected: 32-bit EL0 Support
+CPU features: detected: CRC32 instructions
+CPU: All CPU(s) started at EL1
+alternatives: patching kernel code
+devtmpfs: initialized
+random: get_random_bytes called from net_ns_init+0x60/0x2f4 with crng_init=0
+clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+futex hash table entries: 16 (order: -2, 1024 bytes, linear)
+pinctrl core: initialized pinctrl subsystem
+NET: Registered protocol family 16
+DMA: preallocated 128 KiB GFP_KERNEL pool for atomic allocations
+ASID allocator initialised with 65536 entries
+Serial: AMBA PL011 UART driver
+9000000.pl011: ttyAMA0 at MMIO 0x9000000 (irq = 47, base_baud = 0) is a PL011 rev1
+printk: console [ttyAMA0] enabled
+clocksource: Switched to clocksource arch_sys_counter
+NET: Registered protocol family 1
+Unpacking initramfs...
+workingset: timestamp_bits=62 max_order=16 bucket_order=0
+cacheinfo: Unable to detect cache hierarchy for CPU 0
+i2c /dev entries driver
+Freeing initrd memory: 1312K
+Freeing unused kernel memory: 320K
+Run /init as init process
+FULL_LINUX_BEGIN
+Linux (none) 5.13.0-rc1 #1 SMP Mon Oct 5 04:59:06 UTC 2026 aarch64 GNU/Linux
+pinctrl_mcp23s08: loading out-of-tree module taints kernel.
+LI fixture ready parent_irq=49 adapter=0
+LI_REQUEST {"id":1,"op":"xfer","msgs":[{"addr":32,"flags":0,"data":[10,8,8]}]}
+LI_RESPONSE {"id":1,"status":1,"data":[[]],"irq":0}
+LI_GPIO /dev/gpiochip0 label=mcp23017 lines=16
+LI_REQUEST {"id":2,"op":"xfer","msgs":[{"addr":32,"flags":0,"data":[0,127,255]}]}
+LI_RESPONSE {"id":2,"status":1,"data":[[]],"irq":0}
+LI_REQUEST {"id":3,"op":"xfer","msgs":[{"addr":32,"flags":0,"data":[0,127,127]}]}
+LI_RESPONSE {"id":3,"status":1,"data":[[]],"irq":0}
+PHYSICAL_PROFILE GPIO7=output-low GPIO15=output-low fd=5
+LI_REQUEST {"id":4,"op":"xfer","msgs":[{"addr":32,"flags":0,"data":[0,127,127]}]}
+LI_RESPONSE {"id":4,"status":1,"data":[[]],"irq":0}
+LI_REQUEST {"id":5,"op":"xfer","msgs":[{"addr":32,"flags":0,"data":[2,0,0]}]}
+LI_RESPONSE {"id":5,"status":1,"data":[[]],"irq":0}
+LI_REQUEST {"id":6,"op":"xfer","msgs":[{"addr":32,"flags":0,"data":[4,1,0]}]}
+LI_RESPONSE {"id":6,"status":1,"data":[[]],"irq":0}
+LI_REQUEST {"id":7,"op":"xfer","msgs":[{"addr":32,"flags":0,"data":[6,0,0]}]}
+LI_RESPONSE {"id":7,"status":1,"data":[[]],"irq":0}
+LI_REQUEST {"id":8,"op":"xfer","msgs":[{"addr":32,"flags":0,"data":[8,0,0]}]}
+LI_RESPONSE {"id":8,"status":1,"data":[[]],"irq":0}
+LI_REQUEST {"id":9,"op":"xfer","msgs":[{"addr":32,"flags":0,"data":[10,8,8]}]}
+LI_RESPONSE {"id":9,"status":1,"data":[[]],"irq":0}
+LI_REQUEST {"id":10,"op":"xfer","msgs":[{"addr":32,"flags":0,"data":[12,0,0]}]}
+LI_RESPONSE {"id":10,"status":1,"data":[[]],"irq":0}
+LI_REQUEST {"id":11,"op":"xfer","msgs":[{"addr":32,"flags":0,"data":[20,0,0]}]}
+LI_RESPONSE {"id":11,"status":1,"data":[[]],"irq":0}
+LI_READY condition=before event_fd=6 value_fd=7
+RW_CLOCK_BASELINE unmask_before=1
+LI_REQUEST {"id":12,"op":"arm","condition":"before"}
+LI_RESPONSE {"id":12,"status":0,"irq":1}
+LI_REQUEST {"id":13,"op":"xfer","msgs":[{"addr":32,"flags":0,"data":[14]},{"addr":32,"flags":1,"len":2}]}
+LI_RESPONSE {"id":13,"status":2,"data":[[],[1,0]],"irq":1}
+LI_REQUEST {"id":14,"op":"xfer","msgs":[{"addr":32,"flags":0,"data":[16]},{"addr":32,"flags":1,"len":2}]}
+LI_RESPONSE {"id":14,"status":2,"data":[[],[1,0]],"irq":0}
+LI_REQUEST {"id":15,"op":"xfer","msgs":[{"addr":32,"flags":0,"data":[18]},{"addr":32,"flags":1,"len":2}]}
+LI_RESPONSE {"id":15,"status":2,"data":[[],[1,0]],"irq":0}
+LI_EVENT id=1 timestamp=13495309968
+RW_CLOCK_BEGIN unmask_before=1 first_completion=2
+LI_REQUEST {"id":16,"op":"irq"}
+LI_RESPONSE {"id":16,"status":0,"irq":0}
+LI_REQUEST {"id":17,"op":"irq"}
+LI_RESPONSE {"id":17,"status":0,"irq":0}
+LI_REQUEST {"id":18,"op":"irq"}
+LI_RESPONSE {"id":18,"status":0,"irq":0}
+LI_REQUEST {"id":19,"op":"irq"}
+LI_RESPONSE {"id":19,"status":0,"irq":0}
+LI_REQUEST {"id":20,"op":"irq"}
+LI_RESPONSE {"id":20,"status":0,"irq":0}
+LI_REQUEST {"id":21,"op":"irq"}
+LI_RESPONSE {"id":21,"status":0,"irq":0}
+LI_REQUEST {"id":22,"op":"irq"}
+LI_RESPONSE {"id":22,"status":0,"irq":0}
+LI_REQUEST {"id":23,"op":"irq"}
+LI_RESPONSE {"id":23,"status":0,"irq":0}
+LI_REQUEST {"id":24,"op":"irq"}
+LI_RESPONSE {"id":24,"status":0,"irq":0}
+LI_REQUEST {"id":25,"op":"irq"}
+LI_RESPONSE {"id":25,"status":0,"irq":0}
+LI_REQUEST {"id":26,"op":"irq"}
+LI_RESPONSE {"id":26,"status":0,"irq":0}
+LI_REQUEST {"id":27,"op":"irq"}
+LI_RESPONSE {"id":27,"status":0,"irq":0}
+LI_REQUEST {"id":28,"op":"irq"}
+LI_RESPONSE {"id":28,"status":0,"irq":0}
+LI_REQUEST {"id":29,"op":"irq"}
+LI_RESPONSE {"id":29,"status":0,"irq":0}
+LI_REQUEST {"id":30,"op":"irq"}
+LI_RESPONSE {"id":30,"status":0,"irq":0}
+LI_REQUEST {"id":31,"op":"irq"}
+LI_RESPONSE {"id":31,"status":0,"irq":0}
+LI_REQUEST {"id":32,"op":"irq"}
+LI_RESPONSE {"id":32,"status":0,"irq":0}
+LI_REQUEST {"id":33,"op":"irq"}
+LI_RESPONSE {"id":33,"status":0,"irq":0}
+LI_REQUEST {"id":34,"op":"irq"}
+LI_RESPONSE {"id":34,"status":0,"irq":0}
+LI_REQUEST {"id":35,"op":"irq"}
+LI_RESPONSE {"id":35,"status":0,"irq":0}
+LI_REQUEST {"id":36,"op":"irq"}
+LI_RESPONSE {"id":36,"status":0,"irq":0}
+LI_REQUEST {"id":37,"op":"irq"}
+LI_RESPONSE {"id":37,"status":0,"irq":0}
+LI_REQUEST {"id":38,"op":"irq"}
+LI_RESPONSE {"id":38,"status":0,"irq":0}
+LI_REQUEST {"id":39,"op":"irq"}
+LI_RESPONSE {"id":39,"status":0,"irq":0}
+LI_REQUEST {"id":40,"op":"irq"}
+LI_RESPONSE {"id":40,"status":0,"irq":0}
+LI_REQUEST {"id":41,"op":"irq"}
+LI_RESPONSE {"id":41,"status":0,"irq":0}
+LI_REQUEST {"id":42,"op":"irq"}
+LI_RESPONSE {"id":42,"status":0,"irq":0}
+LI_REQUEST {"id":43,"op":"irq"}
+LI_RESPONSE {"id":43,"status":0,"irq":0}
+LI_REQUEST {"id":44,"op":"irq"}
+LI_RESPONSE {"id":44,"status":0,"irq":0}
+LI_REQUEST {"id":45,"op":"irq"}
+LI_RESPONSE {"id":45,"status":0,"irq":0}
+LI_REQUEST {"id":46,"op":"irq"}
+LI_RESPONSE {"id":46,"status":0,"irq":0}
+LI_REQUEST {"id":47,"op":"irq"}
+LI_RESPONSE {"id":47,"status":0,"irq":0}
+LI_REQUEST {"id":48,"op":"irq"}
+LI_RESPONSE {"id":48,"status":0,"irq":0}
+LI_REQUEST {"id":49,"op":"irq"}
+LI_RESPONSE {"id":49,"status":0,"irq":0}
+LI_REQUEST {"id":50,"op":"irq"}
+LI_RESPONSE {"id":50,"status":0,"irq":0}
+LI_REQUEST {"id":51,"op":"irq"}
+LI_RESPONSE {"id":51,"status":0,"irq":0}
+LI_REQUEST {"id":52,"op":"irq"}
+LI_RESPONSE {"id":52,"status":0,"irq":0}
+LI_REQUEST {"id":53,"op":"irq"}
+LI_RESPONSE {"id":53,"status":0,"irq":0}
+LI_REQUEST {"id":54,"op":"irq"}
+LI_RESPONSE {"id":54,"status":0,"irq":0}
+LI_REQUEST {"id":55,"op":"irq"}
+LI_RESPONSE {"id":55,"status":0,"irq":0}
+LI_REQUEST {"id":56,"op":"irq"}
+LI_RESPONSE {"id":56,"status":0,"irq":0}
+LI_REQUEST {"id":57,"op":"irq"}
+LI_RESPONSE {"id":57,"status":0,"irq":0}
+LI_REQUEST {"id":58,"op":"irq"}
+LI_RESPONSE {"id":58,"status":0,"irq":0}
+LI_REQUEST {"id":59,"op":"irq"}
+LI_RESPONSE {"id":59,"status":0,"irq":0}
+LI_REQUEST {"id":60,"op":"irq"}
+LI_RESPONSE {"id":60,"status":0,"irq":0}
+LI_REQUEST {"id":61,"op":"irq"}
+LI_RESPONSE {"id":61,"status":0,"irq":0}
+LI_REQUEST {"id":62,"op":"irq"}
+LI_RESPONSE {"id":62,"status":0,"irq":0}
+LI_REQUEST {"id":63,"op":"irq"}
+LI_RESPONSE {"id":63,"status":0,"irq":0}
+LI_REQUEST {"id":64,"op":"irq"}
+LI_RESPONSE {"id":64,"status":0,"irq":0}
+LI_REQUEST {"id":65,"op":"irq"}
+LI_RESPONSE {"id":65,"status":0,"irq":0}
+LI_REQUEST {"id":66,"op":"irq"}
+LI_RESPONSE {"id":66,"status":0,"irq":0}
+LI_REQUEST {"id":67,"op":"irq"}
+LI_RESPONSE {"id":67,"status":0,"irq":0}
+LI_REQUEST {"id":68,"op":"irq"}
+LI_RESPONSE {"id":68,"status":0,"irq":0}
+LI_REQUEST {"id":69,"op":"irq"}
+LI_RESPONSE {"id":69,"status":0,"irq":0}
+LI_REQUEST {"id":70,"op":"irq"}
+LI_RESPONSE {"id":70,"status":0,"irq":0}
+LI_REQUEST {"id":71,"op":"irq"}
+LI_RESPONSE {"id":71,"status":0,"irq":0}
+LI_REQUEST {"id":72,"op":"irq"}
+LI_RESPONSE {"id":72,"status":0,"irq":0}
+LI_REQUEST {"id":73,"op":"irq"}
+LI_RESPONSE {"id":73,"status":0,"irq":0}
+LI_REQUEST {"id":74,"op":"irq"}
+LI_RESPONSE {"id":74,"status":0,"irq":0}
+LI_REQUEST {"id":75,"op":"irq"}
+LI_RESPONSE {"id":75,"status":0,"irq":0}
+LI_REQUEST {"id":76,"op":"irq"}
+LI_RESPONSE {"id":76,"status":0,"irq":0}
+LI_REQUEST {"id":77,"op":"irq"}
+LI_RESPONSE {"id":77,"status":0,"irq":0}
+LI_REQUEST {"id":78,"op":"irq"}
+LI_RESPONSE {"id":78,"status":0,"irq":0}
+LI_REQUEST {"id":79,"op":"irq"}
+LI_RESPONSE {"id":79,"status":0,"irq":0}
+LI_REQUEST {"id":80,"op":"irq"}
+LI_RESPONSE {"id":80,"status":0,"irq":0}
+LI_REQUEST {"id":81,"op":"irq"}
+LI_RESPONSE {"id":81,"status":0,"irq":0}
+LI_REQUEST {"id":82,"op":"irq"}
+LI_RESPONSE {"id":82,"status":0,"irq":0}
+LI_REQUEST {"id":83,"op":"irq"}
+LI_RESPONSE {"id":83,"status":0,"irq":0}
+LI_REQUEST {"id":84,"op":"irq"}
+LI_RESPONSE {"id":84,"status":0,"irq":0}
+LI_REQUEST {"id":85,"op":"irq"}
+LI_RESPONSE {"id":85,"status":0,"irq":0}
+LI_REQUEST {"id":86,"op":"irq"}
+LI_RESPONSE {"id":86,"status":0,"irq":0}
+LI_REQUEST {"id":87,"op":"irq"}
+LI_RESPONSE {"id":87,"status":0,"irq":0}
+LI_REQUEST {"id":88,"op":"irq"}
+LI_RESPONSE {"id":88,"status":0,"irq":0}
+LI_REQUEST {"id":89,"op":"irq"}
+LI_RESPONSE {"id":89,"status":0,"irq":0}
+LI_REQUEST {"id":90,"op":"irq"}
+LI_RESPONSE {"id":90,"status":0,"irq":0}
+LI_REQUEST {"id":91,"op":"irq"}
+LI_RESPONSE {"id":91,"status":0,"irq":0}
+LI_REQUEST {"id":92,"op":"irq"}
+LI_RESPONSE {"id":92,"status":0,"irq":0}
+LI_REQUEST {"id":93,"op":"irq"}
+LI_RESPONSE {"id":93,"status":0,"irq":0}
+LI_REQUEST {"id":94,"op":"irq"}
+LI_RESPONSE {"id":94,"status":0,"irq":0}
+LI_REQUEST {"id":95,"op":"irq"}
+LI_RESPONSE {"id":95,"status":0,"irq":0}
+LI_REQUEST {"id":96,"op":"irq"}
+LI_RESPONSE {"id":96,"status":0,"irq":0}
+LI_REQUEST {"id":97,"op":"irq"}
+LI_RESPONSE {"id":97,"status":0,"irq":0}
+LI_REQUEST {"id":98,"op":"irq"}
+LI_RESPONSE {"id":98,"status":0,"irq":0}
+LI_REQUEST {"id":99,"op":"irq"}
+LI_RESPONSE {"id":99,"status":0,"irq":0}
+LI_REQUEST {"id":100,"op":"irq"}
+LI_RESPONSE {"id":100,"status":0,"irq":0}
+LI_REQUEST {"id":101,"op":"irq"}
+LI_RESPONSE {"id":101,"status":0,"irq":0}
+LI_REQUEST {"id":102,"op":"irq"}
+LI_RESPONSE {"id":102,"status":0,"irq":0}
+LI_REQUEST {"id":103,"op":"irq"}
+LI_RESPONSE {"id":103,"status":0,"irq":0}
+LI_REQUEST {"id":104,"op":"irq"}
+LI_RESPONSE {"id":104,"status":0,"irq":0}
+LI_REQUEST {"id":105,"op":"irq"}
+LI_RESPONSE {"id":105,"status":0,"irq":0}
+LI_REQUEST {"id":106,"op":"irq"}
+LI_RESPONSE {"id":106,"status":0,"irq":0}
+LI_REQUEST {"id":107,"op":"irq"}
+LI_RESPONSE {"id":107,"status":0,"irq":0}
+LI_REQUEST {"id":108,"op":"irq"}
+LI_RESPONSE {"id":108,"status":0,"irq":0}
+LI_REQUEST {"id":109,"op":"irq"}
+LI_RESPONSE {"id":109,"status":0,"irq":0}
+LI_REQUEST {"id":110,"op":"irq"}
+LI_RESPONSE {"id":110,"status":0,"irq":0}
+LI_REQUEST {"id":111,"op":"irq"}
+LI_RESPONSE {"id":111,"status":0,"irq":0}
+LI_REQUEST {"id":112,"op":"irq"}
+LI_RESPONSE {"id":112,"status":0,"irq":0}
+LI_REQUEST {"id":113,"op":"irq"}
+LI_RESPONSE {"id":113,"status":0,"irq":0}
+LI_REQUEST {"id":114,"op":"irq"}
+LI_RESPONSE {"id":114,"status":0,"irq":0}
+LI_REQUEST {"id":115,"op":"irq"}
+LI_RESPONSE {"id":115,"status":0,"irq":0}
+LI_REQUEST {"id":116,"op":"irq"}
+LI_RESPONSE {"id":116,"status":0,"irq":0}
+LI_REQUEST {"id":117,"op":"irq"}
+LI_RESPONSE {"id":117,"status":0,"irq":0}
+LI_REQUEST {"id":118,"op":"irq"}
+LI_RESPONSE {"id":118,"status":0,"irq":0}
+LI_REQUEST {"id":119,"op":"irq"}
+LI_RESPONSE {"id":119,"status":0,"irq":0}
+LI_REQUEST {"id":120,"op":"irq"}
+LI_RESPONSE {"id":120,"status":0,"irq":0}
+LI_REQUEST {"id":121,"op":"irq"}
+LI_RESPONSE {"id":121,"status":0,"irq":0}
+LI_REQUEST {"id":122,"op":"irq"}
+LI_RESPONSE {"id":122,"status":0,"irq":0}
+LI_REQUEST {"id":123,"op":"irq"}
+LI_RESPONSE {"id":123,"status":0,"irq":0}
+LI_REQUEST {"id":124,"op":"irq"}
+LI_RESPONSE {"id":124,"status":0,"irq":0}
+LI_REQUEST {"id":125,"op":"irq"}
+LI_RESPONSE {"id":125,"status":0,"irq":0}
+LI_REQUEST {"id":126,"op":"irq"}
+LI_RESPONSE {"id":126,"status":0,"irq":0}
+LI_REQUEST {"id":127,"op":"irq"}
+LI_RESPONSE {"id":127,"status":0,"irq":0}random: fast init done
+
+LI_REQUEST {"id":128,"op":"irq"}
+LI_RESPONSE {"id":128,"status":0,"irq":0}
+LI_REQUEST {"id":129,"op":"irq"}
+LI_RESPONSE {"id":129,"status":0,"irq":0}
+LI_REQUEST {"id":130,"op":"irq"}
+LI_RESPONSE {"id":130,"status":0,"irq":0}
+LI_REQUEST {"id":131,"op":"irq"}
+LI_RESPONSE {"id":131,"status":0,"irq":0}
+LI_REQUEST {"id":132,"op":"irq"}
+LI_RESPONSE {"id":132,"status":0,"irq":0}
+LI_REQUEST {"id":133,"op":"irq"}
+LI_RESPONSE {"id":133,"status":0,"irq":0}
+LI_REQUEST {"id":134,"op":"irq"}
+LI_RESPONSE {"id":134,"status":0,"irq":0}
+LI_REQUEST {"id":135,"op":"irq"}
+LI_RESPONSE {"id":135,"status":0,"irq":0}
+LI_REQUEST {"id":136,"op":"irq"}
+LI_RESPONSE {"id":136,"status":0,"irq":0}
+LI_REQUEST {"id":137,"op":"irq"}
+LI_RESPONSE {"id":137,"status":0,"irq":0}
+LI_REQUEST {"id":138,"op":"irq"}
+LI_RESPONSE {"id":138,"status":0,"irq":0}
+LI_REQUEST {"id":139,"op":"irq"}
+LI_RESPONSE {"id":139,"status":0,"irq":0}
+LI_REQUEST {"id":140,"op":"irq"}
+LI_RESPONSE {"id":140,"status":0,"irq":0}
+LI_REQUEST {"id":141,"op":"irq"}
+LI_RESPONSE {"id":141,"status":0,"irq":0}
+LI_REQUEST {"id":142,"op":"irq"}
+LI_RESPONSE {"id":142,"status":0,"irq":0}
+LI_REQUEST {"id":143,"op":"irq"}
+LI_RESPONSE {"id":143,"status":0,"irq":0}
+LI_REQUEST {"id":144,"op":"irq"}
+LI_RESPONSE {"id":144,"status":0,"irq":0}
+LI_REQUEST {"id":145,"op":"irq"}
+LI_RESPONSE {"id":145,"status":0,"irq":0}
+LI_REQUEST {"id":146,"op":"irq"}
+LI_RESPONSE {"id":146,"status":0,"irq":0}
+LI_REQUEST {"id":147,"op":"irq"}
+LI_RESPONSE {"id":147,"status":0,"irq":0}
+LI_REQUEST {"id":148,"op":"irq"}
+LI_RESPONSE {"id":148,"status":0,"irq":0}
+LI_REQUEST {"id":149,"op":"irq"}
+LI_RESPONSE {"id":149,"status":0,"irq":0}
+LI_REQUEST {"id":150,"op":"irq"}
+LI_RESPONSE {"id":150,"status":0,"irq":0}
+LI_REQUEST {"id":151,"op":"irq"}
+LI_RESPONSE {"id":151,"status":0,"irq":0}
+LI_REQUEST {"id":152,"op":"irq"}
+LI_RESPONSE {"id":152,"status":0,"irq":0}
+LI_REQUEST {"id":153,"op":"irq"}
+LI_RESPONSE {"id":153,"status":0,"irq":0}
+LI_REQUEST {"id":154,"op":"irq"}
+LI_RESPONSE {"id":154,"status":0,"irq":0}
+LI_REQUEST {"id":155,"op":"irq"}
+LI_RESPONSE {"id":155,"status":0,"irq":0}
+LI_REQUEST {"id":156,"op":"irq"}
+LI_RESPONSE {"id":156,"status":0,"irq":0}
+LI_REQUEST {"id":157,"op":"irq"}
+LI_RESPONSE {"id":157,"status":0,"irq":0}
+LI_REQUEST {"id":158,"op":"irq"}
+LI_RESPONSE {"id":158,"status":0,"irq":0}
+LI_REQUEST {"id":159,"op":"irq"}
+LI_RESPONSE {"id":159,"status":0,"irq":0}
+LI_REQUEST {"id":160,"op":"irq"}
+LI_RESPONSE {"id":160,"status":0,"irq":0}
+LI_REQUEST {"id":161,"op":"irq"}
+LI_RESPONSE {"id":161,"status":0,"irq":0}
+LI_REQUEST {"id":162,"op":"irq"}
+LI_RESPONSE {"id":162,"status":0,"irq":0}
+LI_REQUEST {"id":163,"op":"irq"}
+LI_RESPONSE {"id":163,"status":0,"irq":0}
+LI_REQUEST {"id":164,"op":"irq"}
+LI_RESPONSE {"id":164,"status":0,"irq":0}
+LI_REQUEST {"id":165,"op":"irq"}
+LI_RESPONSE {"id":165,"status":0,"irq":0}
+LI_REQUEST {"id":166,"op":"irq"}
+LI_RESPONSE {"id":166,"status":0,"irq":0}
+LI_REQUEST {"id":167,"op":"irq"}
+LI_RESPONSE {"id":167,"status":0,"irq":0}
+LI_REQUEST {"id":168,"op":"irq"}
+LI_RESPONSE {"id":168,"status":0,"irq":0}
+LI_REQUEST {"id":169,"op":"irq"}
+LI_RESPONSE {"id":169,"status":0,"irq":0}
+LI_REQUEST {"id":170,"op":"irq"}
+LI_RESPONSE {"id":170,"status":0,"irq":0}
+LI_REQUEST {"id":171,"op":"irq"}
+LI_RESPONSE {"id":171,"status":0,"irq":0}
+LI_REQUEST {"id":172,"op":"irq"}
+LI_RESPONSE {"id":172,"status":0,"irq":0}
+LI_REQUEST {"id":173,"op":"irq"}
+LI_RESPONSE {"id":173,"status":0,"irq":0}
+LI_REQUEST {"id":174,"op":"irq"}
+LI_RESPONSE {"id":174,"status":0,"irq":0}
+LI_REQUEST {"id":175,"op":"irq"}
+LI_RESPONSE {"id":175,"status":0,"irq":0}
+LI_REQUEST {"id":176,"op":"irq"}
+LI_RESPONSE {"id":176,"status":0,"irq":0}
+LI_REQUEST {"id":177,"op":"irq"}
+LI_RESPONSE {"id":177,"status":0,"irq":0}
+LI_REQUEST {"id":178,"op":"irq"}
+LI_RESPONSE {"id":178,"status":0,"irq":0}
+LI_REQUEST {"id":179,"op":"irq"}
+LI_RESPONSE {"id":179,"status":0,"irq":0}
+LI_REQUEST {"id":180,"op":"irq"}
+LI_RESPONSE {"id":180,"status":0,"irq":0}
+LI_REQUEST {"id":181,"op":"irq"}
+LI_RESPONSE {"id":181,"status":0,"irq":0}
+LI_REQUEST {"id":182,"op":"irq"}
+LI_RESPONSE {"id":182,"status":0,"irq":0}
+LI_REQUEST {"id":183,"op":"irq"}
+LI_RESPONSE {"id":183,"status":0,"irq":0}
+LI_REQUEST {"id":184,"op":"irq"}
+LI_RESPONSE {"id":184,"status":0,"irq":0}
+LI_REQUEST {"id":185,"op":"irq"}
+LI_RESPONSE {"id":185,"status":0,"irq":0}
+LI_REQUEST {"id":186,"op":"irq"}
+LI_RESPONSE {"id":186,"status":0,"irq":0}
+LI_REQUEST {"id":187,"op":"irq"}
+LI_RESPONSE {"id":187,"status":0,"irq":0}
+LI_REQUEST {"id":188,"op":"irq"}
+LI_RESPONSE {"id":188,"status":0,"irq":0}
+LI_REQUEST {"id":189,"op":"irq"}
+LI_RESPONSE {"id":189,"status":0,"irq":0}
+LI_REQUEST {"id":190,"op":"irq"}
+LI_RESPONSE {"id":190,"status":0,"irq":0}
+LI_REQUEST {"id":191,"op":"irq"}
+LI_RESPONSE {"id":191,"status":0,"irq":0}
+LI_REQUEST {"id":192,"op":"irq"}
+LI_RESPONSE {"id":192,"status":0,"irq":0}
+LI_REQUEST {"id":193,"op":"irq"}
+LI_RESPONSE {"id":193,"status":0,"irq":0}
+LI_REQUEST {"id":194,"op":"irq"}
+LI_RESPONSE {"id":194,"status":0,"irq":0}
+LI_REQUEST {"id":195,"op":"irq"}
+LI_RESPONSE {"id":195,"status":0,"irq":0}
+LI_REQUEST {"id":196,"op":"irq"}
+LI_RESPONSE {"id":196,"status":0,"irq":0}
+LI_REQUEST {"id":197,"op":"irq"}
+LI_RESPONSE {"id":197,"status":0,"irq":0}
+LI_REQUEST {"id":198,"op":"irq"}
+LI_RESPONSE {"id":198,"status":0,"irq":0}
+LI_REQUEST {"id":199,"op":"irq"}
+LI_RESPONSE {"id":199,"status":0,"irq":0}
+LI_REQUEST {"id":200,"op":"irq"}
+LI_RESPONSE {"id":200,"status":0,"irq":0}
+LI_REQUEST {"id":201,"op":"irq"}
+LI_RESPONSE {"id":201,"status":0,"irq":0}
+LI_REQUEST {"id":202,"op":"irq"}
+LI_RESPONSE {"id":202,"status":0,"irq":0}
+LI_REQUEST {"id":203,"op":"irq"}
+LI_RESPONSE {"id":203,"status":0,"irq":0}
+LI_REQUEST {"id":204,"op":"irq"}
+LI_RESPONSE {"id":204,"status":0,"irq":0}
+LI_REQUEST {"id":205,"op":"irq"}
+LI_RESPONSE {"id":205,"status":0,"irq":0}
+LI_REQUEST {"id":206,"op":"irq"}
+LI_RESPONSE {"id":206,"status":0,"irq":0}
+LI_REQUEST {"id":207,"op":"irq"}
+LI_RESPONSE {"id":207,"status":0,"irq":0}
+LI_REQUEST {"id":208,"op":"irq"}
+LI_RESPONSE {"id":208,"status":0,"irq":0}
+LI_REQUEST {"id":209,"op":"irq"}
+LI_RESPONSE {"id":209,"status":0,"irq":0}
+LI_REQUEST {"id":210,"op":"irq"}
+LI_RESPONSE {"id":210,"status":0,"irq":0}
+LI_REQUEST {"id":211,"op":"irq"}
+LI_RESPONSE {"id":211,"status":0,"irq":0}
+LI_REQUEST {"id":212,"op":"irq"}
+LI_RESPONSE {"id":212,"status":0,"irq":0}
+LI_REQUEST {"id":213,"op":"irq"}
+LI_RESPONSE {"id":213,"status":0,"irq":0}
+LI_REQUEST {"id":214,"op":"irq"}
+LI_RESPONSE {"id":214,"status":0,"irq":0}
+LI_REQUEST {"id":215,"op":"irq"}
+LI_RESPONSE {"id":215,"status":0,"irq":0}
+LI_REQUEST {"id":216,"op":"irq"}
+LI_RESPONSE {"id":216,"status":0,"irq":0}
+LI_REQUEST {"id":217,"op":"irq"}
+LI_RESPONSE {"id":217,"status":0,"irq":0}
+LI_REQUEST {"id":218,"op":"irq"}
+LI_RESPONSE {"id":218,"status":0,"irq":0}
+LI_REQUEST {"id":219,"op":"irq"}
+LI_RESPONSE {"id":219,"status":0,"irq":0}
+LI_REQUEST {"id":220,"op":"irq"}
+LI_RESPONSE {"id":220,"status":0,"irq":0}
+LI_REQUEST {"id":221,"op":"irq"}
+LI_RESPONSE {"id":221,"status":0,"irq":0}
+LI_REQUEST {"id":222,"op":"irq"}
+LI_RESPONSE {"id":222,"status":0,"irq":0}
+LI_REQUEST {"id":223,"op":"irq"}
+LI_RESPONSE {"id":223,"status":0,"irq":0}
+LI_REQUEST {"id":224,"op":"irq"}
+LI_RESPONSE {"id":224,"status":0,"irq":0}
+LI_REQUEST {"id":225,"op":"irq"}
+LI_RESPONSE {"id":225,"status":0,"irq":0}
+LI_REQUEST {"id":226,"op":"irq"}
+LI_RESPONSE {"id":226,"status":0,"irq":0}
+LI_REQUEST {"id":227,"op":"irq"}
+LI_RESPONSE {"id":227,"status":0,"irq":0}
+LI_REQUEST {"id":228,"op":"irq"}
+LI_RESPONSE {"id":228,"status":0,"irq":0}
+LI_REQUEST {"id":229,"op":"irq"}
+LI_RESPONSE {"id":229,"status":0,"irq":0}
+LI_REQUEST {"id":230,"op":"irq"}
+LI_RESPONSE {"id":230,"status":0,"irq":0}
+LI_REQUEST {"id":231,"op":"irq"}
+LI_RESPONSE {"id":231,"status":0,"irq":0}
+LI_REQUEST {"id":232,"op":"irq"}
+LI_RESPONSE {"id":232,"status":0,"irq":0}
+LI_REQUEST {"id":233,"op":"irq"}
+LI_RESPONSE {"id":233,"status":0,"irq":0}
+LI_REQUEST {"id":234,"op":"irq"}
+LI_RESPONSE {"id":234,"status":0,"irq":0}
+LI_REQUEST {"id":235,"op":"irq"}
+LI_RESPONSE {"id":235,"status":0,"irq":0}
+LI_REQUEST {"id":236,"op":"irq"}
+LI_RESPONSE {"id":236,"status":0,"irq":0}
+LI_REQUEST {"id":237,"op":"irq"}
+LI_RESPONSE {"id":237,"status":0,"irq":0}
+LI_REQUEST {"id":238,"op":"irq"}
+LI_RESPONSE {"id":238,"status":0,"irq":0}
+LI_REQUEST {"id":239,"op":"irq"}
+LI_RESPONSE {"id":239,"status":0,"irq":0}
+LI_REQUEST {"id":240,"op":"irq"}
+LI_RESPONSE {"id":240,"status":0,"irq":0}
+LI_REQUEST {"id":241,"op":"irq"}
+LI_RESPONSE {"id":241,"status":0,"irq":0}
+LI_REQUEST {"id":242,"op":"irq"}
+LI_RESPONSE {"id":242,"status":0,"irq":0}
+LI_REQUEST {"id":243,"op":"irq"}
+LI_RESPONSE {"id":243,"status":0,"irq":0}
+LI_REQUEST {"id":244,"op":"irq"}
+LI_RESPONSE {"id":244,"status":0,"irq":0}
+LI_REQUEST {"id":245,"op":"irq"}
+LI_RESPONSE {"id":245,"status":0,"irq":0}
+LI_REQUEST {"id":246,"op":"irq"}
+LI_RESPONSE {"id":246,"status":0,"irq":0}
+LI_REQUEST {"id":247,"op":"irq"}
+LI_RESPONSE {"id":247,"status":0,"irq":0}
+LI_REQUEST {"id":248,"op":"irq"}
+LI_RESPONSE {"id":248,"status":0,"irq":0}
+LI_REQUEST {"id":249,"op":"irq"}
+LI_RESPONSE {"id":249,"status":0,"irq":0}
+LI_REQUEST {"id":250,"op":"irq"}
+LI_RESPONSE {"id":250,"status":0,"irq":0}
+LI_REQUEST {"id":251,"op":"irq"}
+LI_RESPONSE {"id":251,"status":0,"irq":0}
+LI_REQUEST {"id":252,"op":"irq"}
+LI_RESPONSE {"id":252,"status":0,"irq":0}
+LI_REQUEST {"id":253,"op":"irq"}
+LI_RESPONSE {"id":253,"status":0,"irq":0}
+LI_REQUEST {"id":254,"op":"irq"}
+LI_RESPONSE {"id":254,"status":0,"irq":0}
+LI_REQUEST {"id":255,"op":"irq"}
+LI_RESPONSE {"id":255,"status":0,"irq":0}
+LI_REQUEST {"id":256,"op":"irq"}
+LI_RESPONSE {"id":256,"status":0,"irq":0}
+LI_REQUEST {"id":257,"op":"irq"}
+LI_RESPONSE {"id":257,"status":0,"irq":0}
+LI_REQUEST {"id":258,"op":"irq"}
+LI_RESPONSE {"id":258,"status":0,"irq":0}
+LI_REQUEST {"id":259,"op":"irq"}
+LI_RESPONSE {"id":259,"status":0,"irq":0}
+LI_REQUEST {"id":260,"op":"irq"}
+LI_RESPONSE {"id":260,"status":0,"irq":0}
+LI_REQUEST {"id":261,"op":"irq"}
+LI_RESPONSE {"id":261,"status":0,"irq":0}
+LI_REQUEST {"id":262,"op":"irq"}
+LI_RESPONSE {"id":262,"status":0,"irq":0}
+LI_REQUEST {"id":263,"op":"irq"}
+LI_RESPONSE {"id":263,"status":0,"irq":0}
+LI_REQUEST {"id":264,"op":"irq"}
+LI_RESPONSE {"id":264,"status":0,"irq":0}
+LI_REQUEST {"id":265,"op":"irq"}
+LI_RESPONSE {"id":265,"status":0,"irq":0}
+LI_REQUEST {"id":266,"op":"irq"}
+LI_RESPONSE {"id":266,"status":0,"irq":0}
+LI_REQUEST {"id":267,"op":"irq"}
+LI_RESPONSE {"id":267,"status":0,"irq":0}
+LI_REQUEST {"id":268,"op":"irq"}
+LI_RESPONSE {"id":268,"status":0,"irq":0}
+LI_REQUEST {"id":269,"op":"irq"}
+LI_RESPONSE {"id":269,"status":0,"irq":0}
+LI_REQUEST {"id":270,"op":"irq"}
+LI_RESPONSE {"id":270,"status":0,"irq":0}
+LI_REQUEST {"id":271,"op":"irq"}
+LI_RESPONSE {"id":271,"status":0,"irq":0}
+LI_REQUEST {"id":272,"op":"irq"}
+LI_RESPONSE {"id":272,"status":0,"irq":0}
+LI_REQUEST {"id":273,"op":"irq"}
+LI_RESPONSE {"id":273,"status":0,"irq":0}
+LI_REQUEST {"id":274,"op":"irq"}
+LI_RESPONSE {"id":274,"status":0,"irq":0}
+LI_REQUEST {"id":275,"op":"irq"}
+LI_RESPONSE {"id":275,"status":0,"irq":0}
+LI_REQUEST {"id":276,"op":"irq"}
+LI_RESPONSE {"id":276,"status":0,"irq":0}
+LI_REQUEST {"id":277,"op":"irq"}
+LI_RESPONSE {"id":277,"status":0,"irq":0}
+LI_REQUEST {"id":278,"op":"irq"}
+LI_RESPONSE {"id":278,"status":0,"irq":0}
+LI_REQUEST {"id":279,"op":"irq"}
+LI_RESPONSE {"id":279,"status":0,"irq":0}
+LI_REQUEST {"id":280,"op":"irq"}
+LI_RESPONSE {"id":280,"status":0,"irq":0}
+LI_REQUEST {"id":281,"op":"irq"}
+LI_RESPONSE {"id":281,"status":0,"irq":0}
+LI_REQUEST {"id":282,"op":"irq"}
+LI_RESPONSE {"id":282,"status":0,"irq":0}
+LI_REQUEST {"id":283,"op":"irq"}
+LI_RESPONSE {"id":283,"status":0,"irq":0}
+LI_REQUEST {"id":284,"op":"irq"}
+LI_RESPONSE {"id":284,"status":0,"irq":0}
+LI_REQUEST {"id":285,"op":"irq"}
+LI_RESPONSE {"id":285,"status":0,"irq":0}
+LI_REQUEST {"id":286,"op":"irq"}
+LI_RESPONSE {"id":286,"status":0,"irq":0}
+LI_REQUEST {"id":287,"op":"irq"}
+LI_RESPONSE {"id":287,"status":0,"irq":0}
+LI_REQUEST {"id":288,"op":"irq"}
+LI_RESPONSE {"id":288,"status":0,"irq":0}
+LI_REQUEST {"id":289,"op":"irq"}
+LI_RESPONSE {"id":289,"status":0,"irq":0}
+LI_REQUEST {"id":290,"op":"irq"}
+LI_RESPONSE {"id":290,"status":0,"irq":0}
+LI_REQUEST {"id":291,"op":"irq"}
+LI_RESPONSE {"id":291,"status":0,"irq":0}
+LI_REQUEST {"id":292,"op":"irq"}
+LI_RESPONSE {"id":292,"status":0,"irq":0}
+LI_REQUEST {"id":293,"op":"irq"}
+LI_RESPONSE {"id":293,"status":0,"irq":0}
+LI_REQUEST {"id":294,"op":"irq"}
+LI_RESPONSE {"id":294,"status":0,"irq":0}
+LI_REQUEST {"id":295,"op":"irq"}
+LI_RESPONSE {"id":295,"status":0,"irq":0}
+LI_REQUEST {"id":296,"op":"irq"}
+LI_RESPONSE {"id":296,"status":0,"irq":0}
+LI_REQUEST {"id":297,"op":"irq"}
+LI_RESPONSE {"id":297,"status":0,"irq":0}
+LI_REQUEST {"id":298,"op":"irq"}
+LI_RESPONSE {"id":298,"status":0,"irq":0}
+LI_REQUEST {"id":299,"op":"irq"}
+LI_RESPONSE {"id":299,"status":0,"irq":0}
+LI_REQUEST {"id":300,"op":"irq"}
+LI_RESPONSE {"id":300,"status":0,"irq":0}
+LI_REQUEST {"id":301,"op":"irq"}
+LI_RESPONSE {"id":301,"status":0,"irq":0}
+LI_REQUEST {"id":302,"op":"irq"}
+LI_RESPONSE {"id":302,"status":0,"irq":0}
+LI_REQUEST {"id":303,"op":"irq"}
+LI_RESPONSE {"id":303,"status":0,"irq":0}
+LI_REQUEST {"id":304,"op":"irq"}
+LI_RESPONSE {"id":304,"status":0,"irq":0}
+LI_REQUEST {"id":305,"op":"irq"}
+LI_RESPONSE {"id":305,"status":0,"irq":0}
+LI_REQUEST {"id":306,"op":"irq"}
+LI_RESPONSE {"id":306,"status":0,"irq":0}
+LI_REQUEST {"id":307,"op":"irq"}
+LI_RESPONSE {"id":307,"status":0,"irq":0}
+LI_REQUEST {"id":308,"op":"irq"}
+LI_RESPONSE {"id":308,"status":0,"irq":0}
+LI_REQUEST {"id":309,"op":"irq"}
+LI_RESPONSE {"id":309,"status":0,"irq":0}
+LI_REQUEST {"id":310,"op":"irq"}
+LI_RESPONSE {"id":310,"status":0,"irq":0}
+LI_REQUEST {"id":311,"op":"irq"}
+LI_RESPONSE {"id":311,"status":0,"irq":0}
+LI_REQUEST {"id":312,"op":"irq"}
+LI_RESPONSE {"id":312,"status":0,"irq":0}
+LI_REQUEST {"id":313,"op":"irq"}
+LI_RESPONSE {"id":313,"status":0,"irq":0}
+LI_REQUEST {"id":314,"op":"irq"}
+LI_RESPONSE {"id":314,"status":0,"irq":0}
+LI_REQUEST {"id":315,"op":"irq"}
+LI_RESPONSE {"id":315,"status":0,"irq":0}
+RW_CLOCK_HORIZON queries=300 quantum_clocks=100 unmask_before=1 first_completion=2 unmask_final=2
+LI_OBSERVATION condition=before events=1 parent_irqs=1 shared=1 irq=0 masked=0 xfers=14 errors=0
+LI_DUMP_BEGIN /proc/interrupts
+           CPU0       CPU1       
+ 11:       3415       3162     GIC-0  27 Level     arch_timer
+ 44:        632          0     GIC-0  79 Edge      virtio0
+ 47:          0          0     GIC-0  33 Level     uart-pl011
+ 49:          0          1  li-level-parent     Level     li-other-source, 0-0020
+ 50:          1          0    0-0020   0 Edge      li-event-observer
+IPI0:         5         17       Rescheduling interrupts
+IPI1:       415        932       Function call interrupts
+IPI2:         0          0       CPU stop interrupts
+IPI3:         0          0       CPU stop (for crash dump) interrupts
+IPI4:         0          0       Timer broadcast interrupts
+IPI5:         0          1       IRQ work interrupts
+IPI6:         0          0       CPU wake-up interrupts
+Err:          0
+LI_DUMP_END /proc/interrupts
+LI_REQUEST {"id":316,"op":"xfer","msgs":[{"addr":32,"flags":0,"data":[18]},{"addr":32,"flags":1,"len":2}]}
+LI_RESPONSE {"id":316,"status":2,"data":[[],[1,0]],"irq":0}
+LI_POST_READ result=0 errno=0 GPA1=0
+LI_SUMMARY {"condition":"before","notifications":1,"event_ids":2,"probe_ok":1,"post_read_done":1,"parent_irqs":1,"shared_services":1,"irq_level":0,"fixture_xfers":14,"masked":0,"protocol_errors":0}
+LI_REQUEST {"id":317,"op":"finish","summary":{"condition":"before","notifications":1,"event_ids":2,"probe_ok":1,"post_read_done":1,"parent_irqs":1,"shared_services":1,"irq_level":0,"fixture_xfers":14,"masked":0,"protocol_errors":0}}
+LI_RESPONSE {"id":317,"status":0,"irq":0}
+LI_COMPLETE
+reboot: Power down

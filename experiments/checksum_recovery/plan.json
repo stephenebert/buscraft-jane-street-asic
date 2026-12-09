@@ -1,0 +1,107 @@
+{
+  "schema": "buscraft-checksum-recovery-plan-v1",
+  "frozen_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "candidate_core_sha256": "ac574a7a398fe23e1d275e266706a111628ce7dc7665e4f739ff42d31acedb39",
+  "hardware_changes_allowed": false,
+  "program_capacity_words": 128,
+  "algorithms": [
+    "sum8",
+    "crc8_smbus",
+    "crc8_maxim"
+  ],
+  "matrix": {
+    "payload_length": 4,
+    "engines": [
+      0,
+      1
+    ],
+    "phases_ns": {
+      "20000000": [
+        1
+      ],
+      "40000000": [
+        1,
+        13
+      ]
+    },
+    "busy_runs": 18,
+    "isolated_uart_reference_per_busy_run": true,
+    "watchdog_units": {
+      "20000000": 64,
+      "40000000": 128
+    },
+    "watchdog_ns": 819200
+  },
+  "directed_boundaries": {
+    "lengths": [
+      1,
+      9,
+      16,
+      255
+    ],
+    "length_one_payloads": "all 256 byte values",
+    "literal_nine_byte_payload_hex": "313233343536373839",
+    "literal_expected": {
+      "sum8": 221,
+      "crc8_smbus": 244,
+      "crc8_maxim": 161
+    },
+    "library_default_watchdog_units": {
+      "20000000": 1024,
+      "40000000": 2048
+    },
+    "library_default_watchdog_ns": 13107200,
+    "scope": "Directed boundary cases, not a full length/clock/engine cross product.",
+    "lengths_using_library_default": [
+      9,
+      16,
+      255
+    ],
+    "length_one_watchdog_ns": 819200
+  },
+  "contract": {
+    "sclk_half_period_ns": 1600,
+    "cs_setup_ns": 1600,
+    "cs_high_ns": 1600,
+    "deselection_release_bound_ns": 800,
+    "reply_setup_hold_each_ns": 50,
+    "uart_bit_ns": 6400,
+    "trace_monitor_delay_ps": 1,
+    "watchdog_arming_allowance_core_clocks": 32,
+    "normal_abort_recovery": "CS rising releases MISO and rearms without a host operation when the watchdog has sufficient cleanup margin.",
+    "selected_stall_recovery": "One watchdog per selection, never refreshed in active processing; expiry releases outputs and faults. Explicit STOP/START of the selected engine recovers it.",
+    "start_selected": "START while CS is already low must not accept a frame until a qualified deselection.",
+    "framing": "Fixed configured payload length followed by one computed reply byte, MSB first, mode 0. No checksum is supplied by the host to validate. Extra clocks after the reply are ignored until deselection."
+  },
+  "acceptance": [
+    "Actual external pin events and every scheduled SCLK/CS boundary match the complete trace.",
+    "Every configured payload byte is sampled from public MOSI; reply matches an independent mathematical oracle.",
+    "Incomplete request/reply selections meet the release bound; the next fresh payload succeeds without controller repair.",
+    "UART output and output-enable transitions equal an isolated reference throughout the complete interval, and complete frames independently decode.",
+    "Actual project-clock observations span the complete capture with 25 ns or 50 ns cadence.",
+    "Exact case, event, run and source inventories are bound before simulation; truncation cannot pass.",
+    "Deliberately missing CS checks, stale accumulator state and incorrect CRC feedback must be detected in their applicable tests."
+  ],
+  "limits": [
+    "Functional digital candidate RTL, not SDF delays, pad timing, metastability, a board or manufactured silicon.",
+    "SPI controller must satisfy the declared phase/setup/deselection contract. These are selected stimulus phases, not an exhaustive phase proof.",
+    "A computed checksum reply is not a general packet parser, variable-length protocol or checksum-validation peripheral.",
+    "The frozen baseline, prior firmware and prior observations are preserved."
+  ],
+  "execution_inventory": {
+    "normal_matrix": 18,
+    "directed_boundaries": 12,
+    "deliberately_incorrect_firmware": 4,
+    "total_configurations": 34,
+    "simulations_with_isolated_pairs": 68,
+    "full_case_count": 243,
+    "full_case_roles": {
+      "valid": 122,
+      "abort": 111,
+      "watchdog": 4,
+      "restart": 4,
+      "startup_selected": 1,
+      "idle": 1
+    }
+  }
+}

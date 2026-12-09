@@ -1,0 +1,1527 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "kind": "current ISA digital-model bounded capability probe",
+  "claim": "A branch-balanced polling program can capture serial data and meet a fixed ALERT deadline while SCL is low, without a separate timer extension.",
+  "does_not_establish": [
+    "TMP117 emulation, I2C target framing, ACKs, register pointer, 16-bit register bank, or read-clear behavior",
+    "A real TMP117 conversion-duration program; this probe uses a 153.25 us synthetic deadline",
+    "A complete 64-word sensor program or impossibility of one",
+    "Pad timing, metastability bounds, RTL execution, ASIC area, novelty, or competition selection"
+  ],
+  "contract": {
+    "core_hz": 20000000,
+    "core_period_ns": 50,
+    "deadline_clock": 3065,
+    "deadline_us": 153.25,
+    "countdown_iterations": 255,
+    "poll_clocks": 12,
+    "nominal_scl_high_clocks": 100,
+    "nominal_scl_low_clocks": 100,
+    "nominal_bus_hz": 100000,
+    "pins": {
+      "sda": 0,
+      "scl": 1,
+      "alert": 2
+    },
+    "synchronization": "Instruction consumes old second-stage sync; two raw sampling edges precede use.",
+    "coincidence": "External transition precedes the core edge; half-clock phases cover noncoincident transitions.",
+    "payload_contract": "SDA stable from preceding SCL fall through the high phase; no START/STOP/ACK framing.",
+    "initial_state": "SCL is settled before execution; initial phase is learned before polling starts.",
+    "host_actions_during_run": 0
+  },
+  "program": {
+    "words": 42,
+    "capacity_words": 64,
+    "hex_words": [
+      "1000",
+      "b000",
+      "60ff",
+      "c145",
+      "3006",
+      "3011",
+      "c14c",
+      "2000",
+      "2008",
+      "7006",
+      "f00e",
+      "301c",
+      "9000",
+      "2008",
+      "7011",
+      "f00e",
+      "3023",
+      "c057",
+      "2000",
+      "2008",
+      "7011",
+      "f00e",
+      "3023",
+      "2000",
+      "2008",
+      "7006",
+      "f00e",
+      "301c",
+      "c160",
+      "2000",
+      "2008",
+      "301c",
+      "9000",
+      "2008",
+      "3023",
+      "c067",
+      "2000",
+      "2008",
+      "3023",
+      "2000",
+      "2008",
+      "301c"
+    ],
+    "labels": {
+      "initial_high": 5,
+      "pre_low": 6,
+      "pre_rise": 12,
+      "pre_high": 17,
+      "pre_fall": 23,
+      "post_low": 28,
+      "post_rise": 32,
+      "post_high": 35,
+      "post_fall": 39
+    },
+    "state_used": [
+      "PC encodes prior SCL phase and pre/post deadline phase",
+      "8-bit COUNT decremented once per 12-clock iteration",
+      "8-bit RX holds most recently captured eight bits",
+      "existing WAIT counter for 9-clock fixed padding",
+      "P2 output latch zero and output-enable for active-low ALERT"
+    ],
+    "no_added_state": true,
+    "watchdog_used": false,
+    "tx_used": false,
+    "post_alert_scheduling_gap_clocks": 2
+  },
+  "phase_sweep": {
+    "cases": 800,
+    "payloads": [
+      166,
+      89
+    ],
+    "phase_units": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      281,
+      282,
+      283,
+      284,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      296,
+      297,
+      298,
+      299,
+      300,
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327,
+      328,
+      329,
+      330,
+      331,
+      332,
+      333,
+      334,
+      335,
+      336,
+      337,
+      338,
+      339,
+      340,
+      341,
+      342,
+      343,
+      344,
+      345,
+      346,
+      347,
+      348,
+      349,
+      350,
+      351,
+      352,
+      353,
+      354,
+      355,
+      356,
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373,
+      374,
+      375,
+      376,
+      377,
+      378,
+      379,
+      380,
+      381,
+      382,
+      383,
+      384,
+      385,
+      386,
+      387,
+      388,
+      389,
+      390,
+      391,
+      392,
+      393,
+      394,
+      395,
+      396,
+      397,
+      398,
+      399
+    ],
+    "units_per_core_clock": 2,
+    "failures": [],
+    "min_capture_latency_clocks": 3.0,
+    "max_capture_latency_clocks": 16.5,
+    "representative": {
+      "alerts": [
+        {
+          "clock": 3065,
+          "value": 0
+        }
+      ],
+      "expected_rising_edges": 32,
+      "captured_bits": 32,
+      "data_correct": true,
+      "rx": 166,
+      "expected_rx": 166,
+      "rx_correct": true,
+      "sample_high": true,
+      "one_capture_per_physical_high": true,
+      "scl_at_deadline": 0,
+      "captured_before_deadline": 15,
+      "captured_after_deadline": 17,
+      "safe_open_drain": true,
+      "fault": false,
+      "running": true,
+      "paused": false
+    }
+  },
+  "idle": {
+    "0": {
+      "requirements": {
+        "deadline": true,
+        "data": true,
+        "running_without_fault": true,
+        "open_drain": true
+      },
+      "result": {
+        "alerts": [
+          {
+            "clock": 3065,
+            "value": 0
+          }
+        ],
+        "expected_rising_edges": 0,
+        "captured_bits": 0,
+        "data_correct": true,
+        "rx": 0,
+        "expected_rx": 0,
+        "rx_correct": true,
+        "sample_high": true,
+        "one_capture_per_physical_high": true,
+        "scl_at_deadline": 0,
+        "captured_before_deadline": 0,
+        "captured_after_deadline": 0,
+        "safe_open_drain": true,
+        "fault": false,
+        "running": true,
+        "paused": false
+      }
+    },
+    "1": {
+      "requirements": {
+        "deadline": true,
+        "data": true,
+        "running_without_fault": true,
+        "open_drain": true
+      },
+      "result": {
+        "alerts": [
+          {
+            "clock": 3065,
+            "value": 0
+          }
+        ],
+        "expected_rising_edges": 0,
+        "captured_bits": 0,
+        "data_correct": true,
+        "rx": 0,
+        "expected_rx": 0,
+        "rx_correct": true,
+        "sample_high": true,
+        "one_capture_per_physical_high": true,
+        "scl_at_deadline": 1,
+        "captured_before_deadline": 0,
+        "captured_after_deadline": 0,
+        "safe_open_drain": true,
+        "fault": false,
+        "running": true,
+        "paused": false
+      }
+    }
+  },
+  "stall": {
+    "added_low_clocks": 600,
+    "cases": 24,
+    "results": [
+      {
+        "phase_units": 0,
+        "requirements": {
+          "deadline": true,
+          "data": true,
+          "running_without_fault": true,
+          "open_drain": true,
+          "deadline_during_scl_low": true
+        },
+        "result": {
+          "alerts": [
+            {
+              "clock": 3065,
+              "value": 0
+            }
+          ],
+          "expected_rising_edges": 32,
+          "captured_bits": 32,
+          "data_correct": true,
+          "rx": 166,
+          "expected_rx": 166,
+          "rx_correct": true,
+          "sample_high": true,
+          "one_capture_per_physical_high": true,
+          "scl_at_deadline": 0,
+          "captured_before_deadline": 15,
+          "captured_after_deadline": 17,
+          "safe_open_drain": true,
+          "fault": false,
+          "running": true,
+          "paused": false
+        }
+      },
+      {
+        "phase_units": 1,
+        "requirements": {
+          "deadline": true,
+          "data": true,
+          "running_without_fault": true,
+          "open_drain": true,
+          "deadline_during_scl_low": true
+        },
+        "result": {
+          "alerts": [
+            {
+              "clock": 3065,
+              "value": 0
+            }
+          ],
+          "expected_rising_edges": 32,
+          "captured_bits": 32,
+          "data_correct": true,
+          "rx": 166,
+          "expected_rx": 166,
+          "rx_correct": true,
+          "sample_high": true,
+          "one_capture_per_physical_high": true,
+          "scl_at_deadline": 0,
+          "captured_before_deadline": 15,
+          "captured_after_deadline": 17,
+          "safe_open_drain": true,
+          "fault": false,
+          "running": true,
+          "paused": false
+        }
+      },
+      {
+        "phase_units": 2,
+        "requirements": {
+          "deadline": true,
+          "data": true,
+          "running_without_fault": true,
+          "open_drain": true,
+          "deadline_during_scl_low": true
+        },
+        "result": {
+          "alerts": [
+            {
+              "clock": 3065,
+              "value": 0
+            }
+          ],
+          "expected_rising_edges": 32,
+          "captured_bits": 32,
+          "data_correct": true,
+          "rx": 166,
+          "expected_rx": 166,
+          "rx_correct": true,
+          "sample_high": true,
+          "one_capture_per_physical_high": true,
+          "scl_at_deadline": 0,
+          "captured_before_deadline": 15,
+          "captured_after_deadline": 17,
+          "safe_open_drain": true,
+          "fault": false,
+          "running": true,
+          "paused": false
+        }
+      },
+      {
+        "phase_units": 3,
+        "requirements": {
+          "deadline": true,
+          "data": true,
+          "running_without_fault": true,
+          "open_drain": true,
+          "deadline_during_scl_low": true
+        },
+        "result": {
+          "alerts": [
+            {
+              "clock": 3065,
+              "value": 0
+            }
+          ],
+          "expected_rising_edges": 32,
+          "captured_bits": 32,
+          "data_correct": true,
+          "rx": 166,
+          "expected_rx": 166,
+          "rx_correct": true,
+          "sample_high": true,
+          "one_capture_per_physical_high": true,
+          "scl_at_deadline": 0,
+          "captured_before_deadline": 15,
+          "captured_after_deadline": 17,
+          "safe_open_drain": true,
+          "fault": false,
+          "running": true,
+          "paused": false
+        }
+      },
+      {
+        "phase_units": 4,
+        "requirements": {
+          "deadline": true,
+          "data": true,
+          "running_without_fault": true,
+          "open_drain": true,
+          "deadline_during_scl_low": true
+        },
+        "result": {
+          "alerts": [
+            {
+              "clock": 3065,
+              "value": 0
+            }
+          ],
+          "expected_rising_edges": 32,
+          "captured_bits": 32,
+          "data_correct": true,
+          "rx": 166,
+          "expected_rx": 166,
+          "rx_correct": true,
+          "sample_high": true,
+          "one_capture_per_physical_high": true,
+          "scl_at_deadline": 0,
+          "captured_before_deadline": 15,
+          "captured_after_deadline": 17,
+          "safe_open_drain": true,
+          "fault": false,
+          "running": true,
+          "paused": false
+        }
+      },
+      {
+        "phase_units": 5,
+        "requirements": {
+          "deadline": true,
+          "data": true,
+          "running_without_fault": true,
+          "open_drain": true,
+          "deadline_during_scl_low": true
+        },
+        "result": {
+          "alerts": [
+            {
+              "clock": 3065,
+              "value": 0
+            }
+          ],
+          "expected_rising_edges": 32,
+          "captured_bits": 32,
+          "data_correct": true,
+          "rx": 166,
+          "expected_rx": 166,
+          "rx_correct": true,
+          "sample_high": true,
+          "one_capture_per_physical_high": true,
+          "scl_at_deadline": 0,
+          "captured_before_deadline": 15,
+          "captured_after_deadline": 17,
+          "safe_open_drain": true,
+          "fault": false,
+          "running": true,
+          "paused": false
+        }
+      },
+      {
+        "phase_units": 6,
+        "requirements": {
+          "deadline": true,
+          "data": true,
+          "running_without_fault": true,
+          "open_drain": true,
+          "deadline_during_scl_low": true
+        },
+        "result": {
+          "alerts": [
+            {
+              "clock": 3065,
+              "value": 0
+            }
+          ],
+          "expected_rising_edges": 32,
+          "captured_bits": 32,
+          "data_correct": true,
+          "rx": 166,
+          "expected_rx": 166,
+          "rx_correct": true,
+          "sample_high": true,
+          "one_capture_per_physical_high": true,
+          "scl_at_deadline": 0,
+          "captured_before_deadline": 15,
+          "captured_after_deadline": 17,
+          "safe_open_drain": true,
+          "fault": false,
+          "running": true,
+          "paused": false
+        }
+      },
+      {
+        "phase_units": 7,
+        "requirements": {
+          "deadline": true,
+          "data": true,
+          "running_without_fault": true,
+          "open_drain": true,
+          "deadline_during_scl_low": true
+        },
+        "result": {
+          "alerts": [
+            {
+              "clock": 3065,
+              "value": 0
+            }
+          ],
+          "expected_rising_edges": 32,
+          "captured_bits": 32,
+          "data_correct": true,
+          "rx": 166,
+          "expected_rx": 166,
+          "rx_correct": true,
+          "sample_high": true,
+          "one_capture_per_physical_high": true,
+          "scl_at_deadline": 0,
+          "captured_before_deadline": 15,
+          "captured_after_deadline": 17,
+          "safe_open_drain": true,
+          "fault": false,
+          "running": true,
+          "paused": false
+        }
+      },
+      {
+        "phase_units": 8,
+        "requirements": {
+          "deadline": true,
+          "data": true,
+          "running_without_fault": true,
+          "open_drain": true,
+          "deadline_during_scl_low": true
+        },
+        "result": {
+          "alerts": [
+            {
+              "clock": 3065,
+              "value": 0
+            }
+          ],
+          "expected_rising_edges": 32,
+          "captured_bits": 32,
+          "data_correct": true,
+          "rx": 166,
+          "expected_rx": 166,
+          "rx_correct": true,
+          "sample_high": true,
+          "one_capture_per_physical_high": true,
+          "scl_at_deadline": 0,
+          "captured_before_deadline": 15,
+          "captured_after_deadline": 17,
+          "safe_open_drain": true,
+          "fault": false,
+          "running": true,
+          "paused": false
+        }
+      },
+      {
+        "phase_units": 9,
+        "requirements": {
+          "deadline": true,
+          "data": true,
+          "running_without_fault": true,
+          "open_drain": true,
+          "deadline_during_scl_low": true
+        },
+        "result": {
+          "alerts": [
+            {
+              "clock": 3065,
+              "value": 0
+            }
+          ],
+          "expected_rising_edges": 32,
+          "captured_bits": 32,
+          "data_correct": true,
+          "rx": 166,
+          "expected_rx": 166,
+          "rx_correct": true,
+          "sample_high": true,
+          "one_capture_per_physical_high": true,
+          "scl_at_deadline": 0,
+          "captured_before_deadline": 15,
+          "captured_after_deadline": 17,
+          "safe_open_drain": true,
+          "fault": false,
+          "running": true,
+          "paused": false
+        }
+      },
+      {
+        "phase_units": 10,
+        "requirements": {
+          "deadline": true,
+          "data": true,
+          "running_without_fault": true,
+          "open_drain": true,
+          "deadline_during_scl_low": true
+        },
+        "result": {
+          "alerts": [
+            {
+              "clock": 3065,
+              "value": 0
+            }
+          ],
+          "expected_rising_edges": 32,
+          "captured_bits": 32,
+          "data_correct": true,
+          "rx": 166,
+          "expected_rx": 166,
+          "rx_correct": true,
+          "sample_high": true,
+          "one_capture_per_physical_high": true,
+          "scl_at_deadline": 0,
+          "captured_before_deadline": 15,
+          "captured_after_deadline": 17,
+          "safe_open_drain": true,
+          "fault": false,
+          "running": true,
+          "paused": false
+        }
+      },
+      {
+        "phase_units": 11,
+        "requirements": {
+          "deadline": true,
+          "data": true,
+          "running_without_fault": true,
+          "open_drain": true,
+          "deadline_during_scl_low": true
+        },
+        "result": {
+          "alerts": [
+            {
+              "clock": 3065,
+              "value": 0
+            }
+          ],
+          "expected_rising_edges": 32,
+          "captured_bits": 32,
+          "data_correct": true,
+          "rx": 166,
+          "expected_rx": 166,
+          "rx_correct": true,
+          "sample_high": true,
+          "one_capture_per_physical_high": true,
+          "scl_at_deadline": 0,
+          "captured_before_deadline": 15,
+          "captured_after_deadline": 17,
+          "safe_open_drain": true,
+          "fault": false,
+          "running": true,
+          "paused": false
+        }
+      },
+      {
+        "phase_units": 12,
+        "requirements": {
+          "deadline": true,
+          "data": true,
+          "running_without_fault": true,
+          "open_drain": true,
+          "deadline_during_scl_low": true
+        },
+        "result": {
+          "alerts": [
+            {
+              "clock": 3065,
+              "value": 0
+            }
+          ],
+          "expected_rising_edges": 32,
+          "captured_bits": 32,
+          "data_correct": true,
+          "rx": 166,
+          "expected_rx": 166,
+          "rx_correct": true,
+          "sample_high": true,
+          "one_capture_per_physical_high": true,
+          "scl_at_deadline": 0,
+          "captured_before_deadline": 15,
+          "captured_after_deadline": 17,
+          "safe_open_drain": true,
+          "fault": false,
+          "running": true,
+          "paused": false
+        }
+      },
+      {
+        "phase_units": 13,
+        "requirements": {
+          "deadline": true,
+          "data": true,
+          "running_without_fault": true,
+          "open_drain": true,
+          "deadline_during_scl_low": true
+        },
+        "result": {
+          "alerts": [
+            {
+              "clock": 3065,
+              "value": 0
+            }
+          ],
+          "expected_rising_edges": 32,
+          "captured_bits": 32,
+          "data_correct": true,
+          "rx": 166,
+          "expected_rx": 166,
+          "rx_correct": true,
+          "sample_high": true,
+          "one_capture_per_physical_high": true,
+          "scl_at_deadline": 0,
+          "captured_before_deadline": 15,
+          "captured_after_deadline": 17,
+          "safe_open_drain": true,
+          "fault": false,
+          "running": true,
+          "paused": false
+        }
+      },
+      {
+        "phase_units": 14,
+        "requirements": {
+          "deadline": true,
+          "data": true,
+          "running_without_fault": true,
+          "open_drain": true,
+          "deadline_during_scl_low": true
+        },
+        "result": {
+          "alerts": [
+            {
+              "clock": 3065,
+              "value": 0
+            }
+          ],
+          "expected_rising_edges": 32,
+          "captured_bits": 32,
+          "data_correct": true,
+          "rx": 166,
+          "expected_rx": 166,
+          "rx_correct": true,
+          "sample_high": true,
+          "one_capture_per_physical_high": true,
+          "scl_at_deadline": 0,
+          "captured_before_deadline": 15,
+          "captured_after_deadline": 17,
+          "safe_open_drain": true,
+          "fault": false,
+          "running": true,
+          "paused": false
+        }
+      },
+      {
+        "phase_units": 15,
+        "requirements": {
+          "deadline": true,
+          "data": true,
+          "running_without_fault": true,
+          "open_drain": true,
+          "deadline_during_scl_low": true
+        },
+        "result": {
+          "alerts": [
+            {
+              "clock": 3065,
+              "value": 0
+            }
+          ],
+          "expected_rising_edges": 32,
+          "captured_bits": 32,
+          "data_correct": true,
+          "rx": 166,
+          "expected_rx": 166,
+          "rx_correct": true,
+          "sample_high": true,
+          "one_capture_per_physical_high": true,
+          "scl_at_deadline": 0,
+          "captured_before_deadline": 15,
+          "captured_after_deadline": 17,
+          "safe_open_drain": true,
+          "fault": false,
+          "running": true,
+          "paused": false
+        }
+      },
+      {
+        "phase_units": 16,
+        "requirements": {
+          "deadline": true,
+          "data": true,
+          "running_without_fault": true,
+          "open_drain": true,
+          "deadline_during_scl_low": true
+        },
+        "result": {
+          "alerts": [
+            {
+              "clock": 3065,
+              "value": 0
+            }
+          ],
+          "expected_rising_edges": 32,
+          "captured_bits": 32,
+          "data_correct": true,
+          "rx": 166,
+          "expected_rx": 166,
+          "rx_correct": true,
+          "sample_high": true,
+          "one_capture_per_physical_high": true,
+          "scl_at_deadline": 0,
+          "captured_before_deadline": 15,
+          "captured_after_deadline": 17,
+          "safe_open_drain": true,
+          "fault": false,
+          "running": true,
+          "paused": false
+        }
+      },
+      {
+        "phase_units": 17,
+        "requirements": {
+          "deadline": true,
+          "data": true,
+          "running_without_fault": true,
+          "open_drain": true,
+          "deadline_during_scl_low": true
+        },
+        "result": {
+          "alerts": [
+            {
+              "clock": 3065,
+              "value": 0
+            }
+          ],
+          "expected_rising_edges": 32,
+          "captured_bits": 32,
+          "data_correct": true,
+          "rx": 166,
+          "expected_rx": 166,
+          "rx_correct": true,
+          "sample_high": true,
+          "one_capture_per_physical_high": true,
+          "scl_at_deadline": 0,
+          "captured_before_deadline": 15,
+          "captured_after_deadline": 17,
+          "safe_open_drain": true,
+          "fault": false,
+          "running": true,
+          "paused": false
+        }
+      },
+      {
+        "phase_units": 18,
+        "requirements": {
+          "deadline": true,
+          "data": true,
+          "running_without_fault": true,
+          "open_drain": true,
+          "deadline_during_scl_low": true
+        },
+        "result": {
+          "alerts": [
+            {
+              "clock": 3065,
+              "value": 0
+            }
+          ],
+          "expected_rising_edges": 32,
+          "captured_bits": 32,
+          "data_correct": true,
+          "rx": 166,
+          "expected_rx": 166,
+          "rx_correct": true,
+          "sample_high": true,
+          "one_capture_per_physical_high": true,
+          "scl_at_deadline": 0,
+          "captured_before_deadline": 15,
+          "captured_after_deadline": 17,
+          "safe_open_drain": true,
+          "fault": false,
+          "running": true,
+          "paused": false
+        }
+      },
+      {
+        "phase_units": 19,
+        "requirements": {
+          "deadline": true,
+          "data": true,
+          "running_without_fault": true,
+          "open_drain": true,
+          "deadline_during_scl_low": true
+        },
+        "result": {
+          "alerts": [
+            {
+              "clock": 3065,
+              "value": 0
+            }
+          ],
+          "expected_rising_edges": 32,
+          "captured_bits": 32,
+          "data_correct": true,
+          "rx": 166,
+          "expected_rx": 166,
+          "rx_correct": true,
+          "sample_high": true,
+          "one_capture_per_physical_high": true,
+          "scl_at_deadline": 0,
+          "captured_before_deadline": 15,
+          "captured_after_deadline": 17,
+          "safe_open_drain": true,
+          "fault": false,
+          "running": true,
+          "paused": false
+        }
+      },
+      {
+        "phase_units": 20,
+        "requirements": {
+          "deadline": true,
+          "data": true,
+          "running_without_fault": true,
+          "open_drain": true,
+          "deadline_during_scl_low": true
+        },
+        "result": {
+          "alerts": [
+            {
+              "clock": 3065,
+              "value": 0
+            }
+          ],
+          "expected_rising_edges": 32,
+          "captured_bits": 32,
+          "data_correct": true,
+          "rx": 166,
+          "expected_rx": 166,
+          "rx_correct": true,
+          "sample_high": true,
+          "one_capture_per_physical_high": true,
+          "scl_at_deadline": 0,
+          "captured_before_deadline": 15,
+          "captured_after_deadline": 17,
+          "safe_open_drain": true,
+          "fault": false,
+          "running": true,
+          "paused": false
+        }
+      },
+      {
+        "phase_units": 21,
+        "requirements": {
+          "deadline": true,
+          "data": true,
+          "running_without_fault": true,
+          "open_drain": true,
+          "deadline_during_scl_low": true
+        },
+        "result": {
+          "alerts": [
+            {
+              "clock": 3065,
+              "value": 0
+            }
+          ],
+          "expected_rising_edges": 32,
+          "captured_bits": 32,
+          "data_correct": true,
+          "rx": 166,
+          "expected_rx": 166,
+          "rx_correct": true,
+          "sample_high": true,
+          "one_capture_per_physical_high": true,
+          "scl_at_deadline": 0,
+          "captured_before_deadline": 15,
+          "captured_after_deadline": 17,
+          "safe_open_drain": true,
+          "fault": false,
+          "running": true,
+          "paused": false
+        }
+      },
+      {
+        "phase_units": 22,
+        "requirements": {
+          "deadline": true,
+          "data": true,
+          "running_without_fault": true,
+          "open_drain": true,
+          "deadline_during_scl_low": true
+        },
+        "result": {
+          "alerts": [
+            {
+              "clock": 3065,
+              "value": 0
+            }
+          ],
+          "expected_rising_edges": 32,
+          "captured_bits": 32,
+          "data_correct": true,
+          "rx": 166,
+          "expected_rx": 166,
+          "rx_correct": true,
+          "sample_high": true,
+          "one_capture_per_physical_high": true,
+          "scl_at_deadline": 0,
+          "captured_before_deadline": 15,
+          "captured_after_deadline": 17,
+          "safe_open_drain": true,
+          "fault": false,
+          "running": true,
+          "paused": false
+        }
+      },
+      {
+        "phase_units": 23,
+        "requirements": {
+          "deadline": true,
+          "data": true,
+          "running_without_fault": true,
+          "open_drain": true,
+          "deadline_during_scl_low": true
+        },
+        "result": {
+          "alerts": [
+            {
+              "clock": 3065,
+              "value": 0
+            }
+          ],
+          "expected_rising_edges": 32,
+          "captured_bits": 32,
+          "data_correct": true,
+          "rx": 166,
+          "expected_rx": 166,
+          "rx_correct": true,
+          "sample_high": true,
+          "one_capture_per_physical_high": true,
+          "scl_at_deadline": 0,
+          "captured_before_deadline": 15,
+          "captured_after_deadline": 17,
+          "safe_open_drain": true,
+          "fault": false,
+          "running": true,
+          "paused": false
+        }
+      }
+    ]
+  },
+  "waitpin_negative_control": {
+    "words": 6,
+    "results": {
+      "idle_high": {
+        "alerts": [
+          {
+            "clock": 3065,
+            "value": 0
+          }
+        ],
+        "expected_rising_edges": 0,
+        "captured_bits": 0,
+        "data_correct": true,
+        "rx": 0,
+        "expected_rx": 0,
+        "rx_correct": true,
+        "sample_high": true,
+        "one_capture_per_physical_high": true,
+        "scl_at_deadline": 1,
+        "captured_before_deadline": 0,
+        "captured_after_deadline": 0,
+        "safe_open_drain": true,
+        "fault": false,
+        "running": true,
+        "paused": true
+      },
+      "held_low": {
+        "alerts": [],
+        "expected_rising_edges": 0,
+        "captured_bits": 0,
+        "data_correct": true,
+        "rx": 0,
+        "expected_rx": 0,
+        "rx_correct": true,
+        "sample_high": true,
+        "one_capture_per_physical_high": true,
+        "scl_at_deadline": 0,
+        "captured_before_deadline": 0,
+        "captured_after_deadline": 0,
+        "safe_open_drain": true,
+        "fault": false,
+        "running": true,
+        "paused": false
+      },
+      "low_then_resumed": {
+        "alerts": [
+          {
+            "clock": 3368,
+            "value": 0
+          }
+        ],
+        "expected_rising_edges": 0,
+        "captured_bits": 0,
+        "data_correct": true,
+        "rx": 0,
+        "expected_rx": 0,
+        "rx_correct": true,
+        "sample_high": true,
+        "one_capture_per_physical_high": true,
+        "scl_at_deadline": 0,
+        "captured_before_deadline": 0,
+        "captured_after_deadline": 0,
+        "safe_open_drain": true,
+        "fault": false,
+        "running": true,
+        "paused": true
+      }
+    }
+  },
+  "unbalanced_negative_control": {
+    "change": "pre_low WAIT8 changed to WAIT7",
+    "result": {
+      "alerts": [
+        {
+          "clock": 2944,
+          "value": 0
+        }
+      ],
+      "expected_rising_edges": 32,
+      "captured_bits": 32,
+      "data_correct": true,
+      "rx": 166,
+      "expected_rx": 166,
+      "rx_correct": true,
+      "sample_high": true,
+      "one_capture_per_physical_high": true,
+      "scl_at_deadline": 0,
+      "captured_before_deadline": 15,
+      "captured_after_deadline": 17,
+      "safe_open_drain": true,
+      "fault": false,
+      "running": true,
+      "paused": false
+    },
+    "deadline_check_rejects": true
+  },
+  "unsupported_fast_counterexample": {
+    "high_clocks": 2,
+    "low_clocks": 10,
+    "phase_units": 0,
+    "result": {
+      "alerts": [],
+      "expected_rising_edges": 32,
+      "captured_bits": 0,
+      "data_correct": false,
+      "rx": 0,
+      "expected_rx": 166,
+      "rx_correct": false,
+      "sample_high": true,
+      "one_capture_per_physical_high": false,
+      "scl_at_deadline": null,
+      "captured_before_deadline": 0,
+      "captured_after_deadline": 0,
+      "safe_open_drain": true,
+      "fault": false,
+      "running": true,
+      "paused": false
+    }
+  },
+  "conclusion": "The independent-deadline gap cannot be inferred from WAITPIN alone. Full sensor framing, read-clear state and realistic conversion duration remain unimplemented, rather than proven impossible.",
+  "sources_sha256": {
+    "experiments/tmp117_core_probe.py": "b58c4771912c5c60d20075fb549135a9dcdb1e9ad888b38a6ec4bf297f9e55ac",
+    "tools/program_timing.py": "5cf2adc824a915d314a1ee77a76192107b0693ba77ca2a92940daf960708d5d4",
+    "tools/spi_timing_contract.py": "80e7bbff0ce0b2a29c7c0fe2a543c007ffb193bc98856566196f3b292683f577",
+    "tools/protocol_program.py": "34f2ccd64301666c9edc547b50023127f4a7ea2cdf6b378d28c0d5195b160c56"
+  }
+}

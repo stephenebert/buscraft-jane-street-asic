@@ -1,0 +1,62 @@
+{
+  "status": "pass",
+  "cases": [
+    {
+      "name": "invalid_arguments_before_io",
+      "invalid_images": 6,
+      "invalid_engines": 4,
+      "invalid_register_values": 6
+    },
+    {
+      "name": "two_engine_views_share_req_and_isolate_loads",
+      "shared_request": 0
+    },
+    {
+      "name": "selected_snapshot_low_and_high_nibbles",
+      "received": 165
+    },
+    {
+      "name": "paused_tx_pc_count_controls_reach_word70",
+      "tx": 4,
+      "pc": 70,
+      "count": 3
+    },
+    {
+      "name": "full128_words_then_short_replace_invalidates_tail"
+    },
+    {
+      "name": "stuck_ack_invalidates_link_without_implicit_reset",
+      "ack_bound_core_clocks": 4,
+      "implicit_global_resets": 0
+    },
+    {
+      "name": "command_rejection_keeps_link_for_selected_stop"
+    },
+    {
+      "name": "real_adapter_loads_trigger64_and_uart101_without_peer_stalls",
+      "trigger_words": 64,
+      "uart_words": 101,
+      "uart": "IRQ READY\r\n",
+      "compared_cycles": 16000,
+      "trigger_rise_cycle": 1276,
+      "expected_trigger_window": [
+        1272,
+        1292
+      ],
+      "uart_start_cycles": [
+        3,
+        1285,
+        2567,
+        3849,
+        5131,
+        6413,
+        7695,
+        8977,
+        10259,
+        11541,
+        12823
+      ]
+    }
+  ],
+  "adapter_sha256": "7d861b821a7e70ae317d86fc3dfe259738cb2bf57c6737e1fcf07eb3a09e9651"
+}

@@ -1,0 +1,60 @@
+{
+  "schema": "complete-programmable-implementation-area-plan-v1",
+  "status": "declared_before_synthesis",
+  "question": "Does our unchanged complete programmable implementation occupy materially less mapped standard-cell area than pinned complete Tempo, with both already qualified for the same robust-trigger task?",
+  "candidate": {
+    "top": "tt_um_stephen_ebert_protocol",
+    "sources": ["src/project.v", "src/programmable_output.v"],
+    "instruction_capacity_bits": 1024,
+    "engines": 1,
+    "protocol_pins": 4
+  },
+  "comparator": {
+    "name": "Tempo",
+    "revision": "65e0a742c1f91ac730c137afea5e154287267d67",
+    "top": "tt_um_protocol_emulator",
+    "source_lock": "experiments/robust_trigger/source-lock.json",
+    "instruction_capacity_bits": 3072,
+    "engines": 2,
+    "protocol_pins": 8,
+    "extra_capabilities": ["two concurrent engines", "per-engine FIFOs", "arithmetic", "capture timestamps", "shared events", "more writable instruction storage"]
+  },
+  "task_evidence": "results/robust_trigger.json: both pass112 recognition and84 corrected native cases, with identical driver outcomes; Tempo responds faster at50MHz versus20MHz",
+  "library": "build/physical-closure-tools/pdk/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lib/sg13cmos5l_stdcell_typ_1p20V_25C.lib",
+  "mapping": {
+    "same_yosys_and_abc": true,
+    "complete_tiny_tapeout_tops": true,
+    "all_public_ports_preserved": true,
+    "firmware_or_host_inputs_tied_to_constants": false,
+    "writable_instruction_memories": true,
+    "memory_implementation": "both default RTL memories mapped to standard-cell flip-flops, no introduced SRAM macros",
+    "flatten": true,
+    "dfflibmap_then_abc": true,
+    "abc_delay_target_ps": [50000, 20000],
+    "primary_delay_target_ps": 50000,
+    "target_is_not_verified_sta": true
+  },
+  "metric": "sum of Liberty cell area for every mapped instance in each complete top",
+  "acceptance": {
+    "minimum_area_reduction_fraction": 0.20,
+    "required_at_both_declared_mapping_targets": true,
+    "no_unmapped_or_unknown_cells": true,
+    "independent_cell_area_recount": true,
+    "source_and_task_evidence_unchanged": true,
+    "check_writable_memories_before_mapping": true
+  },
+  "falsifiers": [
+    "area reduction below20percent at either target",
+    "failed mapping or leftover unsupported cells",
+    "constant specialization or loss of public ports/writable memories",
+    "independent cell inventory disagrees with synthesis statistic"
+  ],
+  "reporting": "Retain every mapping attempt, tie and loss. Report complete feature and native-clock tradeoffs beside any area saving. The source designs' existing functional qualification is distinct from these new mapped outputs; mapping completion does not prove netlist equivalence.",
+  "limits": [
+    "No overall superiority or faster human debugging claim",
+    "No claimed invention of a smaller single-engine architecture",
+    "No tile count, routed area, fabricated cost, power, energy or timing closure inference",
+    "Only the pinned Tempo implementation, not all public competitors",
+    "Smaller hardware provides fewer additional capabilities than Tempo"
+  ]
+}

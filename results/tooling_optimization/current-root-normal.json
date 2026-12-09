@@ -1,0 +1,23 @@
+{
+  "schema": "spi-recovery-restoration-audit-v1",
+  "status": "passed",
+  "evidence_sha256": "b9d094dbb4286e627bcf0831768d4a080f3557b128d0d1997df04dae2506b44f",
+  "summary_sha256": "0575470d0a069777a4376c99d38e5389ec5f5fb36a5f18d6e4bd97feba7095cd",
+  "verified_archive_files": 462,
+  "source_files_verified": 11,
+  "current_production_rtl_matches": true,
+  "current_source_differences": {
+    "tools/protocol_program.py": {
+      "captured_sha256": "c464e838dddcd0b67448f6b59bd59886baa15974688a1670d935a101a5cedf51",
+      "current_sha256": "d4dd09cd497a12d2b757168dca2f8775b53990b6d5e5b586f80883c939d63da1"
+    }
+  },
+  "current_helpers_executed": false,
+  "raw_runs_reaudited": 47,
+  "uart_pairs_reaudited": 8,
+  "negative_controls_rejected": 2,
+  "accepted_cases": 3072,
+  "simulation_rerun": false,
+  "physical_flow_rerun": false,
+  "scope": "Restored historical source and observations; current helper differences are reported, not re-executed. No new simulation or current-helper qualification."
+}

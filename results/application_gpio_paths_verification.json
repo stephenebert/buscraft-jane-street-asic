@@ -1,0 +1,50 @@
+{
+  "schema": "application-gpio-paths-packet-verification-v1",
+  "archive_sha256": "3e8a4630a787d4f35b1047d53b03f9a02920cf96ed968e947b342023b87c0729",
+  "files": 436,
+  "status": "passed",
+  "qualified_cases": 24,
+  "complete_uart_frames": 4767,
+  "candidate_requirements": "met",
+  "requirement_mismatches": [
+    {
+      "case": "capture_fix-v2-low-both-1500us",
+      "field": "notifications",
+      "predicted": 2,
+      "observed": 1
+    },
+    {
+      "case": "capture_fix-v2-low-both-1500us",
+      "field": "event_sequence",
+      "predicted": [
+        2,
+        1
+      ],
+      "observed": [
+        1
+      ]
+    },
+    {
+      "case": "capture_fix-v2-low-both-1800us",
+      "field": "notifications",
+      "predicted": 2,
+      "observed": 1
+    },
+    {
+      "case": "capture_fix-v2-low-both-1800us",
+      "field": "event_sequence",
+      "predicted": [
+        2,
+        1
+      ],
+      "observed": [
+        1
+      ]
+    }
+  ],
+  "original_full_auditor_sha256": "a0d25d35f1f6707f651671f1bffe7eda7c8fa3aff3d6a980954442b396f322f9",
+  "observation_adapter_sha256": "da31f51c922b45d7e962f79c83e4d89d9b29c6d9ba527d273dd36995787f3dce",
+  "boot_binary_bytes_rechecked": false,
+  "source_derivations_and_wire_observations_rechecked": true,
+  "adapter_scope": "Only actual omitted binary-file hashing and cpio/rootfs member byte checks are skipped. All source derivation, declaration, receipt, command, wire, ordered-event, live-value and UART checks are retained."
+}

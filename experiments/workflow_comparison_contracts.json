@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "contracts": {
+    "spi_original": {
+      "schema_version": 1,
+      "name": "SPI firmware update",
+      "protocol": "spi_echo",
+      "program": [
+        4096,
+        45056,
+        57600,
+        32775,
+        32771,
+        61453,
+        24584,
+        32770,
+        32774,
+        36864,
+        28679,
+        17152,
+        24584,
+        32770,
+        20481,
+        32774,
+        28685,
+        32770,
+        61449,
+        32775,
+        53248,
+        0
+      ],
+      "commands": [
+        0,
+        1,
+        85,
+        127,
+        128,
+        166,
+        254,
+        255
+      ],
+      "timing": {
+        "high_clocks": [
+          5
+        ],
+        "low_clocks": [
+          4,
+          5
+        ],
+        "setup_clocks": 1,
+        "hold_clocks": 1
+      },
+      "model": "ideal_two_stage_common_phase"
+    },
+    "spi_reordered": {
+      "schema_version": 1,
+      "name": "SPI firmware update",
+      "protocol": "spi_echo",
+      "program": [
+        4096,
+        45056,
+        57600,
+        32775,
+        32771,
+        61453,
+        24584,
+        32770,
+        32774,
+        36864,
+        28679,
+        17152,
+        24584,
+        20481,
+        32770,
+        32774,
+        28685,
+        32770,
+        61449,
+        32775,
+        53248,
+        0
+      ],
+      "commands": [
+        0,
+        1,
+        85,
+        127,
+        128,
+        166,
+        254,
+        255
+      ],
+      "timing": {
+        "high_clocks": [
+          5
+        ],
+        "low_clocks": [
+          4,
+          5
+        ],
+        "setup_clocks": 1,
+        "hold_clocks": 1
+      },
+      "model": "ideal_two_stage_common_phase"
+    },
+    "uart_original": {
+      "schema_version": 1,
+      "name": "UART firmware update",
+      "protocol": "uart_rx",
+      "program": [
+        45056,
+        57600,
+        32772,
+        32768,
+        8206,
+        49159,
+        1,
+        24584,
+        8221,
+        36868,
+        8221,
+        28681,
+        49422,
+        1,
+        53248,
+        0
+      ],
+      "commands": [
+        0,
+        1,
+        85,
+        127,
+        128,
+        166,
+        254,
+        255
+      ],
+      "timing": {
+        "bit_period_units": [
+          480,
+          497,
+          520
+        ],
+        "end_guard_clocks": 64
+      },
+      "model": "ideal_two_stage_common_phase"
+    },
+    "uart_checked_revision": {
+      "schema_version": 1,
+      "name": "UART firmware update",
+      "protocol": "uart_rx",
+      "program": [
+        45056,
+        57600,
+        32772,
+        32768,
+        8205,
+        49159,
+        1,
+        24584,
+        8220,
+        36868,
+        8220,
+        28681,
+        49422,
+        1,
+        53248,
+        0
+      ],
+      "commands": [
+        0,
+        1,
+        85,
+        127,
+        128,
+        166,
+        254,
+        255
+      ],
+      "timing": {
+        "bit_period_units": [
+          480,
+          497,
+          520
+        ],
+        "end_guard_clocks": 64
+      },
+      "model": "ideal_two_stage_common_phase"
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "schema": "board-integration-feasibility-v1",
+  "completed_utc": "2026-10-05T03:17:57.591354+00:00",
+  "baseline_commit": "efb4eb6c8681711d9b30150e552c8814e4e2a157",
+  "status": "passed_with_declared_scope",
+  "new_source_sha256": {
+    "demo/asic-bringup/microcotb-source.json": "4e1aa41a980efed7a3e6c79bd17d85a86a8ee084e4439b0f099c4560b5a48272",
+    "demo/asic-bringup/README.md": "6ecbf6b6c3b7043ca5dac9789b3f46dadb5d8b43578e9a9f07d26af6d04cca92",
+    "demo/asic-bringup/loader.py": "b408c0687afffc63e29dc4319b767e2e6053a68936e0c7f86325e19ae46f6eb7",
+    "demo/asic-bringup/sdk-additional-sources.json": "2ba7ced42b256410593306c5de7828d6472b0e0379cda9ab05a6dbac981bbfe7",
+    "experiments/asic_board_loader/facade.py": "3245ebacae67aa4c27ef5d16e6522f6dcfc58d99c421b2f2593e5c62c992c055",
+    "experiments/asic_board_loader/run.py": "ac14319e2e65477c2b29dfc434e6a30ed1fd83852806cb87a3cdfe6f29af02c7",
+    "experiments/asic_board_loader/prepare_sdk.py": "6fd87522410174ea551c0daa3179d8a81b33858ce9ffeb7bb1e0d3ccaa542e2d",
+    "experiments/asic_board_loader/audit.py": "d1176d5702e8cc27d8a6227b48278aa859b9eff231aa72995ff77b497e2cb665",
+    "experiments/asic_board_loader/client.py": "5fb33387e4678d3cbd85c5659efa2ff7dd693c058bc982d3d4651122cb2e1927",
+    "experiments/asic_board_loader/bench.py": "e11ede3d584fed4bc1ec86f15a6b773ec37f54b60b61a4ec0e4e75086fb55f6d",
+    "experiments/asic_board_loader/README.md": "ccfc8c05682673e83d38a03e9ce6df13f25238e25a3715288fd6bab476cd4f9c",
+    "experiments/asic_board_loader/test_audit.py": "4b2bc7396e3fb48866cef3b961d29305d0ccba456340da934f1fee932b56a60b",
+    "experiments/asic_board_loader/test_source_contract.py": "a595502f5d911475ce9f9ae51e47ee8cdde07b5b578b19075dfc6e0d2805ac69",
+    "experiments/board_envelope/plan-before-source-review.json": "a04b3d2870b3a436cf2cfdf7e2159a5acf955535a74a5c349b2aefea25ccee2d",
+    "experiments/board_envelope/audit_v2.py": "8673f2e6a25499303bf704a4c38d267c3282fed3129c332c6f0ff6d345eb8f11",
+    "experiments/board_envelope/plan-freeze-before-source-review.json": "56efe9efeb60d481fd98079bf78904f452ea950da3e160bd00abb9422d702e6e",
+    "experiments/board_envelope/plan-freeze.json": "d916531c37277f80c462a3d088755f395c2c716cded41f95ff3086ca5602b001",
+    "experiments/board_envelope/run.py": "4054b7f6ad5ae8f803118d294b93b84a8dc26f1607cbfe1813a7ecf7b922f821",
+    "experiments/board_envelope/plan.json": "08b4cc22fde3d1d4308658ff75030f6893067c9fe5b5a09cc881a3f4326170b3",
+    "experiments/board_envelope/audit.py": "77db7f836c373aac5d7e3d326a2cc924493ac43322bbb275ee5151b5fb01f203",
+    "experiments/board_envelope/README.md": "4ed6fcbba9284bbcacca545614feca39aa5d1d3a6607d1e10bc62b6f9697e944",
+    "experiments/board_envelope/test_audit.py": "32f7a112d3936b3c116ebfca88462e7954688c676bc698f5546a5f22aec107ad",
+    "docs/board-integration-feasibility-review.md": "65d517fa4d225f61987b090bcc10ed7e76e16731d27386bab86505923a8f2752",
+    "docs/board-integration-contract.md": "43af504f3c39f942d4487100138ac23bd46e996ab120fc941ddd921acb1e920b",
+    "docs/board-delay-envelope-sources.md": "76482a31f88c00794980c9d342354b801e0d68dd6e88bc5253cac9fa82ee4413"
+  },
+  "evidence_sha256": {
+    "build/board-envelope-02/audit-v2.json": "0c2af09df9a446b9ca569160f384d9842cc8c68a123d5ae416f2d5d4e651996e",
+    "build/board-envelope-02/audit-controls.json": "68dec73d0ff584d48117341127bc4aa08ffc34c7a3290601121a9fa9ce014880",
+    "build/board-envelope-02/source-manifest.json": "9055172d830c4700899a8de4eda4961cf738567a59f79333853316d5215cb9f3",
+    "build/board-envelope-02/physical-binding.json": "ff5ad2b1ef33e1ae7297a106e9fa6a8b9dea8291818138c1035397b39f217117",
+    "build/board-envelope-02/execution-summary.json": "e339f8a4d1ded39dc45aa1690ebfeb43345bd8728f8cda46b88ea1b3059bab7c",
+    "build/board-envelope-02/executions.json": "0684f17e5058e761ed0554fbcd0aff874301b8452c1c2efc796c606c8940be8f",
+    "build/board-envelope-02/runtime.json": "5d36af3574508459f78f8b8b9f3ef2881ad1185f6f1b8ef1069e16e36db2f801",
+    "build/board-envelope-01/interruption.json": "f0c341dc4644b1a632a39a3175b3154dce2b59c04f42ab690f69624a69deb1c4",
+    "build/asic-board-loader-06/audit.json": "82d0f608966e7afd4081ec3a7faaa239a2ed717158479132d13582f29432521d",
+    "build/asic-board-loader-06/audit-controls.json": "bf01aeb43c8269286040660e84490d717f0e1c133224037fe6575b4ece399b5f",
+    "build/asic-board-loader-06/execution.json": "63e4d811de0a54208a07ab379664e04d4109920549caa3ac40a305248fe66a7d",
+    "build/asic-board-loader-06/sources.json": "fc87d5f77452a26e31523a84e268ca91857db7b4eb5e86352ff19913a2f05afa",
+    "build/asic-board-loader-06/peer-review.json": "8702436220d64086f72ea66cb90325b950e3fb154b7fd26e4dcfbb8539ec4ed5",
+    "build/asic-board-loader-sdk-fresh/source-contract.json": "257dfbb90291f8611a802f14a2c2053d3db2a0d29a196754d5b0b474ca4eeed6",
+    "build/board-integration-preservation.json": "240013635296334df0a56d216cf7517bdf85affad0a910fa5a81e090a619a082"
+  },
+  "delay_envelope": {
+    "cases_executed": 252,
+    "positive_cases_accepted": 210,
+    "expected_rejection_cases": 42,
+    "rtl_routed_traces_identical": true,
+    "minimum_projected_gpio_window_margin_ps": 5197129,
+    "program_sha256": "2871ad9dde2a1f9d5f7771623e27d781a74b24905dd3aa0786b17ae79aeb0dd6",
+    "auditor_revision": {
+      "acceptance_plan_unchanged": true,
+      "changed_after_simulation_launch": true,
+      "changes": [
+        "Key concurrent receipts by unique command identity.",
+        "Malformed negative-control evidence fails the entire audit."
+      ],
+      "original_observer_sha256": "77db7f836c373aac5d7e3d326a2cc924493ac43322bbb275ee5151b5fb01f203",
+      "version": 2
+    }
+  },
+  "delay_observer_controls_rejected": 8,
+  "loader": {
+    "status": "passed",
+    "actual_acknowledged_commands": 161,
+    "loaded_images": [
+      64,
+      3,
+      3,
+      1
+    ],
+    "pin_rows": 1899,
+    "rpc_calls": 7288,
+    "controls": [
+      "invalid_capacity_and_word_types",
+      "invalid_tail_fault",
+      "stuck_ack",
+      "wrong_drive_ownership",
+      "changed_project"
+    ],
+    "source_count": 98
+  },
+  "loader_observer_controls_rejected": 4,
+  "preservation": {
+    "production_rtl_changed": false,
+    "previous_linux_experiment_changed": false,
+    "original_822_files_unchanged": true,
+    "earlier_release_packages_changed": false
+  },
+  "physical_status": "unmeasured",
+  "scope_limits": [
+    "LumpedRC/threshold sensitivity study with assumedCMOS5L delays; functional routed cells withoutSDF, not extractedboard ortransistor simulation.",
+    "Newloader testedthroughSDK-shaped I/O andactualLogicArray, notwholeSDK/RP2350 execution. Manualclockonly; continuousclockhandover pending.",
+    "PhysicalLinux hostadapter, sharedIRQsource/combiner, currentMCPGPIO7configuration andbounded52.416ms arming stillneed integration.",
+    "Finalshuttle electrical/identity details andphysicalmeasurements remainexternal. No fabricatedsilicon, power, analog ormanufacturing guarantee."
+  ],
+  "publication": "Local addition; not pushed during this task."
+}

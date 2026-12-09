@@ -1,0 +1,50 @@
+{
+  "simulator": "rp2040-pio-emulator 0.88.0",
+  "instructions": 10,
+  "tx_fifo_words": 1,
+  "sm_mhz": 125,
+  "input_pipeline_cycles": 3,
+  "output_pipeline_cycles": 1,
+  "external_ns_per_direction": 10,
+  "matched": 3750,
+  "mutant_errors": 25,
+  "checks": [
+    {
+      "trace": "nom_slow_1p08V_125C/archived-out10",
+      "sha256": "6045e8c9639ee4c8f6676ac32925e8270327b6c129b30a20d4b9d2666be97bc5",
+      "matches": 625,
+      "ready": 25
+    },
+    {
+      "trace": "nom_slow_1p08V_125C/uniform-out10",
+      "sha256": "1b4e2cf8e95e73e8d3ce5d9c0443130a0af8cab893001fb302e453b8b306cf61",
+      "matches": 625,
+      "ready": 25
+    },
+    {
+      "trace": "nom_fast_1p32V_m40C/archived-out10",
+      "sha256": "985acb9b1a46c25223d06655142eebc99ca570ca5a21084f0aa167f8735cedfe",
+      "matches": 625,
+      "ready": 25
+    },
+    {
+      "trace": "nom_fast_1p32V_m40C/uniform-out10",
+      "sha256": "4fb7ef36831487930602b013e4d08a812a481a78fefa9be926b0c0527b12ce70",
+      "matches": 625,
+      "ready": 25
+    },
+    {
+      "trace": "nom_typ_1p20V_25C/archived-out10",
+      "sha256": "db2c54e06a766203c0acee1384801ce18b060e496f637338d96fd08cb28c8367",
+      "matches": 625,
+      "ready": 25
+    },
+    {
+      "trace": "nom_typ_1p20V_25C/uniform-out10",
+      "sha256": "30cc3ffa12a1217ed94c57f53a9ef2196d8f8598bcac528e250a7896cd0b3ea5",
+      "matches": 625,
+      "ready": 25
+    }
+  ],
+  "scope": "Fixed alternating frame, final one. Open-loop replay. PIO pipeline and wire times assumed. No hardware measurement or speed comparison."
+}

@@ -1,0 +1,36 @@
+name: firmware regressions
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'experiments/zephyr_i2c_source.py'
+      - 'experiments/zephyr_i2c_regression.py'
+      - '.github/workflows/firmware-regressions.yaml'
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Run authentic driver boundary regressions
+        run: python experiments/zephyr_i2c_regression.py --output build/zephyr-i2c-regression.json
+      - name: Save source and regression evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: firmware-regression-evidence
+          path: |
+            build/zephyr-i2c-regression.json
+            build/zephyr-i2c-sources/*.c
+            build/zephyr-i2c-sources/*.h
+            build/zephyr-i2c-sources/*.json
+            build/zephyr-i2c-sources/*license.md
+            build/zephyr-i2c-sources/west.yml

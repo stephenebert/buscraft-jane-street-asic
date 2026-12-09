@@ -1,0 +1,46 @@
+{
+  "yosys": "Yosys 0.69+75 (git sha1 f0b945f63-dirty, Release, Clang /usr/local/osxcross/target/bin/aarch64-apple-darwin25.5-clang++ 21.1.8)",
+  "candidate_sha256": "96dc23c7b820e167226baeadf480ddf430d054e8e45cb51a4752117d6703d9e9",
+  "release_sha256": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5",
+  "inputs_sha256": {
+    "transition.vh": "614562fc8ddc0431b24cd1f570a0abb402010f2c7e59f8bc497c88627e404c8e",
+    "operands_tb.v": "ec46c4e535370ce49151607d0915b50b27ad2fce2729c027ef4bc72dbd4ea661",
+    "check.py": "bc6809c967db6e8d8d17ce66ea07b29687910cdfb49efb1d122967fae1271843",
+    "candidate.py": "747f31067eeb710818090934a401ddf7591bade7cb8a6f7a9d8613cb8e50bb9e",
+    "edge_shift.patch": "3cb631eb116521ebf6380fee1f8dc60ebb974f8e1e6beb0f557e03bbc644e356"
+  },
+  "checks": {
+    "compile": {
+      "kind": "pass",
+      "marker": ""
+    },
+    "operands": {
+      "kind": "pass",
+      "marker": "PASS encodings=32 consecutive_edges=256"
+    },
+    "transitions": {
+      "kind": "pass",
+      "marker": "no model found: SUCCESS!"
+    },
+    "transitions_mutated": {
+      "kind": "reject mutation",
+      "marker": "model found: FAIL!"
+    },
+    "invariant": {
+      "kind": "pass",
+      "marker": "no model found: SUCCESS!"
+    },
+    "invariant_mutated": {
+      "kind": "reject mutation",
+      "marker": "model found: FAIL!"
+    },
+    "legacy": {
+      "kind": "pass",
+      "marker": "no model found: SUCCESS!"
+    },
+    "legacy_mutated": {
+      "kind": "reject mutation",
+      "marker": "model found: FAIL!"
+    }
+  }
+}

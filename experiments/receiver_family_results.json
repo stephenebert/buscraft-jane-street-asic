@@ -1,0 +1,107 @@
+{
+  "model": "Equal integer inertial threshold on all three wires; deadlines before raw edges.",
+  "scope": "Behavioral simulation; no RTL, silicon area, throughput, or novelty proof.",
+  "exhaustive_histories": 4096,
+  "random_histories": 500,
+  "random_seed": 1701,
+  "checks": "Final states, normalized intermediate states, byte events, and first semantic split match independently scheduled receiver models.",
+  "cases": [
+    {
+      "case": "clean_spi",
+      "threshold_count": 64,
+      "raw_transition_batches": 44,
+      "peak_live_regions": 1,
+      "final_live_regions": 1,
+      "grouped_state_visits": 44,
+      "explicit_normalized_bank_state_visits": 2816,
+      "state_visit_ratio": 64.0,
+      "decoded_bytes_by_threshold": {
+        "1": [
+          165,
+          60
+        ],
+        "32": [
+          165,
+          60
+        ],
+        "33": [
+          165,
+          60
+        ],
+        "64": [
+          165,
+          60
+        ]
+      },
+      "first_semantic_split": null
+    },
+    {
+      "case": "extra_clock_pulse",
+      "threshold_count": 64,
+      "raw_transition_batches": 46,
+      "peak_live_regions": 2,
+      "final_live_regions": 1,
+      "grouped_state_visits": 79,
+      "explicit_normalized_bank_state_visits": 2944,
+      "state_visit_ratio": 37.266,
+      "decoded_bytes_by_threshold": {
+        "1": [
+          162,
+          158
+        ],
+        "32": [
+          162,
+          158
+        ],
+        "33": [
+          165,
+          60
+        ],
+        "64": [
+          165,
+          60
+        ]
+      },
+      "first_semantic_split": {
+        "normalized_tick": 859,
+        "reported_no_earlier_than_tick": 923,
+        "regions": [
+          {
+            "thresholds": [
+              1,
+              32
+            ],
+            "bits": 5,
+            "partial_value": 20,
+            "emitted_byte": null
+          },
+          {
+            "thresholds": [
+              33,
+              64
+            ],
+            "bits": 4,
+            "partial_value": 10,
+            "emitted_byte": null
+          }
+        ]
+      }
+    }
+  ],
+  "adversarial_fragmentation": {
+    "threshold_count": 64,
+    "peak_live_regions": 64,
+    "distinct_final_states": 8,
+    "eight_region_capacity_result": {
+      "status": "inconclusive",
+      "overflow_tick": 557,
+      "peak_groups": 9
+    },
+    "meaning": "Adjacent-interval storage can fragment even when nonadjacent states match; compression is not guaranteed."
+  },
+  "reconverging_output_check": {
+    "first_split_tick": 94,
+    "final_regions": 1,
+    "meaning": "Different emitted bytes remain reported after their decoder states merge."
+  }
+}

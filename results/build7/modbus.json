@@ -1,0 +1,144 @@
+{
+  "suite": "full",
+  "replies": 12,
+  "rejections": 6,
+  "rows": 1042,
+  "controls": {
+    "TX edge": "read-a TX start/stop",
+    "pin ownership": "pin ownership"
+  },
+  "observed": [
+    {
+      "case": "read-a",
+      "rx": "11030120000186ac",
+      "tx": "110302a53c02c6",
+      "delay_ps": 2058023042
+    },
+    {
+      "case": "bad-crc",
+      "rx": "11030120000186ad",
+      "tx": "",
+      "delay_ps": null
+    },
+    {
+      "case": "retry-a",
+      "rx": "11030120000186ac",
+      "tx": "110302a53c02c6",
+      "delay_ps": 2057999839
+    },
+    {
+      "case": "bad-address",
+      "rx": "110301220001276c",
+      "tx": "",
+      "delay_ps": null
+    },
+    {
+      "case": "retry-b",
+      "rx": "110301210001d76c",
+      "tx": "11030296e1d66f",
+      "delay_ps": 2058056636
+    },
+    {
+      "case": "missing-trailer",
+      "rx": "110301210001",
+      "tx": "",
+      "delay_ps": null
+    },
+    {
+      "case": "retry-short",
+      "rx": "11030120000186ac",
+      "tx": "110302a53c02c6",
+      "delay_ps": 2058026759
+    },
+    {
+      "case": "extra-zero",
+      "rx": "11030120000186ac00",
+      "tx": "",
+      "delay_ps": null
+    },
+    {
+      "case": "retry-long",
+      "rx": "110301210001d76c",
+      "tx": "11030296e1d66f",
+      "delay_ps": 2058046893
+    },
+    {
+      "case": "old-gap",
+      "rx": "11030120000186ac",
+      "tx": "110302a53c02c6",
+      "delay_ps": 2057246950
+    },
+    {
+      "case": "excess-gap",
+      "rx": "11030120000186ac",
+      "tx": "",
+      "delay_ps": null
+    },
+    {
+      "case": "retry-gap",
+      "rx": "11030120000186ac",
+      "tx": "110302a53c02c6",
+      "delay_ps": 2058030421
+    },
+    {
+      "case": "counter-ff",
+      "rx": "11030123000176ac",
+      "tx": "11030200ff39c7",
+      "delay_ps": 2058207174
+    },
+    {
+      "case": "bad-counter-crc",
+      "rx": "11030123000176ad",
+      "tx": "",
+      "delay_ps": null
+    },
+    {
+      "case": "counter-carry",
+      "rx": "11030123000176ac",
+      "tx": "11030201007817",
+      "delay_ps": 2058263971
+    },
+    {
+      "case": "counter-next",
+      "rx": "11030123000176ac",
+      "tx": "1103020101b9d7",
+      "delay_ps": 2058280724
+    },
+    {
+      "case": "old-fast",
+      "rx": "11030120000186ac",
+      "tx": "110302a53c02c6",
+      "delay_ps": 2063470781
+    },
+    {
+      "case": "old-slow",
+      "rx": "11030120000186ac",
+      "tx": "110302a53c02c6",
+      "delay_ps": 2055380838
+    }
+  ],
+  "clock_mhz": 50,
+  "instruction_words": 199,
+  "model": "functional gates",
+  "sources": {
+    "RM_IHPSG13_1P_core_behavioral_bm_bist.v": "d0a6258f8e9c93d1d5b1f78c0a1d66f30d28b1ad8037e5e07f53d1a4e3670b12",
+    "RM_IHPSG13_1P_512x16_c2_bm_bist.v": "fc8a03068bc692d3db8e836446b0376a7bbf97ef1cbfda8fd1f29d77255eba01",
+    "sg13cmos5l_udp.v": "5491a3edf7468792b5222e7abe057e0583a407c01b2086d4fd44a55b6cf88055",
+    "sg13cmos5l_stdcell.v": "485945f1b167daa68354548f46c95bdbff7d931516fc5b4edd47f2e2cd555735",
+    "tt_um_stephen_ebert_flex6.nl.v": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+    "modbus_tb.sv": "250b07b38072e9294f8e78849724eaf609244ad9915f543c9255c3ec22b4c790",
+    "loader_tasks.vh": "de1a95e2a278dd7e83bce3975d0e4d045861162ab314e10803c958eb11b26e12",
+    "modbus.py": "9e1ea43d500141b6a9b593b711b6fa70479c24661bc72b27ca8cdc4fda365815",
+    "run.py": "ebadc78d6ab3a67c9a0f7aedb1fe98e4c9a283e14020a6f4262b072cc420c7cf",
+    "decode.py": "d152375bd6f2b697d5def314a02cd166ee9420175a125436e3d7951e79e6eac7",
+    "protocol_program.py": "e790f9ab70f3280b08c620cc882767dd438db432696fe7fb0372c6db8fd097be",
+    "hardware_profile.py": "796988a7ca5c728c39e4edcbaa53ba226addcfb144bb2b16169fd7b6fcd2bea6"
+  },
+  "recorded": {
+    "windows.json": "449355a99cdcda0cfefe300cbb91bb6acc0ca159685506aad02eab9429f6e350",
+    "host.txt": "ccd7939d357cc4a859e62592ea176a5084e9b6617c1a47c8e8c7fe38dc28f7f1",
+    "image.hex": "a3721065331175efecef30fe0966a4fbb1ee02f3553e9276f21240ff3ad060d2",
+    "pins.csv": "7b833d651b8f18287594a977a9c17afa19cb51d8e551cddd33378a82b0de8cf8",
+    "simulation.log": "8c545759696697b9ba2da752090dad709068426d52430cdef54b44540b39a8b3"
+  }
+}

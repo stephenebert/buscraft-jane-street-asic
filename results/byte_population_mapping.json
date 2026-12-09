@@ -1,0 +1,571 @@
+{
+  "scope": "mapped CMOS5L cell area and ABC unrouted estimate; not STA, routed timing, or power",
+  "yosys": "Yosys 0.69+75 (git sha1 f0b945f63-dirty, Release, Clang /usr/local/osxcross/target/bin/aarch64-apple-darwin25.5-clang++ 21.1.8)",
+  "script_sha256": "ac5f9757ecfac4466ed5b1220e1eb28da75f1f95d829c5a8a2c222a364f824dc",
+  "pdk_revision": "2bbec755dc67ca3db0261c3d6163e15735d66710",
+  "liberty": "build/tools/sg13cmos5l_stdcell_typ_1p20V_25C.lib",
+  "liberty_sha256": "34163f3e7de9f854afac57332ba06f1739b78e7ac35660a8a5ddd39c570124ad",
+  "constraints": {
+    "driver": "sg13cmos5l_buf_4",
+    "load_ff": 5,
+    "target_delay_ps": 50000
+  },
+  "measurements": [
+    {
+      "kernel": "byte_frontier",
+      "receivers": 8,
+      "region_capacity": 4,
+      "pool_capacity": null,
+      "source_sha256": {
+        "experiments/rtl/byte_frontier.v": "8ce96195092c9f922295b461b3271a583c2e3b083151717bd371e947a550b8d4",
+        "experiments/rtl/byte_callback.vh": "cb7c609b93507d31a666edffb763395b4252d2be55c6de83bd27461b319b058a"
+      },
+      "sampler_register_stages": 1,
+      "effective_post_edge_input_delay_ticks": 2,
+      "output_latency_ticks": 2,
+      "timestamp_bits": 16,
+      "declared_program_words": 64,
+      "declared_program_bits": 1024,
+      "reachable_event_addresses": 40,
+      "runtime_program_bits": 640,
+      "runtime_program_storage_kept": false,
+      "program_storage_note": "Event codes 5, 6, and 7 are unreachable; dead program bits may be optimized out. Netnames alone can include undriven dead aliases, so this count includes only bits driven by mapped flip-flops.",
+      "debug_outputs_removed": true,
+      "common_pad_and_xor_registers_included": true,
+      "mapped_cells": 13154,
+      "cell_area_um2": 177097.347,
+      "cell_types": {
+        "sg13cmos5l_a21o_1": 202,
+        "sg13cmos5l_a21oi_1": 774,
+        "sg13cmos5l_a221oi_1": 359,
+        "sg13cmos5l_a22oi_1": 2757,
+        "sg13cmos5l_and2_1": 315,
+        "sg13cmos5l_and3_1": 118,
+        "sg13cmos5l_and4_1": 323,
+        "sg13cmos5l_buf_1": 1081,
+        "sg13cmos5l_dfrbpq_1": 1040,
+        "sg13cmos5l_inv_1": 339,
+        "sg13cmos5l_mux2_1": 913,
+        "sg13cmos5l_mux4_1": 53,
+        "sg13cmos5l_nand2_1": 1026,
+        "sg13cmos5l_nand2b_1": 162,
+        "sg13cmos5l_nand3_1": 651,
+        "sg13cmos5l_nand3b_1": 27,
+        "sg13cmos5l_nand4_1": 489,
+        "sg13cmos5l_nor2_1": 765,
+        "sg13cmos5l_nor2b_1": 103,
+        "sg13cmos5l_nor3_1": 197,
+        "sg13cmos5l_nor4_1": 200,
+        "sg13cmos5l_o21ai_1": 840,
+        "sg13cmos5l_or2_1": 82,
+        "sg13cmos5l_or3_1": 49,
+        "sg13cmos5l_or4_1": 36,
+        "sg13cmos5l_xnor2_1": 165,
+        "sg13cmos5l_xor2_1": 88
+      },
+      "flip_flop_cells": 1040,
+      "flip_flop_types": {
+        "sg13cmos5l_dfrbpq_1": 1040
+      },
+      "abc_stime_delay_ps": 17604.42,
+      "abc_stime_output": [
+        "ABC: WireLoad = \"none\"  Gates =  12114 ( 11.7 %)   Cap =  8.6 ff (  9.1 %)   Area =   126148.99 ( 79.5 %)   Delay = 17604.42 ps  ( 29.2 %)"
+      ],
+      "no_unmapped_cells": true,
+      "no_latches": true,
+      "elapsed_seconds": 6.589,
+      "artifacts": {
+        "wrapper": {
+          "path": "build/byte-population/map/byte_frontier-n8/wrapper.v",
+          "sha256": "dc0cd2c47718763cb814ae76ae20b79034497cc28d76e0564f4e4fc4ce0d8cd6"
+        },
+        "constraints": {
+          "path": "build/byte-population/map/byte_frontier-n8/abc.constr",
+          "sha256": "8d93f90a4eddf23cd2d7fb5510b6669edcdda37c0d73ace16b08223dbda38bfd"
+        },
+        "script": {
+          "path": "build/byte-population/map/byte_frontier-n8/map.ys",
+          "sha256": "7a9409df9ba56b715fea21d093132efba943ba1bcc0ca8d14a9dc5acb06d6786"
+        },
+        "log": {
+          "path": "build/byte-population/map/byte_frontier-n8/yosys.log",
+          "sha256": "9da7ba0dc962add56bc8776196a0a2eb772cbbf12d798a322575e2f0e69c0ec2"
+        },
+        "netlist_json": {
+          "path": "build/byte-population/map/byte_frontier-n8/mapped.json",
+          "sha256": "fadec41905d77445fa933378b8efeb56686346d387ea95dada41a727e18ba315"
+        },
+        "netlist_verilog": {
+          "path": "build/byte-population/map/byte_frontier-n8/mapped.v",
+          "sha256": "5b843f5b2fb087307fbac7eae61af715565a973079364d2b31548646cc2a9076"
+        }
+      },
+      "reachable_runtime_program_bits": 640,
+      "unreachable_runtime_program_bits": 0
+    },
+    {
+      "kernel": "byte_frontier",
+      "receivers": 64,
+      "region_capacity": 4,
+      "pool_capacity": null,
+      "source_sha256": {
+        "experiments/rtl/byte_frontier.v": "8ce96195092c9f922295b461b3271a583c2e3b083151717bd371e947a550b8d4",
+        "experiments/rtl/byte_callback.vh": "cb7c609b93507d31a666edffb763395b4252d2be55c6de83bd27461b319b058a"
+      },
+      "sampler_register_stages": 1,
+      "effective_post_edge_input_delay_ticks": 2,
+      "output_latency_ticks": 2,
+      "timestamp_bits": 16,
+      "declared_program_words": 64,
+      "declared_program_bits": 1024,
+      "reachable_event_addresses": 40,
+      "runtime_program_bits": 640,
+      "runtime_program_storage_kept": false,
+      "program_storage_note": "Event codes 5, 6, and 7 are unreachable; dead program bits may be optimized out. Netnames alone can include undriven dead aliases, so this count includes only bits driven by mapped flip-flops.",
+      "debug_outputs_removed": true,
+      "common_pad_and_xor_registers_included": true,
+      "mapped_cells": 14694,
+      "cell_area_um2": 191271.7044,
+      "cell_types": {
+        "sg13cmos5l_a21o_1": 217,
+        "sg13cmos5l_a21oi_1": 1119,
+        "sg13cmos5l_a221oi_1": 432,
+        "sg13cmos5l_a22oi_1": 2654,
+        "sg13cmos5l_and2_1": 277,
+        "sg13cmos5l_and3_1": 96,
+        "sg13cmos5l_and4_1": 347,
+        "sg13cmos5l_buf_1": 1252,
+        "sg13cmos5l_dfrbpq_1": 1064,
+        "sg13cmos5l_inv_1": 422,
+        "sg13cmos5l_mux2_1": 937,
+        "sg13cmos5l_mux4_1": 34,
+        "sg13cmos5l_nand2_1": 998,
+        "sg13cmos5l_nand2b_1": 163,
+        "sg13cmos5l_nand3_1": 1121,
+        "sg13cmos5l_nand3b_1": 45,
+        "sg13cmos5l_nand4_1": 575,
+        "sg13cmos5l_nor2_1": 1011,
+        "sg13cmos5l_nor2b_1": 97,
+        "sg13cmos5l_nor3_1": 249,
+        "sg13cmos5l_nor4_1": 206,
+        "sg13cmos5l_o21ai_1": 929,
+        "sg13cmos5l_or2_1": 108,
+        "sg13cmos5l_or3_1": 39,
+        "sg13cmos5l_or4_1": 44,
+        "sg13cmos5l_xnor2_1": 158,
+        "sg13cmos5l_xor2_1": 100
+      },
+      "flip_flop_cells": 1064,
+      "flip_flop_types": {
+        "sg13cmos5l_dfrbpq_1": 1064
+      },
+      "abc_stime_delay_ps": 17708.76,
+      "abc_stime_output": [
+        "ABC: WireLoad = \"none\"  Gates =  13630 ( 12.3 %)   Cap =  8.5 ff (  8.9 %)   Area =   139147.62 ( 80.0 %)   Delay = 17708.76 ps  ( 31.8 %)"
+      ],
+      "no_unmapped_cells": true,
+      "no_latches": true,
+      "elapsed_seconds": 7.208,
+      "artifacts": {
+        "wrapper": {
+          "path": "build/byte-population/map/byte_frontier-n64/wrapper.v",
+          "sha256": "37793b65f37442c56b6a95eccf665e573987fa95b3b01efc78dd8f506fdc3c99"
+        },
+        "constraints": {
+          "path": "build/byte-population/map/byte_frontier-n64/abc.constr",
+          "sha256": "8d93f90a4eddf23cd2d7fb5510b6669edcdda37c0d73ace16b08223dbda38bfd"
+        },
+        "script": {
+          "path": "build/byte-population/map/byte_frontier-n64/map.ys",
+          "sha256": "08eadf339b1229c3f10099abf16fb04ae27302a4fb44ed7f256a5ab72927e2f4"
+        },
+        "log": {
+          "path": "build/byte-population/map/byte_frontier-n64/yosys.log",
+          "sha256": "e3044835fb04d307075b321ca70c67070cc73116cd8a6b250793861b59c04249"
+        },
+        "netlist_json": {
+          "path": "build/byte-population/map/byte_frontier-n64/mapped.json",
+          "sha256": "dcd249042cc4b28410ef168a44dc71734e7c590145694bc4ed404b98e3fc89b2"
+        },
+        "netlist_verilog": {
+          "path": "build/byte-population/map/byte_frontier-n64/mapped.v",
+          "sha256": "78a81d428c10f3d4870afe7af37bad63b2630a143460887031b97350da1d00c5"
+        }
+      },
+      "reachable_runtime_program_bits": 640,
+      "unreachable_runtime_program_bits": 0
+    },
+    {
+      "kernel": "byte_indexed",
+      "receivers": 8,
+      "region_capacity": null,
+      "pool_capacity": null,
+      "source_sha256": {
+        "experiments/rtl/byte_indexed.v": "ea34cb4bb80778fabb31ab03c11893281b39501cb1a3c7f6c15b5be65d9d5bb5",
+        "experiments/rtl/byte_callback.vh": "cb7c609b93507d31a666edffb763395b4252d2be55c6de83bd27461b319b058a"
+      },
+      "sampler_register_stages": 1,
+      "effective_post_edge_input_delay_ticks": 2,
+      "output_latency_ticks": 2,
+      "timestamp_bits": 16,
+      "declared_program_words": 64,
+      "declared_program_bits": 1024,
+      "reachable_event_addresses": 40,
+      "runtime_program_bits": 640,
+      "runtime_program_storage_kept": false,
+      "program_storage_note": "Event codes 5, 6, and 7 are unreachable; dead program bits may be optimized out. Netnames alone can include undriven dead aliases, so this count includes only bits driven by mapped flip-flops.",
+      "debug_outputs_removed": true,
+      "common_pad_and_xor_registers_included": true,
+      "mapped_cells": 4086,
+      "cell_area_um2": 82028.8728,
+      "cell_types": {
+        "sg13cmos5l_a21o_1": 14,
+        "sg13cmos5l_a21oi_1": 91,
+        "sg13cmos5l_a221oi_1": 105,
+        "sg13cmos5l_a22oi_1": 724,
+        "sg13cmos5l_and2_1": 53,
+        "sg13cmos5l_and3_1": 21,
+        "sg13cmos5l_and4_1": 39,
+        "sg13cmos5l_buf_1": 321,
+        "sg13cmos5l_dfrbpq_1": 904,
+        "sg13cmos5l_inv_1": 76,
+        "sg13cmos5l_mux2_1": 663,
+        "sg13cmos5l_mux4_1": 54,
+        "sg13cmos5l_nand2_1": 200,
+        "sg13cmos5l_nand2b_1": 30,
+        "sg13cmos5l_nand3_1": 60,
+        "sg13cmos5l_nand3b_1": 5,
+        "sg13cmos5l_nand4_1": 91,
+        "sg13cmos5l_nor2_1": 159,
+        "sg13cmos5l_nor2b_1": 55,
+        "sg13cmos5l_nor3_1": 80,
+        "sg13cmos5l_nor4_1": 27,
+        "sg13cmos5l_o21ai_1": 227,
+        "sg13cmos5l_or2_1": 14,
+        "sg13cmos5l_or3_1": 13,
+        "sg13cmos5l_or4_1": 4,
+        "sg13cmos5l_xnor2_1": 26,
+        "sg13cmos5l_xor2_1": 30
+      },
+      "flip_flop_cells": 904,
+      "flip_flop_types": {
+        "sg13cmos5l_dfrbpq_1": 904
+      },
+      "abc_stime_delay_ps": 3717.06,
+      "abc_stime_output": [
+        "ABC: WireLoad = \"none\"  Gates =   3182 ( 12.5 %)   Cap =  8.3 ff ( 15.3 %)   Area =    37743.00 ( 66.9 %)   Delay =  3717.06 ps  (  3.9 %)"
+      ],
+      "no_unmapped_cells": true,
+      "no_latches": true,
+      "elapsed_seconds": 1.497,
+      "artifacts": {
+        "wrapper": {
+          "path": "build/byte-population/map/byte_indexed-n8/wrapper.v",
+          "sha256": "79a20f528d50698fa51250348bfb80e313e88d53a990fb433e64511eba98e7e7"
+        },
+        "constraints": {
+          "path": "build/byte-population/map/byte_indexed-n8/abc.constr",
+          "sha256": "8d93f90a4eddf23cd2d7fb5510b6669edcdda37c0d73ace16b08223dbda38bfd"
+        },
+        "script": {
+          "path": "build/byte-population/map/byte_indexed-n8/map.ys",
+          "sha256": "2360c9eb9645dac39a995904ce1232a50abc0b7de3fe8e50ffa58b0a3caed006"
+        },
+        "log": {
+          "path": "build/byte-population/map/byte_indexed-n8/yosys.log",
+          "sha256": "5453ca65493fce8bb95301bce7a1fa0ad8f24545196d02eb2e70e9190c090c0c"
+        },
+        "netlist_json": {
+          "path": "build/byte-population/map/byte_indexed-n8/mapped.json",
+          "sha256": "dae6153df1ca684004afd0a80825699ebb1898c6a2286f9d4cbbff20d2f6958e"
+        },
+        "netlist_verilog": {
+          "path": "build/byte-population/map/byte_indexed-n8/mapped.v",
+          "sha256": "3d25d35d65cff3dc7e651cc486ec050f3ce60d92322d8ffb0447b84e234eaf49"
+        }
+      },
+      "reachable_runtime_program_bits": 640,
+      "unreachable_runtime_program_bits": 0
+    },
+    {
+      "kernel": "byte_indexed",
+      "receivers": 64,
+      "region_capacity": null,
+      "pool_capacity": null,
+      "source_sha256": {
+        "experiments/rtl/byte_indexed.v": "ea34cb4bb80778fabb31ab03c11893281b39501cb1a3c7f6c15b5be65d9d5bb5",
+        "experiments/rtl/byte_callback.vh": "cb7c609b93507d31a666edffb763395b4252d2be55c6de83bd27461b319b058a"
+      },
+      "sampler_register_stages": 1,
+      "effective_post_edge_input_delay_ticks": 2,
+      "output_latency_ticks": 2,
+      "timestamp_bits": 16,
+      "declared_program_words": 64,
+      "declared_program_bits": 1024,
+      "reachable_event_addresses": 40,
+      "runtime_program_bits": 640,
+      "runtime_program_storage_kept": false,
+      "program_storage_note": "Event codes 5, 6, and 7 are unreachable; dead program bits may be optimized out. Netnames alone can include undriven dead aliases, so this count includes only bits driven by mapped flip-flops.",
+      "debug_outputs_removed": true,
+      "common_pad_and_xor_registers_included": true,
+      "mapped_cells": 12748,
+      "cell_area_um2": 237309.156,
+      "cell_types": {
+        "sg13cmos5l_a21o_1": 45,
+        "sg13cmos5l_a21oi_1": 413,
+        "sg13cmos5l_a221oi_1": 397,
+        "sg13cmos5l_a22oi_1": 2060,
+        "sg13cmos5l_and2_1": 86,
+        "sg13cmos5l_and3_1": 25,
+        "sg13cmos5l_and4_1": 27,
+        "sg13cmos5l_buf_1": 1326,
+        "sg13cmos5l_dfrbpq_1": 2375,
+        "sg13cmos5l_inv_1": 375,
+        "sg13cmos5l_mux2_1": 770,
+        "sg13cmos5l_mux4_1": 700,
+        "sg13cmos5l_nand2_1": 1413,
+        "sg13cmos5l_nand2b_1": 82,
+        "sg13cmos5l_nand3_1": 97,
+        "sg13cmos5l_nand3b_1": 6,
+        "sg13cmos5l_nand4_1": 113,
+        "sg13cmos5l_nor2_1": 636,
+        "sg13cmos5l_nor2b_1": 73,
+        "sg13cmos5l_nor3_1": 233,
+        "sg13cmos5l_nor4_1": 59,
+        "sg13cmos5l_o21ai_1": 1317,
+        "sg13cmos5l_or2_1": 29,
+        "sg13cmos5l_or3_1": 9,
+        "sg13cmos5l_or4_1": 6,
+        "sg13cmos5l_xnor2_1": 48,
+        "sg13cmos5l_xor2_1": 28
+      },
+      "flip_flop_cells": 2375,
+      "flip_flop_types": {
+        "sg13cmos5l_dfrbpq_1": 2375
+      },
+      "abc_stime_delay_ps": 4864.69,
+      "abc_stime_output": [
+        "ABC: WireLoad = \"none\"  Gates =  10373 ( 16.4 %)   Cap =  8.6 ff (  8.8 %)   Area =   120960.76 ( 79.1 %)   Delay =  4864.69 ps  ( 20.7 %)"
+      ],
+      "no_unmapped_cells": true,
+      "no_latches": true,
+      "elapsed_seconds": 5.208,
+      "artifacts": {
+        "wrapper": {
+          "path": "build/byte-population/map/byte_indexed-n64/wrapper.v",
+          "sha256": "711f195878f778b512a2aa693bc68d5e01767a456667078a954d284f3f7774f3"
+        },
+        "constraints": {
+          "path": "build/byte-population/map/byte_indexed-n64/abc.constr",
+          "sha256": "8d93f90a4eddf23cd2d7fb5510b6669edcdda37c0d73ace16b08223dbda38bfd"
+        },
+        "script": {
+          "path": "build/byte-population/map/byte_indexed-n64/map.ys",
+          "sha256": "3fab7f7c61286bdc2a00f115f9d92a1e55d84b62e0a45f60948665304163ccca"
+        },
+        "log": {
+          "path": "build/byte-population/map/byte_indexed-n64/yosys.log",
+          "sha256": "edea82925a22bad7e2cf27b268782282ceb9d145292b85448b9c574a5e168017"
+        },
+        "netlist_json": {
+          "path": "build/byte-population/map/byte_indexed-n64/mapped.json",
+          "sha256": "b44c5b0035dc251f70c4c4d28081575dea742fff7cb98e2c6bb5e8cb3445917e"
+        },
+        "netlist_verilog": {
+          "path": "build/byte-population/map/byte_indexed-n64/mapped.v",
+          "sha256": "3af88cac08e5e21376770c4851aa8cdd6254b1e55ee0d18c17f3d37f180ffad5"
+        }
+      },
+      "reachable_runtime_program_bits": 640,
+      "unreachable_runtime_program_bits": 0
+    },
+    {
+      "kernel": "byte_interned",
+      "receivers": 8,
+      "region_capacity": null,
+      "pool_capacity": 8,
+      "source_sha256": {
+        "experiments/rtl/byte_interned.v": "b0f615825da916d0d6200503c17350d32a263dc1c39b4962a15aa3c7f5f4203a",
+        "experiments/rtl/byte_callback.vh": "cb7c609b93507d31a666edffb763395b4252d2be55c6de83bd27461b319b058a"
+      },
+      "sampler_register_stages": 1,
+      "effective_post_edge_input_delay_ticks": 2,
+      "output_latency_ticks": 2,
+      "timestamp_bits": 16,
+      "declared_program_words": 64,
+      "declared_program_bits": 1024,
+      "reachable_event_addresses": 40,
+      "runtime_program_bits": 640,
+      "runtime_program_storage_kept": false,
+      "program_storage_note": "Event codes 5, 6, and 7 are unreachable; dead program bits may be optimized out. Netnames alone can include undriven dead aliases, so this count includes only bits driven by mapped flip-flops.",
+      "debug_outputs_removed": true,
+      "common_pad_and_xor_registers_included": true,
+      "mapped_cells": 7503,
+      "cell_area_um2": 115858.6632,
+      "cell_types": {
+        "sg13cmos5l_a21o_1": 65,
+        "sg13cmos5l_a21oi_1": 418,
+        "sg13cmos5l_a221oi_1": 71,
+        "sg13cmos5l_a22oi_1": 716,
+        "sg13cmos5l_and2_1": 179,
+        "sg13cmos5l_and3_1": 69,
+        "sg13cmos5l_and4_1": 120,
+        "sg13cmos5l_buf_1": 585,
+        "sg13cmos5l_dfrbpq_1": 961,
+        "sg13cmos5l_inv_1": 225,
+        "sg13cmos5l_mux2_1": 893,
+        "sg13cmos5l_mux4_1": 6,
+        "sg13cmos5l_nand2_1": 845,
+        "sg13cmos5l_nand2b_1": 112,
+        "sg13cmos5l_nand3_1": 310,
+        "sg13cmos5l_nand3b_1": 22,
+        "sg13cmos5l_nand4_1": 308,
+        "sg13cmos5l_nor2_1": 455,
+        "sg13cmos5l_nor2b_1": 49,
+        "sg13cmos5l_nor3_1": 108,
+        "sg13cmos5l_nor4_1": 173,
+        "sg13cmos5l_o21ai_1": 430,
+        "sg13cmos5l_or2_1": 76,
+        "sg13cmos5l_or3_1": 16,
+        "sg13cmos5l_or4_1": 46,
+        "sg13cmos5l_xnor2_1": 196,
+        "sg13cmos5l_xor2_1": 49
+      },
+      "flip_flop_cells": 961,
+      "flip_flop_types": {
+        "sg13cmos5l_dfrbpq_1": 961
+      },
+      "abc_stime_delay_ps": 7777.67,
+      "abc_stime_output": [
+        "ABC: WireLoad = \"none\"  Gates =   6542 ( 12.4 %)   Cap =  7.8 ff ( 12.2 %)   Area =    68780.42 ( 73.5 %)   Delay =  7777.67 ps  ( 21.9 %)"
+      ],
+      "no_unmapped_cells": true,
+      "no_latches": true,
+      "elapsed_seconds": 2.938,
+      "artifacts": {
+        "wrapper": {
+          "path": "build/byte-population/map/byte_interned-n8/wrapper.v",
+          "sha256": "1e5d3062d698fa807a8b31a13696174c6d435333e2f2412ee588f0849ed9ad61"
+        },
+        "constraints": {
+          "path": "build/byte-population/map/byte_interned-n8/abc.constr",
+          "sha256": "8d93f90a4eddf23cd2d7fb5510b6669edcdda37c0d73ace16b08223dbda38bfd"
+        },
+        "script": {
+          "path": "build/byte-population/map/byte_interned-n8/map.ys",
+          "sha256": "f407ed4bc69050024c713e02db500d5c283bd961d61ed5b63e944512331aec7a"
+        },
+        "log": {
+          "path": "build/byte-population/map/byte_interned-n8/yosys.log",
+          "sha256": "4fcb4521daf9ecd36998cf3ba0217eb0b49f293406736321b204591939c7c81a"
+        },
+        "netlist_json": {
+          "path": "build/byte-population/map/byte_interned-n8/mapped.json",
+          "sha256": "9cf2bb23ae8921957981b575673ad1b2449b9135158c45e79a43972f1a3b58f3"
+        },
+        "netlist_verilog": {
+          "path": "build/byte-population/map/byte_interned-n8/mapped.v",
+          "sha256": "a7d318a0db8535fca2558f638c3a8719423a76a1ae6a05980d191043aa836f90"
+        }
+      },
+      "reachable_runtime_program_bits": 640,
+      "unreachable_runtime_program_bits": 0
+    },
+    {
+      "kernel": "byte_interned",
+      "receivers": 64,
+      "region_capacity": null,
+      "pool_capacity": 8,
+      "source_sha256": {
+        "experiments/rtl/byte_interned.v": "b0f615825da916d0d6200503c17350d32a263dc1c39b4962a15aa3c7f5f4203a",
+        "experiments/rtl/byte_callback.vh": "cb7c609b93507d31a666edffb763395b4252d2be55c6de83bd27461b319b058a"
+      },
+      "sampler_register_stages": 1,
+      "effective_post_edge_input_delay_ticks": 2,
+      "output_latency_ticks": 2,
+      "timestamp_bits": 16,
+      "declared_program_words": 64,
+      "declared_program_bits": 1024,
+      "reachable_event_addresses": 40,
+      "runtime_program_bits": 640,
+      "runtime_program_storage_kept": false,
+      "program_storage_note": "Event codes 5, 6, and 7 are unreachable; dead program bits may be optimized out. Netnames alone can include undriven dead aliases, so this count includes only bits driven by mapped flip-flops.",
+      "debug_outputs_removed": true,
+      "common_pad_and_xor_registers_included": true,
+      "mapped_cells": 9272,
+      "cell_area_um2": 142108.7976,
+      "cell_types": {
+        "sg13cmos5l_a21o_1": 94,
+        "sg13cmos5l_a21oi_1": 561,
+        "sg13cmos5l_a221oi_1": 85,
+        "sg13cmos5l_a22oi_1": 924,
+        "sg13cmos5l_and2_1": 290,
+        "sg13cmos5l_and3_1": 98,
+        "sg13cmos5l_and4_1": 91,
+        "sg13cmos5l_buf_1": 717,
+        "sg13cmos5l_dfrbpq_1": 1168,
+        "sg13cmos5l_inv_1": 405,
+        "sg13cmos5l_mux2_1": 895,
+        "sg13cmos5l_mux4_1": 93,
+        "sg13cmos5l_nand2_1": 916,
+        "sg13cmos5l_nand2b_1": 144,
+        "sg13cmos5l_nand3_1": 338,
+        "sg13cmos5l_nand3b_1": 13,
+        "sg13cmos5l_nand4_1": 329,
+        "sg13cmos5l_nor2_1": 617,
+        "sg13cmos5l_nor2b_1": 86,
+        "sg13cmos5l_nor3_1": 126,
+        "sg13cmos5l_nor4_1": 142,
+        "sg13cmos5l_o21ai_1": 700,
+        "sg13cmos5l_or2_1": 65,
+        "sg13cmos5l_or3_1": 75,
+        "sg13cmos5l_or4_1": 41,
+        "sg13cmos5l_xnor2_1": 188,
+        "sg13cmos5l_xor2_1": 71
+      },
+      "flip_flop_cells": 1168,
+      "flip_flop_types": {
+        "sg13cmos5l_dfrbpq_1": 1168
+      },
+      "abc_stime_delay_ps": 9307.27,
+      "abc_stime_output": [
+        "ABC: WireLoad = \"none\"  Gates =   8104 ( 13.8 %)   Cap =  7.9 ff ( 10.5 %)   Area =    84889.88 ( 76.8 %)   Delay =  9307.27 ps  ( 29.4 %)"
+      ],
+      "no_unmapped_cells": true,
+      "no_latches": true,
+      "elapsed_seconds": 4.126,
+      "artifacts": {
+        "wrapper": {
+          "path": "build/byte-population/map/byte_interned-n64/wrapper.v",
+          "sha256": "3e4dd5026a13388560854932eae564f1faea7c57d428e6511bbc3390e0181187"
+        },
+        "constraints": {
+          "path": "build/byte-population/map/byte_interned-n64/abc.constr",
+          "sha256": "8d93f90a4eddf23cd2d7fb5510b6669edcdda37c0d73ace16b08223dbda38bfd"
+        },
+        "script": {
+          "path": "build/byte-population/map/byte_interned-n64/map.ys",
+          "sha256": "47f0fd9942849cca332059551d2ca809688c3bdc75eb8667094221b6b0e327c6"
+        },
+        "log": {
+          "path": "build/byte-population/map/byte_interned-n64/yosys.log",
+          "sha256": "fbfed9ab18db4a75b5c155a8f2090fe96eddd056823ea29a2b1e760633288191"
+        },
+        "netlist_json": {
+          "path": "build/byte-population/map/byte_interned-n64/mapped.json",
+          "sha256": "356a8cac5749cd529c7ffbe438b30a1e7553077a6c058be68590db9ae2bb4f8c"
+        },
+        "netlist_verilog": {
+          "path": "build/byte-population/map/byte_interned-n64/mapped.v",
+          "sha256": "aee605d6c31446f0e56c03f61a449a42c1a9601825b0622287e24e9eec3947ec"
+        }
+      },
+      "reachable_runtime_program_bits": 640,
+      "unreachable_runtime_program_bits": 0
+    }
+  ],
+  "errors": [],
+  "mapping_execution_script_sha256": "ac5f9757ecfac4466ed5b1220e1eb28da75f1f95d829c5a8a2c222a364f824dc",
+  "report_writer_script_sha256": "ac5f9757ecfac4466ed5b1220e1eb28da75f1f95d829c5a8a2c222a364f824dc",
+  "contract_sha256": "3d0de6b95476b774ebfc26680d9c729ba0175478ac21a5165802418ae063ff3b"
+}

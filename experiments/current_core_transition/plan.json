@@ -1,0 +1,152 @@
+{
+  "schema": "buscraft-current-core-transition-plan-v1",
+  "frozen_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "core_sha256": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5",
+  "transitions": 1311232,
+  "pass_marker": "PASS current instruction transition cases 1311232",
+  "control_cases": 32,
+  "control_marker": "PASS current control cases 32",
+  "testbench": {
+    "path": "core_transition_tb.v",
+    "top": "current_core_transition_tb",
+    "sha256": "3582732c4ce709afb5c935597b3b61e04602d7f43b21aac4d62d9564ec7ea0f3"
+  },
+  "mutations": [
+    {
+      "name": "mutant-fault-drive",
+      "changes": [
+        {
+          "old": "task execution_fault;\n        begin\n            // Release without changing data: an open-drain zero must not\n            // become a driven one while the pad enable is falling.\n            directions <= 4'd0;",
+          "new": "task execution_fault;\n        begin\n            // Release without changing data: an open-drain zero must not\n            // become a driven one while the pad enable is falling.\n            directions <= directions;",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "mutant-jpin-upper",
+      "changes": [
+        {
+          "old": "pc <= {1'b0, instruction[9], instruction[5:0]};",
+          "new": "pc <= {2'b00, instruction[5:0]};",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "mutant-rx-reverse",
+      "changes": [
+        {
+          "old": "shift_register <= {received[0], received[1],\n                                            received[2], received[3], received[4],\n                                            received[5], received[6], received[7]};",
+          "new": "shift_register <= received;",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "mutant-xor-as-or",
+      "changes": [
+        {
+          "old": "accumulator <= accumulator ^ received;",
+          "new": "accumulator <= accumulator | received;",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "mutant-add-as-xor",
+      "changes": [
+        {
+          "old": "accumulator <= accumulator + received;",
+          "new": "accumulator <= accumulator ^ received;",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "mutant-crc-msb-bit",
+      "changes": [
+        {
+          "old": "(accumulator[7] ? instruction[7:0] : 8'd0)",
+          "new": "(accumulator[0] ? instruction[7:0] : 8'd0)",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "mutant-crc-lsb-bit",
+      "changes": [
+        {
+          "old": "(accumulator[0] ? instruction[7:0] : 8'd0)",
+          "new": "(accumulator[7] ? instruction[7:0] : 8'd0)",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "mutant-acc-to-tx",
+      "changes": [
+        {
+          "old": "else shift_register <= accumulator;",
+          "new": "else shift_register <= received;",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "mutant-acc-to-rx",
+      "changes": [
+        {
+          "old": "else received <= accumulator;",
+          "new": "else received <= shift_register;",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "mutant-reserved-xor",
+      "changes": [
+        {
+          "old": "4'h5: begin\n                                    if (instruction[7:0] != 0) execution_fault;\n                                    else accumulator <= accumulator ^ received;",
+          "new": "4'h5: begin\n                                    accumulator <= accumulator ^ received;",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "mutant-fetch-address",
+      "changes": [
+        {
+          "old": "wire [6:0] fetch_address = running ? pc[6:0] : program_address;",
+          "new": "wire [6:0] fetch_address = program_address;",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "mutant-readback-running",
+      "changes": [
+        {
+          "old": "assign program_read_valid = rst_n && enable && !running && fetch_valid;",
+          "new": "assign program_read_valid = rst_n && enable && fetch_valid;",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "All 65536 encodings in sixteen constructed binary states, four exhaustive 8-bit operand/polynomial grids, and 512 accumulator transfer cases.",
+    "Constructed states are not a reset-reachability proof or an exhaustive state-space proof.",
+    "Input synchronizer registers are initialized to constructed binary values; this does not verify synchronizer behavior, metastability or reachability.",
+    "The control/readback cases are a finite additional suite, not arbitrary temporal, loader, routing, protocol or pad coverage.",
+    "Functional digital simulation without SDF delays or physical measurements.",
+    "Tool binaries and version outputs are recorded; dependencies are reused, not rebuilt by this command."
+  ],
+  "coverage": {
+    "encoding_cases": 1048576,
+    "encoding_legal_cases": 177008,
+    "encoding_invalid_cases": 871568,
+    "byte_cases": 262144,
+    "transfer_cases": 512,
+    "control_cases": 32
+  }
+}

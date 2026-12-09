@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "markdown_files": 11,
+  "local_links": 466,
+  "failed": [],
+  "em_dash_files": [],
+  "source_files": {
+    "README.md": "a28bbbcfaa077d01c8d5d6c4e36567ed4633596b3c178654e2245d2179b1d7e3",
+    "demo/asic-bringup/SENSOR-SERVICE.md": "8373c73a7aab694de8686c3657f2ab9c859349922824812d5363224a9aa2d4d0",
+    "docs/current-core-verification.md": "916f7abf8174dae52b1cc653dc678e70b99ac50467c1509a85da09c957399525",
+    "docs/current-release.md": "6408bbbc22e18a2cc47f1b697453a457143bc429c5ed99eb1e500f2f9c504297",
+    "docs/judges-brief.md": "e56f81bc62aa01ed4da77b7e67fdbb36b582df62a0959c766a5eca12fda6d4a1",
+    "docs/repository-guide.md": "f5505d4c6be15a9d47f81c8406383852cd9a88072f868e56aeeff4b8c44d9f44",
+    "docs/reviewer-start.md": "5a4f950f3b4b380fd7b43233e36e2c58cdc07d5e68dcf57a1645692eb5665ab7",
+    "docs/submission-index.md": "cc7b86317efd5d5fafe4857c9801caa00072ef8dbe13572c388a6263af84b5eb",
+    "docs/newcomer-review-20261105.md": "19b5bf8a8c3314b52d183e27d3a5df6e3f6f94d2841ce6988cf7bdca5171383c",
+    "docs/review-command-troubleshooting.md": "10cebd42bea90ab399608e0c987600f91c3644c403fe7db2d1c6c86797178eea",
+    "experiments/current_core_followup/README.md": "cd1f4db96fac92fe2d59a3c9ad20504f5e9d1c19cdd9edcc1d41960b2684552b"
+  },
+  "focused_final_pytest": {
+    "tests": 71,
+    "passed": true,
+    "command": "/opt/anaconda3/bin/python -m pytest -q test/test_continuous_service.py test/test_adapter_review.py test/test_current_core_followup.py test/test_current_core_mutation_runner.py"
+  },
+  "diff_check": "passed"
+}

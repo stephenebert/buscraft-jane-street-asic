@@ -1,0 +1,75 @@
+{
+  "previous": {
+    "identity": {
+      "magic": 48369,
+      "loader_abi": 256,
+      "isa": 2,
+      "features": 31,
+      "program_words": 128,
+      "build_profile": 3
+    },
+    "refusal": "edge-shift-v1 is unsupported by the connected hardware",
+    "commands": [
+      [
+        3,
+        32
+      ],
+      [
+        3,
+        33
+      ],
+      [
+        3,
+        34
+      ],
+      [
+        3,
+        35
+      ],
+      [
+        3,
+        36
+      ],
+      [
+        3,
+        37
+      ]
+    ],
+    "previous_program_running": true,
+    "rtl_sha256": {
+      "flex_core.v": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5",
+      "flex_loader.v": "6767da25c2a206116e5a3894d1fddc0edfca32e678a60ac2886901ccc2e3e117",
+      "flex_top.v": "5b23fa519bdc061b959e2396bd9f692ce8db9b7269a8c497ba1487e496d4192f"
+    }
+  },
+  "prepared": {
+    "identity": {
+      "magic": 48369,
+      "loader_abi": 256,
+      "isa": 3,
+      "features": 63,
+      "program_words": 128,
+      "build_profile": 4
+    },
+    "image_sha256": "564ecca1448504176fd80dbe05336b132a3b81ef7b7fd69bafce00d0b8e75747",
+    "words": 76,
+    "verified_slots": 128,
+    "pulses": [
+      26,
+      27,
+      25,
+      25
+    ],
+    "wire_words": [
+      "123456",
+      "e1c387",
+      "5321c7",
+      "123456"
+    ],
+    "rtl_sha256": {
+      "flex_core.v": "96dc23c7b820e167226baeadf480ddf430d054e8e45cb51a4752117d6703d9e9",
+      "flex_loader.v": "cfaf5d3c233aa6ce1c08df80a16f878a179bcf9beb7f03c22c054bb272262b2b",
+      "flex_top.v": "5b23fa519bdc061b959e2396bd9f692ce8db9b7269a8c497ba1487e496d4192f"
+    }
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "maximum": 8,
+  "output_latency": 3,
+  "input_ticks": 915,
+  "glitches": [
+    [
+      741,
+      4
+    ],
+    [
+      783,
+      6
+    ]
+  ],
+  "ack_ticks": [
+    427,
+    832
+  ],
+  "controller_acks": {
+    "singleton5": [
+      "ACK",
+      "ACK"
+    ],
+    "singleton7": [
+      "ACK",
+      "NACK"
+    ],
+    "pair_5_7": [
+      "ACK",
+      "ACK"
+    ],
+    "population": [
+      "ACK",
+      "ACK"
+    ]
+  },
+  "clean_population_bytes": [
+    [
+      6
+    ],
+    [
+      6
+    ],
+    [
+      6
+    ],
+    [
+      6
+    ],
+    [
+      6
+    ],
+    [
+      6
+    ],
+    [
+      6
+    ],
+    [
+      6
+    ]
+  ],
+  "glitched_population_bytes": [
+    [
+      7
+    ],
+    [
+      7
+    ],
+    [
+      7
+    ],
+    [
+      7
+    ],
+    [
+      6
+    ],
+    [
+      6
+    ],
+    [
+      4
+    ],
+    [
+      4
+    ]
+  ],
+  "glitched_singleton_bytes": [
+    [
+      7
+    ],
+    [
+      7
+    ],
+    [
+      7
+    ],
+    [
+      7
+    ],
+    [
+      6
+    ],
+    [
+      6
+    ],
+    [
+      6
+    ],
+    [
+      6
+    ]
+  ],
+  "singleton_byte_set": [
+    6,
+    7
+  ],
+  "population_only_bytes": [
+    4
+  ],
+  "two_target_reduction": {
+    "thresholds": [
+      5,
+      7
+    ],
+    "together": [
+      [
+        6
+      ],
+      [
+        4
+      ]
+    ],
+    "decoded_alone": [
+      [
+        6
+      ],
+      [
+        6
+      ]
+    ]
+  },
+  "causal_sample": {
+    "tick": 832,
+    "theta": 7,
+    "external": [
+      1,
+      1
+    ],
+    "population_raw": [
+      1,
+      0
+    ],
+    "singleton_raw": [
+      1,
+      1
+    ],
+    "low_drivers": [
+      5,
+      6
+    ],
+    "population_partial_value": 2,
+    "singleton_partial_value": 3
+  },
+  "unexpected_byte_acknowledged": false,
+  "qualification": "Received bytes only; no reset or address programming. The unexpected byte completes during the STOP preamble and is not acknowledged before STOP. Theta7 alone NACKs at the controller's command ACK sample despite later decoding 0x06. A peer masks that NACK. This does not show fault-free singletons or that sweeps miss every fault.",
+  "exact_frames_match": true,
+  "work": {
+    "clean": {
+      "reference": {
+        "filter_checks": 14640,
+        "raw_schedule_checks": 368,
+        "drive_checks": 7320,
+        "decoder_calls": 352,
+        "command_commits": 32,
+        "raw_edges": 46
+      },
+      "indexed": {
+        "age_checks": 1830,
+        "candidate_visits": 360,
+        "decoder_calls": 352,
+        "command_commits": 32,
+        "raw_edges": 46,
+        "peak_context_visits": 1
+      },
+      "frontier": {
+        "decoder_calls": 46,
+        "region_visits": 145,
+        "regions_created": 50,
+        "peak_regions": 2,
+        "scheduled_endpoints": 8,
+        "peak_calendar_ticks": 2,
+        "raw_edges": 46,
+        "input_ticks": 915,
+        "command_endpoint_batches": 8,
+        "command_batches": 4,
+        "applied_output_batches": 4,
+        "peak_output_queue": 1,
+        "final_regions": 1
+      }
+    },
+    "glitched": {
+      "reference": {
+        "filter_checks": 14640,
+        "raw_schedule_checks": 400,
+        "drive_checks": 7320,
+        "decoder_calls": 362,
+        "command_commits": 20,
+        "raw_edges": 50
+      },
+      "indexed": {
+        "age_checks": 1830,
+        "candidate_visits": 376,
+        "decoder_calls": 362,
+        "command_commits": 20,
+        "raw_edges": 50,
+        "peak_context_visits": 1
+      },
+      "frontier": {
+        "decoder_calls": 70,
+        "region_visits": 238,
+        "regions_created": 83,
+        "peak_regions": 4,
+        "scheduled_endpoints": 8,
+        "peak_calendar_ticks": 2,
+        "raw_edges": 50,
+        "input_ticks": 915,
+        "command_endpoint_batches": 8,
+        "command_batches": 4,
+        "applied_output_batches": 4,
+        "peak_output_queue": 1,
+        "final_regions": 3
+      }
+    }
+  }
+}

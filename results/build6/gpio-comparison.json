@@ -1,0 +1,50 @@
+{
+  "run_id": "47580951758",
+  "commit": "aef7812c0f71e6aea8221eacdca53f38fd0c47b3",
+  "top": "tt_um_stephen_ebert_flex512",
+  "netlist_sha256": "992dd80c7b8d66cc4a1c4513c858c0a2f91a613fb0bf03e1e7a0276a458f2fb8",
+  "receipt_sha256": "2b13f414145393377ff5e68b50276865efab8434d9642e17b1b6414ec2210563",
+  "fixture_sha256": "6ed673e9ec81654f12072a93cd9f51e8b1a14c33adc60a76545f7d17316a5380",
+  "build6_run": "47606329584",
+  "build6_verified_sha256": "fd0fe375ae907ab8ed354236e0dfd4d9eca48575690e87496cda40ecda068ae1",
+  "models": {
+    "sg13cmos5l_udp.v": "5491a3edf7468792b5222e7abe057e0583a407c01b2086d4fd44a55b6cf88055",
+    "sg13cmos5l_stdcell.v": "485945f1b167daa68354548f46c95bdbff7d931516fc5b4edd47f2e2cd555735",
+    "RM_IHPSG13_1P_core_behavioral_bm_bist.v": "d0a6258f8e9c93d1d5b1f78c0a1d66f30d28b1ad8037e5e07f53d1a4e3670b12",
+    "RM_IHPSG13_1P_512x16_c2_bm_bist.v": "fc8a03068bc692d3db8e836446b0376a7bbf97ef1cbfda8fd1f29d77255eba01"
+  },
+  "binary_sha256": "d65754909ad96afcfb371d998a0322bc89812e02ffc6de935aba8b8c0a6b15f0",
+  "bench_sha256": "aa3774c457fd1c1f2011fe3dff2322f160b467c6446cb334422c071a69097214",
+  "archive_sha256": "fd307c079c458190c5a5e07fa312e23c3ead75f71fd9ab290e5dd5ca416156a1",
+  "commands_sha256": "67a438b845607e190d669e2e8d6fbd87d13d6c1833fab908609a577d0baa529a",
+  "schedule": "clock/edge_snapshot-40mhz-phase12p5-v2-low-both-1500us",
+  "period_ns": 25,
+  "phase_ns": 12.5,
+  "guest_replay": true,
+  "live_linux": false,
+  "sdf": false,
+  "build5_historical_capture_sha256": "fd307c079c458190c5a5e07fa312e23c3ead75f71fd9ab290e5dd5ca416156a1",
+  "build5_ordered_capture_sha256": "fd307c079c458190c5a5e07fa312e23c3ead75f71fd9ab290e5dd5ca416156a1",
+  "build6_original_capture_sha256": "1722f609b83a125349cbe797aa90da327cf531cc977beb5546b0935067267fef",
+  "build6_ordered_capture_sha256": "fd307c079c458190c5a5e07fa312e23c3ead75f71fd9ab290e5dd5ca416156a1",
+  "build6_netlist_sha256": "9176ace2fe91cd1d73ce9142c52b5f1c22fcd08b3d3acf95a4e49a14b2c2f4cb",
+  "matches_archive": true,
+  "matches_previous_build5": true,
+  "matches_ordered_build6": true,
+  "requests": 1019,
+  "transfers": 17,
+  "pin_rows": 6484,
+  "pulse_edges_ps": [
+    5107387502,
+    6607387502
+  ],
+  "clock": {
+    "rises": 519298,
+    "first_ps": 12501,
+    "last_ps": 12982437501,
+    "minimum_period_ps": 25000,
+    "maximum_period_ps": 25000
+  },
+  "guest_notifications": 2,
+  "isolated_uart_rerun": false
+}

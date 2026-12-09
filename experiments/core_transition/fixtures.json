@@ -1,0 +1,17 @@
+{
+  "schema": "buscraft-retained-core-transition-fixtures-v1",
+  "source": "Unchanged fixtures from the October 17 audit, independently rerun October 18\u201319.",
+  "frozen_hardware_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "core_sha256": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+  "fixture_sha256": {
+    "core_transition_tb.v": "536dc9d22a6020e426eedcac736e32fe9650cd0086a593e69bfdea6650928368",
+    "mutant-fault-drive.v": "d3195976c836c659dd8906134e7a34208500a71c5e59f226dfd17d5f132571fe",
+    "mutant-jpin-upper.v": "d2b1b443301f6931fce0e592e4898cc07af767f11a08d67539f6a1332c437259",
+    "mutant-rx-reverse.v": "3fff2c986f376dce7932631fded914f85d7469a1ea571149bb79de0f261dd388"
+  },
+  "limits": [
+    "All 65536 instructions in eight constructed binary states; 524288 one-step comparisons.",
+    "Not all states, reset reachability, temporal execution, routing or pad timing.",
+    "Three deliberate source-copy faults must fail with the specific transition mismatch, not a compile error."
+  ]
+}

@@ -1,0 +1,939 @@
+{
+  "schema": "buscraft-revalidation-summary-v1",
+  "status": "complete_with_retained_unfavorable_results_and_hardware_limits",
+  "completed_at_utc": "2026-10-28T02:06:52.044326+00:00",
+  "campaign_input_commit": "bea96129c135e8181a9b67d3ee512711e1924807",
+  "final_tested_software_commit": "21bc5d11486167a8fd0d517f19046b876862c77d",
+  "repair_commit": "c43be0e58f8903d594e1ff5b744406cc63d5e6b8",
+  "frozen_hardware_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "production_RTL_changed": false,
+  "software": {
+    "modules": 124,
+    "cases": 1662,
+    "failures": 0,
+    "excluded": 46
+  },
+  "physical": {
+    "source_commit": "bea96129c135e8181a9b67d3ee512711e1924807",
+    "clock_period_ns": 50,
+    "clock_mhz": 20,
+    "tile_dimensions": "6x4",
+    "physical_checks_passed": 28,
+    "official_prechecks": {
+      "count": 9,
+      "cases": [
+        [
+          null,
+          "KLayout pin label overlapping drawing"
+        ],
+        [
+          null,
+          "KLayout SG13CMOS5L DRC"
+        ],
+        [
+          null,
+          "KLayout zero area"
+        ],
+        [
+          null,
+          "KLayout Checks"
+        ],
+        [
+          null,
+          "Pin check"
+        ],
+        [
+          null,
+          "Boundary check"
+        ],
+        [
+          null,
+          "Layer check"
+        ],
+        [
+          null,
+          "Cell name check"
+        ],
+        [
+          null,
+          "Analog pin check"
+        ]
+      ],
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "orchestration": "Unchanged pinned official tools, launched on a frozen completed streamout/LEF snapshot while the local flow finished. Final export equality was mandatory and passed."
+    },
+    "functional_rtl": {
+      "count": 5,
+      "cases": [
+        [
+          "test_flex_submission",
+          "both_engines_reach_upper_half_and_final_word"
+        ],
+        [
+          "test_flex_submission",
+          "stopped_clock_reset_invalidates_both_programs"
+        ],
+        [
+          "test_flex_submission",
+          "peer_loading_pause_and_fault_do_not_change_running_trace"
+        ],
+        [
+          "test_routing_submission",
+          "routes_permissions_and_conflict_preserve_peer"
+        ],
+        [
+          "test_routing_submission",
+          "stopped_clock_reset_restores_default_routes"
+        ]
+      ],
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "functional_routed_netlist": {
+      "count": 5,
+      "cases": [
+        [
+          "test_flex_submission",
+          "both_engines_reach_upper_half_and_final_word"
+        ],
+        [
+          "test_flex_submission",
+          "stopped_clock_reset_invalidates_both_programs"
+        ],
+        [
+          "test_flex_submission",
+          "peer_loading_pause_and_fault_do_not_change_running_trace"
+        ],
+        [
+          "test_routing_submission",
+          "routes_permissions_and_conflict_preserve_peer"
+        ],
+        [
+          "test_routing_submission",
+          "stopped_clock_reset_restores_default_routes"
+        ]
+      ],
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "sdf_delays": false
+    },
+    "timing_coverage": {
+      "nom_fast_1p32V_m40C": {
+        "check_setup_messages": "",
+        "unpropagated_clocks": "",
+        "raw_unannotated_drivers": 128,
+        "raw_unannotated_are_clock_load_outputs": true,
+        "partially_unannotated_drivers": 0,
+        "setup_slack_ns": 28.50212058154816,
+        "hold_slack_ns": 0.1434171155761075
+      },
+      "nom_slow_1p08V_125C": {
+        "check_setup_messages": "",
+        "unpropagated_clocks": "",
+        "raw_unannotated_drivers": 128,
+        "raw_unannotated_are_clock_load_outputs": true,
+        "partially_unannotated_drivers": 0,
+        "setup_slack_ns": 26.681607012346458,
+        "hold_slack_ns": 0.6909463197160405
+      },
+      "nom_typ_1p20V_25C": {
+        "check_setup_messages": "",
+        "unpropagated_clocks": "",
+        "raw_unannotated_drivers": 128,
+        "raw_unannotated_are_clock_load_outputs": true,
+        "partially_unannotated_drivers": 0,
+        "setup_slack_ns": 27.83828002467804,
+        "hold_slack_ns": 0.34333648007554846
+      }
+    },
+    "limitations": [
+      "Fresh local synthesis, placement, routing, extraction and checks using reused exact pinned dependencies.",
+      "Nominal extracted RC with three cell corners; generic I/O constraints; no pad/package or power-integrity qualification.",
+      "Functional gate tests have no SDF; no real board or manufactured silicon measurement.",
+      "Configuration-only preflight completed before this fresh flow launch.",
+      "Official prechecks used the pinned local ARM64 environment, not a fresh hosted run.",
+      "7 pre-existing unsupported LEF58_ENCLOSURE router warnings are retained. Exported layout is checked by separate official DRC.",
+      "No board, pad/package, power-integrity or manufactured-silicon measurements."
+    ]
+  },
+  "dependency_rebuild": {
+    "qualified_phases": 25,
+    "kernel_modules_guest_binaries_rebuilt": true,
+    "runtime_and_verified_source_cache_reused": true,
+    "fresh_runtime_or_network_download_claim": false,
+    "reconstructable_tree": "d524c2d8b1a6525facaab395091a525fa873d656"
+  },
+  "coverage": {
+    "inventory_families": 46,
+    "additional_families": 9,
+    "receipt_hashes_checked": 902,
+    "state_counts": {
+      "integrity_checked": 2,
+      "passed": 21,
+      "reproduced": 16,
+      "passed_after_fixture_fix": 1,
+      "reproduced_with_retained_unfavorable_requirement": 1,
+      "reproduced_with_retained_prediction_discrepancies": 1,
+      "passed_with_expected_control_rejections": 3,
+      "retained_evidence_reaudited": 2,
+      "reproduced_with_expected_negative_controls": 2,
+      "hardware_unavailable": 2,
+      "pass": 1,
+      "passed_for_emulated_software_capacity": 1,
+      "expected_simulator_limitation_confirmed": 1,
+      "passed_assumption_study": 1
+    },
+    "families": [
+      {
+        "id": "evidence-index",
+        "state": "integrity_checked",
+        "receipts": [
+          {
+            "path": "root-family-summary.json",
+            "sha256": "81152e48efe004ae0574d205cfa09ed98283afaa36efbb15d325062d6b7bcba1"
+          }
+        ],
+        "scope": "Retained bytes checked; no new experiment execution."
+      },
+      {
+        "id": "routing-binding",
+        "state": "integrity_checked",
+        "receipts": [
+          {
+            "path": "root-family-summary.json",
+            "sha256": "81152e48efe004ae0574d205cfa09ed98283afaa36efbb15d325062d6b7bcba1"
+          }
+        ],
+        "scope": "Current source binding to frozen physical evidence."
+      },
+      {
+        "id": "software-regression",
+        "state": "passed",
+        "receipts": [
+          {
+            "path": "software-final-independent-audit.json",
+            "sha256": "818caf84b674fbff3b71b4ac4b5cbe08c39633117a0d6c8a0a1b59fc78ffac71"
+          }
+        ],
+        "scope": "Clean 21bc5d1 checkout with fresh venv, current matching FPGA fixture and other checksummed retained inputs; 124 executable modules / 1662 cases."
+      },
+      {
+        "id": "baseline-eight-chapters",
+        "state": "reproduced",
+        "receipts": [
+          {
+            "path": "root-family-summary.json",
+            "sha256": "81152e48efe004ae0574d205cfa09ed98283afaa36efbb15d325062d6b7bcba1"
+          }
+        ],
+        "scope": "Frozen source; fresh executions, runtime built with cached dependency layers."
+      },
+      {
+        "id": "baseline-release-checks",
+        "state": "reproduced",
+        "receipts": [
+          {
+            "path": "physical-fresh/final-summary.json",
+            "sha256": "a7c56a700573c6f1289554c854e00eac81eac12a1dd5ad644bbc4e098265bcff"
+          }
+        ],
+        "scope": "Fresh local synthesis, placement and routing at 20 MHz in 6x4; 28 metrics, nine official prechecks, five RTL and five fresh functional-gate cases. Production RTL, official tests and checker match frozen baseline; descriptive configuration comment differs. Pinned dependencies reused, no SDF or physical measurements.",
+        "frozen_test_and_checker_source_sha256": {
+          "test/test_flex_submission.py": "101f2b0ed9d660cbb715b3e1d673afcec4df39d1c0d84586f0739afcf6eb2dab",
+          "test/test_routing_submission.py": "4eb133413017d4287b11ec9bf183aa94b63bb94a9f216abf057e4b2d898ddf50",
+          "tools/check_routing_release.py": "eca2b77f18febf255f036950ff6afe2ec6c34af4acbb2c97756bc1a33e64052c"
+        }
+      },
+      {
+        "id": "pin-routing-public-host-controls",
+        "state": "reproduced",
+        "receipts": [
+          {
+            "path": "root-family-summary.json",
+            "sha256": "81152e48efe004ae0574d205cfa09ed98283afaa36efbb15d325062d6b7bcba1"
+          }
+        ],
+        "scope": "Current tracked source, fresh native Icarus and SAT execution; all four reports hashed in evidence."
+      },
+      {
+        "id": "spi-recovery-rtl",
+        "state": "passed",
+        "receipts": [
+          {
+            "path": "hardware-source/build/revalidation/family-summary.json",
+            "sha256": "e40948ee64a86b54993c1463dbaf2223b86a4e62a64bad75e8e972452fc29e8a"
+          }
+        ],
+        "scope": "Fresh paired historical replay finished; inspect independently checked outcome and retained unfavorable controls. Current source pinned-preflight rejection retained; documented historical commit executed, same frozen production RTL. Functional gates without SDF."
+      },
+      {
+        "id": "spi-recovery-routed",
+        "state": "passed",
+        "receipts": [
+          {
+            "path": "hardware-source/build/revalidation/family-summary.json",
+            "sha256": "e40948ee64a86b54993c1463dbaf2223b86a4e62a64bad75e8e972452fc29e8a"
+          }
+        ],
+        "scope": "Fresh paired historical replay finished; inspect independently checked outcome and retained unfavorable controls. Current source pinned-preflight rejection retained; documented historical commit executed, same frozen production RTL. Functional gates without SDF."
+      },
+      {
+        "id": "linux-dependency-release",
+        "state": "passed_after_fixture_fix",
+        "receipts": [
+          {
+            "path": "linux-dependency-independent-audit.json",
+            "sha256": "38eda93206f9f36edd4297255b5747b95fd43d0805077161197646308a780136"
+          },
+          {
+            "path": "documented-dependency-projection.json",
+            "sha256": "29510325e4ab1859312bb91066ab6bd9d0f6d2ad03bbc3efe1d67b9add1b5827"
+          },
+          {
+            "path": "dependency-docs-rehearsal.json",
+            "sha256": "0e73a8b4a72a71bb9e9b87d16efaca375ce3f5d08e05320bbc96bceb26e6185c"
+          },
+          {
+            "path": "dependency-documentation-independent-audit.json",
+            "sha256": "9c739e63ab012a70d4225bece42e6e59d7e8f8e28c24407f34c92e45a088b756"
+          }
+        ],
+        "scope": "Fresh kernel, modules and 25 phases on repaired historical dependency tree d524c2d8b1a6525facaab395091a525fa873d656; verified source cache and runtime reused. Full tree reconstructed from reachable main-history commits and preparation commands rehearsed. Initial failure and local capture commit identities retained."
+      },
+      {
+        "id": "linux-integration-nine",
+        "state": "reproduced",
+        "receipts": [
+          {
+            "path": "linux-family-summary.json",
+            "sha256": "3e3b12735d968220bd7b45e293b373c40ce80d1b4050df8207f1e547434a89b7"
+          }
+        ],
+        "scope": "current"
+      },
+      {
+        "id": "race-window-thirty",
+        "state": "reproduced",
+        "receipts": [
+          {
+            "path": "linux-family-summary.json",
+            "sha256": "3e3b12735d968220bd7b45e293b373c40ce80d1b4050df8207f1e547434a89b7"
+          }
+        ],
+        "scope": "current"
+      },
+      {
+        "id": "short-pulse-twenty",
+        "state": "reproduced",
+        "receipts": [
+          {
+            "path": "linux-family-summary.json",
+            "sha256": "3e3b12735d968220bd7b45e293b373c40ce80d1b4050df8207f1e547434a89b7"
+          }
+        ],
+        "scope": "current"
+      },
+      {
+        "id": "short-pulse-reusable",
+        "state": "reproduced_with_retained_unfavorable_requirement",
+        "receipts": [
+          {
+            "path": "linux-family-summary.json",
+            "sha256": "3e3b12735d968220bd7b45e293b373c40ce80d1b4050df8207f1e547434a89b7"
+          }
+        ],
+        "scope": "current"
+      },
+      {
+        "id": "stalled-host-linux",
+        "state": "reproduced",
+        "receipts": [
+          {
+            "path": "linux-family-summary.json",
+            "sha256": "3e3b12735d968220bd7b45e293b373c40ce80d1b4050df8207f1e547434a89b7"
+          }
+        ],
+        "scope": "current"
+      },
+      {
+        "id": "max31855-firmware",
+        "state": "reproduced",
+        "receipts": [
+          {
+            "path": "root-family-summary.json",
+            "sha256": "81152e48efe004ae0574d205cfa09ed98283afaa36efbb15d325062d6b7bcba1"
+          }
+        ],
+        "scope": "Fresh firmware feasibility simulations, unchanged chip."
+      },
+      {
+        "id": "max31855-linux",
+        "state": "reproduced_with_retained_prediction_discrepancies",
+        "receipts": [
+          {
+            "path": "linux-family-summary.json",
+            "sha256": "3e3b12735d968220bd7b45e293b373c40ce80d1b4050df8207f1e547434a89b7"
+          }
+        ],
+        "scope": "current"
+      },
+      {
+        "id": "max31855-scale-diagnostic",
+        "state": "reproduced",
+        "receipts": [
+          {
+            "path": "linux-family-summary.json",
+            "sha256": "3e3b12735d968220bd7b45e293b373c40ce80d1b4050df8207f1e547434a89b7"
+          }
+        ],
+        "scope": "current"
+      },
+      {
+        "id": "micropython-controller",
+        "state": "passed",
+        "receipts": [
+          {
+            "path": "hardware-source/build/revalidation/family-summary.json",
+            "sha256": "e40948ee64a86b54993c1463dbaf2223b86a4e62a64bad75e8e972452fc29e8a"
+          }
+        ],
+        "scope": "Unix MicroPython VM against RTL board facade; SDK/physical board not executed."
+      },
+      {
+        "id": "controller-latency",
+        "state": "passed",
+        "receipts": [
+          {
+            "path": "hardware-source/build/revalidation/family-summary.json",
+            "sha256": "e40948ee64a86b54993c1463dbaf2223b86a4e62a64bad75e8e972452fc29e8a"
+          }
+        ],
+        "scope": "All runs succeeded. Initial summary omitted before.json; reconstruction from immutable pre-existing commit disclosed. Threshold still unmet; default2us wait retained; model not measured physical speedup."
+      },
+      {
+        "id": "firmware-timeout",
+        "state": "passed",
+        "receipts": [
+          {
+            "path": "hardware-source/build/revalidation/family-summary.json",
+            "sha256": "e40948ee64a86b54993c1463dbaf2223b86a4e62a64bad75e8e972452fc29e8a"
+          }
+        ],
+        "scope": "current"
+      },
+      {
+        "id": "loader-contract",
+        "state": "passed",
+        "receipts": [
+          {
+            "path": "hardware-source/build/revalidation/family-summary.json",
+            "sha256": "e40948ee64a86b54993c1463dbaf2223b86a4e62a64bad75e8e972452fc29e8a"
+          }
+        ],
+        "scope": "current"
+      },
+      {
+        "id": "formal-ownership",
+        "state": "passed",
+        "receipts": [
+          {
+            "path": "hardware-source/build/revalidation/family-summary.json",
+            "sha256": "e40948ee64a86b54993c1463dbaf2223b86a4e62a64bad75e8e972452fc29e8a"
+          }
+        ],
+        "scope": "current"
+      },
+      {
+        "id": "formal-watchdog",
+        "state": "passed",
+        "receipts": [
+          {
+            "path": "hardware-source/build/revalidation/family-summary.json",
+            "sha256": "e40948ee64a86b54993c1463dbaf2223b86a4e62a64bad75e8e972452fc29e8a"
+          }
+        ],
+        "scope": "current"
+      },
+      {
+        "id": "formal-followup",
+        "state": "passed",
+        "receipts": [
+          {
+            "path": "hardware-source/build/revalidation/family-summary.json",
+            "sha256": "e40948ee64a86b54993c1463dbaf2223b86a4e62a64bad75e8e972452fc29e8a"
+          }
+        ],
+        "scope": "Fresh solver execution on exact restored inputs. Executable/RTL/property sources match current; NOTICE and two READMEs differ."
+      },
+      {
+        "id": "jtag-uart",
+        "state": "passed",
+        "receipts": [
+          {
+            "path": "hardware-source/build/revalidation/family-summary.json",
+            "sha256": "e40948ee64a86b54993c1463dbaf2223b86a4e62a64bad75e8e972452fc29e8a"
+          }
+        ],
+        "scope": "current"
+      },
+      {
+        "id": "board-loader",
+        "state": "passed",
+        "receipts": [
+          {
+            "path": "hardware-source/build/revalidation/family-summary.json",
+            "sha256": "e40948ee64a86b54993c1463dbaf2223b86a4e62a64bad75e8e972452fc29e8a"
+          }
+        ],
+        "scope": "Five profile/engine combinations including legacy-v1 and flex-v2 history; current profile both engines. All auditor mutation controls rerun."
+      },
+      {
+        "id": "continuous-board-controller",
+        "state": "passed",
+        "receipts": [
+          {
+            "path": "hardware-source/build/revalidation/family-summary.json",
+            "sha256": "e40948ee64a86b54993c1463dbaf2223b86a4e62a64bad75e8e972452fc29e8a"
+          }
+        ],
+        "scope": "Five profile/engine combinations including legacy-v1 and flex-v2 history; current profile both engines. All auditor mutation controls rerun."
+      },
+      {
+        "id": "board-wire-envelope",
+        "state": "passed",
+        "receipts": [
+          {
+            "path": "hardware-source/build/revalidation/family-summary.json",
+            "sha256": "e40948ee64a86b54993c1463dbaf2223b86a4e62a64bad75e8e972452fc29e8a"
+          }
+        ],
+        "scope": "Synthetic wire-delay/capacitance sensitivity with functional routed models; no SDF or actual pads."
+      },
+      {
+        "id": "independent-i2c-decoder",
+        "state": "passed",
+        "receipts": [
+          {
+            "path": "hardware-source/build/revalidation/family-summary.json",
+            "sha256": "e40948ee64a86b54993c1463dbaf2223b86a4e62a64bad75e8e972452fc29e8a"
+          }
+        ],
+        "scope": "Fresh external decoder execution on260 retained public traces; not a fresh generation of those traces; dependencies reused."
+      },
+      {
+        "id": "recipe-qualifier",
+        "state": "passed_with_expected_control_rejections",
+        "receipts": [
+          {
+            "path": "recipe-independent-audit.json",
+            "sha256": "b1a6ec352af0e9cefc661427c02abf8f5fc53df4bd9ef46f6ae935d35d1fe1f8"
+          }
+        ],
+        "scope": "Fresh qualified historical 21fdc313 tooling, reused runtime/compiler; no physical measurements."
+      },
+      {
+        "id": "portable-recipe",
+        "state": "passed_with_expected_control_rejections",
+        "receipts": [
+          {
+            "path": "recipe-independent-audit.json",
+            "sha256": "b1a6ec352af0e9cefc661427c02abf8f5fc53df4bd9ef46f6ae935d35d1fe1f8"
+          }
+        ],
+        "scope": "Fresh qualified historical 21fdc313 tooling, reused runtime/compiler; no physical measurements."
+      },
+      {
+        "id": "ocaml-trigger",
+        "state": "passed_with_expected_control_rejections",
+        "receipts": [
+          {
+            "path": "recipe-independent-audit.json",
+            "sha256": "b1a6ec352af0e9cefc661427c02abf8f5fc53df4bd9ef46f6ae935d35d1fe1f8"
+          }
+        ],
+        "scope": "Fresh qualified historical 21fdc313 tooling, reused runtime/compiler; no physical measurements."
+      },
+      {
+        "id": "physical-flow",
+        "state": "reproduced",
+        "receipts": [
+          {
+            "path": "physical-fresh/final-summary.json",
+            "sha256": "a7c56a700573c6f1289554c854e00eac81eac12a1dd5ad644bbc4e098265bcff"
+          }
+        ],
+        "scope": "Fresh local synthesis, placement and routing at 20 MHz in 6x4; 28 metrics, nine official prechecks, five RTL and five fresh functional-gate cases. Production RTL, official tests and checker match frozen baseline; descriptive configuration comment differs. Pinned dependencies reused, no SDF or physical measurements."
+      },
+      {
+        "id": "hosted-retained-audit",
+        "state": "retained_evidence_reaudited",
+        "receipts": [
+          {
+            "path": "root-family-summary.json",
+            "sha256": "81152e48efe004ae0574d205cfa09ed98283afaa36efbb15d325062d6b7bcba1"
+          }
+        ],
+        "scope": "Offline hosted record audit; no new GitHub run."
+      },
+      {
+        "id": "clock-50-20ns",
+        "state": "reproduced_with_expected_negative_controls",
+        "receipts": [
+          {
+            "path": "root-family-summary.json",
+            "sha256": "81152e48efe004ae0574d205cfa09ed98283afaa36efbb15d325062d6b7bcba1"
+          }
+        ],
+        "scope": "Fresh OpenSTA reanalysis of retained routed netlist;20ns remains failing."
+      },
+      {
+        "id": "clock-30-25ns",
+        "state": "reproduced",
+        "receipts": [
+          {
+            "path": "root-family-summary.json",
+            "sha256": "81152e48efe004ae0574d205cfa09ed98283afaa36efbb15d325062d6b7bcba1"
+          }
+        ],
+        "scope": "Fresh reanalysis; does not raise20MHz supported release rate."
+      },
+      {
+        "id": "io-load-input-speed",
+        "state": "reproduced_with_expected_negative_controls",
+        "receipts": [
+          {
+            "path": "root-family-summary.json",
+            "sha256": "81152e48efe004ae0574d205cfa09ed98283afaa36efbb15d325062d6b7bcba1"
+          }
+        ],
+        "scope": "Fresh load/transition reanalysis; excessive-load controls still fail."
+      },
+      {
+        "id": "sdf-inventory",
+        "state": "retained_evidence_reaudited",
+        "receipts": [
+          {
+            "path": "root-family-summary.json",
+            "sha256": "81152e48efe004ae0574d205cfa09ed98283afaa36efbb15d325062d6b7bcba1"
+          }
+        ],
+        "scope": "Retained SDF structure and controls; no delay annotation or new timing simulation."
+      },
+      {
+        "id": "legacy-repaired-trigger-routed",
+        "state": "reproduced",
+        "receipts": [
+          {
+            "path": "root-family-summary.json",
+            "sha256": "81152e48efe004ae0574d205cfa09ed98283afaa36efbb15d325062d6b7bcba1"
+          }
+        ],
+        "scope": "Historical c23ef8a/legacy circuit, kept separate from current hardware."
+      },
+      {
+        "id": "legacy-destructive-read-breakpoint",
+        "state": "reproduced",
+        "receipts": [
+          {
+            "path": "root-family-summary.json",
+            "sha256": "81152e48efe004ae0574d205cfa09ed98283afaa36efbb15d325062d6b7bcba1"
+          }
+        ],
+        "scope": "Authentic driver excerpts with native adapters and RTL, not full Linux. First missing-tool-symlink attempt preserved."
+      },
+      {
+        "id": "bounded-instruction-audit",
+        "state": "passed",
+        "receipts": [
+          {
+            "path": "hardware-source/build/revalidation/family-summary.json",
+            "sha256": "e40948ee64a86b54993c1463dbaf2223b86a4e62a64bad75e8e972452fc29e8a"
+          }
+        ],
+        "scope": "Fresh execution of hash-pinned fixture now tracked in checkout; all65536 instruction words across8constructed states, not all core states."
+      },
+      {
+        "id": "board-memory",
+        "state": "hardware_unavailable",
+        "receipts": [],
+        "scope": "Procedure and digital/emulation evidence exist; real board availability and assembled hardware are not verified."
+      },
+      {
+        "id": "board-bringup-and-linux-wiring",
+        "state": "hardware_unavailable",
+        "receipts": [],
+        "scope": "Procedure and digital/emulation evidence exist; real board availability and assembled hardware are not verified."
+      },
+      {
+        "id": "linux-physical-pin-profile",
+        "state": "reproduced",
+        "receipts": [
+          {
+            "path": "linux-family-summary.json",
+            "sha256": "3e3b12735d968220bd7b45e293b373c40ce80d1b4050df8207f1e547434a89b7"
+          }
+        ],
+        "scope": "historical legacy-v1, three cases plus one negative-control boot"
+      },
+      {
+        "id": "linux-host-bridge-digital",
+        "state": "reproduced",
+        "receipts": [
+          {
+            "path": "linux-family-summary.json",
+            "sha256": "3e3b12735d968220bd7b45e293b373c40ce80d1b4050df8207f1e547434a89b7"
+          }
+        ],
+        "scope": "current"
+      },
+      {
+        "id": "linux-host-kernel-api",
+        "state": "reproduced",
+        "receipts": [
+          {
+            "path": "linux-family-summary.json",
+            "sha256": "3e3b12735d968220bd7b45e293b373c40ce80d1b4050df8207f1e547434a89b7"
+          }
+        ],
+        "scope": "current"
+      },
+      {
+        "id": "current-top-rtl",
+        "state": "passed",
+        "receipts": [
+          {
+            "path": "hardware-source/build/revalidation/family-summary.json",
+            "sha256": "e40948ee64a86b54993c1463dbaf2223b86a4e62a64bad75e8e972452fc29e8a"
+          }
+        ],
+        "additional_family": true,
+        "scope": "Fresh full default Cocotb suites with strict testcase inventory checker; no gates/SDF."
+      },
+      {
+        "id": "legacy-default-rtl",
+        "state": "passed",
+        "receipts": [
+          {
+            "path": "hardware-source/build/revalidation/family-summary.json",
+            "sha256": "e40948ee64a86b54993c1463dbaf2223b86a4e62a64bad75e8e972452fc29e8a"
+          }
+        ],
+        "additional_family": true,
+        "scope": "Fresh full default Cocotb suites with strict testcase inventory checker; no gates/SDF."
+      },
+      {
+        "id": "current-rtl-directed-boundaries",
+        "state": "passed",
+        "receipts": [
+          {
+            "path": "hardware-source/build/revalidation/family-summary.json",
+            "sha256": "e40948ee64a86b54993c1463dbaf2223b86a4e62a64bad75e8e972452fc29e8a"
+          }
+        ],
+        "additional_family": true,
+        "scope": "All cases rerun for every copied-core mutation; exactly designated case must fail and other four must pass."
+      },
+      {
+        "id": "stalled-host-rtl",
+        "state": "passed",
+        "receipts": [
+          {
+            "path": "hardware-source/build/revalidation/family-summary.json",
+            "sha256": "e40948ee64a86b54993c1463dbaf2223b86a4e62a64bad75e8e972452fc29e8a"
+          }
+        ],
+        "additional_family": true,
+        "scope": "All controlled comparison outcomes retained; original default runtime unavailable, explicit installed immutable override used."
+      },
+      {
+        "id": "pico-firmware-build",
+        "state": "passed",
+        "receipts": [
+          {
+            "path": "hardware-source/build/revalidation/family-summary.json",
+            "sha256": "e40948ee64a86b54993c1463dbaf2223b86a4e62a64bad75e8e972452fc29e8a"
+          }
+        ],
+        "additional_family": true,
+        "scope": "Fresh cross-compile, static-size checks and complete notices. First attempt missing cached upstream notice files retained; no board execution."
+      },
+      {
+        "id": "fpga-preparation-build",
+        "state": "pass",
+        "receipts": [
+          {
+            "path": "hardware-source/build/revalidation/family-summary.json",
+            "sha256": "e40948ee64a86b54993c1463dbaf2223b86a4e62a64bad75e8e972452fc29e8a"
+          }
+        ],
+        "additional_family": true,
+        "scope": "Separate legacy MCP FPGA preparation profile using src/project.v and src/programmable_output.v, not current Buscraft ASIC RTL. Repaired testbench path variable only: long path no longer truncated. Fresh wrapper simulation/synthesis/route/pack; internal FPGA clock timing only and no hardware programming. Working tree source snapshot records repair."
+      },
+      {
+        "id": "board-memory-emulation",
+        "state": "passed_for_emulated_software_capacity",
+        "receipts": [
+          {
+            "path": "hardware-source/build/revalidation/family-summary.json",
+            "sha256": "e40948ee64a86b54993c1463dbaf2223b86a4e62a64bad75e8e972452fc29e8a"
+          }
+        ],
+        "additional_family": true,
+        "scope": "Current7controller files with official firmware prefix, fixed SRAM. Same disclosed logfile adaptation and shipped546record catalogue. No ASIC I/O, full board workload or measured RAM."
+      },
+      {
+        "id": "sdf-simulator-capability",
+        "state": "expected_simulator_limitation_confirmed",
+        "receipts": [
+          {
+            "path": "sdf-capability-independent-audit.json",
+            "sha256": "e2d46426c2ad894666faabf7d9eaebfcc3fde0dc9581b0b3b9d12c7f01ca10b8"
+          }
+        ],
+        "additional_family": true,
+        "scope": "Fresh two-cell probe; full_sdf_validated=false. Separate from SDF inventory and ASIC timing verification."
+      },
+      {
+        "id": "supporting-thermal",
+        "state": "passed_assumption_study",
+        "receipts": [
+          {
+            "path": "thermal-independent-audit.json",
+            "sha256": "2c02833c4fe93a8c10e98a03078beb6df9acdaa3a4659c7055486b2c9c5f3af3"
+          }
+        ],
+        "additional_family": true,
+        "scope": "Separate unpublished snapshot: 328 scenarios, 8 hot-case variants and 82 helper tests; hypothetical parameters, no physical temperature prediction."
+      }
+    ]
+  },
+  "known_unfavorable_results": [
+    "The required notification for a 1500 microsecond pulse is missing; a 1800 microsecond pulse produces the expected notification in the digital fixture.",
+    "Seven original MAX31855 numeric-display predictions disagree because an upstream helper selects its scale according to directory order; raw fault bytes and acquisition integrity are preserved.",
+    "Overspeed and excessive-load controls fail as expected; the supported target remains 20 MHz.",
+    "The latency candidate misses its declared benefit threshold; the default delay remains unchanged.",
+    "The SDF capability probe misses a seeded setup violation because sequential timing checks are unsupported."
+  ],
+  "supporting_local_studies": {
+    "source_scope": "Separate captured unpublished local model snapshots, not tracked release qualification.",
+    "assembled_cases": 24,
+    "routed_pairs": 42,
+    "modeled_power_and_thermal_checks": "Independently audited; no package/board temperature or whole-chip power claim."
+  },
+  "limits": [
+    "Each experiment retains its own source identity. Source-impact audits associate unchanged or repaired files with final code; they do not claim every historical experiment ran at the final commit.",
+    "Two physical-hardware families cannot execute without hardware. Twenty-six additional historical/exploratory guides were classified, not all rerun.",
+    "Current and historical source/tool snapshots, reused dependencies and retained-evidence audits are explicitly distinguished.",
+    "Fresh local physical implementation used pinned reused tools/PDK and nominal extracted RC; no new hosted build.",
+    "Routed gate simulations have no SDF delays. No physical board, silicon, pad/package, supply-integrity or actual temperature measurements.",
+    "Passing tests and bounded proofs do not establish absence of all bugs."
+  ],
+  "receipt_release_tag": "buscraft-revalidation-2026-10-27",
+  "receipt_packet_scope": "Selected reports, audits, commands, source identities and failures. Not a complete runtime, raw-trace or boot-image archive.",
+  "receipts": {
+    "inventory.json": {
+      "sha256": "1cc31cc4837445dec1d627a2d07fc1ec6e489df24b06e94bc0a423108d4af805",
+      "bytes": 207321
+    },
+    "extra-guide-scope-review.json": {
+      "sha256": "b1cc8c90fbe2920d1cb43c1c7ecd130863d5e12701087939741a93dd7aeb5fdc",
+      "bytes": 11633
+    },
+    "family-coverage-reconciliation.json": {
+      "sha256": "48017952bceee450abed70f0b46f59da4448249e2295b262084af1185294d62f",
+      "bytes": 24410
+    },
+    "root-family-summary.json": {
+      "sha256": "81152e48efe004ae0574d205cfa09ed98283afaa36efbb15d325062d6b7bcba1",
+      "bytes": 9578
+    },
+    "linux-family-summary.json": {
+      "sha256": "3e3b12735d968220bd7b45e293b373c40ce80d1b4050df8207f1e547434a89b7",
+      "bytes": 38510
+    },
+    "hardware-source/build/revalidation/family-summary.json": {
+      "sha256": "e40948ee64a86b54993c1463dbaf2223b86a4e62a64bad75e8e972452fc29e8a",
+      "bytes": 34635
+    },
+    "software-final-independent-audit.json": {
+      "sha256": "818caf84b674fbff3b71b4ac4b5cbe08c39633117a0d6c8a0a1b59fc78ffac71",
+      "bytes": 6581
+    },
+    "physical-fresh/final-summary.json": {
+      "sha256": "a7c56a700573c6f1289554c854e00eac81eac12a1dd5ad644bbc4e098265bcff",
+      "bytes": 152355
+    },
+    "final-source-impact.json": {
+      "sha256": "c7d120beb91c3274476b801c0192ca0c3654e9c890d73342e71c47e462a92fc4",
+      "bytes": 17089
+    },
+    "final-source-extension-audit.json": {
+      "sha256": "761e4697fae07e0896ea47e15022249d62460e93252953e44885f406485059a6",
+      "bytes": 1940
+    },
+    "race-console-v2-verification.json": {
+      "sha256": "fd5032b94add8483077a7d17aae9b71b74c569c7d113c384c80afa34b6832479",
+      "bytes": 3379
+    },
+    "kernel-guest-clock-fix-verification.json": {
+      "sha256": "4e95764691be8916708578b47dd9882bfa361c5279574002e129fd7265c22d00",
+      "bytes": 2793
+    },
+    "host-profile-metadata-fix.json": {
+      "sha256": "fda23530212bc0ac0b866c7eb4c2eeb490af09a5a83ceb48ae5500004e1f341b",
+      "bytes": 2808
+    },
+    "fpga-fixture-completion.json": {
+      "sha256": "62279a15b95ef3bffa78d159d7846e98fca9a6f3b0e93ba87de7f9ce2084bc84",
+      "bytes": 1741
+    },
+    "linux-dependency-independent-audit.json": {
+      "sha256": "38eda93206f9f36edd4297255b5747b95fd43d0805077161197646308a780136",
+      "bytes": 2355
+    },
+    "linux-dependency-current-association.json": {
+      "sha256": "6fd34d4806a539c4ed6bbc974e7734b8aebe558c5aefaa9dce83f7c675e8908b",
+      "bytes": 6584
+    },
+    "documented-dependency-projection.json": {
+      "sha256": "29510325e4ab1859312bb91066ab6bd9d0f6d2ad03bbc3efe1d67b9add1b5827",
+      "bytes": 4177
+    },
+    "dependency-docs-rehearsal.json": {
+      "sha256": "0e73a8b4a72a71bb9e9b87d16efaca375ce3f5d08e05320bbc96bceb26e6185c",
+      "bytes": 1179
+    },
+    "dependency-documentation-independent-audit.json": {
+      "sha256": "9c739e63ab012a70d4225bece42e6e59d7e8f8e28c24407f34c92e45a088b756",
+      "bytes": 4716
+    },
+    "sdf-capability-independent-audit.json": {
+      "sha256": "e2d46426c2ad894666faabf7d9eaebfcc3fde0dc9581b0b3b9d12c7f01ca10b8",
+      "bytes": 983
+    },
+    "recipe-independent-audit.json": {
+      "sha256": "b1a6ec352af0e9cefc661427c02abf8f5fc53df4bd9ef46f6ae935d35d1fe1f8",
+      "bytes": 7377
+    },
+    "supporting-independent-audit.json": {
+      "sha256": "0ed8012086a86f96ac3dc16891f68cf9571fbf92562e71a94c60338ea91c2ed5",
+      "bytes": 113942
+    },
+    "thermal-independent-audit.json": {
+      "sha256": "2c02833c4fe93a8c10e98a03078beb6df9acdaa3a4659c7055486b2c9c5f3af3",
+      "bytes": 1078
+    },
+    "final-submission-index.log": {
+      "sha256": "36cb3910027d1e8384a15b4c13bf7f0a06fa4e31e30b632caa6e99149b262966",
+      "bytes": 6461
+    },
+    "final-routing-binding.log": {
+      "sha256": "1e5f843df3ddc2e6eadaa75b910d7a43a7d925ebbfdb02c05d44864d259b6f8d",
+      "bytes": 1203
+    }
+  }
+}

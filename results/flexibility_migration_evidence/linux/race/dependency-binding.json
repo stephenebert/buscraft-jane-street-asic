@@ -1,0 +1,109 @@
+{
+  "schema": "race-window-dependency-association-v1",
+  "status": "passed",
+  "checked_at_utc": "2026-10-10T00:43:41.952878+00:00",
+  "stage": "pre-execution",
+  "checker_sha256": "c771c3ef8514e2d876441badaa27b8c9ad5caf87b209024eab139522197fd7f6",
+  "dependency_completion_sha256": "4c6a35870d89dd586672067a956238622c8e7055aefb03fc1e4cf92cf00028c3",
+  "dependency_release_report_sha256": "8d728e172c06009f32cc3bfaaad549aae8f462f6170345923a3ca462766771b5",
+  "dependency_binary_provenance_sha256": "c2cf54fec0dee15f2b366494af44eb77e287245d408eab7e4da073217f2dc5eb",
+  "dependency_source_commit": "0acae66dcf74b8b52aaa9fe5794f330336b07d25",
+  "runtime_image": "sha256:41c2e9867cd9ee3954fa0d3de7d07f77c31cff81fcd49498546be807e133b334",
+  "kernel_revision": "50bdc4d44110acb5f45670227b16b9fbbaf08527",
+  "kernel_source_sha256": "ed4d93d76fcab65e489069efb987bd0dc375d8a6b6a721a9d4c7e8039389c52c",
+  "source_files": [
+    {
+      "bytes": 17322,
+      "file": "pinctrl-mcp23s08.c",
+      "revision": "50bdc4d44110acb5f45670227b16b9fbbaf08527",
+      "sha256": "2169d84cd90e4c9278962098188886a198b220aad6e74e9ae0cd970e2124c6e3",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/50bdc4d44110acb5f45670227b16b9fbbaf08527/drivers/pinctrl/pinctrl-mcp23s08.c",
+      "variant": "old"
+    },
+    {
+      "bytes": 1102,
+      "file": "pinctrl-mcp23s08.h",
+      "revision": "50bdc4d44110acb5f45670227b16b9fbbaf08527",
+      "sha256": "77fafe1e402c3fa7a4168404fca547eb7fa7290f311c13480155c5229ca0b343",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/50bdc4d44110acb5f45670227b16b9fbbaf08527/drivers/pinctrl/pinctrl-mcp23s08.h",
+      "variant": "old"
+    },
+    {
+      "bytes": 2685,
+      "file": "pinctrl-mcp23s08_i2c.c",
+      "revision": "50bdc4d44110acb5f45670227b16b9fbbaf08527",
+      "sha256": "f1f1dc842a5ad62b1afe24cf110de72bce361947173af2761b103efceebc13ea",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/50bdc4d44110acb5f45670227b16b9fbbaf08527/drivers/pinctrl/pinctrl-mcp23s08_i2c.c",
+      "variant": "old"
+    },
+    {
+      "bytes": 17322,
+      "file": "pinctrl-mcp23s08.c",
+      "revision": "897120d41e7afd9da435cb00041a142aeeb53c07",
+      "sha256": "d393d4293f8b560662884cf8058f6c7354568167c5476947799a2082bd881bfa",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/897120d41e7afd9da435cb00041a142aeeb53c07/drivers/pinctrl/pinctrl-mcp23s08.c",
+      "variant": "race_fix"
+    },
+    {
+      "bytes": 1102,
+      "file": "pinctrl-mcp23s08.h",
+      "revision": "897120d41e7afd9da435cb00041a142aeeb53c07",
+      "sha256": "77fafe1e402c3fa7a4168404fca547eb7fa7290f311c13480155c5229ca0b343",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/897120d41e7afd9da435cb00041a142aeeb53c07/drivers/pinctrl/pinctrl-mcp23s08.h",
+      "variant": "race_fix"
+    },
+    {
+      "bytes": 2685,
+      "file": "pinctrl-mcp23s08_i2c.c",
+      "revision": "897120d41e7afd9da435cb00041a142aeeb53c07",
+      "sha256": "f1f1dc842a5ad62b1afe24cf110de72bce361947173af2761b103efceebc13ea",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/897120d41e7afd9da435cb00041a142aeeb53c07/drivers/pinctrl/pinctrl-mcp23s08_i2c.c",
+      "variant": "race_fix"
+    },
+    {
+      "bytes": 17315,
+      "file": "pinctrl-mcp23s08.c",
+      "revision": "884af72c90016cfccd5717439c86b48702cbf184",
+      "sha256": "a97d31530c474c17ee28d983740322c5c357e5a58be8bd2ed3bf30574004b884",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/884af72c90016cfccd5717439c86b48702cbf184/drivers/pinctrl/pinctrl-mcp23s08.c",
+      "variant": "complete_fix"
+    },
+    {
+      "bytes": 1102,
+      "file": "pinctrl-mcp23s08.h",
+      "revision": "884af72c90016cfccd5717439c86b48702cbf184",
+      "sha256": "77fafe1e402c3fa7a4168404fca547eb7fa7290f311c13480155c5229ca0b343",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/884af72c90016cfccd5717439c86b48702cbf184/drivers/pinctrl/pinctrl-mcp23s08.h",
+      "variant": "complete_fix"
+    },
+    {
+      "bytes": 2685,
+      "file": "pinctrl-mcp23s08_i2c.c",
+      "revision": "884af72c90016cfccd5717439c86b48702cbf184",
+      "sha256": "f1f1dc842a5ad62b1afe24cf110de72bce361947173af2761b103efceebc13ea",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/884af72c90016cfccd5717439c86b48702cbf184/drivers/pinctrl/pinctrl-mcp23s08_i2c.c",
+      "variant": "complete_fix"
+    }
+  ],
+  "accepted_binary_identities": {
+    "kernel_sha256": "0739196a100982be2c6ca97416e6d20553abc0e9493c9ea69fef49b94f25736a",
+    "regmap_sha256": "d493f6fac72d06efa9d8debe4faff973ccc5483f14d2feb9eecd26774481e97b",
+    "driver_modules": {
+      "old": {
+        "pinctrl-mcp23s08.ko": "bd1646cc25f56770a290936699b1012bd266df97f1421522641b9753e71f9782",
+        "pinctrl-mcp23s08_i2c.ko": "dcba36cde2410c71ce6354724ba7c5537966e9271e30ffa74f95d3bf1b24fcfd"
+      },
+      "race_fix": {
+        "pinctrl-mcp23s08.ko": "591041d3037e3846ea8dc76cdda05d3494378105aa6d0e811dcba55e7fca9919",
+        "pinctrl-mcp23s08_i2c.ko": "dcba36cde2410c71ce6354724ba7c5537966e9271e30ffa74f95d3bf1b24fcfd"
+      },
+      "complete_fix": {
+        "pinctrl-mcp23s08.ko": "d0c1037cbc8da68679bac1e4e8386d21f7971b789776254adce0684de664fa72",
+        "pinctrl-mcp23s08_i2c.ko": "dcba36cde2410c71ce6354724ba7c5537966e9271e30ffa74f95d3bf1b24fcfd"
+      }
+    }
+  },
+  "kernel_build_volume_checked": true,
+  "matrix_association": null,
+  "limits": "Checks association with accepted local build provenance and supplied bytes. No new compile proof or external attestation; a post-execution association is not a retroactive freeze."
+}

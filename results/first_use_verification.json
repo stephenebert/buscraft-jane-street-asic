@@ -1,0 +1,59 @@
+{
+  "schema": "first-use-restoration-v1",
+  "status": "passed",
+  "archive": {
+    "bytes": 2282843,
+    "files": 1238,
+    "path": "results/first_use_evidence.tar.gz",
+    "sha256": "7171ba9cbdab424bcac6789d3e96156e84d3a6f6ff901a79767497024eebad0d"
+  },
+  "retained_files_verified": 1237,
+  "audits": [
+    {
+      "id": "original-good",
+      "exit_code": 0,
+      "report_identical": true,
+      "raw_traces": 120
+    },
+    {
+      "id": "one-word-bad",
+      "exit_code": 1,
+      "report_identical": true,
+      "raw_traces": 120
+    },
+    {
+      "id": "adapted-good",
+      "exit_code": 0,
+      "report_identical": true,
+      "raw_traces": 120
+    },
+    {
+      "id": "adapted-old-candidate",
+      "exit_code": 1,
+      "report_identical": true,
+      "raw_traces": 120
+    },
+    {
+      "id": "relocated-original",
+      "exit_code": 0,
+      "report_identical": true,
+      "raw_traces": 120
+    },
+    {
+      "id": "recheck-good",
+      "exit_code": 0,
+      "report_identical": true,
+      "raw_traces": 120
+    },
+    {
+      "id": "recheck-bad",
+      "exit_code": 1,
+      "report_identical": true,
+      "raw_traces": 120
+    }
+  ],
+  "raw_trace_count": 840,
+  "simulation_rerun": false,
+  "runtime_rebuild": false,
+  "limits": "Rechecks recorded observations and source consistency; no simulator, Linux boot or physical flow is rerun."
+}

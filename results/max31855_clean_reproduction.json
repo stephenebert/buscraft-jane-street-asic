@@ -1,0 +1,67 @@
+{
+  "schema": "max31855-clean-reproduction-index-v1",
+  "source_commit": "18ffb04a0db81b3fdc5b0b19f13d736fbbdd0134",
+  "baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "status": "fresh execution reproduced; seven original numerical prediction failures retained",
+  "execution_integrity": true,
+  "prediction_matched": false,
+  "passed": false,
+  "reproduction_checks_passed": true,
+  "observations": {
+    "profiles": 8,
+    "spi_reads": 64,
+    "sampled_bits": 2048,
+    "raw_scans": 24,
+    "displayed_scans": 24,
+    "uart_byte_frames": 208,
+    "scale_diagnostic_cases": 10,
+    "prediction_discrepancies": 7
+  },
+  "evidence": {
+    "filename": "max31855_clean_reproduction_evidence.tar.gz",
+    "sha256": "255f590fb00771277efec1ca97b033551a663305c55b4c89337b4ae5c7c7fb1a",
+    "bytes": 356039,
+    "manifest_sha256": "4f35fc49e964dfff7f4f0968e0eeeb5acf2bf3eda23f637cc4280b1f36c21dbd",
+    "files": 256
+  },
+  "fresh_audit_sha256": "4f2c8b1bffa5d7c78e8528134f8f35fce70317d83888b9012d3aa9dfb4c67da1",
+  "comparison_sha256": "fad83989a09d6d3d98fdd9602dbc7e5527787aefe417b8b4ffb7c26974b974ab",
+  "runtime_image": "sha256:98961383f16613376b697650e444095510b8b00dfe95179e8ab6a314991ebe8b",
+  "reviewer_image": "sha256:037d5edc6b66a676f7eb60ac5a2551a29a33518e8200055a3d0506e40f9054da",
+  "source_changed": false,
+  "elapsed_seconds": {
+    "reviewer-build": 164.6278035,
+    "linux-runtime-build-tag": 49.161226958,
+    "kernel-build": 25.959905208,
+    "linux-rtl-execution": 9.124342333,
+    "full-local-audit": 0.185900458,
+    "scale-diagnostic": 0.336187375,
+    "comparison": 0.350026834
+  },
+  "retained_orchestration_failure": {
+    "command": "linux-runtime-build",
+    "exit_status": 1,
+    "cause": "A local image ID supplied as FROM was interpreted by BuildKit as a Docker Hub repository; the documented unique tag succeeded with before/after immutable-ID binding. No dependency recipe or design source was changed."
+  },
+  "limits": [
+    "Same laptop and Docker engine; not an independent second machine",
+    "Documented dependency layers rebuilt with --no-cache; Docker base blobs may be reused",
+    "Full local auditor verifies new executable/initramfs bytes; downloadable archive omits these bytes",
+    "No SDF, physical board or silicon measurements",
+    "RTL modeled time freezes during QEMU/IPC waits",
+    "Historical Linux 5.13-rc1 and fixed sensor frame per boot",
+    "Original ambient predictions remain false"
+  ],
+  "license_supplement": {
+    "original_archive_sha256": "6c4d5418afc5d8b6f200df0703e307cb4c2459e66fa6d97a9aba65024f667b88",
+    "added_files": [
+      "licenses/linux/COPYING",
+      "licenses/linux/LICENSES/exceptions/Linux-syscall-note",
+      "full/upstream/LICENSES/exceptions/Linux-syscall-note",
+      "licenses/linux/LICENSES/preferred/GPL-2.0",
+      "full/upstream/LICENSES/preferred/GPL-2.0"
+    ],
+    "existing_measurement_and_source_bytes_preserved": true,
+    "comparison_receipt_sha256": "bcfda6c49576788617eaf3c19c2cf52ffdef2660b327cb04ff3377c068f46f2b"
+  }
+}

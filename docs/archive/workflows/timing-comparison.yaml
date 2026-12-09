@@ -1,0 +1,49 @@
+name: Historical Timing verification comparison
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  comparison:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Install simulator and test dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y iverilog
+          pip install -r test/requirements.txt
+      - name: Check comparison evidence validation
+        run: python -m pytest -q test/test_timing_comparison.py test/test_uart_timing_baseline_helpers.py
+      - name: Check known passing and failing RTL controls
+        run: python tools/check_timing_baseline_controls.py
+      - name: Compare the predeclared workflows
+        run: python tools/check_timing_comparison.py
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: timing-comparison-evidence
+          path: |
+            results/timing_comparison.json
+            results/timing_baseline_controls.json
+            build/timing-baseline-controls/*/contract.json
+            build/timing-baseline-controls/*/rtl-metrics.json
+            build/timing-baseline-controls/*/results.xml
+            build/timing-baseline-controls/*/simulation.log
+            build/timing-comparison/*/direct_rtl/contract.json
+            build/timing-comparison/*/direct_rtl/rtl-metrics.json
+            build/timing-comparison/*/direct_rtl/results.xml
+            build/timing-comparison/*/direct_rtl/simulation.log
+            build/timing-comparison/*/analyzed_replay/bundle.json
+            build/timing-comparison/*/analyzed_replay/replay/rtl-metrics.json
+            build/timing-comparison/*/analyzed_replay/replay/results.xml
+            build/timing-comparison/*/analyzed_replay/replay/simulation.log

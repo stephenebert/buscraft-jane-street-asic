@@ -1,0 +1,57 @@
+{
+  "baseline_final_cell_area": 592304,
+  "candidate_rtl_sha256": {
+    "src/flex_core.v": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5",
+    "src/flex_loader.v": "6767da25c2a206116e5a3894d1fddc0edfca32e678a60ac2886901ccc2e3e117",
+    "src/flex_top.v": "5b23fa519bdc061b959e2396bd9f692ce8db9b7269a8c497ba1487e496d4192f"
+  },
+  "cell_area_increase_percent": 0.38932710229881984,
+  "evidence_reports": {
+    "build/bringup-candidate-20261030-01/gate-tools-before-final-review.json": "3c779247a96e1ceadf8da68e15994a397e42f7535448fef316d69f32cfc1c117",
+    "build/bringup-candidate-20261030-01/physical-full-audit-01/report.json": "3ff5af22b1f123447c67dd1e763787636e98b1ead56d02111abafbef7745f32d",
+    "build/bringup-candidate-20261030-01/physical-precheck-01/report.json": "93630bcdba2d4b5d10b22a88ddf107618a23a24fced4b8a3e178a686c3dc040d",
+    "experiments/identity_regression/evidence/comparison-02/result.json": "33f2c4412847b2ef75be170dddb58d52e98badc4fc7d9b37386fbdcb06c87a3a",
+    "experiments/identity_regression/evidence/handoff-01/gate-controls/result.json": "023805607777d1bb987542551f65a87bf279f4a27a6d36919f9e19d8cc1773bd",
+    "experiments/identity_regression/evidence/handoff-01/gate-regression/result.json": "4c0ea6c1d650375779a943ba607629a64f3730b1785cf2bc5c51f57477c6027d"
+  },
+  "final_cell_area": 594610,
+  "frozen_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "gate_regression_tests": 11,
+  "hosted_jobs_launched": false,
+  "identity_cases": 14,
+  "limits": [
+    "Local pinned tools; not a newly executed hosted workflow.",
+    "Extracted timing uses three cell PVT corners and nominal RC with block I/O budgets.",
+    "Gate simulations are functional without SDF. No board, package or silicon measurements.",
+    "Sequence gate coverage is 16 representative frames, not the complete RTL matrix.",
+    "Qualification does not promote the candidate or migrate production adapters."
+  ],
+  "matched_settled_public_port_changes": 112488,
+  "netlist_sha256": "656710879ddec533854adedc08bdba80c3f0ff79e4cbef399f67e1408dad4de2",
+  "official_prechecks": 9,
+  "physical_checks": 28,
+  "promoted_to_main": false,
+  "pushed": false,
+  "qualification_report": {
+    "path": "build/bringup-candidate-20261030-01/qualification-01.json",
+    "sha256": "9cddb3952ddbf778ee9d57d951da0f339498e6c088ad4427af0d1e6cf68747ee"
+  },
+  "recorded_utc": "2026-10-30T23:56:44.529900+00:00",
+  "repositories": [
+    {
+      "repository_full_name": "stephenebert/buscraft",
+      "visibility": "private"
+    },
+    {
+      "repository_full_name": "stephenebert/protocol-emulator-asic",
+      "visibility": "private"
+    }
+  ],
+  "schema": "buscraft-candidate-qualification-receipt-v1",
+  "sequence_gate_frames": 16,
+  "source_base_commit": "9c9ca33e41893ab51810c647d0118c54be37b3cf",
+  "spending_settings_changed": false,
+  "status": "passed",
+  "worst_hold_ns": 0.12962231654924022,
+  "worst_setup_ns": 1.4670842733684468
+}

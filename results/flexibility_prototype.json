@@ -1,0 +1,421 @@
+{
+  "schema": "flexibility-prototype-summary-v1",
+  "date": "2026-10-09",
+  "status": "candidate_functional_and_physical_checks_passed_migration_pending",
+  "baseline_commit": "c23ef8aecb6926b8cb5cf50fa44df7f374e9a855",
+  "candidate_implementation_commit": "9494c2636746789e00bd0a0207affe65d9330816",
+  "production_sources_changed": false,
+  "resources": {
+    "engines": 2,
+    "words_per_engine": 128,
+    "word_width_bits": 16,
+    "total_instruction_bits": 4096,
+    "protocol_pins_total": 8,
+    "protocol_pins_per_engine": 4,
+    "tile_target": "6x4",
+    "core_clock_target_hz": 20000000,
+    "trigger_words_used_per_engine": 64,
+    "demonstration_words_used_total": 165,
+    "demonstration_spare_words_by_engine": [
+      64,
+      27
+    ]
+  },
+  "rtl_sha256": {
+    "experiments/flexibility/rtl/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+    "experiments/flexibility/rtl/flex_loader.v": "4556dc4d8e4946fca0c967f9bc4947cf2b5b91e08541cda28c7eb6ae585b659c",
+    "experiments/flexibility/rtl/flex_top.v": "790f28557f54be22a43e61c9b57b1cc773017ed632da00a90fe52e995a6b9495"
+  },
+  "functional": {
+    "directed_cases": 32,
+    "public_port_assertions": 11610,
+    "peer_comparison_cycles": 16000,
+    "decoded_uart": "IRQ READY\r\n",
+    "program_words": {
+      "long_uart": 101,
+      "uart": 20,
+      "spi": 17,
+      "i2c": 47,
+      "trigger": 64
+    },
+    "unchanged_firmware_compatibility": [
+      "uart_tx",
+      "spi_master",
+      "i2c_read",
+      "repaired_trigger64"
+    ],
+    "compiled_from_snapshots": true,
+    "inputs_unchanged": true
+  },
+  "receipts": {
+    "rtl": {
+      "path": "build/flexibility-test-03/report.json",
+      "sha256": "5e49bd0d2b82bb242a24a53b966a72d03e3c55947fa9073b7e331835bb6c20b6",
+      "status": "pass",
+      "schema": "flexibility-public-port-v1",
+      "checked_in_copy": "results/flexibility_evidence/flexibility-test-03/report.json"
+    },
+    "mapped_cells": {
+      "path": "build/flexibility-mapped-01/report.json",
+      "sha256": "8e3c6ca41cf96cc9cf6009daa6420f861a80da2732cc3dd1d7d712f49ba306c9",
+      "status": "pass",
+      "schema": "flexibility-public-port-v1",
+      "checked_in_copy": "results/flexibility_evidence/flexibility-mapped-01/report.json"
+    },
+    "mutation_controls": {
+      "path": "build/flexibility-controls-01/report.json",
+      "sha256": "04e709107e382e7798ab0e2474799f22d32de5d6aceb4e03d5deec87bcedbba7",
+      "status": "pass",
+      "schema": "flexibility-mutation-controls-v1",
+      "checked_in_copy": "results/flexibility_evidence/flexibility-controls-01/report.json"
+    },
+    "input_change_control": {
+      "path": "build/flexibility-input-guard-01/report.json",
+      "sha256": "b5472f112b2da20be05fcafa31ce8ce47e6e3038c864ad121a4b618bc1e0f07a",
+      "status": "pass",
+      "schema": null,
+      "checked_in_copy": "results/flexibility_evidence/flexibility-input-guard-01/report.json"
+    },
+    "area_mapping": {
+      "path": "build/flexibility-map-01/result.json",
+      "sha256": "c5599adced20459f62c0b843e6b026625d20e84bfe6f2453e4dd12a46eb8ca21",
+      "status": "screen_passed",
+      "schema": "flexibility-preliminary-mapping-v1",
+      "checked_in_copy": "results/flexibility_evidence/flexibility-map-01/result.json"
+    },
+    "physical_preflight": {
+      "path": "build/flexibility-physical-05/preflight.json",
+      "sha256": "c528c0472de882c4eb21e394192e83b556e3252d108cf52f2ad3710586a8980e",
+      "status": "passed",
+      "schema": null,
+      "checked_in_copy": "results/flexibility_evidence/flexibility-physical-05/preflight.json"
+    },
+    "clean_source_export": {
+      "path": "build/flexibility-clean-source-receipt.json",
+      "sha256": "f83275fa24ef0677e91f1ff77fcd06e298bb6b7e16b267b2b650017cf8531283",
+      "status": "passed",
+      "schema": null,
+      "checked_in_copy": "results/flexibility_evidence/flexibility-clean-source-receipt.json"
+    },
+    "precheck_preparation": {
+      "path": "build/flexibility-precheck-04/preparation.json",
+      "sha256": "4e2c241da822a2d716861397c7d4097b2d744544e6205a37ac564787e26b16d1",
+      "status": "prepared",
+      "schema": "flexibility-official-precheck-preparation-v1",
+      "checked_in_copy": "results/flexibility_evidence/flexibility-precheck-04/preparation.json"
+    },
+    "previous_physical_preflight": {
+      "path": "build/flexibility-physical-02/preflight.json",
+      "sha256": "c5e7cfc94a75550b6b917757e213d466212f6d122f59f3b99176b9c712f50c63",
+      "status": "passed",
+      "schema": null,
+      "checked_in_copy": "results/flexibility_evidence/flexibility-physical-02/preflight.json"
+    },
+    "physical_runtime_comparison": {
+      "path": "build/flexibility-physical-03/comparison-to-02.json",
+      "sha256": "af7b16ea010734b85035c1cd3805e887e22806a840609719d3cc149db294a0ce",
+      "status": "passed",
+      "schema": null,
+      "checked_in_copy": "results/flexibility_evidence/flexibility-physical-03/comparison-to-02.json"
+    },
+    "host_adapter": {
+      "path": "build/flexibility-host-03/report.json",
+      "sha256": "d7d05e25423be85f1febac1b1ece78d575f4d8dee3ae5009e95b0d8ced77de5c",
+      "status": "pass",
+      "schema": "flexibility-host-adapter-v1",
+      "checked_in_copy": "results/flexibility_evidence/flexibility-host-03/report.json"
+    },
+    "routed_04": {
+      "path": "build/flexibility-routed-04/report.json",
+      "sha256": "4ebb20cae5d9c7126fa721a25e9e92980a72a66bc810a7026602967226b352a0",
+      "status": "pass",
+      "schema": "flexibility-public-port-v1",
+      "checked_in_copy": "results/flexibility_evidence/flexibility-routed-04/report.json"
+    },
+    "routed_04_binding": {
+      "path": "build/flexibility-routed-04/routed-binding.json",
+      "sha256": "ccb64fa8642a0033a5fe2b911672a8ffd1d69bfe7b55f3e164aebe45d377d50f",
+      "status": "functional_pass_only",
+      "schema": "flexibility-routed-replay-binding-v1",
+      "checked_in_copy": "results/flexibility_evidence/flexibility-routed-04/routed-binding.json"
+    },
+    "cts_diagnostic": {
+      "path": "build/flexibility-cts-01/result.json",
+      "sha256": "f743df3653cbb91dd6394ab7fc2679a20aac103ac47cda688cd9c532d9545ff5",
+      "status": "diagnostic_pass_for_clock_fanout",
+      "schema": null,
+      "checked_in_copy": "results/flexibility_evidence/flexibility-cts-01/result.json"
+    },
+    "hold_diagnostic": {
+      "path": "build/flexibility-hold-01/result.json",
+      "sha256": "3ac74df177a9e78e1671e704826be6367f86766436c4a52dec142a9a714d02ae",
+      "status": "diagnostic_pass_for_all_corners",
+      "schema": null,
+      "checked_in_copy": "results/flexibility_evidence/flexibility-hold-01/result.json"
+    },
+    "clock_strategy_comparison": {
+      "path": "build/flexibility-physical-04/comparison-to-03.json",
+      "sha256": "47cbbabb6d7f5241c13164e2701b2bab9bac2e800a146e16f728b94e37ca17fc",
+      "status": "passed",
+      "schema": null,
+      "checked_in_copy": "results/flexibility_evidence/flexibility-physical-04/comparison-to-03.json"
+    },
+    "hold_strategy_comparison": {
+      "path": "build/flexibility-physical-05/comparison-to-04.json",
+      "sha256": "44e0f5f36bf68ee9630b5d0c307c1fe2f145f99c5295c2e2f29117d6535199d7",
+      "status": "passed",
+      "schema": null,
+      "checked_in_copy": "results/flexibility_evidence/flexibility-physical-05/comparison-to-04.json"
+    },
+    "rejected_physical_03": {
+      "path": "build/flexibility-physical-03/physical-report-check.json",
+      "sha256": "ad002f2f0ecbcc2ff125d3595ab18647b4b93ff4d1aa897b68ad59cce331f333",
+      "status": "rejected",
+      "checked_in_copy": "results/flexibility_evidence/flexibility-physical-03/physical-report-check.json"
+    },
+    "routed_05": {
+      "path": "build/flexibility-routed-05/report.json",
+      "sha256": "8add653fe8b10c536dfadb8903e8fff3c755f6b5555955003aaac787d80787a5",
+      "status": "pass",
+      "schema": "flexibility-public-port-v1",
+      "checked_in_copy": "results/flexibility_evidence/flexibility-routed-05/report.json"
+    },
+    "routed_05_binding": {
+      "path": "build/flexibility-routed-05/routed-binding.json",
+      "sha256": "d9d553e7d681ec07be2f34b83e1bc3873e4943243cfb982a37173e98a587b58e",
+      "status": "pass_for_functional_replay_only",
+      "schema": "flexibility-routed-replay-binding-v1",
+      "checked_in_copy": "results/flexibility_evidence/flexibility-routed-05/routed-binding.json"
+    },
+    "clean_host_source_export": {
+      "path": "build/flexibility-clean-source-02-receipt.json",
+      "sha256": "895b44750f05d458cc370b527a454f1fc12d0eba9b982759e50534105de6b004",
+      "status": "passed",
+      "schema": null,
+      "checked_in_copy": "results/flexibility_evidence/flexibility-clean-source-02-receipt.json"
+    },
+    "assembler": {
+      "path": "build/flexibility-isa-03/report.json",
+      "sha256": "1cc2caef35c9aa5b6af32a610a9b00f5c3fe4cfab4757e36316e41e8c8c5d099",
+      "status": "pass",
+      "schema": "flexibility-assembler-v1",
+      "checked_in_copy": "results/flexibility_evidence/flexibility-isa-03/report.json"
+    },
+    "rejected_physical_04": {
+      "path": "build/flexibility-physical-04/physical-report-check.json",
+      "sha256": "645c3b376ccbd174031e37f2c21dfe25142f9c2b1c54a04167ac546f5f32287a",
+      "status": "rejected",
+      "schema": null,
+      "checked_in_copy": "results/flexibility_evidence/flexibility-physical-04/physical-report-check.json"
+    },
+    "clean_assembler_source_export": {
+      "path": "build/flexibility-clean-source-03-receipt.json",
+      "sha256": "64f260c60d98b7ca04b2cbfbb83e2fada1d0402162e36ce9f8d2b70642624097",
+      "status": "passed",
+      "checked_in_copy": "results/flexibility_evidence/flexibility-clean-source-03-receipt.json"
+    },
+    "physical_qualification": {
+      "path": "build/flexibility-physical-05/qualification/result.json",
+      "sha256": "ba4696faf32d43582b486e8b319df6914fa4fff73064c75958d8fb6af607124c",
+      "status": "physical_and_official_precheck_passed",
+      "schema": null,
+      "checked_in_copy": "results/flexibility_evidence/flexibility-physical-05/qualification/result.json"
+    },
+    "official_precheck": {
+      "path": "build/flexibility-precheck-04/report.json",
+      "sha256": "23e877618a7f8ad1e8b54cafaf1872a0ac9b1ed55f73c31b5c4ed30dc49cde74",
+      "status": "passed",
+      "schema": "flexibility-official-precheck-result-v1",
+      "checked_in_copy": "results/flexibility_evidence/flexibility-precheck-04/report.json"
+    },
+    "official_precheck_readback": {
+      "path": "build/flexibility-physical-05/qualification/precheck-readback.json",
+      "sha256": "a636faa0fb7c85a45a7f5538dd454a21f7271e843c76efa92840ed19561886a0",
+      "status": "passed",
+      "schema": null,
+      "checked_in_copy": "results/flexibility_evidence/flexibility-physical-05/qualification/precheck-readback.json"
+    },
+    "committed_evidence_export": {
+      "path": "build/flexibility-evidence-export-01/report.json",
+      "sha256": "05d3f3ac5fc00e29f27438facc9a0448dc5ce76fdcf4b16f8831751ee9579dea",
+      "status": "passed",
+      "schema": "flexibility-committed-evidence-export-v1",
+      "checked_in_copy": "results/flexibility_evidence/flexibility-evidence-export-01/report.json"
+    }
+  },
+  "physical": {
+    "status": "passed_local_pinned_flow_and_official_precheck",
+    "directory": "build/flexibility-physical-05",
+    "full_flow_complete": true,
+    "official_precheck_complete": true,
+    "routed_replay_complete": true,
+    "threads": 4,
+    "previous_attempt": "build/flexibility-physical-04",
+    "runtime_change": "Explicit OPENROAD_THREADS=4 fixes the pinned LibreLane None fallback; no timing, geometry or check relaxation.",
+    "strategy_changes": {
+      "CTS_DISTANCE_BETWEEN_BUFFERS": 100,
+      "RUN_POST_GRT_RESIZER_TIMING": true,
+      "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.15
+    },
+    "acceptance_limits_relaxed": false,
+    "retained_attempts": [
+      {
+        "directory": "build/flexibility-physical-02",
+        "status": "intentionally_stopped_during_routing",
+        "reason": "Superseded by explicit four-thread run; Docker exit137 followed deliberate stop, not OOM."
+      },
+      {
+        "directory": "build/flexibility-physical-03",
+        "status": "full_flow_complete_rejected_fanout",
+        "fresh_extracted_fanout_violations_per_corner": 8,
+        "corners": 3,
+        "flow_returncode": 0,
+        "strict_report_returncode": 1,
+        "magic_drc_errors": 0,
+        "lvs_errors": 0,
+        "route_drc_errors": 0
+      },
+      {
+        "directory": "build/flexibility-physical-04",
+        "status": "full_flow_complete_rejected_hold",
+        "fresh_extracted_fast_hold_slack_ns": -0.007187695087007626,
+        "fast_hold_violations": 1,
+        "fanout_violations": 0,
+        "routed_functional_replay": "pass",
+        "flow_returncode": 2,
+        "strict_report_returncode": 1,
+        "magic_drc_errors": 0,
+        "lvs_errors": 0,
+        "route_drc_errors": 0,
+        "antenna_violations": 0
+      }
+    ],
+    "post_route_timing_passed": true,
+    "standard_cell_area_um2": 560082,
+    "standard_cell_count": 32336,
+    "core_area_um2": 902417,
+    "post_route_state_sha256": "d752e59370dbf98ca1322cd8b0bd1d88b7d9a3b15d86289d1b81917269309a40",
+    "extracted_corners": {
+      "nom_fast_1p32V_m40C": {
+        "timing__hold__ws": 0.1467869201069056,
+        "timing__setup__ws": 27.990604404321477,
+        "timing__hold_vio__count": 0,
+        "timing__setup_vio__count": 0,
+        "design__max_fanout_violation__count": 0,
+        "design__max_slew_violation__count": 0,
+        "design__max_cap_violation__count": 0,
+        "timing__unannotated_net_filtered__count": 0
+      },
+      "nom_slow_1p08V_125C": {
+        "timing__hold__ws": 0.7015894730426184,
+        "timing__setup__ws": 25.405470446472872,
+        "timing__hold_vio__count": 0,
+        "timing__setup_vio__count": 0,
+        "design__max_fanout_violation__count": 0,
+        "design__max_slew_violation__count": 0,
+        "design__max_cap_violation__count": 0,
+        "timing__unannotated_net_filtered__count": 0
+      },
+      "nom_typ_1p20V_25C": {
+        "timing__hold__ws": 0.34458237238901906,
+        "timing__setup__ws": 27.058702711020373,
+        "timing__hold_vio__count": 0,
+        "timing__setup_vio__count": 0,
+        "design__max_fanout_violation__count": 0,
+        "design__max_slew_violation__count": 0,
+        "design__max_cap_violation__count": 0,
+        "timing__unannotated_net_filtered__count": 0
+      }
+    },
+    "flow_returncode": 0,
+    "strict_report_returncode": 0,
+    "final_export_matches_replay": true,
+    "final_export_netlist_sha256": "0590211c4c3218395aaacea9717b807b950b7285dfcf2422dd7467652e8d90f4",
+    "magic_drc_errors": 0,
+    "lvs_errors": 0,
+    "route_drc_errors": 0,
+    "antenna_violations": 0,
+    "official_precheck_checks": [
+      {
+        "name": "KLayout pin label overlapping drawing",
+        "seconds": "0.92"
+      },
+      {
+        "name": "KLayout SG13CMOS5L DRC",
+        "seconds": "3448.13"
+      },
+      {
+        "name": "KLayout zero area",
+        "seconds": "1.65"
+      },
+      {
+        "name": "KLayout Checks",
+        "seconds": "0.1"
+      },
+      {
+        "name": "Pin check",
+        "seconds": "0.14"
+      },
+      {
+        "name": "Boundary check",
+        "seconds": "0.2"
+      },
+      {
+        "name": "Layer check",
+        "seconds": "0.1"
+      },
+      {
+        "name": "Cell name check",
+        "seconds": "0.06"
+      },
+      {
+        "name": "Analog pin check",
+        "seconds": "0.0"
+      }
+    ],
+    "official_precheck_returncode": 0,
+    "gds_sha256": "0ad1570d24f98dd32a10fe307335361fdebf941bcb70bf1275653db44e752740",
+    "lef_sha256": "b64feb06613355bedd7ff688c0884d17fe62458a4ccec32fff33a0849f770385",
+    "qualification_finished_unix": 1791592353.585121
+  },
+  "limits": [
+    "Experimental alternative; accepted submission RTL, metadata and board adapters remain unchanged.",
+    "Eight protocol pins are split into fixed groups of four; no crossbar or direct engine event channel.",
+    "Host pinout changes and original byte commands take three request/ACK exchanges.",
+    "32 directed cases and one peer activity schedule, not exhaustive equivalence or concurrency coverage.",
+    "Mapped/routed functional replay has no SDF; final static timing and layout checks are separate.",
+    "Clean Git source export was tested with existing local Icarus, not a fresh dependency installation.",
+    "Official local physical/precheck helpers currently require retained pinned assets.",
+    "Real-kernel/application/board adapters and host-service deadlines need requalification before promotion.",
+    "Generic timing constraints and limited power analysis do not qualify package/board timing or power integrity.",
+    "No hardware, manufactured-silicon, power, originality or superiority claim."
+  ],
+  "host_adapter": {
+    "status": "pass",
+    "integration_cases": 8,
+    "malformed_arguments_rejected_before_io": 16,
+    "targeted_mutants_rejected": 2,
+    "same_peer_trace_cycles": 16000,
+    "production_sdk_linux_migrated": false,
+    "single_shared_request_owner": true,
+    "reset_requires_new_link": true
+  },
+  "candidate_host_commit": "b82a5d2696ec4e21a0f75c5a681c75a4a1f30827",
+  "assembler": {
+    "status": "pass",
+    "grouped_cases": 8,
+    "public_rtl_program_executions": 6,
+    "legacy_branch_encodings_compared": 640,
+    "invalid_assemblies_rejected_before_io": 12,
+    "targeted_mutants_rejected": 1,
+    "production_generators_or_timing_tools_migrated": false
+  },
+  "candidate_assembler_commit": "e3a71fe686769f1a74fa8349001f630a39f58a75",
+  "evidence_package": {
+    "manifest": "results/flexibility_evidence/manifest.json",
+    "scope": "Compact raw reports copied byte-for-byte; large outputs and installed dependencies remain local.",
+    "manifest_sha256": "d51507f26c15390210ec30518bf549d382f92f80fbb566eed292e0710de7aee7",
+    "copied_files": 59,
+    "copied_bytes": 617810
+  }
+}

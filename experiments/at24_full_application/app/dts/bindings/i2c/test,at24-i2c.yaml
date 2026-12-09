@@ -1,0 +1,6 @@
+description: Local-only timing-aware EEPROM test controller
+compatible: "test,at24-i2c"
+include: i2c-controller.yaml
+properties:
+  label:
+    required: true

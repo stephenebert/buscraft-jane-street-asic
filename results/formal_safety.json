@@ -1,0 +1,73 @@
+{
+  "baseline_commit": "39baefd6d366a2acd9d109141b951e8599530738",
+  "baseline_rtl_sha256": {
+    "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+    "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+    "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46"
+  },
+  "checks": {
+    "ownership": {
+      "bounded_model_witnesses": 6,
+      "detected_mutations": 2,
+      "inductive_proofs": 1
+    },
+    "watchdog": {
+      "detected_mutations": 4,
+      "rtl_simulation_witnesses": 6,
+      "universal_transition_proofs": 5
+    }
+  },
+  "evidence": {
+    "archive": "results/formal_safety_evidence.tar.gz",
+    "bytes": 2166166,
+    "files": 1063,
+    "inventory_sha256": "41d290a61236ddc4d4c4245af817f0442eff1e7f8cc32909021f032cd2ba9d8c",
+    "sha256": "d6026dc963d80293b8d4af93282e8621e30982df8894f376741824eb632ea283"
+  },
+  "execution_parent_commit": "49c17efa0f9baf065a05536efa39c11c24f1f487",
+  "history": [
+    "formal-ownership-01",
+    "formal-ownership-02",
+    "formal-ownership-03",
+    "formal-ownership-04",
+    "formal-ownership-05",
+    "formal-watchdog-01",
+    "formal-watchdog-02",
+    "formal-watchdog-probe-01"
+  ],
+  "limits": [
+    "Ownership: unbounded induction in sampled top/loader model with unconstrained core outputs and one initial reset sample.",
+    "Six ownership witnesses establish bounded reachability in that abstraction, not full-core firmware reachability.",
+    "Watchdog: five universal binary-state one-transition safety proofs, not arbitrary-program eventual termination.",
+    "Six core witnesses are actual-core RTL simulation through public control inputs, not formal reachability proofs.",
+    "Clock delivery, LIMIT reload/disarm, reset/disable/CLEAR/STOP priorities and command synchronization remain explicit.",
+    "No new physical, pad, analog, CDC/metastability, SDF or silicon qualification.",
+    "Early watchdog pre-plan probes are diagnostic; their in-place edits prevent complete reconstruction of every preliminary attempt.",
+    "Solver/simulator binaries and installed tool dependencies are not bundled. Runtime identities and executed inputs are retained.",
+    "Archive restoration checks identities and recorded outcomes; it does not run a solver or simulator."
+  ],
+  "runs": {
+    "ownership": {
+      "original_directory": "formal-ownership-06",
+      "result_sha256": "585d5df75fd706c427e5ff9da94aaea399d6440eb0b6ecc58eadcfe2f352156b",
+      "source_manifest_sha256": "2eb80aa8ede06c37cfef0a9c7a6dffb8343e34f6061ede1ab098e56cbb922922"
+    },
+    "ownership-replay": {
+      "original_directory": "formal-ownership-07-frozen-replay",
+      "result_sha256": "c95ced9e65728443b9a748ef11a09cb3726e1c3092d616c0cc1cff87b826063b",
+      "source_manifest_sha256": "2eb80aa8ede06c37cfef0a9c7a6dffb8343e34f6061ede1ab098e56cbb922922"
+    },
+    "watchdog": {
+      "original_directory": "formal-watchdog-03",
+      "result_sha256": "25abf1002683d5700de7f617e4d29df83092204391704f35a787b9589004be79",
+      "source_manifest_sha256": "8f30a8f6aa0b8ccde1c18c78eaa37aa2015b3709c2ace99293d70f6bc6ceacb6"
+    },
+    "watchdog-replay": {
+      "original_directory": "formal-watchdog-replay-04",
+      "result_sha256": "95b9ffa3a7851ada55e5aaa7705e0576303454fdbb548cbf5d5e05db421a37f3",
+      "source_manifest_sha256": "8f30a8f6aa0b8ccde1c18c78eaa37aa2015b3709c2ace99293d70f6bc6ceacb6"
+    }
+  },
+  "schema": "formal-safety-evidence-v1",
+  "status": "passed"
+}

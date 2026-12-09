@@ -1,0 +1,155 @@
+{
+  "checks": {
+    "archive_and_receipt": {
+      "archive_files": 949,
+      "extracted_now": false,
+      "manifest_files": 948,
+      "sha256": {
+        "hosted-evidence.tar.gz": "7996006a7a125c52e16a3b1d5a4e294614e8987707914278474609faf626a519",
+        "run-receipt.json": "a34091b2458366ce1e518770bc8db45d494ea5d4953124bda6d9ec17ce911146"
+      }
+    },
+    "functional_gate_tests": [
+      "both_engines_reach_upper_half_and_final_word",
+      "stopped_clock_reset_invalidates_both_programs",
+      "peer_loading_pause_and_fault_do_not_change_running_trace",
+      "routes_permissions_and_conflict_preserve_peer",
+      "stopped_clock_reset_restores_default_routes"
+    ],
+    "inrun_checker": {
+      "archived_status": "passed",
+      "checker_sha256": "125ff4cfa05405d8d416477d18ccde8bce82aa8eade6dec346ac1f2a202b7685",
+      "missing_archived_observation": "test/gate_level_netlist.v",
+      "rehash_record_count": 78
+    },
+    "official_prechecks": [
+      "KLayout pin label overlapping drawing",
+      "KLayout SG13CMOS5L DRC",
+      "KLayout zero area",
+      "KLayout Checks",
+      "Pin check",
+      "Boundary check",
+      "Layer check",
+      "Cell name check",
+      "Analog pin check"
+    ],
+    "packaged_exports_and_gate_observation": {
+      "directly_rechecked_exports": [
+        {
+          "bytes": 25750532,
+          "final": "runs/wokwi/final/gds/tt_um_stephen_ebert_flex.gds",
+          "packaged": "tt_submission/tt_um_stephen_ebert_flex.gds",
+          "sha256": "55a1dca5dfca5b5319237d2bf7b395bd9b7eb65b5f719a7d213b27fa21a58668"
+        },
+        {
+          "bytes": 5602872,
+          "final": "runs/wokwi/final/nl/tt_um_stephen_ebert_flex.nl.v",
+          "packaged": "tt_submission/tt_um_stephen_ebert_flex.v",
+          "sha256": "a2e9e592a68e114d3f5daf34e1c95585e80f6bb964d04e5b526b6b6575c2d061"
+        },
+        {
+          "bytes": 17435,
+          "final": "runs/wokwi/final/lef/tt_um_stephen_ebert_flex.lef",
+          "packaged": "tt_submission/tt_um_stephen_ebert_flex.lef",
+          "sha256": "d67eaaa2e5398c403c3ad83d0d97fab40ff67afdc18845d1b6eae64ac1b317dc"
+        },
+        {
+          "bytes": 31777030,
+          "final": "runs/wokwi/final/spef/nom/tt_um_stephen_ebert_flex.nom.spef",
+          "packaged": "tt_submission/tt_um_stephen_ebert_flex.nom.spef",
+          "sha256": "8f5e31d4c6a8c97ed09abd52c49e743b20392adaaf5add32177285a88ae13893"
+        }
+      ],
+      "gate_console_sha256": "f3bf216c290fe024f543a211c9116381914dbb43cf0fd8d714e80fd79bab47e6",
+      "gate_identity_basis": "Archived in-run checksum observation and console copy/compile command, not direct input-file restoration.",
+      "gate_input": {
+        "bytes": 5602872,
+        "path": "test/gate_level_netlist.v",
+        "sha256": "a2e9e592a68e114d3f5daf34e1c95585e80f6bb964d04e5b526b6b6575c2d061"
+      },
+      "gate_input_file_archived": false
+    },
+    "physical_metrics": {
+      "metrics_sha256": "57f969565d8f000eba83ed0461222d8fceb213dc6e9c65a4150efae806b34ee5",
+      "slack_ns": {
+        "nom_fast_1p32V_m40C": {
+          "timing__hold__ws": 0.1434171155761075,
+          "timing__setup__ws": 28.50212058154816
+        },
+        "nom_slow_1p08V_125C": {
+          "timing__hold__ws": 0.6909463197160405,
+          "timing__setup__ws": 26.681607012346458
+        },
+        "nom_typ_1p20V_25C": {
+          "timing__hold__ws": 0.34333648007554846,
+          "timing__setup__ws": 27.83828002467804
+        }
+      },
+      "strict_checks": 28
+    },
+    "source_and_settings": {
+      "clock_period_ns": 50,
+      "qualified_rtl": {
+        "/home/runner/work/protocol-emulator-submission/protocol-emulator-submission/src/flex_core.v": {
+          "captured_path": "src/flex_core.v",
+          "sha256": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4"
+        },
+        "/home/runner/work/protocol-emulator-submission/protocol-emulator-submission/src/flex_loader.v": {
+          "captured_path": "src/flex_loader.v",
+          "sha256": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325"
+        },
+        "/home/runner/work/protocol-emulator-submission/protocol-emulator-submission/src/flex_top.v": {
+          "captured_path": "src/flex_top.v",
+          "sha256": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46"
+        }
+      },
+      "runner_paths_modified": false,
+      "tiles": "6x4"
+    },
+    "source_archive": {
+      "commit_label": "5e537ad857f2fd96554e14f0e3de3108ee21ecc8",
+      "computed_git_tree": "b529b70a0046453d8d9b03f93b4c7af58ea2d61f",
+      "files": 1868
+    },
+    "tool_provenance": {
+      "action_revision": "3412659307918422f3f0727917cf9b499aaca588",
+      "python_dependency_freezes_checked": [
+        "gds",
+        "precheck",
+        "gl_test"
+      ],
+      "tools_revision": "f6bf5c587fba4a4a8abd4c0a03234fccfbf6e61e",
+      "transformation_recomputed": true
+    },
+    "workflow_outcome": {
+      "head_sha": "5e537ad857f2fd96554e14f0e3de3108ee21ecc8",
+      "job_id": 114644971614,
+      "jobs_json_sha256": "fb25b87254e2f03dffbd0cf67764e100db426bcda59c22cafcb67cd14f40d7d8",
+      "required_successful_steps": [
+        "Check source and private release transport",
+        "Build and package CMOS5L GDS",
+        "Check all final physical metrics",
+        "Run official precheck on local package",
+        "Run official gate tests on local package",
+        "Audit complete workspace evidence",
+        "Preserve evidence including failed checks",
+        "Require every stage"
+      ],
+      "run_id": 38198023828,
+      "run_json_sha256": "a55648368f50ddc9cab553d421b48d4ace50484431f32a2a1ce99f044ffed4fe",
+      "run_url": "https://github.com/stephenebert/protocol-emulator-submission/actions/runs/38198023828"
+    }
+  },
+  "errors": [],
+  "fresh_build_executed": false,
+  "fresh_simulation_executed": false,
+  "limits": [
+    "No SDF simulation, board or silicon measurements.",
+    "The gate input file was not archived; its identity relies on the archived in-run measurement and copy/compile log.",
+    "API receipts and console logs are saved observations, not a new query or independent rerun."
+  ],
+  "schema": "hosted-download-audit-v1",
+  "scope": "Offline verification of saved bytes and recorded hosted outcomes.",
+  "status": "passed",
+  "verifier_sha256": "8cc5a59a6733ab94e22c57d68f6d493686660abb862b4c3e9c5170094e7696e1"
+}

@@ -1,0 +1,96 @@
+{
+  "schema": "eeprom-bringup-cases-v1",
+  "cases": {
+    "paired_instant": {
+      "policy": 1,
+      "mask": 3,
+      "decision_us": 200,
+      "retry": 0,
+      "stall_us": 0,
+      "expected_host_error": "ok",
+      "expected_model_error": "ok",
+      "expected_read_byte": 202,
+      "host_target": "eeprom_host_instant",
+      "controller_target": "eeprom_controller_0",
+      "recorder_target": "eeprom_measurement_recorder"
+    },
+    "paired_busy": {
+      "policy": 2,
+      "mask": 3,
+      "decision_us": 200,
+      "retry": 1,
+      "stall_us": 0,
+      "expected_host_error": "ok",
+      "expected_model_error": "ok",
+      "expected_read_byte": 202,
+      "host_target": "eeprom_host_busy",
+      "controller_target": "eeprom_controller_1",
+      "recorder_target": "eeprom_measurement_recorder"
+    },
+    "fixed_instant": {
+      "policy": 1,
+      "mask": 1,
+      "decision_us": 0,
+      "retry": 0,
+      "stall_us": 0,
+      "expected_host_error": "ok",
+      "expected_model_error": "ok",
+      "expected_read_byte": 202,
+      "host_target": "eeprom_host_fixed_instant",
+      "controller_target": "eeprom_controller_0",
+      "recorder_target": "eeprom_measurement_recorder"
+    },
+    "fixed_busy": {
+      "policy": 2,
+      "mask": 2,
+      "decision_us": 0,
+      "retry": 1,
+      "stall_us": 0,
+      "expected_host_error": "ok",
+      "expected_model_error": "ok",
+      "expected_read_byte": 202,
+      "host_target": "eeprom_host_fixed_busy",
+      "controller_target": "eeprom_controller_1",
+      "recorder_target": "eeprom_measurement_recorder"
+    },
+    "busy_no_retry": {
+      "policy": 2,
+      "mask": 3,
+      "decision_us": 200,
+      "retry": 0,
+      "stall_us": 0,
+      "expected_host_error": "ok",
+      "expected_model_error": "ok",
+      "expected_read_byte": null,
+      "host_target": "eeprom_host_busy",
+      "controller_target": "eeprom_controller_0",
+      "recorder_target": "eeprom_measurement_recorder"
+    },
+    "stale_choice": {
+      "policy": 2,
+      "mask": 3,
+      "decision_us": 2500,
+      "retry": 1,
+      "stall_us": 0,
+      "expected_host_error": "session",
+      "expected_model_error": "timer or selected state changed response",
+      "expected_read_byte": null,
+      "host_target": "eeprom_host_stale",
+      "controller_target": "eeprom_controller_1",
+      "recorder_target": "eeprom_measurement_recorder"
+    },
+    "stopped_host": {
+      "policy": 2,
+      "mask": 3,
+      "decision_us": 200,
+      "retry": 1,
+      "stall_us": 14000,
+      "expected_host_error": "timeout",
+      "expected_model_error": "ok",
+      "expected_read_byte": null,
+      "host_target": "eeprom_host_stopped",
+      "controller_target": "eeprom_controller_1",
+      "recorder_target": "eeprom_measurement_recorder"
+    }
+  }
+}

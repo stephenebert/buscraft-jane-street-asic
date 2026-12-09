@@ -1,0 +1,55 @@
+{
+  "schema": "buscraft-update-v1",
+  "project_name": "Buscraft",
+  "hardware_profile": "flex-v3",
+  "source_parent_commit": "75fa83d803467547c44f901383f9922b43c55ec7",
+  "engineering_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "change": "Opt-in final-image timeout checker, source-bound RTL controls, developer acceptance-test story and project branding.",
+  "preservation": {
+    "all_production_rtl_matches_frozen_baseline": true,
+    "all_other_preexisting_tracked_files_unchanged_except": [
+      "README.md",
+      "docs/judges-brief.md",
+      "docs/short-pulse-reusable-review.md",
+      "docs/submission-evidence.json",
+      "docs/submission-index.md",
+      "docs/submission-writeup.pdf",
+      "test/test_submission_index_hardware_limits.py",
+      "tools/check_submission_index.py"
+    ],
+    "existing_release_assets_modified": false,
+    "original_repository_modified": false
+  },
+  "tests": {
+    "selected_unique_tests": 83,
+    "passing_before_fixture_update": 81,
+    "initial_fixture_errors": 2,
+    "fixture_repair": "Copy the new timeout documentation into the existing temporary index checkout; acceptance checks unchanged.",
+    "affected_suite_rerun": {
+      "tests": 16,
+      "passed": 16
+    },
+    "all_selected_tests_pass_after_repair": true,
+    "initial_log_sha256": "31c8382d272ded3b66a56f400677a72b4013c9d97245de28e0520de2fd13414c",
+    "fixed_suite_log_sha256": "533cc386bcc875d3db2fd08bebd42a8363c6b02675c623f3570089b73791bc0d",
+    "rtl_cases": 22,
+    "checker_unit_tests": 27,
+    "evidence_rejection_and_positive_tests": 13
+  },
+  "retained_evidence": "results/firmware_timeout.json",
+  "submission_index": {
+    "status": "passed",
+    "artifacts": 113,
+    "retained_source_identities": 412,
+    "retained_traces_reaudited": true,
+    "simulation_rerun": false
+  },
+  "writeup_receipt": "results/google_doc_buscraft_export.json",
+  "limits": [
+    "Stop/release certificates include HALT or FAULT; successful transactions are not certified.",
+    "Continuous clock, unchanged image and ordinary RESUME only.",
+    "Checkpoint certificates do not cover the full START path.",
+    "Functional RTL only; no SDF, board or silicon measurements."
+  ],
+  "verified_at": "2026-10-14T02:02:51.422070+00:00"
+}

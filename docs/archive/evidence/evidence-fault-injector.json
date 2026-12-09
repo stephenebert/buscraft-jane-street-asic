@@ -1,0 +1,107 @@
+{
+  "application_scope": "functional gates, same firmware within each armed and disarmed pair",
+  "date": "2026-12-04",
+  "description": "Digest of verified private results for the separate routed one-shot hardware injector",
+  "hx711": {
+    "armed_linux_reads_aabba": [
+      9581654,
+      9581654,
+      2212743,
+      6407047,
+      9581654
+    ],
+    "short_conversion_waits": true,
+    "trace_matched_cycle": 20063,
+    "unarmed_linux_reads_aabba": [
+      9581654,
+      9581654,
+      6407047,
+      6407047,
+      9581654
+    ]
+  },
+  "hx711_bounds": {
+    "fast_1p32V_m40C": {
+      "hold_slack_ns": 0.1468145646610006,
+      "input_slack_ns": 14.824653,
+      "internal_timing_closed": true,
+      "liberty": "af12d75a72d19648fa690027d29843fbae550aa91f4e40dd3339c7116d6e425d",
+      "margin_to_100ns": 2.838647,
+      "output_slack_ns": 13.013994,
+      "setup_slack_ns": 3.3548471616981037,
+      "upper_bound_ns": 97.161353
+    },
+    "slow_1p08V_125C": {
+      "hold_slack_ns": 0.6948621874569442,
+      "input_slack_ns": 14.773808,
+      "internal_timing_closed": true,
+      "liberty": "3ee222c580ba33acb2131ac2bf224ff8ee9700751835b73aaec72b670bb31d3c",
+      "margin_to_100ns": 0.456458,
+      "output_slack_ns": 10.68265,
+      "setup_slack_ns": 1.3293215793278244,
+      "upper_bound_ns": 99.543542
+    },
+    "typ_1p20V_25C": {
+      "hold_slack_ns": 0.3431200976019293,
+      "input_slack_ns": 14.805799,
+      "internal_timing_closed": true,
+      "liberty": "34163f3e7de9f854afac57332ba06f1739b78e7ac35660a8a5ddd39c570124ad",
+      "margin_to_100ns": 1.992169,
+      "output_slack_ns": 12.18637,
+      "setup_slack_ns": 2.6061917805968315,
+      "upper_bound_ns": 98.007831
+    }
+  },
+  "implementation": "separate prototype",
+  "launch_clock_ns": 25,
+  "modbus": {
+    "control_responses_hex": [
+      "110302a53c02c6",
+      "110302a53c02c6",
+      "11030296e1d66f"
+    ],
+    "injected_client_errnos": [
+      112345690,
+      0,
+      0
+    ],
+    "injected_client_register_values": [
+      null,
+      42300,
+      38625
+    ],
+    "injected_responses_hex": [
+      "110302a53c03c6",
+      "110302a53c02c6",
+      "11030296e1d66f"
+    ],
+    "readback": {
+      "armed": false,
+      "cycle": 565563,
+      "diagnostic_status": [
+        3,
+        3,
+        3
+      ],
+      "driven": 1,
+      "intended": 0,
+      "logical_pin": 1,
+      "metadata": 10521,
+      "ordinal": 41,
+      "valid": true
+    }
+  },
+  "netlist_sha256": "ea3658f09c4c6290b80f65ee0927f499670ba6c138c4b32955c7d3f91cc59e3e",
+  "phase_sweep": {
+    "maximum_observed_inverted_bit_ns": 98.137,
+    "maximum_observed_ns": 98.377,
+    "misses_100_ns": 0,
+    "timing_checks": 7500
+  },
+  "underlying_receipt_sha256": {
+    "bound": "ab877b7856b17b0e2f237f8f8e70ac53d0e4a1dca7c3054066e4701fcd3ca2bc",
+    "hx711": "9260e01ed5f6abbbe1331bb71e55bceb1575f2aab13e70d095819043abd10234",
+    "modbus": "3a4d7a4c6b4daf5501cb8d01b88ede5fc32fc7478f9ad4015fa102f849868dbe",
+    "phase_sweep": "63a5999565837dcf3c7ebdd53c59378234a67463f57ddacf9ae944eb708d03b9"
+  }
+}

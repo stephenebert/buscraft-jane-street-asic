@@ -1,0 +1,49 @@
+{
+  "schema": "gpio-causal-link-feasibility-v1",
+  "status": "declared_before_implementation_and_simulation",
+  "question": "Can a protocol-preserving cut and replay expose a co-simulation coupling error that the existing live outcome and pin checks cannot distinguish?",
+  "novelty_hypothesis": "A useful chip-to-driver causal-evidence integration, not invention of causal or metamorphic testing; first invention and practical advantage remain unestablished.",
+  "implementation": "unchanged production ASIC RTL and existing MCP23017 autonomous firmware, source-pinned historical native handlers, existing bounded MCP23017 peer",
+  "scope": {
+    "core_clock_hz": 20000000,
+    "controller_half_period_clocks": 26,
+    "controller_phase_ns": 0,
+    "handler_variants": ["old", "complete_fix"],
+    "ordinary_live_conditions": ["no_event", "before_handler", "during_intfb"],
+    "coupling_variants": ["correct", "recipient_bypass_mutant"],
+    "intervention_modes": ["live", "cut", "replay"],
+    "intervention_condition": "during_intfb",
+    "live_cases": 12,
+    "additional_cut_replay_cases": 8,
+    "total_cases": 20
+  },
+  "mutant": "A deliberately incorrect simulation adapter feeds the peer from the observed ASIC output directly instead of the recipient-side resolved GPIO input. Under a live connection both are identical; clamping the intended connection should reveal the bypass. This is a seeded harness fault, not a discovered production fault.",
+  "interventions": {
+    "live": "Deliver the actual ASIC GPA0 level to the peripheral; record source and recipient separately.",
+    "cut": "Keep real ASIC output recorded and bus activity running; clamp only the peripheral-facing GPIO connection low.",
+    "replay": "Disconnect the live source path and replay the corresponding correct-live recorded GPIO edge timing at the peripheral-facing input. Bind the reference trace and record replay alignment. Do not use the expected outcome to synthesize replay data."
+  },
+  "observations": ["actual ASIC output and enables", "recipient-side GPIO waveform", "independently decoded I2C reads and framing", "peripheral GPIO/capture/IRQ events", "native requests and replies", "notifications", "final IRQ and mutex state"],
+  "acceptance": [
+    "All 12 live cases complete legally and agree with the existing independently decoded live-condition checks for both coupling variants.",
+    "Correct cut removes peripheral event and IRQ while source ASIC GPIO still rises; complete-fixed handler delivers zero. Old handler also delivers zero, so notification count alone is not a valid causal oracle.",
+    "Correct replay restores the live downstream outcome vector using actual recorded waveform data.",
+    "The bypass mutant is identified by preserved peripheral effects despite recipient clamp; infrastructure errors or broken I2C framing do not count as detection.",
+    "All ordinary and intervention runs retain native source, loader, firmware, clock and pin evidence; original sources and prior results remain unchanged.",
+    "A separate table-driven directed fault-injection comparator using the same adapters and observations is given the same cases. Report any matching detection honestly; no developer-time advantage without measurement."
+  ],
+  "falsifiers": [
+    "Live checks already distinguish the seeded mutant, defeating the claimed gap in those checks.",
+    "Cut changes host programming, source stimulus, bus legality or unrelated interfaces before the declared boundary.",
+    "Replay uses manufactured expected values or cannot restore the corresponding downstream effect.",
+    "Only notification count changes or only source-hash mismatch detects the mutant.",
+    "No distinct reusable integration or practical benefit beyond the ordinary directed intervention suite: do not promote a novel-method or superiority claim."
+  ],
+  "limits": [
+    "One GPIO link, cadence, phase and bounded peripheral/handler fixture",
+    "Digital RTL and native excerpts, not silicon or a complete Linux system",
+    "A passing finite experiment does not prove universal causal dependence",
+    "Existing causal-graph metamorphic testing is credited",
+    "No overall competitor superiority or award-probability claim"
+  ]
+}

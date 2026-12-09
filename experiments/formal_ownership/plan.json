@@ -1,0 +1,32 @@
+{
+  "schema": "formal-ownership-plan-v1",
+  "baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "scope": "Unchanged flex-v3 top and both real loaders; unconstrained core status/data/direction outputs replace cores. Initial reset sample, arbitrary host/enable/reset thereafter. Digital cycle model only.",
+  "planned_proof": "Joint unbounded temporal induction with base case; report bounded checks separately if induction fails.",
+  "properties": [
+    "one-hot-or-zero logical ownership per pad including intra-engine",
+    "owner flop decode equals active descriptors",
+    "descriptors and owner flops update together on accepted commit or reset/disable, otherwise stable",
+    "commit accepts only selected stopped engine without loader error or descriptor conflict",
+    "input-only descriptors contribute no drive and inactive public outputs are masked"
+  ],
+  "witnesses": [
+    "engine 0 nondefault commit",
+    "engine 1 nondefault commit",
+    "peer and intra-engine conflicting proposal rejected",
+    "shared input-only aliases accepted"
+  ],
+  "controls": [
+    "remove conflict gate in copied loader",
+    "update engine 1 owners from engine 0 shadow in copied top"
+  ],
+  "limits": {
+    "per_attempt_seconds": 120,
+    "max_induction_steps": 12
+  },
+  "source_sha256": {
+    "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46",
+    "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+    "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4"
+  }
+}

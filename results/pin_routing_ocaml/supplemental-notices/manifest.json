@@ -1,0 +1,350 @@
+{
+  "artifacts": [
+    {
+      "archive": "results/pin_routing_ocaml/engine0.tar.gz",
+      "archive_sha256": "ab3b3ed28478421968997bf28654cd17e3707ba3b98c5b8d503ec2f37f334fef",
+      "member": "client/qualify-trigger",
+      "member_bytes": 272833,
+      "member_sha256": "ca28b672aac71e4a196f3baeefce0c6239834ede9e57eb4413deab6c1f7ea30d"
+    },
+    {
+      "archive": "results/pin_routing_ocaml/engine1.tar.gz",
+      "archive_sha256": "d526d569405738b5a62046619224efa0bda4b2237e10c530dacb83a438301e44",
+      "member": "client/qualify-trigger",
+      "member_bytes": 272833,
+      "member_sha256": "ca28b672aac71e4a196f3baeefce0c6239834ede9e57eb4413deab6c1f7ea30d"
+    }
+  ],
+  "existing_evidence_manifest": {
+    "path": "results/pin_routing_ocaml/manifest.json",
+    "sha256": "cc745a8cfd8cfcd8d9006e5d25b2a8a998a786b860b4312c343348836116380f"
+  },
+  "files": [
+    {
+      "bytes": 27179,
+      "path": "LICENSE.OCaml-4.14.2",
+      "sha256": "65f47d3bf5a921011ac7fa30f23d54f9dffbe7683921eeb116d5ce8dc26ff0c1"
+    },
+    {
+      "bytes": 1780,
+      "path": "README.md",
+      "sha256": "89055140255ebafc0295144057b718367b2e53cdd8d877045fc1774be7409c36"
+    },
+    {
+      "bytes": 38755,
+      "path": "SOURCE-NOTICES.txt",
+      "sha256": "232c97022402e0c7b27ec6b7dac0c28ceb43a5f7cb7f86a20119ff9518d5a956"
+    },
+    {
+      "bytes": 14380,
+      "path": "object-info.txt",
+      "sha256": "36d82b058bd3bd700d830f0128dad3f1205b6d0e4bfc53aef4a9406450e2a345"
+    }
+  ],
+  "inventory": {
+    "command": [
+      "build/ocaml-example-01/toolchain/install/bin/ocamlobjinfo",
+      "build/routing-ocaml-agent-e0-01/client/qualify-trigger"
+    ],
+    "compiler_included": false,
+    "external_shared_libraries": [
+      "dllunix"
+    ],
+    "interpreter_included": false,
+    "native_unix_library_included": false,
+    "output": "object-info.txt",
+    "project_defined_modules": [
+      "Example",
+      "Trigger"
+    ],
+    "tool_sha256": "e7c737d48115c33725b14721b956b6624e1ec1c9af7a813822098600496bc733",
+    "upstream_defined_modules": [
+      "CamlinternalAtomic",
+      "CamlinternalFormat",
+      "CamlinternalFormatBasics",
+      "CamlinternalLazy",
+      "Std_exit",
+      "Stdlib",
+      "Stdlib__Arg",
+      "Stdlib__Array",
+      "Stdlib__Atomic",
+      "Stdlib__Buffer",
+      "Stdlib__Bytes",
+      "Stdlib__Callback",
+      "Stdlib__Char",
+      "Stdlib__Digest",
+      "Stdlib__Filename",
+      "Stdlib__Fun",
+      "Stdlib__Hashtbl",
+      "Stdlib__Int",
+      "Stdlib__Int32",
+      "Stdlib__Int64",
+      "Stdlib__Lazy",
+      "Stdlib__List",
+      "Stdlib__Nativeint",
+      "Stdlib__Obj",
+      "Stdlib__Option",
+      "Stdlib__Printexc",
+      "Stdlib__Printf",
+      "Stdlib__Random",
+      "Stdlib__Seq",
+      "Stdlib__String",
+      "Stdlib__Sys",
+      "Stdlib__Uchar",
+      "Unix",
+      "UnixLabels"
+    ]
+  },
+  "ocaml_version": "4.14.2",
+  "schema": "ocaml-bytecode-notice-supplement-v1",
+  "upstream": {
+    "license_path": "LICENSE",
+    "license_sha256": "65f47d3bf5a921011ac7fa30f23d54f9dffbe7683921eeb116d5ce8dc26ff0c1",
+    "local_toolchain_receipt_sha256": "485b36a044c649bce3ddc873246de60541d97f973ab3d2a1ed7139f987a5940a",
+    "source_archive_sha256": "c2d706432f93ba85bd3383fa451d74543c32a4e84a1afaf3e8ace18f7f097b43",
+    "source_url": "https://github.com/ocaml/ocaml/archive/4.14.2.tar.gz"
+  },
+  "upstream_source_notices": [
+    {
+      "module": "CamlinternalAtomic",
+      "notice_bytes": 1078,
+      "notice_sha256": "c9c1b4e6a869a2025bdc4ed4a039c296abdca72d34b59fabfb630dc7ee3473f1",
+      "source_path": "stdlib/camlinternalAtomic.ml",
+      "source_sha256": "16aadbd6fa388cc594bca4ca21a68d834bbc9afc97c0dcb2e5c9be2b3ac7e8a6"
+    },
+    {
+      "module": "CamlinternalFormat",
+      "notice_bytes": 1078,
+      "notice_sha256": "d12dd8c76cab18c778e70c06460fe78afb484dc315d2b282d95e60825e49f92a",
+      "source_path": "stdlib/camlinternalFormat.ml",
+      "source_sha256": "4a73b844a57ff493673dc4dae6b8c5b3e511de217225953c85267920587ea0ad"
+    },
+    {
+      "module": "CamlinternalFormatBasics",
+      "notice_bytes": 1078,
+      "notice_sha256": "d12dd8c76cab18c778e70c06460fe78afb484dc315d2b282d95e60825e49f92a",
+      "source_path": "stdlib/camlinternalFormatBasics.ml",
+      "source_sha256": "aa6c9acb608710a9c0a41ffd8dfef07e0207ba8d19adeb7b95a535915d58d579"
+    },
+    {
+      "module": "CamlinternalLazy",
+      "notice_bytes": 1078,
+      "notice_sha256": "ca7dc96f17d3a84ddb37e6973fede80883e399b73e0f12a543e29e1baa74d3c2",
+      "source_path": "stdlib/camlinternalLazy.ml",
+      "source_sha256": "ee4db66529ece4f28cc48cc2aef30ba3cc1b2dcbdc9abbcb1a8082b72739710c"
+    },
+    {
+      "module": "Std_exit",
+      "notice_bytes": 1078,
+      "notice_sha256": "91e2567bad2791ed348547ffb0a62efeffa22275516d6019ac70d16afaacc014",
+      "source_path": "stdlib/std_exit.ml",
+      "source_sha256": "294f8a8187b8bcadd3e4bb8edd968400f2fdf16005d0af7632d768f88d25c1da"
+    },
+    {
+      "module": "Stdlib",
+      "notice_bytes": 1078,
+      "notice_sha256": "91e2567bad2791ed348547ffb0a62efeffa22275516d6019ac70d16afaacc014",
+      "source_path": "stdlib/stdlib.ml",
+      "source_sha256": "9858c8a89aa73e5fbe5a15b9b21b1fd59d429e93615f447d13ceecbe41daaa14"
+    },
+    {
+      "module": "Stdlib__Arg",
+      "notice_bytes": 1078,
+      "notice_sha256": "7597ef731c6554e9d1efe3c3eed7fccc6c48c1920d29d7ea4f2d7b798e1bf44e",
+      "source_path": "stdlib/arg.ml",
+      "source_sha256": "97dde83723539fdd6168249416bbb9ef514c14f0d1b7648c2ebdf0fefde41ac8"
+    },
+    {
+      "module": "Stdlib__Array",
+      "notice_bytes": 1078,
+      "notice_sha256": "91e2567bad2791ed348547ffb0a62efeffa22275516d6019ac70d16afaacc014",
+      "source_path": "stdlib/array.ml",
+      "source_sha256": "723a7b54f50bbd9a751d5f89eefb1600c3187d1c9fe5a548d4c9035ade8418cb"
+    },
+    {
+      "module": "Stdlib__Atomic",
+      "notice_bytes": 1078,
+      "notice_sha256": "2c01836b3b539df881a46ed9d7ed7c8b0ad3ff1596a27d1151da6a20f97d3047",
+      "source_path": "stdlib/atomic.ml",
+      "source_sha256": "bc8fe63940643a8db2d21c253eda30571d5b57aeddb77ac97a6870aeba4942a2"
+    },
+    {
+      "module": "Stdlib__Buffer",
+      "notice_bytes": 1078,
+      "notice_sha256": "b82a8cbe52aa3b0b410374b55871b589a401ad8a36eb02904537534a721d779d",
+      "source_path": "stdlib/buffer.ml",
+      "source_sha256": "9da7808058e1229c35911f3311e97d642b31f3e4fe7904f4d12445e065a82691"
+    },
+    {
+      "module": "Stdlib__Bytes",
+      "notice_bytes": 1078,
+      "notice_sha256": "91e2567bad2791ed348547ffb0a62efeffa22275516d6019ac70d16afaacc014",
+      "source_path": "stdlib/bytes.ml",
+      "source_sha256": "0adb009a09f6ff3e3934f06b2a1fc9cdd3433f55eb7b271fd4afc90d4b442937"
+    },
+    {
+      "module": "Stdlib__Callback",
+      "notice_bytes": 1078,
+      "notice_sha256": "91e2567bad2791ed348547ffb0a62efeffa22275516d6019ac70d16afaacc014",
+      "source_path": "stdlib/callback.ml",
+      "source_sha256": "829ba08773185bc58d03e13d365677dd13bbb03e3b3c6924d7ffded58aa8860e"
+    },
+    {
+      "module": "Stdlib__Char",
+      "notice_bytes": 1078,
+      "notice_sha256": "91e2567bad2791ed348547ffb0a62efeffa22275516d6019ac70d16afaacc014",
+      "source_path": "stdlib/char.ml",
+      "source_sha256": "23de242358e961fc2f35027f0e96dcbd1bb1b3019b5179bb9aa54e81f96db97b"
+    },
+    {
+      "module": "Stdlib__Digest",
+      "notice_bytes": 1078,
+      "notice_sha256": "91e2567bad2791ed348547ffb0a62efeffa22275516d6019ac70d16afaacc014",
+      "source_path": "stdlib/digest.ml",
+      "source_sha256": "c1d601e9eaecb7700c64fb4b7cf7466003c387d0342898623174b5654ff9504a"
+    },
+    {
+      "module": "Stdlib__Filename",
+      "notice_bytes": 1078,
+      "notice_sha256": "f5f872b33804cf8a1ed7baee3e9723a551111e141c11f1fadd45b4b4a0b497a4",
+      "source_path": "stdlib/filename.ml",
+      "source_sha256": "bfa018c07b81918b743bd77fafdecf5b83f333eb5fb3412c8f35a1569270f4bd"
+    },
+    {
+      "module": "Stdlib__Fun",
+      "notice_bytes": 1078,
+      "notice_sha256": "2fcdfb55e331f9aca1ab6d3be4acdc7466957f5fd545ce7b349955863287cde3",
+      "source_path": "stdlib/fun.ml",
+      "source_sha256": "153414360c64163c6ca739d5c2138ab8f39b3bf0e280cfdfba6b8994c0bb1eca"
+    },
+    {
+      "module": "Stdlib__Hashtbl",
+      "notice_bytes": 1078,
+      "notice_sha256": "91e2567bad2791ed348547ffb0a62efeffa22275516d6019ac70d16afaacc014",
+      "source_path": "stdlib/hashtbl.ml",
+      "source_sha256": "e0efae5d73fc3ef58200e9963dd8275d1d13ea2db6007a3b79d55810f685799f"
+    },
+    {
+      "module": "Stdlib__Int",
+      "notice_bytes": 1078,
+      "notice_sha256": "2fcdfb55e331f9aca1ab6d3be4acdc7466957f5fd545ce7b349955863287cde3",
+      "source_path": "stdlib/int.ml",
+      "source_sha256": "579c1d1a51b9f013312f48f31bf26ff7da1cff0fe5f72938f5548e1e61685001"
+    },
+    {
+      "module": "Stdlib__Int32",
+      "notice_bytes": 1078,
+      "notice_sha256": "91e2567bad2791ed348547ffb0a62efeffa22275516d6019ac70d16afaacc014",
+      "source_path": "stdlib/int32.ml",
+      "source_sha256": "5ea65e72a0100e64be30a38b7cf89fa51cbcfca228648944f39e33571520961d"
+    },
+    {
+      "module": "Stdlib__Int64",
+      "notice_bytes": 1078,
+      "notice_sha256": "91e2567bad2791ed348547ffb0a62efeffa22275516d6019ac70d16afaacc014",
+      "source_path": "stdlib/int64.ml",
+      "source_sha256": "afacb002beb62e8204d3b141d939a45729f14703eb855eb3f603581fc8d2af87"
+    },
+    {
+      "module": "Stdlib__Lazy",
+      "notice_bytes": 1078,
+      "notice_sha256": "ca7dc96f17d3a84ddb37e6973fede80883e399b73e0f12a543e29e1baa74d3c2",
+      "source_path": "stdlib/lazy.ml",
+      "source_sha256": "2ae3a34ac504e51b180228f160e7e8e836e9fc0d44c4cebcc36c0eead0c08704"
+    },
+    {
+      "module": "Stdlib__List",
+      "notice_bytes": 1078,
+      "notice_sha256": "91e2567bad2791ed348547ffb0a62efeffa22275516d6019ac70d16afaacc014",
+      "source_path": "stdlib/list.ml",
+      "source_sha256": "adf8c83d98cbcfce45beef6de8bbdc88b671d7070e29b15ec244e81a2829093a"
+    },
+    {
+      "module": "Stdlib__Nativeint",
+      "notice_bytes": 1078,
+      "notice_sha256": "91e2567bad2791ed348547ffb0a62efeffa22275516d6019ac70d16afaacc014",
+      "source_path": "stdlib/nativeint.ml",
+      "source_sha256": "4e86ad4e7de714be78741650e6a6c6bd3d4e64784c31f2b3a07d2d2cf4bebafd"
+    },
+    {
+      "module": "Stdlib__Obj",
+      "notice_bytes": 1078,
+      "notice_sha256": "91e2567bad2791ed348547ffb0a62efeffa22275516d6019ac70d16afaacc014",
+      "source_path": "stdlib/obj.ml",
+      "source_sha256": "d7c7b6bedc5b3dfc73a71e95149c5c6b1ef0baa2a885188a420396a63f679d14"
+    },
+    {
+      "module": "Stdlib__Option",
+      "notice_bytes": 1078,
+      "notice_sha256": "2fcdfb55e331f9aca1ab6d3be4acdc7466957f5fd545ce7b349955863287cde3",
+      "source_path": "stdlib/option.ml",
+      "source_sha256": "8f352a597520d772f41ae1ac81e4b9d08b2341a19db99de05042353ca951a28f"
+    },
+    {
+      "module": "Stdlib__Printexc",
+      "notice_bytes": 1078,
+      "notice_sha256": "91e2567bad2791ed348547ffb0a62efeffa22275516d6019ac70d16afaacc014",
+      "source_path": "stdlib/printexc.ml",
+      "source_sha256": "d223f7a5b590d7e271f8d3860a19b99d037ffe8d0c19607994eac604d092eea0"
+    },
+    {
+      "module": "Stdlib__Printf",
+      "notice_bytes": 1078,
+      "notice_sha256": "1d50f74f22fd65b6d74212571979bedd2a075a43776b488979d48932b8c09815",
+      "source_path": "stdlib/printf.ml",
+      "source_sha256": "25e6eb4c9a14442ce583f2556ce970d6c7ec63f7110744b3ab814950bb917638"
+    },
+    {
+      "module": "Stdlib__Random",
+      "notice_bytes": 1078,
+      "notice_sha256": "cbd9d317c2467b605d9de46a2a95a68a85287cbb31d7016a024af7557a8b4c7e",
+      "source_path": "stdlib/random.ml",
+      "source_sha256": "4668306098b6a29adbad07f42be7a70dd5279aa0436ef8b98889ece461b48e67"
+    },
+    {
+      "module": "Stdlib__Seq",
+      "notice_bytes": 1078,
+      "notice_sha256": "672ff2e07cda7481c6d297020a6462d6a0919566f461b91cba718c11a35c664f",
+      "source_path": "stdlib/seq.ml",
+      "source_sha256": "0492f1d0e4d06b3c1a1e7f72c4a33b5990ccd513e22a91c0d2379d96b91bc33e"
+    },
+    {
+      "module": "Stdlib__String",
+      "notice_bytes": 1078,
+      "notice_sha256": "07891005a9b5ccd60d3e56ce1328e499992d18dc520ee4279ca66377500c5863",
+      "source_path": "stdlib/string.ml",
+      "source_sha256": "5031e76b4ba336aac54c70df8df890f284d6d20c2197152dc748cba170f6fd55"
+    },
+    {
+      "generated_build_source": "stdlib/sys.ml",
+      "generated_build_source_sha256": "a0266696c3e8d8592841c445929f5fdb20d1e9ab9df60ad2cef36f20bd33004e",
+      "generation_note": "sys.ml is configured from upstream sys.ml.in; complete copyright/license header is byte-identical.",
+      "module": "Stdlib__Sys",
+      "notice_bytes": 1078,
+      "notice_sha256": "91e2567bad2791ed348547ffb0a62efeffa22275516d6019ac70d16afaacc014",
+      "source_path": "stdlib/sys.ml.in",
+      "source_sha256": "b449e284aafa6f7e0b857d06b84d307ab25acccf63536fe45ce339c4521cd8a5"
+    },
+    {
+      "module": "Stdlib__Uchar",
+      "notice_bytes": 1078,
+      "notice_sha256": "fa8250ad878061ac1411c1b3c5b9598cbc9caa860779ea463bdf646b039ee73f",
+      "source_path": "stdlib/uchar.ml",
+      "source_sha256": "73c6d19a085fcdc79d259f1173ace40a74e37747bfbffbce2df791b2c484be48"
+    },
+    {
+      "module": "Unix",
+      "notice_bytes": 1078,
+      "notice_sha256": "91e2567bad2791ed348547ffb0a62efeffa22275516d6019ac70d16afaacc014",
+      "source_path": "otherlibs/unix/unix.ml",
+      "source_sha256": "700eb5a655076e69d09f935399eca4677601dde1b4db74c03c8e67beb977e346"
+    },
+    {
+      "module": "UnixLabels",
+      "notice_bytes": 1078,
+      "notice_sha256": "c2fd0f1a5c818bab0ff5758c11cdbf897cae29d6c09f46074299f706fb7b848c",
+      "source_path": "otherlibs/unix/unixLabels.ml",
+      "source_sha256": "fc0568e11098fcdc96fe14cfbd9d277727245cac01baac8cb47c45047cb1ed82"
+    }
+  ]
+}

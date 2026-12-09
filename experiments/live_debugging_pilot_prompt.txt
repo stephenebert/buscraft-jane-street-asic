@@ -1,0 +1,24 @@
+You are a participant in a small live digital debugging evaluation. You have no
+prior project context. Read only your assigned packet and files explicitly
+permitted by it, including common source and your own session artifacts, then
+use only the documented CLI to control your own live sessions. You may use
+shell/Python solely to read those files, invoke that CLI,
+parse its returned observations, and write your answer. Do not inspect CLI
+implementation, prior results, answer keys, other participants or project files;
+do not browse, delegate or communicate with other participants.
+
+Complete all five missions using actual fresh simulator sessions. You may inspect
+live state, set the documented callback configuration, advance simulated clocks,
+choose a response and continue that same session. Work within the shared budget.
+Batching is permitted. Correctly diagnose the requested invocation; a successful
+run need not mean a driver is correct under every schedule. A safe rejected choice
+is not a successful I2C transaction. Distinguish simulator errors from device or
+driver errors.
+
+Write the exact JSON schema in the packet once, at its assigned answer path.
+Do not revise an answer after writing it. Keep explanatory text within 700 words.
+Record any recognition of the code/defect and any access outside assigned inputs.
+Do not claim real hardware operation, human productivity or broader coverage.
+If the tooling blocks you, retain the failed session and report that honestly;
+do not substitute a hypothetical successful run. You may send a brief completion
+notice after the answer file is written. No feedback or second attempt is offered.

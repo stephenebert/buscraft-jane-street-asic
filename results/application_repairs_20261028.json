@@ -1,0 +1,88 @@
+{
+  "schema": "buscraft-application-repair-handoff-v1",
+  "status": "both_requested_cases_repaired_in_pinned_software",
+  "tested_code_commit": "0787ba6e888e1b4b8f47402f64c72a4e0f44ebec",
+  "experiment_parent_commit": "d61e8ff212e261822bc056003e0a71059a3290f3",
+  "execution_identity": "Experiment snapshots and manifests bind the uncommitted additions at the parent revision. Later tested code includes documented attribution and reproducer-guard changes.",
+  "frozen_hardware_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "pulse": {
+    "result": "results/short_pulse_repair_20261028.json",
+    "sha256": "d0ad424c6b001bbdde3b5c7c5e2dee72e14ce98afc927907c16353f9a2ecb52b",
+    "primary_requirement": {
+      "input_delay_us": 10,
+      "pulse_width_us": 1500,
+      "subscription": "rising",
+      "required_notifications": 1,
+      "baseline_notifications": 0,
+      "candidate_notifications": 1,
+      "met": true
+    },
+    "qualified_linux_cases": 18,
+    "full_plan_acceptance": "unmet",
+    "candidate_requirements_met": 8,
+    "candidate_requirements_total": 9,
+    "complete_uart_frames": 3556,
+    "retained_both_edge_result": "1800us expected rising then falling, observed falling only with both versions"
+  },
+  "max31855": {
+    "result": "results/max31855_repair.json",
+    "sha256": "ee631d883dab6f1c90db3fbbc53f41e7af50a04b40d3bfa9414ce1eb48647104",
+    "linux_boots": 8,
+    "display_rows_matching_unchanged_expectations": 24,
+    "original_prediction_discrepancies_retained": 7,
+    "fault_indication_repaired": false,
+    "raw_scan_bytes_unchanged": true,
+    "audit_checks": 232
+  },
+  "software_regression": {
+    "status": "passed",
+    "totals": {
+      "cases": 1687,
+      "passed": 1687,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0
+    },
+    "executed_modules": 129,
+    "excluded_modules": 46,
+    "source_changes_during_run": [],
+    "receipt": "results/application_repair_regression_20261028.json.gz",
+    "receipt_sha256": "9539294bbb705424d3345d878ee1d85f7d9be2808b2f3d1680a8ad044e240b6f",
+    "uncompressed_report_sha256": "ca8ada545f93bc0f92c5a80bf5f25d998a2f8a16f0939ce89107678d8137073f",
+    "scope": "Fresh clean full-history checkout using documented hash-verified fixture archives and the existing qualified Python environment. Excluded simulator/fixture modules are listed in the receipt. New Linux experiments ran separately."
+  },
+  "preservation": {
+    "owner_files_checked": 77,
+    "owner_files_changed": [],
+    "production_sources_checked": 6,
+    "production_sources_changed": [],
+    "original_experiment_changes": [],
+    "baseline_commit": "39baefd6d366a2acd9d109141b951e8599530738"
+  },
+  "documentation_links": {
+    "files": [
+      "README.md",
+      "docs/application-repairs.md",
+      "docs/max31855-repair.md",
+      "docs/short-pulse-repair.md",
+      "docs/judges-brief.md",
+      "docs/submission-index.md",
+      "docs/third-party-materials.md",
+      "docs/revalidation-20261027.md",
+      "experiments/max31855_repair/README.md",
+      "experiments/short_pulse_repair/README.md"
+    ],
+    "local_links_checked": 286,
+    "missing": [],
+    "scope": "Relative Markdown target existence; external URLs and heading anchors excluded."
+  },
+  "limits": [
+    "Local repairs to historical software, not current-upstream bug claims",
+    "Both-edge full-plan requirement remains unmet",
+    "MAX31855 generic fault indicators remain absent; raw flags retained",
+    "Functional Linux/RTL, no SDF, board or silicon measurements",
+    "No hardware changes, hosted builds, spending or visibility changes",
+    "PDF and Overleaf not refreshed during user editing"
+  ],
+  "patch_format_note": "Git whitespace inspection reports unified-diff context markers in iio-utils-specific-first.patch. They are preserved because its exact bytes and patch context are checked by the builder; no acceptance rule was disabled."
+}

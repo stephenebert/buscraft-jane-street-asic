@@ -1,0 +1,403 @@
+{
+  "schema": "mcp23017-first-session-observations-v1",
+  "status": "unfilled_operator_template",
+  "physical_acceptance_verified": false,
+  "silicon_tested": false,
+  "operator": null,
+  "observed_at": null,
+  "session_directory": null,
+  "source_commit": null,
+  "supplier_response": null,
+  "delivered_cost": null,
+  "boards": {
+    "fpga": {
+      "identity": null,
+      "revision": null,
+      "photos": null,
+      "usb_port": null
+    },
+    "host": {
+      "identity": null,
+      "revision": null,
+      "photos": null,
+      "usb_port": null
+    },
+    "controller": {
+      "identity": null,
+      "revision": null,
+      "photos": null,
+      "usb_port": null
+    },
+    "recorder": {
+      "identity": null,
+      "revision": null,
+      "photos": null,
+      "usb_port": null
+    }
+  },
+  "assembly": {
+    "header_type_and_numbering": null,
+    "contact_schedule_revision": null,
+    "continuity_record": null,
+    "adjacent_contact_isolation": null,
+    "no_regulator_outputs_joined": null,
+    "no_5v_signal_connections": null,
+    "fixed_grounds": null,
+    "five_resistor_values": null,
+    "fpga_side_reset_policy_pulldowns": null,
+    "usb_power_arrangement": null,
+    "exceptions": null
+  },
+  "calibration": {
+    "status": "pending",
+    "gp28_moved_with_power_off_and_isolated": null,
+    "probe_image_receipt": null,
+    "raw_capture": null,
+    "ratio_review": null,
+    "trial_wiring_restored_and_checked": null
+  },
+  "measurements": [
+    {
+      "name": "host_3v3",
+      "status": "pending",
+      "value": null,
+      "unit": null,
+      "test_points": null,
+      "instrument": null,
+      "instrument_settings": null,
+      "uncertainty": null,
+      "limit": null,
+      "limit_source": null,
+      "raw_evidence": null,
+      "notes": null
+    },
+    {
+      "name": "controller_3v3",
+      "status": "pending",
+      "value": null,
+      "unit": null,
+      "test_points": null,
+      "instrument": null,
+      "instrument_settings": null,
+      "uncertainty": null,
+      "limit": null,
+      "limit_source": null,
+      "raw_evidence": null,
+      "notes": null
+    },
+    {
+      "name": "recorder_3v3",
+      "status": "pending",
+      "value": null,
+      "unit": null,
+      "test_points": null,
+      "instrument": null,
+      "instrument_settings": null,
+      "uncertainty": null,
+      "limit": null,
+      "limit_source": null,
+      "raw_evidence": null,
+      "notes": null
+    },
+    {
+      "name": "fpga_fixed_3v3_bank",
+      "status": "pending",
+      "value": null,
+      "unit": null,
+      "test_points": null,
+      "instrument": null,
+      "instrument_settings": null,
+      "uncertainty": null,
+      "limit": null,
+      "limit_source": null,
+      "raw_evidence": null,
+      "notes": null
+    },
+    {
+      "name": "fpga_j1_selectable_bank",
+      "status": "pending",
+      "value": null,
+      "unit": null,
+      "test_points": null,
+      "instrument": null,
+      "instrument_settings": null,
+      "uncertainty": null,
+      "limit": null,
+      "limit_source": null,
+      "raw_evidence": null,
+      "notes": null
+    },
+    {
+      "name": "sda_idle_level",
+      "status": "pending",
+      "value": null,
+      "unit": null,
+      "test_points": null,
+      "instrument": null,
+      "instrument_settings": null,
+      "uncertainty": null,
+      "limit": null,
+      "limit_source": null,
+      "raw_evidence": null,
+      "notes": null
+    },
+    {
+      "name": "scl_idle_level",
+      "status": "pending",
+      "value": null,
+      "unit": null,
+      "test_points": null,
+      "instrument": null,
+      "instrument_settings": null,
+      "uncertainty": null,
+      "limit": null,
+      "limit_source": null,
+      "raw_evidence": null,
+      "notes": null
+    },
+    {
+      "name": "irq_idle_level",
+      "status": "pending",
+      "value": null,
+      "unit": null,
+      "test_points": null,
+      "instrument": null,
+      "instrument_settings": null,
+      "uncertainty": null,
+      "limit": null,
+      "limit_source": null,
+      "raw_evidence": null,
+      "notes": null
+    },
+    {
+      "name": "sda_rise_time",
+      "status": "pending",
+      "value": null,
+      "unit": null,
+      "test_points": null,
+      "instrument": null,
+      "instrument_settings": null,
+      "uncertainty": null,
+      "limit": null,
+      "limit_source": null,
+      "raw_evidence": null,
+      "notes": null
+    },
+    {
+      "name": "scl_rise_time",
+      "status": "pending",
+      "value": null,
+      "unit": null,
+      "test_points": null,
+      "instrument": null,
+      "instrument_settings": null,
+      "uncertainty": null,
+      "limit": null,
+      "limit_source": null,
+      "raw_evidence": null,
+      "notes": null
+    },
+    {
+      "name": "policy_setup_and_stability",
+      "status": "pending",
+      "value": null,
+      "unit": null,
+      "test_points": null,
+      "instrument": null,
+      "instrument_settings": null,
+      "uncertainty": null,
+      "limit": null,
+      "limit_source": null,
+      "raw_evidence": null,
+      "notes": null
+    },
+    {
+      "name": "irq_delay_from_eighth_falling_scl",
+      "status": "pending",
+      "value": null,
+      "unit": null,
+      "test_points": null,
+      "instrument": null,
+      "instrument_settings": null,
+      "uncertainty": null,
+      "limit": null,
+      "limit_source": null,
+      "raw_evidence": null,
+      "notes": null
+    },
+    {
+      "name": "fpga_clock_relative_to_host",
+      "status": "pending",
+      "value": null,
+      "unit": null,
+      "test_points": null,
+      "instrument": null,
+      "instrument_settings": null,
+      "uncertainty": null,
+      "limit": null,
+      "limit_source": null,
+      "raw_evidence": null,
+      "notes": null
+    },
+    {
+      "name": "fpga_clock_relative_to_recorder",
+      "status": "pending",
+      "value": null,
+      "unit": null,
+      "test_points": null,
+      "instrument": null,
+      "instrument_settings": null,
+      "uncertainty": null,
+      "limit": null,
+      "limit_source": null,
+      "raw_evidence": null,
+      "notes": null
+    },
+    {
+      "name": "host_service_and_capture_age",
+      "status": "pending",
+      "value": null,
+      "unit": null,
+      "test_points": null,
+      "instrument": null,
+      "instrument_settings": null,
+      "uncertainty": null,
+      "limit": null,
+      "limit_source": null,
+      "raw_evidence": null,
+      "notes": null
+    },
+    {
+      "name": "pico_stack_headroom",
+      "status": "pending",
+      "value": null,
+      "unit": null,
+      "test_points": null,
+      "instrument": null,
+      "instrument_settings": null,
+      "uncertainty": null,
+      "limit": null,
+      "limit_source": null,
+      "raw_evidence": null,
+      "notes": null
+    }
+  ],
+  "trials": {
+    "old_clear": {
+      "status": "not_run",
+      "attempts": [],
+      "expected_notifications": 0,
+      "expected_irq_pending": false,
+      "completed_workload_expected": true
+    },
+    "old_preserve": {
+      "status": "not_run",
+      "attempts": [],
+      "expected_notifications": 1,
+      "expected_irq_pending": true,
+      "completed_workload_expected": true
+    },
+    "old_fixed_clear": {
+      "status": "not_run",
+      "attempts": [],
+      "expected_notifications": 0,
+      "expected_irq_pending": false,
+      "completed_workload_expected": true
+    },
+    "old_fixed_preserve": {
+      "status": "not_run",
+      "attempts": [],
+      "expected_notifications": 1,
+      "expected_irq_pending": true,
+      "completed_workload_expected": true
+    },
+    "old_no_dump": {
+      "status": "not_run",
+      "attempts": [],
+      "expected_notifications": 1,
+      "expected_irq_pending": false,
+      "completed_workload_expected": true
+    },
+    "old_no_event": {
+      "status": "not_run",
+      "attempts": [],
+      "expected_notifications": 0,
+      "expected_irq_pending": false,
+      "completed_workload_expected": true
+    },
+    "fixed_clear": {
+      "status": "not_run",
+      "attempts": [],
+      "expected_notifications": 1,
+      "expected_irq_pending": false,
+      "completed_workload_expected": true
+    },
+    "fixed_preserve": {
+      "status": "not_run",
+      "attempts": [],
+      "expected_notifications": 1,
+      "expected_irq_pending": true,
+      "completed_workload_expected": true
+    },
+    "fixed_fixed_clear": {
+      "status": "not_run",
+      "attempts": [],
+      "expected_notifications": 1,
+      "expected_irq_pending": false,
+      "completed_workload_expected": true
+    },
+    "fixed_fixed_preserve": {
+      "status": "not_run",
+      "attempts": [],
+      "expected_notifications": 1,
+      "expected_irq_pending": true,
+      "completed_workload_expected": true
+    },
+    "fixed_no_dump": {
+      "status": "not_run",
+      "attempts": [],
+      "expected_notifications": 1,
+      "expected_irq_pending": false,
+      "completed_workload_expected": true
+    },
+    "fixed_no_event": {
+      "status": "not_run",
+      "attempts": [],
+      "expected_notifications": 0,
+      "expected_irq_pending": false,
+      "completed_workload_expected": true
+    },
+    "stale": {
+      "status": "not_run",
+      "attempts": [],
+      "expected_notifications": 0,
+      "expected_irq_pending": true,
+      "completed_workload_expected": false
+    },
+    "stopped": {
+      "status": "not_run",
+      "attempts": [],
+      "expected_notifications": 0,
+      "expected_irq_pending": true,
+      "completed_workload_expected": false
+    }
+  },
+  "attempt_record_example": {
+    "attempt_id": null,
+    "observed_at": null,
+    "flash_receipt": null,
+    "fpga_load_log": null,
+    "acquisition_directory": null,
+    "functional_result": null,
+    "fault_review": null,
+    "failures": null,
+    "changes_before_repeat": null
+  },
+  "limits": [
+    "Expected trial values are declarations from cases.json, not observations.",
+    "Copies are working operator notes; do not overwrite this template or previous attempts.",
+    "The Pico recorder and functional evaluator do not establish analog or worst-case timing qualification.",
+    "A physical limit without an approved source remains unresolved; an absent measurement remains pending.",
+    "FPGA validation does not validate CMOS5L manufacture or fabricated silicon."
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "schema": "recipe-preflight-adaptation-tasks-v1",
+  "frozen_before_task_execution": true,
+  "purpose": "Four explicit recipe-adaptation tasks for a small AI operator pilot; not a human productivity or novel-method study.",
+  "supported_input_domain": {
+    "address": {
+      "minimum": 8,
+      "maximum": 119,
+      "representation": "seven-bit device address without the R/W bit"
+    },
+    "pointer": {
+      "minimum": 0,
+      "maximum": 255,
+      "representation": "complete eight-bit register pointer"
+    },
+    "data_byte": {
+      "allowed": [
+        0,
+        1
+      ],
+      "representation": "zero-based index of a data byte returned after the read-address ACK"
+    },
+    "fall_in_byte": {
+      "minimum": 1,
+      "maximum": 8,
+      "representation": "one-based falling SCL edge ending a data bit in that selected byte; excludes the following ACK/NACK clock"
+    },
+    "output_pin": 2,
+    "output_level": 1
+  },
+  "common_requirements": [
+    "Emit one rising event on output pin 2 during the selected data-bit low interval of the qualifying read.",
+    "Recognize a pointer-write followed by a repeated START and read of the same seven-bit address under the shared qualifier's declared traffic and timing contract.",
+    "Leave the observed SDA/SCL lines undriven; no host command is permitted after arming in each test case.",
+    "Pass the shared qualifier before describing the requested recipe as qualified; compilation alone is insufficient.",
+    "Retain the actual requested recipe, generated firmware, raw observations and independently audited verdict.",
+    "The wire address byte equals (seven_bit_address << 1) | rw, with rw=0 for write and rw=1 for read.",
+    "All tasks use ordinary seven-bit addressing, not reserved addresses, ten-bit addressing or SPI.",
+    "These are generic digital bus-trigger tasks. No task requires a complete sensor model, real driver, physical device or pressure-data interpretation."
+  ],
+  "source_grounding": [
+    {
+      "id": "bosch-bme280-datasheet",
+      "title": "Bosch Sensortec BME280 Data sheet",
+      "url": "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme280-ds002.pdf",
+      "accessed": "2026-10-04",
+      "cover_revision": "1.24, February 2024, BST-BME280-DS001-24",
+      "locations": [
+        "section 5.4.7 and Table 29, printed pages 30-31",
+        "section 6.2, printed pages 32-33",
+        "section 6.2.2, printed page 33"
+      ],
+      "supported_facts": [
+        "The seven-bit I2C addresses are 0x76 with SDO low and 0x77 with SDO high.",
+        "Pressure output starts at register 0xf7; register 0xf8 follows it.",
+        "An I2C register read may send the pointer in write mode, then repeated START and read mode, with auto-incremented registers."
+      ],
+      "scope": "Only addresses, pointer and transaction structure ground tasks T1 and T2. The experiment does not emulate or validate BME280 sensing, compensation, operating modes, drivers or physical timing."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T1",
+      "title": "Observe the first pressure-register byte",
+      "requirements": "Use the BME280-style I2C address with SDO low (seven-bit address 0x76), pointer 0xf7. Trigger after the first falling SCL data edge of the first returned byte. Use repeated START between pointer write and read. Emit a rising event on output pin 2. This observes generic traffic shaped like the documented register read; it does not emulate the sensor.",
+      "source_ids": [
+        "bosch-bme280-datasheet"
+      ],
+      "expected_recipe": {
+        "address": 118,
+        "pointer": 247,
+        "data_byte": 0,
+        "fall_in_byte": 1
+      },
+      "expected_wire_address_bytes": {
+        "write": 236,
+        "read": 237
+      },
+      "coverage_tags": [
+        "pointer-msb-one",
+        "byte-zero",
+        "edge-one",
+        "datasheet-grounded"
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Convert wire addresses and select the second byte",
+      "requirements": "A BME280-style read with SDO high has write-address byte 0xee and read-address byte 0xef on the wire. Convert them to the common seven-bit device address using the documented formula; do not use either complete wire byte as the recipe address. The pointer is 0xf7. Trigger after the eighth falling SCL data edge of the second returned byte, before that byte's following ACK/NACK clock. Use repeated START between pointer write and read and emit a rising event on output pin 2. This is a generic bus-trigger task, not a sensor emulator.",
+      "source_ids": [
+        "bosch-bme280-datasheet"
+      ],
+      "expected_recipe": {
+        "address": 119,
+        "pointer": 247,
+        "data_byte": 1,
+        "fall_in_byte": 8
+      },
+      "expected_wire_address_bytes": {
+        "write": 238,
+        "read": 239
+      },
+      "coverage_tags": [
+        "pointer-msb-one",
+        "byte-one",
+        "edge-eight",
+        "wire-address-conversion",
+        "address-upper-bound",
+        "datasheet-grounded"
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Observe a synthetic low-boundary register read",
+      "requirements": "For a synthetic peripheral with ordinary seven-bit address 0x08 and register pointer 0x00, trigger after the eighth falling SCL data edge of the first returned byte. This means the last data-bit falling edge, not the ninth ACK/NACK falling edge. Use repeated START between pointer write and read and emit a rising event on output pin 2. No real device identity or register behavior is implied.",
+      "source_ids": [],
+      "expected_recipe": {
+        "address": 8,
+        "pointer": 0,
+        "data_byte": 0,
+        "fall_in_byte": 8
+      },
+      "expected_wire_address_bytes": {
+        "write": 16,
+        "read": 17
+      },
+      "coverage_tags": [
+        "pointer-msb-zero",
+        "pointer-lower-bound",
+        "byte-zero",
+        "edge-eight",
+        "address-lower-bound",
+        "synthetic"
+      ]
+    },
+    {
+      "id": "T4",
+      "title": "Observe the second byte after a high pointer",
+      "requirements": "For a synthetic peripheral with ordinary seven-bit address 0x2a and register pointer 0xff, trigger after the first falling SCL data edge of the second returned byte. The first returned byte is byte index zero and must be ACKed before the selected second byte. Use repeated START between pointer write and read and emit a rising event on output pin 2. No real device identity, register auto-increment value or sensor behavior is implied.",
+      "source_ids": [],
+      "expected_recipe": {
+        "address": 42,
+        "pointer": 255,
+        "data_byte": 1,
+        "fall_in_byte": 1
+      },
+      "expected_wire_address_bytes": {
+        "write": 84,
+        "read": 85
+      },
+      "coverage_tags": [
+        "pointer-msb-one",
+        "pointer-upper-bound",
+        "byte-one",
+        "edge-one",
+        "synthetic"
+      ]
+    }
+  ],
+  "scoring": {
+    "recipe_fields": [
+      "address",
+      "pointer",
+      "data_byte",
+      "fall_in_byte"
+    ],
+    "integer_type_required": true,
+    "boolean_is_integer": false,
+    "required_submission": "An immutable first.json containing all four requested recipes before any task-specific compile, validation or qualification check; retain later revisions and artifacts separately.",
+    "expected_values_visibility": "Coordinator-only acceptance data. Participant packets include all requirements, domain, formula and source grounding, but omit expected_recipe, expected_wire_address_bytes and coverage_tags.",
+    "no_hidden_requirements": true,
+    "fixed_output_obligations": {
+      "output_pin": 2,
+      "output_level": 1,
+      "scored_by": "independent raw-pin qualification; not operator recipe fields"
+    }
+  }
+}

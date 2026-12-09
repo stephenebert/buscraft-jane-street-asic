@@ -1,0 +1,97 @@
+{
+  "schema": "application-recovery-paths-plan-v1",
+  "cases": [
+    {
+      "id": "healthy",
+      "responses_us": [
+        1000,
+        14500,
+        15000
+      ],
+      "first_acks": [
+        0,
+        0,
+        0
+      ],
+      "first_errno": 0
+    },
+    {
+      "id": "lost-address",
+      "responses_us": [],
+      "first_acks": [
+        1
+      ],
+      "first_errno": 5
+    },
+    {
+      "id": "lost-first-data",
+      "responses_us": [
+        1000
+      ],
+      "first_acks": [
+        0,
+        1
+      ],
+      "first_errno": 5
+    },
+    {
+      "id": "lost-final-data",
+      "responses_us": [
+        1000,
+        14500
+      ],
+      "first_acks": [
+        0,
+        0,
+        1
+      ],
+      "first_errno": 5
+    },
+    {
+      "id": "stale-payload-control",
+      "responses_us": [
+        1000,
+        14500,
+        15000
+      ],
+      "first_acks": [
+        0,
+        0,
+        0
+      ],
+      "first_errno": 0,
+      "guest_replays_old_payload": true,
+      "expected_audit": "failed"
+    }
+  ],
+  "deadline_ps": 16000000000,
+  "release_tolerance_ps": 100000000,
+  "stale_offset_ps": 34000000000,
+  "stale_observation_ps": 500000000,
+  "rearm_offset_ps": 36000000000,
+  "retry_response_delay_ps": 100000000,
+  "end_ps": 50000000000,
+  "hypothesis": "At each ACK boundary, approval loss releases the bus by the same whole-operation deadline. Real Linux I2C_RDWR returns EIO, stale RESUME leaves pads released, and explicit selected-engine rearm permits a fresh changed-payload retry on the same open descriptor while UART is unchanged.",
+  "healthy_control": "Same application binary and transport with every initial approval; both ioctls succeed.",
+  "limits": [
+    "The existing kernel adapter restricts address0x20, so wire address byte is40, not prior a0; same target firmware accepts either.",
+    "Controlled three-byte ACK target, not an MCP23017 model, storage device or authentic MCP driver recovery.",
+    "Actual Linux i2c-dev, kernel I2C core and virtual adapter with disclosed one-line negative-status validation repair; new guest application and stretch-aware digital controller.",
+    "The approval process closes before the declared ACK; the I2C transport remains alive. Generic ACK target only, no real sensor or peripheral storage semantics.",
+    "Explicit bus/control/idles advance 20MHz simulated chiptime; waiting for guest or IPC advances no chiptime. Not calibrated Linux walltime.",
+    "Unchanged flex-v3 RTL and baseline; no SDF, physical board or silicon measurements.",
+    "Cached previously qualified Linux runtime and kernel. Fixture module rebuilt for that exact kernel; no fresh Linux or runtime build in this study."
+  ],
+  "adapter_negative_control": "Each boot injects an oversized positive response, a wrong response id, and a truncated response into the real kernel fixture. Each must return EPROTO or EINVAL as specified, before the valid response is accepted.",
+  "initial_wire_bytes": [
+    64,
+    0,
+    90
+  ],
+  "retry_wire_bytes": [
+    64,
+    1,
+    165
+  ],
+  "negative_control": "A separately compiled real guest intentionally reuses the initial payload for the retry. Both ioctls should succeed, but independent application-to-wire validation must reject the stale payload."
+}

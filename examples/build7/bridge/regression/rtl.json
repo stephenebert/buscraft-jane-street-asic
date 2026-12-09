@@ -1,0 +1,48 @@
+{
+  "model": "RTL",
+  "outcomes": {
+    "aborted_input": 4,
+    "aborted_reply": 4,
+    "full_then_retry": 4,
+    "max_release_cycles": 8,
+    "old_5us": "40 c7, drive held for at least 40 us",
+    "paired_requests": 12,
+    "short_turnaround": 4
+  },
+  "sources": {
+    "examples/build7/bridge/baseline.py": "ca68aa0272e532a9b2e9c769931f569a6ee624e73c927494e86c5e74895e916d",
+    "examples/build7/bridge/decode.py": "09f9304e8eeff27f28b92d8c5e4ffa7fe227bc6756011cb50cab91e3dc37cdf2",
+    "examples/build7/bridge/firmware.py": "1ffe70893c0e589e3f21680dd4fa22b1feaa36276b417dc1a33abbbe852ea9ff",
+    "examples/build7/bridge/regression/boundaries.sv": "5238e4a36ded757e1b366b7436915e1524e638ca3a05287a0ef2ad85fa171a0e",
+    "examples/build7/bridge/regression/decode.py": "74e4283aa1e4fe9ffb497036bd1af1e0609c9e22b890599062d6162a1d365bf7",
+    "examples/build7/bridge/regression/run.py": "b2b05ae70fcd204dc7c0a8b219100f8a98ed94dac7a98743a4804181394947d8",
+    "examples/build7/mailbox/decode.py": "90aa1b86c54920873ea3b11d9da6be85e06c2c7171dbb2d0b4b8e1cba5eb03db",
+    "experiments/hx711_timing/loader_tasks.vh": "de1a95e2a278dd7e83bce3975d0e4d045861162ab314e10803c958eb11b26e12",
+    "src/flex_core.v": "789efacbf44d2e3ff11582a095cfdcbc270b65ddf800b597f26326e74430a278",
+    "src/flex_loader.v": "4db95f75833c462c280409747d881110bb2a7518555b1e417c86e4116a1bd96e",
+    "src/flex_top_6.v": "bfdd36eb58c992504663a2f395fcd244fae6c97b61cb651d732779e4cfaf9a04",
+    "src/shared_sram.v": "8478f0a44459649f2ff43475cbd59e1ecfd88d50a2f84fcd205802d5b9e967ac",
+    "test/models/ihp/RM_IHPSG13_1P_512x16_c2_bm_bist.v": "fc8a03068bc692d3db8e836446b0376a7bbf97ef1cbfda8fd1f29d77255eba01",
+    "test/models/ihp/RM_IHPSG13_1P_core_behavioral_bm_bist.v": "d0a6258f8e9c93d1d5b1f78c0a1d66f30d28b1ad8037e5e07f53d1a4e3670b12"
+  },
+  "suites": {
+    "original": {
+      "sha256": {
+        "pins.csv": "b02eeffb182ae5b0d75594253a0f48beb0b44ed593e6d3fbd6589372675bf24f",
+        "spi.hex": "5ff31d6faf55624758f5e5f700e5bf04c8f0001482c589387c9605634b2c5c51",
+        "uart.hex": "cf0ba7f541ec6a42e747b00ff86bcd4b64a6d53d54af6d4c7c7764c6e2c8cbe4"
+      },
+      "spi_words": 36,
+      "uart_words": 29
+    },
+    "repaired": {
+      "sha256": {
+        "pins.csv": "cdc560545a83c2c5270aadcca27ec6ac848a1aa37f7fed92cd17f91c16afaeaf",
+        "spi.hex": "c2c23fed2c0932fd4cf58de89281427c8af423eb4432ccdf8c0c823dfaa8183d",
+        "uart.hex": "8c1eabefd55a42f042b1c905a0ad3a1ba62539275b0ae297c6dc3aecd16b251c"
+      },
+      "spi_words": 54,
+      "uart_words": 31
+    }
+  }
+}

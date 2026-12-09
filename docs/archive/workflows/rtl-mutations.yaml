@@ -1,0 +1,36 @@
+name: Historical RTL mutation checks
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Install simulator and tests
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y iverilog
+          python -m pip install -r test/requirements.txt
+      - name: Check declared mutations and equivalent control
+        run: |
+          python -m pytest -q test/test_mutation_reports.py
+          python tools/check_mutations.py --output build/rtl-mutations/result.json
+      - name: Save mutation evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: rtl-mutation-results
+          path: |
+            build/rtl-mutations/result.json
+            build/rtl-mutations/*/simulation.log
+            build/rtl-mutations/*/src/*.v
+            build/rtl-mutations/*/test/results.xml

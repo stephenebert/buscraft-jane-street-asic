@@ -1,0 +1,141 @@
+{
+  "command": [
+    "python3",
+    "demo/rtl/run.py",
+    "--output",
+    "results/c_host_rtl.json"
+  ],
+  "command_note": "Recorded command uses the portable runner instead of local absolute make/tool paths.",
+  "core_hz": 20000000,
+  "generated_program_sha256": "dd1a430510fcc3c9075e07b3224c787ceb0d335c02e0e46a269905c0f9da5b46",
+  "limitations": "No target MCU instructions or analog behavior are simulated; no physical hardware was used.",
+  "scenarios": [
+    {
+      "core_cycles": 164902,
+      "halt_events": [
+        [
+          63411,
+          false
+        ],
+        [
+          106355,
+          true
+        ],
+        [
+          145451,
+          false
+        ]
+      ],
+      "hold_release_cycle": 163523,
+      "host": {
+        "application_mismatch": 0,
+        "commands": 2289,
+        "completion_before_release": 0,
+        "error": 0,
+        "held_phase": 2,
+        "hold_released": 1,
+        "resumed": 1,
+        "target_may_be_halted": 0,
+        "transfers": 33
+      },
+      "i2c_rising_edges": 18,
+      "scenario": "correct",
+      "status": "passed",
+      "stop_cycle": 163828
+    },
+    {
+      "core_cycles": 164622,
+      "halt_events": [
+        [
+          63411,
+          false
+        ],
+        [
+          106355,
+          true
+        ],
+        [
+          145451,
+          false
+        ]
+      ],
+      "hold_release_cycle": 163523,
+      "host": {
+        "application_mismatch": 1,
+        "commands": 2289,
+        "completion_before_release": 1,
+        "error": 0,
+        "held_phase": 3,
+        "hold_released": 1,
+        "resumed": 1,
+        "target_may_be_halted": 0,
+        "transfers": 33
+      },
+      "i2c_rising_edges": 18,
+      "scenario": "early_completion",
+      "status": "passed",
+      "stop_cycle": 163828
+    },
+    {
+      "core_cycles": 111249,
+      "halt_events": [
+        [
+          63411,
+          false
+        ],
+        [
+          106355,
+          true
+        ]
+      ],
+      "hold_release_cycle": 111247,
+      "host": {
+        "application_mismatch": 0,
+        "commands": 1541,
+        "completion_before_release": 0,
+        "error": 9,
+        "held_phase": 0,
+        "hold_released": 0,
+        "resumed": 0,
+        "target_may_be_halted": 1,
+        "transfers": 21
+      },
+      "i2c_rising_edges": 18,
+      "scenario": "bad_parity",
+      "status": "passed",
+      "stop_cycle": null
+    }
+  ],
+  "scope": "Unmodified portable C host through top-level RTL pins; digital MCU peers.",
+  "source_hashes": {
+    "demo/host/generate_program.py": "cbcc468bacbc984cb663368080dcc3863c62a92be121ecc547c961b197380123",
+    "demo/host/protocol_host.c": "879106788317ac3759fcbfaee6bba7ff39e98fcd09d25209a2bb0217c9fe01d1",
+    "demo/host/protocol_host.h": "656fc775988630d3e018c0932743c890442d81f6b682930af0bc2b542b0c1eaa",
+    "demo/rtl/Makefile": "1ac9921a4d9bad84928b64dc4eea6a18f41ba33456a4b4e32936b0e4261c142d",
+    "demo/rtl/host_shim.c": "e141c67fb2e140b376be0f500b711689285cfce10d359190a23945dcfe395169",
+    "demo/rtl/run.py": "ccb3ad101698f172261da2ff04dd62c03afb5aeb2f9b8fe10b5122738839e409",
+    "demo/rtl/tb.v": "cf76565a362d2eedc26cd3688f2ee2b76243d5e835bc1da2a28e0128c73cea1a",
+    "demo/rtl/test_c_host_rtl.py": "4f7e21c98c03bb31938d2cc51be31640f1d1b12597552a177bbe97fbd28db8de",
+    "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+    "src/project.v": "0219e0b86b9f9b606421147f8954c1590280523e5dc7bb503e81b0ba85f6d1d8",
+    "test/test_programmable_output.py": "768dccf71d941a24b9560ffd93661cd2fb73746e49e75ad45e0614485e52bd3d",
+    "test/test_protocol_io.py": "2e9584d42bfed7ba78171908fd674053ab305f2e91dd190050e328ffbe0efb62",
+    "tools/protocol_program.py": "34f2ccd64301666c9edc547b50023127f4a7ea2cdf6b378d28c0d5195b160c56"
+  },
+  "sources_stable": true,
+  "status": "passed",
+  "test_results": [
+    {
+      "name": "c_host_correct_target",
+      "passed": true
+    },
+    {
+      "name": "c_host_exposes_early_completion",
+      "passed": true
+    },
+    {
+      "name": "c_host_bad_parity_resets_engine",
+      "passed": true
+    }
+  ]
+}

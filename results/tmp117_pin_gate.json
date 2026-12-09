@@ -1,0 +1,5549 @@
+{
+  "schema": 1,
+  "date": "2026-09-23",
+  "passed": true,
+  "scope": "Conventional cycle-level pin target and independent controller; not current-core or RTL execution",
+  "source_sha256": {
+    "experiments/tmp117_pin_gate.py": "eea6a295df5cbddd85296d875905ce6d0342e061cca0b228b79f31fb50866664",
+    "experiments/tmp117_pin_target.py": "70e982e58b2b96ca3daabe85e68d4738b2f36e57998f54ede583177e4d45d0cb",
+    "experiments/tmp117_reference.py": "4431ba3585728c75da50bb195389cdde522cb4ad7c199032aa84038686bfd397",
+    "experiments/tmp117_conventional.py": "673ffac0d7a834ff330d8b282822f346403a68a435eafc9fd1cb6d9c1e6cef02",
+    "docs/tmp117-pin-contract.md": "629df02fe29ea8ef9f3601b3ace53eca31ce22a3c8eea1b97469f163440c4e96"
+  },
+  "contract": {
+    "core_hz": 20000000,
+    "nominal_bus_hz": 100000,
+    "high_clocks": 100,
+    "low_clocks": 100,
+    "conversion_ticks": 310000,
+    "read_snapshot": "old-sync rising edge of read-address ACK, completion first",
+    "write_commit": "old-sync rising edge of final configuration-data ACK"
+  },
+  "summary": {
+    "controller_cases": 32,
+    "corrected_completions": 16,
+    "faulty_timeouts": 16,
+    "boundary_cases": 40,
+    "negative_controls": 7,
+    "midword_snapshot_controls": 1,
+    "simulated_core_ticks": 26148969
+  },
+  "controller_cases": [
+    {
+      "old": 3200,
+      "new": 3201,
+      "stopped_pointer": false,
+      "stalled": false,
+      "faulty": false,
+      "outcome": "completed",
+      "value": 3201,
+      "discarded_status": [],
+      "examined_status": [
+        9220
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 338235,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 324337,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 16,
+        "nack_bytes": 0,
+        "data_bits_sampled": 64,
+        "read_events": [
+          {
+            "tick": 13734,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 23634,
+            "register": 0,
+            "value": 3200
+          },
+          {
+            "tick": 324337,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 334237,
+            "register": 0,
+            "value": 3201
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 338234,
+          "temperature": 3201,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "stopped_pointer": false,
+      "stalled": false,
+      "faulty": true,
+      "outcome": "timeout",
+      "value": null,
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 397635,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 324337,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 34,
+        "nack_bytes": 0,
+        "data_bits_sampled": 160,
+        "read_events": [
+          {
+            "tick": 13734,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 23634,
+            "register": 0,
+            "value": 3200
+          },
+          {
+            "tick": 324337,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 334237,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 344137,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 354037,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 363937,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 373837,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 383737,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 393637,
+            "register": 1,
+            "value": 1028
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 397634,
+          "temperature": 3201,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "stopped_pointer": false,
+      "stalled": true,
+      "faulty": false,
+      "outcome": "completed",
+      "value": 3201,
+      "discarded_status": [],
+      "examined_status": [
+        9220
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 334335,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 320437,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 16,
+        "nack_bytes": 0,
+        "data_bits_sampled": 64,
+        "read_events": [
+          {
+            "tick": 13734,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 23634,
+            "register": 0,
+            "value": 3200
+          },
+          {
+            "tick": 320437,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 330337,
+            "register": 0,
+            "value": 3201
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 334334,
+          "temperature": 3201,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "stopped_pointer": false,
+      "stalled": true,
+      "faulty": true,
+      "outcome": "timeout",
+      "value": null,
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 393735,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 320437,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 34,
+        "nack_bytes": 0,
+        "data_bits_sampled": 160,
+        "read_events": [
+          {
+            "tick": 13734,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 23634,
+            "register": 0,
+            "value": 3200
+          },
+          {
+            "tick": 320437,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 330337,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 340237,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 350137,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 360037,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 369937,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 379837,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 389737,
+            "register": 1,
+            "value": 1028
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 393734,
+          "temperature": 3201,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "stopped_pointer": true,
+      "stalled": false,
+      "faulty": false,
+      "outcome": "completed",
+      "value": 3201,
+      "discarded_status": [],
+      "examined_status": [
+        9220
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 338835,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 324637,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 16,
+        "nack_bytes": 0,
+        "data_bits_sampled": 64,
+        "read_events": [
+          {
+            "tick": 14034,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 24234,
+            "register": 0,
+            "value": 3200
+          },
+          {
+            "tick": 324637,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 334837,
+            "register": 0,
+            "value": 3201
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 338834,
+          "temperature": 3201,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "stopped_pointer": true,
+      "stalled": false,
+      "faulty": true,
+      "outcome": "timeout",
+      "value": null,
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 400035,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 324637,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 34,
+        "nack_bytes": 0,
+        "data_bits_sampled": 160,
+        "read_events": [
+          {
+            "tick": 14034,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 24234,
+            "register": 0,
+            "value": 3200
+          },
+          {
+            "tick": 324637,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 334837,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 345037,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 355237,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 365437,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 375637,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 385837,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 396037,
+            "register": 1,
+            "value": 1028
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 400034,
+          "temperature": 3201,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "stopped_pointer": true,
+      "stalled": true,
+      "faulty": false,
+      "outcome": "completed",
+      "value": 3201,
+      "discarded_status": [],
+      "examined_status": [
+        9220
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 334635,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 320437,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 16,
+        "nack_bytes": 0,
+        "data_bits_sampled": 64,
+        "read_events": [
+          {
+            "tick": 14034,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 24234,
+            "register": 0,
+            "value": 3200
+          },
+          {
+            "tick": 320437,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 330637,
+            "register": 0,
+            "value": 3201
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 334634,
+          "temperature": 3201,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "stopped_pointer": true,
+      "stalled": true,
+      "faulty": true,
+      "outcome": "timeout",
+      "value": null,
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 395835,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 320437,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 34,
+        "nack_bytes": 0,
+        "data_bits_sampled": 160,
+        "read_events": [
+          {
+            "tick": 14034,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 24234,
+            "register": 0,
+            "value": 3200
+          },
+          {
+            "tick": 320437,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 330637,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 340837,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 351037,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 361237,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 371437,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 381637,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 391837,
+            "register": 1,
+            "value": 1028
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 395834,
+          "temperature": 3201,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "stopped_pointer": false,
+      "stalled": false,
+      "faulty": false,
+      "outcome": "completed",
+      "value": 62336,
+      "discarded_status": [],
+      "examined_status": [
+        9220
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 338235,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 324337,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 16,
+        "nack_bytes": 0,
+        "data_bits_sampled": 64,
+        "read_events": [
+          {
+            "tick": 13734,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 23634,
+            "register": 0,
+            "value": 0
+          },
+          {
+            "tick": 324337,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 334237,
+            "register": 0,
+            "value": 62336
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 338234,
+          "temperature": 62336,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "stopped_pointer": false,
+      "stalled": false,
+      "faulty": true,
+      "outcome": "timeout",
+      "value": null,
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 397635,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 324337,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 34,
+        "nack_bytes": 0,
+        "data_bits_sampled": 160,
+        "read_events": [
+          {
+            "tick": 13734,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 23634,
+            "register": 0,
+            "value": 0
+          },
+          {
+            "tick": 324337,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 334237,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 344137,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 354037,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 363937,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 373837,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 383737,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 393637,
+            "register": 1,
+            "value": 1028
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 397634,
+          "temperature": 62336,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "stopped_pointer": false,
+      "stalled": true,
+      "faulty": false,
+      "outcome": "completed",
+      "value": 62336,
+      "discarded_status": [],
+      "examined_status": [
+        9220
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 334335,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 320437,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 16,
+        "nack_bytes": 0,
+        "data_bits_sampled": 64,
+        "read_events": [
+          {
+            "tick": 13734,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 23634,
+            "register": 0,
+            "value": 0
+          },
+          {
+            "tick": 320437,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 330337,
+            "register": 0,
+            "value": 62336
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 334334,
+          "temperature": 62336,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "stopped_pointer": false,
+      "stalled": true,
+      "faulty": true,
+      "outcome": "timeout",
+      "value": null,
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 393735,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 320437,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 34,
+        "nack_bytes": 0,
+        "data_bits_sampled": 160,
+        "read_events": [
+          {
+            "tick": 13734,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 23634,
+            "register": 0,
+            "value": 0
+          },
+          {
+            "tick": 320437,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 330337,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 340237,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 350137,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 360037,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 369937,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 379837,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 389737,
+            "register": 1,
+            "value": 1028
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 393734,
+          "temperature": 62336,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "stopped_pointer": true,
+      "stalled": false,
+      "faulty": false,
+      "outcome": "completed",
+      "value": 62336,
+      "discarded_status": [],
+      "examined_status": [
+        9220
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 338835,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 324637,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 16,
+        "nack_bytes": 0,
+        "data_bits_sampled": 64,
+        "read_events": [
+          {
+            "tick": 14034,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 24234,
+            "register": 0,
+            "value": 0
+          },
+          {
+            "tick": 324637,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 334837,
+            "register": 0,
+            "value": 62336
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 338834,
+          "temperature": 62336,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "stopped_pointer": true,
+      "stalled": false,
+      "faulty": true,
+      "outcome": "timeout",
+      "value": null,
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 400035,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 324637,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 34,
+        "nack_bytes": 0,
+        "data_bits_sampled": 160,
+        "read_events": [
+          {
+            "tick": 14034,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 24234,
+            "register": 0,
+            "value": 0
+          },
+          {
+            "tick": 324637,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 334837,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 345037,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 355237,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 365437,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 375637,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 385837,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 396037,
+            "register": 1,
+            "value": 1028
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 400034,
+          "temperature": 62336,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "stopped_pointer": true,
+      "stalled": true,
+      "faulty": false,
+      "outcome": "completed",
+      "value": 62336,
+      "discarded_status": [],
+      "examined_status": [
+        9220
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 334635,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 320437,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 16,
+        "nack_bytes": 0,
+        "data_bits_sampled": 64,
+        "read_events": [
+          {
+            "tick": 14034,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 24234,
+            "register": 0,
+            "value": 0
+          },
+          {
+            "tick": 320437,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 330637,
+            "register": 0,
+            "value": 62336
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 334634,
+          "temperature": 62336,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "stopped_pointer": true,
+      "stalled": true,
+      "faulty": true,
+      "outcome": "timeout",
+      "value": null,
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 395835,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 320437,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 34,
+        "nack_bytes": 0,
+        "data_bits_sampled": 160,
+        "read_events": [
+          {
+            "tick": 14034,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 24234,
+            "register": 0,
+            "value": 0
+          },
+          {
+            "tick": 320437,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 330637,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 340837,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 351037,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 361237,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 371437,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 381637,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 391837,
+            "register": 1,
+            "value": 1028
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 395834,
+          "temperature": 62336,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "stopped_pointer": false,
+      "stalled": false,
+      "faulty": false,
+      "outcome": "completed",
+      "value": 12800,
+      "discarded_status": [],
+      "examined_status": [
+        9220
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 338235,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 324337,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 16,
+        "nack_bytes": 0,
+        "data_bits_sampled": 64,
+        "read_events": [
+          {
+            "tick": 13734,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 23634,
+            "register": 0,
+            "value": 62336
+          },
+          {
+            "tick": 324337,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 334237,
+            "register": 0,
+            "value": 12800
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 338234,
+          "temperature": 12800,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "stopped_pointer": false,
+      "stalled": false,
+      "faulty": true,
+      "outcome": "timeout",
+      "value": null,
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 397635,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 324337,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 34,
+        "nack_bytes": 0,
+        "data_bits_sampled": 160,
+        "read_events": [
+          {
+            "tick": 13734,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 23634,
+            "register": 0,
+            "value": 62336
+          },
+          {
+            "tick": 324337,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 334237,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 344137,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 354037,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 363937,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 373837,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 383737,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 393637,
+            "register": 1,
+            "value": 1028
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 397634,
+          "temperature": 12800,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "stopped_pointer": false,
+      "stalled": true,
+      "faulty": false,
+      "outcome": "completed",
+      "value": 12800,
+      "discarded_status": [],
+      "examined_status": [
+        9220
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 334335,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 320437,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 16,
+        "nack_bytes": 0,
+        "data_bits_sampled": 64,
+        "read_events": [
+          {
+            "tick": 13734,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 23634,
+            "register": 0,
+            "value": 62336
+          },
+          {
+            "tick": 320437,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 330337,
+            "register": 0,
+            "value": 12800
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 334334,
+          "temperature": 12800,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "stopped_pointer": false,
+      "stalled": true,
+      "faulty": true,
+      "outcome": "timeout",
+      "value": null,
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 393735,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 320437,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 34,
+        "nack_bytes": 0,
+        "data_bits_sampled": 160,
+        "read_events": [
+          {
+            "tick": 13734,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 23634,
+            "register": 0,
+            "value": 62336
+          },
+          {
+            "tick": 320437,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 330337,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 340237,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 350137,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 360037,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 369937,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 379837,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 389737,
+            "register": 1,
+            "value": 1028
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 393734,
+          "temperature": 12800,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "stopped_pointer": true,
+      "stalled": false,
+      "faulty": false,
+      "outcome": "completed",
+      "value": 12800,
+      "discarded_status": [],
+      "examined_status": [
+        9220
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 338835,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 324637,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 16,
+        "nack_bytes": 0,
+        "data_bits_sampled": 64,
+        "read_events": [
+          {
+            "tick": 14034,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 24234,
+            "register": 0,
+            "value": 62336
+          },
+          {
+            "tick": 324637,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 334837,
+            "register": 0,
+            "value": 12800
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 338834,
+          "temperature": 12800,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "stopped_pointer": true,
+      "stalled": false,
+      "faulty": true,
+      "outcome": "timeout",
+      "value": null,
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 400035,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 324637,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 34,
+        "nack_bytes": 0,
+        "data_bits_sampled": 160,
+        "read_events": [
+          {
+            "tick": 14034,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 24234,
+            "register": 0,
+            "value": 62336
+          },
+          {
+            "tick": 324637,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 334837,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 345037,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 355237,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 365437,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 375637,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 385837,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 396037,
+            "register": 1,
+            "value": 1028
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 400034,
+          "temperature": 12800,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "stopped_pointer": true,
+      "stalled": true,
+      "faulty": false,
+      "outcome": "completed",
+      "value": 12800,
+      "discarded_status": [],
+      "examined_status": [
+        9220
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 334635,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 320437,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 16,
+        "nack_bytes": 0,
+        "data_bits_sampled": 64,
+        "read_events": [
+          {
+            "tick": 14034,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 24234,
+            "register": 0,
+            "value": 62336
+          },
+          {
+            "tick": 320437,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 330637,
+            "register": 0,
+            "value": 12800
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 334634,
+          "temperature": 12800,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "stopped_pointer": true,
+      "stalled": true,
+      "faulty": true,
+      "outcome": "timeout",
+      "value": null,
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 395835,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 320437,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 34,
+        "nack_bytes": 0,
+        "data_bits_sampled": 160,
+        "read_events": [
+          {
+            "tick": 14034,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 24234,
+            "register": 0,
+            "value": 62336
+          },
+          {
+            "tick": 320437,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 330637,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 340837,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 351037,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 361237,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 371437,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 381637,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 391837,
+            "register": 1,
+            "value": 1028
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 395834,
+          "temperature": 12800,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "stopped_pointer": false,
+      "stalled": false,
+      "faulty": false,
+      "outcome": "completed",
+      "value": 0,
+      "discarded_status": [],
+      "examined_status": [
+        9220
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 338235,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 324337,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 16,
+        "nack_bytes": 0,
+        "data_bits_sampled": 64,
+        "read_events": [
+          {
+            "tick": 13734,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 23634,
+            "register": 0,
+            "value": 12800
+          },
+          {
+            "tick": 324337,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 334237,
+            "register": 0,
+            "value": 0
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 338234,
+          "temperature": 0,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "stopped_pointer": false,
+      "stalled": false,
+      "faulty": true,
+      "outcome": "timeout",
+      "value": null,
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 397635,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 324337,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 34,
+        "nack_bytes": 0,
+        "data_bits_sampled": 160,
+        "read_events": [
+          {
+            "tick": 13734,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 23634,
+            "register": 0,
+            "value": 12800
+          },
+          {
+            "tick": 324337,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 334237,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 344137,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 354037,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 363937,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 373837,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 383737,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 393637,
+            "register": 1,
+            "value": 1028
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 397634,
+          "temperature": 0,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "stopped_pointer": false,
+      "stalled": true,
+      "faulty": false,
+      "outcome": "completed",
+      "value": 0,
+      "discarded_status": [],
+      "examined_status": [
+        9220
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 334335,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 320437,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 16,
+        "nack_bytes": 0,
+        "data_bits_sampled": 64,
+        "read_events": [
+          {
+            "tick": 13734,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 23634,
+            "register": 0,
+            "value": 12800
+          },
+          {
+            "tick": 320437,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 330337,
+            "register": 0,
+            "value": 0
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 334334,
+          "temperature": 0,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "stopped_pointer": false,
+      "stalled": true,
+      "faulty": true,
+      "outcome": "timeout",
+      "value": null,
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 393735,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 320437,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 34,
+        "nack_bytes": 0,
+        "data_bits_sampled": 160,
+        "read_events": [
+          {
+            "tick": 13734,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 23634,
+            "register": 0,
+            "value": 12800
+          },
+          {
+            "tick": 320437,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 330337,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 340237,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 350137,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 360037,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 369937,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 379837,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 389737,
+            "register": 1,
+            "value": 1028
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 393734,
+          "temperature": 0,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "stopped_pointer": true,
+      "stalled": false,
+      "faulty": false,
+      "outcome": "completed",
+      "value": 0,
+      "discarded_status": [],
+      "examined_status": [
+        9220
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 338835,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 324637,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 16,
+        "nack_bytes": 0,
+        "data_bits_sampled": 64,
+        "read_events": [
+          {
+            "tick": 14034,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 24234,
+            "register": 0,
+            "value": 12800
+          },
+          {
+            "tick": 324637,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 334837,
+            "register": 0,
+            "value": 0
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 338834,
+          "temperature": 0,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "stopped_pointer": true,
+      "stalled": false,
+      "faulty": true,
+      "outcome": "timeout",
+      "value": null,
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 400035,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 324637,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 34,
+        "nack_bytes": 0,
+        "data_bits_sampled": 160,
+        "read_events": [
+          {
+            "tick": 14034,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 24234,
+            "register": 0,
+            "value": 12800
+          },
+          {
+            "tick": 324637,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 334837,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 345037,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 355237,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 365437,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 375637,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 385837,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 396037,
+            "register": 1,
+            "value": 1028
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 400034,
+          "temperature": 0,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "stopped_pointer": true,
+      "stalled": true,
+      "faulty": false,
+      "outcome": "completed",
+      "value": 0,
+      "discarded_status": [],
+      "examined_status": [
+        9220
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 334635,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 320437,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 16,
+        "nack_bytes": 0,
+        "data_bits_sampled": 64,
+        "read_events": [
+          {
+            "tick": 14034,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 24234,
+            "register": 0,
+            "value": 12800
+          },
+          {
+            "tick": 320437,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 330637,
+            "register": 0,
+            "value": 0
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 334634,
+          "temperature": 0,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "stopped_pointer": true,
+      "stalled": true,
+      "faulty": true,
+      "outcome": "timeout",
+      "value": null,
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "conversion_write_tick": 7434,
+      "deadline_tick": 317434,
+      "evidence": {
+        "ticks": 395835,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 320437,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 34,
+        "nack_bytes": 0,
+        "data_bits_sampled": 160,
+        "read_events": [
+          {
+            "tick": 14034,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 24234,
+            "register": 0,
+            "value": 12800
+          },
+          {
+            "tick": 320437,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 330637,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 340837,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 351037,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 361237,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 371437,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 381637,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 391837,
+            "register": 1,
+            "value": 1028
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 395834,
+          "temperature": 0,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    }
+  ],
+  "boundary_cases": [
+    {
+      "old": 3200,
+      "new": 3201,
+      "register": 0,
+      "offset": -2,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317432,
+      "returned_word": 3200,
+      "evidence": {
+        "ticks": 341230,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 327332,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317432,
+            "register": 0,
+            "value": 3200
+          },
+          {
+            "tick": 327332,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 337232,
+            "register": 0,
+            "value": 3201
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341229,
+          "temperature": 3201,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "register": 0,
+      "offset": -1,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317433,
+      "returned_word": 3200,
+      "evidence": {
+        "ticks": 341231,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 327333,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317433,
+            "register": 0,
+            "value": 3200
+          },
+          {
+            "tick": 327333,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 337233,
+            "register": 0,
+            "value": 3201
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341230,
+          "temperature": 3201,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "register": 0,
+      "offset": 0,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317434,
+      "returned_word": 3201,
+      "evidence": {
+        "ticks": 341232,
+        "observed_alerts": [],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317434,
+            "register": 0,
+            "value": 3201
+          },
+          {
+            "tick": 327334,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 337234,
+            "register": 0,
+            "value": 3201
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341231,
+          "temperature": 3201,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "register": 0,
+      "offset": 1,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317435,
+      "returned_word": 3201,
+      "evidence": {
+        "ticks": 341233,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 317435,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317435,
+            "register": 0,
+            "value": 3201
+          },
+          {
+            "tick": 327335,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 337235,
+            "register": 0,
+            "value": 3201
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341232,
+          "temperature": 3201,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "register": 0,
+      "offset": 2,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317436,
+      "returned_word": 3201,
+      "evidence": {
+        "ticks": 341234,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 317436,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317436,
+            "register": 0,
+            "value": 3201
+          },
+          {
+            "tick": 327336,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 337236,
+            "register": 0,
+            "value": 3201
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341233,
+          "temperature": 3201,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "register": 1,
+      "offset": -2,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317432,
+      "returned_word": 3076,
+      "evidence": {
+        "ticks": 341230,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 327332,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317432,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 327332,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 337232,
+            "register": 0,
+            "value": 3201
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341229,
+          "temperature": 3201,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "register": 1,
+      "offset": -1,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317433,
+      "returned_word": 3076,
+      "evidence": {
+        "ticks": 341231,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 327333,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317433,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 327333,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 337233,
+            "register": 0,
+            "value": 3201
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341230,
+          "temperature": 3201,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "register": 1,
+      "offset": 0,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317434,
+      "returned_word": 9220,
+      "evidence": {
+        "ticks": 341232,
+        "observed_alerts": [],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317434,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 327334,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 337234,
+            "register": 0,
+            "value": 3201
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341231,
+          "temperature": 3201,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "register": 1,
+      "offset": 1,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317435,
+      "returned_word": 9220,
+      "evidence": {
+        "ticks": 341233,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 317435,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317435,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 327335,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 337235,
+            "register": 0,
+            "value": 3201
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341232,
+          "temperature": 3201,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "register": 1,
+      "offset": 2,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317436,
+      "returned_word": 9220,
+      "evidence": {
+        "ticks": 341234,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 317436,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317436,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 327336,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 337236,
+            "register": 0,
+            "value": 3201
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341233,
+          "temperature": 3201,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "register": 0,
+      "offset": -2,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317432,
+      "returned_word": 0,
+      "evidence": {
+        "ticks": 341230,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 327332,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317432,
+            "register": 0,
+            "value": 0
+          },
+          {
+            "tick": 327332,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 337232,
+            "register": 0,
+            "value": 62336
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341229,
+          "temperature": 62336,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "register": 0,
+      "offset": -1,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317433,
+      "returned_word": 0,
+      "evidence": {
+        "ticks": 341231,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 327333,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317433,
+            "register": 0,
+            "value": 0
+          },
+          {
+            "tick": 327333,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 337233,
+            "register": 0,
+            "value": 62336
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341230,
+          "temperature": 62336,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "register": 0,
+      "offset": 0,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317434,
+      "returned_word": 62336,
+      "evidence": {
+        "ticks": 341232,
+        "observed_alerts": [],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317434,
+            "register": 0,
+            "value": 62336
+          },
+          {
+            "tick": 327334,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 337234,
+            "register": 0,
+            "value": 62336
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341231,
+          "temperature": 62336,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "register": 0,
+      "offset": 1,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317435,
+      "returned_word": 62336,
+      "evidence": {
+        "ticks": 341233,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 317435,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317435,
+            "register": 0,
+            "value": 62336
+          },
+          {
+            "tick": 327335,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 337235,
+            "register": 0,
+            "value": 62336
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341232,
+          "temperature": 62336,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "register": 0,
+      "offset": 2,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317436,
+      "returned_word": 62336,
+      "evidence": {
+        "ticks": 341234,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 317436,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317436,
+            "register": 0,
+            "value": 62336
+          },
+          {
+            "tick": 327336,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 337236,
+            "register": 0,
+            "value": 62336
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341233,
+          "temperature": 62336,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "register": 1,
+      "offset": -2,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317432,
+      "returned_word": 3076,
+      "evidence": {
+        "ticks": 341230,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 327332,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317432,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 327332,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 337232,
+            "register": 0,
+            "value": 62336
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341229,
+          "temperature": 62336,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "register": 1,
+      "offset": -1,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317433,
+      "returned_word": 3076,
+      "evidence": {
+        "ticks": 341231,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 327333,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317433,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 327333,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 337233,
+            "register": 0,
+            "value": 62336
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341230,
+          "temperature": 62336,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "register": 1,
+      "offset": 0,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317434,
+      "returned_word": 9220,
+      "evidence": {
+        "ticks": 341232,
+        "observed_alerts": [],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317434,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 327334,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 337234,
+            "register": 0,
+            "value": 62336
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341231,
+          "temperature": 62336,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "register": 1,
+      "offset": 1,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317435,
+      "returned_word": 9220,
+      "evidence": {
+        "ticks": 341233,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 317435,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317435,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 327335,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 337235,
+            "register": 0,
+            "value": 62336
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341232,
+          "temperature": 62336,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "register": 1,
+      "offset": 2,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317436,
+      "returned_word": 9220,
+      "evidence": {
+        "ticks": 341234,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 317436,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317436,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 327336,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 337236,
+            "register": 0,
+            "value": 62336
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341233,
+          "temperature": 62336,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "register": 0,
+      "offset": -2,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317432,
+      "returned_word": 62336,
+      "evidence": {
+        "ticks": 341230,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 327332,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317432,
+            "register": 0,
+            "value": 62336
+          },
+          {
+            "tick": 327332,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 337232,
+            "register": 0,
+            "value": 12800
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341229,
+          "temperature": 12800,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "register": 0,
+      "offset": -1,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317433,
+      "returned_word": 62336,
+      "evidence": {
+        "ticks": 341231,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 327333,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317433,
+            "register": 0,
+            "value": 62336
+          },
+          {
+            "tick": 327333,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 337233,
+            "register": 0,
+            "value": 12800
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341230,
+          "temperature": 12800,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "register": 0,
+      "offset": 0,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317434,
+      "returned_word": 12800,
+      "evidence": {
+        "ticks": 341232,
+        "observed_alerts": [],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317434,
+            "register": 0,
+            "value": 12800
+          },
+          {
+            "tick": 327334,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 337234,
+            "register": 0,
+            "value": 12800
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341231,
+          "temperature": 12800,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "register": 0,
+      "offset": 1,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317435,
+      "returned_word": 12800,
+      "evidence": {
+        "ticks": 341233,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 317435,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317435,
+            "register": 0,
+            "value": 12800
+          },
+          {
+            "tick": 327335,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 337235,
+            "register": 0,
+            "value": 12800
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341232,
+          "temperature": 12800,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "register": 0,
+      "offset": 2,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317436,
+      "returned_word": 12800,
+      "evidence": {
+        "ticks": 341234,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 317436,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317436,
+            "register": 0,
+            "value": 12800
+          },
+          {
+            "tick": 327336,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 337236,
+            "register": 0,
+            "value": 12800
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341233,
+          "temperature": 12800,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "register": 1,
+      "offset": -2,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317432,
+      "returned_word": 3076,
+      "evidence": {
+        "ticks": 341230,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 327332,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317432,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 327332,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 337232,
+            "register": 0,
+            "value": 12800
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341229,
+          "temperature": 12800,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "register": 1,
+      "offset": -1,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317433,
+      "returned_word": 3076,
+      "evidence": {
+        "ticks": 341231,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 327333,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317433,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 327333,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 337233,
+            "register": 0,
+            "value": 12800
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341230,
+          "temperature": 12800,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "register": 1,
+      "offset": 0,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317434,
+      "returned_word": 9220,
+      "evidence": {
+        "ticks": 341232,
+        "observed_alerts": [],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317434,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 327334,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 337234,
+            "register": 0,
+            "value": 12800
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341231,
+          "temperature": 12800,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "register": 1,
+      "offset": 1,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317435,
+      "returned_word": 9220,
+      "evidence": {
+        "ticks": 341233,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 317435,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317435,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 327335,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 337235,
+            "register": 0,
+            "value": 12800
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341232,
+          "temperature": 12800,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "register": 1,
+      "offset": 2,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317436,
+      "returned_word": 9220,
+      "evidence": {
+        "ticks": 341234,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 317436,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317436,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 327336,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 337236,
+            "register": 0,
+            "value": 12800
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341233,
+          "temperature": 12800,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "register": 0,
+      "offset": -2,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317432,
+      "returned_word": 12800,
+      "evidence": {
+        "ticks": 341230,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 327332,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317432,
+            "register": 0,
+            "value": 12800
+          },
+          {
+            "tick": 327332,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 337232,
+            "register": 0,
+            "value": 0
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341229,
+          "temperature": 0,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "register": 0,
+      "offset": -1,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317433,
+      "returned_word": 12800,
+      "evidence": {
+        "ticks": 341231,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 327333,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317433,
+            "register": 0,
+            "value": 12800
+          },
+          {
+            "tick": 327333,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 337233,
+            "register": 0,
+            "value": 0
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341230,
+          "temperature": 0,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "register": 0,
+      "offset": 0,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317434,
+      "returned_word": 0,
+      "evidence": {
+        "ticks": 341232,
+        "observed_alerts": [],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317434,
+            "register": 0,
+            "value": 0
+          },
+          {
+            "tick": 327334,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 337234,
+            "register": 0,
+            "value": 0
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341231,
+          "temperature": 0,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "register": 0,
+      "offset": 1,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317435,
+      "returned_word": 0,
+      "evidence": {
+        "ticks": 341233,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 317435,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317435,
+            "register": 0,
+            "value": 0
+          },
+          {
+            "tick": 327335,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 337235,
+            "register": 0,
+            "value": 0
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341232,
+          "temperature": 0,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "register": 0,
+      "offset": 2,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317436,
+      "returned_word": 0,
+      "evidence": {
+        "ticks": 341234,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 317436,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317436,
+            "register": 0,
+            "value": 0
+          },
+          {
+            "tick": 327336,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 337236,
+            "register": 0,
+            "value": 0
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341233,
+          "temperature": 0,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "register": 1,
+      "offset": -2,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317432,
+      "returned_word": 3076,
+      "evidence": {
+        "ticks": 341230,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 327332,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317432,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 327332,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 337232,
+            "register": 0,
+            "value": 0
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341229,
+          "temperature": 0,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "register": 1,
+      "offset": -1,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317433,
+      "returned_word": 3076,
+      "evidence": {
+        "ticks": 341231,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 327333,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317433,
+            "register": 1,
+            "value": 3076
+          },
+          {
+            "tick": 327333,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 337233,
+            "register": 0,
+            "value": 0
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341230,
+          "temperature": 0,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "register": 1,
+      "offset": 0,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317434,
+      "returned_word": 9220,
+      "evidence": {
+        "ticks": 341232,
+        "observed_alerts": [],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317434,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 327334,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 337234,
+            "register": 0,
+            "value": 0
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341231,
+          "temperature": 0,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "register": 1,
+      "offset": 1,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317435,
+      "returned_word": 9220,
+      "evidence": {
+        "ticks": 341233,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 317435,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317435,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 327335,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 337235,
+            "register": 0,
+            "value": 0
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341232,
+          "temperature": 0,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "register": 1,
+      "offset": 2,
+      "deadline_tick": 317434,
+      "snapshot_tick": 317436,
+      "returned_word": 9220,
+      "evidence": {
+        "ticks": 341234,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 317436,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 317436,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 327336,
+            "register": 1,
+            "value": 1028
+          },
+          {
+            "tick": 337236,
+            "register": 0,
+            "value": 0
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 341233,
+          "temperature": 0,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    }
+  ],
+  "negative_controls": [
+    {
+      "name": "wrong_address",
+      "evidence": {
+        "ticks": 12332,
+        "observed_alerts": [],
+        "acknowledged_bytes": 3,
+        "nack_bytes": 1,
+        "data_bits_sampled": 16,
+        "read_events": [
+          {
+            "tick": 8334,
+            "register": 0,
+            "value": 3200
+          }
+        ],
+        "write_events": [],
+        "expected_error_count": 1,
+        "final_state": {
+          "tick": 12331,
+          "temperature": 3200,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "name": "unsupported_pointer",
+      "evidence": {
+        "ticks": 14132,
+        "observed_alerts": [],
+        "acknowledged_bytes": 4,
+        "nack_bytes": 1,
+        "data_bits_sampled": 16,
+        "read_events": [
+          {
+            "tick": 10134,
+            "register": 0,
+            "value": 3200
+          }
+        ],
+        "write_events": [],
+        "expected_error_count": 1,
+        "final_state": {
+          "tick": 14131,
+          "temperature": 3200,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "name": "unsupported_config",
+      "evidence": {
+        "ticks": 17732,
+        "observed_alerts": [],
+        "acknowledged_bytes": 6,
+        "nack_bytes": 1,
+        "data_bits_sampled": 16,
+        "read_events": [
+          {
+            "tick": 13734,
+            "register": 0,
+            "value": 3200
+          }
+        ],
+        "write_events": [],
+        "expected_error_count": 1,
+        "final_state": {
+          "tick": 17731,
+          "temperature": 3200,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "name": "temperature_write",
+      "evidence": {
+        "ticks": 15932,
+        "observed_alerts": [],
+        "acknowledged_bytes": 5,
+        "nack_bytes": 1,
+        "data_bits_sampled": 16,
+        "read_events": [
+          {
+            "tick": 11934,
+            "register": 0,
+            "value": 3200
+          }
+        ],
+        "write_events": [],
+        "expected_error_count": 1,
+        "final_state": {
+          "tick": 15931,
+          "temperature": 3200,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "name": "partial_config_stop",
+      "evidence": {
+        "ticks": 15932,
+        "observed_alerts": [],
+        "acknowledged_bytes": 6,
+        "nack_bytes": 0,
+        "data_bits_sampled": 16,
+        "read_events": [
+          {
+            "tick": 11934,
+            "register": 0,
+            "value": 3200
+          }
+        ],
+        "write_events": [],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 15931,
+          "temperature": 3200,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "name": "early_nack",
+      "evidence": {
+        "ticks": 331545,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 319447,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 8,
+        "nack_bytes": 0,
+        "data_bits_sampled": 24,
+        "read_events": [
+          {
+            "tick": 319447,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 327547,
+            "register": 1,
+            "value": 1028
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 331544,
+          "temperature": 3201,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    },
+    {
+      "name": "extra_write",
+      "evidence": {
+        "ticks": 19532,
+        "observed_alerts": [],
+        "acknowledged_bytes": 7,
+        "nack_bytes": 1,
+        "data_bits_sampled": 16,
+        "read_events": [
+          {
+            "tick": 15534,
+            "register": 0,
+            "value": 3200
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 1028
+          }
+        ],
+        "expected_error_count": 1,
+        "final_state": {
+          "tick": 19531,
+          "temperature": 3200,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    }
+  ],
+  "midword_snapshot_controls": [
+    {
+      "old": 0,
+      "new": 62336,
+      "register": 0,
+      "offset": -1800,
+      "deadline_tick": 317434,
+      "snapshot_tick": 315634,
+      "returned_word": 0,
+      "evidence": {
+        "ticks": 339432,
+        "observed_alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 325534,
+            "level": 1
+          }
+        ],
+        "acknowledged_bytes": 13,
+        "nack_bytes": 0,
+        "data_bits_sampled": 48,
+        "read_events": [
+          {
+            "tick": 315634,
+            "register": 0,
+            "value": 0
+          },
+          {
+            "tick": 325534,
+            "register": 1,
+            "value": 9220
+          },
+          {
+            "tick": 335434,
+            "register": 0,
+            "value": 62336
+          }
+        ],
+        "write_events": [
+          {
+            "tick": 7434,
+            "config": 3076
+          }
+        ],
+        "expected_error_count": 0,
+        "final_state": {
+          "tick": 339431,
+          "temperature": 62336,
+          "config": 1028,
+          "ready": false,
+          "busy": false,
+          "remaining": 0,
+          "scl": 1,
+          "alert_level": 1
+        },
+        "passed": true
+      }
+    }
+  ],
+  "limitations": [
+    "Conventional Python FSM, not synthesized hardware or the programmable core",
+    "Ideal resolved open-drain levels and fixed synchronization; no analog/metastability proof",
+    "Initial configured shutdown and supplied temperature values; restricted registers/modes",
+    "Read snapshot/clear and abort behavior are declared emulator policies",
+    "Configuration ACK validity is latched at eighth bit, before final ACK commit",
+    "No novelty, full-TMP117 conformance or area advantage follows from passing this gate"
+  ]
+}

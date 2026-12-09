@@ -1,0 +1,323 @@
+{
+  "run_id": "local-build6-route03",
+  "source_commit": "af2d67ffb857e53c73c56ed2052b64555225c15e",
+  "netlist_sha256": "9176ace2fe91cd1d73ce9142c52b5f1c22fcd08b3d3acf95a4e49a14b2c2f4cb",
+  "models": {
+    "sg13cmos5l_udp.v": "5491a3edf7468792b5222e7abe057e0583a407c01b2086d4fd44a55b6cf88055",
+    "sg13cmos5l_stdcell.v": "485945f1b167daa68354548f46c95bdbff7d931516fc5b4edd47f2e2cd555735",
+    "RM_IHPSG13_1P_core_behavioral_bm_bist.v": "d0a6258f8e9c93d1d5b1f78c0a1d66f30d28b1ad8037e5e07f53d1a4e3670b12",
+    "RM_IHPSG13_1P_512x16_c2_bm_bist.v": "fc8a03068bc692d3db8e836446b0376a7bbf97ef1cbfda8fd1f29d77255eba01"
+  },
+  "sdf": false,
+  "passed": true,
+  "criterion": "Historical guest application outcomes only",
+  "strict_gpio_waveforms": {
+    "strict_same_input_passed": false,
+    "exception": "clock/edge_snapshot-40mhz-phase12p5-v2-low-both-1500us",
+    "shift_ps": 25000,
+    "same_application_outcome": true,
+    "independent_gate_reproduction": true,
+    "archived_busy_bytes_equal": 46,
+    "archived_isolated_bytes_equal": 53,
+    "changed_requests_reproduced_on_rtl": 6,
+    "details": "gpio/trace-comparison.json"
+  },
+  "all_checks_passed": false,
+  "scope": "Fresh, unmodified historical QEMU guests against functional gates except for 42 paired MAX31855 RTL boots. The fixture controls guest clock progress. Separate digital link delays and controls do not provide a physical timing measurement. Reproduced application defects and intentionally blocked reads are retained.",
+  "rtl": {
+    "flex_core.v": "4fec77b348395881d10485e0cf1b630f66233226780690d521231040c4871291",
+    "flex_loader.v": "3b66fd5e9946dc8672b7ccf52f2e3cb40b07d9d96fdfabeea781717924310783",
+    "flex_top_6.v": "ef986bbdffb83db548296ccff8300a39db36b57558ce4cda3adecaa6bec80fee",
+    "shared_sram.v": "8478f0a44459649f2ff43475cbd59e1ecfd88d50a2f84fcd205802d5b9e967ac"
+  },
+  "expected": 200,
+  "qualified": 200,
+  "studies": {
+    "hx711": {
+      "qualified_boots": 5,
+      "readings_and_alarms": {
+        "gates-full-nominal": {
+          "codes": [
+            9581654,
+            9581654,
+            6407047,
+            6407047,
+            9581654
+          ],
+          "alarmed_wire_frames": [],
+          "sha256": "8586db08d9d78beb7a0fe3343807db034cf7ec5ce99063b5a66edf324fb8f59d"
+        },
+        "gates-full-stale": {
+          "codes": [
+            9581654,
+            9581654,
+            9581654,
+            9581654,
+            9581654
+          ],
+          "alarmed_wire_frames": [
+            4,
+            5,
+            6
+          ],
+          "sha256": "c0f2f2e74afef82a12fda18a96413879eaeb1008bbb92ff3a1ea22487004ce7c"
+        },
+        "gates-short-one-shot": {
+          "codes": [
+            9581654,
+            9581654,
+            9581654,
+            6407047,
+            9581654
+          ],
+          "alarmed_wire_frames": [
+            4
+          ],
+          "sha256": "37ddeb6dda661d2449cc9bb1c5cf6c16e014ca5c79abae0fc3d4c4c0225f1b43"
+        },
+        "gates-short-nominal": {
+          "codes": [
+            9581654,
+            9581654,
+            6407047,
+            6407047,
+            9581654
+          ],
+          "alarmed_wire_frames": [],
+          "sha256": "a5502973fcb43a7dde0302e3964023391047bc8fe0d3e6d15e3c1ff33d43ae4e"
+        },
+        "gates-short-stale": {
+          "codes": [
+            9581654,
+            9581654,
+            9581654,
+            9581654,
+            9581654
+          ],
+          "alarmed_wire_frames": [
+            4,
+            5,
+            6
+          ],
+          "sha256": "c65943cf32a347ef25940e05e2635f9d07a3dba04f6237560a1078575200cad8"
+        }
+      }
+    },
+    "sht4x": {
+      "qualified_boots": 2,
+      "frozen_pin_matches": 2,
+      "software": {
+        "driver": {
+          "software": [
+            {
+              "label": "initial-temperature",
+              "errno": 0,
+              "value": 21308,
+              "guest_monotonic_ms": 547448
+            },
+            {
+              "label": "initial-humidity-cached",
+              "errno": 0,
+              "value": 64312,
+              "guest_monotonic_ms": 547538
+            },
+            {
+              "label": "malformed-crc",
+              "errno": 5,
+              "value": null,
+              "guest_monotonic_ms": 1031191
+            },
+            {
+              "label": "unexpected-value",
+              "errno": 0,
+              "value": 21992,
+              "guest_monotonic_ms": 1497417
+            },
+            {
+              "label": "recovered-temperature",
+              "errno": 0,
+              "value": 26093,
+              "guest_monotonic_ms": 1865198
+            },
+            {
+              "label": "recovered-humidity-cached",
+              "errno": 0,
+              "value": 64312,
+              "guest_monotonic_ms": 1865263
+            }
+          ],
+          "matches_frozen_pins": true,
+          "receipt_sha256": "0eb050fc5393a14c0781b61a53eefbe42dcc6aec872d04dc798e4968bf4b86cc"
+        },
+        "i2c-tools": {
+          "software": [
+            {
+              "label": "good",
+              "exit_status": 0,
+              "printed_bytes": [
+                97,
+                0,
+                32,
+                144,
+                0,
+                204
+              ]
+            },
+            {
+              "label": "crc-fault",
+              "exit_status": 0,
+              "printed_bytes": [
+                97,
+                0,
+                33,
+                144,
+                0,
+                204
+              ]
+            },
+            {
+              "label": "unexpected-value",
+              "exit_status": 0,
+              "printed_bytes": [
+                98,
+                0,
+                13,
+                144,
+                0,
+                204
+              ]
+            },
+            {
+              "label": "recovery",
+              "exit_status": 0,
+              "printed_bytes": [
+                104,
+                0,
+                227,
+                144,
+                0,
+                204
+              ]
+            }
+          ],
+          "matches_frozen_pins": true,
+          "receipt_sha256": "1bb7a402885bce2fe0dc7abed059c0fb1426920799c32121c07f3b3240525dd9"
+        }
+      }
+    },
+    "max31855": {
+      "qualified_boots": 5,
+      "files_identical": 25,
+      "observer_controls": 3,
+      "cases": [
+        "extra-0",
+        "extra-1",
+        "extra-7",
+        "missing-arm-control",
+        "no-advance-control"
+      ]
+    },
+    "delay": {
+      "qualified_boots": 84,
+      "pairs": 42,
+      "detected_controls": 4,
+      "display_prediction_discrepancies": 78,
+      "frames": 672,
+      "samples": 21504,
+      "uart_frames": 12684,
+      "idle_intervals": 672,
+      "boots": 84,
+      "paused_synchronous_guest_requests": 672
+    },
+    "prearmed": {
+      "qualified_boots": 2,
+      "queries": 2000,
+      "events": {
+        "none": 0,
+        "pulse": 1
+      },
+      "strict_captures": 3,
+      "pulse_poll_shift_ps": 5000000,
+      "same_input_controls": [
+        "fresh-rtl",
+        "archive-gates"
+      ]
+    },
+    "i2c20": {
+      "qualified_boots": 5,
+      "captures_identical_to_6x4": 10,
+      "audited_controls": 44,
+      "stale_rejection": 1
+    },
+    "i2c40": {
+      "qualified_boots": 5,
+      "uart_frames_per_busy_boot": [
+        781,
+        781,
+        781,
+        781,
+        781
+      ],
+      "negative_controls": 3,
+      "altered_observations_rejected": 44,
+      "stale_rejection": 1,
+      "incomplete_qmp_startups": 2
+    },
+    "mcp": {
+      "qualified_boots": 28,
+      "historical_read_completed": true,
+      "strict_matches": 22,
+      "independent_rtl_replays": 6,
+      "requests": 6770
+    },
+    "mcp-blocked": {
+      "qualified_boots": 11,
+      "historical_read_completed": false,
+      "strict_matches": 11,
+      "independent_rtl_replays": 0,
+      "requests": 2850
+    },
+    "gpio": {
+      "qualified_boots": 53,
+      "attempts": 53,
+      "unsuccessful_attempts": 0,
+      "known_driver_misses": [
+        "abi/capture_fix-v2-low-both-1500us",
+        "abi/capture_fix-v2-low-both-1800us"
+      ],
+      "busy_matches": 46,
+      "isolated_matches": 53,
+      "rtl_replays": 7
+    }
+  },
+  "pending": [],
+  "receipt_sha256": {
+    "headlines/hx711/replay-receipt.json": "1ee802477c7642774de51c927ee01fefe8a670024299f8f4815fbed4588c7760",
+    "headlines/hx711/captures/gates-full-nominal/verified.json": "8586db08d9d78beb7a0fe3343807db034cf7ec5ce99063b5a66edf324fb8f59d",
+    "headlines/hx711/captures/gates-full-stale/verified.json": "c0f2f2e74afef82a12fda18a96413879eaeb1008bbb92ff3a1ea22487004ce7c",
+    "headlines/hx711/captures/gates-short-one-shot/verified.json": "37ddeb6dda661d2449cc9bb1c5cf6c16e014ca5c79abae0fc3d4c4c0225f1b43",
+    "headlines/hx711/captures/gates-short-nominal/verified.json": "a5502973fcb43a7dde0302e3964023391047bc8fe0d3e6d15e3c1ff33d43ae4e",
+    "headlines/hx711/captures/gates-short-stale/verified.json": "c65943cf32a347ef25940e05e2635f9d07a3dba04f6237560a1078575200cad8",
+    "headlines/sht4x/replay-receipt.json": "c78c0c00b73701b4eb5cb557c39a958f8d1ebc6b91969c825d74d20e2aa32c7a",
+    "headlines/sht4x/driver/verified.json": "0eb050fc5393a14c0781b61a53eefbe42dcc6aec872d04dc798e4968bf4b86cc",
+    "headlines/sht4x/i2c-tools/verified.json": "1bb7a402885bce2fe0dc7abed059c0fb1426920799c32121c07f3b3240525dd9",
+    "max31855/verified.json": "8d3bd6a093a9d04962a7842550efa012ca7e483a8c2c7509e2e6190510cd6af3",
+    "delay/verified.json": "119e1378d71054d9fe058d1597638d481565e8a00dbb84a1e9fa6f0ad159fa22",
+    "prearmed/verified.json": "d6a574a95eb45aa3c59b746185fd5997fadbcde0598027342b5d5ffa8538e790",
+    "prearmed/archive-gates/verified.json": "2c0f95731d100bce78e0508b454d9848a3cbda81a3e2b2bbee102b879fa1c32b",
+    "prearmed/fresh-rtl/verified.json": "dd5ed73222680cba379982e03fa946c2f8ba6c1852264250ccc2d1b5d148e5ff",
+    "i2c20/verified.json": "d6a0cbc6588936f6350e0343c934991b03ef67051199a9638540e3bc6e8c7538",
+    "i2c40/verified.json": "7863eb7640e454e2ac899e31279f3693ce5951544951f5b347fbc3a2a0c66cb1",
+    "i2c40-audit/verified.json": "c47316ab058b9884009b72fe5029de40158f234579605e9c4daebccf403aef78",
+    "i2c40/effective-attempts.json": "e0ef352cc2473c10e14d04db97ae1c52dd92229f61425868da492bc3a432d2ac",
+    "mcp/verified.json": "acccb48d480e11a5184b3c2e4e99197bd71055f3de4a7b982b3db2c6b03b03ed",
+    "mcp/independent/binding.json": "b5a6a4a02547c69273d50c7a4090a8c90d0bfbd6e25315195af11bb31376b0d9",
+    "mcp-blocked/verified.json": "85bf7e8b6df7510cdb6f5c852b312e8b06eab9fe982663f79aabdd1e33d52506",
+    "mcp-blocked/independent/binding.json": "86f4180e1e4bc499be39aa921c633bda3031c0c6ab8e6b26bf55e123769f7b6b",
+    "gpio/selected/verified.json": "20177a7f30a41146d827e330ccbd5447b2ddabf22ef432e5d8f26ff03a79c2b4",
+    "gpio/ledger.json": "b760779d5cb400763df7967b7c26480f05a16a3a12d6815391a9e5691cc0731e",
+    "gpio/rtl-replay/verified.json": "21176dd27dd48337f3e9ec96c9db49db9e28110e542bb7101f5b0738e3a8bd15",
+    "gpio/trace-comparison.json": "5de495f4d7932d721378f3b5ac3b882e70780031fa95392dd9f17f140a8eed0c",
+    "gpio/rtl-replay/binding.json": "0afaf07d943970c42571484a3bc3e21b8d0d5bdcbbfb6395884f856c04422b15"
+  }
+}

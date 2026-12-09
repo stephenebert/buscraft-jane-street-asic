@@ -1,0 +1,229 @@
+{
+  "schema": "first-use-review-v1",
+  "status": "completed-with-one-setup-blocker-corrected",
+  "engineering_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "trial_source": "5cfd7142ff77d41cec5059e4e5f89cfa46342cbd",
+  "repair_source": "abc6427a8336c00fce0aa29e967aeabc94879f40",
+  "method": {
+    "excluded_claims": [
+      "No new complete Linux boot",
+      "No SDF or physical measurement",
+      "No human preference or productivity result",
+      "No first-time GitHub authentication test"
+    ],
+    "fixture_notes": "The first synthetic Docker socket path was too long. A short absent socket then produced the expected exit-2 result. A case-sensitive assertion on Docker wording was corrected against the retained output; no observations were changed.",
+    "fresh_work": [
+      "Two HTTPS source clones",
+      "No-cache pinned dependency installation",
+      "Seven complete RTL recipe qualifications, including two coordinator regression runs"
+    ],
+    "method": [
+      "Two agents with no inherited conversation started from fresh HTTPS clones and the repository README.",
+      "One followed the documented small simulation path; the other inspected the release and recovery evidence without Docker.",
+      "After the literal simulation examples, the execution agent was asked to choose its own changed recipe and pin configuration, predict results, and assess the old firmware.",
+      "The execution agent added a relocation control. All original trials used unchanged source.",
+      "The coordinator repaired the Docker diagnostic and reran good/bad cases in another clean local clone; that runtime was reused from the fresh trial build."
+    ],
+    "repair_source": "abc6427a8336c00fce0aa29e967aeabc94879f40",
+    "reused_host_prerequisites": [
+      "Existing GitHub authorization",
+      "Installed Git/Python/Docker Desktop",
+      "Cached immutable Debian base-image layer"
+    ],
+    "starting_source": "5cfd7142ff77d41cec5059e4e5f89cfa46342cbd",
+    "type": "AI first-use walkthrough on the same Mac; not human or separate-machine usability evidence"
+  },
+  "runs": [
+    {
+      "container_cleanup": true,
+      "engine": 0,
+      "failed": 0,
+      "id": "original-good",
+      "image_id": "sha256:f36cd54736e0484539d15ea2406086288992f49809e25ded175074eed2de888b",
+      "passed": 120,
+      "path": "runs/original-good",
+      "pin_mapping": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "raw_traces": 120,
+      "runtime_rebuilt": true,
+      "source_commit": "5cfd7142ff77d41cec5059e4e5f89cfa46342cbd",
+      "status": "qualified",
+      "writable_mask": 4
+    },
+    {
+      "container_cleanup": true,
+      "engine": 0,
+      "failed": 120,
+      "id": "one-word-bad",
+      "image_id": "sha256:f36cd54736e0484539d15ea2406086288992f49809e25ded175074eed2de888b",
+      "passed": 0,
+      "path": "runs/one-word-bad",
+      "pin_mapping": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "raw_traces": 120,
+      "runtime_rebuilt": false,
+      "source_commit": "5cfd7142ff77d41cec5059e4e5f89cfa46342cbd",
+      "status": "rejected",
+      "writable_mask": 4
+    },
+    {
+      "container_cleanup": true,
+      "engine": 1,
+      "failed": 0,
+      "id": "adapted-good",
+      "image_id": "sha256:f36cd54736e0484539d15ea2406086288992f49809e25ded175074eed2de888b",
+      "passed": 120,
+      "path": "runs/adapted-good",
+      "pin_mapping": [
+        6,
+        1,
+        4,
+        3
+      ],
+      "raw_traces": 120,
+      "runtime_rebuilt": false,
+      "source_commit": "5cfd7142ff77d41cec5059e4e5f89cfa46342cbd",
+      "status": "qualified",
+      "writable_mask": 4
+    },
+    {
+      "container_cleanup": true,
+      "engine": 1,
+      "failed": 78,
+      "id": "adapted-old-candidate",
+      "image_id": "sha256:f36cd54736e0484539d15ea2406086288992f49809e25ded175074eed2de888b",
+      "passed": 42,
+      "path": "runs/adapted-old-candidate",
+      "pin_mapping": [
+        6,
+        1,
+        4,
+        3
+      ],
+      "raw_traces": 120,
+      "runtime_rebuilt": false,
+      "source_commit": "5cfd7142ff77d41cec5059e4e5f89cfa46342cbd",
+      "status": "rejected",
+      "writable_mask": 4
+    },
+    {
+      "container_cleanup": true,
+      "engine": 1,
+      "failed": 0,
+      "id": "relocated-original",
+      "image_id": "sha256:f36cd54736e0484539d15ea2406086288992f49809e25ded175074eed2de888b",
+      "passed": 120,
+      "path": "runs/relocated-original",
+      "pin_mapping": [
+        6,
+        1,
+        4,
+        3
+      ],
+      "raw_traces": 120,
+      "runtime_rebuilt": false,
+      "source_commit": "5cfd7142ff77d41cec5059e4e5f89cfa46342cbd",
+      "status": "qualified",
+      "writable_mask": 4
+    },
+    {
+      "container_cleanup": true,
+      "engine": 0,
+      "failed": 0,
+      "id": "recheck-good",
+      "image_id": "sha256:f36cd54736e0484539d15ea2406086288992f49809e25ded175074eed2de888b",
+      "passed": 120,
+      "path": "runs/recheck-good",
+      "pin_mapping": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "raw_traces": 120,
+      "runtime_rebuilt": false,
+      "source_commit": "abc6427a8336c00fce0aa29e967aeabc94879f40",
+      "status": "qualified",
+      "writable_mask": 4
+    },
+    {
+      "container_cleanup": true,
+      "engine": 0,
+      "failed": 120,
+      "id": "recheck-bad",
+      "image_id": "sha256:f36cd54736e0484539d15ea2406086288992f49809e25ded175074eed2de888b",
+      "passed": 0,
+      "path": "runs/recheck-bad",
+      "pin_mapping": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "raw_traces": 120,
+      "runtime_rebuilt": false,
+      "source_commit": "abc6427a8336c00fce0aa29e967aeabc94879f40",
+      "status": "rejected",
+      "writable_mask": 4
+    }
+  ],
+  "observed_blocker": {
+    "cause": "Installed local Docker engine was stopped",
+    "exit_code": 2,
+    "before": "Launcher reported only the failed subprocess, without the daemon connection message.",
+    "resolution": "Start existing Docker Desktop and retry in a new output directory.",
+    "source_workaround_required": false
+  },
+  "changes": [
+    "Preserve Docker stderr and give startup, readiness and retry instructions.",
+    "Clarify route-specific Python requirements and interpreter selection.",
+    "Identify portable receipt/report paths separately from the larger runner.",
+    "Explain that partial passing histories do not qualify incompatible firmware."
+  ],
+  "repair_checks": {
+    "launcher_tests_passed": 15,
+    "clean_local_clone": true,
+    "good_and_bad_raw_trace_pairs_identical": 240,
+    "firmware_bytes_identical": true,
+    "runtime_reused_from_fresh_trial_build": true,
+    "controlled_missing_socket_exit": 2,
+    "controlled_missing_socket_status": "invalid",
+    "prior_harness_attempts_preserved": true
+  },
+  "inspection": {
+    "release_archive_verified": true,
+    "indexed_artifacts": 45,
+    "retained_source_files": 317,
+    "baseline_archive_members_restored": 4607,
+    "baseline_chapters_reaudited": 8,
+    "linux_recovery_cases_reaudited": 2,
+    "linux_recovery_controls_repeated": 22,
+    "visual_interactive_inspection": false,
+    "browser_limit": "Local file URL automation was rejected; documented open succeeded and filesystem HTML/links/data were inspected.",
+    "supported_python_repeat": "3.13.5",
+    "linux_boot_or_simulator_execution": false
+  },
+  "evidence": {
+    "bytes": 2282843,
+    "files": 1238,
+    "path": "results/first_use_evidence.tar.gz",
+    "sha256": "7171ba9cbdab424bcac6789d3e96156e84d3a6f6ff901a79767497024eebad0d"
+  },
+  "restoration_receipt": "results/first_use_verification.json",
+  "baseline_and_design_unchanged": true,
+  "limits": [
+    "Same existing Mac and existing authenticated GitHub account; no human participant or independent physical host.",
+    "Fresh package-install layer with cached immutable Debian base-image layer; later executions reused that runtime.",
+    "No new Linux boot, SDF, FPGA, assembled-board or silicon result.",
+    "Recorded timings are operational receipts, not a human productivity benchmark.",
+    "No comparison or universal originality claim."
+  ]
+}

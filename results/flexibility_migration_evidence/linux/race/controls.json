@@ -1,0 +1,166 @@
+{
+  "schema": "mcp23017-race-window-negative-controls-v1",
+  "status": "passed",
+  "negative_controls": [
+    {
+      "name": "move coherent P2 edge before requested common anchor",
+      "rejected": true,
+      "reason": "wire reply violates independent byte-snapshot contract at register 0xe"
+    },
+    {
+      "name": "coherently clear wire IRQ without read-clear",
+      "rejected": true,
+      "reason": "wire IRQ violates independently reconstructed read-clear contract"
+    },
+    {
+      "name": "claim firmware different from actual public loader",
+      "rejected": true,
+      "reason": "public loaded program mismatch"
+    },
+    {
+      "name": "spoof extra notification in result summary",
+      "rejected": true,
+      "reason": "userspace/finish summary mismatch"
+    },
+    {
+      "name": "change one query clock duration",
+      "rejected": true,
+      "reason": "nonmonotonic RPC time"
+    },
+    {
+      "name": "remove evidence of first IRQ completion before clocks",
+      "rejected": true,
+      "reason": "missing/duplicate guest clock instrumentation"
+    },
+    {
+      "name": "omit an unfavorable matrix case",
+      "rejected": true,
+      "reason": "30-case inventory missing, duplicated or unexpected"
+    },
+    {
+      "name": "revise predictions after frozen plan",
+      "rejected": true,
+      "reason": "plan differs from pre-execution freeze"
+    },
+    {
+      "name": "replace guest source after frozen manifest",
+      "rejected": true,
+      "reason": "source snapshot drift: experiments/race_window/guest.c"
+    },
+    {
+      "name": "mislabeled candidate engine",
+      "rejected": true,
+      "reason": "bus aliases disagree"
+    },
+    {
+      "name": "candidate transport mislabeled legacy",
+      "rejected": true,
+      "reason": "bus aliases disagree"
+    }
+  ],
+  "rejected_count": 11,
+  "positive_controls": [
+    {
+      "name": "retain a valid prediction disagreement",
+      "passed": true
+    }
+  ],
+  "scope": "Detects specified incoherent or drifted evidence; not malicious-host-proof attestation.",
+  "parser_adapter_controls": {
+    "positive": [
+      {
+        "name": "accept exact kernel suffix after LI_REQUEST",
+        "passed": true,
+        "audited_result_identical": true
+      },
+      {
+        "name": "accept exact kernel suffix after LI_RESPONSE",
+        "passed": true,
+        "audited_result_identical": true
+      }
+    ],
+    "negative": [
+      {
+        "name": "unknown trailing kernel text",
+        "rejected": true,
+        "reason": "unrecognized trailing console text after complete RPC JSON"
+      },
+      {
+        "name": "allowed suffix followed by additional trailing text",
+        "rejected": true,
+        "reason": "unrecognized trailing console text after complete RPC JSON"
+      },
+      {
+        "name": "second JSON object after complete response",
+        "rejected": true,
+        "reason": "unrecognized trailing console text after complete RPC JSON"
+      },
+      {
+        "name": "alter response ID while attaching allowed suffix",
+        "rejected": true,
+        "reason": "guest and host RPC ledgers disagree"
+      }
+    ],
+    "rule": "Exact suffix is accepted without changing observations; unknown content and altered JSON still fail."
+  },
+  "provenance_adapter_controls": {
+    "positive": [
+      {
+        "name": "historical post-observation repair retains exact parser failure",
+        "passed": true,
+        "adapter_was_frozen_for_this_run": false
+      },
+      {
+        "name": "future pre-frozen adapter repairs exact collision",
+        "passed": true,
+        "adapter_was_frozen_for_this_run": true
+      },
+      {
+        "name": "future pre-frozen adapter accepts qualified clean original report",
+        "passed": true,
+        "adapter_was_frozen_for_this_run": true
+      }
+    ],
+    "negative": [
+      {
+        "name": "changed adapter after future source freeze",
+        "rejected": true,
+        "reason": "executed adapter differs from frozen adapter"
+      },
+      {
+        "name": "stale original report from another plan",
+        "rejected": true,
+        "reason": "original report is not bound to this plan"
+      },
+      {
+        "name": "stale original report from another source snapshot",
+        "rejected": true,
+        "reason": "original report is not bound to this exact source snapshot"
+      },
+      {
+        "name": "qualified original report despite required normalization",
+        "rejected": true,
+        "reason": "qualified original report is inconsistent with normalization or failures"
+      },
+      {
+        "name": "historical post-observation repair without retained failure",
+        "rejected": true,
+        "reason": "a post-observation adapter must retain the original failed report"
+      },
+      {
+        "name": "original failed case does not match collision case",
+        "rejected": true,
+        "reason": "original failure cases are not exactly those with the recognized suffix"
+      },
+      {
+        "name": "attempt to repair a non-parser qualification failure",
+        "rejected": true,
+        "reason": "original report contains a failure outside the narrowly repaired parser case"
+      }
+    ]
+  },
+  "total_rejected_count": 22,
+  "total_positive_control_count": 6,
+  "adapter_source_sha256": "9663eefbda050034b71950961bfcee104545e7d647366c936ed2621b3258190d",
+  "development_stage": "Parser adapter and its additional controls were written after the original console collision was observed."
+}

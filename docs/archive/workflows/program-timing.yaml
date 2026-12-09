@@ -1,0 +1,41 @@
+name: Historical Program timing toolchain
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  timing:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Install simulator and test dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y iverilog
+          pip install -r test/requirements.txt
+      - name: Check models, phase partitions and evidence validation
+        run: python -m pytest -q test/test_program_timing.py test/test_program_timing_cli.py test/test_spi_timing_analysis.py test/test_protocol_program.py
+      - name: Check program revisions and changed peer contracts
+        run: python tools/check_timing_toolchain.py
+      - name: Replay a detached counterexample bundle
+        run: python tools/check_program_timing.py --replay-only build/timing-toolchain/spi_reordered_hold5/bundle.json --output-dir build/detached-replay
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: program-timing-evidence
+          path: |
+            results/timing_toolchain.json
+            build/timing-toolchain/*/bundle.json
+            build/timing-toolchain/*/report.json
+            build/timing-toolchain/*/replay/rtl-metrics.json
+            build/timing-toolchain/*/replay/results.xml
+            build/timing-toolchain/*/replay/simulation.log
+            build/detached-replay/report.json
+            build/detached-replay/replay/rtl-metrics.json

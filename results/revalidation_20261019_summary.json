@@ -1,0 +1,112 @@
+{
+  "schema": "buscraft-revalidation-public-summary-v1",
+  "recorded_on": "2026-10-27",
+  "execution_dates": "2026-10-18/2026-10-19",
+  "source_commit": "9fe0aa80db5a562dad1f4f83c2c468822c949865",
+  "hardware_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "production_rtl_unchanged": true,
+  "status": "completed_with_documented_limits",
+  "software": {
+    "cases": 1614,
+    "passed": 1614,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "modules": 116,
+    "excluded_simulator_or_fixture_modules": 45,
+    "scope": "Software and tooling tests; these 1614 cases do not execute RTL."
+  },
+  "race_window": {
+    "cases": 60,
+    "engines": 2,
+    "rejected_controls": 46,
+    "positive_controls": 12,
+    "prediction_discrepancies": 0,
+    "captured_execution_commit": "83d5d63b984d241e2d821780050589f02bdc2a7a",
+    "integrated_commit": "9fe0aa80db5a562dad1f4f83c2c468822c949865",
+    "captured_execution_sources_equal_main": true,
+    "note": "The execution commit was cherry-picked into main. Its captured files are included in the supplement; original receipts retain the original commit identity."
+  },
+  "physical": {
+    "clock_mhz": 20,
+    "tiles": "6x4",
+    "metric_checks": 28,
+    "official_layout_prechecks": 9,
+    "rtl_cases": 5,
+    "routed_netlist_cases": 5,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "fresh_local_build": true,
+    "dependencies": "Reused pinned physical tools and PDK. Adapted local orchestration with unchanged official checker sources.",
+    "sdf_simulation": false,
+    "physical_source_commit": "c1ba578ad931b9a49d69887f49199d0723d4947f"
+  },
+  "inventory": {
+    "families": 46,
+    "states": {
+      "integrity_checked": 2,
+      "reproduced": 33,
+      "reproduced_after_wrapper_repair": 1,
+      "reproduced_with_expected_requirement_failure": 1,
+      "reproduced_with_known_prediction_discrepancy": 2,
+      "retained_evidence_reaudited": 2,
+      "reproduced_with_expected_negative_controls": 3,
+      "reproduced_with_model_limits": 1,
+      "documentation_checked_hardware_unavailable": 1
+    },
+    "scope": "Includes fresh executions, exact historical replays, integrity checks and hardware-only documentation. Counts are not 46 independent fresh dependency builds."
+  },
+  "dependency_recovery": {
+    "original_network_failure": "HTTP 429",
+    "recovery": "Explicit checksum-verified cached source, fresh kernel/module/application binaries.",
+    "phases": 25,
+    "fresh_network_rebuild_claim": false
+  },
+  "retained_unfavorable_observations": [
+    "The reusable 1500 us pulse requirement remains unmet and must report exit 2.",
+    "MAX31855 generic application scale predictions remain discrepant; acquisition and fault preservation are evaluated separately.",
+    "Over-speed and excessive-load controls fail as expected.",
+    "The modeled latency improvement remains below the predeclared threshold, so the default timing is unchanged."
+  ],
+  "publication": {
+    "fixes_pushed": "2026-10-19",
+    "source_commit": "9fe0aa80db5a562dad1f4f83c2c468822c949865",
+    "original_capture_before_push": true,
+    "prior_release_assets_unchanged": true,
+    "review_packet": "Additive supplement on buscraft-review-2026-10-18-followup",
+    "pdf_snapshot_date": "2026-10-18",
+    "live_overleaf_edited": false
+  },
+  "evidence": {
+    "completion-summary.json": {
+      "sha256": "c17af1a639beac4a854ae3859da22290f11170676a46c210ca85b78c6b8666ae",
+      "bytes": 3859
+    },
+    "findings-resolved.json": {
+      "sha256": "56f30689f20f07a633b69cc3016902b03650480f7bd3975606d31bce87fc37ad",
+      "bytes": 4014
+    },
+    "push-receipt-20261019.json": {
+      "sha256": "0ea7400c9eb0bd92d08f1a6d5393de24813071abe5d880ca2e18ed342ad8f2f4",
+      "bytes": 715
+    },
+    "software-revalidation-final-race-fix-summary.json": {
+      "sha256": "36202adcdaef72f12542b756ae27be45ac7f4be88b1e727db88e8b68d860f742",
+      "bytes": 16770
+    },
+    "race-freeze-fix-review/independent-summary.json": {
+      "sha256": "a20a17b13f5a11de7f6b835a1edba94d4fe83a6955e026e57856c23b80a31f0c",
+      "bytes": 3893
+    },
+    "physical-fresh/final-summary.json": {
+      "sha256": "2d01238cdbecb1e6d4453a0f0e86312e94d19edfee81511dac4266e70a22b7c1",
+      "bytes": 152280
+    }
+  },
+  "limits": [
+    "No SDF-annotated simulation, board, silicon, pad/package or power-integrity measurement.",
+    "Supporting local thermal, assembled-system and RP2350 capacity studies are not added to main by this supplement.",
+    "The supplement packages selected software, race and physical observations. It is not a complete raw archive of all 46 experiment families."
+  ]
+}

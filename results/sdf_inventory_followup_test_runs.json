@@ -1,0 +1,22 @@
+{
+  "archive_rejection_controls_per_run": 5,
+  "commands": [
+    "python3 -B experiments/sdf_inventory/verify.py --output build/sdf-checker-restore-01",
+    "python3 -O -B experiments/sdf_inventory/verify.py --output build/sdf-checker-restore-optimized-01"
+  ],
+  "historical_false_acceptances_per_run": 10,
+  "historical_result_files_unchanged": {
+    "results/sdf_inventory.json": "61a74a5ee9ddf9cee51548e977449b2840f86d0758370c833a3927bd91c9fac8",
+    "results/sdf_inventory_evidence.tar.gz": "bf8b90c19ec41b79da3f8d915d39720c812b04f19cc8f5cc672ae4cda68337d5",
+    "results/sdf_inventory_report.json": "fe570d357315fc81af210bc451155ef0b37421e5a367a6cf49cbe3ad294557b2",
+    "results/sdf_inventory_verification.json": "eb5388effe4010400c3dcf360661871cede7e7041a138ba8b4067e0489b78277"
+  },
+  "identical_verification_receipts": true,
+  "inventory_cases_per_run": 6,
+  "normal_log_sha256": "869736ee97e3bbcc065a2a9c8f922f4d9b78a774e8dbb3451b098315ff3045d9",
+  "optimized_log_sha256": "869736ee97e3bbcc065a2a9c8f922f4d9b78a774e8dbb3451b098315ff3045d9",
+  "python_version": "3.9.6 (default, Apr 30 2025, 02:07:17) \n[Clang 17.0.0 (clang-1700.0.13.5)]",
+  "sdf_rejection_controls_per_run": 19,
+  "status": "passed",
+  "verification_sha256": "1456737d7b233c80b1e59a3f74262d3d750e4048a15e3a15be6dce652daaa0b5"
+}

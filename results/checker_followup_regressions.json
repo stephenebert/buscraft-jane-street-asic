@@ -1,0 +1,48 @@
+{
+  "schema": "checker-followup-regressions-v1",
+  "status": "passed",
+  "source_parent_commit": "4f6be70829f0c18d479b0c724cd2fe81853b6e31",
+  "engineering_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "protected_sha256": {
+    "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+    "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+    "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46",
+    "src/config.json": "74e13f66d823374ab215dead3f1938a61696695219fea27e53ebc771dd1250d7",
+    "info.yaml": "b8a9fbe09b38dd143811f13dcf09e6df77e6556ecda1076e61212ceb5a8b7cb3",
+    "results/pin_routing_evidence/physical_qualification.json": "2e71a7d75eaaf3d043d230d85daac361359e1462788c604deec864e072260e67",
+    "results/sdf_inventory.json": "61a74a5ee9ddf9cee51548e977449b2840f86d0758370c833a3927bd91c9fac8",
+    "results/sdf_inventory_report.json": "fe570d357315fc81af210bc451155ef0b37421e5a367a6cf49cbe3ad294557b2",
+    "results/sdf_inventory_verification.json": "eb5388effe4010400c3dcf360661871cede7e7041a138ba8b4067e0489b78277",
+    "results/sdf_inventory_evidence.tar.gz": "bf8b90c19ec41b79da3f8d915d39720c812b04f19cc8f5cc672ae4cda68337d5",
+    "results/io_timing_envelope.json": "9d0ed048e7a54f5ef1d03864a981d65d6803d3a3e819e378d3197c58be852e85",
+    "results/io_timing_envelope_verification.json": "b0e0ba3f6002f0990ecdd876f4ba3635c7a0827c6f3e841868d775b48eeeb743",
+    "results/io_timing_envelope_evidence.tar.gz": "abb4e08787e7710f28bb22b4089594c91284fc2dd8f4002e987c32e357af7ba1",
+    "results/hardware_limits_checkout.json": "2c38b0b9722cb3cf36908dd3cac2dc1f617b04c0cd8d35984039a90c68db19d8"
+  },
+  "protected_files_unchanged": true,
+  "runtime_image": "sha256:88ecfbbfa34110432173944c0148251e0f47216b21cece7b6e03aef4583a344f",
+  "dependency_scope": "Already cached local runtime; no image pull, network, install or new physical run.",
+  "pytest": {
+    "tests": 119,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "isa": {
+    "status": "pass",
+    "positive_cases": 8,
+    "mutation_controls": 1,
+    "report_member": "isa-regression-01/report.json"
+  },
+  "loader": {
+    "cases": 10,
+    "receipt": "results/loader_contract.json",
+    "receipt_sha256": "f7067178720a000dab76720421170001a64023857362b16936c989f3b9d7e58f"
+  },
+  "archive": {
+    "path": "results/checker_followup_regressions.tar.gz",
+    "bytes": 276960,
+    "sha256": "abc11adb7dc0e0f466850f77024c0331879ee8e473e61301e6f868d67709c96a"
+  },
+  "scope": "Fresh unit and functional RTL regressions; no SDF annotation, board or silicon measurements."
+}

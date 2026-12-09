@@ -1,0 +1,282 @@
+{
+  "auditor_sha256": "90e3035e30cbc94ec313918db2fb869d086d37813852420a3fee08a5d72a7688",
+  "checks": 229,
+  "errors": [],
+  "metrics": {
+    "binary_bytes_verified": true,
+    "case_count": 7,
+    "cases": [
+      {
+        "console": {
+          "checks": 26,
+          "errors": [],
+          "metrics": {
+            "cleanup_disabled": true,
+            "display_requirement_met": true,
+            "display_rows": [
+              "MX_DISPLAY raw=01941400 status=OK faults=NONE issue=NONE thermocouple_mC=25250.0000 ambient_mC=20000.0000",
+              "MX_DISPLAY raw=01951401 status=FAULT faults=OPEN_CIRCUIT issue=NONE thermocouple_mC=INVALID ambient_mC=UNQUALIFIED",
+              "MX_DISPLAY raw=ff5c1400 status=OK faults=NONE issue=NONE thermocouple_mC=-10250.0000 ambient_mC=20000.0000",
+              "MX_DISPLAY raw=01951407 status=FAULT faults=OPEN_CIRCUIT|SHORT_TO_GND|SHORT_TO_VCC issue=NONE thermocouple_mC=INVALID ambient_mC=UNQUALIFIED",
+              "MX_DISPLAY raw=01961400 status=INVALID_FRAME faults=NONE issue=RESERVED_BITS thermocouple_mC=INVALID ambient_mC=INVALID_FRAME",
+              "MX_DISPLAY raw=4e205500 status=OK faults=NONE issue=NONE thermocouple_mC=1250000.0000 ambient_mC=85000.0000",
+              "MX_DISPLAY raw=00000000 status=OK faults=NONE issue=NONE thermocouple_mC=0.0000 ambient_mC=0.0000"
+            ],
+            "spi_reads": 12
+          },
+          "passed": true
+        },
+        "name": "stream_recovery",
+        "wire": {
+          "checks": 907,
+          "errors": [],
+          "metrics": {
+            "frames": 12,
+            "sampled_bits": 384,
+            "trace_sha256": "3d468fd7617a3b31b7a934fa729e6d4cf46fa3e0ece46e1cba86f9bc3ccb372f",
+            "uart_frames": 55,
+            "wire_words": [
+              "01941400",
+              "01941400",
+              "01941400",
+              "01941400",
+              "01941400",
+              "01941400",
+              "01951401",
+              "ff5c1400",
+              "01951407",
+              "01961400",
+              "4e205500",
+              "00000000"
+            ]
+          },
+          "passed": true
+        }
+      },
+      {
+        "console": {
+          "checks": 27,
+          "errors": [],
+          "metrics": {
+            "cleanup_disabled": true,
+            "display_requirement_met": false,
+            "display_rows": [],
+            "spi_reads": 12
+          },
+          "passed": true
+        },
+        "name": "generic_control",
+        "wire": {
+          "checks": 907,
+          "errors": [],
+          "metrics": {
+            "frames": 12,
+            "sampled_bits": 384,
+            "trace_sha256": "3d468fd7617a3b31b7a934fa729e6d4cf46fa3e0ece46e1cba86f9bc3ccb372f",
+            "uart_frames": 55,
+            "wire_words": [
+              "01941400",
+              "01941400",
+              "01941400",
+              "01941400",
+              "01941400",
+              "01941400",
+              "01951401",
+              "ff5c1400",
+              "01951407",
+              "01961400",
+              "4e205500",
+              "00000000"
+            ]
+          },
+          "passed": true
+        }
+      },
+      {
+        "console": {
+          "checks": 26,
+          "errors": [],
+          "metrics": {
+            "cleanup_disabled": true,
+            "display_requirement_met": true,
+            "display_rows": [
+              "MX_DISPLAY raw=01941400 status=OK faults=NONE issue=NONE thermocouple_mC=25250.0000 ambient_mC=20000.0000",
+              "MX_DISPLAY raw=01951401 status=FAULT faults=OPEN_CIRCUIT issue=NONE thermocouple_mC=INVALID ambient_mC=UNQUALIFIED",
+              "MX_DISPLAY raw=ff5c1400 status=OK faults=NONE issue=NONE thermocouple_mC=-10250.0000 ambient_mC=20000.0000"
+            ],
+            "spi_reads": 8
+          },
+          "passed": true
+        },
+        "name": "retry_eagain",
+        "wire": {
+          "checks": 607,
+          "errors": [],
+          "metrics": {
+            "frames": 8,
+            "sampled_bits": 256,
+            "trace_sha256": "42afe6076d06f60ca54959ea046bfba0695aaf31dae052ddb72586b3c9cfd50a",
+            "uart_frames": 37,
+            "wire_words": [
+              "01941400",
+              "01941400",
+              "01941400",
+              "01941400",
+              "01941400",
+              "01941400",
+              "01951401",
+              "ff5c1400"
+            ]
+          },
+          "passed": true
+        }
+      },
+      {
+        "console": {
+          "checks": 26,
+          "errors": [],
+          "metrics": {
+            "cleanup_disabled": true,
+            "display_requirement_met": true,
+            "display_rows": [
+              "MX_DISPLAY raw=01941400 status=OK faults=NONE issue=NONE thermocouple_mC=25250.0000 ambient_mC=20000.0000",
+              "MX_DISPLAY raw=01951401 status=FAULT faults=OPEN_CIRCUIT issue=NONE thermocouple_mC=INVALID ambient_mC=UNQUALIFIED",
+              "MX_DISPLAY raw=ff5c1400 status=OK faults=NONE issue=NONE thermocouple_mC=-10250.0000 ambient_mC=20000.0000"
+            ],
+            "spi_reads": 8
+          },
+          "passed": true
+        },
+        "name": "retry_eintr",
+        "wire": {
+          "checks": 607,
+          "errors": [],
+          "metrics": {
+            "frames": 8,
+            "sampled_bits": 256,
+            "trace_sha256": "42afe6076d06f60ca54959ea046bfba0695aaf31dae052ddb72586b3c9cfd50a",
+            "uart_frames": 37,
+            "wire_words": [
+              "01941400",
+              "01941400",
+              "01941400",
+              "01941400",
+              "01941400",
+              "01941400",
+              "01951401",
+              "ff5c1400"
+            ]
+          },
+          "passed": true
+        }
+      },
+      {
+        "console": {
+          "checks": 26,
+          "errors": [],
+          "metrics": {
+            "cleanup_disabled": true,
+            "display_requirement_met": true,
+            "display_rows": [],
+            "spi_reads": 6
+          },
+          "passed": true
+        },
+        "name": "fatal_zero",
+        "wire": {
+          "checks": 457,
+          "errors": [],
+          "metrics": {
+            "frames": 6,
+            "sampled_bits": 192,
+            "trace_sha256": "74c7fab0b19bc0b5ce1c20382f3b4f6f00ea40284a967da8ebc34232ca6e698a",
+            "uart_frames": 27,
+            "wire_words": [
+              "01941400",
+              "01941400",
+              "01941400",
+              "01941400",
+              "01941400",
+              "01941400"
+            ]
+          },
+          "passed": true
+        }
+      },
+      {
+        "console": {
+          "checks": 26,
+          "errors": [],
+          "metrics": {
+            "cleanup_disabled": true,
+            "display_requirement_met": true,
+            "display_rows": [],
+            "spi_reads": 6
+          },
+          "passed": true
+        },
+        "name": "fatal_partial",
+        "wire": {
+          "checks": 457,
+          "errors": [],
+          "metrics": {
+            "frames": 6,
+            "sampled_bits": 192,
+            "trace_sha256": "74c7fab0b19bc0b5ce1c20382f3b4f6f00ea40284a967da8ebc34232ca6e698a",
+            "uart_frames": 27,
+            "wire_words": [
+              "01941400",
+              "01941400",
+              "01941400",
+              "01941400",
+              "01941400",
+              "01941400"
+            ]
+          },
+          "passed": true
+        }
+      },
+      {
+        "console": {
+          "checks": 26,
+          "errors": [],
+          "metrics": {
+            "cleanup_disabled": true,
+            "display_requirement_met": true,
+            "display_rows": [],
+            "spi_reads": 6
+          },
+          "passed": true
+        },
+        "name": "fatal_eio",
+        "wire": {
+          "checks": 457,
+          "errors": [],
+          "metrics": {
+            "frames": 6,
+            "sampled_bits": 192,
+            "trace_sha256": "74c7fab0b19bc0b5ce1c20382f3b4f6f00ea40284a967da8ebc34232ca6e698a",
+            "uart_frames": 27,
+            "wire_words": [
+              "01941400",
+              "01941400",
+              "01941400",
+              "01941400",
+              "01941400",
+              "01941400"
+            ]
+          },
+          "passed": true
+        }
+      }
+    ],
+    "limits": [
+      "Firmware is explicitly reloaded through the public loader between frames; this is not an autonomous changing-value sensor program.",
+      "The read wrapper changes one application read result, not the kernel driver or physical SPI result.",
+      "Kernel, SPI fixture, utility and toolchain dependencies are reused; guest and wrapper are newly compiled.",
+      "No analog sensor, wall-clock timing, SDF, board or silicon measurement."
+    ],
+    "partial": false
+  },
+  "passed": true
+}

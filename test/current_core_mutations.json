@@ -1,0 +1,78 @@
+{
+  "schema": "buscraft-current-core-review-mutations-v1",
+  "scope": "Nine review survivors on current src/flex_{core,loader,top}.v; finite defect controls, not exhaustive coverage.",
+  "mutations": [
+    {
+      "id": "pc_wraps",
+      "source": "src/flex_core.v",
+      "old": "pc <= pc + 1'b1;",
+      "new": "pc <= {1'b0, pc[6:0] + 7'd1};",
+      "occurrences": 1,
+      "test": "pc_fallthrough_127_faults_without_wrap"
+    },
+    {
+      "id": "jpin_bit9_ignored",
+      "source": "src/flex_core.v",
+      "old": "pc <= {1'b0, instruction[9], instruction[5:0]};",
+      "new": "pc <= {2'b00, instruction[5:0]};",
+      "occurrences": 1,
+      "test": "jpin_uses_high_target_bit"
+    },
+    {
+      "id": "start_after_fault_refused",
+      "source": "src/flex_core.v",
+      "old": "start && !running",
+      "new": "start && !running && !fault",
+      "occurrences": 1,
+      "test": "start_after_fault_executes_fresh_entry"
+    },
+    {
+      "id": "watchdog_frozen_in_pause",
+      "source": "src/flex_core.v",
+      "old": "if (watchdog != 0) watchdog <= watchdog - 1'b1;",
+      "new": "if (watchdog != 0 && !paused) watchdog <= watchdog - 1'b1;",
+      "occurrences": 1,
+      "test": "watchdog_expires_while_paused"
+    },
+    {
+      "id": "snapshot_survives_state_change",
+      "source": "src/flex_loader.v",
+      "old": "diagnostic_present && diagnostic_state == engine_state",
+      "new": "diagnostic_present",
+      "occurrences": 1,
+      "test": "diagnostic_invalidates_on_state_change"
+    },
+    {
+      "id": "snapshot_survives_frames",
+      "source": "src/flex_loader.v",
+      "old": "diagnostic_present_next = 1'b0;",
+      "new": "diagnostic_present_next = diagnostic_current;",
+      "occurrences": 4,
+      "test": "diagnostic_invalidates_on_nonread_frame"
+    },
+    {
+      "id": "readback_unmasked_after_clear",
+      "source": "src/flex_core.v",
+      "old": "program_read_valid ? instruction : 16'd0",
+      "new": "instruction",
+      "occurrences": 1,
+      "test": "clear_masks_nonzero_program_readback"
+    },
+    {
+      "id": "self_conflict_unchecked",
+      "source": "src/flex_top.v",
+      "old": "if (left < right && proposed[left*4 + 3] &&",
+      "new": "if (1'b0 && left < right && proposed[left*4 + 3] &&",
+      "occurrences": 1,
+      "test": "duplicate_self_output_ownership_is_rejected"
+    },
+    {
+      "id": "enable_low_keeps_running",
+      "source": "src/flex_core.v",
+      "old": "end else if (!enable) begin\n            reset_execution;",
+      "new": "end else if (!enable) begin\n            // MUTANT: retain execution state.",
+      "occurrences": 1,
+      "test": "enable_low_stops_execution_until_new_start"
+    }
+  ]
+}

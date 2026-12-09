@@ -1,0 +1,372 @@
+{
+  "status": "passed",
+  "acceptance_sha256": "0f51bb317ec740159ab37f125556382616d49257468b1351a4b11b50386689af",
+  "kind": "discrete sender timing sweep at the E64 nominal 19,200 digital profile",
+  "physical_measurement": false,
+  "sdf_applied": false,
+  "primary_swept_points": 28,
+  "primary_swept_outcomes": {
+    "pass": 11,
+    "silent-crc-valid": 17
+  },
+  "primary_nominal_recoveries": 17,
+  "primary_pin_sha256": "ca372a38c5a9e97462a81b5a254c937df3b98e8b3172b90782928a97762ad589",
+  "primary_points": [
+    {
+      "name": "faster-2082",
+      "status": "pass",
+      "clocks_per_bit": 2082,
+      "sender_baud": 19212.29586935639,
+      "sender_baud_deviation_from_fixture_percent": 0.04803073967338811,
+      "inserted_gap_us": 0.0,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": 2058637501
+    },
+    {
+      "name": "faster-2081",
+      "status": "pass",
+      "clocks_per_bit": 2081,
+      "sender_baud": 19221.528111484862,
+      "sender_baud_deviation_from_fixture_percent": 0.09610764055743015,
+      "inserted_gap_us": 0.0,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": 2060837501
+    },
+    {
+      "name": "faster-2080",
+      "status": "pass",
+      "clocks_per_bit": 2080,
+      "sender_baud": 19230.76923076923,
+      "sender_baud_deviation_from_fixture_percent": 0.14423076923077982,
+      "inserted_gap_us": 0.0,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": 2063037501
+    },
+    {
+      "name": "faster-2073",
+      "status": "pass",
+      "clocks_per_bit": 2073,
+      "sender_baud": 19295.70670525808,
+      "sender_baud_deviation_from_fixture_percent": 0.4823926676314594,
+      "inserted_gap_us": 0.0,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": 2078437501
+    },
+    {
+      "name": "faster-2069",
+      "status": "pass",
+      "clocks_per_bit": 2069,
+      "sender_baud": 19333.011116481393,
+      "sender_baud_deviation_from_fixture_percent": 0.6766553890768412,
+      "inserted_gap_us": 0.0,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": 2087237501
+    },
+    {
+      "name": "faster-2068",
+      "status": "pass",
+      "clocks_per_bit": 2068,
+      "sender_baud": 19342.35976789168,
+      "sender_baud_deviation_from_fixture_percent": 0.725338491295946,
+      "inserted_gap_us": 0.0,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": 2089437501
+    },
+    {
+      "name": "faster-2067",
+      "status": "pass",
+      "clocks_per_bit": 2067,
+      "sender_baud": 19351.717464925012,
+      "sender_baud_deviation_from_fixture_percent": 0.7740686985969969,
+      "inserted_gap_us": 0.0,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": 2091637501
+    },
+    {
+      "name": "faster-2066",
+      "status": "silent-crc-valid",
+      "clocks_per_bit": 2066,
+      "sender_baud": 19361.08422071636,
+      "sender_baud_deviation_from_fixture_percent": 0.8228460793804349,
+      "inserted_gap_us": 0.0,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": null
+    },
+    {
+      "name": "faster-2065",
+      "status": "silent-crc-valid",
+      "clocks_per_bit": 2065,
+      "sender_baud": 19370.46004842615,
+      "sender_baud_deviation_from_fixture_percent": 0.8716707021791725,
+      "inserted_gap_us": 0.0,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": null
+    },
+    {
+      "name": "faster-2062",
+      "status": "silent-crc-valid",
+      "clocks_per_bit": 2062,
+      "sender_baud": 19398.642095053347,
+      "sender_baud_deviation_from_fixture_percent": 1.0184287099902933,
+      "inserted_gap_us": 0.0,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": null
+    },
+    {
+      "name": "slower-2084",
+      "status": "pass",
+      "clocks_per_bit": 2084,
+      "sender_baud": 19193.857965451054,
+      "sender_baud_deviation_from_fixture_percent": -0.04798464491362342,
+      "inserted_gap_us": 0.0,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": 2054237501
+    },
+    {
+      "name": "slower-2085",
+      "status": "pass",
+      "clocks_per_bit": 2085,
+      "sender_baud": 19184.65227817746,
+      "sender_baud_deviation_from_fixture_percent": -0.09592326139088447,
+      "inserted_gap_us": 0.0,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": 2052037501
+    },
+    {
+      "name": "slower-2086",
+      "status": "silent-crc-valid",
+      "clocks_per_bit": 2086,
+      "sender_baud": 19175.455417066154,
+      "sender_baud_deviation_from_fixture_percent": -0.14381591562799834,
+      "inserted_gap_us": 0.0,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": null
+    },
+    {
+      "name": "slower-2087",
+      "status": "silent-crc-valid",
+      "clocks_per_bit": 2087,
+      "sender_baud": 19166.267369429803,
+      "sender_baud_deviation_from_fixture_percent": -0.1916626736942928,
+      "inserted_gap_us": 0.0,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": null
+    },
+    {
+      "name": "slower-2093",
+      "status": "silent-crc-valid",
+      "clocks_per_bit": 2093,
+      "sender_baud": 19111.323459149546,
+      "sender_baud_deviation_from_fixture_percent": -0.4777830864787336,
+      "inserted_gap_us": 0.0,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": null
+    },
+    {
+      "name": "slower-2104",
+      "status": "silent-crc-valid",
+      "clocks_per_bit": 2104,
+      "sender_baud": 19011.406844106463,
+      "sender_baud_deviation_from_fixture_percent": -0.9980988593155882,
+      "inserted_gap_us": 0.0,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": null
+    },
+    {
+      "name": "gap-80",
+      "status": "pass",
+      "clocks_per_bit": 2083,
+      "sender_baud": 19203.072491598658,
+      "sender_baud_deviation_from_fixture_percent": 0.0,
+      "inserted_gap_us": 2.0,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": 2054437501
+    },
+    {
+      "name": "gap-160",
+      "status": "pass",
+      "clocks_per_bit": 2083,
+      "sender_baud": 19203.072491598658,
+      "sender_baud_deviation_from_fixture_percent": 0.0,
+      "inserted_gap_us": 4.0,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": 2052437501
+    },
+    {
+      "name": "gap-190",
+      "status": "silent-crc-valid",
+      "clocks_per_bit": 2083,
+      "sender_baud": 19203.072491598658,
+      "sender_baud_deviation_from_fixture_percent": 0.0,
+      "inserted_gap_us": 4.75,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": null
+    },
+    {
+      "name": "gap-198",
+      "status": "silent-crc-valid",
+      "clocks_per_bit": 2083,
+      "sender_baud": 19203.072491598658,
+      "sender_baud_deviation_from_fixture_percent": 0.0,
+      "inserted_gap_us": 4.95,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": null
+    },
+    {
+      "name": "gap-200",
+      "status": "silent-crc-valid",
+      "clocks_per_bit": 2083,
+      "sender_baud": 19203.072491598658,
+      "sender_baud_deviation_from_fixture_percent": 0.0,
+      "inserted_gap_us": 5.0,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": null
+    },
+    {
+      "name": "gap-202",
+      "status": "silent-crc-valid",
+      "clocks_per_bit": 2083,
+      "sender_baud": 19203.072491598658,
+      "sender_baud_deviation_from_fixture_percent": 0.0,
+      "inserted_gap_us": 5.05,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": null
+    },
+    {
+      "name": "gap-204",
+      "status": "silent-crc-valid",
+      "clocks_per_bit": 2083,
+      "sender_baud": 19203.072491598658,
+      "sender_baud_deviation_from_fixture_percent": 0.0,
+      "inserted_gap_us": 5.1,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": null
+    },
+    {
+      "name": "gap-206",
+      "status": "silent-crc-valid",
+      "clocks_per_bit": 2083,
+      "sender_baud": 19203.072491598658,
+      "sender_baud_deviation_from_fixture_percent": 0.0,
+      "inserted_gap_us": 5.15,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": null
+    },
+    {
+      "name": "gap-210",
+      "status": "silent-crc-valid",
+      "clocks_per_bit": 2083,
+      "sender_baud": 19203.072491598658,
+      "sender_baud_deviation_from_fixture_percent": 0.0,
+      "inserted_gap_us": 5.25,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": null
+    },
+    {
+      "name": "gap-220",
+      "status": "silent-crc-valid",
+      "clocks_per_bit": 2083,
+      "sender_baud": 19203.072491598658,
+      "sender_baud_deviation_from_fixture_percent": 0.0,
+      "inserted_gap_us": 5.5,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": null
+    },
+    {
+      "name": "gap-400",
+      "status": "silent-crc-valid",
+      "clocks_per_bit": 2083,
+      "sender_baud": 19203.072491598658,
+      "sender_baud_deviation_from_fixture_percent": 0.0,
+      "inserted_gap_us": 10.0,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": null
+    },
+    {
+      "name": "gap-45826",
+      "status": "silent-crc-valid",
+      "clocks_per_bit": 2083,
+      "sender_baud": 19203.072491598658,
+      "sender_baud_deviation_from_fixture_percent": 0.0,
+      "inserted_gap_us": 1145.65,
+      "crc_engine_raised_verdict": true,
+      "reply_delay_ps": null
+    }
+  ],
+  "tested_boundaries": {
+    "faster": {
+      "last_passing": {
+        "name": "faster-2067",
+        "status": "pass",
+        "clocks_per_bit": 2067,
+        "sender_baud": 19351.717464925012,
+        "sender_baud_deviation_from_fixture_percent": 0.7740686985969969,
+        "inserted_gap_us": 0.0,
+        "crc_engine_raised_verdict": true,
+        "reply_delay_ps": 2091637501
+      },
+      "first_failing": {
+        "name": "faster-2066",
+        "status": "silent-crc-valid",
+        "clocks_per_bit": 2066,
+        "sender_baud": 19361.08422071636,
+        "sender_baud_deviation_from_fixture_percent": 0.8228460793804349,
+        "inserted_gap_us": 0.0,
+        "crc_engine_raised_verdict": true,
+        "reply_delay_ps": null
+      }
+    },
+    "slower": {
+      "last_passing": {
+        "name": "slower-2085",
+        "status": "pass",
+        "clocks_per_bit": 2085,
+        "sender_baud": 19184.65227817746,
+        "sender_baud_deviation_from_fixture_percent": -0.09592326139088447,
+        "inserted_gap_us": 0.0,
+        "crc_engine_raised_verdict": true,
+        "reply_delay_ps": 2052037501
+      },
+      "first_failing": {
+        "name": "slower-2086",
+        "status": "silent-crc-valid",
+        "clocks_per_bit": 2086,
+        "sender_baud": 19175.455417066154,
+        "sender_baud_deviation_from_fixture_percent": -0.14381591562799834,
+        "inserted_gap_us": 0.0,
+        "crc_engine_raised_verdict": true,
+        "reply_delay_ps": null
+      }
+    },
+    "gap": {
+      "last_passing": {
+        "name": "gap-160",
+        "status": "pass",
+        "clocks_per_bit": 2083,
+        "sender_baud": 19203.072491598658,
+        "sender_baud_deviation_from_fixture_percent": 0.0,
+        "inserted_gap_us": 4.0,
+        "crc_engine_raised_verdict": true,
+        "reply_delay_ps": 2052437501
+      },
+      "first_failing": {
+        "name": "gap-190",
+        "status": "silent-crc-valid",
+        "clocks_per_bit": 2083,
+        "sender_baud": 19203.072491598658,
+        "sender_baud_deviation_from_fixture_percent": 0.0,
+        "inserted_gap_us": 4.75,
+        "crc_engine_raised_verdict": true,
+        "reply_delay_ps": null
+      }
+    }
+  },
+  "boundary_windows_per_model": 11,
+  "boundary_pin_rows_per_model": 3909,
+  "boundary_pin_sha256": "4e6aa0639c5b353fef954144c748e9ec69568f467d5e1feb6249565f564886c4",
+  "boundary_pin_captures_identical": true,
+  "frozen_netlist_sha256": "c317725c4ce3e4a1f6edc17c7be701c05ed2a07f5564078b03c6fd2144cc5680",
+  "prior_nominal_reply_delay_ps": 2056437501,
+  "nominal_gap_insertion_seam": "between sixth request byte and first CRC byte",
+  "scope": "0x0120 timing sweep, 0x0121 nominal cross-check, functional exact final gates"
+}

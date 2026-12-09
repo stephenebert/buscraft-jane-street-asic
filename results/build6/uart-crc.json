@@ -1,0 +1,140 @@
+{
+  "baseline_rx": {
+    "5M-offset": [
+      672,
+      672
+    ],
+    "6.66667M-offset": [
+      672,
+      672
+    ],
+    "10M-offset": [
+      672,
+      672
+    ],
+    "13.3333M-offset": [
+      672,
+      672
+    ],
+    "20M-offset": [
+      579,
+      672
+    ],
+    "40M-offset": [
+      580,
+      672
+    ],
+    "5M-matched": [
+      189,
+      189
+    ],
+    "6.66667M-matched": [
+      189,
+      189
+    ],
+    "10M-matched": [
+      189,
+      189
+    ],
+    "13.3333M-matched": [
+      189,
+      189
+    ],
+    "20M-matched": [
+      189,
+      189
+    ],
+    "40M-matched": [
+      189,
+      189
+    ],
+    "50M-faster-peer": [
+      24,
+      189
+    ]
+  },
+  "uart16": {
+    "unannotated": {
+      "matched": 63,
+      "offset": 224,
+      "bad_stop": 41,
+      "tx_decodes": 54
+    },
+    "rtl": {
+      "matched": 1024,
+      "offset": 2048,
+      "bad_stop": 1536,
+      "tx_decodes": 2304
+    },
+    "nom_fast_1p32V_m40C": {
+      "matched": 63,
+      "offset": 224,
+      "bad_stop": 41,
+      "tx_decodes": 54
+    },
+    "nom_typ_1p20V_25C": {
+      "matched": 63,
+      "offset": 224,
+      "bad_stop": 41,
+      "tx_decodes": 54
+    },
+    "nom_slow_1p08V_125C": {
+      "matched": 63,
+      "offset": 224,
+      "bad_stop": 41,
+      "tx_decodes": 54
+    }
+  },
+  "timed_uart16": {
+    "matched": 189,
+    "offset": 672,
+    "bad_stop": 123,
+    "tx_decodes": 162
+  },
+  "crc": {
+    "rtl-350000": {
+      "aborts": 44,
+      "retries": 44,
+      "release_max_ps": 222499,
+      "min_setup_ps": 183751,
+      "min_hold_ps": 447499,
+      "negative_controls_rejected": 3
+    },
+    "rtl-1600000": {
+      "aborts": 44,
+      "retries": 44,
+      "release_max_ps": 222499,
+      "min_setup_ps": 1433751,
+      "min_hold_ps": 1697499,
+      "negative_controls_rejected": 3
+    },
+    "nom_fast_1p32V_m40C": {
+      "aborts": 44,
+      "retries": 44,
+      "release_max_ps": 224559,
+      "min_setup_ps": 182191,
+      "min_hold_ps": 449559,
+      "negative_controls_rejected": 3
+    },
+    "nom_typ_1p20V_25C": {
+      "aborts": 44,
+      "retries": 44,
+      "release_max_ps": 225639,
+      "min_setup_ps": 181411,
+      "min_hold_ps": 450639,
+      "negative_controls_rejected": 3
+    },
+    "nom_slow_1p08V_125C": {
+      "aborts": 44,
+      "retries": 44,
+      "release_max_ps": 227549,
+      "min_setup_ps": 180011,
+      "min_hold_ps": 452549,
+      "negative_controls_rejected": 3
+    }
+  },
+  "negative_checks": {
+    "uart": 15,
+    "crc": 15
+  }
+}

@@ -1,0 +1,25 @@
+Immediate retry on frozen Build 7, Linux 7.3.8
+==============================================
+Use the same Linux kernel images, compiled virtual I2C adapter module, target
+and watcher programs, public loader, I2C bench and QEMU settings as the prior
+7.3.8 study. Repeat DS1621 and LM77 with ENXIO and EREMOTEIO, both stock
+and locally patched, each on RTL and hosted functional gates. Sixteen boots.
+Change only the guest's read schedule. All 12 sysfs calls wait >= 8.1 guest
+seconds except call 9, which must begin < 100 guest ms after call 8 finished.
+
+Firmware chooses faults by the number of marked wire reads. It withholds the
+acknowledgment on marked read 8. The immediate retry (sysfs call 9) should
+return the cached number on stock with no new transfer and no new alarm.
+Patched should raise the error on call 8, then read fresh 28/32 C on call 9.
+Mark only the first temperature-register access of each guest phase. A second
+LM77 access for alarm bits is auxiliary. Count every transfer in each phase.
+
+Avoid assuming that a software call corresponds to a pin event. The existing
+firmware delays a bit on marked wire read 10. Expect that alarm at sysfs
+call 11 for stock and call 10 for patched, and a final clean value on both.
+Require pin-for-pin match with the entire 11-measurement prior record for
+stock and with the first 11 measurements of the patched run. Check the last
+additional patched transaction group against a prior normal group with an
+independent time offset. Verify no alarm on the extra read. The watcher can
+see the missing ACK, not the application's cached reread. Simulation pauses
+between requests. No wall-clock bus timeout or cache snooping claim.

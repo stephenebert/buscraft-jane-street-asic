@@ -1,0 +1,8 @@
+; Finite input-only preparation sampler. CPU preloads X = sample_count - 1.
+.program mcp23017_measurement
+; GPIO and IN width are patched in a private copy before loading.
+wait 1 gpio 2
+sample:
+in pins, 8
+jmp x-- sample
+irq wait 0 rel

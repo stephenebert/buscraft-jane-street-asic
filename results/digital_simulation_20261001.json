@@ -1,0 +1,93 @@
+{
+  "schema": "fresh-digital-simulation-v1",
+  "status": "passed",
+  "recorded_at_utc": "2026-10-02T06:48:21.486147+00:00",
+  "source_commit": "ece77901fe1f374e26e8b177ab4c9cb2601054d1",
+  "reviewer_command": "./demo/reviewer/run.sh --output build/digital-reviewer-20261001",
+  "reviewer_report": {
+    "path": "build/digital-reviewer-20261001/result/report.json",
+    "sha256": "c8de72d274dd2741eeb0dcf893644e2ee553b98497a68e0d77c5362ab7ede1a5"
+  },
+  "reviewer_page": {
+    "path": "build/digital-reviewer-20261001/result/index.html",
+    "sha256": "6a41eba4ac8fe1e40ddd1166f3ea4b4200019feae49dcd26a8b95a76d68fd17a"
+  },
+  "reviewer_elapsed_seconds": 350.342000201,
+  "independent_audit": {
+    "path": "build/digital-reviewer-audit-20261001/report.json",
+    "sha256": "132bdef9e9d4c639c3074636c6e7df381d9e5b3c1d80fce812f93eae6f804401"
+  },
+  "independent_audit_summary": {
+    "source_files": 575,
+    "evidence_checks_passed": 1698,
+    "manifest_reports": 13,
+    "eeprom_traces_identical": 18,
+    "spi_uart_observations_identical": 23,
+    "prior_result_directory": "build/reset-reviewer-01/result"
+  },
+  "reset_receipt": {
+    "path": "build/digital-reset-20261001/receipt.json",
+    "sha256": "5ea1bec9f086e5171ab51c013283f78b467d4813f904d2a5a632af763f6f1b13"
+  },
+  "reset_report": {
+    "path": "build/digital-reset-20261001/output/reset-check/report.json",
+    "sha256": "52b4130c872c860472f3cef621b5889fc245614681f09dee142df09a0fab8d41"
+  },
+  "results": {
+    "eeprom_cases_passed": 18,
+    "native_driver_source_checks_passed": 68,
+    "independently_decoded_eeprom_cases": 18,
+    "fixed_model_comparisons_passed": 8,
+    "old_driver_busy_case": "expected driver error reproduced",
+    "fixed_driver_busy_case": "successful read of CA reproduced",
+    "early_ack_and_stale_choice": "expected rejections reproduced",
+    "spi_main_cases": 8192,
+    "spi_positive_control_cases": 2048,
+    "spi_altered_input_controls": 8,
+    "spi_repaired_program_cases_passed": 2048,
+    "spi_formal_and_control_outcomes": "passed under declared model and assumptions",
+    "uart_main_cases": 51536,
+    "uart_repair_and_fault_controls": "passed expected-outcome checks",
+    "reset_full_matrix": {
+      "cases": 24,
+      "checks": 898
+    },
+    "reset_default_sdk": {
+      "cases": 2,
+      "checks": 42
+    }
+  },
+  "runtime": {
+    "local_cpu_only": true,
+    "ssh_used": false,
+    "gpu_used": false,
+    "platform": "linux/arm64",
+    "experiment_network": "none",
+    "source_mount": "read-only",
+    "root_filesystem": "read-only",
+    "reviewer_image_id": "sha256:2fbd68977bceccd743a0b95d69bd5724f2841938afe0c20fb9c6ffbaf9f6c003",
+    "prior_reviewer_image_id": "sha256:1b4f09437ff5faf6971f4a226018a885865dfd6188e0e9a7a882c35ee64f155f",
+    "identical_runtime_filesystem_layers": 11
+  },
+  "reset_launcher_notes": {
+    "prior_launcher_errors": "Two container setup errors preserved; simulation did not run in either. No source changes were made to resolve them.",
+    "prior_version_probe_error": "First compiler version probe omitted temporary writable mount; second probe passed. This was separate from successful simulation."
+  },
+  "physical_flow_rerun": false,
+  "prior_hosted_qualification": {
+    "path": "results/hosted_ci_retry_20261001.json",
+    "sha256": "608fc819cdb23a0e44e570bc08cd5665a077ff4b55c741a1048e8a9099a513fd"
+  },
+  "source_or_test_changes": false,
+  "unrelated_work_unchanged": true,
+  "github_jobs_started": false,
+  "pushed": false,
+  "published": false,
+  "hardware_accessed": false,
+  "limits": [
+    "Finite ideal digital simulation and the existing bounded formal argument; not a manufactured-chip, analog, pad, metastability, jitter or SDF measurement.",
+    "Tests include deliberately failing drivers and firmware; passing means their expected failures/rejections were observed.",
+    "Same laptop and cached pinned runtime layers; this is fresh execution, not independent hardware or a different tool implementation.",
+    "Prior source-bound physical evidence was not rerun or relabeled. No originality, productivity or selection probability is established by this repeat."
+  ]
+}

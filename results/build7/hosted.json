@@ -1,0 +1,107 @@
+{
+  "actions_restored": true,
+  "commit": "d4c9104f1636c4fc74d7002ef7b7c588ccdb73af",
+  "design_files": {
+    "gds": "e78b4d526c188e595c1aa1e722666aac03565aac6b23e15ba6bee7288bf782f4",
+    "lef": "5bd32c6bf9fa79c8c0bea040222766c6fe0fceed8129d1b8efc272c209e78418",
+    "v": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a"
+  },
+  "exact_final_netlist": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "gds_equal_except_timestamps": true,
+  "macro_supply_connections": {
+    "engines[0].core.sram_store.imem": {
+      "VDD!": "VPWR",
+      "VDDARRAY!": "VPWR",
+      "VSS!": "VGND"
+    },
+    "engines[1].core.sram_store.imem": {
+      "VDD!": "VPWR",
+      "VDDARRAY!": "VPWR",
+      "VSS!": "VGND"
+    },
+    "engines[2].core.sram_store.imem": {
+      "VDD!": "VPWR",
+      "VDDARRAY!": "VPWR",
+      "VSS!": "VGND"
+    },
+    "engines[3].core.sram_store.imem": {
+      "VDD!": "VPWR",
+      "VDDARRAY!": "VPWR",
+      "VSS!": "VGND"
+    },
+    "shared_memory.dmem": {
+      "VDD!": "VPWR",
+      "VDDARRAY!": "VPWR",
+      "VSS!": "VGND"
+    }
+  },
+  "matching_foundry_files": 12,
+  "matching_repair": {
+    "input_views": {
+      "def": "a2a38ab6c1a0552b3ce83e012e2c0383d5d1bdac9853e417bc6f5d6c9579c505",
+      "nl": "21ba4d579a03c82dc703c05ca255d67f1b561771b6616ea485d34f0eb6f61fd0",
+      "odb": "f68d9437a37d700ca67f22b01cfd32305dd68004420980eb211e4f03b60e2d1c"
+    },
+    "outputs": {
+      "improved.def": "100f61b69cb21276b8ebfa973ee3dd5a9ae1a67f66806460e8e237c4ad84898f",
+      "improved.odb": "489c8f1e4c545bcbe57b83e7955f711001697b93266a1ace10852b169edce845",
+      "improved.v": "fcad7b284d09b577b2972243810ce5134edacb608b90e2d2fd7cc4baac3e855a"
+    }
+  },
+  "named_signal_buffers": {
+    "DataIso_": 80,
+    "Direct_": 3,
+    "Status_": 12
+  },
+  "precheck_markers": {
+    "drc_pin_label_purposes_overlapping_drawing.xml": 0,
+    "drc_sg13cmos5l.xml": 0,
+    "drc_zero_area.xml": 0
+  },
+  "prechecks": 10,
+  "prior_proof_matches_hosted_inputs": true,
+  "proof_receipt_sha256": "528ee3115b359ade4856f913a36d75d3922a95e41f7bad164a1eeaadaaa4b775",
+  "run": "https://github.com/stephenebert/buscraft/actions/runs/47674780883",
+  "scope": "A private hosted rebuild of the four-engine prototype. The local proof stops at the SRAM interfaces. Simulation includes no physical bench measurements.",
+  "three_sdfs_equal_except_date": true,
+  "timing": {
+    "fast_1p32V_m40C": {
+      "deadline_margin_ns": 17.13176,
+      "full_chip_fixed_io_hold_ns": 0.149471,
+      "full_chip_fixed_io_setup_ns": 5.860851,
+      "hold_slack_ns": 0.14947121741176142,
+      "input_output_slacks_ns": {
+        "input": 9.581144,
+        "output": 7.550616
+      },
+      "response_bound_ns": 82.86824,
+      "setup_slack_ns": 7.86085174758546
+    },
+    "slow_1p08V_125C": {
+      "deadline_margin_ns": 13.763463999999999,
+      "full_chip_fixed_io_hold_ns": 0.706066,
+      "full_chip_fixed_io_setup_ns": 0.386967,
+      "hold_slack_ns": 0.7060658924045089,
+      "input_output_slacks_ns": {
+        "input": 9.181021,
+        "output": 4.582443
+      },
+      "response_bound_ns": 86.236536,
+      "setup_slack_ns": 2.3869671359542517
+    },
+    "typ_1p20V_25C": {
+      "deadline_margin_ns": 15.912751999999998,
+      "full_chip_fixed_io_hold_ns": 0.349362,
+      "full_chip_fixed_io_setup_ns": 3.807007,
+      "hold_slack_ns": 0.3493615495782873,
+      "input_output_slacks_ns": {
+        "input": 9.436808,
+        "output": 6.475944
+      },
+      "response_bound_ns": 84.087248,
+      "setup_slack_ns": 5.807007483680554
+    }
+  },
+  "top": "tt_um_stephen_ebert_flex6",
+  "verified_files": 45
+}

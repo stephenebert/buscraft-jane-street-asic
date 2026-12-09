@@ -1,0 +1,10 @@
+[
+  {
+    "title": "MicroPython standard stdin/stdout stream API (source review, not board firmware identity)",
+    "revision": "a129b2fba1a3348088c94d0462eef16d20874dea",
+    "path": "shared/runtime/sys_stdio_mphal.c",
+    "url": "https://raw.githubusercontent.com/micropython/micropython/a129b2fba1a3348088c94d0462eef16d20874dea/shared/runtime/sys_stdio_mphal.c",
+    "sha256": "03815a619f63a28a5a6cc25380b0a5df7f6e2865a8a14cf8b24305ae6dfc2828",
+    "finding": "stdio method table includes write/readline and no flush; stdout is unbuffered."
+  }
+]

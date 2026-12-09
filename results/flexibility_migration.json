@@ -1,0 +1,101 @@
+{
+  "components": {
+    "board": {
+      "manifest": {
+        "path": "results/flexibility_migration_evidence/board/manifest.json",
+        "sha256": "889a32230298d42bb2a2b9b6d3bc07133fa936f4bdb38100e1b951f06371879a"
+      },
+      "summary": {
+        "path": "results/flexibility_migration_board.json",
+        "sha256": "62742a98072d7b27c7d2c950c7ce62c8c598e9b69a9bd90d94bf66c29bafcadd"
+      }
+    },
+    "linux": {
+      "manifest": {
+        "path": "results/flexibility_migration_evidence/linux/manifest.json",
+        "sha256": "5fc14460498f5da0762a88581a3e79e3b9b7b511a873dd9aa40463e1ce70aabc"
+      },
+      "summary": {
+        "path": "results/flexibility_migration_linux.json",
+        "sha256": "4c1e0ff400ed59a006477662a4257f14ba25371104307ff18677664b0a2477b1"
+      }
+    },
+    "reviewer": {
+      "manifest": {
+        "path": "results/flexibility_migration_evidence/reviewer/manifest.json",
+        "sha256": "ee85b8a06ce443027edfc9f5afdf331683745b387047f07d87e0a4ed9a75c4b2"
+      },
+      "summary": {
+        "path": "results/flexibility_migration_reviewer.json",
+        "sha256": "475bebe97c679cce398c8f289857c48ff8c8ad240d7b04f8fba4874d1527773a"
+      }
+    },
+    "timing": {
+      "manifest": {
+        "path": "results/flexibility_migration_evidence/timing/manifest.json",
+        "sha256": "601117eb902e00b150b8f7af68f7269d58276f70bbdd402f45f3e1d7f869279c"
+      },
+      "summary": {
+        "path": "results/flexibility_migration_timing.json",
+        "sha256": "ebb1bd3acb0318451749e8fee3198489111c70ed31bb81cb8a8829a2cbca59a5"
+      }
+    }
+  },
+  "engines": [
+    0,
+    1
+  ],
+  "hardware_profile": "flex-v2",
+  "limitations": [
+    "These are digital simulations and controller tests, not physical board or silicon measurements.",
+    "The clean committed reviewer checkout reused pinned cached runtime layers; Linux reused the retained kernel and driver modules.",
+    "Retained physical qualification is tied to identical RTL by hashes; physical design was not rerun during migration.",
+    "Linux matrices exercise each engine separately; concurrent applications are not established by those matrices.",
+    "The legacy host-assisted deadline measurements do not transfer to the candidate three-exchange transport.",
+    "Main submission RTL, info.yaml, publication state and Google document are not promoted by this migration."
+  ],
+  "physical_binding": {
+    "hardware_profile": "flex-v2",
+    "manifest_sha256": "d51507f26c15390210ec30518bf549d382f92f80fbb566eed292e0710de7aee7",
+    "rerun": false,
+    "retained_artifacts_verified": 59,
+    "rtl_sha256": {
+      "experiments/flexibility/rtl/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+      "experiments/flexibility/rtl/flex_loader.v": "4556dc4d8e4946fca0c967f9bc4947cf2b5b91e08541cda28c7eb6ae585b659c",
+      "experiments/flexibility/rtl/flex_top.v": "790f28557f54be22a43e61c9b57b1cc773017ed632da00a90fe52e995a6b9495"
+    },
+    "scope": "Binds unchanged RTL to retained extracted timing and official precheck. No new layout, SDF or silicon test.",
+    "summary_sha256": "db5def93da07c81ffc4acb5afb8d17ec801bbb4e3597604e97a4f2ad8c896123"
+  },
+  "qualified_rtl_sha256": {
+    "experiments/flexibility/rtl/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+    "experiments/flexibility/rtl/flex_loader.v": "4556dc4d8e4946fca0c967f9bc4947cf2b5b91e08541cda28c7eb6ae585b659c",
+    "experiments/flexibility/rtl/flex_top.v": "790f28557f54be22a43e61c9b57b1cc773017ed632da00a90fe52e995a6b9495"
+  },
+  "archived_summary_sha256": "7479aeb0d1272901ab67fbfe643789fa5986ee17ae9eb5f2f1efdccaf12c3323",
+  "release": {
+    "accepted_main_preserved": "c23ef8aecb6926b8cb5cf50fa44df7f374e9a855",
+    "reviewer_source_commit": "0308298d1332ed24d6277cc482996894620f365e",
+    "submission_top_promoted": false,
+    "visibility_requirement": "private"
+  },
+  "reproduction": {
+    "fresh_dependency_install": false,
+    "guide": "docs/flex-migration.md",
+    "integrity_command": "python3 tools/check_flex_migration_evidence.py",
+    "reviewer_command": "./demo/reviewer/run.sh --hardware-profile flex-v2 --output build/flex-reviewer-local"
+  },
+  "results": {
+    "linux_candidate_boots": 18,
+    "manual_and_continuous_board_runs": 6,
+    "ocaml_profiles_checked": 3,
+    "race_window_boots": 30,
+    "recipe_histories": 1920,
+    "reviewer_chapters": 6,
+    "timing_analyzed_cases": 288,
+    "timing_public_pin_replays": 256
+  },
+  "schema": "flexibility-migration-v1",
+  "scope": "Board and Linux adapters, program/timing tools and reviewer demonstrations migrated to the unchanged two-engine candidate RTL.",
+  "status": "passed"
+}

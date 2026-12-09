@@ -1,0 +1,2399 @@
+{
+  "status": "passed",
+  "schema_version": 1,
+  "scope": "Independent public-loader and external-pin RTL replay of compact repeated-service I2C programs",
+  "contract": {
+    "core_hz": 20000000,
+    "scl_hz": 100000,
+    "sda": 0,
+    "scl": 1,
+    "alert": 2,
+    "host_actions_after_start": 0,
+    "expected_values": "Fixed protocol constants; no software ISA observations used",
+    "external_phase": "Pins.cycle applies external edges at the falling core edge, 25ns before the next rising edge",
+    "alert_latency": "Actual external read-address ACK rise to settled rising-edge ALERT release; expected6.5 clocks within2..8"
+  },
+  "cases": [
+    {
+      "id": "strict-repeated-service",
+      "initial_alert": 1,
+      "transactions": [
+        {
+          "target_acks": [
+            0,
+            0,
+            0
+          ],
+          "read_bytes": [
+            12,
+            129
+          ],
+          "controller_acks": [
+            0,
+            1
+          ],
+          "alert_before": 1,
+          "alert_during_read": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alert_after": 1,
+          "read_ack_rise_cycle": 6258,
+          "read_ack_rise_half_cycle": 12515,
+          "alert_clear_cycle": null,
+          "alert_latency_clocks": null,
+          "running": true,
+          "fault": false,
+          "done": false,
+          "sda_released": true
+        },
+        {
+          "target_acks": [
+            0,
+            0,
+            0
+          ],
+          "read_bytes": [
+            36,
+            4
+          ],
+          "controller_acks": [
+            0,
+            1
+          ],
+          "alert_before": 1,
+          "alert_during_read": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alert_after": 1,
+          "read_ack_rise_cycle": 16058,
+          "read_ack_rise_half_cycle": 32115,
+          "alert_clear_cycle": null,
+          "alert_latency_clocks": null,
+          "running": true,
+          "fault": false,
+          "done": false,
+          "sda_released": true
+        },
+        {
+          "target_acks": [
+            0,
+            0,
+            0
+          ],
+          "read_bytes": [
+            12,
+            129
+          ],
+          "controller_acks": [
+            0,
+            1
+          ],
+          "alert_before": 1,
+          "alert_during_read": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alert_after": 1,
+          "read_ack_rise_cycle": 25758,
+          "read_ack_rise_half_cycle": 51515,
+          "alert_clear_cycle": null,
+          "alert_latency_clocks": null,
+          "running": true,
+          "fault": false,
+          "done": false,
+          "sda_released": true
+        }
+      ],
+      "running": true,
+      "fault": false,
+      "done": false,
+      "loader_error": false,
+      "sda_released": true,
+      "alert": 1,
+      "safe_open_drain": true,
+      "violations": [],
+      "alert_transitions": [
+        {
+          "cycle": 526,
+          "value": 1
+        }
+      ],
+      "stalls": [],
+      "total_core_clocks": 29757
+    },
+    {
+      "id": "strict-pointer2-rejected",
+      "initial_alert": 1,
+      "transactions": [
+        {
+          "target_acks": [
+            0,
+            1,
+            1
+          ],
+          "read_bytes": [
+            255,
+            255
+          ],
+          "controller_acks": [
+            0,
+            1
+          ],
+          "alert_before": 1,
+          "alert_during_read": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alert_after": 1,
+          "read_ack_rise_cycle": 6258,
+          "read_ack_rise_half_cycle": 12515,
+          "alert_clear_cycle": null,
+          "alert_latency_clocks": null,
+          "running": false,
+          "fault": true,
+          "done": false,
+          "sda_released": true
+        }
+      ],
+      "running": false,
+      "fault": true,
+      "done": false,
+      "loader_error": false,
+      "sda_released": true,
+      "alert": 1,
+      "safe_open_drain": true,
+      "violations": [],
+      "alert_transitions": [
+        {
+          "cycle": 526,
+          "value": 1
+        }
+      ],
+      "stalls": [],
+      "total_core_clocks": 10257
+    },
+    {
+      "id": "strict-wrong-address-rejected",
+      "initial_alert": 1,
+      "transactions": [
+        {
+          "target_acks": [
+            1,
+            1,
+            1
+          ],
+          "read_bytes": [
+            255,
+            255
+          ],
+          "controller_acks": [
+            0,
+            1
+          ],
+          "alert_before": 1,
+          "alert_during_read": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alert_after": 1,
+          "read_ack_rise_cycle": 6258,
+          "read_ack_rise_half_cycle": 12515,
+          "alert_clear_cycle": null,
+          "alert_latency_clocks": null,
+          "running": false,
+          "fault": true,
+          "done": false,
+          "sda_released": true
+        }
+      ],
+      "running": false,
+      "fault": true,
+      "done": false,
+      "loader_error": false,
+      "sda_released": true,
+      "alert": 1,
+      "safe_open_drain": true,
+      "violations": [],
+      "alert_transitions": [
+        {
+          "cycle": 526,
+          "value": 1
+        }
+      ],
+      "stalls": [],
+      "total_core_clocks": 10257
+    },
+    {
+      "id": "strict-first-byte-nack-rejected",
+      "initial_alert": 1,
+      "transactions": [
+        {
+          "target_acks": [
+            0,
+            0,
+            0
+          ],
+          "read_bytes": [
+            12
+          ],
+          "controller_acks": [
+            1
+          ],
+          "alert_before": 1,
+          "alert_during_read": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alert_after": 1,
+          "read_ack_rise_cycle": 6258,
+          "read_ack_rise_half_cycle": 12515,
+          "alert_clear_cycle": null,
+          "alert_latency_clocks": null,
+          "running": false,
+          "fault": true,
+          "done": false,
+          "sda_released": true
+        }
+      ],
+      "running": false,
+      "fault": true,
+      "done": false,
+      "loader_error": false,
+      "sda_released": true,
+      "alert": 1,
+      "safe_open_drain": true,
+      "violations": [],
+      "alert_transitions": [
+        {
+          "cycle": 526,
+          "value": 1
+        }
+      ],
+      "stalls": [],
+      "total_core_clocks": 8457
+    },
+    {
+      "id": "strict-final-byte-ack-rejected",
+      "initial_alert": 1,
+      "transactions": [
+        {
+          "target_acks": [
+            0,
+            0,
+            0
+          ],
+          "read_bytes": [
+            36,
+            4
+          ],
+          "controller_acks": [
+            0,
+            0
+          ],
+          "alert_before": 1,
+          "alert_during_read": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alert_after": 1,
+          "read_ack_rise_cycle": 6258,
+          "read_ack_rise_half_cycle": 12515,
+          "alert_clear_cycle": null,
+          "alert_latency_clocks": null,
+          "running": false,
+          "fault": true,
+          "done": false,
+          "sda_released": true
+        }
+      ],
+      "running": false,
+      "fault": true,
+      "done": false,
+      "loader_error": false,
+      "sda_released": true,
+      "alert": 1,
+      "safe_open_drain": true,
+      "violations": [],
+      "alert_transitions": [
+        {
+          "cycle": 526,
+          "value": 1
+        }
+      ],
+      "stalls": [],
+      "total_core_clocks": 10257
+    },
+    {
+      "id": "read-clear-configuration-twice",
+      "initial_alert": 0,
+      "transactions": [
+        {
+          "target_acks": [
+            0,
+            0,
+            0
+          ],
+          "read_bytes": [
+            36,
+            4
+          ],
+          "controller_acks": [
+            0,
+            1
+          ],
+          "alert_before": 0,
+          "alert_during_read": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alert_after": 1,
+          "read_ack_rise_cycle": 317250,
+          "read_ack_rise_half_cycle": 634499,
+          "alert_clear_cycle": 317256,
+          "alert_latency_clocks": 6.5,
+          "running": true,
+          "fault": false,
+          "done": false,
+          "sda_released": true
+        },
+        {
+          "target_acks": [
+            0,
+            0,
+            0
+          ],
+          "read_bytes": [
+            4,
+            4
+          ],
+          "controller_acks": [
+            0,
+            1
+          ],
+          "alert_before": 1,
+          "alert_during_read": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alert_after": 1,
+          "read_ack_rise_cycle": 327050,
+          "read_ack_rise_half_cycle": 654099,
+          "alert_clear_cycle": null,
+          "alert_latency_clocks": null,
+          "running": true,
+          "fault": false,
+          "done": false,
+          "sda_released": true
+        },
+        {
+          "target_acks": [
+            0,
+            0,
+            0
+          ],
+          "read_bytes": [
+            12,
+            4
+          ],
+          "controller_acks": [
+            0,
+            1
+          ],
+          "alert_before": 1,
+          "alert_during_read": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alert_after": 1,
+          "read_ack_rise_cycle": 336750,
+          "read_ack_rise_half_cycle": 673499,
+          "alert_clear_cycle": null,
+          "alert_latency_clocks": null,
+          "running": true,
+          "fault": false,
+          "done": false,
+          "sda_released": true
+        }
+      ],
+      "running": true,
+      "fault": false,
+      "done": false,
+      "loader_error": false,
+      "sda_released": true,
+      "alert": 1,
+      "safe_open_drain": true,
+      "violations": [],
+      "alert_transitions": [
+        {
+          "cycle": 518,
+          "value": 1
+        },
+        {
+          "cycle": 519,
+          "value": 0
+        },
+        {
+          "cycle": 317256,
+          "value": 1
+        }
+      ],
+      "stalls": [
+        {
+          "start_cycle": 3050,
+          "clocks": 311000,
+          "alert": 0,
+          "running": true,
+          "fault": false
+        }
+      ],
+      "total_core_clocks": 340749
+    },
+    {
+      "id": "read-clear-temperature-consumes-ready",
+      "initial_alert": 0,
+      "transactions": [
+        {
+          "target_acks": [
+            0,
+            0,
+            0
+          ],
+          "read_bytes": [
+            12,
+            4
+          ],
+          "controller_acks": [
+            0,
+            1
+          ],
+          "alert_before": 0,
+          "alert_during_read": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alert_after": 1,
+          "read_ack_rise_cycle": 6250,
+          "read_ack_rise_half_cycle": 12499,
+          "alert_clear_cycle": 6256,
+          "alert_latency_clocks": 6.5,
+          "running": true,
+          "fault": false,
+          "done": false,
+          "sda_released": true
+        },
+        {
+          "target_acks": [
+            0,
+            0,
+            0
+          ],
+          "read_bytes": [
+            4,
+            4
+          ],
+          "controller_acks": [
+            0,
+            1
+          ],
+          "alert_before": 1,
+          "alert_during_read": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alert_after": 1,
+          "read_ack_rise_cycle": 15950,
+          "read_ack_rise_half_cycle": 31899,
+          "alert_clear_cycle": null,
+          "alert_latency_clocks": null,
+          "running": true,
+          "fault": false,
+          "done": false,
+          "sda_released": true
+        }
+      ],
+      "running": true,
+      "fault": false,
+      "done": false,
+      "loader_error": false,
+      "sda_released": true,
+      "alert": 1,
+      "safe_open_drain": true,
+      "violations": [],
+      "alert_transitions": [
+        {
+          "cycle": 518,
+          "value": 1
+        },
+        {
+          "cycle": 519,
+          "value": 0
+        },
+        {
+          "cycle": 6256,
+          "value": 1
+        }
+      ],
+      "stalls": [],
+      "total_core_clocks": 19949
+    },
+    {
+      "id": "read-clear-short-read-resumes-service",
+      "initial_alert": 0,
+      "transactions": [
+        {
+          "target_acks": [
+            0,
+            0,
+            0
+          ],
+          "read_bytes": [
+            36
+          ],
+          "controller_acks": [
+            1
+          ],
+          "alert_before": 0,
+          "alert_during_read": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alert_after": 1,
+          "read_ack_rise_cycle": 6250,
+          "read_ack_rise_half_cycle": 12499,
+          "alert_clear_cycle": 6256,
+          "alert_latency_clocks": 6.5,
+          "running": true,
+          "fault": false,
+          "done": false,
+          "sda_released": true
+        },
+        {
+          "target_acks": [
+            0,
+            0,
+            0
+          ],
+          "read_bytes": [
+            4,
+            4
+          ],
+          "controller_acks": [
+            0,
+            1
+          ],
+          "alert_before": 1,
+          "alert_during_read": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alert_after": 1,
+          "read_ack_rise_cycle": 14150,
+          "read_ack_rise_half_cycle": 28299,
+          "alert_clear_cycle": null,
+          "alert_latency_clocks": null,
+          "running": true,
+          "fault": false,
+          "done": false,
+          "sda_released": true
+        }
+      ],
+      "running": true,
+      "fault": false,
+      "done": false,
+      "loader_error": false,
+      "sda_released": true,
+      "alert": 1,
+      "safe_open_drain": true,
+      "violations": [],
+      "alert_transitions": [
+        {
+          "cycle": 518,
+          "value": 1
+        },
+        {
+          "cycle": 519,
+          "value": 0
+        },
+        {
+          "cycle": 6256,
+          "value": 1
+        }
+      ],
+      "stalls": [],
+      "total_core_clocks": 18149
+    },
+    {
+      "id": "read-clear-third-byte-request-rejected",
+      "initial_alert": 0,
+      "transactions": [
+        {
+          "target_acks": [
+            0,
+            0,
+            0
+          ],
+          "read_bytes": [
+            36,
+            4,
+            255
+          ],
+          "controller_acks": [
+            0,
+            0,
+            1
+          ],
+          "alert_before": 0,
+          "alert_during_read": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alert_after": 1,
+          "read_ack_rise_cycle": 6250,
+          "read_ack_rise_half_cycle": 12499,
+          "alert_clear_cycle": 6256,
+          "alert_latency_clocks": 6.5,
+          "running": false,
+          "fault": true,
+          "done": false,
+          "sda_released": true
+        }
+      ],
+      "running": false,
+      "fault": true,
+      "done": false,
+      "loader_error": false,
+      "sda_released": true,
+      "alert": 1,
+      "safe_open_drain": true,
+      "violations": [],
+      "alert_transitions": [
+        {
+          "cycle": 518,
+          "value": 1
+        },
+        {
+          "cycle": 519,
+          "value": 0
+        },
+        {
+          "cycle": 6256,
+          "value": 1
+        }
+      ],
+      "stalls": [],
+      "total_core_clocks": 12049
+    }
+  ],
+  "expected_cases": [
+    {
+      "id": "strict-repeated-service",
+      "program": [
+        4096,
+        32772,
+        32773,
+        32768,
+        49478,
+        12289,
+        24583,
+        32769,
+        32773,
+        36864,
+        28679,
+        41032,
+        12304,
+        41160,
+        12304,
+        1,
+        32769,
+        32773,
+        49446,
+        32769,
+        61452,
+        32773,
+        32769,
+        61448,
+        24583,
+        32769,
+        32773,
+        49423,
+        28697,
+        32769,
+        32773,
+        36864,
+        32769,
+        61452,
+        32773,
+        32769,
+        61448,
+        12289,
+        32769,
+        61452,
+        32773,
+        16420,
+        41032,
+        16432,
+        24584,
+        32769,
+        20492,
+        32773,
+        28717,
+        32769,
+        61448,
+        32773,
+        41032,
+        12346,
+        41160,
+        12348,
+        49167,
+        12289,
+        16513,
+        12349,
+        16416,
+        49423,
+        36868,
+        12332
+      ],
+      "transactions": [
+        {
+          "pointer": 0,
+          "address": 144,
+          "pointer_stop": false,
+          "stall_clocks": 0,
+          "controller_ack_bits": [
+            true,
+            false
+          ],
+          "expected": {
+            "target_acks": [
+              0,
+              0,
+              0
+            ],
+            "read_bytes": [
+              12,
+              129
+            ],
+            "controller_acks": [
+              0,
+              1
+            ],
+            "alert_before": 1,
+            "alert_during_read": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "alert_after": 1,
+            "running": true,
+            "fault": false,
+            "alert_latency_clocks": null,
+            "done": false,
+            "sda_released": true
+          }
+        },
+        {
+          "pointer": 1,
+          "address": 144,
+          "pointer_stop": true,
+          "stall_clocks": 0,
+          "controller_ack_bits": [
+            true,
+            false
+          ],
+          "expected": {
+            "target_acks": [
+              0,
+              0,
+              0
+            ],
+            "read_bytes": [
+              36,
+              4
+            ],
+            "controller_acks": [
+              0,
+              1
+            ],
+            "alert_before": 1,
+            "alert_during_read": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "alert_after": 1,
+            "running": true,
+            "fault": false,
+            "alert_latency_clocks": null,
+            "done": false,
+            "sda_released": true
+          }
+        },
+        {
+          "pointer": 0,
+          "address": 144,
+          "pointer_stop": false,
+          "stall_clocks": 0,
+          "controller_ack_bits": [
+            true,
+            false
+          ],
+          "expected": {
+            "target_acks": [
+              0,
+              0,
+              0
+            ],
+            "read_bytes": [
+              12,
+              129
+            ],
+            "controller_acks": [
+              0,
+              1
+            ],
+            "alert_before": 1,
+            "alert_during_read": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "alert_after": 1,
+            "running": true,
+            "fault": false,
+            "alert_latency_clocks": null,
+            "done": false,
+            "sda_released": true
+          }
+        }
+      ],
+      "expected": {
+        "initial_alert": 1,
+        "running": true,
+        "fault": false,
+        "done": false,
+        "loader_error": false,
+        "sda_released": true,
+        "alert": 1,
+        "safe_open_drain": true
+      }
+    },
+    {
+      "id": "strict-pointer2-rejected",
+      "program": [
+        4096,
+        32772,
+        32773,
+        32768,
+        49478,
+        12289,
+        24583,
+        32769,
+        32773,
+        36864,
+        28679,
+        41032,
+        12304,
+        41160,
+        12304,
+        1,
+        32769,
+        32773,
+        49446,
+        32769,
+        61452,
+        32773,
+        32769,
+        61448,
+        24583,
+        32769,
+        32773,
+        49423,
+        28697,
+        32769,
+        32773,
+        36864,
+        32769,
+        61452,
+        32773,
+        32769,
+        61448,
+        12289,
+        32769,
+        61452,
+        32773,
+        16420,
+        41032,
+        16432,
+        24584,
+        32769,
+        20492,
+        32773,
+        28717,
+        32769,
+        61448,
+        32773,
+        41032,
+        12346,
+        41160,
+        12348,
+        49167,
+        12289,
+        16513,
+        12349,
+        16416,
+        49423,
+        36868,
+        12332
+      ],
+      "transactions": [
+        {
+          "pointer": 2,
+          "address": 144,
+          "pointer_stop": false,
+          "stall_clocks": 0,
+          "controller_ack_bits": [
+            true,
+            false
+          ],
+          "expected": {
+            "target_acks": [
+              0,
+              1,
+              1
+            ],
+            "read_bytes": [
+              255,
+              255
+            ],
+            "controller_acks": [
+              0,
+              1
+            ],
+            "alert_before": 1,
+            "alert_during_read": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "alert_after": 1,
+            "running": false,
+            "fault": true,
+            "alert_latency_clocks": null,
+            "done": false,
+            "sda_released": true
+          }
+        }
+      ],
+      "expected": {
+        "initial_alert": 1,
+        "running": false,
+        "fault": true,
+        "done": false,
+        "loader_error": false,
+        "sda_released": true,
+        "alert": 1,
+        "safe_open_drain": true
+      }
+    },
+    {
+      "id": "strict-wrong-address-rejected",
+      "program": [
+        4096,
+        32772,
+        32773,
+        32768,
+        49478,
+        12289,
+        24583,
+        32769,
+        32773,
+        36864,
+        28679,
+        41032,
+        12304,
+        41160,
+        12304,
+        1,
+        32769,
+        32773,
+        49446,
+        32769,
+        61452,
+        32773,
+        32769,
+        61448,
+        24583,
+        32769,
+        32773,
+        49423,
+        28697,
+        32769,
+        32773,
+        36864,
+        32769,
+        61452,
+        32773,
+        32769,
+        61448,
+        12289,
+        32769,
+        61452,
+        32773,
+        16420,
+        41032,
+        16432,
+        24584,
+        32769,
+        20492,
+        32773,
+        28717,
+        32769,
+        61448,
+        32773,
+        41032,
+        12346,
+        41160,
+        12348,
+        49167,
+        12289,
+        16513,
+        12349,
+        16416,
+        49423,
+        36868,
+        12332
+      ],
+      "transactions": [
+        {
+          "pointer": 0,
+          "address": 146,
+          "pointer_stop": false,
+          "stall_clocks": 0,
+          "controller_ack_bits": [
+            true,
+            false
+          ],
+          "expected": {
+            "target_acks": [
+              1,
+              1,
+              1
+            ],
+            "read_bytes": [
+              255,
+              255
+            ],
+            "controller_acks": [
+              0,
+              1
+            ],
+            "alert_before": 1,
+            "alert_during_read": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "alert_after": 1,
+            "running": false,
+            "fault": true,
+            "alert_latency_clocks": null,
+            "done": false,
+            "sda_released": true
+          }
+        }
+      ],
+      "expected": {
+        "initial_alert": 1,
+        "running": false,
+        "fault": true,
+        "done": false,
+        "loader_error": false,
+        "sda_released": true,
+        "alert": 1,
+        "safe_open_drain": true
+      }
+    },
+    {
+      "id": "strict-first-byte-nack-rejected",
+      "program": [
+        4096,
+        32772,
+        32773,
+        32768,
+        49478,
+        12289,
+        24583,
+        32769,
+        32773,
+        36864,
+        28679,
+        41032,
+        12304,
+        41160,
+        12304,
+        1,
+        32769,
+        32773,
+        49446,
+        32769,
+        61452,
+        32773,
+        32769,
+        61448,
+        24583,
+        32769,
+        32773,
+        49423,
+        28697,
+        32769,
+        32773,
+        36864,
+        32769,
+        61452,
+        32773,
+        32769,
+        61448,
+        12289,
+        32769,
+        61452,
+        32773,
+        16420,
+        41032,
+        16432,
+        24584,
+        32769,
+        20492,
+        32773,
+        28717,
+        32769,
+        61448,
+        32773,
+        41032,
+        12346,
+        41160,
+        12348,
+        49167,
+        12289,
+        16513,
+        12349,
+        16416,
+        49423,
+        36868,
+        12332
+      ],
+      "transactions": [
+        {
+          "pointer": 0,
+          "address": 144,
+          "pointer_stop": false,
+          "stall_clocks": 0,
+          "controller_ack_bits": [
+            false
+          ],
+          "expected": {
+            "target_acks": [
+              0,
+              0,
+              0
+            ],
+            "read_bytes": [
+              12
+            ],
+            "controller_acks": [
+              1
+            ],
+            "alert_before": 1,
+            "alert_during_read": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "alert_after": 1,
+            "running": false,
+            "fault": true,
+            "alert_latency_clocks": null,
+            "done": false,
+            "sda_released": true
+          }
+        }
+      ],
+      "expected": {
+        "initial_alert": 1,
+        "running": false,
+        "fault": true,
+        "done": false,
+        "loader_error": false,
+        "sda_released": true,
+        "alert": 1,
+        "safe_open_drain": true
+      }
+    },
+    {
+      "id": "strict-final-byte-ack-rejected",
+      "program": [
+        4096,
+        32772,
+        32773,
+        32768,
+        49478,
+        12289,
+        24583,
+        32769,
+        32773,
+        36864,
+        28679,
+        41032,
+        12304,
+        41160,
+        12304,
+        1,
+        32769,
+        32773,
+        49446,
+        32769,
+        61452,
+        32773,
+        32769,
+        61448,
+        24583,
+        32769,
+        32773,
+        49423,
+        28697,
+        32769,
+        32773,
+        36864,
+        32769,
+        61452,
+        32773,
+        32769,
+        61448,
+        12289,
+        32769,
+        61452,
+        32773,
+        16420,
+        41032,
+        16432,
+        24584,
+        32769,
+        20492,
+        32773,
+        28717,
+        32769,
+        61448,
+        32773,
+        41032,
+        12346,
+        41160,
+        12348,
+        49167,
+        12289,
+        16513,
+        12349,
+        16416,
+        49423,
+        36868,
+        12332
+      ],
+      "transactions": [
+        {
+          "pointer": 1,
+          "address": 144,
+          "pointer_stop": false,
+          "stall_clocks": 0,
+          "controller_ack_bits": [
+            true,
+            true
+          ],
+          "expected": {
+            "target_acks": [
+              0,
+              0,
+              0
+            ],
+            "read_bytes": [
+              36,
+              4
+            ],
+            "controller_acks": [
+              0,
+              0
+            ],
+            "alert_before": 1,
+            "alert_during_read": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "alert_after": 1,
+            "running": false,
+            "fault": true,
+            "alert_latency_clocks": null,
+            "done": false,
+            "sda_released": true
+          }
+        }
+      ],
+      "expected": {
+        "initial_alert": 1,
+        "running": false,
+        "fault": true,
+        "done": false,
+        "loader_error": false,
+        "sda_released": true,
+        "alert": 1,
+        "safe_open_drain": true
+      }
+    },
+    {
+      "id": "read-clear-configuration-twice",
+      "program": [
+        4096,
+        45060,
+        32772,
+        32773,
+        32768,
+        49479,
+        12290,
+        24583,
+        32769,
+        32773,
+        36864,
+        28680,
+        41032,
+        12305,
+        41160,
+        12305,
+        1,
+        32769,
+        32773,
+        49447,
+        32769,
+        61452,
+        32773,
+        32769,
+        61448,
+        24583,
+        32769,
+        32773,
+        49424,
+        28698,
+        32769,
+        32773,
+        36864,
+        32769,
+        61452,
+        32773,
+        32769,
+        61448,
+        12290,
+        32769,
+        61452,
+        32773,
+        16416,
+        49581,
+        16420,
+        61450,
+        41032,
+        16432,
+        24584,
+        32769,
+        20492,
+        32773,
+        28721,
+        32769,
+        61448,
+        32773,
+        49410,
+        36865,
+        41105,
+        12349,
+        12304,
+        16416,
+        12336
+      ],
+      "transactions": [
+        {
+          "pointer": 1,
+          "address": 144,
+          "pointer_stop": false,
+          "stall_clocks": 311000,
+          "controller_ack_bits": [
+            true,
+            false
+          ],
+          "expected": {
+            "target_acks": [
+              0,
+              0,
+              0
+            ],
+            "read_bytes": [
+              36,
+              4
+            ],
+            "controller_acks": [
+              0,
+              1
+            ],
+            "alert_before": 0,
+            "alert_during_read": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "alert_after": 1,
+            "running": true,
+            "fault": false,
+            "alert_latency_clocks": 6.5,
+            "done": false,
+            "sda_released": true
+          }
+        },
+        {
+          "pointer": 1,
+          "address": 144,
+          "pointer_stop": true,
+          "stall_clocks": 0,
+          "controller_ack_bits": [
+            true,
+            false
+          ],
+          "expected": {
+            "target_acks": [
+              0,
+              0,
+              0
+            ],
+            "read_bytes": [
+              4,
+              4
+            ],
+            "controller_acks": [
+              0,
+              1
+            ],
+            "alert_before": 1,
+            "alert_during_read": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "alert_after": 1,
+            "running": true,
+            "fault": false,
+            "alert_latency_clocks": null,
+            "done": false,
+            "sda_released": true
+          }
+        },
+        {
+          "pointer": 0,
+          "address": 144,
+          "pointer_stop": false,
+          "stall_clocks": 0,
+          "controller_ack_bits": [
+            true,
+            false
+          ],
+          "expected": {
+            "target_acks": [
+              0,
+              0,
+              0
+            ],
+            "read_bytes": [
+              12,
+              4
+            ],
+            "controller_acks": [
+              0,
+              1
+            ],
+            "alert_before": 1,
+            "alert_during_read": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "alert_after": 1,
+            "running": true,
+            "fault": false,
+            "alert_latency_clocks": null,
+            "done": false,
+            "sda_released": true
+          }
+        }
+      ],
+      "expected": {
+        "initial_alert": 0,
+        "running": true,
+        "fault": false,
+        "done": false,
+        "loader_error": false,
+        "sda_released": true,
+        "alert": 1,
+        "safe_open_drain": true
+      }
+    },
+    {
+      "id": "read-clear-temperature-consumes-ready",
+      "program": [
+        4096,
+        45060,
+        32772,
+        32773,
+        32768,
+        49479,
+        12290,
+        24583,
+        32769,
+        32773,
+        36864,
+        28680,
+        41032,
+        12305,
+        41160,
+        12305,
+        1,
+        32769,
+        32773,
+        49447,
+        32769,
+        61452,
+        32773,
+        32769,
+        61448,
+        24583,
+        32769,
+        32773,
+        49424,
+        28698,
+        32769,
+        32773,
+        36864,
+        32769,
+        61452,
+        32773,
+        32769,
+        61448,
+        12290,
+        32769,
+        61452,
+        32773,
+        16416,
+        49581,
+        16420,
+        61450,
+        41032,
+        16432,
+        24584,
+        32769,
+        20492,
+        32773,
+        28721,
+        32769,
+        61448,
+        32773,
+        49410,
+        36865,
+        41105,
+        12349,
+        12304,
+        16416,
+        12336
+      ],
+      "transactions": [
+        {
+          "pointer": 0,
+          "address": 144,
+          "pointer_stop": false,
+          "stall_clocks": 0,
+          "controller_ack_bits": [
+            true,
+            false
+          ],
+          "expected": {
+            "target_acks": [
+              0,
+              0,
+              0
+            ],
+            "read_bytes": [
+              12,
+              4
+            ],
+            "controller_acks": [
+              0,
+              1
+            ],
+            "alert_before": 0,
+            "alert_during_read": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "alert_after": 1,
+            "running": true,
+            "fault": false,
+            "alert_latency_clocks": 6.5,
+            "done": false,
+            "sda_released": true
+          }
+        },
+        {
+          "pointer": 1,
+          "address": 144,
+          "pointer_stop": false,
+          "stall_clocks": 0,
+          "controller_ack_bits": [
+            true,
+            false
+          ],
+          "expected": {
+            "target_acks": [
+              0,
+              0,
+              0
+            ],
+            "read_bytes": [
+              4,
+              4
+            ],
+            "controller_acks": [
+              0,
+              1
+            ],
+            "alert_before": 1,
+            "alert_during_read": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "alert_after": 1,
+            "running": true,
+            "fault": false,
+            "alert_latency_clocks": null,
+            "done": false,
+            "sda_released": true
+          }
+        }
+      ],
+      "expected": {
+        "initial_alert": 0,
+        "running": true,
+        "fault": false,
+        "done": false,
+        "loader_error": false,
+        "sda_released": true,
+        "alert": 1,
+        "safe_open_drain": true
+      }
+    },
+    {
+      "id": "read-clear-short-read-resumes-service",
+      "program": [
+        4096,
+        45060,
+        32772,
+        32773,
+        32768,
+        49479,
+        12290,
+        24583,
+        32769,
+        32773,
+        36864,
+        28680,
+        41032,
+        12305,
+        41160,
+        12305,
+        1,
+        32769,
+        32773,
+        49447,
+        32769,
+        61452,
+        32773,
+        32769,
+        61448,
+        24583,
+        32769,
+        32773,
+        49424,
+        28698,
+        32769,
+        32773,
+        36864,
+        32769,
+        61452,
+        32773,
+        32769,
+        61448,
+        12290,
+        32769,
+        61452,
+        32773,
+        16416,
+        49581,
+        16420,
+        61450,
+        41032,
+        16432,
+        24584,
+        32769,
+        20492,
+        32773,
+        28721,
+        32769,
+        61448,
+        32773,
+        49410,
+        36865,
+        41105,
+        12349,
+        12304,
+        16416,
+        12336
+      ],
+      "transactions": [
+        {
+          "pointer": 1,
+          "address": 144,
+          "pointer_stop": false,
+          "stall_clocks": 0,
+          "controller_ack_bits": [
+            false
+          ],
+          "expected": {
+            "target_acks": [
+              0,
+              0,
+              0
+            ],
+            "read_bytes": [
+              36
+            ],
+            "controller_acks": [
+              1
+            ],
+            "alert_before": 0,
+            "alert_during_read": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "alert_after": 1,
+            "running": true,
+            "fault": false,
+            "alert_latency_clocks": 6.5,
+            "done": false,
+            "sda_released": true
+          }
+        },
+        {
+          "pointer": 1,
+          "address": 144,
+          "pointer_stop": false,
+          "stall_clocks": 0,
+          "controller_ack_bits": [
+            true,
+            false
+          ],
+          "expected": {
+            "target_acks": [
+              0,
+              0,
+              0
+            ],
+            "read_bytes": [
+              4,
+              4
+            ],
+            "controller_acks": [
+              0,
+              1
+            ],
+            "alert_before": 1,
+            "alert_during_read": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "alert_after": 1,
+            "running": true,
+            "fault": false,
+            "alert_latency_clocks": null,
+            "done": false,
+            "sda_released": true
+          }
+        }
+      ],
+      "expected": {
+        "initial_alert": 0,
+        "running": true,
+        "fault": false,
+        "done": false,
+        "loader_error": false,
+        "sda_released": true,
+        "alert": 1,
+        "safe_open_drain": true
+      }
+    },
+    {
+      "id": "read-clear-third-byte-request-rejected",
+      "program": [
+        4096,
+        45060,
+        32772,
+        32773,
+        32768,
+        49479,
+        12290,
+        24583,
+        32769,
+        32773,
+        36864,
+        28680,
+        41032,
+        12305,
+        41160,
+        12305,
+        1,
+        32769,
+        32773,
+        49447,
+        32769,
+        61452,
+        32773,
+        32769,
+        61448,
+        24583,
+        32769,
+        32773,
+        49424,
+        28698,
+        32769,
+        32773,
+        36864,
+        32769,
+        61452,
+        32773,
+        32769,
+        61448,
+        12290,
+        32769,
+        61452,
+        32773,
+        16416,
+        49581,
+        16420,
+        61450,
+        41032,
+        16432,
+        24584,
+        32769,
+        20492,
+        32773,
+        28721,
+        32769,
+        61448,
+        32773,
+        49410,
+        36865,
+        41105,
+        12349,
+        12304,
+        16416,
+        12336
+      ],
+      "transactions": [
+        {
+          "pointer": 1,
+          "address": 144,
+          "pointer_stop": false,
+          "stall_clocks": 0,
+          "controller_ack_bits": [
+            true,
+            true,
+            false
+          ],
+          "expected": {
+            "target_acks": [
+              0,
+              0,
+              0
+            ],
+            "read_bytes": [
+              36,
+              4,
+              255
+            ],
+            "controller_acks": [
+              0,
+              0,
+              1
+            ],
+            "alert_before": 0,
+            "alert_during_read": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "alert_after": 1,
+            "running": false,
+            "fault": true,
+            "alert_latency_clocks": 6.5,
+            "done": false,
+            "sda_released": true
+          }
+        }
+      ],
+      "expected": {
+        "initial_alert": 0,
+        "running": false,
+        "fault": true,
+        "done": false,
+        "loader_error": false,
+        "sda_released": true,
+        "alert": 1,
+        "safe_open_drain": true
+      }
+    }
+  ],
+  "source_sha256": {
+    "docs/tmp117-read-clear-contract.md": "b7515873c9f3011d8483e117ca6386127a6c6ae4413fe0d55dab0b85b6022975",
+    "experiments/tmp117_conventional.py": "673ffac0d7a834ff330d8b282822f346403a68a435eafc9fd1cb6d9c1e6cef02",
+    "experiments/tmp117_isa_attempt.py": "e0e40fb0cc6529aec0f522de9fb8c84a9ce957ac437f3c926f3cadf2b38c393a",
+    "experiments/tmp117_isa_compact.py": "9fe55ef8e6661ab0dff7422dec3f8282876a61579d7aec671a1365a3b299a9cc",
+    "experiments/tmp117_pin_target.py": "70e982e58b2b96ca3daabe85e68d4738b2f36e57998f54ede583177e4d45d0cb",
+    "experiments/tmp117_read_clear.py": "138fc77b26a3c0ea9469014a469f5ac3a1b151e9f320025a598833cc5555c466",
+    "results/tmp117_isa_compact.json": "de7dc6aa5fe93208ef738b9fd359727645f8914fa29d330f744f61ed13c15d76",
+    "results/tmp117_read_clear.json": "0cde95ead908b8bdc1f656428d1b90439c869e7ab97efb7d2a31b5367f98409f",
+    "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+    "src/project.v": "0219e0b86b9f9b606421147f8954c1590280523e5dc7bb503e81b0ba85f6d1d8",
+    "test/Makefile": "f069672ed55efcb60ed85362b4f39c564c3383f83e830d399fffa166a21bb692",
+    "test/tb.v": "81a34c4aeff0a7c68e8d7282dc19ffd03ac11956e2cfe92b0eab86a2875e871f",
+    "test/test_programmable_output.py": "768dccf71d941a24b9560ffd93661cd2fb73746e49e75ad45e0614485e52bd3d",
+    "test/test_tmp117_compact_replay.py": "dbc806e489b961f2dcea3564e3a2121436e226999cd80d582593ce95c5e0eece",
+    "tools/check_tmp117_compact_replay.py": "f6ec08c0a42d286685d8359022525e4a27da1567713b8c8524f3e36437709d4a",
+    "tools/program_timing.py": "5cf2adc824a915d314a1ee77a76192107b0693ba77ca2a92940daf960708d5d4",
+    "tools/protocol_program.py": "34f2ccd64301666c9edc547b50023127f4a7ea2cdf6b378d28c0d5195b160c56",
+    "tools/spi_timing_contract.py": "80e7bbff0ce0b2a29c7c0fe2a543c007ffb193bc98856566196f3b292683f577"
+  },
+  "sources_unchanged": true,
+  "xml_passed": true,
+  "exact_observations": true,
+  "returncode": 0,
+  "timed_out": false,
+  "mismatches": [],
+  "exception": null,
+  "limitations": [
+    "Read words are compiled literals; no autonomous conversion or runtime temperature update is implemented",
+    "The optional read-clear image begins with a pre-armed ready event and cannot generate a later one",
+    "Every tested read has a fresh pointer write; direct reads after a prior completed read are outside scope",
+    "Fixed synchronized digital pins do not establish analog I2C timing, physical fit, or originality"
+  ],
+  "python": "3.9.6",
+  "cocotb": "2.0.1",
+  "artifacts": {
+    "build/tmp117-compact-replay/results.xml": "48e477f55639c8de8bb2f87cf683dc04e8ae6d4842fd8326d4a9b65f18cd3c13",
+    "build/tmp117-compact-replay/rtl-metrics.json": "b32b3e4e281c411a957d17c898eb36baef78e073881b37228db73b9565522db5",
+    "build/tmp117-compact-replay/simulation.log": "93f7bcdacc39bc5ec6ba7cd1cba97eaa01a954e9ee754df16aa55db88404ea20",
+    "build/tmp117-compact-replay/cases.json": "1b51709818731db0ee74a1fa101fe7a077413ea32ae6e0917c87d6bc06ab5bac"
+  },
+  "elapsed_seconds": 38.838
+}

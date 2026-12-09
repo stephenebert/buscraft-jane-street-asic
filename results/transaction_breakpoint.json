@@ -1,0 +1,461 @@
+{
+  "scope": "Digital model; literal PIO interpreter; no RP2040 RTL or board run",
+  "pio_source_sha256": "b1524fb0cef3050e9f7854af3725ce954210fa57c3c15b954a0a3c1cbd318e1b",
+  "bus_model_sha256": "cfc114370f60765cf6fdf984753cab76e3331c7a151e15dec0ccb6d92cd6b294",
+  "swd_model_sha256": "aa86c6ad61f626a7adb5551b645f2b8c3c3abb1b1527727d90198481c714a985",
+  "pio_instruction_words": 30,
+  "core_hz": 20000000,
+  "input_pipeline_ticks": 3,
+  "output_pipeline_ticks": 1,
+  "passing_bus_cases": 230,
+  "compliant_rate_cases": 180,
+  "simultaneous_minimum_low_high_stress_cases": 50,
+  "address_reject_cases": 127,
+  "fall_to_hold_ns": {
+    "min": 300,
+    "max": 349
+  },
+  "all_transactions_preserved": true,
+  "early_hold_mutation_detected": true,
+  "limitations": [
+    "One pre-armed uninterrupted acknowledged write",
+    "No STOP/repeated-START/NACK decoding",
+    "No analog slew, metastability, or timing signoff",
+    "Core-only halt never freezes this autonomous peer"
+  ],
+  "swd_protocol_cases": 14,
+  "combined": {
+    "target_scope": "STM32F103C8-compatible DP/AP register subset, not MCU execution",
+    "swd_prearm": {
+      "cycles": 784,
+      "edges": 1568,
+      "seconds": 0.000784,
+      "transfers": 14,
+      "wait_responses": 0
+    },
+    "swd_hold": {
+      "cycles": 658,
+      "edges": 1316,
+      "seconds": 0.000658,
+      "transfers": 14,
+      "wait_responses": 0
+    },
+    "halt_write_complete_us": 46,
+    "model_core_halted_us": 127,
+    "halt_confirmed_us": 235,
+    "ram_sample_us": 295,
+    "ram_word_hex": "0x7e813ca5",
+    "held_50k": {
+      "irq_observed_ns": 525350,
+      "assert_scl_ns": 525300,
+      "release_scl_ns": 1183450,
+      "physical_hold_duration_ns": 658150,
+      "fall_to_hold_ns": 300,
+      "data_rises_at_hold": 26,
+      "data_rises_at_halt_confirmation": 26,
+      "data_rises_total": 45,
+      "transaction_preserved": true,
+      "decoded_wire_bytes": [
+        136,
+        165,
+        60,
+        129,
+        126
+      ],
+      "pio_completed_instructions": 7785
+    },
+    "unheld_50k": {
+      "irq_observed_ns": 525350,
+      "assert_scl_ns": null,
+      "release_scl_ns": null,
+      "physical_hold_duration_ns": null,
+      "fall_to_hold_ns": null,
+      "data_rises_at_hold": null,
+      "data_rises_at_halt_confirmation": 38,
+      "data_rises_total": 45,
+      "transaction_preserved": true,
+      "decoded_wire_bytes": [
+        136,
+        165,
+        60,
+        129,
+        126
+      ],
+      "pio_completed_instructions": 102
+    },
+    "fault_sessions": {
+      "two_waits": {
+        "swd_release_cycle": 684,
+        "swd_deadline_cycles": 5000,
+        "reason": "success",
+        "error": null,
+        "resume_confirmed": true,
+        "cpu_may_remain_halted": false,
+        "transaction_preserved_in_autonomous_peer_model": true
+      },
+      "read_parity": {
+        "swd_release_cycle": 705,
+        "swd_deadline_cycles": 5000,
+        "reason": "failure",
+        "error": "parity:hold.ram.result",
+        "resume_confirmed": true,
+        "cpu_may_remain_halted": false,
+        "transaction_preserved_in_autonomous_peer_model": true
+      },
+      "write_parity": {
+        "swd_release_cycle": 389,
+        "swd_deadline_cycles": 5000,
+        "reason": "failure",
+        "error": "fault:hold.halt.barrier",
+        "resume_confirmed": true,
+        "cpu_may_remain_halted": false,
+        "transaction_preserved_in_autonomous_peer_model": true
+      },
+      "fault": {
+        "swd_release_cycle": 624,
+        "swd_deadline_cycles": 5000,
+        "reason": "failure",
+        "error": "fault:hold.ram.posted",
+        "resume_confirmed": true,
+        "cpu_may_remain_halted": false,
+        "transaction_preserved_in_autonomous_peer_model": true
+      },
+      "bad_ack": {
+        "swd_release_cycle": 763,
+        "swd_deadline_cycles": 5000,
+        "reason": "failure",
+        "error": "protocol:hold.ram.posted",
+        "resume_confirmed": true,
+        "cpu_may_remain_halted": false,
+        "transaction_preserved_in_autonomous_peer_model": true
+      },
+      "wait_exhausted": {
+        "swd_release_cycle": 381,
+        "swd_deadline_cycles": 5000,
+        "reason": "failure",
+        "error": "wait_exhausted:hold.halt.write",
+        "resume_confirmed": true,
+        "cpu_may_remain_halted": false,
+        "transaction_preserved_in_autonomous_peer_model": true
+      },
+      "halt_refused": {
+        "swd_release_cycle": 1551,
+        "swd_deadline_cycles": 5000,
+        "reason": "failure",
+        "error": "halt_poll_exhausted",
+        "resume_confirmed": true,
+        "cpu_may_remain_halted": false,
+        "transaction_preserved_in_autonomous_peer_model": true
+      },
+      "resume_refused": {
+        "swd_release_cycle": 2961,
+        "swd_deadline_cycles": 5000,
+        "reason": "failure",
+        "error": "resume_poll_exhausted",
+        "resume_confirmed": false,
+        "cpu_may_remain_halted": true,
+        "transaction_preserved_in_autonomous_peer_model": true
+      },
+      "short_deadline": {
+        "swd_release_cycle": 94,
+        "swd_deadline_cycles": 100,
+        "reason": "failure",
+        "error": "deadline",
+        "resume_confirmed": false,
+        "cpu_may_remain_halted": true,
+        "transaction_preserved_in_autonomous_peer_model": true
+      },
+      "slow_halt": {
+        "swd_release_cycle": 1081,
+        "swd_deadline_cycles": 5000,
+        "reason": "success",
+        "error": null,
+        "resume_confirmed": true,
+        "cpu_may_remain_halted": false,
+        "transaction_preserved_in_autonomous_peer_model": true
+      },
+      "slow_ap": {
+        "armed": false,
+        "error": "prearm:wait_exhausted:prearm.debug_enable.barrier",
+        "hold_requested": false,
+        "swd_release_cycle": 0
+      },
+      "slow_ap_with_retries": {
+        "swd_release_cycle": 1035,
+        "swd_deadline_cycles": 5000,
+        "reason": "success",
+        "error": null,
+        "resume_confirmed": true,
+        "cpu_may_remain_halted": false,
+        "transaction_preserved_in_autonomous_peer_model": true
+      },
+      "power_refused": {
+        "armed": false,
+        "error": "prearm:power_poll_exhausted",
+        "hold_requested": false,
+        "swd_release_cycle": 0
+      }
+    },
+    "independently_decoded_swd_transfers": 463,
+    "clean_transfer_trace": [
+      {
+        "phase": "prearm",
+        "label": "prearm.idcode",
+        "header": 165,
+        "ack": 1,
+        "data": 463475831,
+        "cycles": 47,
+        "phase_clock_end": 173
+      },
+      {
+        "phase": "prearm",
+        "label": "prearm.clear_sticky",
+        "header": 129,
+        "ack": 1,
+        "data": 30,
+        "cycles": 47,
+        "phase_clock_end": 220
+      },
+      {
+        "phase": "prearm",
+        "label": "prearm.select_ap0",
+        "header": 177,
+        "ack": 1,
+        "data": 0,
+        "cycles": 47,
+        "phase_clock_end": 267
+      },
+      {
+        "phase": "prearm",
+        "label": "prearm.power_request",
+        "header": 169,
+        "ack": 1,
+        "data": 1342177280,
+        "cycles": 47,
+        "phase_clock_end": 314
+      },
+      {
+        "phase": "prearm",
+        "label": "prearm.power_poll0",
+        "header": 141,
+        "ack": 1,
+        "data": 1342177280,
+        "cycles": 47,
+        "phase_clock_end": 361
+      },
+      {
+        "phase": "prearm",
+        "label": "prearm.power_poll1",
+        "header": 141,
+        "ack": 1,
+        "data": 4026531840,
+        "cycles": 47,
+        "phase_clock_end": 408
+      },
+      {
+        "phase": "prearm",
+        "label": "prearm.csw_word",
+        "header": 163,
+        "ack": 1,
+        "data": 587202562,
+        "cycles": 47,
+        "phase_clock_end": 455
+      },
+      {
+        "phase": "prearm",
+        "label": "prearm.debug_enable.tar",
+        "header": 139,
+        "ack": 1,
+        "data": 3758157296,
+        "cycles": 47,
+        "phase_clock_end": 502
+      },
+      {
+        "phase": "prearm",
+        "label": "prearm.debug_enable.write",
+        "header": 187,
+        "ack": 1,
+        "data": 2690580481,
+        "cycles": 47,
+        "phase_clock_end": 549
+      },
+      {
+        "phase": "prearm",
+        "label": "prearm.debug_enable.barrier",
+        "header": 189,
+        "ack": 1,
+        "data": 3735928559,
+        "cycles": 47,
+        "phase_clock_end": 596
+      },
+      {
+        "phase": "prearm",
+        "label": "prearm.running_poll0.tar",
+        "header": 139,
+        "ack": 1,
+        "data": 3758157296,
+        "cycles": 47,
+        "phase_clock_end": 643
+      },
+      {
+        "phase": "prearm",
+        "label": "prearm.running_poll0.posted",
+        "header": 159,
+        "ack": 1,
+        "data": 3735928559,
+        "cycles": 47,
+        "phase_clock_end": 690
+      },
+      {
+        "phase": "prearm",
+        "label": "prearm.running_poll0.result",
+        "header": 189,
+        "ack": 1,
+        "data": 1,
+        "cycles": 47,
+        "phase_clock_end": 737
+      },
+      {
+        "phase": "prearm",
+        "label": "prearm.park_tar_dhcsr",
+        "header": 139,
+        "ack": 1,
+        "data": 3758157296,
+        "cycles": 47,
+        "phase_clock_end": 784
+      },
+      {
+        "phase": "hold",
+        "label": "hold.halt.write",
+        "header": 187,
+        "ack": 1,
+        "data": 2690580483,
+        "cycles": 47,
+        "phase_clock_end": 47
+      },
+      {
+        "phase": "hold",
+        "label": "hold.halt.barrier",
+        "header": 189,
+        "ack": 1,
+        "data": 1,
+        "cycles": 47,
+        "phase_clock_end": 94
+      },
+      {
+        "phase": "hold",
+        "label": "hold.halt_poll0.tar",
+        "header": 139,
+        "ack": 1,
+        "data": 3758157296,
+        "cycles": 47,
+        "phase_clock_end": 141
+      },
+      {
+        "phase": "hold",
+        "label": "hold.halt_poll0.posted",
+        "header": 159,
+        "ack": 1,
+        "data": 1,
+        "cycles": 47,
+        "phase_clock_end": 188
+      },
+      {
+        "phase": "hold",
+        "label": "hold.halt_poll0.result",
+        "header": 189,
+        "ack": 1,
+        "data": 131075,
+        "cycles": 47,
+        "phase_clock_end": 235
+      },
+      {
+        "phase": "hold",
+        "label": "hold.ram.tar",
+        "header": 139,
+        "ack": 1,
+        "data": 536870912,
+        "cycles": 47,
+        "phase_clock_end": 282
+      },
+      {
+        "phase": "hold",
+        "label": "hold.ram.posted",
+        "header": 159,
+        "ack": 1,
+        "data": 131075,
+        "cycles": 47,
+        "phase_clock_end": 329
+      },
+      {
+        "phase": "hold",
+        "label": "hold.ram.result",
+        "header": 189,
+        "ack": 1,
+        "data": 2122398885,
+        "cycles": 47,
+        "phase_clock_end": 376
+      },
+      {
+        "phase": "hold",
+        "label": "hold.resume.tar",
+        "header": 139,
+        "ack": 1,
+        "data": 3758157296,
+        "cycles": 47,
+        "phase_clock_end": 423
+      },
+      {
+        "phase": "hold",
+        "label": "hold.resume.write",
+        "header": 187,
+        "ack": 1,
+        "data": 2690580481,
+        "cycles": 47,
+        "phase_clock_end": 470
+      },
+      {
+        "phase": "hold",
+        "label": "hold.resume.barrier",
+        "header": 189,
+        "ack": 1,
+        "data": 2122398885,
+        "cycles": 47,
+        "phase_clock_end": 517
+      },
+      {
+        "phase": "hold",
+        "label": "hold.resume_poll0.tar",
+        "header": 139,
+        "ack": 1,
+        "data": 3758157296,
+        "cycles": 47,
+        "phase_clock_end": 564
+      },
+      {
+        "phase": "hold",
+        "label": "hold.resume_poll0.posted",
+        "header": 159,
+        "ack": 1,
+        "data": 2122398885,
+        "cycles": 47,
+        "phase_clock_end": 611
+      },
+      {
+        "phase": "hold",
+        "label": "hold.resume_poll0.result",
+        "header": 189,
+        "ack": 1,
+        "data": 1,
+        "cycles": 47,
+        "phase_clock_end": 658
+      }
+    ],
+    "limits": [
+      "Wire time excludes probe CPU, queuing, and interrupt overhead",
+      "PIO release by an ideal responsive executor, not an independent failsafe",
+      "Immutable RAM word; no atomic snapshot or real driver bug",
+      "Autonomous I2C peer runs even if modeled CPU resume fails"
+    ]
+  }
+}

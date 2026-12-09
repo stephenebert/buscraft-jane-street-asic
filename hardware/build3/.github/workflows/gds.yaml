@@ -1,0 +1,57 @@
+# Adapted from the official CMOS5L template. Revisions are pinned and the
+# public Pages/viewer job is omitted; build products remain Actions artifacts.
+name: gds
+
+on:
+  push:
+    # Evidence and prose updates do not change the physical implementation.
+    paths-ignore:
+      - 'docs/**'
+      - 'results/**'
+      - 'README.md'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  gds:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          submodules: recursive
+      - name: Check promoted source and physical settings
+        run: python3 tools/check_buscraft_build.py
+      - name: Build CMOS5L GDS
+        uses: TinyTapeout/tt-gds-action@3412659307918422f3f0727917cf9b499aaca588
+        with:
+          pdk: ihp-sg13cmos5l
+          tools-ref: f6bf5c587fba4a4a8abd4c0a03234fccfbf6e61e
+          librelane-version: 3.1.0.dev3
+      - name: Check final physical metrics
+        run: python tools/check_physical_reports.py runs/wokwi
+
+  precheck:
+    needs: gds
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - name: Run Tiny Tapeout precheck
+        uses: TinyTapeout/tt-gds-action/precheck@3412659307918422f3f0727917cf9b499aaca588
+        with:
+          tools-ref: f6bf5c587fba4a4a8abd4c0a03234fccfbf6e61e
+
+  gl_test:
+    needs: gds
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          submodules: recursive
+      - name: Run gate-level tests
+        uses: TinyTapeout/tt-gds-action/gl_test@3412659307918422f3f0727917cf9b499aaca588
+      - name: Require all current 40 MHz gate tests
+        run: python tools/check_rtl_test_results.py test/results.xml --profile flex-v3

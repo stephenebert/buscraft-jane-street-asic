@@ -1,0 +1,17 @@
+{
+  "schema": "flex-watchdog-formal-plan-v1",
+  "baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "core_sha256": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+  "proof_kind": "universal one-transition safety over arbitrary binary core state; two SAT frames with combinational observational assertions",
+  "proofs": ["stop", "expiry", "paused", "wait", "waitpin"],
+  "formal_inputs": "All public core inputs are unconstrained binary values. No assumptions restrict host write/resume/start/program data/address or pin input. Only each assertion's explicit precondition narrows its claim.",
+  "formal_initial_state": "No core reset or reachability assumption. Core registers and full instruction memory arbitrary defined binary state. Only monitor-valid starts at zero.",
+  "counter_width": 20,
+  "program_memory": "Unmodified 128x16 memory, mapped by Yosys. No abstract instruction input or shortened watchdog.",
+  "mutations": ["stop_changes_latch", "fault_keeps_direction", "paused_skips_countdown", "resume_skips_expiry"],
+  "witnesses": ["stop_active", "paused_expiry_with_host_writes", "wait_expiry", "waitpin_expiry", "expiry_wins_resume", "limit_reload_prevents_expiry"],
+  "witness_kind": "Deterministic RTL simulation through public reset/program-write/start controls, retaining VCD and edge records; not formal reachability proofs",
+  "per_process_timeout_seconds": 120,
+  "acceptance": "All five original proof jobs succeed; all four mutations fail the same corresponding assertion with a counterexample; all six public-control witnesses pass. Preserve failed qualification attempts and exact source hashes.",
+  "limits": ["Requires digital rising clock edges; no analog pad/clock guarantees", "No eventual-expiry claim with arbitrary LIMIT reload/disarm, clock stopping, reset, clear, disable or STOP", "Reset/disable/CLEAR/STOP have explicit priority over watchdog fault", "Core directions only: another engine may continue driving its own pads", "Not a complete-ISA correctness or system-level formal proof"]
+}

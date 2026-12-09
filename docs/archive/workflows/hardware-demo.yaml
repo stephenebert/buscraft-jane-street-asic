@@ -1,0 +1,63 @@
+name: Historical hardware demo
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: 5a4f91812a8709fe7eb7ea2cf94e21f6b89cf942
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Install simulation and build tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y iverilog yosys
+          python -m pip install cmake==3.30.5 -r test/requirements.txt
+          python demo/setup_tools.py
+      - name: Check FPGA pads and generic synthesis
+        run: python fpga/check.py
+      - name: Test local host logic
+        run: make -C demo/host test
+      - name: Drive the RTL with the C host
+        run: python demo/rtl/run.py
+      - name: Build STM32 comparison images
+        run: |
+          cross="$PWD/build/tools/arm-gnu-toolchain-14.3.rel1-x86_64-arm-none-eabi/bin/arm-none-eabi-"
+          make -C demo/target CROSS="$cross"
+      - name: Build Pico host firmware
+        run: |
+          cmake -S demo/host -B build/demo-host \
+            -DPICO_SDK_PATH="$PWD/build/tools/pico-sdk-demo" \
+            -DPICO_TOOLCHAIN_PATH="$PWD/build/tools/arm-gnu-toolchain-14.3.rel1-x86_64-arm-none-eabi/bin" \
+            -DPICO_BOARD=pico
+          cmake --build build/demo-host --parallel 4
+      - name: Package firmware licenses and attribution
+        id: firmware-notices
+        run: python demo/package_firmware_notices.py
+      - name: Save firmware and evidence
+        if: always() && steps.firmware-notices.outcome == 'success'
+        uses: actions/upload-artifact@v7
+        with:
+          name: hardware-demo-build
+          path: |
+            build/fpga-wrapper/result.json
+            build/fpga-wrapper/*.log
+            demo/rtl/build/results.json
+            demo/rtl/build/results.xml
+            build/demo-host/protocol_demo_host.elf
+            build/demo-host/protocol_demo_host.bin
+            build/demo-host/protocol_demo_host.uf2
+            build/demo-host/generated/breakpoint_program.h
+            build/firmware-notices/
+            demo/target/build/*.elf
+            demo/target/build/*.bin
+            demo/target/build/*.map

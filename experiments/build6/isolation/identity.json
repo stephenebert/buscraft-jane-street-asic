@@ -1,0 +1,99 @@
+{
+  "run": 47606329584,
+  "commit": "8c67d4f5e125fd1ad9d68d99d5c55915a255d552",
+  "netlist_sha256": "9176ace2fe91cd1d73ce9142c52b5f1c22fcd08b3d3acf95a4e49a14b2c2f4cb",
+  "hosted_receipt_sha256": "40299e87e3ac69aeaa672f77d4cb53262c4724aec158a165992015a24e01e040",
+  "checked_files": 45,
+  "timed_sources": {
+    "libs.ref/sg13cmos5l_sram/verilog/RM_IHPSG13_1P_core_behavioral_bm_bist.v": "d0a6258f8e9c93d1d5b1f78c0a1d66f30d28b1ad8037e5e07f53d1a4e3670b12",
+    "views/sram.v": "87427252028b2c1a5257207da37d27e108e8a64408e483fae44eb2db89e07187",
+    "libs.ref/sg13cmos5l_stdcell/verilog/sg13cmos5l_udp.v": "5491a3edf7468792b5222e7abe057e0583a407c01b2086d4fd44a55b6cf88055",
+    "libs.ref/sg13cmos5l_stdcell/verilog/sg13cmos5l_stdcell.v": "485945f1b167daa68354548f46c95bdbff7d931516fc5b4edd47f2e2cd555735",
+    "views/gates.v": "651526a6a12abb33575f7d3cc8954e9c3b40a8d04610188377e15d023b98493d"
+  },
+  "compile_flags": [
+    "-g2012",
+    "-gspecify",
+    "-ginterconnect",
+    "-Tmax"
+  ],
+  "sram_probe_record_sha256": "b11b7e83f438aaa3d67f92215c21639a4e800b6d8332733b8ffb898936bb2989",
+  "corners": {
+    "nom_fast_1p32V_m40C": {
+      "original": "975e22337d54bcbb8a2b062a321846ea6c5f085f1ad831e819d557d2c0e94983",
+      "adapted": "c67adf72f5a27da55f039f63f765a2c1fdb25d95daaf9c1b8c5ecc29d55ad9da",
+      "arcs": {
+        "INTERCONNECT": 61048,
+        "IOPATH": 84765
+      },
+      "omitted_macro_checks": [
+        266,
+        266,
+        266,
+        266,
+        266
+      ],
+      "skipped_sections": 3072,
+      "voltage": 1.32,
+      "logic_C": -40,
+      "sram_C": -55,
+      "static_slack": {
+        "setup_ns": 2.825918246060734,
+        "hold_ns": 0.07916145740756922
+      },
+      "recorded_macro_probes": 160,
+      "max_residual_ps": 5.0
+    },
+    "nom_typ_1p20V_25C": {
+      "original": "dbfe748e92761a35b30c92809051f39f9eebb2c2a016661252dcb38abd56b267",
+      "adapted": "5731ac877d83455e6ea1ee2dcc1ebe8540b97d9536ba7518c791d96de872df15",
+      "arcs": {
+        "INTERCONNECT": 61048,
+        "IOPATH": 84765
+      },
+      "omitted_macro_checks": [
+        266,
+        266,
+        266,
+        266,
+        266
+      ],
+      "skipped_sections": 3072,
+      "voltage": 1.2,
+      "logic_C": 25,
+      "sram_C": 25,
+      "static_slack": {
+        "setup_ns": 1.9209718803814593,
+        "hold_ns": 0.28856473582964026
+      },
+      "recorded_macro_probes": 160,
+      "max_residual_ps": 5.0
+    },
+    "nom_slow_1p08V_125C": {
+      "original": "6d69fdc0c07c6b03fc038deab62911b52ec60541eec3e936418685538ba74bb2",
+      "adapted": "4d6dbe670734efc40f2b164c54bca33a88443628f8507376c4fe94f344e1222a",
+      "arcs": {
+        "INTERCONNECT": 61048,
+        "IOPATH": 84765
+      },
+      "omitted_macro_checks": [
+        266,
+        266,
+        266,
+        266,
+        266
+      ],
+      "skipped_sections": 3072,
+      "voltage": 1.08,
+      "logic_C": 125,
+      "sram_C": 125,
+      "static_slack": {
+        "setup_ns": 0.31826009395373633,
+        "hold_ns": 0.6779959008344325
+      },
+      "recorded_macro_probes": 160,
+      "max_residual_ps": 5.0
+    }
+  },
+  "scope": "Routed propagation and interconnect delays. Icarus skips standard-cell timing checks. The adapter omits five SRAM timing-check sections per view and preserves all propagation arcs. Static slack is from separate hosted analysis. SRAM observations are archived. This input audit neither simulates the three buses nor measures hardware."
+}

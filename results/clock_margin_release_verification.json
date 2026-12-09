@@ -1,0 +1,49 @@
+{
+  "schema": "clock-margin-clean-verification-v1",
+  "date": "2026-10-11",
+  "status": "passed",
+  "source_base": "799db833da5e96ae91c573e4ce4486498863c92d",
+  "source_tree": "b0fc6ebe57b3c030d8557a9f9346720c2780773c",
+  "source_kind": "Fresh git archive of exact staged tree; no pre-existing build outputs",
+  "scope": "Baseline identities plus original and additive timing evidence restored and re-audited from tracked archives with standard-library Python. No fresh STA, RTL, physical flow or dependency installation in this final check.",
+  "commands": [
+    {
+      "command": [
+        "python3",
+        "-B",
+        "tools/check_submission_index.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.46,
+      "log": "01.log",
+      "log_sha256": "70eff0aec5afb466c6e5dba84843ccd9f44faaf0037822420b5c34e652810791",
+      "saved_output": "{\n  \"schema\": \"submission-index-check-v1\",\n  \"status\": \"passed\",\n  \"scope\": \"Integrity of indexed files and retained source snapshots; no restoration auditor or simulator executed.\",\n  \"artifacts_verified\": 45,\n  \"historical_records\": 4,\n  \"retained_source_files_verified\": 317,\n  \"baseline_archive\": \"not_supplied_optional_external\",\n  \"simulation_rerun\": false,\n  \"physical_flow_rerun\": false,\n  \"clean_rehearsal_checked\": true,\n  \"fresh_dependency_execution_performed\": false\n}\n"
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "tools/check_routing_submission.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.275,
+      "log": "02.log",
+      "log_sha256": "1e5f843df3ddc2e6eadaa75b910d7a43a7d925ebbfdb02c05d44864d259b6f8d",
+      "saved_output": "{\n  \"hardware_profile\": \"flex-v3\",\n  \"metadata_sha256\": \"b8a9fbe09b38dd143811f13dcf09e6df77e6556ecda1076e61212ceb5a8b7cb3\",\n  \"physical_flow_rerun\": false,\n  \"physical_manifest_sha256\": \"ed89d7ca0032fe587449e8ec323b625f9c9c1b3fbc03b88fcde8e49ead893ce4\",\n  \"qualification_sha256\": \"2e71a7d75eaaf3d043d230d85daac361359e1462788c604deec864e072260e67\",\n  \"rtl_sha256\": {\n    \"experiments/pin_routing/rtl/flex_loader.v\": \"0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325\",\n    \"experiments/pin_routing/rtl/flex_top.v\": \"6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46\",\n    \"src/flex_core.v\": \"8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4\",\n    \"src/flex_loader.v\": \"0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325\",\n    \"src/flex_top.v\": \"6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46\"\n  },\n  \"schema\": \"routing-submission-binding-v1\",\n  \"scope\": \"Exact qualified RTL, prechecked configurable pins and unchanged physical constraints; no new physical flow.\",\n  \"source_config_sha256\": \"74e13f66d823374ab215dead3f1938a61696695219fea27e53ebc771dd1250d7\",\n  \"status\": \"passed\",\n  \"top_module\": \"tt_um_stephen_ebert_flex\"\n}\n"
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "experiments/clock_margin/restore.py",
+        "--output",
+        "build/clock-margin-restored"
+      ],
+      "exit_code": 0,
+      "seconds": 2.679,
+      "log": "03.log",
+      "log_sha256": "d010402149a00dbb2ea216db6ac87448a04c7a85867f734585a208205aaadbc7",
+      "saved_output": "{\n  \"schema\": \"clock-margin-restoration-v1\",\n  \"status\": \"passed\",\n  \"archive_sha256\": \"504b3f726d98024abd773a4872397c4453cf8b6d8014a34c51b7807fee97e014\",\n  \"reference_archive_sha256\": \"43f9a0b8dcf5e4aff69a927067722d5959ead75a4b38542cd2250db0a2c547d1\",\n  \"new_packet_files_checked\": 156,\n  \"new_sta_observations_audited\": 6,\n  \"prior_sta_observations_rechecked\": 6,\n  \"solver_executed\": false,\n  \"scope\": \"Archived identities, constraints, predictions and saved STA observations only\"\n}\n"
+    }
+  ]
+}

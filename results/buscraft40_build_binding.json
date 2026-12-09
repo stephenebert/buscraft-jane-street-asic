@@ -1,0 +1,144 @@
+{
+  "archive": {
+    "bytes": 175022676,
+    "every_archived_file_verified": true,
+    "excluded": [
+      "compiled replay .vvp files",
+      "physical intermediates not bound by the audit or exported in final/"
+    ],
+    "files": 908,
+    "manifest_sha256": "3b5a9ea7b89504d76d21273091fcbc12e73ab7bda0d761e13b64f09fb49da561",
+    "path": "results/hardware_margin_20261029_evidence.tar.gz",
+    "sha256": "c225a64148e8b62b0dc7d913ca111946cb394e18d2bfebefadb8baea90776e5a"
+  },
+  "candidate_core_sha256": "ac574a7a398fe23e1d275e266706a111628ce7dc7665e4f739ff42d31acedb39",
+  "frozen_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "limits": [
+    "Build input identity only; complete raw evidence is verified separately from the retained physical archive.",
+    "No new placement/routing, SDF, board or silicon result is created by this check."
+  ],
+  "members": {
+    "config": {
+      "archive_member": "project/build/hardware-margin-40mhz-02/input/config.json",
+      "bytes": 1554,
+      "content": {
+        "BOTTOM_MARGIN_MULT": 1,
+        "CLOCK_PERIOD": 25,
+        "CLOCK_PORT": "clk",
+        "CTS_DISTANCE_BETWEEN_BUFFERS": 100,
+        "CTS_SINK_CLUSTERING_SIZE": 8,
+        "DESIGN_NAME": "tt_um_stephen_ebert_flex",
+        "DESIGN_REPAIR_BUFFER_OUTPUT_PORTS": 0,
+        "DIE_AREA": "0 0 1289.28 710.64",
+        "FP_DEF_TEMPLATE": "/assets/tt/tech/ihp-sg13cmos5l/def/tt_block_6x4_pgvdd.def",
+        "FP_IO_HLENGTH": 2,
+        "FP_IO_VLENGTH": 2,
+        "FP_PDN_MULTILAYER": 0,
+        "FP_PDN_VPITCH": 50.0,
+        "FP_PDN_VWIDTH": 2.1,
+        "FP_SIZING": "absolute",
+        "GND_PIN": "VGND",
+        "GRT_ALLOW_CONGESTION": 1,
+        "GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH": 250,
+        "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.15,
+        "GRT_RESIZER_SETUP_SLACK_MARGIN": 2.0,
+        "IO_DELAY_CONSTRAINT": 40.0,
+        "LEFT_MARGIN_MULT": 6,
+        "LINTER_INCLUDE_PDK_MODELS": 1,
+        "MAGIC_DEF_LABELS": 0,
+        "MAGIC_WRITE_LEF_PINONLY": 1,
+        "OPENROAD_THREADS": 4,
+        "PL_RESIZER_HOLD_SLACK_MARGIN": 0.1,
+        "PL_RESIZER_SETUP_SLACK_MARGIN": 2.0,
+        "PL_TARGET_DENSITY_PCT": 60,
+        "RIGHT_MARGIN_MULT": 6,
+        "RT_MAX_LAYER": "Metal4",
+        "RUN_CTS": 1,
+        "RUN_KLAYOUT_DRC": 0,
+        "RUN_KLAYOUT_XOR": 0,
+        "RUN_LINTER": 1,
+        "RUN_POST_GRT_DESIGN_REPAIR": true,
+        "RUN_POST_GRT_RESIZER_TIMING": true,
+        "TOP_MARGIN_MULT": 1,
+        "VDD_PIN": "VPWR",
+        "VERILOG_FILES": [
+          "/input/flex_core.v",
+          "/input/flex_loader.v",
+          "/input/flex_top.v"
+        ],
+        "meta": {
+          "flow": "Classic",
+          "substituting_steps": [
+            [
+              "OpenROAD.RepairDesignPostGRT",
+              null
+            ],
+            [
+              "+OpenROAD.RepairAntennas",
+              "OpenROAD.RepairDesignPostGRT"
+            ]
+          ]
+        }
+      },
+      "sha256": "549bff418ea80b4f3c69bb010668703fb5cdfb2fba4211a6ed07f600b56d856f"
+    },
+    "metadata": {
+      "archive_member": "project/build/hardware-margin-precheck-03/input/info.yaml",
+      "bytes": 1322,
+      "content": {
+        "pinout": {
+          "ui[0]": "LOAD_REQUEST",
+          "ui[1]": "LOAD_COMMAND0",
+          "ui[2]": "LOAD_COMMAND1",
+          "ui[3]": "LOAD_ENGINE",
+          "ui[4]": "LOAD_NIBBLE0",
+          "ui[5]": "LOAD_NIBBLE1",
+          "ui[6]": "LOAD_NIBBLE2",
+          "ui[7]": "LOAD_NIBBLE3",
+          "uio[0]": "CONFIGURABLE_PROTOCOL_PIN0",
+          "uio[1]": "CONFIGURABLE_PROTOCOL_PIN1",
+          "uio[2]": "CONFIGURABLE_PROTOCOL_PIN2",
+          "uio[3]": "CONFIGURABLE_PROTOCOL_PIN3",
+          "uio[4]": "CONFIGURABLE_PROTOCOL_PIN4",
+          "uio[5]": "CONFIGURABLE_PROTOCOL_PIN5",
+          "uio[6]": "CONFIGURABLE_PROTOCOL_PIN6",
+          "uio[7]": "CONFIGURABLE_PROTOCOL_PIN7",
+          "uo[0]": "LOAD_ACK",
+          "uo[1]": "READ_DATA0",
+          "uo[2]": "READ_DATA1",
+          "uo[3]": "READ_DATA2",
+          "uo[4]": "READ_DATA3",
+          "uo[5]": "SELECTED_RUNNING",
+          "uo[6]": "SELECTED_DONE_OR_PAUSED",
+          "uo[7]": "SELECTED_ERROR"
+        },
+        "project": {
+          "author": "Stephen Ebert",
+          "clock_hz": 40000000,
+          "description": "Two programmable engines with accumulator and CRC instructions, configurable protocol pins and exclusive output owners.",
+          "language": "Verilog",
+          "source_files": [
+            "flex_core.v",
+            "flex_loader.v",
+            "flex_top.v"
+          ],
+          "tiles": "6x4",
+          "title": "Buscraft accumulator and CRC prototype",
+          "top_module": "tt_um_stephen_ebert_flex"
+        },
+        "yaml_version": 6
+      },
+      "sha256": "03bf4a1d98ed90e9a6170496e487efec6a01a97804303d5c3fbdaaad6909b342"
+    }
+  },
+  "physical_audit_sha256": "35a2d4007123454aa7491b60551ab3e234223ea2628ce958df060895268e3050",
+  "physical_manifest": {
+    "path": "results/hardware_margin_20261029_manifest.json",
+    "sha256": "3b5a9ea7b89504d76d21273091fcbc12e73ab7bda0d761e13b64f09fb49da561"
+  },
+  "physical_record": {
+    "path": "results/hardware_margin_20261029.json",
+    "sha256": "d1454936253752f6a5ae8717c507b11ab02786f6a3df7b60924ec1c9b5767ee2"
+  },
+  "schema": "buscraft40-build-reference-v1"
+}

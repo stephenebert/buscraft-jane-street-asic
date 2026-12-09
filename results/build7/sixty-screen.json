@@ -1,0 +1,22 @@
+{
+  "netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "static_60MHz": {
+    "fraction": {
+      "setup_ns": 0.386967,
+      "hold_ns": 0.149471,
+      "passed": true
+    },
+    "absolute": {
+      "setup_ns": -2.946367,
+      "hold_ns": 0.149471,
+      "passed": false
+    }
+  },
+  "simulation_period_ps": 16666,
+  "sensor_max_ns": 74.942,
+  "sensor_samples": 3750,
+  "modbus_rtl_requests": 18,
+  "sta_sha256": "340b70b57e0d4079b738fd96c2393f38f8afa00e0a1500799df0b41c5af0515b",
+  "sensor_sha256": "857b523e3a581783cf419ded48f2135bc8c9d2ff75361186d1cfd9cae71e03f4",
+  "modbus_sha256": "2e0befdaab273dcfddc04667e3ded0d446497b0016bc9b0ac3f7576b722be9c7"
+}

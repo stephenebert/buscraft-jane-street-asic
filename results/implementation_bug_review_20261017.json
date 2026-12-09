@@ -1,0 +1,460 @@
+{
+  "schema": 1,
+  "status": "fixed_and_verified_locally",
+  "recorded_at_utc": "2026-10-18T00:50:36.801432+00:00",
+  "base_commit": "546a68214640c32e80fadaa3e043fdca8147b3d5",
+  "frozen_hardware_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "production_rtl_modified": false,
+  "committed": false,
+  "pushed": false,
+  "findings": [
+    {
+      "id": "bounded-inputs",
+      "result": "fixed",
+      "scope": "Peer uploads, image/payload validators and route iterators could exhaust memory before capacity rejection."
+    },
+    {
+      "id": "stale-gpio-events",
+      "result": "fixed",
+      "scope": "Physical Linux host accepted stale or missing event timestamps."
+    },
+    {
+      "id": "transport-cleanup",
+      "result": "fixed",
+      "scope": "Input exceptions bypassed shutdown; cleanup failures could leave reusable state or inaccurate reset receipts."
+    },
+    {
+      "id": "reset-clock-order",
+      "result": "fixed",
+      "scope": "Startup/legacy cleanup could stop a live clock after failed reset assertion; independent review also caught this in an intermediate fix."
+    },
+    {
+      "id": "empty-timing-domain",
+      "result": "fixed",
+      "scope": "Direct SPI/UART helper APIs could pass zero test cases; CLI validator already rejected empty domains."
+    }
+  ],
+  "source_sha256": {
+    "demo/asic-bringup/flex_host.py": "1ef7ab5795c637f43f6d1349095993ad4c8c9ce593dfffb7565500a8a0789ce2",
+    "demo/asic-bringup/routing_host.py": "71fa9dba2ad3a6625b4809dfbada7e466a4ee0cb0aeb8460bebb543780967f58",
+    "demo/asic-bringup/loader.py": "01f0acb67ce94887d74dd314f6fcef763794a7886583c266da3f77a01ede7ab3",
+    "demo/asic-bringup/continuous.py": "8cd39e33ad590f8adf195c9a4715ffea1b4becc3a2c009d6735fc6c9ad03660f",
+    "experiments/linux_host_bridge/host.py": "0763348a0266904cc655a0678b3fbdb496d92b0584b667399ef9ca8a6d239534",
+    "experiments/linux_host_bridge/test_host.py": "07821fae73bf95f42ae9bf3c4e3ce1eff67052d11a30c9eccdcd571d916c6d69",
+    "test/test_controller_program_memory.py": "7e4e6c48d904194cb74609cc51f588f85fb0969bb7b35b5bb36ca5ca21e1d477",
+    "test/test_controller_failure_cleanup.py": "e0a6ffb3a75156b3dd6e827f8f980395f84aeec7d49387c2aee5b14ec51aa228",
+    "demo/asic-startup/startup.py": "33fd695c7cf197b8a521082ba555c56fff0216f4b1fe1259727110f59df5157c",
+    "tools/protocol_program.py": "25c2b965fced334ff518d68d93b8fe54ac06aae3052d1adceb0fb18d2153977a",
+    "tools/firmware_timeout.py": "91d66159861878b4771cfbe74759a2692495c4e611c9fa4a0b2a5a25dae3c326",
+    "tools/uart_program.py": "c69c6ed1b686aad4c6c12f29a5a1eb6e2c5b76c2238b8e16c8d4fec88a0b7c32",
+    "tools/program_timing.py": "eb65006e753b7f8f96bf3fa900a0b968f9273cd84bf93630a03606b73ef60863",
+    "tools/check_program_timing.py": "649003229b2e77d9396a62be430d39b83df03468aa6dd3bdc554dba6a2e5543a",
+    "tools/hardware_profile.py": "fa6df3060dad22474fe3a9cba044c366cb84d3b69b14bb64cba8c309e9945f91",
+    "test/test_tooling_input_bounds.py": "05050a848d0077980235347c5e1bcba9b3f427432213bb84e678c9fe2f169555",
+    "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+    "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+    "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46"
+  },
+  "unit_test_source_sha256": {
+    "test/test_controller_program_memory.py": "7e4e6c48d904194cb74609cc51f588f85fb0969bb7b35b5bb36ca5ca21e1d477",
+    "test/test_controller_failure_cleanup.py": "e0a6ffb3a75156b3dd6e827f8f980395f84aeec7d49387c2aee5b14ec51aa228",
+    "test/test_tooling_input_bounds.py": "05050a848d0077980235347c5e1bcba9b3f427432213bb84e678c9fe2f169555",
+    "test/test_board_memory_check.py": "18ea7957ea7e911f3808cb227c7252a0d17727b2e42fed4bacd61e4d4164faea",
+    "test/test_firmware_validation.py": "79c8d7dd0019e1464386a6b1f953d694a9738555c08c0a3ee9612938acdc2ad2",
+    "test/test_assembler_guards.py": "da9f6698aa64b1986fefd6a9ad145deb256c553b9f0d130f88ee1befd5e56ccb",
+    "test/test_protocol_program.py": "85e5deb5bc8f3cfec2cde33794b82b486ac5c4f8b8b19a928438f108e61e2e2a",
+    "test/test_uart_program.py": "262bb04ad7107007ca4ba14ab9352b7f88261addf50502fd6bf607c3b3837823",
+    "test/test_program_timing.py": "3cb0af509cd86714bb5df6f019d62db34ff566eb74ac2f888f79299afb14c8e6",
+    "test/test_firmware_timeout.py": "680bef9497a481dd3a9bae1d829529b0a4fe3e43111c7dfd964defd49f6285a6",
+    "test/test_physical_reports.py": "46228600d8f646d22b0da9b24c54b4263ebb02d82caf4babe4250e293e85275e",
+    "test/test_hosted_workspace.py": "e09c35a0221dfc3be366d61b6155268edcda3383b3972a1c7c9bc266a0b0e28b",
+    "test/test_rtl_test_results.py": "d5c62a7d625f7ea71bcd6019557a58f937bd5954f6dbd4ce7bb96ddbde668194",
+    "test/test_gate_timing.py": "4de834dff35bd445ce8c4b71526dcf105fe21b9bc4755e9cbc16a34eaeddc8bc",
+    "test/test_flex_timing_profile.py": "f3db60addc8c3ef542d309a5b80ef8679360f964873f719e9bf38ae490b4bacf",
+    "test/test_pin_values.py": "d204465fe5a35cda5872c062ca860d0e5dde1237b16631c0f7cf120c0409ee2e",
+    "test/test_max31855_audit.py": "3f4810babc247fa6733636c553d13574e19d0a9fda11112ada0c3639e0ae3bc8",
+    "test/test_max31855_linux_audit.py": "1c533bf189992c2dbd2165124462e101a61fc5c1d5cb37aed3225b8816e06d5c",
+    "experiments/linux_host_bridge/test_host.py": "07821fae73bf95f42ae9bf3c4e3ce1eff67052d11a30c9eccdcd571d916c6d69",
+    "experiments/asic_board_loader/test_profile_selection.py": "13b1bbfe241bbebdc8c40fcca9fe55d80902d948714de654cb5a55d743b6ff7d",
+    "experiments/continuous_board/test_permissions.py": "ae5521a62a88ccdd31f8d57d4584c157b594873ce0fd5f3056077e0ba3b7fdbf"
+  },
+  "software_regression": {
+    "passed": 448,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "junit": {
+      "path": "build/bug-audit-20261017-01/final-tests-02.xml",
+      "sha256": "568ea791673ff15e1f1282fc39f2c72077728dccd84e4390c15d4bcd4ed955c4"
+    },
+    "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]"
+  },
+  "controller_runtime_runs": {
+    "final-micropython-128k": {
+      "audit": {
+        "path": "build/bug-audit-20261017-01/final-micropython-128k/audit.json",
+        "sha256": "2dfea4bea89eb92893f812ce230cd4cab2a4694aae208ab5b9beff36838541f3"
+      },
+      "execution": {
+        "status": "passed",
+        "exit": 0,
+        "sources_unchanged": true,
+        "runtime": "/work/build/micropython-controller-20261017-01/micropython/ports/unix/build-standard/micropython",
+        "runtime_sha256": "289fea435e23c025598b4983ea19d2962a0cdab916d853b8ddeb1cf0c03dd9d8",
+        "client_command": [
+          "/work/build/micropython-controller-20261017-01/micropython/ports/unix/build-standard/micropython",
+          "-X",
+          "heapsize=128K",
+          "/work/experiments/micropython_controller/client.py"
+        ],
+        "heap": "128K",
+        "command": [
+          "make",
+          "-C",
+          "/work/build/bug-audit-20261017-01/final-micropython-128k",
+          "sim",
+          "PYTHON=/usr/local/bin/python",
+          "SIM_BUILD=/work/build/bug-audit-20261017-01/final-micropython-128k/sim_build",
+          "COCOTB_RESULTS_FILE=/work/build/bug-audit-20261017-01/final-micropython-128k/results.xml",
+          "CMD=/opt/oss-cad-suite/bin/iverilog",
+          "ICARUS_BIN_DIR=/opt/reviewer/icarus-bin"
+        ],
+        "plan_sha256": "695eff80ad5d63c7522a0c2e3f412d414c61cac157c82bf475a526c78a9041a6"
+      },
+      "cases": 13,
+      "memory_after_gc": {
+        "allocated": 93696,
+        "free": 35840
+      },
+      "sources": {
+        "path": "build/bug-audit-20261017-01/final-micropython-128k/sources.json",
+        "sha256": "1fcd3db825b83f5c163acd92d2a7e40df76aff3529b79bee2019b3bffc5a9226"
+      },
+      "captured_source_files": 27
+    },
+    "final-micropython-256k": {
+      "audit": {
+        "path": "build/bug-audit-20261017-01/final-micropython-256k/audit.json",
+        "sha256": "fb3cae2fb5b88e3658ad4aa247810f0156a69db0cd943b05c5df32fd3c0eb2c6"
+      },
+      "execution": {
+        "status": "passed",
+        "exit": 0,
+        "sources_unchanged": true,
+        "runtime": "/work/build/micropython-controller-20261017-01/micropython/ports/unix/build-standard/micropython",
+        "runtime_sha256": "289fea435e23c025598b4983ea19d2962a0cdab916d853b8ddeb1cf0c03dd9d8",
+        "client_command": [
+          "/work/build/micropython-controller-20261017-01/micropython/ports/unix/build-standard/micropython",
+          "-X",
+          "heapsize=256K",
+          "/work/experiments/micropython_controller/client.py"
+        ],
+        "heap": "256K",
+        "command": [
+          "make",
+          "-C",
+          "/work/build/bug-audit-20261017-01/final-micropython-256k",
+          "sim",
+          "PYTHON=/usr/local/bin/python",
+          "SIM_BUILD=/work/build/bug-audit-20261017-01/final-micropython-256k/sim_build",
+          "COCOTB_RESULTS_FILE=/work/build/bug-audit-20261017-01/final-micropython-256k/results.xml",
+          "CMD=/opt/oss-cad-suite/bin/iverilog",
+          "ICARUS_BIN_DIR=/opt/reviewer/icarus-bin"
+        ],
+        "plan_sha256": "695eff80ad5d63c7522a0c2e3f412d414c61cac157c82bf475a526c78a9041a6"
+      },
+      "cases": 13,
+      "memory_after_gc": {
+        "allocated": 93696,
+        "free": 165376
+      },
+      "sources": {
+        "path": "build/bug-audit-20261017-01/final-micropython-256k/sources.json",
+        "sha256": "1fcd3db825b83f5c163acd92d2a7e40df76aff3529b79bee2019b3bffc5a9226"
+      },
+      "captured_source_files": 27
+    },
+    "final-cpython": {
+      "audit": {
+        "path": "build/bug-audit-20261017-01/final-cpython/audit.json",
+        "sha256": "969ec04b6b140316148393d0d8f0ecdde58055c14e9a38d7c54fad9b4f94e14e"
+      },
+      "execution": {
+        "status": "passed",
+        "exit": 0,
+        "sources_unchanged": true,
+        "runtime": "/usr/local/bin/python3.11",
+        "runtime_sha256": "3e83cdfa4cdb93afd114c2b5742d48d653621fbbd7468ecd6e482e5143d1d4c4",
+        "client_command": [
+          "/usr/local/bin/python3.11",
+          "/work/experiments/micropython_controller/client.py"
+        ],
+        "heap": "native",
+        "command": [
+          "make",
+          "-C",
+          "/work/build/bug-audit-20261017-01/final-cpython",
+          "sim",
+          "PYTHON=/usr/local/bin/python",
+          "SIM_BUILD=/work/build/bug-audit-20261017-01/final-cpython/sim_build",
+          "COCOTB_RESULTS_FILE=/work/build/bug-audit-20261017-01/final-cpython/results.xml",
+          "CMD=/opt/oss-cad-suite/bin/iverilog",
+          "ICARUS_BIN_DIR=/opt/reviewer/icarus-bin"
+        ],
+        "plan_sha256": "695eff80ad5d63c7522a0c2e3f412d414c61cac157c82bf475a526c78a9041a6"
+      },
+      "cases": 13,
+      "memory_after_gc": null,
+      "sources": {
+        "path": "build/bug-audit-20261017-01/final-cpython/sources.json",
+        "sha256": "1fcd3db825b83f5c163acd92d2a7e40df76aff3529b79bee2019b3bffc5a9226"
+      },
+      "captured_source_files": 27
+    }
+  },
+  "runtime_comparisons": {
+    "128k": {
+      "receipt": {
+        "path": "build/bug-audit-20261017-01/final-compare-128k.json",
+        "sha256": "0cae3ed24fca08f50cba1297795fd12bd3f88c5a495ce54566d28fe0c4e08ee2"
+      },
+      "matching_public_trace_hashes": {
+        "pins": "db7d4d85520edd4eb918f5d89250e330ae5ce2836d01d19869d0a5cc1034b9f5",
+        "bus": "1161d5825b30dffd962982dc7f31c6b211c729c3f01e0a234b77dc5168cb5005",
+        "events": "f19120b22448931308433a50ba99cfe9258203b33d27bb8df1408eb03f45da7b",
+        "outputs": "90cb14e52dfc890c6aa419fb2bd642c00f3e71414f28779ec13b951e2bebaaff"
+      }
+    },
+    "256k": {
+      "receipt": {
+        "path": "build/bug-audit-20261017-01/final-compare-256k.json",
+        "sha256": "7ff20cbab0560310f4cfe7c3a3877b9bdb4f9e0832e66ea4192ecd66c2c2cfe6"
+      },
+      "matching_public_trace_hashes": {
+        "pins": "db7d4d85520edd4eb918f5d89250e330ae5ce2836d01d19869d0a5cc1034b9f5",
+        "bus": "1161d5825b30dffd962982dc7f31c6b211c729c3f01e0a234b77dc5168cb5005",
+        "events": "f19120b22448931308433a50ba99cfe9258203b33d27bb8df1408eb03f45da7b",
+        "outputs": "90cb14e52dfc890c6aa419fb2bd642c00f3e71414f28779ec13b951e2bebaaff"
+      }
+    }
+  },
+  "controller_failure_controls": {
+    "focused_cpython": 47,
+    "included_in_448": true,
+    "separate_startup_cases": 14,
+    "separate_micropython_128k_controls": 12,
+    "receipt": {
+      "path": "build/bug-audit-20261017-01/controller/result-revision-02.json",
+      "sha256": "19a366eedb5810864028189ecaf68095dafb5330a855ee11f9eb730c9b551400"
+    }
+  },
+  "rtl_review": {
+    "new_defect_reproduced": false,
+    "instruction_transitions": 524288,
+    "instruction_encodings": 65536,
+    "constructed_states": 8,
+    "deliberate_defects_detected": 3,
+    "receipt": {
+      "path": "build/bug-audit-20261017-01/rtl/result.json",
+      "sha256": "0ba801b99559552b2b90d2bd400a14ab91c7c79b20e28f8984ab4709e0bd2e93"
+    }
+  },
+  "tooling_review": {
+    "valid_images_byte_identical": 31,
+    "software_stress_images": 3000,
+    "finite_bounds": 1904,
+    "unproven": 1096,
+    "executed_paths": 5712,
+    "false_bounds_observed": 0,
+    "receipt": {
+      "path": "build/bug-audit-20261017-01/firmware/summary.json",
+      "sha256": "e355b6f218142b8cc22fc0635793547eb9edfa3d4a737ca555128771a17cc934"
+    }
+  },
+  "preserved_observations": "Baseline and intermediate runs, rejected shutdown fix, failure reproductions and infrastructure errors remain in the local evidence folder. Final-* runs supersede intermediate repair passes.",
+  "privacy": [
+    {
+      "default_branch": "main",
+      "full_name": "stephenebert/buscraft",
+      "private": true,
+      "visibility": "private"
+    },
+    {
+      "default_branch": "main",
+      "full_name": "stephenebert/protocol-emulator-asic",
+      "private": true,
+      "visibility": "private"
+    }
+  ],
+  "submission_actions": {
+    "enabled": false,
+    "sha_pinning_required": false
+  },
+  "spending": "No billing settings changed, paid work requested, or hosted workflows triggered.",
+  "limits": [
+    "The bounded RTL transition test is not exhaustive over all states or a reachability proof.",
+    "Actual Unix MicroPython executes against a board-shaped facade and digital RTL; no real board SDK, USB, pads or analog system is exercised by this matrix.",
+    "Memory-after-GC values are snapshots, not peak bounds or physical-board free-RAM measurements.",
+    "The earlier native RP2350 memory study captures earlier controller hashes; it was not rerun for these fixes.",
+    "Software failure controls validate API behavior; reset callback success is not physical reset verification.",
+    "GPIO timestamps establish an observation window, not event causality or overflow freedom.",
+    "No new routed/SDF, timing-corner, power, thermal, board or silicon run in this audit.",
+    "Release archives, live write-ups and PDFs have not been updated; changes and raw receipts are local."
+  ],
+  "evidence_files": {
+    "build/bug-audit-20261017-01/actions-permissions.json": "32700f5e09febdcc97d40b65c42a1c4b981b4b96af6eb1b8e87c932aba0a71ca",
+    "build/bug-audit-20261017-01/baseline-tests.log": "fc4f09a1a7ea8a06b08f34e9a4e00dcbecb62d0e3dbf81673a344916b114edf5",
+    "build/bug-audit-20261017-01/baseline-tests.xml": "90b8cd17281b7e3b946d9ab6dd8d9c908124ad1711b919fb7204735643daa63a",
+    "build/bug-audit-20261017-01/compare-128k.json": "1bfd782d160d13dfdba6ed8adc5d66d4e155cf10c002ed54ebac87484247c0d4",
+    "build/bug-audit-20261017-01/compare-256k.json": "205cfd65a58a77c6255ff4ab662a4fd1be90430ac43a95b830168e23c42551e1",
+    "build/bug-audit-20261017-01/controller/attempted-close-fix/disposition.json": "5efd120bbc272b653774119b001ba288f47b16cab6a77472210eb04e59092c9b",
+    "build/bug-audit-20261017-01/controller/attempted-close-fix/loader.py": "7f4d4d3a0d79cf7e411850b2a993fcb1e17c7b885ed9e6071f4faf0338f1a264",
+    "build/bug-audit-20261017-01/controller/attempted-close-fix/micropython_failure_controls.py": "5123af5cde4da00e2fe938676de30c776a19198a5cd262a51a8e2b8cb085c18d",
+    "build/bug-audit-20261017-01/controller/attempted-close-fix/result.json": "12f68f724bcbc2d78c43e13c7da41183c22906733156cd92d5ddb7667bfd7ef7",
+    "build/bug-audit-20261017-01/controller/attempted-close-fix/test_controller_failure_cleanup.py": "48364aff6af30b48d332ff303635d69b1a92b0bb1875da9677fa812fb8c1f2ea",
+    "build/bug-audit-20261017-01/controller/before/flex_host.py": "7d861b821a7e70ae317d86fc3dfe259738cb2bf57c6737e1fcf07eb3a09e9651",
+    "build/bug-audit-20261017-01/controller/focused-tests-02.log": "9cbd9b57d7100e3a5f8f224bef39ccb4cbe0df09b968c10e594d1504e4cd7fed",
+    "build/bug-audit-20261017-01/controller/focused-tests-03.log": "a633f6dd795752716d677ab5813c7b683efd9d48dcd92e9f8370fb56632011ef",
+    "build/bug-audit-20261017-01/controller/focused-tests-04.log": "3b022d9948f7ec03fc6b847e8a11901fb9111fe29a32f697c7736ee912f7a0d3",
+    "build/bug-audit-20261017-01/controller/focused-tests-05.log": "b0e976094700618f5928d69b3ac6a634d1d42cace62fd28c10edd4cfd2f1552f",
+    "build/bug-audit-20261017-01/controller/focused-tests.log": "540aa01d2f75de6706cc8f8a14ac66c064a7f2d900398ccc14d198e18299d62d",
+    "build/bug-audit-20261017-01/controller/micropython-failure-controls-02.log": "0f16ab14b3de7bb48156f7a179d2e7fa54499472e7b938470ddd37e2a0247437",
+    "build/bug-audit-20261017-01/controller/micropython-failure-controls-03.log": "56c4a57c066f82e092f9bb6dddc005d3d11255bf8a61e50207f459ed033c41dd",
+    "build/bug-audit-20261017-01/controller/micropython-failure-controls.log": "56cbfa6f8ce746c3fa077519a6de88150541c495970f18f748bf0c2e638416cd",
+    "build/bug-audit-20261017-01/controller/micropython_failure_controls-03.py": "f7623da035be53b90ff358e8139fb982007fdbbc5086082fffe299552c79131d",
+    "build/bug-audit-20261017-01/controller/micropython_failure_controls.py": "5123af5cde4da00e2fe938676de30c776a19198a5cd262a51a8e2b8cb085c18d",
+    "build/bug-audit-20261017-01/controller/peer-memory-after.log": "546f722c67b37948c43a1bab1143a71170fb8ed8d8c9cf361da1300664abb4a3",
+    "build/bug-audit-20261017-01/controller/peer-memory-before-docker.log": "9df1703944767d6f21f66cfb670946f01cb8b747ba4a125f201fdf8a4a369aff",
+    "build/bug-audit-20261017-01/controller/peer-memory-before.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build/bug-audit-20261017-01/controller/peer_memory.py": "a406971554e402ecfd61df4ec31b8449a6183ee0980151b0ff56e19f01a6cd4d",
+    "build/bug-audit-20261017-01/controller/peer_memory_before.py": "c275eb512f3d7c78336d67ff98982196602cef3308f2207f99172c26837fd160",
+    "build/bug-audit-20261017-01/controller/pre-fix-results.json": "a50648a7a55219278e066fa075a8886ccf8db0e4ba249a849c5fc3a40119b7a3",
+    "build/bug-audit-20261017-01/controller/reproduce.py": "4fa9c1c23d0da31175d053d8fcb9f2b54892910147b8405376ea2a7fb3023653",
+    "build/bug-audit-20261017-01/controller/result-revision-02.json": "19a366eedb5810864028189ecaf68095dafb5330a855ee11f9eb730c9b551400",
+    "build/bug-audit-20261017-01/controller/result.json": "12f68f724bcbc2d78c43e13c7da41183c22906733156cd92d5ddb7667bfd7ef7",
+    "build/bug-audit-20261017-01/controller/startup-revision-02/explicit_sampled_reset.json": "bce3e43063de9e78c0230663910583a54dea4f6cd1aeb32125471745f8a9d878",
+    "build/bug-audit-20261017-01/controller/startup-revision-02/historical_baseline_default_clock_stopped_pulse_misses_reset.json": "3b73f2ea54114f5d5295762fb932c2739419a94631e62f7f778a76528174faa8",
+    "build/bug-audit-20261017-01/controller/startup-revision-02/loader_direction_failure_cleanup.json": "6fcd2bd1789c42f4c96b2b2267bd3569369293da9a0ef2ff44edff89988ad9e6",
+    "build/bug-audit-20261017-01/controller/startup-revision-02/loader_input_stuck_high_cleanup.json": "4111ed294f0dd5c1e73ccf3571ecc88e7c4e6fbec86217cc84e8ca51c9ea8a53",
+    "build/bug-audit-20261017-01/controller/startup-revision-02/loader_inputs_left_as_inputs.json": "28a3f1f328841e465479c2debb748cc7f46b8037ae92d4361acd8269e2c2e7d6",
+    "build/bug-audit-20261017-01/controller/startup-revision-02/nonexclusive_controls.json": "d10c723443088817ede1b56b9d932bd7434cfbec77f3dd10addab99f0881602c",
+    "build/bug-audit-20261017-01/controller/startup-revision-02/nonidle_status_cleanup.json": "ee479b954d358b7861b995385789edec2ebed24d1375bf9bae9465a5d121537b",
+    "build/bug-audit-20261017-01/controller/startup-revision-02/postselection_loader_drive_failure_cleanup.json": "a77cd03c8b13be2af3b7973944203eee3bf4ea429bbd65dc0538e41bc5a61d75",
+    "build/bug-audit-20261017-01/controller/startup-revision-02/report.json": "4015e1aa60a7dbc25226336bb265be034b886bff75c0ed89824e954ad16cdf24",
+    "build/bug-audit-20261017-01/controller/startup-revision-02/selection_failure_cleanup.json": "14cc383831d081b52c9bd2884b17b77cf22ae38c1676f2d3a8a6421937001035",
+    "build/bug-audit-20261017-01/controller/startup-revision-02/stuck_reset_cleanup.json": "828dea794bb94b42b7668f30dacad190d30a02d4b22f53585351a06f9c308ce0",
+    "build/bug-audit-20261017-01/controller/startup-revision-02/unconfirmed_board.json": "95b25da30089403c8c4135a494daf7ebaade8202fa36df9e340814a12d559bc9",
+    "build/bug-audit-20261017-01/controller/startup-revision-02/without_software_clock_monitor.json": "9c5427c77a1cd97f81829201735d075bab8f1e958dc1ebdb797bf341c7941d1a",
+    "build/bug-audit-20261017-01/controller/startup-revision-02/wrong_mode.json": "8261bc4f5a132867ab4fc646d21ed424fde53a3f62095689ff801bb670313c04",
+    "build/bug-audit-20261017-01/controller/startup-revision-02/wrong_sdk.json": "4bc07cfa248d08f8a214f3d32c91a9eab9e6f2b64f581ca946a52af2d20ba3a3",
+    "build/bug-audit-20261017-01/controller/startup-revision-02.log": "3a9861bee08facfdc983748cdd57eda95e646848fcd411bc52a63e07a5b192da",
+    "build/bug-audit-20261017-01/cpython-audit.log": "55b742150db1d1348d746a65f8f7466f52b245ed3edda39900cecf3b929ae213",
+    "build/bug-audit-20261017-01/cpython-execution.log": "5c01736624cb6fc5e074c7e048d055351d7f93b9bd948b4715a6f34d49445713",
+    "build/bug-audit-20261017-01/dependencies.log": "eb5f351cec48df191df1b8468f5fdeae3f086217a4c4cfad33251d587bc0f724",
+    "build/bug-audit-20261017-01/final-compare-128k.json": "0cae3ed24fca08f50cba1297795fd12bd3f88c5a495ce54566d28fe0c4e08ee2",
+    "build/bug-audit-20261017-01/final-compare-128k.log": "736ede6156efa524f12a1b50e9b212f06ef28990a7550dac9821b28141a6ae55",
+    "build/bug-audit-20261017-01/final-compare-256k.json": "7ff20cbab0560310f4cfe7c3a3877b9bdb4f9e0832e66ea4192ecd66c2c2cfe6",
+    "build/bug-audit-20261017-01/final-compare-256k.log": "bce9f5c2a1f7ffd43fbc841eed5229c15938e621cef507094cf1a60e2d5e7fbb",
+    "build/bug-audit-20261017-01/final-cpython/audit.json": "969ec04b6b140316148393d0d8f0ecdde58055c14e9a38d7c54fad9b4f94e14e",
+    "build/bug-audit-20261017-01/final-cpython/bus.json": "1161d5825b30dffd962982dc7f31c6b211c729c3f01e0a234b77dc5168cb5005",
+    "build/bug-audit-20261017-01/final-cpython/client.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build/bug-audit-20261017-01/final-cpython/events.json": "f19120b22448931308433a50ba99cfe9258203b33d27bb8df1408eb03f45da7b",
+    "build/bug-audit-20261017-01/final-cpython/execution.json": "b4fa5813cfc3df98ed3547a3bdeb96561fcd659063cbcb8ca6e570639f58c70d",
+    "build/bug-audit-20261017-01/final-cpython/outputs.json": "90cb14e52dfc890c6aa419fb2bd642c00f3e71414f28779ec13b951e2bebaaff",
+    "build/bug-audit-20261017-01/final-cpython/payload.json": "a9367645c3084e821cf5f03dd8d5edf51a9cfaff71dea80ab35a1685c2b793c0",
+    "build/bug-audit-20261017-01/final-cpython/pins.json": "db7d4d85520edd4eb918f5d89250e330ae5ce2836d01d19869d0a5cc1034b9f5",
+    "build/bug-audit-20261017-01/final-cpython/result.json": "a3ee3635e044a8dc892852f28fd54a92826e145b43b8b3e4085e59ccda0f3cba",
+    "build/bug-audit-20261017-01/final-cpython/results.xml": "ae7919bbab93b5890c144eeb416ee049f4cb4f2e97de47088f7336b83175723e",
+    "build/bug-audit-20261017-01/final-cpython/rpc.json": "4731732fac0ae750f2d6c49c0f136fbc4a9590827a971079e7eb96e59efb0d1b",
+    "build/bug-audit-20261017-01/final-cpython/simulation.log": "ae4a240de0a43dfba01909a57d5fabed385c1cf25b7d9e6279886a16b52b0924",
+    "build/bug-audit-20261017-01/final-cpython/sources.json": "1fcd3db825b83f5c163acd92d2a7e40df76aff3529b79bee2019b3bffc5a9226",
+    "build/bug-audit-20261017-01/final-cpython-audit.log": "55b742150db1d1348d746a65f8f7466f52b245ed3edda39900cecf3b929ae213",
+    "build/bug-audit-20261017-01/final-cpython-execution.log": "448e0175410a48ce99f4c03973fbc07a6d7c24e502ed8f1ed0a73b2d8f4516b4",
+    "build/bug-audit-20261017-01/final-micropython-128k/audit.json": "2dfea4bea89eb92893f812ce230cd4cab2a4694aae208ab5b9beff36838541f3",
+    "build/bug-audit-20261017-01/final-micropython-128k/bus.json": "1161d5825b30dffd962982dc7f31c6b211c729c3f01e0a234b77dc5168cb5005",
+    "build/bug-audit-20261017-01/final-micropython-128k/client.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build/bug-audit-20261017-01/final-micropython-128k/events.json": "f19120b22448931308433a50ba99cfe9258203b33d27bb8df1408eb03f45da7b",
+    "build/bug-audit-20261017-01/final-micropython-128k/execution.json": "5caa392cb69b4bfe7989e7c717ec50dfb7b5cdb507a52bbec523ac133200b81a",
+    "build/bug-audit-20261017-01/final-micropython-128k/outputs.json": "90cb14e52dfc890c6aa419fb2bd642c00f3e71414f28779ec13b951e2bebaaff",
+    "build/bug-audit-20261017-01/final-micropython-128k/payload.json": "a9367645c3084e821cf5f03dd8d5edf51a9cfaff71dea80ab35a1685c2b793c0",
+    "build/bug-audit-20261017-01/final-micropython-128k/pins.json": "db7d4d85520edd4eb918f5d89250e330ae5ce2836d01d19869d0a5cc1034b9f5",
+    "build/bug-audit-20261017-01/final-micropython-128k/result.json": "a003135325dde9aab342c9111834bb101a918b573cf637781ab2a765412583cb",
+    "build/bug-audit-20261017-01/final-micropython-128k/results.xml": "478183a1c9875959527c0a520f2f2295550ae6d8b90b4ec4880b1723ab81d8f3",
+    "build/bug-audit-20261017-01/final-micropython-128k/rpc.json": "0bb55450b0d90ee4a4da0c1a45566c72c70e6f6c6ebcd98f73a601ea12f774eb",
+    "build/bug-audit-20261017-01/final-micropython-128k/simulation.log": "08c49fbdf8bb2191efcfa3e5015042a5bdeff3e07cad8f156dc1fccfcb6cf5d4",
+    "build/bug-audit-20261017-01/final-micropython-128k/sources.json": "1fcd3db825b83f5c163acd92d2a7e40df76aff3529b79bee2019b3bffc5a9226",
+    "build/bug-audit-20261017-01/final-micropython-128k-audit.log": "0d9de924cf66c6c4fab69ecd943b9d64d6710b1ab2218b05667b45d1cef529b7",
+    "build/bug-audit-20261017-01/final-micropython-128k-execution.log": "2b3509442fe056a3d87f79b8f6aeb9633746b5bf54f8471ebae3656278656db3",
+    "build/bug-audit-20261017-01/final-micropython-256k/audit.json": "fb3cae2fb5b88e3658ad4aa247810f0156a69db0cd943b05c5df32fd3c0eb2c6",
+    "build/bug-audit-20261017-01/final-micropython-256k/bus.json": "1161d5825b30dffd962982dc7f31c6b211c729c3f01e0a234b77dc5168cb5005",
+    "build/bug-audit-20261017-01/final-micropython-256k/client.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build/bug-audit-20261017-01/final-micropython-256k/events.json": "f19120b22448931308433a50ba99cfe9258203b33d27bb8df1408eb03f45da7b",
+    "build/bug-audit-20261017-01/final-micropython-256k/execution.json": "65d0eaadd0344bc0eee0ecfb73826232c08a4938f8c6fd46a75bc61dd44620e9",
+    "build/bug-audit-20261017-01/final-micropython-256k/outputs.json": "90cb14e52dfc890c6aa419fb2bd642c00f3e71414f28779ec13b951e2bebaaff",
+    "build/bug-audit-20261017-01/final-micropython-256k/payload.json": "a9367645c3084e821cf5f03dd8d5edf51a9cfaff71dea80ab35a1685c2b793c0",
+    "build/bug-audit-20261017-01/final-micropython-256k/pins.json": "db7d4d85520edd4eb918f5d89250e330ae5ce2836d01d19869d0a5cc1034b9f5",
+    "build/bug-audit-20261017-01/final-micropython-256k/result.json": "c1755f6dd3e14c1294565c02755276d5f73ede6befaebd1718fa7e48b3b7c495",
+    "build/bug-audit-20261017-01/final-micropython-256k/results.xml": "01c0e069af28c26008427130df6ecb3ec3bf5c3f355d92a70636dd92ffbf9a8c",
+    "build/bug-audit-20261017-01/final-micropython-256k/rpc.json": "e4cbb5fa6e639addda9eae3522e226c6c01a274981e101a06334efb797384f81",
+    "build/bug-audit-20261017-01/final-micropython-256k/simulation.log": "01a96281597e6a94c69752d6de7e9a68da847f8b543510318059db4f22acad00",
+    "build/bug-audit-20261017-01/final-micropython-256k/sources.json": "1fcd3db825b83f5c163acd92d2a7e40df76aff3529b79bee2019b3bffc5a9226",
+    "build/bug-audit-20261017-01/final-micropython-256k-audit.log": "24f71cd835786bf72b9bd93a649de0eeb34fd4e25b77dd5610a8e935e2c8991d",
+    "build/bug-audit-20261017-01/final-micropython-256k-execution.log": "114deb42c5c2bdfaf398b987f1ba01c61378ee8733874069895087c267207715",
+    "build/bug-audit-20261017-01/final-source/demo/asic-bringup/continuous.py": "8cd39e33ad590f8adf195c9a4715ffea1b4becc3a2c009d6735fc6c9ad03660f",
+    "build/bug-audit-20261017-01/final-source/demo/asic-bringup/flex_host.py": "1ef7ab5795c637f43f6d1349095993ad4c8c9ce593dfffb7565500a8a0789ce2",
+    "build/bug-audit-20261017-01/final-source/demo/asic-bringup/loader.py": "01f0acb67ce94887d74dd314f6fcef763794a7886583c266da3f77a01ede7ab3",
+    "build/bug-audit-20261017-01/final-source/demo/asic-bringup/routing_host.py": "71fa9dba2ad3a6625b4809dfbada7e466a4ee0cb0aeb8460bebb543780967f58",
+    "build/bug-audit-20261017-01/final-source/demo/asic-startup/startup.py": "33fd695c7cf197b8a521082ba555c56fff0216f4b1fe1259727110f59df5157c",
+    "build/bug-audit-20261017-01/final-source/experiments/linux_host_bridge/host.py": "0763348a0266904cc655a0678b3fbdb496d92b0584b667399ef9ca8a6d239534",
+    "build/bug-audit-20261017-01/final-source/experiments/linux_host_bridge/test_host.py": "07821fae73bf95f42ae9bf3c4e3ce1eff67052d11a30c9eccdcd571d916c6d69",
+    "build/bug-audit-20261017-01/final-source/src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+    "build/bug-audit-20261017-01/final-source/src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+    "build/bug-audit-20261017-01/final-source/src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46",
+    "build/bug-audit-20261017-01/final-source/test/test_controller_failure_cleanup.py": "e0a6ffb3a75156b3dd6e827f8f980395f84aeec7d49387c2aee5b14ec51aa228",
+    "build/bug-audit-20261017-01/final-source/test/test_controller_program_memory.py": "7e4e6c48d904194cb74609cc51f588f85fb0969bb7b35b5bb36ca5ca21e1d477",
+    "build/bug-audit-20261017-01/final-source/test/test_tooling_input_bounds.py": "05050a848d0077980235347c5e1bcba9b3f427432213bb84e678c9fe2f169555",
+    "build/bug-audit-20261017-01/final-source/tools/check_program_timing.py": "649003229b2e77d9396a62be430d39b83df03468aa6dd3bdc554dba6a2e5543a",
+    "build/bug-audit-20261017-01/final-source/tools/firmware_timeout.py": "91d66159861878b4771cfbe74759a2692495c4e611c9fa4a0b2a5a25dae3c326",
+    "build/bug-audit-20261017-01/final-source/tools/hardware_profile.py": "fa6df3060dad22474fe3a9cba044c366cb84d3b69b14bb64cba8c309e9945f91",
+    "build/bug-audit-20261017-01/final-source/tools/program_timing.py": "eb65006e753b7f8f96bf3fa900a0b968f9273cd84bf93630a03606b73ef60863",
+    "build/bug-audit-20261017-01/final-source/tools/protocol_program.py": "25c2b965fced334ff518d68d93b8fe54ac06aae3052d1adceb0fb18d2153977a",
+    "build/bug-audit-20261017-01/final-source/tools/uart_program.py": "c69c6ed1b686aad4c6c12f29a5a1eb6e2c5b76c2238b8e16c8d4fec88a0b7c32",
+    "build/bug-audit-20261017-01/final-tests-02.log": "522449e2dad72137b24dcb6344c883aea6cc251342e2b55e4be9424cb0d58276",
+    "build/bug-audit-20261017-01/final-tests-02.xml": "568ea791673ff15e1f1282fc39f2c72077728dccd84e4390c15d4bcd4ed955c4",
+    "build/bug-audit-20261017-01/final-tests.log": "80ec55c4e4d5bf810a81944ec758b61aa3396e5e1dd17f2a505e6ac75dc8a1e3",
+    "build/bug-audit-20261017-01/final-tests.xml": "3f8888889cf3f6af770460684ddabe321e2555220713f9ed840e6b4a3335f872",
+    "build/bug-audit-20261017-01/firmware/additional-before-after.json": "eb9e2936aa907acaaa91d823804df207ea80a3cd8e54f728df6e3255d8e5fd4e",
+    "build/bug-audit-20261017-01/firmware/additional_reproduce.py": "38951bfbb063bfe9544a1185adfb92cb70bea326e32af6243e33ea5dbd2fee6b",
+    "build/bug-audit-20261017-01/firmware/after.json": "a6cbc74194b7e53b0878bca04b817dd85a066f43fd4387f4ad3d73d9fbf4c035",
+    "build/bug-audit-20261017-01/firmware/before.json": "869552042ff3d860b8a152e2b9627ea3537ca0e27d455587fb1904300b441972",
+    "build/bug-audit-20261017-01/firmware/reproduce.py": "437b58dbb870b675ceec0c651b7563f4de416b21b47a6fa20b182eee11fa55fd",
+    "build/bug-audit-20261017-01/firmware/summary.json": "e355b6f218142b8cc22fc0635793547eb9edfa3d4a737ca555128771a17cc934",
+    "build/bug-audit-20261017-01/firmware/tests.log": "a6d858fc2433e216ca0f8c23e59db88f48c2fe5770dd8e050e5dfc6b3959679f",
+    "build/bug-audit-20261017-01/firmware/timeout-stress.json": "8d798a6108823faf270873078b8557e0f2c92c597981a42b104a594c7b5c39d6",
+    "build/bug-audit-20261017-01/firmware/timeout_stress.py": "7260850f49833ed69db0f022991e0e072cd53dd2cba501d0e5b1a5b0428c9f42",
+    "build/bug-audit-20261017-01/micropython-128k-audit.log": "0f6999c1eef20d730fdc4780d9cbe60c41011e0aad7c88182049d15674870d28",
+    "build/bug-audit-20261017-01/micropython-128k-execution.log": "a52bbb629a1a21ced4c77188c6cca0ab92d33e3f34831cd88ec686173a968a6d",
+    "build/bug-audit-20261017-01/micropython-256k-audit.log": "8fab83649b2d9b9ca651c27ebee830dd75b11fa6c76396cbe192255ed70a701b",
+    "build/bug-audit-20261017-01/micropython-256k-execution.log": "80e2d0896977f2e99b28355d70221feb1072f54023d16297d46b5428f2cdd61e",
+    "build/bug-audit-20261017-01/privacy-buscraft.json": "4d816eb4f8f15cb376268eb090b6bcd5ebc835045edbb903044060674bb7c07f",
+    "build/bug-audit-20261017-01/privacy-original.json": "b2baf29837e176d94a86cdb299d3a3b3d056faa46763600d8d4808193d3529a0",
+    "build/bug-audit-20261017-01/record_final.py": "28c79d587b894f339977ee45f3055f0038fa27c58e06ee005fa597a30902e649",
+    "build/bug-audit-20261017-01/rtl/README.md": "6ad537ee1423c517f628721e30723348f0120a132e49340beee79777bda1242b",
+    "build/bug-audit-20261017-01/rtl/core_transition_tb-01.v": "596ec0057c3dd4e25c74b93e1f7db23c3e668ad3d3e9bbddbbe14675a995f3b4",
+    "build/bug-audit-20261017-01/rtl/core_transition_tb.v": "536dc9d22a6020e426eedcac736e32fe9650cd0086a593e69bfdea6650928368",
+    "build/bug-audit-20261017-01/rtl/iverilog-version.log": "b6759dbcf8a4d8db9ee2f3e3c5d70906f925e5958e3f1632b6ee028f2a14f214",
+    "build/bug-audit-20261017-01/rtl/mutant-fault-drive.log": "d7c06307fedfcfb639010867d27ec2f1d19afa3c8b6b869e1eaa0fa22608268d",
+    "build/bug-audit-20261017-01/rtl/mutant-fault-drive.v": "d3195976c836c659dd8906134e7a34208500a71c5e59f226dfd17d5f132571fe",
+    "build/bug-audit-20261017-01/rtl/mutant-jpin-upper.log": "9980bbb84dccbef39bb4780e9201092ebe303d14162b46fbb610f3b2ac68b0f2",
+    "build/bug-audit-20261017-01/rtl/mutant-jpin-upper.v": "d2b1b443301f6931fce0e592e4898cc07af767f11a08d67539f6a1332c437259",
+    "build/bug-audit-20261017-01/rtl/mutant-rx-reverse.log": "8d70cbc8d6635a6cf2a39312fb81d507b23fd779663929e81d565b89811f11ce",
+    "build/bug-audit-20261017-01/rtl/mutant-rx-reverse.v": "3fff2c986f376dce7932631fded914f85d7469a1ea571149bb79de0f261dd388",
+    "build/bug-audit-20261017-01/rtl/mutations.log": "9bb2f156e2ddbdb837f5f2351022dc19a7bd1c006066030e0606dc498b3b9584",
+    "build/bug-audit-20261017-01/rtl/mutations.sh": "d296a8dc76b4c68bd01539b9ea1647c23759faaea36c2a9f41a9ffea07b0b471",
+    "build/bug-audit-20261017-01/rtl/result.json": "0ba801b99559552b2b90d2bd400a14ab91c7c79b20e28f8984ab4709e0bd2e93",
+    "build/bug-audit-20261017-01/rtl/run-01-missing-path.log": "b2497952e595f0e3104d391812487fc7865501f88f7db6516a3ee4c81be03c4e",
+    "build/bug-audit-20261017-01/rtl/run-02-four-vectors.log": "e2146548f92ff6657a92a3f7f3e941f9f4d4c220f44dac3f611b7101efff0950",
+    "build/bug-audit-20261017-01/rtl/run.log": "e4544030dd918503e81b2aa4c3ad2100ce17eab1dfd25b0127b5e1355dc33c75",
+    "build/bug-audit-20261017-01/rtl/run.sh": "29c0e25aa0b8a82d8cd0d3f987dbbe07d85f3eb11513bc1e420adab5ee4ce139"
+  }
+}

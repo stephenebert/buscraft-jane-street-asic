@@ -1,0 +1,177 @@
+{
+  "status": "passed",
+  "source_commit_for_clean_run": "2a1f64959bf410f74f3620bd902bf3d1c70d3739",
+  "source_commit_for_clean_layout": "cc8c925bebff875624dbe5a1d6aec80044ee5972",
+  "mode": "routed build 4, functional cells, no SDF",
+  "netlist_sha256": "440b56f90a1263222de0717d242922063084ef7611dd86c9cfddf9b3eb7936de",
+  "clean_netlist_matches_replayed_netlist": true,
+  "clean_layout_audit_sha256": "8bc514c0144c79ce16c2beda3e43889bf837926d957dfad247c3ad9505ba92c1",
+  "platform": "ARM64 QEMU guest with upstream Linux IIO HX711 driver",
+  "runtime_image": "sha256:1c39bf6279c1a3286f7fa1552d69fa9c638bcf142a75f23a761fc5e750fcdb02 arm64 linux",
+  "linux_sha256": "f481e393c00717da35341630b58f9394a2d26aeeaab8046cbbfaeb7225335834",
+  "driver_sha256": "8fd15972462ff6104152d39f0d6b1581061e904fc3d72059f655f20ca0a083f6",
+  "fixture_module_sha256": "e49e0863fb7af2e7e35fc4ca756e881f042dde2ab8d844f5465f0af7e57a1054",
+  "reader_evidence_sha256": "0cd0ab18dd3df55ba037c7d8613210e519287f190bb816f717b5c779adc99b83",
+  "fresh_nominal_matches_primary": [
+    "firmware.hex",
+    "pins.csv",
+    "gpio.csv",
+    "audit.json"
+  ],
+  "nominal_equals_archived_prepared_rtl": {
+    "firmware.hex": true,
+    "pins.csv": true,
+    "gpio.csv": true,
+    "audit.json": true
+  },
+  "cases": {
+    "primary": {
+      "nominal": {
+        "channel_attribution_matches": true,
+        "actual_app_codes": [
+          9581654,
+          9581654,
+          6407047,
+          6407047,
+          9581654
+        ],
+        "gpio_operations": 568,
+        "wire_frames": 7,
+        "clock_pulses": 178,
+        "gate_clock_cycles": 5635700,
+        "paused_polls": 14,
+        "conversion_ready_after_last_fall_ps": [
+          12500412500,
+          12500412500,
+          12500412500,
+          12500412500,
+          12500412500,
+          12500412500
+        ],
+        "gpio_pin_disagreements": 0,
+        "sha256": {
+          "run.json": "ef8adbfe98f6a26b168356ebea430774e7a187e6cd171eb1ec660d1c69536a2d",
+          "firmware.hex": "30969c4786c3555b7ba50c3453a8e44a6ac283ad34b83e28847b4a9d36fd721c",
+          "console.log": "704507992c95f97377b30f024a8964d45be3c3f5cf727fa772ee5b17a2e69a08",
+          "gpio.csv": "185d4fa306e13df7b7cff010844ceb24143e6b7122675fa22635678cda13e80a",
+          "pins.csv": "4b02f043c0c6fa6eb165e3a05acf748c2faabe101ab982cf5b17bc95279aa472",
+          "pauses.csv": "231203528c2056eb3c769dc3467311e871b662e027c63ea8583b032065082fd0",
+          "audit.json": "ec0ff08125659d793cc7a9029ab0115f66f40fd59efcaca76fbb8c2cc939ea88"
+        }
+      },
+      "swapped": {
+        "channel_attribution_matches": true,
+        "actual_app_codes": [
+          6407047,
+          6407047,
+          9581654,
+          9581654,
+          6407047
+        ],
+        "gpio_operations": 568,
+        "wire_frames": 7,
+        "clock_pulses": 178,
+        "gate_clock_cycles": 5635700,
+        "paused_polls": 14,
+        "conversion_ready_after_last_fall_ps": [
+          12500412500,
+          12500412500,
+          12500412500,
+          12500412500,
+          12500412500,
+          12500412500
+        ],
+        "gpio_pin_disagreements": 0,
+        "sha256": {
+          "run.json": "a9726691f7b5c1f5f3002fe6a9c6349a26c6667cd66ab683ca3da30ebb720d93",
+          "firmware.hex": "31dcf3c023f2689933089302b845eee2ce1d2611da437c947e61ca69d0413da8",
+          "console.log": "00fa3a6002a714119dde4d3cec97292965c44e193ee6c9540f5a5014d53f9e1f",
+          "gpio.csv": "602d6abc6ced10b4d82e46395d3260eb57d010e273c6df5b986675eb0044e80e",
+          "pins.csv": "7d620e51ed27069c21c46ad59642145e4df113a6ec76177940580d5726cf9ee7",
+          "pauses.csv": "244d137e98bb22c01b5e3b45e8430812afe2f714c98974e35f14bc04cf7dd506",
+          "audit.json": "f7fdd5970793d3f0556224ff52105f8f59805b49c034dc627fca73aad6c66bb1"
+        }
+      },
+      "stale": {
+        "channel_attribution_matches": false,
+        "actual_app_codes": [
+          9581654,
+          9581654,
+          9581654,
+          9581654,
+          9581654
+        ],
+        "gpio_operations": 568,
+        "wire_frames": 7,
+        "clock_pulses": 178,
+        "gate_clock_cycles": 5635700,
+        "paused_polls": 14,
+        "conversion_ready_after_last_fall_ps": [
+          12500412500,
+          12500412500,
+          12500412500,
+          12500412500,
+          12500412500,
+          12500412500
+        ],
+        "gpio_pin_disagreements": 0,
+        "sha256": {
+          "run.json": "6ef368c49528dd74bd68a811fc8c1f14f06be684e184fef1b23ac5ec0a0fff68",
+          "firmware.hex": "9a338255a20aee29328851fb966d25666bb039209bb054feb76cb2b9b072bf4e",
+          "console.log": "a78a7f8af685a87a714ddb6330c06dcd1ba12a874ba9561fa0a8b24e953e63ae",
+          "gpio.csv": "dd5f7de8051284d7624b0c6dd7ccad4db24a0b17895d08f8f8ed3f0993426498",
+          "pins.csv": "bbf0aa9f18f85c1c0fa6dcffb45c9dfc767ada40169dacbf1e96582c756b7e5f",
+          "pauses.csv": "25342f350fa1d197db3df7b1efc06f2b5eb6d537ed611305df57f9d172872176",
+          "audit.json": "61fdd9e87d187ea92bf4ec5ce45fe0adb01d4b1aeb30fcc9cf3b000854f14479"
+        }
+      }
+    },
+    "clean": {
+      "nominal": {
+        "channel_attribution_matches": true,
+        "actual_app_codes": [
+          9581654,
+          9581654,
+          6407047,
+          6407047,
+          9581654
+        ],
+        "gpio_operations": 568,
+        "wire_frames": 7,
+        "clock_pulses": 178,
+        "gate_clock_cycles": 5635700,
+        "paused_polls": 14,
+        "conversion_ready_after_last_fall_ps": [
+          12500412500,
+          12500412500,
+          12500412500,
+          12500412500,
+          12500412500,
+          12500412500
+        ],
+        "gpio_pin_disagreements": 0,
+        "sha256": {
+          "run.json": "1929c6e2aecdbbbfecbe5182bf980601a72dfe70577837661be746bc1292250c",
+          "firmware.hex": "30969c4786c3555b7ba50c3453a8e44a6ac283ad34b83e28847b4a9d36fd721c",
+          "console.log": "704507992c95f97377b30f024a8964d45be3c3f5cf727fa772ee5b17a2e69a08",
+          "gpio.csv": "185d4fa306e13df7b7cff010844ceb24143e6b7122675fa22635678cda13e80a",
+          "pins.csv": "4b02f043c0c6fa6eb165e3a05acf748c2faabe101ab982cf5b17bc95279aa472",
+          "pauses.csv": "9e4d0c54a6aa606aebdef59cf88479f02e3db87f23de42d92c0a3aea5c6a3e9e",
+          "audit.json": "ec0ff08125659d793cc7a9029ab0115f66f40fd59efcaca76fbb8c2cc939ea88"
+        }
+      }
+    }
+  },
+  "clean_clone_inputs_sha256": {
+    "experiments/hx711_linux/reproduce.sh": "75feadd0df9dde10bc7819f89fbe2a2e3bbdb0f7ae2ade747ef61454526ad941",
+    "experiments/hx711_linux/run.py": "21bc6c93faf31729a6c21a8b7c57aa64bf85c572dc45c90d690ec2e3a857d7b3",
+    "experiments/hx711_linux/pin_bridge.v": "04dc05739ffa582a4ee485e0f3f28b11efc8863b8dd09ef52e253a7c0aea8795",
+    "experiments/hx711_linux/gpio_bridge.c": "c06cba74359f583a6e87d95af3204fb04e978bbaf1aeacb8a901ce29cc23c826",
+    "experiments/hx711_linux/guest_init.sh": "ebe326a181e7613bbe0effe70b9a44ffae85603406e195fb5e9b692a4af51b68",
+    "experiments/hx711_linux/build_kernel.sh": "43aa504af7c4a1d2d25621af710821cdb5bfc24b2d07c3f919c62bc4f0e46d86",
+    "experiments/hx711_linux/audit.py": "4c2fc568112a4a3a5acabe6c5a03b0337701519123c728d250d96deab7a0a068",
+    "experiments/hx711_timing/firmware.py": "8a07b4b36a6b5ff5f4b38e99a377b7ad6e523d1c9076049700232269c8d119ef",
+    "experiments/linux_integration/kernel.config": "48ad6031e8a2f8ba6174ccabce61fc03f24f1fd40e8ab30cfb32208aa84d2ceb",
+    "experiments/linux_integration/prepare_guest.py": "8dcbfbe11c381a29cf92d1f8d508aeeb91a2dd051a7ade0e6344e0558147abfe"
+  }
+}

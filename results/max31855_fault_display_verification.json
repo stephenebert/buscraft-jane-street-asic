@@ -1,0 +1,31 @@
+{
+  "archive_bytes": 877272,
+  "archive_files": 670,
+  "archive_sha256": "68aa1f6ebc2c227d8b7328439b398d651117503779944f022346c1dd666a91e8",
+  "archived_binary_bytes_verified": false,
+  "case_metrics_equal": true,
+  "command": [
+    "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+    "-I",
+    "-B",
+    "build/application-followup-20261027-01/max31855-faults-package/restored/max31855-fault-display-evidence/after/source/experiments/max31855_fault_display/audit.py",
+    "--before",
+    "build/application-followup-20261027-01/max31855-faults-package/restored/max31855-fault-display-evidence/before",
+    "--after",
+    "build/application-followup-20261027-01/max31855-faults-package/restored/max31855-fault-display-evidence/after",
+    "--utility",
+    "build/application-followup-20261027-01/max31855-faults-package/restored/max31855-fault-display-evidence/utility",
+    "--controls",
+    "build/application-followup-20261027-01/max31855-faults-package/restored/max31855-fault-display-evidence/controls.json",
+    "--observations-only",
+    "--output",
+    "build/application-followup-20261027-01/max31855-faults-package/restored-audit.json"
+  ],
+  "labelled_fault_rows": 9,
+  "local_audit_sha256": "20c4c9c447951bc29f87804eeff334b970a75b7e586ca3eafa046358ce42159d",
+  "local_binary_bytes_verified": true,
+  "manifest_sha256": "fe83e0a9a0b89b222355213fe62e14b7303fc4397bf3f69df0e7c2099e770b10",
+  "passed": true,
+  "restored_audit_sha256": "8fd0d3c86dfe7fe1523660e47833c7d95feaef50ab641be5f2bdf437c8035a1b",
+  "schema": "max31855-fault-display-restoration-v1"
+}

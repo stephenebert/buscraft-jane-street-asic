@@ -1,0 +1,717 @@
+{
+  "captures_sha256": "147f466c92ba1f777ecae55a8e4516c2b09ea56a85c6cc42ce20d87712d6df0c",
+  "clock_hz": 50000000,
+  "firmware": {
+    "0": {
+      "sha256": "77894063ba6edb5de9880cabd23e16ad0a369253f67556919f9e1f909363b934",
+      "words": 59
+    },
+    "1": {
+      "sha256": "70a76f1a421d8f0a8c92665774aaa7fad9b2fc49a52b6a725f8e463e1f3e7948",
+      "words": 60
+    },
+    "2": {
+      "sha256": "169060e640b1ca6ed0235d520d4bae42dabdeaa5ba667dd0e2c78449fa6ff2c0",
+      "words": 59
+    },
+    "3": {
+      "sha256": "e24321f46a3b4bbd891285ebbec91e8c089bc46f6e1674897c78f40a5663e600",
+      "words": 60
+    }
+  },
+  "fixture_sha256": "cd6ff72675e214ea8c5a3d094f04345961206e987c638682cb0dd05f19da117a",
+  "hosted_netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "manifest_sha256": "3f2d5d47ab6484e818f552b3b9413f34670eeb3b65924d410466329008243481",
+  "measurements": {
+    "nom_fast_1p32V_m40C": {
+      "loader_sha256": "584dd03a2f77e5363cf191fb643062ea36dba6b95afb4f89a018261a0eca19c1",
+      "modes": {
+        "0": {
+          "active_half_ps": [
+            200150,
+            200150
+          ],
+          "capture_sha256": "9645f30a1d25c90e17ab89c3de1c14792b27bc92b3397c30056bf79b91de4fc7",
+          "clocks": 32,
+          "cpha": 0,
+          "cpol": 0,
+          "cs_low_ps": 13239920,
+          "cs_to_first_edge_ps": 178970,
+          "idle_half_ps": [
+            199850,
+            199850
+          ],
+          "interbyte_idle_ps": [
+            279850,
+            279850,
+            279850
+          ],
+          "interbyte_periods_ps": [
+            480000,
+            480000,
+            480000
+          ],
+          "last_edge_to_cs_ps": 220800,
+          "miso": "5C E2 81 36",
+          "miso_hold_ps": 220150,
+          "miso_outside_launch_ps": [],
+          "miso_plus_140ns": "5C E2 81 36",
+          "miso_setup_ps": 158970,
+          "mosi": "03 AC 70 4D",
+          "mosi_hold_ps": 239640,
+          "mosi_setup_ps": 160220,
+          "mutations_detected": [
+            "missing_select",
+            "wrong_idle",
+            "lost_clock",
+            "shifted_clock",
+            "collision",
+            "mosi_value",
+            "miso_value"
+          ],
+          "period_counts_ps": {
+            "400000": 28
+          },
+          "sck_offset_from_core_ps": [
+            2130,
+            2280
+          ],
+          "undriven_samples": []
+        },
+        "1": {
+          "active_half_ps": [
+            200150,
+            200150
+          ],
+          "capture_sha256": "68e2415c734baddaccc5f03947fd26379a5bb15813ba6a1dcb445a3de063387e",
+          "clocks": 32,
+          "cpha": 1,
+          "cpol": 0,
+          "cs_low_ps": 13299920,
+          "cs_to_first_edge_ps": 198970,
+          "idle_half_ps": [
+            199850,
+            199850
+          ],
+          "interbyte_idle_ps": [
+            319850,
+            279850,
+            279850
+          ],
+          "interbyte_periods_ps": [
+            520000,
+            480000,
+            480000
+          ],
+          "last_edge_to_cs_ps": 220800,
+          "miso": "5C E2 81 36",
+          "miso_hold_ps": 219850,
+          "miso_outside_launch_ps": [],
+          "miso_plus_140ns": "5C E2 81 36",
+          "miso_setup_ps": 180150,
+          "mosi": "03 AC 70 4D",
+          "mosi_hold_ps": 219490,
+          "mosi_setup_ps": 180370,
+          "mutations_detected": [
+            "missing_select",
+            "wrong_idle",
+            "lost_clock",
+            "shifted_clock",
+            "collision",
+            "mosi_value",
+            "miso_value"
+          ],
+          "period_counts_ps": {
+            "400000": 28
+          },
+          "sck_offset_from_core_ps": [
+            2130,
+            2280
+          ],
+          "undriven_samples": []
+        },
+        "2": {
+          "active_half_ps": [
+            199850,
+            199850
+          ],
+          "capture_sha256": "da06d587bf057f83863e9150116ffda422c9ae6548d1dd9515346a95edff5460",
+          "clocks": 32,
+          "cpha": 0,
+          "cpol": 1,
+          "cs_low_ps": 13239920,
+          "cs_to_first_edge_ps": 179120,
+          "idle_half_ps": [
+            200150,
+            200150
+          ],
+          "interbyte_idle_ps": [
+            280150,
+            280150,
+            280150
+          ],
+          "interbyte_periods_ps": [
+            480000,
+            480000,
+            480000
+          ],
+          "last_edge_to_cs_ps": 220950,
+          "miso": "5C E2 81 36",
+          "miso_hold_ps": 219850,
+          "miso_outside_launch_ps": [],
+          "miso_plus_140ns": "5C E2 81 36",
+          "miso_setup_ps": 159120,
+          "mosi": "03 AC 70 4D",
+          "mosi_hold_ps": 239490,
+          "mosi_setup_ps": 160370,
+          "mutations_detected": [
+            "missing_select",
+            "wrong_idle",
+            "lost_clock",
+            "shifted_clock",
+            "collision",
+            "mosi_value",
+            "miso_value"
+          ],
+          "period_counts_ps": {
+            "400000": 28
+          },
+          "sck_offset_from_core_ps": [
+            2130,
+            2280
+          ],
+          "undriven_samples": []
+        },
+        "3": {
+          "active_half_ps": [
+            199850,
+            199850
+          ],
+          "capture_sha256": "5a24c366d896c2ac47c21472c4b45da1d011705379b3d9c9dcf8ee75b3a51b66",
+          "clocks": 32,
+          "cpha": 1,
+          "cpol": 1,
+          "cs_low_ps": 13299920,
+          "cs_to_first_edge_ps": 199120,
+          "idle_half_ps": [
+            200150,
+            200150
+          ],
+          "interbyte_idle_ps": [
+            320150,
+            280150,
+            280150
+          ],
+          "interbyte_periods_ps": [
+            520000,
+            480000,
+            480000
+          ],
+          "last_edge_to_cs_ps": 220950,
+          "miso": "5C E2 81 36",
+          "miso_hold_ps": 220150,
+          "miso_outside_launch_ps": [],
+          "miso_plus_140ns": "5C E2 81 36",
+          "miso_setup_ps": 179850,
+          "mosi": "03 AC 70 4D",
+          "mosi_hold_ps": 219640,
+          "mosi_setup_ps": 180220,
+          "mutations_detected": [
+            "missing_select",
+            "wrong_idle",
+            "lost_clock",
+            "shifted_clock",
+            "collision",
+            "mosi_value",
+            "miso_value"
+          ],
+          "period_counts_ps": {
+            "400000": 28
+          },
+          "sck_offset_from_core_ps": [
+            2130,
+            2280
+          ],
+          "undriven_samples": []
+        }
+      }
+    },
+    "nom_slow_1p08V_125C": {
+      "loader_sha256": "584dd03a2f77e5363cf191fb643062ea36dba6b95afb4f89a018261a0eca19c1",
+      "modes": {
+        "0": {
+          "active_half_ps": [
+            200380,
+            200380
+          ],
+          "capture_sha256": "143cd9048c18965974c1ed42ad0e427eafbf56e7b89016580b652e08f8a36484",
+          "clocks": 32,
+          "cpha": 0,
+          "cpol": 0,
+          "cs_low_ps": 13239800,
+          "cs_to_first_edge_ps": 177320,
+          "idle_half_ps": [
+            199620,
+            199620
+          ],
+          "interbyte_idle_ps": [
+            279620,
+            279620,
+            279620
+          ],
+          "interbyte_periods_ps": [
+            480000,
+            480000,
+            480000
+          ],
+          "last_edge_to_cs_ps": 222100,
+          "miso": "5C E2 81 36",
+          "miso_hold_ps": 220380,
+          "miso_outside_launch_ps": [],
+          "miso_plus_140ns": "5C E2 81 36",
+          "miso_setup_ps": 157320,
+          "mosi": "03 AC 70 4D",
+          "mosi_hold_ps": 239180,
+          "mosi_setup_ps": 160520,
+          "mutations_detected": [
+            "missing_select",
+            "wrong_idle",
+            "lost_clock",
+            "shifted_clock",
+            "collision",
+            "mosi_value",
+            "miso_value"
+          ],
+          "period_counts_ps": {
+            "400000": 28
+          },
+          "sck_offset_from_core_ps": [
+            5260,
+            5640
+          ],
+          "undriven_samples": []
+        },
+        "1": {
+          "active_half_ps": [
+            200380,
+            200380
+          ],
+          "capture_sha256": "9e2ef15c950e3993ffb6521a9dda3b6f1f3e78e513c28e82ef11e8dda7edab9b",
+          "clocks": 32,
+          "cpha": 1,
+          "cpol": 0,
+          "cs_low_ps": 13299800,
+          "cs_to_first_edge_ps": 197320,
+          "idle_half_ps": [
+            199620,
+            199620
+          ],
+          "interbyte_idle_ps": [
+            319620,
+            279620,
+            279620
+          ],
+          "interbyte_periods_ps": [
+            520000,
+            480000,
+            480000
+          ],
+          "last_edge_to_cs_ps": 222100,
+          "miso": "5C E2 81 36",
+          "miso_hold_ps": 219620,
+          "miso_outside_launch_ps": [],
+          "miso_plus_140ns": "5C E2 81 36",
+          "miso_setup_ps": 180380,
+          "mosi": "03 AC 70 4D",
+          "mosi_hold_ps": 218800,
+          "mosi_setup_ps": 180900,
+          "mutations_detected": [
+            "missing_select",
+            "wrong_idle",
+            "lost_clock",
+            "shifted_clock",
+            "collision",
+            "mosi_value",
+            "miso_value"
+          ],
+          "period_counts_ps": {
+            "400000": 28
+          },
+          "sck_offset_from_core_ps": [
+            5260,
+            5640
+          ],
+          "undriven_samples": []
+        },
+        "2": {
+          "active_half_ps": [
+            199620,
+            199620
+          ],
+          "capture_sha256": "019ca59c2f2f7767d644a9ad203a66251d6fb7212572ad0a0dc1c6c440e424f3",
+          "clocks": 32,
+          "cpha": 0,
+          "cpol": 1,
+          "cs_low_ps": 13239800,
+          "cs_to_first_edge_ps": 177700,
+          "idle_half_ps": [
+            200380,
+            200380
+          ],
+          "interbyte_idle_ps": [
+            280380,
+            280380,
+            280380
+          ],
+          "interbyte_periods_ps": [
+            480000,
+            480000,
+            480000
+          ],
+          "last_edge_to_cs_ps": 222480,
+          "miso": "5C E2 81 36",
+          "miso_hold_ps": 219620,
+          "miso_outside_launch_ps": [],
+          "miso_plus_140ns": "5C E2 81 36",
+          "miso_setup_ps": 157700,
+          "mosi": "03 AC 70 4D",
+          "mosi_hold_ps": 238800,
+          "mosi_setup_ps": 160900,
+          "mutations_detected": [
+            "missing_select",
+            "wrong_idle",
+            "lost_clock",
+            "shifted_clock",
+            "collision",
+            "mosi_value",
+            "miso_value"
+          ],
+          "period_counts_ps": {
+            "400000": 28
+          },
+          "sck_offset_from_core_ps": [
+            5260,
+            5640
+          ],
+          "undriven_samples": []
+        },
+        "3": {
+          "active_half_ps": [
+            199620,
+            199620
+          ],
+          "capture_sha256": "b8854439b9877d554e61ccf0da1b4bf64d54b78e08262fafd49f39e647ee4339",
+          "clocks": 32,
+          "cpha": 1,
+          "cpol": 1,
+          "cs_low_ps": 13299800,
+          "cs_to_first_edge_ps": 197700,
+          "idle_half_ps": [
+            200380,
+            200380
+          ],
+          "interbyte_idle_ps": [
+            320380,
+            280380,
+            280380
+          ],
+          "interbyte_periods_ps": [
+            520000,
+            480000,
+            480000
+          ],
+          "last_edge_to_cs_ps": 222480,
+          "miso": "5C E2 81 36",
+          "miso_hold_ps": 220380,
+          "miso_outside_launch_ps": [],
+          "miso_plus_140ns": "5C E2 81 36",
+          "miso_setup_ps": 179620,
+          "mosi": "03 AC 70 4D",
+          "mosi_hold_ps": 219180,
+          "mosi_setup_ps": 180520,
+          "mutations_detected": [
+            "missing_select",
+            "wrong_idle",
+            "lost_clock",
+            "shifted_clock",
+            "collision",
+            "mosi_value",
+            "miso_value"
+          ],
+          "period_counts_ps": {
+            "400000": 28
+          },
+          "sck_offset_from_core_ps": [
+            5260,
+            5640
+          ],
+          "undriven_samples": []
+        }
+      }
+    },
+    "nom_typ_1p20V_25C": {
+      "loader_sha256": "584dd03a2f77e5363cf191fb643062ea36dba6b95afb4f89a018261a0eca19c1",
+      "modes": {
+        "0": {
+          "active_half_ps": [
+            200230,
+            200230
+          ],
+          "capture_sha256": "50cfcf7c880f3a82def165dcae85e6b86f099ca56bbb26950ffdaebd9a5e5a2d",
+          "clocks": 32,
+          "cpha": 0,
+          "cpol": 0,
+          "cs_low_ps": 13239820,
+          "cs_to_first_edge_ps": 178330,
+          "idle_half_ps": [
+            199770,
+            199770
+          ],
+          "interbyte_idle_ps": [
+            279770,
+            279770,
+            279770
+          ],
+          "interbyte_periods_ps": [
+            480000,
+            480000,
+            480000
+          ],
+          "last_edge_to_cs_ps": 221260,
+          "miso": "5C E2 81 36",
+          "miso_hold_ps": 220230,
+          "miso_outside_launch_ps": [],
+          "miso_plus_140ns": "5C E2 81 36",
+          "miso_setup_ps": 158330,
+          "mosi": "03 AC 70 4D",
+          "mosi_hold_ps": 239480,
+          "mosi_setup_ps": 160330,
+          "mutations_detected": [
+            "missing_select",
+            "wrong_idle",
+            "lost_clock",
+            "shifted_clock",
+            "collision",
+            "mosi_value",
+            "miso_value"
+          ],
+          "period_counts_ps": {
+            "400000": 28
+          },
+          "sck_offset_from_core_ps": [
+            3260,
+            3490
+          ],
+          "undriven_samples": []
+        },
+        "1": {
+          "active_half_ps": [
+            200230,
+            200230
+          ],
+          "capture_sha256": "35f8f0816caa5ff906eeeb163b39efd2b784527dae05ddd859f94b1462426524",
+          "clocks": 32,
+          "cpha": 1,
+          "cpol": 0,
+          "cs_low_ps": 13299820,
+          "cs_to_first_edge_ps": 198330,
+          "idle_half_ps": [
+            199770,
+            199770
+          ],
+          "interbyte_idle_ps": [
+            319770,
+            279770,
+            279770
+          ],
+          "interbyte_periods_ps": [
+            520000,
+            480000,
+            480000
+          ],
+          "last_edge_to_cs_ps": 221260,
+          "miso": "5C E2 81 36",
+          "miso_hold_ps": 219770,
+          "miso_outside_launch_ps": [],
+          "miso_plus_140ns": "5C E2 81 36",
+          "miso_setup_ps": 180230,
+          "mosi": "03 AC 70 4D",
+          "mosi_hold_ps": 219250,
+          "mosi_setup_ps": 180560,
+          "mutations_detected": [
+            "missing_select",
+            "wrong_idle",
+            "lost_clock",
+            "shifted_clock",
+            "collision",
+            "mosi_value",
+            "miso_value"
+          ],
+          "period_counts_ps": {
+            "400000": 28
+          },
+          "sck_offset_from_core_ps": [
+            3260,
+            3490
+          ],
+          "undriven_samples": []
+        },
+        "2": {
+          "active_half_ps": [
+            199770,
+            199770
+          ],
+          "capture_sha256": "890424f3ba9c2fcf04223985a4de54101ef414fcce5e55b67ae02649bca60620",
+          "clocks": 32,
+          "cpha": 0,
+          "cpol": 1,
+          "cs_low_ps": 13239820,
+          "cs_to_first_edge_ps": 178560,
+          "idle_half_ps": [
+            200230,
+            200230
+          ],
+          "interbyte_idle_ps": [
+            280230,
+            280230,
+            280230
+          ],
+          "interbyte_periods_ps": [
+            480000,
+            480000,
+            480000
+          ],
+          "last_edge_to_cs_ps": 221490,
+          "miso": "5C E2 81 36",
+          "miso_hold_ps": 219770,
+          "miso_outside_launch_ps": [],
+          "miso_plus_140ns": "5C E2 81 36",
+          "miso_setup_ps": 158560,
+          "mosi": "03 AC 70 4D",
+          "mosi_hold_ps": 239250,
+          "mosi_setup_ps": 160560,
+          "mutations_detected": [
+            "missing_select",
+            "wrong_idle",
+            "lost_clock",
+            "shifted_clock",
+            "collision",
+            "mosi_value",
+            "miso_value"
+          ],
+          "period_counts_ps": {
+            "400000": 28
+          },
+          "sck_offset_from_core_ps": [
+            3260,
+            3490
+          ],
+          "undriven_samples": []
+        },
+        "3": {
+          "active_half_ps": [
+            199770,
+            199770
+          ],
+          "capture_sha256": "f48f75fc84692d38fa3fbc18675aac0bd2d80d4cc3bf1d662bd6fb12cc87bfb8",
+          "clocks": 32,
+          "cpha": 1,
+          "cpol": 1,
+          "cs_low_ps": 13299820,
+          "cs_to_first_edge_ps": 198560,
+          "idle_half_ps": [
+            200230,
+            200230
+          ],
+          "interbyte_idle_ps": [
+            320230,
+            280230,
+            280230
+          ],
+          "interbyte_periods_ps": [
+            520000,
+            480000,
+            480000
+          ],
+          "last_edge_to_cs_ps": 221490,
+          "miso": "5C E2 81 36",
+          "miso_hold_ps": 220230,
+          "miso_outside_launch_ps": [],
+          "miso_plus_140ns": "5C E2 81 36",
+          "miso_setup_ps": 179770,
+          "mosi": "03 AC 70 4D",
+          "mosi_hold_ps": 219480,
+          "mosi_setup_ps": 180330,
+          "mutations_detected": [
+            "missing_select",
+            "wrong_idle",
+            "lost_clock",
+            "shifted_clock",
+            "collision",
+            "mosi_value",
+            "miso_value"
+          ],
+          "period_counts_ps": {
+            "400000": 28
+          },
+          "sck_offset_from_core_ps": [
+            3260,
+            3490
+          ],
+          "undriven_samples": []
+        }
+      }
+    }
+  },
+  "scope": "One nominal four-byte burst for each mode in each propagation view at 1 ps resolution. Icarus skips cell timing checks. The peer uses ideal digital levels.",
+  "views": {
+    "nom_fast_1p32V_m40C": {
+      "adapted": "84dbe656843d13c081a8a08d0b4585b979ab651164f0543bd07f278753641580",
+      "arcs": {
+        "INTERCONNECT": 62854,
+        "IOPATH": 87969
+      },
+      "omitted_macro_checks": [
+        266,
+        266,
+        266,
+        266,
+        266
+      ],
+      "original": "b7051feb85dee8e83a0734150db856049512f6438a29e37e3a388d08bf2d4197",
+      "skipped_sections": 3044
+    },
+    "nom_slow_1p08V_125C": {
+      "adapted": "d3fbc243a56fc5dad3b27919e1625870a8b2b137a16eb11ef0c407bcdeb048d7",
+      "arcs": {
+        "INTERCONNECT": 62854,
+        "IOPATH": 87969
+      },
+      "omitted_macro_checks": [
+        266,
+        266,
+        266,
+        266,
+        266
+      ],
+      "original": "8e623712a5d5d0195eeeb3ddb32a6b1ccab7752da13a0eeae891c4d17638a9ef",
+      "skipped_sections": 3044
+    },
+    "nom_typ_1p20V_25C": {
+      "adapted": "a2c7f64ad47b29aca559370467ff1e93ec5ffeb769387dcb8a82da3ad7673730",
+      "arcs": {
+        "INTERCONNECT": 62854,
+        "IOPATH": 87969
+      },
+      "omitted_macro_checks": [
+        266,
+        266,
+        266,
+        266,
+        266
+      ],
+      "original": "6fe1744f86f85780792c8693e2fc846c3356d624a4b4fcab6761eaaf8ea9fe6d",
+      "skipped_sections": 3044
+    }
+  }
+}

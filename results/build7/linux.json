@@ -1,0 +1,426 @@
+{
+  "run_id": "local-build7-route08",
+  "source_commit": "local-rtl-sha256-2c6b4afe0812b497f807acb63cb41225d42bc1cbda56ff18d9928110bdc7495e",
+  "netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "models": {
+    "sg13cmos5l_udp.v": "5491a3edf7468792b5222e7abe057e0583a407c01b2086d4fd44a55b6cf88055",
+    "sg13cmos5l_stdcell.v": "485945f1b167daa68354548f46c95bdbff7d931516fc5b4edd47f2e2cd555735",
+    "RM_IHPSG13_1P_core_behavioral_bm_bist.v": "d0a6258f8e9c93d1d5b1f78c0a1d66f30d28b1ad8037e5e07f53d1a4e3670b12",
+    "RM_IHPSG13_1P_512x16_c2_bm_bist.v": "fc8a03068bc692d3db8e836446b0376a7bbf97ef1cbfda8fd1f29d77255eba01"
+  },
+  "sdf": false,
+  "clock_hz": 50000000,
+  "expected": 200,
+  "qualified": 200,
+  "studies": {
+    "hx711": {
+      "qualified_boots": 5,
+      "readings_and_alarms": {
+        "gates-full-nominal": {
+          "codes": [
+            9581654,
+            9581654,
+            6407047,
+            6407047,
+            9581654
+          ],
+          "alarmed_wire_frames": [],
+          "sha256": "872fcfd56ca73b5be6782d5113de5d9b490034283a97e5a14fdc229790e1a7d0"
+        },
+        "gates-full-stale": {
+          "codes": [
+            9581654,
+            9581654,
+            9581654,
+            9581654,
+            9581654
+          ],
+          "alarmed_wire_frames": [
+            4,
+            5,
+            6
+          ],
+          "sha256": "2f994b931a730a869fe46e79c144b155b985ec43917b1064312b048b400f3400"
+        },
+        "gates-short-one-shot": {
+          "codes": [
+            9581654,
+            9581654,
+            9581654,
+            6407047,
+            9581654
+          ],
+          "alarmed_wire_frames": [
+            4
+          ],
+          "sha256": "d20c215a40acb4282676e11cf03b23e93a43eda60193eca178daa7c864b8043f"
+        },
+        "gates-short-nominal": {
+          "codes": [
+            9581654,
+            9581654,
+            6407047,
+            6407047,
+            9581654
+          ],
+          "alarmed_wire_frames": [],
+          "sha256": "7e08e564f06eca944b9eb1c809dd9817082295ffa64490a030adfde209de95ee"
+        },
+        "gates-short-stale": {
+          "codes": [
+            9581654,
+            9581654,
+            9581654,
+            9581654,
+            9581654
+          ],
+          "alarmed_wire_frames": [
+            4,
+            5,
+            6
+          ],
+          "sha256": "4c1d6edd1c1d1983088b35831ee8f10bf1d1d14189cbf8676d22603971c7f06e"
+        }
+      }
+    },
+    "sht4x": {
+      "qualified_boots": 2,
+      "software": {
+        "driver": {
+          "software": [
+            {
+              "label": "initial-temperature",
+              "errno": 0,
+              "value": 21308,
+              "guest_monotonic_ms": 630462
+            },
+            {
+              "label": "initial-humidity-cached",
+              "errno": 0,
+              "value": 64312,
+              "guest_monotonic_ms": 630673
+            },
+            {
+              "label": "malformed-crc",
+              "errno": 5,
+              "value": null,
+              "guest_monotonic_ms": 966654
+            },
+            {
+              "label": "unexpected-value",
+              "errno": 0,
+              "value": 21992,
+              "guest_monotonic_ms": 1263306
+            },
+            {
+              "label": "recovered-temperature",
+              "errno": 0,
+              "value": 26093,
+              "guest_monotonic_ms": 1541172
+            },
+            {
+              "label": "recovered-humidity-cached",
+              "errno": 0,
+              "value": 64312,
+              "guest_monotonic_ms": 1541280
+            }
+          ],
+          "same_software_outcome": true,
+          "receipt_sha256": "82398f47adc25059cffeb0047c2407003e614aabdb9612248a6f2e5a175ef989",
+          "same_guest_timestamps": false
+        },
+        "i2c-tools": {
+          "software": [
+            {
+              "label": "good",
+              "exit_status": 0,
+              "printed_bytes": [
+                97,
+                0,
+                32,
+                144,
+                0,
+                204
+              ]
+            },
+            {
+              "label": "crc-fault",
+              "exit_status": 0,
+              "printed_bytes": [
+                97,
+                0,
+                33,
+                144,
+                0,
+                204
+              ]
+            },
+            {
+              "label": "unexpected-value",
+              "exit_status": 0,
+              "printed_bytes": [
+                98,
+                0,
+                13,
+                144,
+                0,
+                204
+              ]
+            },
+            {
+              "label": "recovery",
+              "exit_status": 0,
+              "printed_bytes": [
+                104,
+                0,
+                227,
+                144,
+                0,
+                204
+              ]
+            }
+          ],
+          "same_software_outcome": true,
+          "receipt_sha256": "a2426b8a091b5cc21aa4d2ad6e85911b7c77fc9bbba217c3dc8c6ba1b35d2a03",
+          "same_guest_timestamps": true
+        }
+      }
+    },
+    "max31855": {
+      "qualified_boots": 5,
+      "observer_controls": 3,
+      "cases": [
+        "extra-0",
+        "extra-1",
+        "extra-7",
+        "missing-arm-control",
+        "no-advance-control"
+      ]
+    },
+    "delay": {
+      "qualified_boots": 84,
+      "raw_equal_rtl_gate_pairs": 42,
+      "detected_controls": 4,
+      "display_prediction_discrepancies": 78,
+      "frames": 672,
+      "samples": 21504,
+      "uart_frames": 12684,
+      "idle_intervals": 672,
+      "boots": 84,
+      "paused_synchronous_guest_requests": 672
+    },
+    "prearmed": {
+      "qualified_boots": 2,
+      "queries": 2000,
+      "notifications": {
+        "flex-v3-pulse": 1,
+        "flex-v3-none": 0
+      }
+    },
+    "i2c20": {
+      "qualified_boots": 5,
+      "missed_host_deadline_ps": 16000020000,
+      "uart_frames_per_busy_boot": 781,
+      "conservative_lower_bound": 779,
+      "mutations_rejected": 44,
+      "extra_controls": 3,
+      "stale_rejection": 1
+    },
+    "i2c40": {
+      "qualified_boots": 5,
+      "missed_host_deadline_ps": 16000020000,
+      "uart_frames_per_busy_boot": 781,
+      "conservative_lower_bound": 779,
+      "mutations_rejected": 44,
+      "extra_controls": 3,
+      "stale_rejection": 1
+    },
+    "mcp": {
+      "qualified_boots": 28,
+      "requests": 6770,
+      "same_historical_rpc": 24,
+      "max_words": 69
+    },
+    "mcp-blocked": {
+      "qualified_boots": 11,
+      "requests": 2850,
+      "same_historical_rpc": 11,
+      "max_words": 69
+    },
+    "gpio": {
+      "qualified_boots": 53,
+      "same_historical_rpc": 48,
+      "unsuccessful_attempts": 8,
+      "known_driver_misses": [
+        "abi/capture_fix-v2-low-both-1500us",
+        "abi/capture_fix-v2-low-both-1800us"
+      ]
+    }
+  },
+  "rtl": {
+    "flex_core.v": "789efacbf44d2e3ff11582a095cfdcbc270b65ddf800b597f26326e74430a278",
+    "flex_loader.v": "4db95f75833c462c280409747d881110bb2a7518555b1e417c86e4116a1bd96e",
+    "flex_top_6.v": "bfdd36eb58c992504663a2f395fcd244fae6c97b61cb651d732779e4cfaf9a04",
+    "shared_sram.v": "8478f0a44459649f2ff43475cbd59e1ecfd88d50a2f84fcd205802d5b9e967ac"
+  },
+  "pending": {},
+  "receipts": {
+    "headlines/hx711/replay-receipt.json": "d4cabbbb4ce32553e084cf794b1f429744eb50fc23d9ace1b539423715fad956",
+    "headlines/sht4x/replay-receipt.json": "9e7092ffd3af400964164f678941967eac054706e14dd45853e449de76b99a46",
+    "max-first/verified.json": "c0d63d2e402625d155072edcfca8d0453850466b8c7ea498195338e272dd89e0",
+    "delay/verified.json": "da45cf6324aefab476a6017435cd64ddfe693a2493f13b556a4cd97bec878957",
+    "prearm-a/verified.json": "902fdb3f8ad0e828548154d0d771bcfff220d71b198d5a94b7c6c61bb0c4fc14",
+    "recovery/verified.json": "421b5322c1a2b1585ab18936588635f88609fd4386052511ed009418c7007413",
+    "recovery/independent.json": "e4db4c7355cae484914d49172c370b385821bbb1878ae5b1fbc448d2733eed39",
+    "mcp-results.json": "92d7cabaafb92fc45fe49519f0dabf4dfccc146657ca62c2c50e4e2923deafa8",
+    "gpio-results.json": "6ee9101bb12ce1aba1dd4839df52049dea26edb0659ad3406f61e18ea44dbd55",
+    "rpc-comparison.json": "1c902a5ec97a30fa4105784e6dcdb7e06e91b840e63f121c9e88bb0321e22a74",
+    "held-line/verified.json": "ec2208c1258048ee93d6471afab0281f98c9774fe6610b256bf927f186523c2c",
+    "gpio-model-anchor/wire-comparison.json": "6a2f5de321839632ac7897b513228f1704f2a1d9de8c6038079c61db9b2f630e",
+    "rtl-compare/progress.json": "038e93c146ed635aecd35a0bf434ba1d8656f8ae387062eb1ecb3dd0e4229005",
+    "rtl-standard/progress.json": "06d296fb4aba7d0451f4e71c2719c12254e8827c30b6aa01517a4de61611d9a7",
+    "rtl-compare/binding.json": "5dfbf88ff940b5073a911b63ace43e714833c464ba4b82cb0d1fdf0b19e9627a",
+    "rtl-standard/binding.json": "4dd094512c08221dbc7e3fb98159ba0d34a2330c617458a20cb07153df8757f3",
+    "packet/receipt.json": "472a9307ec53fe7d2cfc3fd3490094efc7123518b31a358e47425b10e2795e62"
+  },
+  "local_harness_sha256": {
+    "adapter.sv": "caafd09bb02f990f9d1340174a533f6cba8409607feb8d1df030919e3dc276a6",
+    "additional.py": "93f175999d0ba9b931c6f61b0118cda8049596c3158c50692b31f14c29122e06",
+    "audit_delay50.py": "165b99afb9409db8c24448b08ddffdd23ef5683a1867c369700c1d02e48c5170",
+    "audit_gpio50.py": "f2b2b5a2499c96bfd9875095afd4bb3ea098472b039581ef3bc381586dc380b3",
+    "audit_mcp50.py": "abfbf7dea440909a904c22f6a64eb99c1fad11d914e4f1987d7f68b9ff47cb6c",
+    "audit_recovery50.py": "eee461b966ab375d33e65669726c48b716dcc3e20a2f62827c5dd863802d5b15",
+    "audit_uart50.py": "e4e431e8ad3608c82b7ee26293d5d56ec22403be60b8fcb2c22ea5436a622796",
+    "bridge.cpp": "3cb150b65ae0dcf21f9cb449b35a313886004b111f84c2fc6e92eb8eabdb2416",
+    "check_anchor.py": "a3ad311fe99fa0b5794d694b49b7c9bddd84b2981e70a2f8b313243ff2431ba4",
+    "chip.so": "36c4d63dc739f7d66b8601295738eb057ac37f6d9905c33f98d306bbd2e348b4",
+    "compare_rtl.cpp": "01b30260ac9e825349862a8a9461efd15a4237140367932ef770dc3153bf40d0",
+    "compare_standard.cpp": "bef4e0b051c96b78e70c56639689fe0285610a0bffcde1b0059ea12e4d2a256d",
+    "compile.sh": "b390645fef5fcd44f42868214163884662606d3502353fe775cd3db3995b81fb",
+    "compile_recovery.sh": "30feabd6ba579db47b6823531ea2efb64ea5b382cdb87b22286864212651514e",
+    "compile_rtl.sh": "7e2c843b4b4831c4d3b3f4d571051c92d20d39a0de218681d93137ffd7020ee2",
+    "compile_rtl_standard.sh": "777ac96dfba88446bd1d27cad7f77b3719bad782fa3d9ebfd363518feff52b4b",
+    "evidence50.py": "8997210663a93a4c6db13f1080290f02884a1a5b3f434765893b262f6a323365",
+    "finish_sht.py": "9882b77df066dd067bbce974ba98ab1a549a0136539c49d3ac974c7c766d5723",
+    "functional.py": "8f49f763d0db66f98a4c68eeef750984904ed843c94eca042d5db4cf977269dd",
+    "gpio_anchor50.py": "d4becb20c9085c3cff69da9fd804239209703ab24bff585c50ad87773076528c",
+    "gpio_group.py": "2ba3a4baf1b4bb0c2b12f2296d2c4205ca0bea49148a745cd19699702c683191",
+    "gpio_guest_audit.py": "bb1a43cd82ac034c36dc30ca62bb835f203b1b5265a303e9a18ddf33ad6053cf",
+    "gpio_linux.py": "9a33a01fdec0a04f2a84c8c5c07be54984397550f6b4653d235c0c40e919a9fa",
+    "gpio_live.py": "95fd15683e742995490e717ad633d49c857c2d4521e05ad387a193dbfe40ccbc",
+    "gpio_queue.py": "51a4ba1cf9283ad7ba56aa40bdb431fa17e3aa83b953ab605a04701552859718",
+    "held50.py": "17075af54bcddd5eb800b1d3d62c91c64d2b076a8603d7a952cc243991e5b173",
+    "host_linux.py": "1a29e43ee743a6732c07be40b7b60f1c9161ca7ce8149e5abb631c6747b08db9",
+    "hx_observer.py": "c5c583f0808d12737f6263510bead5c396e3139d1b5adb3c52bc6f2694b7010f",
+    "i2c_40_audit.py": "9fa6dbc072ac07e1241862a9068955544a492dc22b6be12fb68f119c93db35c1",
+    "i2c_legacy20.py": "7ef67d1d954157d71be20c83151122d2c9bda874df1efe12ca751434b4627639",
+    "launch_gpio.py": "311fb146291c1e9e67f3d18e13ac7fadf288b6b6ae6086ddab8efdfd20ea1d40",
+    "launch_scratch.py": "c62e61817975be65aafb7501dd0088e8ed449918760104c57db920088fa56b21",
+    "max50.py": "4c2a17b80f3cb4827835f0558741596d393d4f0677b6c3cc07cbf098f784a984",
+    "maxdelay50.py": "7e6e22ef9b41d8d56dc1914f274ddaa6751510502d323b59fe6018cf1ed9e29a",
+    "mcp50.py": "971aae017a24ec70274d9d77db00e1275cd70fa37581311215dfd33362a15e3e",
+    "mcp_blocked.py": "cfc48074828788bf770d22d6ab6e6e0a365b307378846654a6497f11d0bad0cb",
+    "mcp_blocked_audit.py": "f2d457b84dd707f4e8be2e7989077ed44bd84173c81d8fbec0f8ba6d7ceda06f",
+    "mcp_guest_audit.py": "80ecb8faaa832d25b4c79428a658106759a2ab15157d2e1db3cacd4c8ed2432d",
+    "mcp_inside.py": "dda111660677666f4f484e1bbd5106b6862a48f3a641554d62720677d7480145",
+    "mcp_linux.py": "9ee5ec0b1cd8a332d7e6e2265aa240a0e769946ce88bc98558fd56557131a987",
+    "monitor50.py": "9cb808ac3dcfd101fce7da70a074ae2e3462bb5186b806796078682ff9c9fb83",
+    "native.py": "0c87a5e537b1e545b00060f2387a51c310398b0c1ecac798e57f204dd6dcdf5b",
+    "next_guests.py": "6acdb1b90f62fccae7cade5dce2c337ef0d859108ac54f6b1aae0e90f0e0dc13",
+    "prearm50.py": "a1d9135c1877cc73f4233b9999e0ef01121e97b743d55c2423d9cf06b8acef61",
+    "prearmed_linux.py": "55c22ee75e18e41f8c2a3db28db0e65ca2ac53df8bac3d9cb5f331f1391656ae",
+    "prepare.py": "82fa67473793a7a558380f9735b4d51ec2ebd20fdc100312586bb29033e5dc43",
+    "queue50.py": "98940ea88095626e79e785474c282f05d6cc2f74dbf2b873e8b104676bd0b443",
+    "quick50.py": "c3cca5bd13e96397b65934e1b1318c760f11a4ad7754c80ae9db7766abc5323f",
+    "recovery50.py": "35c9812a7fcb09b0769964dddf116dc5a9cea51de861054d7cc6ba151468bbe0",
+    "replay.py": "8499b9167839f2a12a230f3e32819d54658e80a25ea0eabbe6091e38747d3545",
+    "retry_mcp.py": "483640bb20f6a0bb3e82e46c3367efb77c0ae0ddbb24d752a52a57fcc69bca51",
+    "rpc_timing50.py": "ef4d7852a7a6d1b8fddc5e9e5cffacffda66f81086fe50fc7e3fc7a70607bfd1",
+    "rtl50.py": "dfd2a04eaf0884c98807d412841923d066a6263977db3e2d38a88d95ddf1798d",
+    "rtl_standard.py": "e4150b228daa02e84af681b54964f3685355fe54c32528c0cf08320e2ce953c9",
+    "sensor_delay.py": "de2705584bfe4f4bd6771eb39a7042ca8da6344503cfe946684b757641977789",
+    "setup_gpio.py": "f24a7d19a67ce20335ec5ad2a42d7540093cdeafb36fc732432aa24bc861fd21",
+    "setup_hx.py": "a100bd3d1f9743c4c8c285c172ea770828bb835692face94a2362f7479b1173d",
+    "setup_sht.py": "81b25a13fba006472bb484c4aeb4ead4b88ac0a5916659d6361679b73a8b45ae",
+    "slots50.py": "747ec71eb2f434057e589de2314029f547fcdd0318543cc54185d550f70a20f7",
+    "status.py": "6923674ed228fc7dc8e2c6462c69df6ed27d584a13e4ebeab8af1417d5b99d8f"
+  },
+  "qualified_gate_boots": 158,
+  "qualified_rtl_boots": 42,
+  "passed": true,
+  "all_raw_outputs_identical": false,
+  "supplemental_checks": {
+    "rpc_payloads": {
+      "mcp": {
+        "total": 39,
+        "identical_rpc": 35,
+        "identical_nonpoll": 39,
+        "same_poll_count": 39
+      },
+      "gpio": {
+        "total": 53,
+        "identical_rpc": 48,
+        "identical_nonpoll": 53,
+        "same_poll_count": 53
+      }
+    },
+    "held_line": {
+      "rtl-free": {
+        "address_byte": 64,
+        "watchdog_release_after_ps": 16000020000,
+        "target_release_ps": 16149490001,
+        "resolved_scl_rise_ps": 16149490001,
+        "external_low_after_release_ps": 0,
+        "uart_edges": 2522,
+        "uart_bit_ps": 6400000,
+        "uart_digest": "894ea8097e7fa7a08c040104d238f04e61f19f5555cf745e59fb69f26aadb794",
+        "pins_sha256": "66ca2a137dd42c32033dbc86a541258486cc4aac698140b203a789d7f8b76623"
+      },
+      "rtl-held": {
+        "address_byte": 64,
+        "watchdog_release_after_ps": 16000020000,
+        "target_release_ps": 16149490001,
+        "resolved_scl_rise_ps": 16169490001,
+        "external_low_after_release_ps": 20000000,
+        "uart_edges": 2522,
+        "uart_bit_ps": 6400000,
+        "uart_digest": "894ea8097e7fa7a08c040104d238f04e61f19f5555cf745e59fb69f26aadb794",
+        "pins_sha256": "82a5fa8d88b325d78262a6ccb92dce805443682ca0de31fdbb8a7c7f5a11cd20"
+      },
+      "gate-free": {
+        "address_byte": 64,
+        "watchdog_release_after_ps": 16000020000,
+        "target_release_ps": 16149490001,
+        "resolved_scl_rise_ps": 16149490001,
+        "external_low_after_release_ps": 0,
+        "uart_edges": 2522,
+        "uart_bit_ps": 6400000,
+        "uart_digest": "894ea8097e7fa7a08c040104d238f04e61f19f5555cf745e59fb69f26aadb794",
+        "pins_sha256": "66ca2a137dd42c32033dbc86a541258486cc4aac698140b203a789d7f8b76623"
+      },
+      "gate-held": {
+        "address_byte": 64,
+        "watchdog_release_after_ps": 16000020000,
+        "target_release_ps": 16149490001,
+        "resolved_scl_rise_ps": 16169490001,
+        "external_low_after_release_ps": 20000000,
+        "uart_edges": 2522,
+        "uart_bit_ps": 6400000,
+        "uart_digest": "894ea8097e7fa7a08c040104d238f04e61f19f5555cf745e59fb69f26aadb794",
+        "pins_sha256": "82a5fa8d88b325d78262a6ccb92dce805443682ca0de31fdbb8a7c7f5a11cd20"
+      }
+    },
+    "same_input_rtl_boots": 94,
+    "first_engine_standard_mcp": 9,
+    "captures": 149,
+    "driven_outputs_passed": true,
+    "raw_output_classes": {
+      "disabled-data-reset-release": 149
+    },
+    "checks": 168824338,
+    "four_state_driven_equal": true,
+    "four_state_raw_match": false
+  },
+  "criterion": "Application results and driven pins. Raw drive data with output enable low is retained separately.",
+  "scope": "Private functional 50 MHz post-route gate simulations and 42 paired RTL Linux boots. No SDF in Linux runs. Declared digital link delays. QEMU timing is controlled by the fixtures. Historical software faults and observer negative controls retained."
+}

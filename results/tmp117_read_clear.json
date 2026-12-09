@@ -1,0 +1,946 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "scope": "Pre-armed read-clear sensor subset on unchanged ISA",
+  "program": {
+    "words": 63,
+    "labels": {
+      "start": 2,
+      "address": 7,
+      "address_bit": 8,
+      "reject": 16,
+      "address_accepted": 17,
+      "pointer_zero_bit": 26,
+      "read_address": 39,
+      "select_register": 45,
+      "consume_ready": 45,
+      "send": 48,
+      "send_bit": 49,
+      "low_byte": 61
+    },
+    "hex_words": [
+      "1000",
+      "b004",
+      "8004",
+      "8005",
+      "8000",
+      "c147",
+      "3002",
+      "6007",
+      "8001",
+      "8005",
+      "9000",
+      "7008",
+      "a048",
+      "3011",
+      "a0c8",
+      "3011",
+      "0001",
+      "8001",
+      "8005",
+      "c127",
+      "8001",
+      "f00c",
+      "8005",
+      "8001",
+      "f008",
+      "6007",
+      "8001",
+      "8005",
+      "c110",
+      "701a",
+      "8001",
+      "8005",
+      "9000",
+      "8001",
+      "f00c",
+      "8005",
+      "8001",
+      "f008",
+      "3002",
+      "8001",
+      "f00c",
+      "8005",
+      "4020",
+      "c1ad",
+      "4024",
+      "f00a",
+      "a048",
+      "4030",
+      "6008",
+      "8001",
+      "500c",
+      "8005",
+      "7031",
+      "8001",
+      "f008",
+      "8005",
+      "c102",
+      "9001",
+      "a091",
+      "303d",
+      "3010",
+      "4020",
+      "3030"
+    ]
+  },
+  "cases": [
+    {
+      "id": "repeat-0-0-1-0",
+      "observed": [
+        9220,
+        1028,
+        3076,
+        1028
+      ],
+      "result": {
+        "passed": true,
+        "fault": false,
+        "running": true,
+        "released": true,
+        "samples": 84,
+        "mismatches": [],
+        "violations": [],
+        "alerts": [
+          {
+            "tick": 1,
+            "level": 0
+          },
+          {
+            "tick": 5938,
+            "level": 1
+          }
+        ],
+        "reference_alerts": [
+          {
+            "tick": 2,
+            "level": 0
+          },
+          {
+            "tick": 5934,
+            "level": 1
+          }
+        ],
+        "first_read_ack_rise": 5932,
+        "alert_latency_clocks": 6,
+        "alert_timing_ok": true,
+        "stalls": [],
+        "clocks": 39632
+      }
+    },
+    {
+      "id": "repeat-0-0-0-0",
+      "observed": [
+        3076,
+        1028,
+        3076,
+        1028
+      ],
+      "result": {
+        "passed": true,
+        "fault": false,
+        "running": true,
+        "released": true,
+        "samples": 84,
+        "mismatches": [],
+        "violations": [],
+        "alerts": [
+          {
+            "tick": 1,
+            "level": 0
+          },
+          {
+            "tick": 5938,
+            "level": 1
+          }
+        ],
+        "reference_alerts": [
+          {
+            "tick": 2,
+            "level": 0
+          },
+          {
+            "tick": 5934,
+            "level": 1
+          }
+        ],
+        "first_read_ack_rise": 5932,
+        "alert_latency_clocks": 6,
+        "alert_timing_ok": true,
+        "stalls": [],
+        "clocks": 39632
+      }
+    },
+    {
+      "id": "repeat-0-0-1-1",
+      "observed": [
+        36,
+        1028,
+        3076,
+        1028
+      ],
+      "result": {
+        "passed": true,
+        "fault": false,
+        "running": true,
+        "released": true,
+        "samples": 75,
+        "mismatches": [],
+        "violations": [],
+        "alerts": [
+          {
+            "tick": 1,
+            "level": 0
+          },
+          {
+            "tick": 5938,
+            "level": 1
+          }
+        ],
+        "reference_alerts": [
+          {
+            "tick": 2,
+            "level": 0
+          },
+          {
+            "tick": 5934,
+            "level": 1
+          }
+        ],
+        "first_read_ack_rise": 5932,
+        "alert_latency_clocks": 6,
+        "alert_timing_ok": true,
+        "stalls": [],
+        "clocks": 37832
+      }
+    },
+    {
+      "id": "repeat-0-1-1-0",
+      "observed": [
+        9220,
+        1028,
+        3076,
+        1028
+      ],
+      "result": {
+        "passed": true,
+        "fault": false,
+        "running": true,
+        "released": true,
+        "samples": 84,
+        "mismatches": [],
+        "violations": [],
+        "alerts": [
+          {
+            "tick": 1,
+            "level": 0
+          },
+          {
+            "tick": 6238,
+            "level": 1
+          }
+        ],
+        "reference_alerts": [
+          {
+            "tick": 2,
+            "level": 0
+          },
+          {
+            "tick": 6234,
+            "level": 1
+          }
+        ],
+        "first_read_ack_rise": 6232,
+        "alert_latency_clocks": 6,
+        "alert_timing_ok": true,
+        "stalls": [],
+        "clocks": 40832
+      }
+    },
+    {
+      "id": "repeat-0-1-0-0",
+      "observed": [
+        3076,
+        1028,
+        3076,
+        1028
+      ],
+      "result": {
+        "passed": true,
+        "fault": false,
+        "running": true,
+        "released": true,
+        "samples": 84,
+        "mismatches": [],
+        "violations": [],
+        "alerts": [
+          {
+            "tick": 1,
+            "level": 0
+          },
+          {
+            "tick": 6238,
+            "level": 1
+          }
+        ],
+        "reference_alerts": [
+          {
+            "tick": 2,
+            "level": 0
+          },
+          {
+            "tick": 6234,
+            "level": 1
+          }
+        ],
+        "first_read_ack_rise": 6232,
+        "alert_latency_clocks": 6,
+        "alert_timing_ok": true,
+        "stalls": [],
+        "clocks": 40832
+      }
+    },
+    {
+      "id": "repeat-0-1-1-1",
+      "observed": [
+        36,
+        1028,
+        3076,
+        1028
+      ],
+      "result": {
+        "passed": true,
+        "fault": false,
+        "running": true,
+        "released": true,
+        "samples": 75,
+        "mismatches": [],
+        "violations": [],
+        "alerts": [
+          {
+            "tick": 1,
+            "level": 0
+          },
+          {
+            "tick": 6238,
+            "level": 1
+          }
+        ],
+        "reference_alerts": [
+          {
+            "tick": 2,
+            "level": 0
+          },
+          {
+            "tick": 6234,
+            "level": 1
+          }
+        ],
+        "first_read_ack_rise": 6232,
+        "alert_latency_clocks": 6,
+        "alert_timing_ok": true,
+        "stalls": [],
+        "clocks": 39032
+      }
+    },
+    {
+      "id": "repeat-1-0-1-0",
+      "observed": [
+        9220,
+        1028,
+        3076,
+        1028
+      ],
+      "result": {
+        "passed": true,
+        "fault": false,
+        "running": true,
+        "released": true,
+        "samples": 84,
+        "mismatches": [],
+        "violations": [],
+        "alerts": [
+          {
+            "tick": 1,
+            "level": 0
+          },
+          {
+            "tick": 5939,
+            "level": 1
+          }
+        ],
+        "reference_alerts": [
+          {
+            "tick": 2,
+            "level": 0
+          },
+          {
+            "tick": 5935,
+            "level": 1
+          }
+        ],
+        "first_read_ack_rise": 5933,
+        "alert_latency_clocks": 6,
+        "alert_timing_ok": true,
+        "stalls": [],
+        "clocks": 39633
+      }
+    },
+    {
+      "id": "repeat-1-0-0-0",
+      "observed": [
+        3076,
+        1028,
+        3076,
+        1028
+      ],
+      "result": {
+        "passed": true,
+        "fault": false,
+        "running": true,
+        "released": true,
+        "samples": 84,
+        "mismatches": [],
+        "violations": [],
+        "alerts": [
+          {
+            "tick": 1,
+            "level": 0
+          },
+          {
+            "tick": 5939,
+            "level": 1
+          }
+        ],
+        "reference_alerts": [
+          {
+            "tick": 2,
+            "level": 0
+          },
+          {
+            "tick": 5935,
+            "level": 1
+          }
+        ],
+        "first_read_ack_rise": 5933,
+        "alert_latency_clocks": 6,
+        "alert_timing_ok": true,
+        "stalls": [],
+        "clocks": 39633
+      }
+    },
+    {
+      "id": "repeat-1-0-1-1",
+      "observed": [
+        36,
+        1028,
+        3076,
+        1028
+      ],
+      "result": {
+        "passed": true,
+        "fault": false,
+        "running": true,
+        "released": true,
+        "samples": 75,
+        "mismatches": [],
+        "violations": [],
+        "alerts": [
+          {
+            "tick": 1,
+            "level": 0
+          },
+          {
+            "tick": 5939,
+            "level": 1
+          }
+        ],
+        "reference_alerts": [
+          {
+            "tick": 2,
+            "level": 0
+          },
+          {
+            "tick": 5935,
+            "level": 1
+          }
+        ],
+        "first_read_ack_rise": 5933,
+        "alert_latency_clocks": 6,
+        "alert_timing_ok": true,
+        "stalls": [],
+        "clocks": 37833
+      }
+    },
+    {
+      "id": "repeat-1-1-1-0",
+      "observed": [
+        9220,
+        1028,
+        3076,
+        1028
+      ],
+      "result": {
+        "passed": true,
+        "fault": false,
+        "running": true,
+        "released": true,
+        "samples": 84,
+        "mismatches": [],
+        "violations": [],
+        "alerts": [
+          {
+            "tick": 1,
+            "level": 0
+          },
+          {
+            "tick": 6239,
+            "level": 1
+          }
+        ],
+        "reference_alerts": [
+          {
+            "tick": 2,
+            "level": 0
+          },
+          {
+            "tick": 6235,
+            "level": 1
+          }
+        ],
+        "first_read_ack_rise": 6233,
+        "alert_latency_clocks": 6,
+        "alert_timing_ok": true,
+        "stalls": [],
+        "clocks": 40833
+      }
+    },
+    {
+      "id": "repeat-1-1-0-0",
+      "observed": [
+        3076,
+        1028,
+        3076,
+        1028
+      ],
+      "result": {
+        "passed": true,
+        "fault": false,
+        "running": true,
+        "released": true,
+        "samples": 84,
+        "mismatches": [],
+        "violations": [],
+        "alerts": [
+          {
+            "tick": 1,
+            "level": 0
+          },
+          {
+            "tick": 6239,
+            "level": 1
+          }
+        ],
+        "reference_alerts": [
+          {
+            "tick": 2,
+            "level": 0
+          },
+          {
+            "tick": 6235,
+            "level": 1
+          }
+        ],
+        "first_read_ack_rise": 6233,
+        "alert_latency_clocks": 6,
+        "alert_timing_ok": true,
+        "stalls": [],
+        "clocks": 40833
+      }
+    },
+    {
+      "id": "repeat-1-1-1-1",
+      "observed": [
+        36,
+        1028,
+        3076,
+        1028
+      ],
+      "result": {
+        "passed": true,
+        "fault": false,
+        "running": true,
+        "released": true,
+        "samples": 75,
+        "mismatches": [],
+        "violations": [],
+        "alerts": [
+          {
+            "tick": 1,
+            "level": 0
+          },
+          {
+            "tick": 6239,
+            "level": 1
+          }
+        ],
+        "reference_alerts": [
+          {
+            "tick": 2,
+            "level": 0
+          },
+          {
+            "tick": 6235,
+            "level": 1
+          }
+        ],
+        "first_read_ack_rise": 6233,
+        "alert_latency_clocks": 6,
+        "alert_timing_ok": true,
+        "stalls": [],
+        "clocks": 39033
+      }
+    },
+    {
+      "id": "long-low-0",
+      "observed": [
+        9220,
+        1028,
+        3076
+      ],
+      "result": {
+        "passed": true,
+        "fault": false,
+        "running": true,
+        "released": true,
+        "samples": 63,
+        "mismatches": [],
+        "violations": [],
+        "alerts": [
+          {
+            "tick": 1,
+            "level": 0
+          },
+          {
+            "tick": 316938,
+            "level": 1
+          }
+        ],
+        "reference_alerts": [
+          {
+            "tick": 2,
+            "level": 0
+          },
+          {
+            "tick": 316934,
+            "level": 1
+          }
+        ],
+        "first_read_ack_rise": 316932,
+        "alert_latency_clocks": 6,
+        "alert_timing_ok": true,
+        "stalls": [
+          {
+            "tick": 2732,
+            "clocks": 311000
+          }
+        ],
+        "clocks": 340732
+      }
+    },
+    {
+      "id": "long-low-1",
+      "observed": [
+        9220,
+        1028,
+        3076
+      ],
+      "result": {
+        "passed": true,
+        "fault": false,
+        "running": true,
+        "released": true,
+        "samples": 63,
+        "mismatches": [],
+        "violations": [],
+        "alerts": [
+          {
+            "tick": 1,
+            "level": 0
+          },
+          {
+            "tick": 316939,
+            "level": 1
+          }
+        ],
+        "reference_alerts": [
+          {
+            "tick": 2,
+            "level": 0
+          },
+          {
+            "tick": 316935,
+            "level": 1
+          }
+        ],
+        "first_read_ack_rise": 316933,
+        "alert_latency_clocks": 6,
+        "alert_timing_ok": true,
+        "stalls": [
+          {
+            "tick": 2733,
+            "clocks": 311000
+          }
+        ],
+        "clocks": 340733
+      }
+    }
+  ],
+  "controllers": [
+    {
+      "faulty": false,
+      "stop_between": false,
+      "outcome": "complete",
+      "reads": [
+        9220,
+        3076
+      ],
+      "result": {
+        "passed": true,
+        "fault": false,
+        "running": true,
+        "released": true,
+        "samples": 42,
+        "mismatches": [],
+        "violations": [],
+        "alerts": [
+          {
+            "tick": 1,
+            "level": 0
+          },
+          {
+            "tick": 5938,
+            "level": 1
+          }
+        ],
+        "reference_alerts": [
+          {
+            "tick": 2,
+            "level": 0
+          },
+          {
+            "tick": 5934,
+            "level": 1
+          }
+        ],
+        "first_read_ack_rise": 5932,
+        "alert_latency_clocks": 6,
+        "alert_timing_ok": true,
+        "stalls": [],
+        "clocks": 19832
+      },
+      "expected_outcome": true
+    },
+    {
+      "faulty": false,
+      "stop_between": true,
+      "outcome": "complete",
+      "reads": [
+        9220,
+        3076
+      ],
+      "result": {
+        "passed": true,
+        "fault": false,
+        "running": true,
+        "released": true,
+        "samples": 42,
+        "mismatches": [],
+        "violations": [],
+        "alerts": [
+          {
+            "tick": 1,
+            "level": 0
+          },
+          {
+            "tick": 6238,
+            "level": 1
+          }
+        ],
+        "reference_alerts": [
+          {
+            "tick": 2,
+            "level": 0
+          },
+          {
+            "tick": 6234,
+            "level": 1
+          }
+        ],
+        "first_read_ack_rise": 6232,
+        "alert_latency_clocks": 6,
+        "alert_timing_ok": true,
+        "stalls": [],
+        "clocks": 20432
+      },
+      "expected_outcome": true
+    },
+    {
+      "faulty": true,
+      "stop_between": false,
+      "outcome": "timeout",
+      "reads": [
+        9220,
+        1028,
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "result": {
+        "passed": true,
+        "fault": false,
+        "running": true,
+        "released": true,
+        "samples": 126,
+        "mismatches": [],
+        "violations": [],
+        "alerts": [
+          {
+            "tick": 1,
+            "level": 0
+          },
+          {
+            "tick": 5938,
+            "level": 1
+          }
+        ],
+        "reference_alerts": [
+          {
+            "tick": 2,
+            "level": 0
+          },
+          {
+            "tick": 5934,
+            "level": 1
+          }
+        ],
+        "first_read_ack_rise": 5932,
+        "alert_latency_clocks": 6,
+        "alert_timing_ok": true,
+        "stalls": [],
+        "clocks": 59432
+      },
+      "expected_outcome": true
+    },
+    {
+      "faulty": true,
+      "stop_between": true,
+      "outcome": "timeout",
+      "reads": [
+        9220,
+        1028,
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "result": {
+        "passed": true,
+        "fault": false,
+        "running": true,
+        "released": true,
+        "samples": 126,
+        "mismatches": [],
+        "violations": [],
+        "alerts": [
+          {
+            "tick": 1,
+            "level": 0
+          },
+          {
+            "tick": 6238,
+            "level": 1
+          }
+        ],
+        "reference_alerts": [
+          {
+            "tick": 2,
+            "level": 0
+          },
+          {
+            "tick": 6234,
+            "level": 1
+          }
+        ],
+        "first_read_ack_rise": 6232,
+        "alert_latency_clocks": 6,
+        "alert_timing_ok": true,
+        "stalls": [],
+        "clocks": 61232
+      },
+      "expected_outcome": true
+    }
+  ],
+  "disabled_read_clear_control": {
+    "detected": true,
+    "reads": [
+      9220,
+      9220
+    ],
+    "result": {
+      "passed": false,
+      "fault": false,
+      "running": true,
+      "released": false,
+      "samples": 42,
+      "mismatches": [
+        {
+          "tick": 16481,
+          "kind": "read data",
+          "actual": 1,
+          "expected": 0
+        }
+      ],
+      "violations": [],
+      "alerts": [
+        {
+          "tick": 1,
+          "level": 0
+        }
+      ],
+      "reference_alerts": [
+        {
+          "tick": 2,
+          "level": 0
+        },
+        {
+          "tick": 5934,
+          "level": 1
+        }
+      ],
+      "first_read_ack_rise": 5932,
+      "alert_latency_clocks": null,
+      "alert_timing_ok": false,
+      "stalls": [],
+      "clocks": 19832
+    }
+  },
+  "sources_sha256": {
+    "experiments/tmp117_read_clear.py": "138fc77b26a3c0ea9469014a469f5ac3a1b151e9f320025a598833cc5555c466",
+    "experiments/tmp117_isa_attempt.py": "e0e40fb0cc6529aec0f522de9fb8c84a9ce957ac437f3c926f3cadf2b38c393a",
+    "experiments/tmp117_pin_target.py": "70e982e58b2b96ca3daabe85e68d4738b2f36e57998f54ede583177e4d45d0cb",
+    "experiments/tmp117_conventional.py": "673ffac0d7a834ff330d8b282822f346403a68a435eafc9fd1cb6d9c1e6cef02",
+    "tools/protocol_program.py": "34f2ccd64301666c9edc547b50023127f4a7ea2cdf6b378d28c0d5195b160c56",
+    "tools/program_timing.py": "5cf2adc824a915d314a1ee77a76192107b0693ba77ca2a92940daf960708d5d4",
+    "tools/spi_timing_contract.py": "80e7bbff0ce0b2a29c7c0fe2a543c007ffb193bc98856566196f3b292683f577",
+    "docs/tmp117-read-clear-contract.md": "b7515873c9f3011d8483e117ca6386127a6c6ae4413fe0d55dab0b85b6022975"
+  },
+  "limitations": [
+    "No trigger write, conversion timer or new event after initial ready",
+    "Fixed temperature0x0c04 shares low byte with configuration; arbitrary values not demonstrated",
+    "Every read selects its pointer again; no retained-pointer direct read after completed read",
+    "ALERT release is bounded to8clocks after physical read-address ACK, not cycle-identical to ordinary pin target",
+    "No fourth-pin state, host assistance, added opcode, core change, or originality claim"
+  ]
+}

@@ -1,0 +1,935 @@
+{
+  "schema": "submission-evidence-index-v1",
+  "check_scope": "integrity_only_no_execution",
+  "baseline": {
+    "scope": "historical_engineering_release",
+    "source_commit": "39baefd6d366a2acd9d109141b951e8599530738",
+    "archive": {
+      "filename": "protocol-emulator-flex-v3-39baefd6d366.zip",
+      "bytes": 80395674,
+      "sha256": "d7e6675fb0837b4dd650025b5cd2ba1ab12f6e312deb533230bb3ace84021d85",
+      "availability": "optional_external"
+    },
+    "rtl": [
+      "flex_core",
+      "flex_loader",
+      "flex_top"
+    ]
+  },
+  "artifacts": {
+    "flex_core": {
+      "path": "experiments/flexibility/rtl/flex_core.v",
+      "bytes": 9764,
+      "sha256": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+      "source_path": "src/flex_core.v"
+    },
+    "flex_loader": {
+      "path": "experiments/pin_routing/rtl/flex_loader.v",
+      "bytes": 11001,
+      "sha256": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+      "source_path": "src/flex_loader.v"
+    },
+    "flex_top": {
+      "path": "experiments/pin_routing/rtl/flex_top.v",
+      "bytes": 7877,
+      "sha256": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46",
+      "source_path": "src/flex_top.v"
+    },
+    "spi-original-summary": {
+      "path": "results/spi_recovery.json",
+      "bytes": 7397,
+      "sha256": "0575470d0a069777a4376c99d38e5389ec5f5fb36a5f18d6e4bd97feba7095cd"
+    },
+    "spi-original-archive": {
+      "path": "results/spi_recovery_evidence.tar.gz",
+      "bytes": 3754462,
+      "sha256": "b9d094dbb4286e627bcf0831768d4a080f3557b128d0d1997df04dae2506b44f"
+    },
+    "spi-original-receipt": {
+      "path": "results/spi_recovery_verification.json",
+      "bytes": 554,
+      "sha256": "18b6c6ec628b4f4f5063aed701d4809ad8a09c9e7b1a86fee627665362fbdf46"
+    },
+    "spi-original-verifier": {
+      "path": "experiments/spi_recovery/check_evidence.py",
+      "bytes": 8084,
+      "sha256": "d5de9dfd8fed9df8cfbae00d86dd1068a7c9e63a902c95fb271fa35b65f84cc7"
+    },
+    "spi-original-source-1": {
+      "path": "experiments/spi_recovery/run.py",
+      "bytes": 14867,
+      "sha256": "d3878557e942cc35778f30984fffc50c979bca4db61d83723bef1bd18df5c34f"
+    },
+    "spi-original-source-2": {
+      "path": "experiments/spi_recovery/program.py",
+      "bytes": 5173,
+      "sha256": "7493709f9dc9e47084b1653d88a193817ea18690c0a5f8c45c698f2c888cb071"
+    },
+    "spi-original-source-3": {
+      "path": "experiments/spi_recovery/audit.py",
+      "bytes": 20580,
+      "sha256": "f65ff44573532e0b2d9e439c5a5a352f96d066b1f498535e8fda7d295db54338"
+    },
+    "spi-original-source-4": {
+      "path": "experiments/spi_recovery/testbench.v",
+      "bytes": 4693,
+      "sha256": "9e365ad7ce88999d2dee0d387946b75fd26ad6f74fb0af96b5a0bbfaadcb0a81"
+    },
+    "spi-original-source-5": {
+      "path": "experiments/spi_recovery/plan.md",
+      "bytes": 8318,
+      "sha256": "f1e47ac1ce36bf852020f9a331eab4b89fa3b84cbb817df40cd091e232b75839"
+    },
+    "spi-routed-summary": {
+      "path": "results/spi_recovery_routed.json",
+      "bytes": 20740,
+      "sha256": "e2bd166b336d65aa1cfe871e5a241fbcd3d96c2861b5e2c47c5c935bc27e7054"
+    },
+    "spi-routed-archive": {
+      "path": "results/spi_recovery_routed_evidence.tar.gz",
+      "bytes": 12535510,
+      "sha256": "dc575dd483703f14b67b05add1ce7c738fd027fa535873f6bc681a93814e49f2"
+    },
+    "spi-routed-receipt": {
+      "path": "results/spi_recovery_routed_verification.json",
+      "bytes": 1277,
+      "sha256": "6bf11361baec1d789ccceecfd27c0358805da1344b0f8b37793088dbdf4fa504"
+    },
+    "spi-routed-verifier": {
+      "path": "experiments/spi_recovery/check_routed_evidence.py",
+      "bytes": 20245,
+      "sha256": "45679adc66f807b33b9dfcd43b249375dece11afdbab23c2f99c7d9abf93109b"
+    },
+    "spi-routed-source-1": {
+      "path": "experiments/spi_recovery/run_routed.py",
+      "bytes": 22455,
+      "sha256": "83c36d0ca26c9e3e3a533fd8fe22b8c21a23fb26effb3255a465e1cdd8cbbdac"
+    },
+    "spi-routed-source-2": {
+      "path": "experiments/spi_recovery/routed-plan.md",
+      "bytes": 4324,
+      "sha256": "800bc33c9cf74a05ffcad82a85cdb3dd1e3a58c0a243820225cc2e07fa3f7139"
+    },
+    "pulse-original-summary": {
+      "path": "results/short_pulse_linux.json",
+      "bytes": 120452,
+      "sha256": "293f4a53f5cfe7301f0f978150c0640bbd292b881fa05aed06e9b7d65ae7af11"
+    },
+    "pulse-original-archive": {
+      "path": "results/short_pulse_linux_evidence.tar.gz",
+      "bytes": 2209332,
+      "sha256": "955e58e957983aa24d11c3c982a8d2baacc35a50c4f83ff6061edc43081d7456"
+    },
+    "pulse-original-receipt": {
+      "path": "results/short_pulse_linux_verification.json",
+      "bytes": 611,
+      "sha256": "bc435225c2682ec1cce951a296b34a5f974ca8f7cc8616471142d67b591188ac"
+    },
+    "pulse-original-verifier": {
+      "path": "tools/short_pulse_evidence.py",
+      "bytes": 15531,
+      "sha256": "175e13a013a794e1f95ea0a27fe2202990e058e5a61f6d85323e7cb935a0d1b9"
+    },
+    "pulse-original-source-1": {
+      "path": "results/retained-index-sources/experiments/short_pulse_linux/run.py",
+      "bytes": 13517,
+      "sha256": "596d20ca9ad64fa9b199e45730ec3ff6adf91d0322b679d7c466f6d0d47c2c96",
+      "source_scope": "current entrypoint; retained execution snapshots are checked independently",
+      "source_commit": "9db3033d3092ff47b3b3ce1bfe9f4f52638811a0",
+      "source_path": "experiments/short_pulse_linux/run.py"
+    },
+    "pulse-original-source-2": {
+      "path": "experiments/short_pulse_linux/reproduce.sh",
+      "bytes": 9014,
+      "sha256": "b8d3f2c58652ba12b68037d8dc6b08c0e797894f4ffdf0460c57651f407d8f2e",
+      "source_scope": "current tooling; retained execution snapshots are checked independently",
+      "previous_source_commit": "9db3033d3092ff47b3b3ce1bfe9f4f52638811a0"
+    },
+    "pulse-original-source-3": {
+      "path": "experiments/short_pulse_linux/audit.py",
+      "bytes": 46938,
+      "sha256": "bb6328c0a04f2525c867329839c799cfc7fbfdafe361c4c5f62c5545481f1f1b"
+    },
+    "pulse-original-source-4": {
+      "path": "experiments/short_pulse_linux/audit_repaired.py",
+      "bytes": 13890,
+      "sha256": "b6ad94db8f471bd0c2bf34d5bb9232b9b5ff27c111db708bccb1c322117f35c9"
+    },
+    "pulse-original-source-5": {
+      "path": "experiments/short_pulse_linux/plan.json",
+      "bytes": 25142,
+      "sha256": "e872ecacf8b399bd2a76a4e747c80e2170a3c0661451ae2f748fcc398e5332ce"
+    },
+    "pulse-original-source-6": {
+      "path": "experiments/short_pulse_linux/prediction-notes.md",
+      "bytes": 6719,
+      "sha256": "839d3275c74ca7687d3472cdb92169fc0e6b05a55c520347a7586ff3b75d1d36"
+    },
+    "pulse-reusable-summary": {
+      "path": "results/short_pulse_reusable.json",
+      "bytes": 32308,
+      "sha256": "a7141ba09eaa28052d94b5e3da0aaba8aa64c78e000212de78c4fc488ac327aa"
+    },
+    "pulse-reusable-archive": {
+      "path": "results/short_pulse_reusable_evidence.tar.gz",
+      "bytes": 620186,
+      "sha256": "452253a6574ec7ed45c31803da27fb06c9091a84fb1b735561b55b7371df7019"
+    },
+    "pulse-reusable-receipt": {
+      "path": "results/short_pulse_reusable_verification.json",
+      "bytes": 495,
+      "sha256": "bf52d4a30694ff584c3fdfb38214a71de2d93eb85336fd6fdb6d1abe21a31de2"
+    },
+    "pulse-reusable-verifier": {
+      "path": "tools/short_pulse_recipe_evidence.py",
+      "bytes": 10526,
+      "sha256": "fbfc5888f95bbfe08e6caac7401dbc4f2787020fdaa9362a447cd807ab606d3b"
+    },
+    "pulse-reusable-source-1": {
+      "path": "experiments/short_pulse_linux/run_recipe.py",
+      "bytes": 5517,
+      "sha256": "9e08c412fbf433a7dfa6e74f3943cd6b1987176b6e7a77fe13c9932f4094cbde"
+    },
+    "pulse-reusable-source-2": {
+      "path": "experiments/short_pulse_linux/reproduce_recipe.sh",
+      "bytes": 4054,
+      "sha256": "57828d25935c37fa39444d4c41e37ea6fc900ef424ce45000fb84ad43b1159e7"
+    },
+    "pulse-reusable-source-3": {
+      "path": "experiments/short_pulse_linux/prepare_recipe.py",
+      "bytes": 6183,
+      "sha256": "d5a64b412b8469ea526820ae99a43f1c8285f7eaedd7915f64060c742e79596e",
+      "source_scope": "current entrypoint; retained execution snapshots are checked independently",
+      "source_commit": "9db3033d3092ff47b3b3ce1bfe9f4f52638811a0"
+    },
+    "pulse-reusable-source-4": {
+      "path": "experiments/short_pulse_linux/recipe.py",
+      "bytes": 8770,
+      "sha256": "0b209364a45ca75b6bd7b238e7dac03b8d9846b0e93c7d9ac18898723edb2ee4"
+    },
+    "pulse-reusable-source-5": {
+      "path": "experiments/short_pulse_linux/audit_recipe.py",
+      "bytes": 21511,
+      "sha256": "d09a3ac3cf3c74ac9861faa965e6cf6aea1b21fb9c7b0b2d4bae4f7a1be81894"
+    },
+    "pulse-reusable-source-6": {
+      "path": "experiments/short_pulse_linux/example_recipe.json",
+      "bytes": 585,
+      "sha256": "f80df51a0f6ddb54e47681cf0b9a1c791013891733c01d8abfb36198e8084aa8"
+    },
+    "clean-pulse-summary": {
+      "path": "results/short_pulse_clean.json",
+      "bytes": 32470,
+      "sha256": "4f7e1dbbe1603c205905bc15a655f60bb46bd951dcef9085ca086222509d6fd0"
+    },
+    "clean-pulse-archive": {
+      "path": "results/short_pulse_clean_evidence.tar.gz",
+      "bytes": 620548,
+      "sha256": "59b0afd3ca931fa7536077a9d26328cef5734b6508f67e53133d96638bd59338"
+    },
+    "clean-pulse-receipt": {
+      "path": "results/short_pulse_clean_verification.json",
+      "bytes": 495,
+      "sha256": "7ec9de027d4d79430bf9d62d7f2ce2e55de060d0d47e392fd5dca4159cbc76b1"
+    },
+    "clean-setup-summary": {
+      "path": "results/short_pulse_clean_setup.json",
+      "bytes": 2313,
+      "sha256": "10e57088cdcb316b38df996142d76e01bc785b06298a1935dda03e609944a179"
+    },
+    "clean-setup-archive": {
+      "path": "results/short_pulse_clean_setup_evidence.tar.gz",
+      "bytes": 506690,
+      "sha256": "ad93c0d286c0c3ebf94c4c973302eb126a76660c85eb71499dd2a824f0fa59d9"
+    },
+    "clean-setup-receipt": {
+      "path": "results/short_pulse_clean_setup_verification.json",
+      "bytes": 2497,
+      "sha256": "aabd726a40300baf2faabeda0285678394fc7493ceb7d89f89f7389aebfdf992"
+    },
+    "clean-setup-verifier": {
+      "path": "tools/short_pulse_clean_setup_evidence.py",
+      "bytes": 31666,
+      "sha256": "5b33d4280c3ff5dd46c094faa20b1ec567798b86105cd91f152420e1575a0567"
+    },
+    "hardware-clock-summary": {
+      "path": "results/clock_envelope.json",
+      "bytes": 4604,
+      "sha256": "0aac805619a7179f0ea17f0218df90dfa2022cebab75a3f04ab7fc6b417448d1"
+    },
+    "hardware-clock-archive": {
+      "path": "results/clock_envelope_evidence.tar.gz",
+      "bytes": 27583485,
+      "sha256": "43f9a0b8dcf5e4aff69a927067722d5959ead75a4b38542cd2250db0a2c547d1"
+    },
+    "hardware-clock-receipt": {
+      "path": "results/clock_envelope_verification.json",
+      "bytes": 369,
+      "sha256": "bda89ec3771b1b3a568f0c9816d00da34f165f30d0f09beb0a26b9e17df86e3d"
+    },
+    "hardware-sdf-summary": {
+      "path": "results/sdf_inventory.json",
+      "bytes": 6134,
+      "sha256": "61a74a5ee9ddf9cee51548e977449b2840f86d0758370c833a3927bd91c9fac8"
+    },
+    "hardware-sdf-archive": {
+      "path": "results/sdf_inventory_evidence.tar.gz",
+      "bytes": 9345983,
+      "sha256": "bf8b90c19ec41b79da3f8d915d39720c812b04f19cc8f5cc672ae4cda68337d5"
+    },
+    "hardware-sdf-receipt": {
+      "path": "results/sdf_inventory_verification.json",
+      "bytes": 1084,
+      "sha256": "eb5388effe4010400c3dcf360661871cede7e7041a138ba8b4067e0489b78277"
+    },
+    "hardware-sdf-report": {
+      "path": "results/sdf_inventory_report.json",
+      "bytes": 33184,
+      "sha256": "fe570d357315fc81af210bc451155ef0b37421e5a367a6cf49cbe3ad294557b2"
+    },
+    "hardware-io-summary": {
+      "path": "results/io_timing_envelope.json",
+      "bytes": 71137,
+      "sha256": "9d0ed048e7a54f5ef1d03864a981d65d6803d3a3e819e378d3197c58be852e85"
+    },
+    "hardware-io-archive": {
+      "path": "results/io_timing_envelope_evidence.tar.gz",
+      "bytes": 38989290,
+      "sha256": "abb4e08787e7710f28bb22b4089594c91284fc2dd8f4002e987c32e357af7ba1"
+    },
+    "hardware-io-receipt": {
+      "path": "results/io_timing_envelope_verification.json",
+      "bytes": 426,
+      "sha256": "b0e0ba3f6002f0990ecdd876f4ba3635c7a0827c6f3e841868d775b48eeeb743"
+    },
+    "hardware-sdf_followup-summary": {
+      "path": "results/sdf_inventory_followup.json",
+      "bytes": 3156,
+      "sha256": "fa94433518092e5e1aa629bd013b0a5d3434b95aafa5d54af26a080a4f5ee5a4"
+    },
+    "hardware-sdf_followup-archive": {
+      "path": "results/sdf_inventory_followup_evidence.tar.gz",
+      "bytes": 25786,
+      "sha256": "0ca1987257e5063bcf874f52fe14d295ab130c603cabc7b69453b6ba3757efac"
+    },
+    "hardware-sdf_followup-receipt": {
+      "path": "results/sdf_inventory_followup_verification.json",
+      "bytes": 1244,
+      "sha256": "1456737d7b233c80b1e59a3f74262d3d750e4048a15e3a15be6dce652daaa0b5"
+    },
+    "hardware-sdf_followup-report": {
+      "path": "results/sdf_inventory_followup_report.json",
+      "bytes": 36349,
+      "sha256": "cf9031f2c692fa680ccbb9f133e580f5e9c8c39da35eee4e5e7ef5e4d8fa076b"
+    },
+    "hardware-io_followup-summary": {
+      "path": "results/io_timing_envelope_followup.json",
+      "bytes": 76976,
+      "sha256": "176f56212c028e23cb93a63ba5448b8a8036b65970e59b66a7d393d2f47240d6"
+    },
+    "hardware-io_followup-archive": {
+      "path": "results/io_timing_envelope_followup_evidence.tar.gz",
+      "bytes": 54739,
+      "sha256": "7f021916124a431842adb21551df2d183384ae01659c642ec294e845e4ea50a4"
+    },
+    "hardware-io_followup-receipt": {
+      "path": "results/io_timing_envelope_followup_verification.json",
+      "bytes": 772,
+      "sha256": "1a11285c8d04421ff56b9b157b0b4f55eec6ce409baf45596f8d5e066f15d0a6"
+    },
+    "hardware-original-checkout": {
+      "path": "results/hardware_limits_checkout.json",
+      "bytes": 4938,
+      "sha256": "2c38b0b9722cb3cf36908dd3cac2dc1f617b04c0cd8d35984039a90c68db19d8"
+    },
+    "hardware-source-1": {
+      "path": "experiments/clock_envelope/restore.py",
+      "bytes": 3038,
+      "sha256": "8340f565e2f4a5e2e22bbbce7940c679f4b67823b803ae7e336bb492b624a568",
+      "source_scope": "current tooling; retained execution snapshots are checked independently"
+    },
+    "hardware-source-2": {
+      "path": "experiments/sdf_inventory/audit.py",
+      "bytes": 15971,
+      "sha256": "23b42cd0a440b3b27528b3f5b6d8518fd240930fc7ecdf530a6c85ee4f129cf4"
+    },
+    "hardware-source-3": {
+      "path": "experiments/sdf_inventory/run.py",
+      "bytes": 7708,
+      "sha256": "10ee7bf20674a9e82d47d8f7adbcd0cba5bb38c70349f8217c6da70df34900e3"
+    },
+    "hardware-source-4": {
+      "path": "experiments/sdf_inventory/verify.py",
+      "bytes": 7143,
+      "sha256": "98ee9d652da9a33760c64a5dc7156aaba6643d9cb8db6c324ffbe65438e145ed"
+    },
+    "hardware-source-5": {
+      "path": "experiments/sdf_inventory/regressions.py",
+      "bytes": 6179,
+      "sha256": "ea1bd6fb2bb4b06e6ee36d6c1af277cd7b737b0e628fa2afd3f1f4413432673a"
+    },
+    "hardware-source-6": {
+      "path": "experiments/sdf_inventory/package_followup.py",
+      "bytes": 4218,
+      "sha256": "42c60da1f9aa9af6386db06905692d2396b7ba8b9b0c86b3492ad61a420c1983"
+    },
+    "hardware-source-7": {
+      "path": "experiments/io_timing_envelope/audit.py",
+      "bytes": 17700,
+      "sha256": "f5d57a4327927001a220413e299647a35dc9627664e13f7d3678aeeae2129276"
+    },
+    "hardware-source-8": {
+      "path": "experiments/io_timing_envelope/restore.py",
+      "bytes": 6923,
+      "sha256": "7500edc8427cff5dd6a686f09e39fc5242f211df97fb057ba2beee83120726b3"
+    },
+    "hardware-source-9": {
+      "path": "experiments/io_timing_envelope/binding.py",
+      "bytes": 4161,
+      "sha256": "3311ec454cdc45c071eab5c28d8f8419273f58120088940d15bfb1abdb107a32"
+    },
+    "hardware-source-10": {
+      "path": "experiments/io_timing_envelope/package.py",
+      "bytes": 4370,
+      "sha256": "8b929d12a5e5e36efb9d6d7648958b0d21279a8f4e77be7dd62417c7a4d2a23e"
+    },
+    "hardware-source-11": {
+      "path": "experiments/io_timing_envelope/test_verdict.py",
+      "bytes": 10167,
+      "sha256": "51f0fab78e232c7b0300626a623b80461da7f30a4abd6e80d6548afb9c50ac50"
+    },
+    "hardware-source-12": {
+      "path": "tools/check_hardware_limits_index.py",
+      "bytes": 25706,
+      "sha256": "019d5127c30181c7f3d6ff9f9c9222aede086850645fd3c3acfaf1352ad22491"
+    },
+    "hardware-sdf_followup-tests": {
+      "path": "results/sdf_inventory_followup_test_runs.json",
+      "bytes": 1307,
+      "sha256": "8763db62a4fb54c73c58b0b865dbbdc41737040c17f68bc7d466a76d75418619"
+    },
+    "checker-firmware-summary": {
+      "path": "results/firmware_validation_followup.json",
+      "bytes": 7847,
+      "sha256": "b760827753945a5dabebdfd0a093acddb6003efdf466f7c1666e397adb2f5b4a"
+    },
+    "checker-regressions-summary": {
+      "path": "results/checker_followup_regressions.json",
+      "bytes": 2652,
+      "sha256": "c793e7cee522b38f4aa919acd03e48659c481676dec089760135c97bf7df181f"
+    },
+    "checker-regressions-archive": {
+      "path": "results/checker_followup_regressions.tar.gz",
+      "bytes": 276960,
+      "sha256": "abc11adb7dc0e0f466850f77024c0331879ee8e473e61301e6f868d67709c96a"
+    },
+    "checker-loader-summary": {
+      "path": "results/loader_contract.json",
+      "bytes": 2917,
+      "sha256": "f7067178720a000dab76720421170001a64023857362b16936c989f3b9d7e58f"
+    },
+    "checker-checkout-summary": {
+      "path": "results/checker_followup_checkout.json",
+      "bytes": 8105,
+      "sha256": "ec542a2fc7f501366edf14beee40a74c1daea0b2faa3925d64b35bb0ce7d9364"
+    },
+    "checker-checkout-archive": {
+      "path": "results/checker_followup_checkout_evidence.tar.gz",
+      "bytes": 5365,
+      "sha256": "8d6b7243dc7034acd513fe4b71c18c4205cccf7fe0300c00a42755728fdb880a"
+    },
+    "checker-source-1": {
+      "path": "experiments/flexibility/check_isa.py",
+      "bytes": 16042,
+      "sha256": "873fbc598cb0157c6ff6f1072f470feb8f97efeaf6146593f929c0972af7f468"
+    },
+    "checker-source-2": {
+      "path": "experiments/flexibility/firmware.py",
+      "bytes": 1073,
+      "sha256": "2c9a01a6e24b62c2d177f98ec4a663437ec99885f892c618027556f75aba5be9"
+    },
+    "checker-source-3": {
+      "path": "experiments/flexibility/isa.py",
+      "bytes": 2404,
+      "sha256": "11eefef4abf8b9e0f17a27683b34259c1a825cbffe4fb64d806f31ed0cdc6c0b"
+    },
+    "checker-source-4": {
+      "path": "experiments/loader_contract/run.py",
+      "bytes": 2421,
+      "sha256": "ad8c255d4ca2113362e803d25071a29b7ad62799b1982f82da15bcc0e510bf0c"
+    },
+    "checker-source-5": {
+      "path": "experiments/loader_contract/testbench.v",
+      "bytes": 4131,
+      "sha256": "a9874f8970fca4ac94cfbefe441ea7efe4ad2a9ba2c80e4c58134080a334410c"
+    },
+    "checker-source-6": {
+      "path": "results/retained-index-sources/experiments/short_pulse_linux/program.py",
+      "bytes": 2535,
+      "sha256": "7d3b6255cd66adfe6a0b353624b5e619f8056d2346789e87dca9058e431ce2cf",
+      "source_path": "experiments/short_pulse_linux/program.py"
+    },
+    "checker-source-7": {
+      "path": "test/test_assembler_guards.py",
+      "bytes": 5569,
+      "sha256": "da9f6698aa64b1986fefd6a9ad145deb256c553b9f0d130f88ee1befd5e56ccb"
+    },
+    "checker-source-8": {
+      "path": "test/test_firmware_validation.py",
+      "bytes": 6266,
+      "sha256": "79c8d7dd0019e1464386a6b1f953d694a9738555c08c0a3ee9612938acdc2ad2"
+    },
+    "checker-source-9": {
+      "path": "test/test_flex_timing_profile.py",
+      "bytes": 7069,
+      "sha256": "f3db60addc8c3ef542d309a5b80ef8679360f964873f719e9bf38ae490b4bacf"
+    },
+    "checker-source-10": {
+      "path": "results/retained-index-sources/test/test_protocol_program.py",
+      "bytes": 3014,
+      "sha256": "85e5deb5bc8f3cfec2cde33794b82b486ac5c4f8b8b19a928438f108e61e2e2a",
+      "source_path": "test/test_protocol_program.py"
+    },
+    "checker-source-11": {
+      "path": "results/retained-index-sources/test/test_submission_index_checker_followup.py",
+      "bytes": 8154,
+      "sha256": "810f23dde746b3b36f94ed54c037509bc6eaf86da6fc5902dd5330d82a8432d9",
+      "source_path": "test/test_submission_index_checker_followup.py"
+    },
+    "checker-source-12": {
+      "path": "test/test_uart_program.py",
+      "bytes": 3601,
+      "sha256": "262bb04ad7107007ca4ba14ab9352b7f88261addf50502fd6bf607c3b3837823"
+    },
+    "checker-source-13": {
+      "path": "results/retained-index-sources/tools/check_checker_followup_index.py",
+      "bytes": 17570,
+      "sha256": "62b76088c789247f83a1270891f91b50f234b28141fa2d542bf56614a9ba9e45",
+      "source_path": "tools/check_checker_followup_index.py"
+    },
+    "checker-source-14": {
+      "path": "results/retained-index-sources/tools/protocol_program.py",
+      "bytes": 16716,
+      "sha256": "25c2b965fced334ff518d68d93b8fe54ac06aae3052d1adceb0fb18d2153977a",
+      "source_path": "tools/protocol_program.py"
+    },
+    "checker-source-15": {
+      "path": "tools/uart_program.py",
+      "bytes": 2925,
+      "sha256": "c69c6ed1b686aad4c6c12f29a5a1eb6e2c5b76c2238b8e16c8d4fec88a0b7c32"
+    },
+    "hardware-source-policy": {
+      "path": "results/evidence_source_policy.json",
+      "bytes": 2031,
+      "sha256": "b73cd815024a1e4ce15ae4e4afb549f53af07814107a19c329d90d1cc38ffbf2"
+    },
+    "hardware-source-policy-helper": {
+      "path": "tools/evidence_source_policy.py",
+      "bytes": 5744,
+      "sha256": "8658ae3f227a629e786fd673e123b8791a70daca56d10160b91ed12da01a1c39"
+    },
+    "hardware-source-policy-tests": {
+      "path": "test/test_evidence_source_policy.py",
+      "bytes": 7530,
+      "sha256": "60a1b2c9b98887b9269fff0619af445fcbd2b4eead93414faddd1b0631cfab12"
+    },
+    "checker-isa-source-1": {
+      "path": "results/retained-index-sources/experiments/flexibility/host.py",
+      "bytes": 6092,
+      "sha256": "f795f32101d4db7a1be441daa79a438496399dd19a5e57910b7d2e136b3299fa",
+      "source_path": "experiments/flexibility/host.py"
+    },
+    "checker-isa-source-2": {
+      "path": "experiments/flexibility/host_tb.v",
+      "bytes": 2418,
+      "sha256": "3ee4a0235a32c99886f26f0150faac367d7bda9d12fca19938a3012f9723943e"
+    },
+    "checker-isa-source-3": {
+      "path": "experiments/flexibility/check_host.py",
+      "bytes": 21872,
+      "sha256": "7f0764f417ff7b4a8b70914c5cdcc276998c025222b6b6f25a25d607a30083cd"
+    },
+    "checker-isa-source-4": {
+      "path": "tools/hardware_profile.py",
+      "bytes": 3926,
+      "sha256": "fa6df3060dad22474fe3a9cba044c366cb84d3b69b14bb64cba8c309e9945f91"
+    },
+    "firmware-timeout-summary": {
+      "path": "results/firmware_timeout.json",
+      "bytes": 2330,
+      "sha256": "042d43e9c2d60a23f9939f691bb83c4bdea6bd985add2cedfdf9ad03f74fa0c7"
+    },
+    "firmware-timeout-archive": {
+      "path": "results/firmware_timeout_evidence.tar.gz",
+      "bytes": 1260518,
+      "sha256": "60468aa5e05137ff162024d583824b27c8ee7e5f4ac884bc7fbe507838365a30"
+    },
+    "firmware-timeout-source-1": {
+      "path": "experiments/firmware_timeout/run.py",
+      "bytes": 11995,
+      "sha256": "796a043e1184203024067e20e6889092eb74f64a0b3b2d30aeaf494903a78ae9"
+    },
+    "firmware-timeout-source-2": {
+      "path": "experiments/firmware_timeout/testbench.v",
+      "bytes": 3007,
+      "sha256": "57694273c32bb473efd72c9449d9bf9b2251c9aee6da6be5cf3b7254e4d95d75"
+    },
+    "firmware-timeout-source-3": {
+      "path": "results/retained-index-sources/experiments/stalled_host/flex_program.py",
+      "bytes": 1448,
+      "sha256": "1d505fb244f9d7e3c159693de36ab9fa5d3c48ea711883af458e9039e5c99120",
+      "source_path": "experiments/stalled_host/flex_program.py"
+    },
+    "firmware-timeout-source-5": {
+      "path": "test/test_firmware_timeout.py",
+      "bytes": 10958,
+      "sha256": "680bef9497a481dd3a9bae1d829529b0a4fe3e43111c7dfd964defd49f6285a6"
+    },
+    "firmware-timeout-source-6": {
+      "path": "test/test_submission_index_timeout.py",
+      "bytes": 10578,
+      "sha256": "bbad2d1760bd6f660c68d2be7b0d4ac017a5017db6dbcf7706cc42a28683ba50"
+    },
+    "firmware-timeout-source-7": {
+      "path": "tools/check_firmware_timeout_index.py",
+      "bytes": 13382,
+      "sha256": "cf218f632052c72b686fd411fa3a1251016a77090abcb08c286bbf20efa5697e"
+    },
+    "firmware-timeout-source-8": {
+      "path": "results/retained-index-sources/tools/firmware_timeout.py",
+      "bytes": 15469,
+      "sha256": "91d66159861878b4771cfbe74759a2692495c4e611c9fa4a0b2a5a25dae3c326",
+      "source_path": "tools/firmware_timeout.py"
+    },
+    "retained-source-versions": {
+      "path": "tools/retained_source_versions.py",
+      "bytes": 8250,
+      "sha256": "8522964c28d6e51e00c4bd5cea8cfb248cc857a63f8b6a8a3b93dcbc2fdf9afb"
+    },
+    "retained-source-versions-tests": {
+      "path": "test/test_retained_source_versions.py",
+      "bytes": 5944,
+      "sha256": "351b8ff96ae46b78967ff2c941539d4552f52cd17b5e378e10d9d2834f3c0dd8"
+    }
+  },
+  "records": {
+    "spi-original": {
+      "scope": "retained_execution",
+      "release_commit": "1344345a4bc08b3b7bd05571d2e3127c7087167e",
+      "baseline_ref": "baseline",
+      "depends_on": [],
+      "summary": "spi-original-summary",
+      "archive": "spi-original-archive",
+      "source_entrypoints": [
+        "spi-original-source-1",
+        "spi-original-source-2",
+        "spi-original-source-3",
+        "spi-original-source-4",
+        "spi-original-source-5"
+      ],
+      "source_snapshot": {
+        "record_member": "full/report.json",
+        "record_bytes": 2650319,
+        "record_sha256": "635719d24978a294e5444c32d371923b712335f20a9402083a8fc43d769b7747",
+        "record_key": "source_hashes",
+        "snapshot_prefix": "full/source",
+        "file_count": 11
+      },
+      "restoration": {
+        "scope": "reaudit_without_execution",
+        "receipt": "spi-original-receipt",
+        "verifier": "spi-original-verifier",
+        "arguments": []
+      },
+      "documentation": [
+        "experiments/spi_recovery/README.md"
+      ]
+    },
+    "spi-routed": {
+      "scope": "retained_execution",
+      "release_commit": "5ddc81bdd99cef4742cd9cc3cd21c2de7a9b293d",
+      "baseline_ref": "baseline",
+      "depends_on": [
+        "spi-original"
+      ],
+      "summary": "spi-routed-summary",
+      "archive": "spi-routed-archive",
+      "source_entrypoints": [
+        "spi-routed-source-1",
+        "spi-routed-source-2"
+      ],
+      "source_snapshot": {
+        "record_member": "full/report.json",
+        "record_bytes": 5396264,
+        "record_sha256": "4bb8c809dacad96ff7f194507687a461e0a297716fa7cafe27a4fd2b79f50b94",
+        "record_key": "source_files",
+        "snapshot_prefix": "full/source",
+        "file_count": 19
+      },
+      "restoration": {
+        "scope": "reaudit_without_execution",
+        "receipt": "spi-routed-receipt",
+        "verifier": "spi-routed-verifier",
+        "arguments": []
+      },
+      "documentation": [
+        "experiments/spi_recovery/routed-README.md"
+      ],
+      "execution_source_commit": "b667371f8bf3fc248be1da058fca8c1e2b7ac96b"
+    },
+    "pulse-original": {
+      "scope": "retained_execution",
+      "release_commit": "78f55fa9443741f34105766d1ee26a02d9eefed4",
+      "baseline_ref": "baseline",
+      "depends_on": [],
+      "summary": "pulse-original-summary",
+      "archive": "pulse-original-archive",
+      "source_entrypoints": [
+        "pulse-original-source-1",
+        "pulse-original-source-2",
+        "pulse-original-source-3",
+        "pulse-original-source-4",
+        "pulse-original-source-5",
+        "pulse-original-source-6"
+      ],
+      "source_snapshot": {
+        "record_member": "matrix/source-manifest.json",
+        "record_bytes": 10000,
+        "record_sha256": "8241e8d4392331206d55b5f96c6bcbb8f13e6d8b975ca0f2b43caa46974fbd29",
+        "record_key": null,
+        "snapshot_prefix": "matrix/sources",
+        "file_count": 89
+      },
+      "restoration": {
+        "scope": "reaudit_without_execution",
+        "receipt": "pulse-original-receipt",
+        "verifier": "pulse-original-verifier",
+        "arguments": [
+          "verify"
+        ]
+      },
+      "documentation": [
+        "experiments/short_pulse_linux/README.md"
+      ],
+      "execution_source_parent_commit": "77a9b51b567452cd4cc8b4399906e92a78171d80"
+    },
+    "pulse-reusable": {
+      "scope": "retained_execution",
+      "release_commit": "933b4ea1f882a7b7af075823f12a02dac03181dc",
+      "baseline_ref": "baseline",
+      "depends_on": [
+        "pulse-original"
+      ],
+      "summary": "pulse-reusable-summary",
+      "archive": "pulse-reusable-archive",
+      "source_entrypoints": [
+        "pulse-reusable-source-1",
+        "pulse-reusable-source-2",
+        "pulse-reusable-source-3",
+        "pulse-reusable-source-4",
+        "pulse-reusable-source-5",
+        "pulse-reusable-source-6"
+      ],
+      "source_snapshot": {
+        "record_member": "matrix/source-manifest.json",
+        "record_bytes": 11201,
+        "record_sha256": "d78a7036a7816477e42fec55225ad661ba7f1432edfadd02e0a074a7ccc368e2",
+        "record_key": null,
+        "snapshot_prefix": "matrix/sources",
+        "file_count": 99
+      },
+      "restoration": {
+        "scope": "reaudit_without_execution",
+        "receipt": "pulse-reusable-receipt",
+        "verifier": "pulse-reusable-verifier",
+        "arguments": [
+          "verify"
+        ]
+      },
+      "documentation": [
+        "experiments/short_pulse_linux/README.md",
+        "docs/short-pulse-reusable-review.md"
+      ],
+      "execution_source_parent_commit": "78f55fa9443741f34105766d1ee26a02d9eefed4"
+    }
+  },
+  "current_workflow": {
+    "scope": "instructions_not_execution_evidence",
+    "uses_record": "pulse-reusable",
+    "index_document": "docs/submission-index.md",
+    "restoration_document": "docs/short-pulse-reusable-review.md",
+    "fresh_execution_document": "docs/short-pulse-clean-dependencies.md",
+    "dependency_document": "experiments/race_window/README.md"
+  },
+  "limitations": [
+    "This index checks fixed evidence identities; it does not execute the named restoration verifiers or experiments.",
+    "Hashes provide local integrity, not an independent signature or proof of arbitrary behavior.",
+    "The baseline ZIP may be stored outside this checkout and is checked only when --baseline-archive is supplied.",
+    "Editable navigation documents are checked for existence and safe paths, not frozen by digest.",
+    "Retained boot binaries omitted from pulse archives cannot be rechecked by this index."
+  ],
+  "clean_rehearsal": {
+    "scope": "fresh_dependency_build_and_recipe_execution",
+    "baseline_ref": "baseline",
+    "recipe_ref": "pulse-reusable",
+    "dependency_source_commit": "c23ef8aecb6926b8cb5cf50fa44df7f374e9a855",
+    "execution_source_commit": "e33eb3da00f7c28ad5b237d333f464c6a1647e96",
+    "setup": {
+      "summary": "clean-setup-summary",
+      "archive": "clean-setup-archive",
+      "restoration": {
+        "scope": "reaudit_without_execution",
+        "receipt": "clean-setup-receipt",
+        "verifier": "clean-setup-verifier",
+        "arguments": [
+          "verify",
+          "--summary",
+          "results/short_pulse_clean_setup.json"
+        ]
+      }
+    },
+    "pulse": {
+      "summary": "clean-pulse-summary",
+      "archive": "clean-pulse-archive",
+      "restoration": {
+        "scope": "reaudit_without_execution",
+        "receipt": "clean-pulse-receipt",
+        "verifier": "pulse-reusable-verifier",
+        "arguments": [
+          "verify",
+          "--summary",
+          "results/short_pulse_clean.json"
+        ]
+      },
+      "source_snapshot": {
+        "record_member": "matrix/source-manifest.json",
+        "record_bytes": 11201,
+        "record_sha256": "9bae8afbe4480e04155f12674997c86caa1eadfb32bd4c2598d006c64ac790d9",
+        "record_key": null,
+        "snapshot_prefix": "matrix/sources",
+        "file_count": 99
+      }
+    },
+    "documentation": [
+      "docs/short-pulse-clean-dependencies.md"
+    ]
+  },
+  "hardware_limits": {
+    "scope": "retained_hardware_limits_and_checker_corrections",
+    "families": {
+      "clock": {
+        "summary": "hardware-clock-summary",
+        "archive": "hardware-clock-archive",
+        "receipt": "hardware-clock-receipt"
+      },
+      "sdf": {
+        "summary": "hardware-sdf-summary",
+        "archive": "hardware-sdf-archive",
+        "receipt": "hardware-sdf-receipt",
+        "report": "hardware-sdf-report"
+      },
+      "io": {
+        "summary": "hardware-io-summary",
+        "archive": "hardware-io-archive",
+        "receipt": "hardware-io-receipt"
+      },
+      "sdf_followup": {
+        "summary": "hardware-sdf_followup-summary",
+        "archive": "hardware-sdf_followup-archive",
+        "receipt": "hardware-sdf_followup-receipt",
+        "report": "hardware-sdf_followup-report",
+        "tests": "hardware-sdf_followup-tests"
+      },
+      "io_followup": {
+        "summary": "hardware-io_followup-summary",
+        "archive": "hardware-io_followup-archive",
+        "receipt": "hardware-io_followup-receipt"
+      }
+    },
+    "historical_checkout": "hardware-original-checkout",
+    "entrypoints": [
+      "hardware-source-1",
+      "hardware-source-2",
+      "hardware-source-3",
+      "hardware-source-4",
+      "hardware-source-5",
+      "hardware-source-6",
+      "hardware-source-7",
+      "hardware-source-8",
+      "hardware-source-9",
+      "hardware-source-10",
+      "hardware-source-11",
+      "hardware-source-12",
+      "hardware-source-policy-helper",
+      "hardware-source-policy-tests"
+    ],
+    "source_policy": "hardware-source-policy"
+  },
+  "checker_followup": {
+    "scope": "retained_checker_and_firmware_followup",
+    "families": {
+      "firmware": {
+        "summary": "checker-firmware-summary"
+      },
+      "regressions": {
+        "summary": "checker-regressions-summary",
+        "archive": "checker-regressions-archive"
+      },
+      "loader": {
+        "summary": "checker-loader-summary"
+      },
+      "checkout": {
+        "summary": "checker-checkout-summary",
+        "archive": "checker-checkout-archive"
+      }
+    },
+    "documentation": [
+      "docs/checker-followup.md"
+    ],
+    "entrypoints": [
+      "checker-source-1",
+      "checker-source-2",
+      "checker-source-3",
+      "checker-source-4",
+      "checker-source-5",
+      "checker-source-6",
+      "checker-source-7",
+      "checker-source-8",
+      "checker-source-9",
+      "checker-source-10",
+      "checker-source-11",
+      "checker-source-12",
+      "checker-source-13",
+      "checker-source-14",
+      "checker-source-15",
+      "checker-isa-source-1",
+      "checker-isa-source-2",
+      "checker-isa-source-3",
+      "checker-isa-source-4"
+    ]
+  },
+  "firmware_timeout": {
+    "scope": "retained_firmware_timeout_checks",
+    "summary": "firmware-timeout-summary",
+    "archive": "firmware-timeout-archive",
+    "documentation": [
+      "docs/firmware-timeout.md",
+      "experiments/firmware_timeout/README.md"
+    ],
+    "entrypoints": [
+      "firmware-timeout-source-1",
+      "firmware-timeout-source-2",
+      "firmware-timeout-source-3",
+      "flex_core",
+      "firmware-timeout-source-5",
+      "firmware-timeout-source-6",
+      "firmware-timeout-source-7",
+      "firmware-timeout-source-8",
+      "checker-isa-source-4",
+      "checker-source-14",
+      "retained-source-versions",
+      "retained-source-versions-tests",
+      "hardware-source-policy-helper"
+    ]
+  }
+}

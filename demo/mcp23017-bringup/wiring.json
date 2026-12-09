@@ -1,0 +1,948 @@
+{
+  "schema_version": 1,
+  "fixture": "mcp23017-three-pico-h-ulx3s-v317",
+  "scope": "Source-derived preparation harness; no physical board, mating orientation, continuity, voltage or timing has been verified.",
+  "physically_verified": false,
+  "hardware": {
+    "fpga": {
+      "board": "ULX3S",
+      "revision": "v3.1.7",
+      "part": "LFE5U-85F-6BG381C",
+      "source_revision": "cc1817d28f9d111e109465ecef8577c49e9a100f"
+    },
+    "host": {
+      "board": "Raspberry Pi Pico H",
+      "mcu": "RP2040",
+      "wireless": false,
+      "power": "own USB micro-B; no inter-board power connection"
+    },
+    "controller": {
+      "board": "Raspberry Pi Pico H",
+      "mcu": "RP2040",
+      "wireless": false,
+      "power": "own USB micro-B; no inter-board power connection"
+    },
+    "recorder": {
+      "board": "Raspberry Pi Pico H",
+      "mcu": "RP2040",
+      "wireless": false,
+      "power": "own USB micro-B; no inter-board power connection"
+    }
+  },
+  "provenance": {
+    "checked_date": "2026-10-02",
+    "fpga_map": {
+      "path": "fpga/ulx3s-mcp/pin-map.json",
+      "sha256": "07f429b64a29bd98e061de9d0b01714dc35ae097931954ab127ad2f86765df51"
+    },
+    "fpga_sources": {
+      "path": "fpga/ulx3s-mcp/board-sources.json",
+      "sha256": "732c7bfe802cea631fb1ac5ef1241e5480850881942172903b1cbd00ea599b2b",
+      "source_revision": "cc1817d28f9d111e109465ecef8577c49e9a100f"
+    },
+    "ulx3s_header_convention_url": "https://github.com/emard/ulx3s/blob/cc1817d28f9d111e109465ecef8577c49e9a100f/gpio.sch#L694-L696",
+    "ulx3s_voltage_url": "https://github.com/emard/ulx3s/blob/cc1817d28f9d111e109465ecef8577c49e9a100f/power.sch#L2923-L2978",
+    "ulx3s_manual_url": "https://github.com/emard/ulx3s/blob/cc1817d28f9d111e109465ecef8577c49e9a100f/doc/MANUAL.md#L46-L65",
+    "pico_pinout": {
+      "source_revision": "34dfb87309abda0c73e8cbc454f999fd8eaca73f",
+      "url": "https://raw.githubusercontent.com/raspberrypi/documentation/34dfb87309abda0c73e8cbc454f999fd8eaca73f/documentation/asciidoc/microcontrollers/pico-series/images/pico-pinout.svg",
+      "sha256": "46975d5ffc71c6737225ad6f3b675e3653fb49e21c4d5eaad24c2d5c8b8c7adc",
+      "verification": "Official vector diagram rendered and visually checked; factual GPIO-to-physical-pin mapping transcribed below."
+    },
+    "pico_h_equivalence_url": "https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html#raspberry-pi-pico-and-pico-h"
+  },
+  "connector_conventions": {
+    "ulx3s_female_angled": "schematic_female_angled_pin: upstream 90-degree female numbering",
+    "ulx3s_male_vertical": "male_vertical_pin: adjacent odd/even positions exchanged as upstream instructs",
+    "actual_mating_view_verified": false,
+    "pico": "Top/component side, micro-USB at top: physical 1 at upper left, 20 lower left, 21 lower right, 40 upper right. Check actual Pico H markings."
+  },
+  "pico_physical_pins": {
+    "gpio": {
+      "0": 1,
+      "1": 2,
+      "2": 4,
+      "3": 5,
+      "4": 6,
+      "5": 7,
+      "6": 9,
+      "7": 10,
+      "8": 11,
+      "9": 12,
+      "10": 14,
+      "11": 15,
+      "12": 16,
+      "13": 17,
+      "14": 19,
+      "15": 20,
+      "16": 21,
+      "17": 22,
+      "18": 24,
+      "19": 25,
+      "20": 26,
+      "21": 27,
+      "22": 29,
+      "26": 31,
+      "27": 32,
+      "28": 34
+    },
+    "ground": [
+      3,
+      8,
+      13,
+      18,
+      23,
+      28,
+      33,
+      38
+    ],
+    "3V3_OUT": 36,
+    "not_connected_power_control": [
+      30,
+      35,
+      37,
+      39,
+      40
+    ]
+  },
+  "recorder_channel_order": [
+    "sda",
+    "scl",
+    "trigger",
+    "clock_probe",
+    "done",
+    "irq_n",
+    "policy",
+    "reset_n"
+  ],
+  "nets": [
+    {
+      "name": "loader_data[0]",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "fpga",
+          "fpga_signal": "loader_data[0]",
+          "board_net": "GP0",
+          "ball": "B11",
+          "header": "J1",
+          "schematic_female_angled_pin": 6,
+          "male_vertical_pin": 5,
+          "bank": "0",
+          "mode": "input"
+        },
+        {
+          "device": "host",
+          "gpio": 0,
+          "physical_pin": 1,
+          "mode": "push_pull_output"
+        }
+      ]
+    },
+    {
+      "name": "loader_data[1]",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "fpga",
+          "fpga_signal": "loader_data[1]",
+          "board_net": "GN0",
+          "ball": "C11",
+          "header": "J1",
+          "schematic_female_angled_pin": 5,
+          "male_vertical_pin": 6,
+          "bank": "0",
+          "mode": "input"
+        },
+        {
+          "device": "host",
+          "gpio": 1,
+          "physical_pin": 2,
+          "mode": "push_pull_output"
+        }
+      ]
+    },
+    {
+      "name": "loader_data[2]",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "fpga",
+          "fpga_signal": "loader_data[2]",
+          "board_net": "GP1",
+          "ball": "A10",
+          "header": "J1",
+          "schematic_female_angled_pin": 8,
+          "male_vertical_pin": 7,
+          "bank": "0",
+          "mode": "input"
+        },
+        {
+          "device": "host",
+          "gpio": 2,
+          "physical_pin": 4,
+          "mode": "push_pull_output"
+        }
+      ]
+    },
+    {
+      "name": "loader_data[3]",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "fpga",
+          "fpga_signal": "loader_data[3]",
+          "board_net": "GN1",
+          "ball": "A11",
+          "header": "J1",
+          "schematic_female_angled_pin": 7,
+          "male_vertical_pin": 8,
+          "bank": "0",
+          "mode": "input"
+        },
+        {
+          "device": "host",
+          "gpio": 3,
+          "physical_pin": 5,
+          "mode": "push_pull_output"
+        }
+      ]
+    },
+    {
+      "name": "loader_data[4]",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "fpga",
+          "fpga_signal": "loader_data[4]",
+          "board_net": "GP2",
+          "ball": "A9",
+          "header": "J1",
+          "schematic_female_angled_pin": 10,
+          "male_vertical_pin": 9,
+          "bank": "0",
+          "mode": "input"
+        },
+        {
+          "device": "host",
+          "gpio": 4,
+          "physical_pin": 6,
+          "mode": "push_pull_output"
+        }
+      ]
+    },
+    {
+      "name": "loader_data[5]",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "fpga",
+          "fpga_signal": "loader_data[5]",
+          "board_net": "GN2",
+          "ball": "B10",
+          "header": "J1",
+          "schematic_female_angled_pin": 9,
+          "male_vertical_pin": 10,
+          "bank": "0",
+          "mode": "input"
+        },
+        {
+          "device": "host",
+          "gpio": 5,
+          "physical_pin": 7,
+          "mode": "push_pull_output"
+        }
+      ]
+    },
+    {
+      "name": "loader_data[6]",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "fpga",
+          "fpga_signal": "loader_data[6]",
+          "board_net": "GP3",
+          "ball": "B9",
+          "header": "J1",
+          "schematic_female_angled_pin": 12,
+          "male_vertical_pin": 11,
+          "bank": "0",
+          "mode": "input"
+        },
+        {
+          "device": "host",
+          "gpio": 6,
+          "physical_pin": 9,
+          "mode": "push_pull_output"
+        }
+      ]
+    },
+    {
+      "name": "loader_data[7]",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "fpga",
+          "fpga_signal": "loader_data[7]",
+          "board_net": "GN3",
+          "ball": "C10",
+          "header": "J1",
+          "schematic_female_angled_pin": 11,
+          "male_vertical_pin": 12,
+          "bank": "0",
+          "mode": "input"
+        },
+        {
+          "device": "host",
+          "gpio": 7,
+          "physical_pin": 10,
+          "mode": "push_pull_output"
+        }
+      ]
+    },
+    {
+      "name": "loader_request",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "fpga",
+          "fpga_signal": "loader_request",
+          "board_net": "GP4",
+          "ball": "A7",
+          "header": "J1",
+          "schematic_female_angled_pin": 14,
+          "male_vertical_pin": 13,
+          "bank": "0",
+          "mode": "input"
+        },
+        {
+          "device": "host",
+          "gpio": 8,
+          "physical_pin": 11,
+          "mode": "push_pull_output"
+        }
+      ]
+    },
+    {
+      "name": "loader_command[0]",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "fpga",
+          "fpga_signal": "loader_command[0]",
+          "board_net": "GN4",
+          "ball": "A8",
+          "header": "J1",
+          "schematic_female_angled_pin": 13,
+          "male_vertical_pin": 14,
+          "bank": "0",
+          "mode": "input"
+        },
+        {
+          "device": "host",
+          "gpio": 9,
+          "physical_pin": 12,
+          "mode": "push_pull_output"
+        }
+      ]
+    },
+    {
+      "name": "loader_command[1]",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "fpga",
+          "fpga_signal": "loader_command[1]",
+          "board_net": "GP5",
+          "ball": "C8",
+          "header": "J1",
+          "schematic_female_angled_pin": 16,
+          "male_vertical_pin": 15,
+          "bank": "0",
+          "mode": "input"
+        },
+        {
+          "device": "host",
+          "gpio": 10,
+          "physical_pin": 14,
+          "mode": "push_pull_output"
+        }
+      ]
+    },
+    {
+      "name": "loader_acknowledge",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "fpga",
+          "fpga_signal": "loader_acknowledge",
+          "board_net": "GN5",
+          "ball": "B8",
+          "header": "J1",
+          "schematic_female_angled_pin": 15,
+          "male_vertical_pin": 16,
+          "bank": "0",
+          "mode": "push_pull_output"
+        },
+        {
+          "device": "host",
+          "gpio": 11,
+          "physical_pin": 15,
+          "mode": "input"
+        }
+      ]
+    },
+    {
+      "name": "status[0]",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "fpga",
+          "fpga_signal": "status[0]",
+          "board_net": "GP6",
+          "ball": "C6",
+          "header": "J1",
+          "schematic_female_angled_pin": 18,
+          "male_vertical_pin": 17,
+          "bank": "0",
+          "mode": "push_pull_output"
+        },
+        {
+          "device": "host",
+          "gpio": 12,
+          "physical_pin": 16,
+          "mode": "input"
+        }
+      ]
+    },
+    {
+      "name": "status[1]",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "fpga",
+          "fpga_signal": "status[1]",
+          "board_net": "GN6",
+          "ball": "C7",
+          "header": "J1",
+          "schematic_female_angled_pin": 17,
+          "male_vertical_pin": 18,
+          "bank": "0",
+          "mode": "push_pull_output"
+        },
+        {
+          "device": "host",
+          "gpio": 13,
+          "physical_pin": 17,
+          "mode": "input"
+        }
+      ]
+    },
+    {
+      "name": "status[2]",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "fpga",
+          "fpga_signal": "status[2]",
+          "board_net": "GP7",
+          "ball": "A6",
+          "header": "J1",
+          "schematic_female_angled_pin": 24,
+          "male_vertical_pin": 23,
+          "bank": "0",
+          "mode": "push_pull_output"
+        },
+        {
+          "device": "host",
+          "gpio": 14,
+          "physical_pin": 19,
+          "mode": "input"
+        }
+      ]
+    },
+    {
+      "name": "status[3]",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "fpga",
+          "fpga_signal": "status[3]",
+          "board_net": "GN7",
+          "ball": "B6",
+          "header": "J1",
+          "schematic_female_angled_pin": 23,
+          "male_vertical_pin": 24,
+          "bank": "0",
+          "mode": "push_pull_output"
+        },
+        {
+          "device": "host",
+          "gpio": 15,
+          "physical_pin": 20,
+          "mode": "input"
+        }
+      ]
+    },
+    {
+      "name": "status[4]",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "fpga",
+          "fpga_signal": "status[4]",
+          "board_net": "GP8",
+          "ball": "A4",
+          "header": "J1",
+          "schematic_female_angled_pin": 26,
+          "male_vertical_pin": 25,
+          "bank": "7",
+          "mode": "push_pull_output"
+        },
+        {
+          "device": "host",
+          "gpio": 16,
+          "physical_pin": 21,
+          "mode": "input"
+        }
+      ]
+    },
+    {
+      "name": "status[5]",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "fpga",
+          "fpga_signal": "status[5]",
+          "board_net": "GN8",
+          "ball": "A5",
+          "header": "J1",
+          "schematic_female_angled_pin": 25,
+          "male_vertical_pin": 26,
+          "bank": "7",
+          "mode": "push_pull_output"
+        },
+        {
+          "device": "host",
+          "gpio": 17,
+          "physical_pin": 22,
+          "mode": "input"
+        }
+      ]
+    },
+    {
+      "name": "status[6]",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "fpga",
+          "fpga_signal": "status[6]",
+          "board_net": "GP9",
+          "ball": "A2",
+          "header": "J1",
+          "schematic_female_angled_pin": 28,
+          "male_vertical_pin": 27,
+          "bank": "7",
+          "mode": "push_pull_output"
+        },
+        {
+          "device": "host",
+          "gpio": 18,
+          "physical_pin": 24,
+          "mode": "input"
+        }
+      ]
+    },
+    {
+      "name": "status[7]",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "fpga",
+          "fpga_signal": "status[7]",
+          "board_net": "GN9",
+          "ball": "B1",
+          "header": "J1",
+          "schematic_female_angled_pin": 27,
+          "male_vertical_pin": 28,
+          "bank": "7",
+          "mode": "push_pull_output"
+        },
+        {
+          "device": "host",
+          "gpio": 19,
+          "physical_pin": 25,
+          "mode": "input"
+        }
+      ]
+    },
+    {
+      "name": "reset_n",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "fpga",
+          "fpga_signal": "reset_n",
+          "board_net": "GP10",
+          "ball": "C4",
+          "header": "J1",
+          "schematic_female_angled_pin": 30,
+          "male_vertical_pin": 29,
+          "bank": "7",
+          "mode": "input"
+        },
+        {
+          "device": "host",
+          "gpio": 20,
+          "physical_pin": 26,
+          "mode": "push_pull_output"
+        },
+        {
+          "device": "recorder",
+          "gpio": 7,
+          "physical_pin": 10,
+          "mode": "input"
+        }
+      ]
+    },
+    {
+      "name": "clock_probe",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "fpga",
+          "fpga_signal": "clock_probe",
+          "board_net": "GN10",
+          "ball": "B4",
+          "header": "J1",
+          "schematic_female_angled_pin": 29,
+          "male_vertical_pin": 30,
+          "bank": "7",
+          "mode": "push_pull_output"
+        },
+        {
+          "device": "recorder",
+          "gpio": 3,
+          "physical_pin": 5,
+          "mode": "input"
+        }
+      ]
+    },
+    {
+      "name": "sda",
+      "kind": "open_drain",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "fpga",
+          "fpga_signal": "sda",
+          "board_net": "GP18",
+          "ball": "H18",
+          "header": "J2",
+          "schematic_female_angled_pin": 14,
+          "male_vertical_pin": 13,
+          "bank": "2",
+          "mode": "open_drain"
+        },
+        {
+          "device": "host",
+          "gpio": 26,
+          "physical_pin": 31,
+          "mode": "input"
+        },
+        {
+          "device": "controller",
+          "gpio": 4,
+          "physical_pin": 6,
+          "mode": "open_drain"
+        },
+        {
+          "device": "recorder",
+          "gpio": 0,
+          "physical_pin": 1,
+          "mode": "input"
+        }
+      ]
+    },
+    {
+      "name": "scl",
+      "kind": "open_drain",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "fpga",
+          "fpga_signal": "scl",
+          "board_net": "GN18",
+          "ball": "H17",
+          "header": "J2",
+          "schematic_female_angled_pin": 13,
+          "male_vertical_pin": 14,
+          "bank": "2",
+          "mode": "open_drain"
+        },
+        {
+          "device": "host",
+          "gpio": 27,
+          "physical_pin": 32,
+          "mode": "input"
+        },
+        {
+          "device": "controller",
+          "gpio": 5,
+          "physical_pin": 7,
+          "mode": "open_drain"
+        },
+        {
+          "device": "recorder",
+          "gpio": 1,
+          "physical_pin": 2,
+          "mode": "input"
+        }
+      ]
+    },
+    {
+      "name": "trigger",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "host",
+          "gpio": 21,
+          "physical_pin": 27,
+          "mode": "push_pull_output"
+        },
+        {
+          "device": "controller",
+          "gpio": 2,
+          "physical_pin": 4,
+          "mode": "input"
+        },
+        {
+          "device": "recorder",
+          "gpio": 2,
+          "physical_pin": 4,
+          "mode": "input"
+        }
+      ]
+    },
+    {
+      "name": "done",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "controller",
+          "gpio": 3,
+          "physical_pin": 5,
+          "mode": "push_pull_output"
+        },
+        {
+          "device": "host",
+          "gpio": 22,
+          "physical_pin": 29,
+          "mode": "input"
+        },
+        {
+          "device": "recorder",
+          "gpio": 4,
+          "physical_pin": 6,
+          "mode": "input"
+        }
+      ]
+    },
+    {
+      "name": "ground",
+      "kind": "ground",
+      "nominal_voltage": 0,
+      "endpoints": [
+        {
+          "device": "host",
+          "physical_pin": 3,
+          "pin_name": "GND",
+          "mode": "ground"
+        },
+        {
+          "device": "controller",
+          "physical_pin": 3,
+          "pin_name": "GND",
+          "mode": "ground"
+        },
+        {
+          "device": "recorder",
+          "physical_pin": 3,
+          "pin_name": "GND",
+          "mode": "ground"
+        },
+        {
+          "device": "fpga",
+          "header": "J1",
+          "schematic_female_angled_pin": 3,
+          "male_vertical_pin": 4,
+          "board_net": "GND",
+          "mode": "ground"
+        },
+        {
+          "device": "fpga",
+          "header": "J2",
+          "schematic_female_angled_pin": 3,
+          "male_vertical_pin": 4,
+          "board_net": "GND",
+          "mode": "ground"
+        }
+      ]
+    },
+    {
+      "name": "pullup_3v3",
+      "kind": "power",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "device": "host",
+          "physical_pin": 36,
+          "pin_name": "3V3_OUT",
+          "mode": "power_source"
+        }
+      ]
+    },
+    {
+      "name": "irq_n",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "board_net": "GP19",
+          "ball": "F17",
+          "header": "J2",
+          "schematic_female_angled_pin": 16,
+          "male_vertical_pin": 15,
+          "bank": "2",
+          "device": "fpga",
+          "fpga_signal": "irq_n",
+          "mode": "push_pull_output"
+        },
+        {
+          "device": "controller",
+          "gpio": 6,
+          "physical_pin": 9,
+          "mode": "input"
+        },
+        {
+          "device": "recorder",
+          "gpio": 5,
+          "physical_pin": 7,
+          "mode": "input"
+        }
+      ]
+    },
+    {
+      "name": "policy",
+      "kind": "logic",
+      "nominal_voltage": 3.3,
+      "endpoints": [
+        {
+          "board_net": "GN19",
+          "ball": "G18",
+          "header": "J2",
+          "schematic_female_angled_pin": 15,
+          "male_vertical_pin": 16,
+          "bank": "2",
+          "device": "fpga",
+          "fpga_signal": "policy",
+          "mode": "input"
+        },
+        {
+          "device": "host",
+          "gpio": 28,
+          "physical_pin": 34,
+          "mode": "push_pull_output"
+        },
+        {
+          "device": "recorder",
+          "gpio": 6,
+          "physical_pin": 9,
+          "mode": "input"
+        }
+      ]
+    }
+  ],
+  "resistors": [
+    {
+      "id": "R_SDA",
+      "ohms": 4700,
+      "net_a": "pullup_3v3",
+      "net_b": "sda"
+    },
+    {
+      "id": "R_SCL",
+      "ohms": 4700,
+      "net_a": "pullup_3v3",
+      "net_b": "scl"
+    },
+    {
+      "id": "R_RESET",
+      "ohms": 10000,
+      "net_a": "reset_n",
+      "net_b": "ground"
+    },
+    {
+      "id": "R_IRQ",
+      "ohms": 10000,
+      "net_a": "pullup_3v3",
+      "net_b": "irq_n"
+    },
+    {
+      "id": "R_POLICY",
+      "ohms": 10000,
+      "net_a": "policy",
+      "net_b": "ground"
+    }
+  ],
+  "rules": {
+    "gpio_voltage": 3.3,
+    "pico_internal_bus_pulls": "disabled",
+    "single_pullup_source": "host physical pin 36 only; never join other regulator outputs",
+    "fpga_j1_banks": "0 and 7 require measured 3.3 V; RV3 zero-ohm fitted, RV2 absent in pinned design",
+    "fpga_sda_scl_bank": "2, fixed 3.3 V",
+    "power_sequence": "No active signal into an unpowered board; load the intended volatile FPGA image with signal harness isolated before interconnecting; power cycling restores preexisting flash configuration. See guide."
+  },
+  "purchase_gate": {
+    "status": "unresolved",
+    "checked_date": "2026-10-02",
+    "requires": [
+      "Seller-confirmed v3.1.7 PCB and LFE5U-85F-6BG381C, or a separately audited profile before accepting another revision",
+      "J1 and J2 headers already soldered; type, board side and mating orientation declared",
+      "J1 banks configured for 3.3 V; inspect and measure before signal connection"
+    ]
+  },
+  "calibration": {
+    "firmware": "mcp_host_probe",
+    "host_gpio": 28,
+    "trial_net": "policy",
+    "calibration_net": "clock_probe",
+    "change_only_while_powered_off_and_signal_harness_isolated": true,
+    "never_join_clock_probe_and_policy": true,
+    "return_to_trial_wiring_before_host_trial_firmware": true
+  }
+}

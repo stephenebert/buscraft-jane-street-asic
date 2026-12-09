@@ -1,0 +1,289 @@
+{
+  "area_controls": {
+    "path": "build/area-advantage-independent-02/controls/controls.json",
+    "sha256": "364748d43405763f2d21d5f5d671e4d79bc1b8d31363c761939dbeeb0c49b721"
+  },
+  "area_negative_controls_rejected": 10,
+  "area_reduction_fraction": 0.7259913979950364,
+  "claim": "Our unchanged complete programmable implementation has 72.5991% lower summed Liberty-reported cell area than pinned complete Tempo under the declared common standard-cell mapping flow, with bounded mapped recognition replay passing on both.",
+  "completed_at_utc": "2026-10-04T07:31:25.375451+00:00",
+  "geometry_discrepancy": {
+    "comparison": [
+      {
+        "abc_delay_target_ps": 50000,
+        "lef_size_sum_reduction_fraction": 0.725997811847284,
+        "twenty_percent_threshold_conclusion_changes": false
+      },
+      {
+        "abc_delay_target_ps": 20000,
+        "lef_size_sum_reduction_fraction": 0.725997811847284,
+        "twenty_percent_threshold_conclusion_changes": false
+      }
+    ],
+    "library_geometry_discrepancies": [
+      {
+        "cell": "sg13cmos5l_a22oi_1",
+        "lef_size_product_um2": "10.8864",
+        "liberty_area": "10.8486",
+        "mapped_counts": {
+          "ours-d20000": 52,
+          "ours-d50000": 52,
+          "tempo-d20000": 427,
+          "tempo-d50000": 427
+        }
+      },
+      {
+        "cell": "sg13cmos5l_sdfrbpq_2",
+        "lef_size_product_um2": "65.3184",
+        "liberty_area": "72.576",
+        "mapped_counts": {
+          "ours-d20000": 0,
+          "ours-d50000": 0,
+          "tempo-d20000": 0,
+          "tempo-d50000": 0
+        }
+      }
+    ],
+    "scope": "Unit crosscheck requested after the predeclared Liberty metric; not another acceptance metric or a routed-area estimate."
+  },
+  "identical_netlists_across_targets_per_implementation": true,
+  "independent_area_audit": {
+    "path": "build/area-advantage-independent-02/audit.json",
+    "sha256": "e3175bea4337045aa73467f7a5ad4c177fef66461cf85530f2b3bcf3f2afff73"
+  },
+  "independent_replay_audit": {
+    "path": "build/area-replay-independent-01/audit.json",
+    "sha256": "8ae36de0ad51234144eeee40085f0c4589d4609bc2c30f7314d4b1dd553e5bc2"
+  },
+  "limits": [
+    "Only the pinned Tempo implementation, not all current GitHub projects",
+    "Complete implementations have different capabilities; no equal-feature minimum-area claim",
+    "No faster human debugging or superior diagnosis claim; previous driver outcomes tie",
+    "No new native84 driver replay on these mapped outputs",
+    "No formal equivalence, SDF, STA, routed area, pad, board, power or silicon proof",
+    "No fabrication price, Tiny Tapeout tile count or award prediction",
+    "Supplement only; existing reviewer release archive was not modified"
+  ],
+  "mapped_replay_executions": 448,
+  "mapped_replay_unique_conditions": 112,
+  "mapped_replays": [
+    {
+      "abc_delay_target_ps": 50000,
+      "audit": {
+        "path": "build/area-replay-ours-d50000-02/audit.json",
+        "sha256": "c86f47b8e508e98ecc3e908fa04df9f8b6e0636b3ab765f13199a84fe3abfc82"
+      },
+      "directory": "build/area-replay-ours-d50000-02",
+      "failed_cases": 0,
+      "implementation": "ours",
+      "mapped_netlist": {
+        "path": "build/area-advantage-02/ours-d50000/mapped.v",
+        "sha256": "644ae1bb58b6d8c64dcd659680d6b2138e6f2a2137c672fedcbe1956f4bc9aa0"
+      },
+      "matched_cases": 112
+    },
+    {
+      "abc_delay_target_ps": 50000,
+      "audit": {
+        "path": "build/area-replay-tempo-d50000-02/audit.json",
+        "sha256": "f5d2bab81b40c5a4920c07c30fc4a59bcebd98166b881c52fead62d8c4dbed58"
+      },
+      "directory": "build/area-replay-tempo-d50000-02",
+      "failed_cases": 0,
+      "implementation": "tempo",
+      "mapped_netlist": {
+        "path": "build/area-advantage-02/tempo-d50000/mapped.v",
+        "sha256": "9801372cffa757f6cb681a6ad559c676134a95274201894fb377d5b51a3499d7"
+      },
+      "matched_cases": 112
+    },
+    {
+      "abc_delay_target_ps": 20000,
+      "audit": {
+        "path": "build/area-replay-ours-d20000-01/audit.json",
+        "sha256": "b3043514769b250c00dff6080cc70b4367f012afa2995f7c3974a19b4b1b92ac"
+      },
+      "directory": "build/area-replay-ours-d20000-01",
+      "failed_cases": 0,
+      "implementation": "ours",
+      "mapped_netlist": {
+        "path": "build/area-advantage-02/ours-d20000/mapped.v",
+        "sha256": "644ae1bb58b6d8c64dcd659680d6b2138e6f2a2137c672fedcbe1956f4bc9aa0"
+      },
+      "matched_cases": 112
+    },
+    {
+      "abc_delay_target_ps": 20000,
+      "audit": {
+        "path": "build/area-replay-tempo-d20000-01/audit.json",
+        "sha256": "0f49a8ff119135c66ba8bfa50776bce283547ab29686156064f5ce2666f6d710"
+      },
+      "directory": "build/area-replay-tempo-d20000-01",
+      "failed_cases": 0,
+      "implementation": "tempo",
+      "mapped_netlist": {
+        "path": "build/area-advantage-02/tempo-d20000/mapped.v",
+        "sha256": "9801372cffa757f6cb681a6ad559c676134a95274201894fb377d5b51a3499d7"
+      },
+      "matched_cases": 112
+    }
+  ],
+  "mapping_measurements": [
+    {
+      "abc_delay_target_ps": 50000,
+      "cell_count": 4430,
+      "implementation": "ours",
+      "instruction_capacity_bits": 1024,
+      "summed_liberty_area_units": 104964.7032
+    },
+    {
+      "abc_delay_target_ps": 50000,
+      "cell_count": 17090,
+      "implementation": "tempo",
+      "instruction_capacity_bits": 3072,
+      "summed_liberty_area_units": 383070.8322
+    },
+    {
+      "abc_delay_target_ps": 20000,
+      "cell_count": 4430,
+      "implementation": "ours",
+      "instruction_capacity_bits": 1024,
+      "summed_liberty_area_units": 104964.7032
+    },
+    {
+      "abc_delay_target_ps": 20000,
+      "cell_count": 17090,
+      "implementation": "tempo",
+      "instruction_capacity_bits": 3072,
+      "summed_liberty_area_units": 383070.8322
+    }
+  ],
+  "mapping_result": {
+    "path": "build/area-advantage-02/result.json",
+    "sha256": "8360bf01668e884f5901eb31428519ffd45c43d0f576f79c4ced78c2b26fd003"
+  },
+  "metric": "Sum of Liberty area values for every mapped instance; library area units, not certified geometric or routed area",
+  "minimum_predeclared_reduction_fraction": 0.2,
+  "plan": {
+    "path": "experiments/area_advantage/plan.json",
+    "sha256": "8e00f9bd636e8044ac2b535b01eef31c2a5bd8ca39db3c34491c949bccb6ebdc"
+  },
+  "preservation": {
+    "path": "build/area-advantage-preservation-01/after.json",
+    "sha256": "d8d69721c98f6a7a864e3eecb93609b7ae1599c3b5818db642e02ee22074288f"
+  },
+  "previous_debugging_outcome_advantage": false,
+  "previous_task_evidence": {
+    "path": "results/robust_trigger.json",
+    "sha256": "20d5e102259c6fe6beeb09fca20c30a412ff8a00f2e7c7241836b2f3af0f90d8"
+  },
+  "producer_unit_label_correction": "Producer mapped_area_um2 and yosys_area_um2 fields contain the declared Liberty sums; use the independent report's library-unit labels.",
+  "qualified_at_abc_targets_ps": [
+    50000,
+    20000
+  ],
+  "replay_completion": {
+    "path": "build/area-replay-independent-01/completion.json",
+    "sha256": "ccd831d9c897ce5cc9e9f015ad3498df8de0e4117a33d330e86a5936feb81a40"
+  },
+  "replay_negative_controls_rejected": 8,
+  "retained_failures": [
+    {
+      "description": "Mapping preflight reader failure; no synthesis ran.",
+      "path": "build/area-advantage-01/failure.json",
+      "sha256": "365118ad052600bd6b592ad37ba70bece1eeca0eb8e7b7c395edbf8d16329a2a"
+    },
+    {
+      "description": "Independent reader schema failure.",
+      "path": "build/area-advantage-independent-preflight-01/failure.json",
+      "sha256": "2309dc09786adc80eaefbea57930945a9d32d1e38c3ceaea74b73c1cd2eeabf2"
+    },
+    {
+      "description": "Liberty-versus-LEF geometry discrepancy discovered.",
+      "path": "build/area-advantage-independent-preflight-02/failure.json",
+      "sha256": "3bf7de1b6b47cf6b7e3ac7854b090f49f69ef953061f90c935208ee67eaf8dac"
+    },
+    {
+      "description": "Launcher failure before DUT compilation; zero simulation cases.",
+      "path": "build/area-replay-ours-d50000-01/audit.json",
+      "sha256": "d197e7e5e85f5375aa419941cfeb86c38331442afdc21291136c49b8b58da298"
+    },
+    {
+      "description": "Launcher failure before DUT compilation; zero simulation cases.",
+      "path": "build/area-replay-tempo-d50000-01/audit.json",
+      "sha256": "d40323749ac78ed9dfed0dd8533017d1db5abf626e7f4944dd39ad83f7612186"
+    }
+  ],
+  "schema": "complete-programmable-area-advantage-receipt-v1",
+  "sources_and_reports": [
+    {
+      "path": "experiments/area_advantage/run.py",
+      "sha256": "a50227608da249559e5a2cf1e08badb00bb38253be73221a11666cc2e2793291"
+    },
+    {
+      "path": "experiments/area_advantage/audit.py",
+      "sha256": "539aa2d0b3bca9915f211cd5e46c445fd820347a71dd76b82d5eaf0ba6a70222"
+    },
+    {
+      "path": "experiments/area_advantage/replay.py",
+      "sha256": "ba65513b7ff5fd720d9bcc7fed13236ffa3189c4ef30a14f78e05b6e27f61124"
+    },
+    {
+      "path": "experiments/area_advantage/README.md",
+      "sha256": "e28b0edb8e87fb22bebc6ada217cf50cac4dc3990cb24a47c3a669ed176b746f"
+    },
+    {
+      "path": "docs/area-advantage-review.md",
+      "sha256": "2af7f870e097a9e91470eb76b66c0b000b7578be9f84fc32c4b57c1dd28deeff"
+    },
+    {
+      "path": "build/area-replay-independent-01/check.py",
+      "sha256": "2e4ca42403318fe9e288f49da45e0efa502ecee6a7851de5ac58a23401e6bc2c"
+    },
+    {
+      "path": "build/area-advantage-02/tools.json",
+      "sha256": "29c68e9c531c1fc1ee48fc575859e5099e1a8afecea5f06014b0e9d8ee29bc43"
+    },
+    {
+      "path": "build/area-advantage-02/provenance.json",
+      "sha256": "c7034ff49b4d9c3b537958d0f0ff56606daaf2ab4051e6037f108f3200c57df3"
+    }
+  ],
+  "status": "passed",
+  "tradeoffs": {
+    "ours": {
+      "engines": 1,
+      "instruction_capacity_bits": 1024,
+      "protocol_pins": 4,
+      "qualification_clock_hz": 20000000,
+      "qualification_latency_ns": [
+        225,
+        250
+      ],
+      "trigger_watchdog_ms": 52.416
+    },
+    "tempo": {
+      "engines": 2,
+      "extra_capabilities": [
+        "concurrent engines",
+        "FIFO streaming",
+        "arithmetic",
+        "capture timestamps",
+        "program-memory readback",
+        "richer diagnostics",
+        "independent dividers/timeouts",
+        "shared events",
+        "ownership protection",
+        "open-drain masks"
+      ],
+      "instruction_capacity_bits": 3072,
+      "protocol_pins": 8,
+      "qualification_clock_hz": 50000000,
+      "qualification_latency_ns": [
+        125,
+        130
+      ],
+      "revision": "65e0a742c1f91ac730c137afea5e154287267d67"
+    }
+  }
+}

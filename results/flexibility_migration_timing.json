@@ -1,0 +1,401 @@
+{
+  "status": "passed",
+  "hardware_profile": "flex-v2",
+  "engines": [
+    0,
+    1
+  ],
+  "source_sha256": {
+    "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+    "src/project.v": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c",
+    "test/tb.v": "81a34c4aeff0a7c68e8d7282dc19ffd03ac11956e2cfe92b0eab86a2875e871f",
+    "test/Makefile": "f069672ed55efcb60ed85362b4f39c564c3383f83e830d399fffa166a21bb692",
+    "test/test_programmable_output.py": "8cbcb2ce30e0adc11169c13f26fe96317df033ac67530716dfc3e5308b0346b6",
+    "tools/uart_program.py": "d2fd36f7f70f5cfd9c19f454f85b3cf885c49a22d72c22c2b35eacec082fe84d",
+    "tools/protocol_program.py": "c464e838dddcd0b67448f6b59bd59886baa15974688a1670d935a101a5cedf51",
+    "tools/spi_timing_contract.py": "28c87e6383488a678aa119d1fa62b74e596bd50fb73b5d891b5af5c582b7a3f1",
+    "tools/program_timing.py": "c281ec2e5457d86f30fef44f4819ec93db4c13def15298322f4c7bf83f0d266e",
+    "tools/check_spi_timing.py": "80b98e2cff19a3a5236c5ad90d6de2514b9ee2f7dfafb5a99f5a727abaa3d91d",
+    "tools/spi_timing_program.py": "6f3a68dc2d71f950d975871b027a28a9dda97f78e0219e0ae3209d4a696ae46c",
+    "tools/check_program_timing.py": "84fafc9d24a793355fe3dede1b44dade95a7d0b8924fda1ce5ff5c6545faf9f4",
+    "test/test_spi_timing_contract.py": "9daaf8f468e81638d776e687141b19c11de9a69c40fcda68d788851a977ebe24",
+    "test/test_uart_timing_contract.py": "33e46704d6f4af25bf956364da3af7c017bb93222236ee7a1bf221b30795da9a",
+    "tools/hardware_profile.py": "4e15b6ece7dfc07ef59775878f712f4f3ea2c05325db176bf1fddfc7e92f4ebf",
+    "test/flex_timing_pins.py": "4dbfaf4169d0248d029c85835b84a56d9ca592eb546253f8f84d279c7e30f7b7",
+    "test/flex_timing_tb.v": "5473888df3144f304b648f9de2bea5ec25604d4c86ec29837c221dbce3d527d0",
+    "experiments/flexibility/rtl/flex_top.v": "790f28557f54be22a43e61c9b57b1cc773017ed632da00a90fe52e995a6b9495",
+    "experiments/flexibility/rtl/flex_loader.v": "4556dc4d8e4946fca0c967f9bc4947cf2b5b91e08541cda28c7eb6ae585b659c",
+    "experiments/flexibility/rtl/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+    "tools/check_flex_timing_migration.py": "3c440c2052bf3fcc90fd4f36bbb75d6be7809ac162ba3a1ab38ac779453fb21d",
+    "test/test_flex_timing_isa.py": "c6eb8da9090f4450ba7dc192a6a7edfccc7b85544c9678d82897f17e92e7a13d",
+    "test/test_flex_timing_profile.py": "327f7362505c93726f50e84aec33f25cdac314d0817f97e332564fd30664613a"
+  },
+  "timing": {
+    "spi_echo-engine0-original-code": {
+      "contract_satisfied": true,
+      "analyzed_cases": 32,
+      "program_words": 22,
+      "replay": {
+        "passed": true,
+        "cases": 24,
+        "counterexamples_reproduced": 0,
+        "violations": [],
+        "sources_unchanged": true,
+        "source_sha256": {
+          "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+          "src/project.v": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c",
+          "test/tb.v": "81a34c4aeff0a7c68e8d7282dc19ffd03ac11956e2cfe92b0eab86a2875e871f",
+          "test/Makefile": "f069672ed55efcb60ed85362b4f39c564c3383f83e830d399fffa166a21bb692",
+          "test/test_programmable_output.py": "8cbcb2ce30e0adc11169c13f26fe96317df033ac67530716dfc3e5308b0346b6",
+          "tools/uart_program.py": "d2fd36f7f70f5cfd9c19f454f85b3cf885c49a22d72c22c2b35eacec082fe84d",
+          "tools/protocol_program.py": "c464e838dddcd0b67448f6b59bd59886baa15974688a1670d935a101a5cedf51",
+          "tools/spi_timing_contract.py": "28c87e6383488a678aa119d1fa62b74e596bd50fb73b5d891b5af5c582b7a3f1",
+          "tools/program_timing.py": "c281ec2e5457d86f30fef44f4819ec93db4c13def15298322f4c7bf83f0d266e",
+          "tools/check_spi_timing.py": "80b98e2cff19a3a5236c5ad90d6de2514b9ee2f7dfafb5a99f5a727abaa3d91d",
+          "tools/spi_timing_program.py": "6f3a68dc2d71f950d975871b027a28a9dda97f78e0219e0ae3209d4a696ae46c",
+          "tools/check_program_timing.py": "84fafc9d24a793355fe3dede1b44dade95a7d0b8924fda1ce5ff5c6545faf9f4",
+          "test/test_spi_timing_contract.py": "9daaf8f468e81638d776e687141b19c11de9a69c40fcda68d788851a977ebe24",
+          "test/test_uart_timing_contract.py": "33e46704d6f4af25bf956364da3af7c017bb93222236ee7a1bf221b30795da9a",
+          "tools/hardware_profile.py": "4e15b6ece7dfc07ef59775878f712f4f3ea2c05325db176bf1fddfc7e92f4ebf",
+          "test/flex_timing_pins.py": "4dbfaf4169d0248d029c85835b84a56d9ca592eb546253f8f84d279c7e30f7b7",
+          "test/flex_timing_tb.v": "5473888df3144f304b648f9de2bea5ec25604d4c86ec29837c221dbce3d527d0",
+          "experiments/flexibility/rtl/flex_top.v": "790f28557f54be22a43e61c9b57b1cc773017ed632da00a90fe52e995a6b9495",
+          "experiments/flexibility/rtl/flex_loader.v": "4556dc4d8e4946fca0c967f9bc4947cf2b5b91e08541cda28c7eb6ae585b659c",
+          "experiments/flexibility/rtl/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4"
+        },
+        "returncode": 0,
+        "bundle_sha256": "c5497ab699b7842bb0b5e938779133bcc0a66a800437a19fcb96d79e4b50a66e",
+        "artifacts": {
+          "cases.json": "d8065a280b6739ad662e826a8683c5f6e57c02eb899c80a56b7e3cf53c5bc395",
+          "rtl-metrics.json": "45d82cd704d8d13cc2f7ff8249e9b8a29c5b351ae5edbf5259468720ce557e9b",
+          "results.xml": "8c98b33158b876588ee236214c8bc85a5aa1876c9310852d907b9c5f30fe9474",
+          "simulation.log": "77ea2eee0e247fbdd37aa9767edd8c15a7d0d71d45f7ee04eaa48e3dc0c28cde"
+        }
+      }
+    },
+    "spi_echo-engine0-high-code": {
+      "contract_satisfied": true,
+      "analyzed_cases": 32,
+      "program_words": 86,
+      "replay": {
+        "passed": true,
+        "cases": 24,
+        "counterexamples_reproduced": 0,
+        "violations": [],
+        "sources_unchanged": true,
+        "source_sha256": {
+          "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+          "src/project.v": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c",
+          "test/tb.v": "81a34c4aeff0a7c68e8d7282dc19ffd03ac11956e2cfe92b0eab86a2875e871f",
+          "test/Makefile": "f069672ed55efcb60ed85362b4f39c564c3383f83e830d399fffa166a21bb692",
+          "test/test_programmable_output.py": "8cbcb2ce30e0adc11169c13f26fe96317df033ac67530716dfc3e5308b0346b6",
+          "tools/uart_program.py": "d2fd36f7f70f5cfd9c19f454f85b3cf885c49a22d72c22c2b35eacec082fe84d",
+          "tools/protocol_program.py": "c464e838dddcd0b67448f6b59bd59886baa15974688a1670d935a101a5cedf51",
+          "tools/spi_timing_contract.py": "28c87e6383488a678aa119d1fa62b74e596bd50fb73b5d891b5af5c582b7a3f1",
+          "tools/program_timing.py": "c281ec2e5457d86f30fef44f4819ec93db4c13def15298322f4c7bf83f0d266e",
+          "tools/check_spi_timing.py": "80b98e2cff19a3a5236c5ad90d6de2514b9ee2f7dfafb5a99f5a727abaa3d91d",
+          "tools/spi_timing_program.py": "6f3a68dc2d71f950d975871b027a28a9dda97f78e0219e0ae3209d4a696ae46c",
+          "tools/check_program_timing.py": "84fafc9d24a793355fe3dede1b44dade95a7d0b8924fda1ce5ff5c6545faf9f4",
+          "test/test_spi_timing_contract.py": "9daaf8f468e81638d776e687141b19c11de9a69c40fcda68d788851a977ebe24",
+          "test/test_uart_timing_contract.py": "33e46704d6f4af25bf956364da3af7c017bb93222236ee7a1bf221b30795da9a",
+          "tools/hardware_profile.py": "4e15b6ece7dfc07ef59775878f712f4f3ea2c05325db176bf1fddfc7e92f4ebf",
+          "test/flex_timing_pins.py": "4dbfaf4169d0248d029c85835b84a56d9ca592eb546253f8f84d279c7e30f7b7",
+          "test/flex_timing_tb.v": "5473888df3144f304b648f9de2bea5ec25604d4c86ec29837c221dbce3d527d0",
+          "experiments/flexibility/rtl/flex_top.v": "790f28557f54be22a43e61c9b57b1cc773017ed632da00a90fe52e995a6b9495",
+          "experiments/flexibility/rtl/flex_loader.v": "4556dc4d8e4946fca0c967f9bc4947cf2b5b91e08541cda28c7eb6ae585b659c",
+          "experiments/flexibility/rtl/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4"
+        },
+        "returncode": 0,
+        "bundle_sha256": "07b2523be583de88adf9ce8e2a6a2a2079350b56e439819628a1841179f41028",
+        "artifacts": {
+          "cases.json": "c7fc5b6557bdeb676b1ec3aebe6620d670d7b67d9fbb65f692a5229f9548fa16",
+          "rtl-metrics.json": "45d82cd704d8d13cc2f7ff8249e9b8a29c5b351ae5edbf5259468720ce557e9b",
+          "results.xml": "84d732e7bab3e9f7229dda458fc58a77d7ab6f1779eb3a123c0c3028016fccf0",
+          "simulation.log": "d8c3f92fd3c556f8678a2dd658689311cb599a3635442c116602658213dabcc9"
+        }
+      }
+    },
+    "uart_rx-engine0-original-code": {
+      "contract_satisfied": true,
+      "analyzed_cases": 40,
+      "program_words": 16,
+      "replay": {
+        "passed": true,
+        "cases": 40,
+        "counterexamples_reproduced": 0,
+        "violations": [],
+        "sources_unchanged": true,
+        "source_sha256": {
+          "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+          "src/project.v": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c",
+          "test/tb.v": "81a34c4aeff0a7c68e8d7282dc19ffd03ac11956e2cfe92b0eab86a2875e871f",
+          "test/Makefile": "f069672ed55efcb60ed85362b4f39c564c3383f83e830d399fffa166a21bb692",
+          "test/test_programmable_output.py": "8cbcb2ce30e0adc11169c13f26fe96317df033ac67530716dfc3e5308b0346b6",
+          "tools/uart_program.py": "d2fd36f7f70f5cfd9c19f454f85b3cf885c49a22d72c22c2b35eacec082fe84d",
+          "tools/protocol_program.py": "c464e838dddcd0b67448f6b59bd59886baa15974688a1670d935a101a5cedf51",
+          "tools/spi_timing_contract.py": "28c87e6383488a678aa119d1fa62b74e596bd50fb73b5d891b5af5c582b7a3f1",
+          "tools/program_timing.py": "c281ec2e5457d86f30fef44f4819ec93db4c13def15298322f4c7bf83f0d266e",
+          "tools/check_spi_timing.py": "80b98e2cff19a3a5236c5ad90d6de2514b9ee2f7dfafb5a99f5a727abaa3d91d",
+          "tools/spi_timing_program.py": "6f3a68dc2d71f950d975871b027a28a9dda97f78e0219e0ae3209d4a696ae46c",
+          "tools/check_program_timing.py": "84fafc9d24a793355fe3dede1b44dade95a7d0b8924fda1ce5ff5c6545faf9f4",
+          "test/test_spi_timing_contract.py": "9daaf8f468e81638d776e687141b19c11de9a69c40fcda68d788851a977ebe24",
+          "test/test_uart_timing_contract.py": "33e46704d6f4af25bf956364da3af7c017bb93222236ee7a1bf221b30795da9a",
+          "tools/hardware_profile.py": "4e15b6ece7dfc07ef59775878f712f4f3ea2c05325db176bf1fddfc7e92f4ebf",
+          "test/flex_timing_pins.py": "4dbfaf4169d0248d029c85835b84a56d9ca592eb546253f8f84d279c7e30f7b7",
+          "test/flex_timing_tb.v": "5473888df3144f304b648f9de2bea5ec25604d4c86ec29837c221dbce3d527d0",
+          "experiments/flexibility/rtl/flex_top.v": "790f28557f54be22a43e61c9b57b1cc773017ed632da00a90fe52e995a6b9495",
+          "experiments/flexibility/rtl/flex_loader.v": "4556dc4d8e4946fca0c967f9bc4947cf2b5b91e08541cda28c7eb6ae585b659c",
+          "experiments/flexibility/rtl/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4"
+        },
+        "returncode": 0,
+        "bundle_sha256": "08e4cc4ab0b0bc50518a0c81bf075e81895b5a17b2795befade3c91d785859ee",
+        "artifacts": {
+          "cases.json": "b501fae60fbf7172a5d7a11f321abc8deeb0d55d5cf4827d91f832a6248d2c8e",
+          "rtl-metrics.json": "95ebc9d67e0c2684b8b495138083347c16498ab7bdff5afc4005979dce6e262a",
+          "results.xml": "1af9f2324dbf62a8aa3727330ff7523bc515bd11bbe2150967e05022a6ce5ea5",
+          "simulation.log": "a5e4b9679ec7bf652669e5af04b5e2e7a62610604879f74303734c7709e3e344"
+        }
+      }
+    },
+    "uart_rx-engine0-high-code": {
+      "contract_satisfied": true,
+      "analyzed_cases": 40,
+      "program_words": 80,
+      "replay": {
+        "passed": true,
+        "cases": 40,
+        "counterexamples_reproduced": 0,
+        "violations": [],
+        "sources_unchanged": true,
+        "source_sha256": {
+          "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+          "src/project.v": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c",
+          "test/tb.v": "81a34c4aeff0a7c68e8d7282dc19ffd03ac11956e2cfe92b0eab86a2875e871f",
+          "test/Makefile": "f069672ed55efcb60ed85362b4f39c564c3383f83e830d399fffa166a21bb692",
+          "test/test_programmable_output.py": "8cbcb2ce30e0adc11169c13f26fe96317df033ac67530716dfc3e5308b0346b6",
+          "tools/uart_program.py": "d2fd36f7f70f5cfd9c19f454f85b3cf885c49a22d72c22c2b35eacec082fe84d",
+          "tools/protocol_program.py": "c464e838dddcd0b67448f6b59bd59886baa15974688a1670d935a101a5cedf51",
+          "tools/spi_timing_contract.py": "28c87e6383488a678aa119d1fa62b74e596bd50fb73b5d891b5af5c582b7a3f1",
+          "tools/program_timing.py": "c281ec2e5457d86f30fef44f4819ec93db4c13def15298322f4c7bf83f0d266e",
+          "tools/check_spi_timing.py": "80b98e2cff19a3a5236c5ad90d6de2514b9ee2f7dfafb5a99f5a727abaa3d91d",
+          "tools/spi_timing_program.py": "6f3a68dc2d71f950d975871b027a28a9dda97f78e0219e0ae3209d4a696ae46c",
+          "tools/check_program_timing.py": "84fafc9d24a793355fe3dede1b44dade95a7d0b8924fda1ce5ff5c6545faf9f4",
+          "test/test_spi_timing_contract.py": "9daaf8f468e81638d776e687141b19c11de9a69c40fcda68d788851a977ebe24",
+          "test/test_uart_timing_contract.py": "33e46704d6f4af25bf956364da3af7c017bb93222236ee7a1bf221b30795da9a",
+          "tools/hardware_profile.py": "4e15b6ece7dfc07ef59775878f712f4f3ea2c05325db176bf1fddfc7e92f4ebf",
+          "test/flex_timing_pins.py": "4dbfaf4169d0248d029c85835b84a56d9ca592eb546253f8f84d279c7e30f7b7",
+          "test/flex_timing_tb.v": "5473888df3144f304b648f9de2bea5ec25604d4c86ec29837c221dbce3d527d0",
+          "experiments/flexibility/rtl/flex_top.v": "790f28557f54be22a43e61c9b57b1cc773017ed632da00a90fe52e995a6b9495",
+          "experiments/flexibility/rtl/flex_loader.v": "4556dc4d8e4946fca0c967f9bc4947cf2b5b91e08541cda28c7eb6ae585b659c",
+          "experiments/flexibility/rtl/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4"
+        },
+        "returncode": 0,
+        "bundle_sha256": "6c3f99ec79cfa912bb271bb67443c4beed9b238ae2f4b9d1ebcd48d5e8d4dc2b",
+        "artifacts": {
+          "cases.json": "bbe9490e2306453901fe61597a8792d3de2efb29692134bcf705484b448ac96d",
+          "rtl-metrics.json": "7cc15e72c4a49aab516b43184aaacc8504f6345fcb74a8e7a2be145ecb5f8270",
+          "results.xml": "57d3c69505a3f90016ad0b99581091b093d95808fa6eb9ef6b40cae376ad38ab",
+          "simulation.log": "5fe18c504e8a28a1100648395ae58ab39044b362e51c2a6a81e36ea84d973ee8"
+        }
+      }
+    },
+    "spi_echo-engine1-original-code": {
+      "contract_satisfied": true,
+      "analyzed_cases": 32,
+      "program_words": 22,
+      "replay": {
+        "passed": true,
+        "cases": 24,
+        "counterexamples_reproduced": 0,
+        "violations": [],
+        "sources_unchanged": true,
+        "source_sha256": {
+          "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+          "src/project.v": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c",
+          "test/tb.v": "81a34c4aeff0a7c68e8d7282dc19ffd03ac11956e2cfe92b0eab86a2875e871f",
+          "test/Makefile": "f069672ed55efcb60ed85362b4f39c564c3383f83e830d399fffa166a21bb692",
+          "test/test_programmable_output.py": "8cbcb2ce30e0adc11169c13f26fe96317df033ac67530716dfc3e5308b0346b6",
+          "tools/uart_program.py": "d2fd36f7f70f5cfd9c19f454f85b3cf885c49a22d72c22c2b35eacec082fe84d",
+          "tools/protocol_program.py": "c464e838dddcd0b67448f6b59bd59886baa15974688a1670d935a101a5cedf51",
+          "tools/spi_timing_contract.py": "28c87e6383488a678aa119d1fa62b74e596bd50fb73b5d891b5af5c582b7a3f1",
+          "tools/program_timing.py": "c281ec2e5457d86f30fef44f4819ec93db4c13def15298322f4c7bf83f0d266e",
+          "tools/check_spi_timing.py": "80b98e2cff19a3a5236c5ad90d6de2514b9ee2f7dfafb5a99f5a727abaa3d91d",
+          "tools/spi_timing_program.py": "6f3a68dc2d71f950d975871b027a28a9dda97f78e0219e0ae3209d4a696ae46c",
+          "tools/check_program_timing.py": "84fafc9d24a793355fe3dede1b44dade95a7d0b8924fda1ce5ff5c6545faf9f4",
+          "test/test_spi_timing_contract.py": "9daaf8f468e81638d776e687141b19c11de9a69c40fcda68d788851a977ebe24",
+          "test/test_uart_timing_contract.py": "33e46704d6f4af25bf956364da3af7c017bb93222236ee7a1bf221b30795da9a",
+          "tools/hardware_profile.py": "4e15b6ece7dfc07ef59775878f712f4f3ea2c05325db176bf1fddfc7e92f4ebf",
+          "test/flex_timing_pins.py": "4dbfaf4169d0248d029c85835b84a56d9ca592eb546253f8f84d279c7e30f7b7",
+          "test/flex_timing_tb.v": "5473888df3144f304b648f9de2bea5ec25604d4c86ec29837c221dbce3d527d0",
+          "experiments/flexibility/rtl/flex_top.v": "790f28557f54be22a43e61c9b57b1cc773017ed632da00a90fe52e995a6b9495",
+          "experiments/flexibility/rtl/flex_loader.v": "4556dc4d8e4946fca0c967f9bc4947cf2b5b91e08541cda28c7eb6ae585b659c",
+          "experiments/flexibility/rtl/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4"
+        },
+        "returncode": 0,
+        "bundle_sha256": "3aa715282cf33fe7d641e8521cc9b31d18df3e2be4f4cd549b2c74020ac3b34c",
+        "artifacts": {
+          "cases.json": "883ac8d6272e391ea9a45f7a6f32494e308252eeed4cd8ca9889021d2d6d7d65",
+          "rtl-metrics.json": "45d82cd704d8d13cc2f7ff8249e9b8a29c5b351ae5edbf5259468720ce557e9b",
+          "results.xml": "f82d3f1969ed29614ae8a2026c5696ae014d2b16987aabbae6989c0929e5ec49",
+          "simulation.log": "f7c0c0ad7e279ea4a02f8216833d514d8f49dbf09c44a0b2d881e68c70286486"
+        }
+      }
+    },
+    "spi_echo-engine1-high-code": {
+      "contract_satisfied": true,
+      "analyzed_cases": 32,
+      "program_words": 86,
+      "replay": {
+        "passed": true,
+        "cases": 24,
+        "counterexamples_reproduced": 0,
+        "violations": [],
+        "sources_unchanged": true,
+        "source_sha256": {
+          "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+          "src/project.v": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c",
+          "test/tb.v": "81a34c4aeff0a7c68e8d7282dc19ffd03ac11956e2cfe92b0eab86a2875e871f",
+          "test/Makefile": "f069672ed55efcb60ed85362b4f39c564c3383f83e830d399fffa166a21bb692",
+          "test/test_programmable_output.py": "8cbcb2ce30e0adc11169c13f26fe96317df033ac67530716dfc3e5308b0346b6",
+          "tools/uart_program.py": "d2fd36f7f70f5cfd9c19f454f85b3cf885c49a22d72c22c2b35eacec082fe84d",
+          "tools/protocol_program.py": "c464e838dddcd0b67448f6b59bd59886baa15974688a1670d935a101a5cedf51",
+          "tools/spi_timing_contract.py": "28c87e6383488a678aa119d1fa62b74e596bd50fb73b5d891b5af5c582b7a3f1",
+          "tools/program_timing.py": "c281ec2e5457d86f30fef44f4819ec93db4c13def15298322f4c7bf83f0d266e",
+          "tools/check_spi_timing.py": "80b98e2cff19a3a5236c5ad90d6de2514b9ee2f7dfafb5a99f5a727abaa3d91d",
+          "tools/spi_timing_program.py": "6f3a68dc2d71f950d975871b027a28a9dda97f78e0219e0ae3209d4a696ae46c",
+          "tools/check_program_timing.py": "84fafc9d24a793355fe3dede1b44dade95a7d0b8924fda1ce5ff5c6545faf9f4",
+          "test/test_spi_timing_contract.py": "9daaf8f468e81638d776e687141b19c11de9a69c40fcda68d788851a977ebe24",
+          "test/test_uart_timing_contract.py": "33e46704d6f4af25bf956364da3af7c017bb93222236ee7a1bf221b30795da9a",
+          "tools/hardware_profile.py": "4e15b6ece7dfc07ef59775878f712f4f3ea2c05325db176bf1fddfc7e92f4ebf",
+          "test/flex_timing_pins.py": "4dbfaf4169d0248d029c85835b84a56d9ca592eb546253f8f84d279c7e30f7b7",
+          "test/flex_timing_tb.v": "5473888df3144f304b648f9de2bea5ec25604d4c86ec29837c221dbce3d527d0",
+          "experiments/flexibility/rtl/flex_top.v": "790f28557f54be22a43e61c9b57b1cc773017ed632da00a90fe52e995a6b9495",
+          "experiments/flexibility/rtl/flex_loader.v": "4556dc4d8e4946fca0c967f9bc4947cf2b5b91e08541cda28c7eb6ae585b659c",
+          "experiments/flexibility/rtl/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4"
+        },
+        "returncode": 0,
+        "bundle_sha256": "e254960fce87dcd5a2fab4d70fe03c37ec08ae01e1af81574767f497a705e913",
+        "artifacts": {
+          "cases.json": "1cefe16421c055cbae07d5b8ab235110de1c59202e8e22c67a563925eb777894",
+          "rtl-metrics.json": "45d82cd704d8d13cc2f7ff8249e9b8a29c5b351ae5edbf5259468720ce557e9b",
+          "results.xml": "9b2de8b52c792b3a6efae8954def7d4cdcf29ec04a23eabeebd4ddfee6a3b58f",
+          "simulation.log": "9c56dbada71fe3e9e5f5cbc027e91ed258bd765add703c741a22f2a593b4c9ba"
+        }
+      }
+    },
+    "uart_rx-engine1-original-code": {
+      "contract_satisfied": true,
+      "analyzed_cases": 40,
+      "program_words": 16,
+      "replay": {
+        "passed": true,
+        "cases": 40,
+        "counterexamples_reproduced": 0,
+        "violations": [],
+        "sources_unchanged": true,
+        "source_sha256": {
+          "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+          "src/project.v": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c",
+          "test/tb.v": "81a34c4aeff0a7c68e8d7282dc19ffd03ac11956e2cfe92b0eab86a2875e871f",
+          "test/Makefile": "f069672ed55efcb60ed85362b4f39c564c3383f83e830d399fffa166a21bb692",
+          "test/test_programmable_output.py": "8cbcb2ce30e0adc11169c13f26fe96317df033ac67530716dfc3e5308b0346b6",
+          "tools/uart_program.py": "d2fd36f7f70f5cfd9c19f454f85b3cf885c49a22d72c22c2b35eacec082fe84d",
+          "tools/protocol_program.py": "c464e838dddcd0b67448f6b59bd59886baa15974688a1670d935a101a5cedf51",
+          "tools/spi_timing_contract.py": "28c87e6383488a678aa119d1fa62b74e596bd50fb73b5d891b5af5c582b7a3f1",
+          "tools/program_timing.py": "c281ec2e5457d86f30fef44f4819ec93db4c13def15298322f4c7bf83f0d266e",
+          "tools/check_spi_timing.py": "80b98e2cff19a3a5236c5ad90d6de2514b9ee2f7dfafb5a99f5a727abaa3d91d",
+          "tools/spi_timing_program.py": "6f3a68dc2d71f950d975871b027a28a9dda97f78e0219e0ae3209d4a696ae46c",
+          "tools/check_program_timing.py": "84fafc9d24a793355fe3dede1b44dade95a7d0b8924fda1ce5ff5c6545faf9f4",
+          "test/test_spi_timing_contract.py": "9daaf8f468e81638d776e687141b19c11de9a69c40fcda68d788851a977ebe24",
+          "test/test_uart_timing_contract.py": "33e46704d6f4af25bf956364da3af7c017bb93222236ee7a1bf221b30795da9a",
+          "tools/hardware_profile.py": "4e15b6ece7dfc07ef59775878f712f4f3ea2c05325db176bf1fddfc7e92f4ebf",
+          "test/flex_timing_pins.py": "4dbfaf4169d0248d029c85835b84a56d9ca592eb546253f8f84d279c7e30f7b7",
+          "test/flex_timing_tb.v": "5473888df3144f304b648f9de2bea5ec25604d4c86ec29837c221dbce3d527d0",
+          "experiments/flexibility/rtl/flex_top.v": "790f28557f54be22a43e61c9b57b1cc773017ed632da00a90fe52e995a6b9495",
+          "experiments/flexibility/rtl/flex_loader.v": "4556dc4d8e4946fca0c967f9bc4947cf2b5b91e08541cda28c7eb6ae585b659c",
+          "experiments/flexibility/rtl/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4"
+        },
+        "returncode": 0,
+        "bundle_sha256": "321ced9c2cc498210fd5a6013e1feabd5fd857a5606a396f3e6994f6d4f24b27",
+        "artifacts": {
+          "cases.json": "13fad26eb6b8bd18bce47f784c9dbf6f04f011cc33a201d1b7173a3d0e67a81e",
+          "rtl-metrics.json": "95ebc9d67e0c2684b8b495138083347c16498ab7bdff5afc4005979dce6e262a",
+          "results.xml": "2c94c06de6f58422a59abfa3a3e1629773d42933eb39a3c6d481513c75723695",
+          "simulation.log": "76efe3f7ec0af3bf8548e307e62400c04bff61e510db5c84da90b134ea7cbf51"
+        }
+      }
+    },
+    "uart_rx-engine1-high-code": {
+      "contract_satisfied": true,
+      "analyzed_cases": 40,
+      "program_words": 80,
+      "replay": {
+        "passed": true,
+        "cases": 40,
+        "counterexamples_reproduced": 0,
+        "violations": [],
+        "sources_unchanged": true,
+        "source_sha256": {
+          "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+          "src/project.v": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c",
+          "test/tb.v": "81a34c4aeff0a7c68e8d7282dc19ffd03ac11956e2cfe92b0eab86a2875e871f",
+          "test/Makefile": "f069672ed55efcb60ed85362b4f39c564c3383f83e830d399fffa166a21bb692",
+          "test/test_programmable_output.py": "8cbcb2ce30e0adc11169c13f26fe96317df033ac67530716dfc3e5308b0346b6",
+          "tools/uart_program.py": "d2fd36f7f70f5cfd9c19f454f85b3cf885c49a22d72c22c2b35eacec082fe84d",
+          "tools/protocol_program.py": "c464e838dddcd0b67448f6b59bd59886baa15974688a1670d935a101a5cedf51",
+          "tools/spi_timing_contract.py": "28c87e6383488a678aa119d1fa62b74e596bd50fb73b5d891b5af5c582b7a3f1",
+          "tools/program_timing.py": "c281ec2e5457d86f30fef44f4819ec93db4c13def15298322f4c7bf83f0d266e",
+          "tools/check_spi_timing.py": "80b98e2cff19a3a5236c5ad90d6de2514b9ee2f7dfafb5a99f5a727abaa3d91d",
+          "tools/spi_timing_program.py": "6f3a68dc2d71f950d975871b027a28a9dda97f78e0219e0ae3209d4a696ae46c",
+          "tools/check_program_timing.py": "84fafc9d24a793355fe3dede1b44dade95a7d0b8924fda1ce5ff5c6545faf9f4",
+          "test/test_spi_timing_contract.py": "9daaf8f468e81638d776e687141b19c11de9a69c40fcda68d788851a977ebe24",
+          "test/test_uart_timing_contract.py": "33e46704d6f4af25bf956364da3af7c017bb93222236ee7a1bf221b30795da9a",
+          "tools/hardware_profile.py": "4e15b6ece7dfc07ef59775878f712f4f3ea2c05325db176bf1fddfc7e92f4ebf",
+          "test/flex_timing_pins.py": "4dbfaf4169d0248d029c85835b84a56d9ca592eb546253f8f84d279c7e30f7b7",
+          "test/flex_timing_tb.v": "5473888df3144f304b648f9de2bea5ec25604d4c86ec29837c221dbce3d527d0",
+          "experiments/flexibility/rtl/flex_top.v": "790f28557f54be22a43e61c9b57b1cc773017ed632da00a90fe52e995a6b9495",
+          "experiments/flexibility/rtl/flex_loader.v": "4556dc4d8e4946fca0c967f9bc4947cf2b5b91e08541cda28c7eb6ae585b659c",
+          "experiments/flexibility/rtl/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4"
+        },
+        "returncode": 0,
+        "bundle_sha256": "2b8ea5c455bd5c3a6f6d1355ff538852d01ce2a9a7fa51f8fa472a2f80290287",
+        "artifacts": {
+          "cases.json": "2085498d5640266fe99aaa7a018eb652436e3910873852b3339627f57d255169",
+          "rtl-metrics.json": "7cc15e72c4a49aab516b43184aaacc8504f6345fcb74a8e7a2be145ecb5f8270",
+          "results.xml": "afe512a8c605e4acd1573a4458f5db154656c91ebe744e421824e558a707a4ce",
+          "simulation.log": "ffbdd0c8210f2ad4b50f2942c03ccc5abf326c6ed313feba38a98c68821a2f3a"
+        }
+      }
+    }
+  },
+  "isa": {
+    "passed": true,
+    "cases": 18,
+    "observed_cases": 18,
+    "mismatch_count": 0,
+    "returncode": 0,
+    "artifacts": {
+      "cases.json": "380ae42ce0ccca35cc311a30026e21eab2853f557e47a9fdf2dbce55d697bc75",
+      "metrics.json": "a73c291f5d6bb4df2489e78c6da82efbd402425666017cf4f69fdc65dd43272b",
+      "results.xml": "85a2afe9b0f03eeaa94f5646b5c1dbb96f301d3208aa3cb3dbb77c1b73834553",
+      "simulation.log": "3f7ebe7bbfa7dc7a09588f4316c17f31739f5c91730fec13a8b7eb07a0098622"
+    }
+  },
+  "scope": "Independent digital timing replay on both flex-v2 engines; no analog or manufactured hardware claims",
+  "lost_jpin_bit_control": {
+    "passed": false,
+    "cases": 18,
+    "observed_cases": 18,
+    "mismatch_count": 264,
+    "returncode": 2,
+    "artifacts": {
+      "cases.json": "49ceb48fa991a67fefe824226389c81298ce6c8ea86c3820ecf17724491d5249",
+      "metrics.json": "98f1c36dcda64afd2f8374d37180a34e63a9cf9c78430fd4a21c24a56e384d75",
+      "results.xml": "79c535d437513e0bc62443960f4ea43b5dd89f16254ea00e779cb2a88f3c2618",
+      "simulation.log": "e146d5bbbc6166bf5622d0897adde68219ee10f0e7f612993bcb4cb1c5d76951"
+    },
+    "rejected": true
+  },
+  "sources_unchanged": true,
+  "rtl_pin_observation_cycles": 5942
+}

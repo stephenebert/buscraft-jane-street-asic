@@ -1,0 +1,1296 @@
+{
+  "base": "5b0fc016690d98e8e50666a972ed0552d896818a",
+  "clock_ns": 20,
+  "images": {
+    "can": {
+      "sha256": "941d30be29e48f36824191c2e42f8a4cf96e783a176cf200a25be21f30608798",
+      "words": 178
+    },
+    "crc": {
+      "sha256": "d0ca3ac76f847acad846bda1d25fc7ce48c404fc381e92d2c8b519de0d4e1390",
+      "words": 86
+    },
+    "device": {
+      "sha256": "e8b87c9ca2ac82981109300fe483f540c7b9012572c178b1e9b7501ac486c3a6",
+      "words": 495
+    },
+    "hx": {
+      "sha256": "c17f9c6736b50152ed70e96431e52fbbbf61373c5f40560afd478062cea77ccb",
+      "words": 23
+    },
+    "i2c": {
+      "sha256": "15e66dc27434912cf26d0cbb250df0b7b3aade78a3e57c1a05085b179c8a5815",
+      "words": 208
+    },
+    "lin": {
+      "sha256": "4c65c7f487694e76a21f9dadb85a1af3ded7ab7f5497546f413f1fce173f0f23",
+      "words": 132
+    },
+    "pxx": {
+      "sha256": "bf4f788f90be87188f3ff3353f62c974bdffafeb1e2de376fde16164a63232d1",
+      "words": 445
+    },
+    "sd": {
+      "sha256": "dfc63573d8fd48a7bcbd58c773345bfe294957ef00ccca0b6a5abb92c465a76b",
+      "words": 217
+    },
+    "smbus": {
+      "sha256": "1138a350b46b2d08f682c3a705d1c765db2edf8a290558ff3b27ddd881e26200",
+      "words": 132
+    },
+    "spi0": {
+      "sha256": "77894063ba6edb5de9880cabd23e16ad0a369253f67556919f9e1f909363b934",
+      "words": 59
+    },
+    "spi1": {
+      "sha256": "70a76f1a421d8f0a8c92665774aaa7fad9b2fc49a52b6a725f8e463e1f3e7948",
+      "words": 60
+    },
+    "spi2": {
+      "sha256": "169060e640b1ca6ed0235d520d4bae42dabdeaa5ba667dd0e2c78449fa6ff2c0",
+      "words": 59
+    },
+    "spi3": {
+      "sha256": "e24321f46a3b4bbd891285ebbec91e8c089bc46f6e1674897c78f40a5663e600",
+      "words": 60
+    },
+    "uart": {
+      "sha256": "54d6d437852ea1773d76759fff16e8ea5df92b4da36bd09fc6e534402fe20d59",
+      "words": 25
+    },
+    "usb": {
+      "sha256": "7accf5ee96d230a1b7d09812d12e6646906aa7ed6c0e8b56010a1a618bf7aae7",
+      "words": 392
+    }
+  },
+  "netlist": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "observations": {
+    "fast_1p32V_m40C": {
+      "can9 can164": {
+        "max_ps": 6039880,
+        "min_ps": 6039880,
+        "samples": 4
+      },
+      "crc69 crc75": {
+        "max_ps": 140619,
+        "min_ps": 104349,
+        "samples": 44
+      },
+      "crc_failed_at_190ns": 2,
+      "hx6 hx11 hx16 hx20": {
+        "max_ps": 81100,
+        "min_ps": 62080,
+        "samples": 625
+      },
+      "i2c": {
+        "max_ps": 2500000,
+        "min_ps": 2500000,
+        "samples": 1
+      },
+      "lin61": {
+        "max_ps": 521305350,
+        "min_ps": 521305350,
+        "samples": 1
+      },
+      "lin92": {
+        "max_ps": 521302225,
+        "min_ps": 521291600,
+        "samples": 2
+      },
+      "pxx": {
+        "max_ps": 108111910,
+        "min_ps": 108111910,
+        "samples": 1
+      },
+      "pxx_end": {
+        "max_ps": 3284111770,
+        "min_ps": 3284111770,
+        "samples": 1
+      },
+      "sd": {
+        "max_ps": 112101,
+        "min_ps": 112101,
+        "samples": 1
+      },
+      "smbus": {
+        "max_ps": 111850,
+        "min_ps": 111850,
+        "samples": 1
+      },
+      "spi0": {
+        "max_ps": 13239920,
+        "min_ps": 13239920,
+        "samples": 1
+      },
+      "spi1": {
+        "max_ps": 13299920,
+        "min_ps": 13299920,
+        "samples": 1
+      },
+      "spi2": {
+        "max_ps": 13239920,
+        "min_ps": 13239920,
+        "samples": 1
+      },
+      "spi3": {
+        "max_ps": 13299920,
+        "min_ps": 13299920,
+        "samples": 1
+      },
+      "stretch": {
+        "max_ps": 1117000,
+        "min_ps": 1117000,
+        "samples": 1
+      },
+      "uart_frame_outcomes_only": 287,
+      "usb": {
+        "max_ps": 431770,
+        "min_ps": 431770,
+        "samples": 9
+      },
+      "usb_end": {
+        "max_ps": 28412280,
+        "min_ps": 27091910,
+        "samples": 9
+      }
+    },
+    "slow_1p08V_125C": {
+      "can9 can164": {
+        "max_ps": 6039730,
+        "min_ps": 6039730,
+        "samples": 4
+      },
+      "crc69 crc75": {
+        "max_ps": 143289,
+        "min_ps": 107039,
+        "samples": 44
+      },
+      "crc_failed_at_190ns": 2,
+      "device0 device1 device2 device3 device4 device5 device6 device7 device8 device9": {
+        "max_ps": 500460,
+        "min_ps": 480460,
+        "samples": 23
+      },
+      "hx6 hx11 hx16 hx20": {
+        "max_ps": 84944,
+        "min_ps": 65873,
+        "samples": 625
+      },
+      "i2c": {
+        "max_ps": 2500000,
+        "min_ps": 2500000,
+        "samples": 1
+      },
+      "lin61": {
+        "max_ps": 521307620,
+        "min_ps": 521307620,
+        "samples": 1
+      },
+      "lin92": {
+        "max_ps": 521304495,
+        "min_ps": 521293870,
+        "samples": 2
+      },
+      "pxx": {
+        "max_ps": 108114740,
+        "min_ps": 108114740,
+        "samples": 1
+      },
+      "pxx_end": {
+        "max_ps": 3284114440,
+        "min_ps": 3284114440,
+        "samples": 1
+      },
+      "sd": {
+        "max_ps": 114945,
+        "min_ps": 114945,
+        "samples": 1
+      },
+      "smbus": {
+        "max_ps": 114560,
+        "min_ps": 114560,
+        "samples": 1
+      },
+      "spi0": {
+        "max_ps": 13239800,
+        "min_ps": 13239800,
+        "samples": 1
+      },
+      "spi1": {
+        "max_ps": 13299800,
+        "min_ps": 13299800,
+        "samples": 1
+      },
+      "spi2": {
+        "max_ps": 13239800,
+        "min_ps": 13239800,
+        "samples": 1
+      },
+      "spi3": {
+        "max_ps": 13299800,
+        "min_ps": 13299800,
+        "samples": 1
+      },
+      "stretch": {
+        "max_ps": 1117000,
+        "min_ps": 1117000,
+        "samples": 1
+      },
+      "uart_frame_outcomes_only": 287,
+      "usb": {
+        "max_ps": 434440,
+        "min_ps": 434440,
+        "samples": 9
+      },
+      "usb_end": {
+        "max_ps": 28415640,
+        "min_ps": 27094740,
+        "samples": 9
+      }
+    },
+    "typ_1p20V_25C": {
+      "can9 can164": {
+        "max_ps": 6039820,
+        "min_ps": 6039820,
+        "samples": 4
+      },
+      "crc69 crc75": {
+        "max_ps": 141579,
+        "min_ps": 105309,
+        "samples": 44
+      },
+      "crc_failed_at_190ns": 2,
+      "hx6 hx11 hx16 hx20": {
+        "max_ps": 83098,
+        "min_ps": 64078,
+        "samples": 625
+      },
+      "i2c": {
+        "max_ps": 2500000,
+        "min_ps": 2500000,
+        "samples": 1
+      },
+      "lin61": {
+        "max_ps": 521306170,
+        "min_ps": 521306170,
+        "samples": 1
+      },
+      "lin92": {
+        "max_ps": 521303045,
+        "min_ps": 521292420,
+        "samples": 2
+      },
+      "pxx": {
+        "max_ps": 108112930,
+        "min_ps": 108112930,
+        "samples": 1
+      },
+      "pxx_end": {
+        "max_ps": 3284112740,
+        "min_ps": 3284112740,
+        "samples": 1
+      },
+      "sd": {
+        "max_ps": 113099,
+        "min_ps": 113099,
+        "samples": 1
+      },
+      "smbus": {
+        "max_ps": 112850,
+        "min_ps": 112850,
+        "samples": 1
+      },
+      "spi0": {
+        "max_ps": 13239820,
+        "min_ps": 13239820,
+        "samples": 1
+      },
+      "spi1": {
+        "max_ps": 13299820,
+        "min_ps": 13299820,
+        "samples": 1
+      },
+      "spi2": {
+        "max_ps": 13239820,
+        "min_ps": 13239820,
+        "samples": 1
+      },
+      "spi3": {
+        "max_ps": 13299820,
+        "min_ps": 13299820,
+        "samples": 1
+      },
+      "stretch": {
+        "max_ps": 1117000,
+        "min_ps": 1117000,
+        "samples": 1
+      },
+      "uart_frame_outcomes_only": 287,
+      "usb": {
+        "max_ps": 432740,
+        "min_ps": 432740,
+        "samples": 9
+      },
+      "usb_end": {
+        "max_ps": 28413490,
+        "min_ps": 27092930,
+        "samples": 9
+      }
+    }
+  },
+  "uart_ideal_ps": {
+    "after_bit_opens": 820,
+    "before_bit_closes": 1180
+  },
+  "windows": {
+    "can164": {
+      "assumptions": {},
+      "cycles": [
+        300,
+        303
+      ],
+      "entry": "TXD dominant ACK to release",
+      "image": "can",
+      "kind": "width",
+      "pc": [
+        164,
+        169
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 6074.139149,
+        "slow_1p08V_125C": 6079.613033,
+        "typ_1p20V_25C": 6076.192993
+      }
+    },
+    "can9": {
+      "assumptions": {},
+      "cycles": [
+        300,
+        303
+      ],
+      "entry": "TXD dominant ACK to release",
+      "image": "can",
+      "kind": "width",
+      "pc": [
+        9,
+        14
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 6074.139149,
+        "slow_1p08V_125C": 6079.613033,
+        "typ_1p20V_25C": 6076.192993
+      }
+    },
+    "crc69": {
+      "assumptions": {
+        "predicates": {
+          "69": false,
+          "70": false
+        }
+      },
+      "cycles": [
+        2,
+        2
+      ],
+      "entry": "Polling already active, SCLK fell, CS stays low",
+      "image": "crc",
+      "kind": "reply",
+      "pc": [
+        69,
+        71
+      ],
+      "poll_extra_cycles": 1,
+      "upper_ns": {
+        "fast_1p32V_m40C": 148.278298,
+        "slow_1p08V_125C": 159.226066,
+        "typ_1p20V_25C": 152.385986
+      }
+    },
+    "crc75": {
+      "assumptions": {
+        "predicates": {
+          "75": false,
+          "76": false
+        }
+      },
+      "cycles": [
+        2,
+        2
+      ],
+      "entry": "Polling already active, SCLK fell, CS stays low",
+      "image": "crc",
+      "kind": "reply",
+      "pc": [
+        75,
+        77
+      ],
+      "poll_extra_cycles": 1,
+      "upper_ns": {
+        "fast_1p32V_m40C": 148.278298,
+        "slow_1p08V_125C": 159.226066,
+        "typ_1p20V_25C": 152.385986
+      }
+    },
+    "device0": {
+      "assumptions": {
+        "matched": true,
+        "predicates": {
+          "4": false
+        }
+      },
+      "cycles": [
+        21,
+        24
+      ],
+      "entry": "GO high to D+ enable, reply index 0 stable in word zero",
+      "image": "device",
+      "kind": "reply",
+      "pc": [
+        2,
+        26
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 568.278298,
+        "slow_1p08V_125C": 579.226066,
+        "typ_1p20V_25C": 572.385986
+      }
+    },
+    "device1": {
+      "assumptions": {
+        "matched": true,
+        "predicates": {
+          "4": true,
+          "6": false
+        }
+      },
+      "cycles": [
+        21,
+        24
+      ],
+      "entry": "GO high to D+ enable, reply index 1 stable in word zero",
+      "image": "device",
+      "kind": "reply",
+      "pc": [
+        2,
+        34
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 568.278298,
+        "slow_1p08V_125C": 579.226066,
+        "typ_1p20V_25C": 572.385986
+      }
+    },
+    "device2": {
+      "assumptions": {
+        "matched": true,
+        "predicates": {
+          "4": true,
+          "6": true,
+          "8": false
+        }
+      },
+      "cycles": [
+        21,
+        24
+      ],
+      "entry": "GO high to D+ enable, reply index 2 stable in word zero",
+      "image": "device",
+      "kind": "reply",
+      "pc": [
+        2,
+        42
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 568.278298,
+        "slow_1p08V_125C": 579.226066,
+        "typ_1p20V_25C": 572.385986
+      }
+    },
+    "device3": {
+      "assumptions": {
+        "matched": true,
+        "predicates": {
+          "4": true,
+          "6": true,
+          "8": true,
+          "10": false
+        }
+      },
+      "cycles": [
+        21,
+        24
+      ],
+      "entry": "GO high to D+ enable, reply index 3 stable in word zero",
+      "image": "device",
+      "kind": "reply",
+      "pc": [
+        2,
+        58
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 568.278298,
+        "slow_1p08V_125C": 579.226066,
+        "typ_1p20V_25C": 572.385986
+      }
+    },
+    "device4": {
+      "assumptions": {
+        "matched": true,
+        "predicates": {
+          "4": true,
+          "6": true,
+          "8": true,
+          "10": true,
+          "12": false
+        }
+      },
+      "cycles": [
+        21,
+        24
+      ],
+      "entry": "GO high to D+ enable, reply index 4 stable in word zero",
+      "image": "device",
+      "kind": "reply",
+      "pc": [
+        2,
+        106
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 568.278298,
+        "slow_1p08V_125C": 579.226066,
+        "typ_1p20V_25C": 572.385986
+      }
+    },
+    "device5": {
+      "assumptions": {
+        "matched": true,
+        "predicates": {
+          "4": true,
+          "6": true,
+          "8": true,
+          "10": true,
+          "12": true,
+          "14": false
+        }
+      },
+      "cycles": [
+        21,
+        24
+      ],
+      "entry": "GO high to D+ enable, reply index 5 stable in word zero",
+      "image": "device",
+      "kind": "reply",
+      "pc": [
+        2,
+        154
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 568.278298,
+        "slow_1p08V_125C": 579.226066,
+        "typ_1p20V_25C": 572.385986
+      }
+    },
+    "device6": {
+      "assumptions": {
+        "matched": true,
+        "predicates": {
+          "4": true,
+          "6": true,
+          "8": true,
+          "10": true,
+          "12": true,
+          "14": true,
+          "16": false
+        }
+      },
+      "cycles": [
+        21,
+        24
+      ],
+      "entry": "GO high to D+ enable, reply index 6 stable in word zero",
+      "image": "device",
+      "kind": "reply",
+      "pc": [
+        2,
+        182
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 568.278298,
+        "slow_1p08V_125C": 579.226066,
+        "typ_1p20V_25C": 572.385986
+      }
+    },
+    "device7": {
+      "assumptions": {
+        "matched": true,
+        "predicates": {
+          "4": true,
+          "6": true,
+          "8": true,
+          "10": true,
+          "12": true,
+          "14": true,
+          "16": true,
+          "18": false
+        }
+      },
+      "cycles": [
+        21,
+        24
+      ],
+      "entry": "GO high to D+ enable, reply index 7 stable in word zero",
+      "image": "device",
+      "kind": "reply",
+      "pc": [
+        2,
+        230
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 568.278298,
+        "slow_1p08V_125C": 579.226066,
+        "typ_1p20V_25C": 572.385986
+      }
+    },
+    "device8": {
+      "assumptions": {
+        "matched": true,
+        "predicates": {
+          "4": true,
+          "6": true,
+          "8": true,
+          "10": true,
+          "12": true,
+          "14": true,
+          "16": true,
+          "18": true,
+          "20": false
+        }
+      },
+      "cycles": [
+        21,
+        24
+      ],
+      "entry": "GO high to D+ enable, reply index 8 stable in word zero",
+      "image": "device",
+      "kind": "reply",
+      "pc": [
+        2,
+        282
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 568.278298,
+        "slow_1p08V_125C": 579.226066,
+        "typ_1p20V_25C": 572.385986
+      }
+    },
+    "device9": {
+      "assumptions": {
+        "matched": true,
+        "predicates": {
+          "4": true,
+          "6": true,
+          "8": true,
+          "10": true,
+          "12": true,
+          "14": true,
+          "16": true,
+          "18": true,
+          "20": true,
+          "22": false
+        }
+      },
+      "cycles": [
+        21,
+        24
+      ],
+      "entry": "GO high to D+ enable, reply index 9 stable in word zero",
+      "image": "device",
+      "kind": "reply",
+      "pc": [
+        2,
+        310
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 568.278298,
+        "slow_1p08V_125C": 579.226066,
+        "typ_1p20V_25C": 572.385986
+      }
+    },
+    "hx11": {
+      "assumptions": {
+        "armed": true,
+        "matched": true
+      },
+      "cycles": [
+        0,
+        0
+      ],
+      "entry": "P0 rising, TX prepared, P1 enabled",
+      "image": "hx",
+      "kind": "edge",
+      "pc": [
+        11,
+        11
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 82.86824,
+        "slow_1p08V_125C": 86.236536,
+        "typ_1p20V_25C": 84.087248
+      }
+    },
+    "hx16": {
+      "assumptions": {
+        "armed": true,
+        "matched": true
+      },
+      "cycles": [
+        0,
+        0
+      ],
+      "entry": "P0 rising, TX prepared, P1 enabled",
+      "image": "hx",
+      "kind": "edge",
+      "pc": [
+        16,
+        16
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 82.86824,
+        "slow_1p08V_125C": 86.236536,
+        "typ_1p20V_25C": 84.087248
+      }
+    },
+    "hx20": {
+      "assumptions": {
+        "armed": true,
+        "matched": true
+      },
+      "cycles": [
+        0,
+        0
+      ],
+      "entry": "P0 rising, TX prepared, P1 enabled",
+      "image": "hx",
+      "kind": "edge",
+      "pc": [
+        20,
+        20
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 82.86824,
+        "slow_1p08V_125C": 86.236536,
+        "typ_1p20V_25C": 84.087248
+      }
+    },
+    "hx6": {
+      "assumptions": {
+        "armed": true,
+        "matched": true
+      },
+      "cycles": [
+        0,
+        0
+      ],
+      "entry": "P0 rising, TX prepared, P1 enabled",
+      "image": "hx",
+      "kind": "edge",
+      "pc": [
+        6,
+        6
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 82.86824,
+        "slow_1p08V_125C": 86.236536,
+        "typ_1p20V_25C": 84.087248
+      }
+    },
+    "i2c": {
+      "assumptions": {
+        "predicates": {
+          "17": true
+        }
+      },
+      "cycles": [
+        125,
+        125
+      ],
+      "entry": "First SCL fall to fall, high by JPIN",
+      "image": "i2c",
+      "kind": "width",
+      "pc": [
+        10,
+        21
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 2514.139149,
+        "slow_1p08V_125C": 2519.613033,
+        "typ_1p20V_25C": 2516.192993
+      }
+    },
+    "lin61": {
+      "assumptions": {
+        "matched": true,
+        "predicates": {
+          "24": true,
+          "31": true,
+          "33": true,
+          "35": false
+        }
+      },
+      "cycles": [
+        26063,
+        26063
+      ],
+      "entry": "PID start to response, valid framing",
+      "image": "lin",
+      "kind": "reply",
+      "pc": [
+        22,
+        88
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 521348.278298,
+        "slow_1p08V_125C": 521359.226066,
+        "typ_1p20V_25C": 521352.385986
+      }
+    },
+    "lin92": {
+      "assumptions": {
+        "matched": true,
+        "predicates": {
+          "24": true,
+          "31": true,
+          "33": false
+        }
+      },
+      "cycles": [
+        26062,
+        26062
+      ],
+      "entry": "PID start to response, valid framing",
+      "image": "lin",
+      "kind": "reply",
+      "pc": [
+        22,
+        41
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 521328.278298,
+        "slow_1p08V_125C": 521339.226066,
+        "typ_1p20V_25C": 521332.385986
+      }
+    },
+    "pxx": {
+      "assumptions": {
+        "count": 1,
+        "matched": true
+      },
+      "cycles": [
+        5403,
+        5406
+      ],
+      "entry": "128th falling input strobe to first flag",
+      "image": "pxx",
+      "kind": "reply",
+      "pc": [
+        95,
+        337
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 108208.278298,
+        "slow_1p08V_125C": 108219.226066,
+        "typ_1p20V_25C": 108212.385986
+      }
+    },
+    "pxx_end": {
+      "cycles": [
+        137803,
+        310750
+      ],
+      "entry": "Same strobe to last flag rise, exclusive SRAM, 18 bytes",
+      "image": "pxx",
+      "kind": "reply",
+      "pc": [
+        95,
+        441
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 6215088.278298,
+        "slow_1p08V_125C": 6215099.226066,
+        "typ_1p20V_25C": 6215092.385986
+      }
+    },
+    "sd": {
+      "assumptions": {
+        "count": 1,
+        "matched": true
+      },
+      "cycles": [
+        3,
+        3
+      ],
+      "entry": "CMD8 R7, eighth padding fall to first data",
+      "image": "sd",
+      "kind": "reply",
+      "pc": [
+        192,
+        195
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 148.278298,
+        "slow_1p08V_125C": 159.226066,
+        "typ_1p20V_25C": 152.385986
+      }
+    },
+    "smbus": {
+      "assumptions": {
+        "matched": true
+      },
+      "cycles": [
+        3,
+        3
+      ],
+      "entry": "Read-address ACK falling SCL to first reply drive",
+      "image": "smbus",
+      "kind": "reply",
+      "pc": [
+        101,
+        104
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 148.278298,
+        "slow_1p08V_125C": 159.226066,
+        "typ_1p20V_25C": 152.385986
+      }
+    },
+    "spi0": {
+      "assumptions": {
+        "count": 8
+      },
+      "cycles": [
+        661,
+        664
+      ],
+      "entry": "CS assertion through release, first COUNT already executed",
+      "image": "spi0",
+      "interbyte_cycles": [
+        23,
+        24,
+        25,
+        26
+      ],
+      "kind": "width",
+      "pc": [
+        5,
+        48
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 13294.139149,
+        "slow_1p08V_125C": 13299.613033,
+        "typ_1p20V_25C": 13296.192993
+      },
+      "within_byte_cycles": [
+        20
+      ]
+    },
+    "spi1": {
+      "assumptions": {
+        "count": 8
+      },
+      "cycles": [
+        662,
+        665
+      ],
+      "entry": "CS assertion through release, first COUNT already executed",
+      "image": "spi1",
+      "interbyte_cycles": [
+        23,
+        24,
+        25,
+        26
+      ],
+      "kind": "width",
+      "pc": [
+        5,
+        49
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 13314.139149,
+        "slow_1p08V_125C": 13319.613033,
+        "typ_1p20V_25C": 13316.192993
+      },
+      "within_byte_cycles": [
+        20
+      ]
+    },
+    "spi2": {
+      "assumptions": {
+        "count": 8
+      },
+      "cycles": [
+        661,
+        664
+      ],
+      "entry": "CS assertion through release, first COUNT already executed",
+      "image": "spi2",
+      "interbyte_cycles": [
+        23,
+        24,
+        25,
+        26
+      ],
+      "kind": "width",
+      "pc": [
+        5,
+        48
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 13294.139149,
+        "slow_1p08V_125C": 13299.613033,
+        "typ_1p20V_25C": 13296.192993
+      },
+      "within_byte_cycles": [
+        20
+      ]
+    },
+    "spi3": {
+      "assumptions": {
+        "count": 8
+      },
+      "cycles": [
+        662,
+        665
+      ],
+      "entry": "CS assertion through release, first COUNT already executed",
+      "image": "spi3",
+      "interbyte_cycles": [
+        23,
+        24,
+        25,
+        26
+      ],
+      "kind": "width",
+      "pc": [
+        5,
+        49
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 13314.139149,
+        "slow_1p08V_125C": 13319.613033,
+        "typ_1p20V_25C": 13316.192993
+      },
+      "within_byte_cycles": [
+        20
+      ]
+    },
+    "stretch": {
+      "assumptions": {
+        "matched": true
+      },
+      "cycles": [
+        53,
+        53
+      ],
+      "entry": "Stretch wait already entered, SCL released",
+      "image": "i2c",
+      "kind": "reply",
+      "pc": [
+        99,
+        103
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 1148.278298,
+        "slow_1p08V_125C": 1159.226066,
+        "typ_1p20V_25C": 1152.385986
+      }
+    },
+    "uart11": {
+      "assumptions": {
+        "matched": true
+      },
+      "cycles": [
+        11,
+        11
+      ],
+      "entry": "Qualified start low to synchronized data or stop sample",
+      "image": "uart",
+      "kind": "sample",
+      "pc": [
+        3,
+        11
+      ]
+    },
+    "uart13": {
+      "assumptions": {
+        "matched": true
+      },
+      "cycles": [
+        13,
+        13
+      ],
+      "entry": "Qualified start low to synchronized data or stop sample",
+      "image": "uart",
+      "kind": "sample",
+      "pc": [
+        3,
+        13
+      ]
+    },
+    "uart15": {
+      "assumptions": {
+        "matched": true
+      },
+      "cycles": [
+        16,
+        16
+      ],
+      "entry": "Qualified start low to synchronized data or stop sample",
+      "image": "uart",
+      "kind": "sample",
+      "pc": [
+        3,
+        15
+      ]
+    },
+    "uart17": {
+      "assumptions": {
+        "matched": true
+      },
+      "cycles": [
+        18,
+        18
+      ],
+      "entry": "Qualified start low to synchronized data or stop sample",
+      "image": "uart",
+      "kind": "sample",
+      "pc": [
+        3,
+        17
+      ]
+    },
+    "uart19": {
+      "assumptions": {
+        "matched": true
+      },
+      "cycles": [
+        21,
+        21
+      ],
+      "entry": "Qualified start low to synchronized data or stop sample",
+      "image": "uart",
+      "kind": "sample",
+      "pc": [
+        3,
+        19
+      ]
+    },
+    "uart21": {
+      "assumptions": {
+        "matched": true
+      },
+      "cycles": [
+        23,
+        23
+      ],
+      "entry": "Qualified start low to synchronized data or stop sample",
+      "image": "uart",
+      "kind": "sample",
+      "pc": [
+        3,
+        21
+      ]
+    },
+    "uart5": {
+      "assumptions": {
+        "matched": true
+      },
+      "cycles": [
+        3,
+        3
+      ],
+      "entry": "Qualified start low to synchronized data or stop sample",
+      "image": "uart",
+      "kind": "sample",
+      "pc": [
+        3,
+        5
+      ]
+    },
+    "uart7": {
+      "assumptions": {
+        "matched": true
+      },
+      "cycles": [
+        6,
+        6
+      ],
+      "entry": "Qualified start low to synchronized data or stop sample",
+      "image": "uart",
+      "kind": "sample",
+      "pc": [
+        3,
+        7
+      ]
+    },
+    "uart9": {
+      "assumptions": {
+        "matched": true
+      },
+      "cycles": [
+        8,
+        8
+      ],
+      "entry": "Qualified start low to synchronized data or stop sample",
+      "image": "uart",
+      "kind": "sample",
+      "pc": [
+        3,
+        9
+      ]
+    },
+    "usb": {
+      "assumptions": {
+        "count": 1,
+        "matched": true
+      },
+      "cycles": [
+        19,
+        19
+      ],
+      "entry": "Final input strobe fall to first SYNC",
+      "image": "usb",
+      "kind": "reply",
+      "pc": [
+        6,
+        13
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 468.278298,
+        "slow_1p08V_125C": 479.226066,
+        "typ_1p20V_25C": 472.385986
+      }
+    },
+    "usb_end": {
+      "assumptions": {
+        "count": 1,
+        "matched": true
+      },
+      "cycles": [
+        1352,
+        1484
+      ],
+      "entry": "Final input strobe fall to start of EOP",
+      "image": "usb",
+      "kind": "reply",
+      "pc": [
+        6,
+        386
+      ],
+      "upper_ns": {
+        "fast_1p32V_m40C": 29768.278298,
+        "slow_1p08V_125C": 29779.226066,
+        "typ_1p20V_25C": 29772.385986
+      }
+    }
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "blocks": {
+    "arbitration": {
+      "difference": "UNSAT",
+      "witnesses": [
+        0,
+        32,
+        1,
+        2,
+        4,
+        8,
+        17,
+        18,
+        20,
+        24,
+        33,
+        34,
+        36,
+        40
+      ]
+    },
+    "hierarchy": {
+      "top": 142,
+      "top/engines[0].core": 624,
+      "top/engines[0].core/sram_store.imem": "SRAM",
+      "top/engines[0].loader": 99,
+      "top/engines[1].core": 624,
+      "top/engines[1].core/sram_store.imem": "SRAM",
+      "top/engines[1].loader": 99,
+      "top/engines[2].core": 624,
+      "top/engines[2].core/sram_store.imem": "SRAM",
+      "top/engines[2].loader": 99,
+      "top/engines[3].core": 624,
+      "top/engines[3].core/sram_store.imem": "SRAM",
+      "top/engines[3].loader": 99,
+      "top/shared_memory": 10,
+      "top/shared_memory/dmem": "SRAM"
+    },
+    "loaders": {
+      "3210": "UNSAT",
+      "7654": "UNSAT",
+      "ba98": "UNSAT",
+      "fedc": "UNSAT"
+    },
+    "mutations": {
+      "bank-default": "SAT",
+      "clear-end": "SAT",
+      "data": "SAT",
+      "direction": "SAT",
+      "fault": "SAT",
+      "grant-init": "SAT",
+      "read-enable": "SAT",
+      "slot": "SAT"
+    }
+  },
+  "core": {
+    "formula": "all pre-states and inputs, one transition, two-state",
+    "negative_controls": {
+      "armed": {
+        "after": "else if (!edge_armed)",
+        "before": "else if (edge_armed)",
+        "constraints": "",
+        "difference": "SAT",
+        "word": "8100"
+      },
+      "host-read": {
+        "after": "program_read_valid ? ~instruction",
+        "before": "program_read_valid ? instruction",
+        "constraints": "",
+        "difference": "SAT",
+        "word": "dead"
+      },
+      "illegal": {
+        "after": "if (instruction[11:0] == 1) execution_fault;\n                            else begin",
+        "before": "if (instruction[11:0] != 0) execution_fault;\n                            else begin",
+        "constraints": "",
+        "difference": "SAT",
+        "word": "0002"
+      },
+      "pause-page": {
+        "after": "{1'b0, host_data}",
+        "before": "{pc_upper_page, host_data}",
+        "constraints": "",
+        "difference": "SAT",
+        "word": "d000"
+      },
+      "polynomial": {
+        "after": "16'ha003",
+        "before": "16'ha001",
+        "constraints": "",
+        "difference": "SAT",
+        "word": "4b05"
+      },
+      "stop-store": {
+        "after": "1 && !clear_program",
+        "before": "!stop && !clear_program",
+        "constraints": "-set-at 1 stop 1 -set-at 1 data_slot 1",
+        "difference": "SAT",
+        "word": "4e00"
+      },
+      "validity": {
+        "after": "program_valid[program_address] <= 1'b0",
+        "before": "program_valid[program_address] <= 1'b1",
+        "constraints": "",
+        "difference": "SAT",
+        "word": "0000"
+      },
+      "word-add": {
+        "after": "word_acc ^ {accumulator",
+        "before": "word_acc + {accumulator",
+        "constraints": "-set-at 1 decoding 1 -set-at 1 accumulator 0 -set-at 1 received 1 -set-at 1 word_acc 1",
+        "difference": "SAT",
+        "word": "4b04"
+      }
+    },
+    "opcode_groups": {
+      "0": {
+        "decode_witness": "SAT",
+        "difference": "UNSAT"
+      },
+      "1": {
+        "decode_witness": "SAT",
+        "difference": "UNSAT"
+      },
+      "2": {
+        "decode_witness": "SAT",
+        "difference": "UNSAT"
+      },
+      "3": {
+        "decode_witness": "SAT",
+        "difference": "UNSAT"
+      },
+      "4": {
+        "decode_witness": "SAT",
+        "difference": "UNSAT"
+      },
+      "5": {
+        "decode_witness": "SAT",
+        "difference": "UNSAT"
+      },
+      "6": {
+        "decode_witness": "SAT",
+        "difference": "UNSAT"
+      },
+      "7": {
+        "decode_witness": "SAT",
+        "difference": "UNSAT"
+      },
+      "8": {
+        "decode_witness": "SAT",
+        "difference": "UNSAT"
+      },
+      "9": {
+        "decode_witness": "SAT",
+        "difference": "UNSAT"
+      },
+      "a": {
+        "decode_witness": "SAT",
+        "difference": "UNSAT"
+      },
+      "b": {
+        "decode_witness": "SAT",
+        "difference": "UNSAT"
+      },
+      "c": {
+        "decode_witness": "SAT",
+        "difference": "UNSAT"
+      },
+      "d": {
+        "decode_witness": "SAT",
+        "difference": "UNSAT"
+      },
+      "e": {
+        "decode_witness": "SAT",
+        "difference": "UNSAT"
+      },
+      "f": {
+        "decode_witness": "SAT",
+        "difference": "UNSAT"
+      }
+    },
+    "sources": {
+      "src/flex_core.v": "789efacbf44d2e3ff11582a095cfdcbc270b65ddf800b597f26326e74430a278",
+      "src/imem.vh": "7493919d1a4bd669cb5a53b391182c907ae2679c2a95061687506549dce3a6db",
+      "test/build7_isa_proof/contract.vh": "5fc480b5c826db76c96029c04aeeada11ed617fd52ba1be0dbb4eb04865cca71",
+      "test/build7_isa_proof/prove.py": "7895099197cdc2a845b45d4585a524de9ea4a0cf20295a1fe46b1c7687205d6b",
+      "test/build7_isa_proof/step.sv": "3099cc7b796367bf94f1bb7db98301f3afd1f0592bbf3c48430dd5b6c97b2809"
+    }
+  },
+  "files": {
+    "src/flex_core.v": "789efacbf44d2e3ff11582a095cfdcbc270b65ddf800b597f26326e74430a278",
+    "src/flex_loader.v": "4db95f75833c462c280409747d881110bb2a7518555b1e417c86e4116a1bd96e",
+    "src/flex_top_6.v": "bfdd36eb58c992504663a2f395fcd244fae6c97b61cb651d732779e4cfaf9a04",
+    "src/imem.vh": "7493919d1a4bd669cb5a53b391182c907ae2679c2a95061687506549dce3a6db",
+    "src/shared_sram.v": "8478f0a44459649f2ff43475cbd59e1ecfd88d50a2f84fcd205802d5b9e967ac",
+    "test/build7_isa_proof/campaign.py": "a7cb073bf2b6570e5df7e4d44d5d4e765b2427ea86939bcd53e581ad99bda8f6",
+    "test/build7_isa_proof/contract.vh": "5fc480b5c826db76c96029c04aeeada11ed617fd52ba1be0dbb4eb04865cca71",
+    "test/build7_isa_proof/loader_contract.vh": "facd5c82b090e2b6a10b71aa76dbc6549c70a9468a8cc818b0594409a1b846a3",
+    "test/build7_isa_proof/prove.py": "7895099197cdc2a845b45d4585a524de9ea4a0cf20295a1fe46b1c7687205d6b",
+    "test/build7_isa_proof/step.sv": "3099cc7b796367bf94f1bb7db98301f3afd1f0592bbf3c48430dd5b6c97b2809",
+    "test/build7_isa_proof/survivors.py": "a86a128db3cdb962374095219d0fc6d8d38f2f8d3d0c6bff75f7324dc3668056",
+    "test/build7_whole/blocks.py": "b7ff100889a3d6928f164b7aa76efb9b6afa99d54dc211cf3f8461dcd3bbe122",
+    "test/build7_whole/chip.py": "233d049d5c8cf302ab661620f1044e43e53aad3f5540f8755c9003bca90c6f25",
+    "test/build7_whole/memory.vh": "2628a05421207691e82456aa9bb8e88bffda6a1dd384bdbbd43c11e1538fb8c2",
+    "test/build7_whole/run.py": "681c505cf134e9d8e18a147afd03cfe5a74dbdcf05dea55f5f7f1f5eada1508b"
+  },
+  "top": {
+    "comparison_sha256": "617fd16b2b4211b394cb07c944581e107843898c3b8327ee1e8c092007ee2407",
+    "external_input_bits": 19,
+    "external_output_bits": 24,
+    "instance_parameters": {
+      "engines[0].core": {
+        "module": "flex_core",
+        "parameters": {
+          "PROGRAM_ADDRESS_BITS": 9,
+          "SHARED_DATA": 1
+        }
+      },
+      "engines[0].loader": {
+        "module": "flex_loader",
+        "parameters": {
+          "DEFAULT_ROUTE": 47768,
+          "PROGRAM_ADDRESS_BITS": 9,
+          "QUAD": 1
+        }
+      },
+      "engines[1].core": {
+        "module": "flex_core",
+        "parameters": {
+          "PROGRAM_ADDRESS_BITS": 9,
+          "SHARED_DATA": 1
+        }
+      },
+      "engines[1].loader": {
+        "module": "flex_loader",
+        "parameters": {
+          "DEFAULT_ROUTE": 65244,
+          "PROGRAM_ADDRESS_BITS": 9,
+          "QUAD": 1
+        }
+      },
+      "engines[2].core": {
+        "module": "flex_core",
+        "parameters": {
+          "PROGRAM_ADDRESS_BITS": 9,
+          "SHARED_DATA": 1
+        }
+      },
+      "engines[2].loader": {
+        "module": "flex_loader",
+        "parameters": {
+          "DEFAULT_ROUTE": 12816,
+          "PROGRAM_ADDRESS_BITS": 9,
+          "QUAD": 1
+        }
+      },
+      "engines[3].core": {
+        "module": "flex_core",
+        "parameters": {
+          "PROGRAM_ADDRESS_BITS": 9,
+          "SHARED_DATA": 1
+        }
+      },
+      "engines[3].loader": {
+        "module": "flex_loader",
+        "parameters": {
+          "DEFAULT_ROUTE": 30292,
+          "PROGRAM_ADDRESS_BITS": 9,
+          "QUAD": 1
+        }
+      },
+      "shared_memory": {
+        "module": "shared_sram",
+        "parameters": {}
+      }
+    },
+    "leaf_input_bits": 534,
+    "leaf_output_bits": 596,
+    "mismatch": "UNSAT",
+    "mutations": {
+      "ack": {
+        "mismatch": "SAT",
+        "sha256": "8d08b2192e5d84bd51dc4494add65937bc976aeb276d68bac3c27510e105b3ae"
+      },
+      "active_route": {
+        "mismatch": "SAT",
+        "sha256": "43948cb662f58b23355994f10d07f7a33081fa428e2cd9ee4cd417d71550f238"
+      },
+      "async_permission": {
+        "mismatch": "SAT",
+        "sha256": "38dfc50612839e13bcfaf588efc822c4c8dea9b19008577eecb171d4b35a841e"
+      },
+      "bank_member": {
+        "mismatch": "SAT",
+        "sha256": "cd1f797b7350f79ab427fd56c68bf149d33e46de0d73f3881c589dee5a35c26d"
+      },
+      "bank_toggle": {
+        "mismatch": "SAT",
+        "sha256": "d196ce8f6b4717d4b0a70ff5af5e68caba3e4d4530cac0b6e606eca0398b5b7e"
+      },
+      "clock": {
+        "mismatch": "SAT",
+        "sha256": "cda65bd3e934b3a39bf2be8c0d7db40aa68ae1d8c2b75f7fa224d30ba831debc"
+      },
+      "commit": {
+        "mismatch": "SAT",
+        "sha256": "fbaaeb1d1d55fcaf14f7df6ae6ddda6b17e54ce0ef0ff47f77834f9a86bf00ea"
+      },
+      "drive": {
+        "mismatch": "SAT",
+        "sha256": "f1e8685c0b46520c2e13eb9c81f7f877128bffdadfcc80f9342ac700b97bf5b3"
+      },
+      "grant_permutation": {
+        "mismatch": "SAT",
+        "sha256": "7b996a082da57277e8067bc3437cb642b5ea4ecf34892bb04cbfa095a06158f6"
+      },
+      "loader_start": {
+        "mismatch": "SAT",
+        "sha256": "63395f70b921dbca8e462605de6774eaa01c60a0af0a374b9f031762f7975ae0"
+      },
+      "own_conflict": {
+        "mismatch": "SAT",
+        "sha256": "eebfbbe2449b2586407944c451e74865cd9836f0622612913d5751aff34f2c23"
+      },
+      "peer_conflict": {
+        "mismatch": "SAT",
+        "sha256": "062485a837a774fff5f4005263895e60451740da809aa31e1e3e1bd85ab8caff"
+      },
+      "request_stage": {
+        "mismatch": "SAT",
+        "sha256": "b8f54404d98b92cbe45e932b3e32a76f8ceb1fc0b154fccb9db04f25b31fd441"
+      },
+      "reset_stage": {
+        "mismatch": "SAT",
+        "sha256": "9e47859b5a798cd233f167382e0fac625c97d199a4d49bbe07d7cb41d10b94ce"
+      },
+      "shared_request": {
+        "mismatch": "SAT",
+        "sha256": "65c66fc31bb4bf96c15df844ec8763408c89322ecf01b4f6959cd9752b362394"
+      },
+      "status": {
+        "mismatch": "SAT",
+        "sha256": "7a3c47213c9126487a9263cd0d314b13c7aff8e6f58e6cf7471f715e2b679fc2"
+      }
+    },
+    "observed_bits": 713,
+    "scope": "Single top transition. Unconstrained FF state and leaf outputs. All leaf inputs, top outputs, FF D, clocks and asynchronous controls. Elaborated parameters and FF polarities checked structurally.",
+    "source_sha256": {
+      "flex_core.v": "789efacbf44d2e3ff11582a095cfdcbc270b65ddf800b597f26326e74430a278",
+      "flex_loader.v": "4db95f75833c462c280409747d881110bb2a7518555b1e417c86e4116a1bd96e",
+      "flex_top_6.v": "bfdd36eb58c992504663a2f395fcd244fae6c97b61cb651d732779e4cfaf9a04",
+      "imem.vh": "7493919d1a4bd669cb5a53b391182c907ae2679c2a95061687506549dce3a6db",
+      "shared_sram.v": "8478f0a44459649f2ff43475cbd59e1ecfd88d50a2f84fcd205802d5b9e967ac"
+    },
+    "state_bits": 142,
+    "state_words": {
+      "acknowledge": 1,
+      "bank": 1,
+      "host_bundle": 7,
+      "owner0": 32,
+      "owner1": 32,
+      "owner2": 32,
+      "owner3": 32,
+      "pad_permit": 1,
+      "request_meta": 1,
+      "request_sync": 1,
+      "reset_release": 2
+    },
+    "symbolic_bits": 757,
+    "witnesses": [
+      "host0",
+      "host1",
+      "host2",
+      "host3",
+      "change_bank",
+      "reset_while_enabled",
+      "disable_only",
+      "commit",
+      "conflict",
+      "driven"
+    ]
+  },
+  "yosys": "Yosys 0.69+75 (git sha1 f0b945f63-dirty, Release, Clang /usr/local/osxcross/target/bin/aarch64-apple-darwin25.5-clang++ 21.1.8)"
+}

@@ -1,0 +1,134 @@
+# Same pinned Tiny Tapeout tools; workspace files replace Actions artifacts.
+# Evidence stays in a draft release in this private repository.
+name: hosted single-job verification
+
+on:
+  workflow_dispatch:
+    inputs:
+      transport_only:
+        description: Test private release upload/download without building
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hosted-single-job-verification
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    # Required for evidence attachments. No PAT or repository setting change.
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v6
+        with:
+          submodules: recursive
+          persist-credentials: false
+
+      - name: Check source and private release transport
+        id: transport
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = stephenebert/buscraft
+          test "$(gh api "repos/$GITHUB_REPOSITORY" --jq .private)" = true
+          python3 tools/check_routing_submission.py
+          mkdir -p build/hosted-evidence
+          tag="hosted-flex-v3-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          python3 tools/package_hosted_evidence.py --probe
+          gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --draft --title "Hosted flex-v3 evidence $GITHUB_RUN_ID / $GITHUB_RUN_ATTEMPT" \
+            --notes 'Private build evidence. Completion and acceptance are recorded in the attached reports; this draft is not a submission release.'
+          gh release upload "$tag" build/hosted-evidence/transport-probe.json --repo "$GITHUB_REPOSITORY"
+          gh release download "$tag" --repo "$GITHUB_REPOSITORY" --pattern transport-probe.json --dir "$RUNNER_TEMP/release-probe"
+          cmp build/hosted-evidence/transport-probe.json "$RUNNER_TEMP/release-probe/transport-probe.json"
+          test "$(gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json isDraft --jq .isDraft)" = true
+
+      - name: Checkout pinned official actions
+        if: ${{ !inputs.transport_only }}
+        uses: actions/checkout@v6
+        with:
+          repository: TinyTapeout/tt-gds-action
+          ref: 3412659307918422f3f0727917cf9b499aaca588
+          path: build/official-action
+          persist-credentials: false
+
+      - name: Prepare reviewed workspace actions
+        if: ${{ !inputs.transport_only }}
+        run: python3 tools/prepare_hosted_actions.py --source build/official-action --output build/hosted-actions
+
+      - name: Build and package CMOS5L GDS
+        id: gds
+        if: ${{ !inputs.transport_only }}
+        uses: ./build/hosted-actions/gds
+        with:
+          pdk: ihp-sg13cmos5l
+          tools-ref: f6bf5c587fba4a4a8abd4c0a03234fccfbf6e61e
+          librelane-version: 3.1.0.dev3
+
+      - name: Check all final physical metrics
+        id: physical
+        if: ${{ !inputs.transport_only }}
+        run: python3 tools/check_physical_reports.py runs/wokwi
+
+      - name: Run official precheck on local package
+        id: precheck
+        if: ${{ !inputs.transport_only }}
+        uses: ./build/hosted-actions/precheck
+        with:
+          tools-ref: f6bf5c587fba4a4a8abd4c0a03234fccfbf6e61e
+
+      - name: Run official gate tests on local package
+        id: gates
+        if: ${{ !inputs.transport_only }}
+        uses: ./build/hosted-actions/gl_test
+
+      - name: Audit complete workspace evidence
+        id: audit
+        if: ${{ always() && !inputs.transport_only && steps.transport.outcome == 'success' }}
+        run: python3 tools/check_hosted_workspace.py --root . --expected-sha "$GITHUB_SHA" --output build/hosted-workspace-audit.json
+
+      - name: Preserve evidence including failed checks
+        id: evidence
+        if: ${{ always() && !inputs.transport_only && steps.transport.outcome == 'success' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVIDENCE_TAG: ${{ steps.transport.outputs.tag }}
+          HOSTED_STEPS: ${{ toJSON(steps) }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY" --jq .private)" = true
+          test "$(gh release view "$EVIDENCE_TAG" --repo "$GITHUB_REPOSITORY" --json isDraft --jq .isDraft)" = true
+          python3 tools/package_hosted_evidence.py
+          gh release upload "$EVIDENCE_TAG" build/hosted-evidence/hosted-evidence.tar.gz \
+            build/hosted-evidence/SHA256SUMS build/hosted-evidence/run-receipt.json --repo "$GITHUB_REPOSITORY"
+          gh release download "$EVIDENCE_TAG" --repo "$GITHUB_REPOSITORY" \
+            --pattern hosted-evidence.tar.gz --pattern SHA256SUMS --pattern run-receipt.json \
+            --dir "$RUNNER_TEMP/evidence-readback"
+          cd "$RUNNER_TEMP/evidence-readback"
+          sha256sum --check SHA256SUMS
+
+      - name: Require every stage
+        if: ${{ always() && !inputs.transport_only }}
+        env:
+          HOSTED_STEPS: ${{ toJSON(steps) }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          steps = json.loads(os.environ['HOSTED_STEPS'])
+          required = ('transport', 'gds', 'physical', 'precheck', 'gates', 'audit', 'evidence')
+          failed = [name for name in required if steps.get(name, {}).get('outcome') != 'success']
+          if failed:
+              raise SystemExit('Incomplete hosted verification: ' + ', '.join(failed))
+          print('All stages passed. Functional gate tests have no SDF delays; no silicon measurements.')
+          PY

@@ -1,0 +1,95 @@
+{
+  "alternate": false,
+  "clock_hz": 50000000,
+  "gates": {
+    "mutation_rejected": "unexpected checksum on frame 3",
+    "observations": {
+      "closing_fall_ns": 1819070,
+      "frames": [
+        {
+          "accepted": true,
+          "crc": 4,
+          "duration_ns": 624000,
+          "expected_crc": 4,
+          "payload": "ED5B90",
+          "start_ns": 10070,
+          "status": 0
+        },
+        {
+          "accepted": false,
+          "crc": 3,
+          "duration_ns": 594000,
+          "expected_crc": 2,
+          "payload": "C65B90",
+          "start_ns": 634070,
+          "status": 0
+        },
+        {
+          "accepted": true,
+          "crc": 2,
+          "duration_ns": 591000,
+          "expected_crc": 2,
+          "payload": "C65B90",
+          "start_ns": 1228070,
+          "status": 0
+        }
+      ],
+      "intervals": 27,
+      "low_pulses": 28,
+      "max_error_ns": 0,
+      "release_ns": 1834070,
+      "tick_ns": 3000
+    },
+    "pins_sha256": "244d66f551d18fd01879c5a78572c211b4501f520f1ece7eedc265ddcb99dba0",
+    "rows": 62
+  },
+  "image_sha256": "3438ec9d4b4e3b8b5936859e9a1d6c25be3e618468290f4dc6473e7ec48b49d8",
+  "netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "peer_sha256": "623c1aca080b2e139a8a7cf64121a6900598d5e00a3bffe6a679f0e943a7c769",
+  "role": "sent",
+  "rtl": {
+    "mutation_rejected": "unexpected checksum on frame 3",
+    "observations": {
+      "closing_fall_ns": 1819070,
+      "frames": [
+        {
+          "accepted": true,
+          "crc": 4,
+          "duration_ns": 624000,
+          "expected_crc": 4,
+          "payload": "ED5B90",
+          "start_ns": 10070,
+          "status": 0
+        },
+        {
+          "accepted": false,
+          "crc": 3,
+          "duration_ns": 594000,
+          "expected_crc": 2,
+          "payload": "C65B90",
+          "start_ns": 634070,
+          "status": 0
+        },
+        {
+          "accepted": true,
+          "crc": 2,
+          "duration_ns": 591000,
+          "expected_crc": 2,
+          "payload": "C65B90",
+          "start_ns": 1228070,
+          "status": 0
+        }
+      ],
+      "intervals": 27,
+      "low_pulses": 28,
+      "max_error_ns": 0,
+      "release_ns": 1834070,
+      "tick_ns": 3000
+    },
+    "pins_sha256": "244d66f551d18fd01879c5a78572c211b4501f520f1ece7eedc265ddcb99dba0",
+    "rows": 62
+  },
+  "sdf": false,
+  "simulator": "Icarus Verilog version 14.0 (devel) (s20260301-474-g5591c2dde-dirty)",
+  "words": 155
+}

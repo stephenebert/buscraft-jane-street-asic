@@ -1,0 +1,301 @@
+{
+  "status": "passed",
+  "hardware_profile": "flex-v2",
+  "engine": 1,
+  "report": [
+    {
+      "name": "timely_event_then_late_finish",
+      "loaded": {
+        "words_loaded": 64,
+        "board_identity_declared": "SIMULATED ETR SDK public-pin facade, no physical board",
+        "sdk_revision_declared": "d485c7a9986336024e35d790568fca33be1c5665",
+        "clock": "continuous_pwm",
+        "hardware_profile": "flex-v2",
+        "engine": 1,
+        "frequency_hz": 20000000,
+        "program_word_count": 64,
+        "program_sha256": "fee215578348fae1cc5ee0c1db98191991fe86dcd283ac923ccabd2405106e04"
+      },
+      "arm": {
+        "state": "armed",
+        "frequency_hz": 20000000,
+        "active_limit_us": 50000,
+        "status": 32,
+        "event_seen": false,
+        "board_identity": "SIMULATED ETR SDK public-pin facade, no physical board",
+        "sdk_revision": "d485c7a9986336024e35d790568fca33be1c5665",
+        "hardware_profile": "flex-v2",
+        "engine": 1,
+        "program_word_count": 64,
+        "program_sha256": "fee215578348fae1cc5ee0c1db98191991fe86dcd283ac923ccabd2405106e04"
+      },
+      "event": {
+        "state": "armed",
+        "elapsed_us": 1572,
+        "event_seen": true,
+        "p2_high": true,
+        "status": 32,
+        "frequency_hz": 20000000,
+        "event_elapsed_us": 1572,
+        "event_status": 32,
+        "p2_high_observed": true
+      },
+      "final": {
+        "state": "complete",
+        "event_seen": true,
+        "stimulus_valid": true,
+        "frequency_hz": 20000000,
+        "active_limit_us": 50000,
+        "elapsed_us": 61573,
+        "post_event_status": 128,
+        "board_identity": "SIMULATED ETR SDK public-pin facade, no physical board",
+        "sdk_revision": "d485c7a9986336024e35d790568fca33be1c5665",
+        "hardware_profile": "flex-v2",
+        "engine": 1,
+        "event_elapsed_us": 1572,
+        "event_status": 32,
+        "p2_high_observed": true,
+        "program_word_count": 64,
+        "program_sha256": "fee215578348fae1cc5ee0c1db98191991fe86dcd283ac923ccabd2405106e04"
+      },
+      "pins": {
+        "t_ps": 95670501000,
+        "clk": 0,
+        "rst_n": 0,
+        "ena": 1,
+        "ui_in": 60,
+        "uio_in": 48,
+        "uo_out": 0,
+        "uio_out": 0,
+        "uio_oe": 0,
+        "pwm": 0,
+        "edges": 1312538,
+        "pico_oe": 0
+      }
+    },
+    {
+      "name": "slow_host_no_event_watchdog",
+      "arm": {
+        "state": "armed",
+        "frequency_hz": 20000000,
+        "active_limit_us": 50000,
+        "status": 32,
+        "event_seen": false,
+        "board_identity": "SIMULATED ETR SDK public-pin facade, no physical board",
+        "sdk_revision": "d485c7a9986336024e35d790568fca33be1c5665",
+        "hardware_profile": "flex-v2",
+        "engine": 1,
+        "program_word_count": 64,
+        "program_sha256": "fee215578348fae1cc5ee0c1db98191991fe86dcd283ac923ccabd2405106e04"
+      },
+      "before": {
+        "t_ps": 129797251000,
+        "clk": 0,
+        "rst_n": 1,
+        "ena": 1,
+        "ui_in": 60,
+        "uio_in": 48,
+        "uo_out": 32,
+        "uio_out": 1,
+        "uio_oe": 64,
+        "pwm": 1,
+        "edges": 1394221,
+        "pico_oe": 0
+      },
+      "expired": {
+        "t_ps": 189797751000,
+        "clk": 0,
+        "rst_n": 1,
+        "ena": 1,
+        "ui_in": 60,
+        "uio_in": 48,
+        "uo_out": 128,
+        "uio_out": 1,
+        "uio_oe": 0,
+        "pwm": 1,
+        "edges": 2594231,
+        "pico_oe": 0
+      },
+      "result": {
+        "state": "invalid",
+        "event_seen": false,
+        "error": "no timely P2 observation before 50 ms deadline"
+      },
+      "pins": {
+        "t_ps": 189799751000,
+        "clk": 0,
+        "rst_n": 1,
+        "ena": 1,
+        "ui_in": 60,
+        "uio_in": 48,
+        "uo_out": 128,
+        "uio_out": 1,
+        "uio_oe": 0,
+        "pwm": 1,
+        "edges": 2594271,
+        "pico_oe": 0
+      }
+    },
+    {
+      "name": "changed_frequency_rejected",
+      "error": "continuous clock/reset ownership changed"
+    },
+    {
+      "name": "unloaded_arm_rejected_before_io"
+    },
+    {
+      "name": "continuous_ack_timeout",
+      "before": {
+        "t_ps": 253961251000,
+        "clk": 0,
+        "rst_n": 1,
+        "ena": 1,
+        "ui_in": 0,
+        "uio_in": 48,
+        "uo_out": 0,
+        "uio_out": 17,
+        "uio_oe": 0,
+        "pwm": 1,
+        "edges": 2675787,
+        "pico_oe": 0
+      },
+      "after": {
+        "t_ps": 254032751000,
+        "clk": 0,
+        "rst_n": 1,
+        "ena": 1,
+        "ui_in": 9,
+        "uio_in": 48,
+        "uo_out": 1,
+        "uio_out": 17,
+        "uio_oe": 0,
+        "pwm": 1,
+        "edges": 2677217,
+        "pico_oe": 0
+      },
+      "error": "loader failed: ACK timeout after 16 core clocks; link invalid; shared clock policy unchanged, no global reset issued; Pico release errors: []; explicitly close before a new startup"
+    },
+    {
+      "name": "json_arm_then_local_monitor_then_finish",
+      "responses": [
+        {
+          "id": 1,
+          "ok": true,
+          "result": {
+            "state": "loaded",
+            "hardware_profile": "flex-v2",
+            "engine": 1,
+            "board_identity": "SIMULATED ETR SDK public-pin facade, no physical board",
+            "sdk_revision": "d485c7a9986336024e35d790568fca33be1c5665",
+            "frequency_hz": 20000000,
+            "program_word_count": 64,
+            "program_sha256": "fee215578348fae1cc5ee0c1db98191991fe86dcd283ac923ccabd2405106e04"
+          }
+        },
+        {
+          "id": 2,
+          "ok": true,
+          "result": {
+            "state": "armed",
+            "frequency_hz": 20000000,
+            "active_limit_us": 50000,
+            "status": 32,
+            "event_seen": false,
+            "board_identity": "SIMULATED ETR SDK public-pin facade, no physical board",
+            "sdk_revision": "d485c7a9986336024e35d790568fca33be1c5665",
+            "hardware_profile": "flex-v2",
+            "engine": 1,
+            "program_word_count": 64,
+            "program_sha256": "fee215578348fae1cc5ee0c1db98191991fe86dcd283ac923ccabd2405106e04"
+          }
+        },
+        {
+          "id": 3,
+          "ok": true,
+          "result": {
+            "state": "complete",
+            "event_seen": true,
+            "stimulus_valid": true,
+            "frequency_hz": 20000000,
+            "active_limit_us": 50000,
+            "elapsed_us": 1574,
+            "post_event_status": 32,
+            "board_identity": "SIMULATED ETR SDK public-pin facade, no physical board",
+            "sdk_revision": "d485c7a9986336024e35d790568fca33be1c5665",
+            "hardware_profile": "flex-v2",
+            "engine": 1,
+            "event_elapsed_us": 1573,
+            "event_status": 32,
+            "p2_high_observed": true,
+            "program_word_count": 64,
+            "program_sha256": "fee215578348fae1cc5ee0c1db98191991fe86dcd283ac923ccabd2405106e04"
+          }
+        }
+      ],
+      "pins": {
+        "t_ps": 289705001000,
+        "clk": 0,
+        "rst_n": 0,
+        "ena": 1,
+        "ui_in": 60,
+        "uio_in": 32,
+        "uo_out": 0,
+        "uio_out": 0,
+        "uio_oe": 0,
+        "pwm": 0,
+        "edges": 2789765,
+        "pico_oe": 0
+      }
+    },
+    {
+      "name": "actual_pico_drive_released_peer_continues",
+      "peer": {
+        "engine": 0,
+        "words_loaded": 3,
+        "hardware_profile": "flex-v2"
+      },
+      "before": {
+        "t_ps": 320080751000,
+        "clk": 0,
+        "rst_n": 1,
+        "ena": 1,
+        "ui_in": 31,
+        "uio_in": 48,
+        "uo_out": 1,
+        "uio_out": 17,
+        "uio_oe": 1,
+        "pwm": 1,
+        "edges": 2796428,
+        "pico_oe": 128
+      },
+      "released": {
+        "t_ps": 320082001000,
+        "clk": 0,
+        "rst_n": 1,
+        "ena": 1,
+        "ui_in": 31,
+        "uio_in": 48,
+        "uo_out": 1,
+        "uio_out": 17,
+        "uio_oe": 1,
+        "pwm": 1,
+        "edges": 2796453,
+        "pico_oe": 0
+      },
+      "after": {
+        "t_ps": 320182501000,
+        "clk": 0,
+        "rst_n": 1,
+        "ena": 1,
+        "ui_in": 31,
+        "uio_in": 48,
+        "uo_out": 1,
+        "uio_out": 17,
+        "uio_oe": 1,
+        "pwm": 1,
+        "edges": 2798463,
+        "pico_oe": 0
+      }
+    }
+  ]
+}

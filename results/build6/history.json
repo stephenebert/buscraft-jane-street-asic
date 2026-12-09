@@ -1,0 +1,542 @@
+{
+  "hosted_run": "https://github.com/stephenebert/buscraft/actions/runs/47606329584",
+  "workflow_sha": "8c67d4f5e125fd1ad9d68d99d5c55915a255d552",
+  "functional_netlist_sha256": "9176ace2fe91cd1d73ce9142c52b5f1c22fcd08b3d3acf95a4e49a14b2c2f4cb",
+  "hosted_gds_sha256": "9bf5cdd869de6a142a79c35ace514aa373b9bd96078a4813f22e1b5b0cd43ffe",
+  "same_geometry": true,
+  "all_three_timing_views_equal_except_dates": true,
+  "all_historical_groups_executed": true,
+  "strictly_identical_across_all_tests": false,
+  "functional_groups": {
+    "jtag20": {
+      "scope": "applications",
+      "passed": true,
+      "state": "verified",
+      "count": 9,
+      "total": 9,
+      "receipt": "jtag20/verified.json",
+      "sha256": "8e214f1369a8784598cbbfd5bedd6a04801e78cef09b5b8371a4cb71dbcaf22b"
+    },
+    "jtag40": {
+      "scope": "applications",
+      "passed": true,
+      "state": "verified",
+      "count": 68,
+      "total": 68,
+      "receipt": "jtag40/verified.json",
+      "sha256": "d00a60682d7040ba391df552d31a1e323edd2e5cc9596dd66c5f32f8ef5a5280"
+    },
+    "spi20": {
+      "scope": "applications",
+      "passed": true,
+      "state": "verified",
+      "count": 55,
+      "total": 55,
+      "receipt": "spi20/verified.json",
+      "sha256": "ab36ef83f974da6e4a38349a3623eef09746b5992288c4fa360a6855a3c42e6a"
+    },
+    "spi40": {
+      "scope": "applications",
+      "passed": true,
+      "state": "verified",
+      "count": 9,
+      "total": 9,
+      "receipt": "spi40/verified.json",
+      "sha256": "429fa217b0cead83cf1fbd6ba66e735dcfe02e0ce35ecd539ae19cea04b59f99"
+    },
+    "checksum": {
+      "scope": "applications",
+      "passed": true,
+      "state": "verified",
+      "count": 28,
+      "total": 28,
+      "receipt": "checksum/verified.json",
+      "sha256": "ee61b78cee4af70aeac6182dae116e4a91303eaa84b226ab051c97867b45672d"
+    },
+    "replies": {
+      "scope": "applications",
+      "passed": true,
+      "state": "verified",
+      "count": 89,
+      "total": 89,
+      "receipt": "replies/verified.json",
+      "sha256": "5ac1eae8eee63391d29209fd499562642a3b41c7647507e4d5531611e26abefd"
+    },
+    "prearmed": {
+      "scope": "applications",
+      "passed": true,
+      "state": "verified",
+      "count": 28,
+      "total": 28,
+      "receipt": "prearmed/verified.json",
+      "sha256": "10f34c276ad1164f19edf32d4e3508f4fbd4151581c8e306cbe09895df1a1853"
+    },
+    "gpio_schedules": {
+      "scope": "applications",
+      "passed": false,
+      "state": "complete-with-difference",
+      "count": 52,
+      "total": 53,
+      "receipt": "gpio_schedules/verified.json",
+      "sha256": "8683324625fab68d51a0df2b12ee7ceefa9fe69414ae629f6af977d6be7f878a",
+      "error": "1 coincident-edge mismatch out of 53",
+      "reviewed": 53
+    },
+    "mcp_pins": {
+      "scope": "applications",
+      "passed": true,
+      "state": "verified",
+      "count": 39,
+      "total": 39,
+      "receipt": "mcp_pins/verified.json",
+      "sha256": "d0f208bd0888900824941a2104c898aac5312c509fa76d008f4e4457099c16d4"
+    },
+    "sensor_history": {
+      "scope": "applications",
+      "passed": true,
+      "state": "verified",
+      "count": 32,
+      "total": 32,
+      "receipt": "sensor_history/verified.json",
+      "sha256": "c83f0518c914d3b265418994838fdfe20c08a1d96f682b1d14deec6bf2299562"
+    },
+    "triggers": {
+      "scope": "applications",
+      "passed": true,
+      "state": "verified",
+      "count": 1920,
+      "total": 1920,
+      "receipt": "triggers/verified.json",
+      "sha256": "dd38c520a600ae7d8392dd118b9f1198715e549b6ee737913054364cbafe3cea"
+    },
+    "phase": {
+      "scope": "applications",
+      "passed": true,
+      "state": "verified",
+      "count": 3,
+      "total": 3,
+      "receipt": "phase/verified.json",
+      "sha256": "3a956f26c724354da974e25a92139c5ecad56781d082379830140d401caf88b6"
+    },
+    "profiles": {
+      "scope": "applications",
+      "passed": true,
+      "state": "verified",
+      "count": 70,
+      "total": 70,
+      "receipt": "profiles/qualified.json",
+      "sha256": "3136916444bb01ea28a19f25675a922da94819c0059696c8a56afce2b8f0f5e5"
+    },
+    "keyboard": {
+      "scope": "applications",
+      "passed": true,
+      "state": "verified",
+      "count": 56,
+      "total": 56,
+      "receipt": "keyboard/replay-receipt.json",
+      "sha256": "572616d95f5a1fe52af5ee98d96ae34a489daaf7c571356ba3d20e0120e45ef2"
+    },
+    "modbus-fc03": {
+      "scope": "applications",
+      "passed": true,
+      "state": "verified",
+      "count": 9,
+      "total": 9,
+      "receipt": "modbus-fc03/replay-receipt.json",
+      "sha256": "b73b71cc9480cfd20f15b48bad1c43ee0a6f61ab42820bada8b513e727d8b85e"
+    },
+    "smbus": {
+      "scope": "applications",
+      "passed": true,
+      "state": "verified",
+      "count": 106,
+      "total": 106,
+      "receipt": "smbus/replay-receipt.json",
+      "sha256": "95189272ff625fa8735a644b4b6576b617335bcecfd057738350eea08efdae12"
+    },
+    "capacity": {
+      "scope": "applications",
+      "passed": true,
+      "state": "verified",
+      "count": 132,
+      "total": 132,
+      "receipt": "capacity/replay-receipt.json",
+      "sha256": "714e425dadb12239e21a7478df0ddc90c9e0ca91f876ea94dee1d433c26d4664"
+    },
+    "capacity7": {
+      "scope": "applications",
+      "passed": true,
+      "state": "verified",
+      "count": 128,
+      "total": 128,
+      "receipt": "capacity7/replay-receipt.json",
+      "sha256": "2a1744b506c41099449ee0e01b3c3c34b2d1af3c1ad273837bdfefaf1cd49c7d"
+    },
+    "modbus": {
+      "scope": "applications",
+      "passed": true,
+      "state": "verified",
+      "count": 4,
+      "total": 4,
+      "receipt": "modbus/replay-receipt.json",
+      "sha256": "af6f0f3d7bcb82d9ab5b70599760f4be664a28eae341bb21f111952e028c1814"
+    },
+    "diagnostic": {
+      "scope": "supplement",
+      "passed": true,
+      "state": "verified",
+      "count": 33,
+      "total": 33,
+      "receipt": "diagnostic/verified.json",
+      "sha256": "5e10c0e0be14d0d27371d5619698aafa436592e7ed52ce51e6251d17e3c21182"
+    },
+    "idle-drain": {
+      "scope": "supplement",
+      "passed": true,
+      "state": "verified",
+      "count": 3,
+      "total": 3,
+      "receipt": "idle-drain/verified.json",
+      "sha256": "7f739e8f62711de2f94f5a4913934c4c64c6647dd1cdb073201d55af06b2a7f1"
+    }
+  },
+  "linux_outcomes": {
+    "hx711": {
+      "qualified_boots": 5,
+      "readings_and_alarms": {
+        "gates-full-nominal": {
+          "codes": [
+            9581654,
+            9581654,
+            6407047,
+            6407047,
+            9581654
+          ],
+          "alarmed_wire_frames": [],
+          "sha256": "8586db08d9d78beb7a0fe3343807db034cf7ec5ce99063b5a66edf324fb8f59d"
+        },
+        "gates-full-stale": {
+          "codes": [
+            9581654,
+            9581654,
+            9581654,
+            9581654,
+            9581654
+          ],
+          "alarmed_wire_frames": [
+            4,
+            5,
+            6
+          ],
+          "sha256": "c0f2f2e74afef82a12fda18a96413879eaeb1008bbb92ff3a1ea22487004ce7c"
+        },
+        "gates-short-one-shot": {
+          "codes": [
+            9581654,
+            9581654,
+            9581654,
+            6407047,
+            9581654
+          ],
+          "alarmed_wire_frames": [
+            4
+          ],
+          "sha256": "37ddeb6dda661d2449cc9bb1c5cf6c16e014ca5c79abae0fc3d4c4c0225f1b43"
+        },
+        "gates-short-nominal": {
+          "codes": [
+            9581654,
+            9581654,
+            6407047,
+            6407047,
+            9581654
+          ],
+          "alarmed_wire_frames": [],
+          "sha256": "a5502973fcb43a7dde0302e3964023391047bc8fe0d3e6d15e3c1ff33d43ae4e"
+        },
+        "gates-short-stale": {
+          "codes": [
+            9581654,
+            9581654,
+            9581654,
+            9581654,
+            9581654
+          ],
+          "alarmed_wire_frames": [
+            4,
+            5,
+            6
+          ],
+          "sha256": "c65943cf32a347ef25940e05e2635f9d07a3dba04f6237560a1078575200cad8"
+        }
+      }
+    },
+    "sht4x": {
+      "qualified_boots": 2,
+      "frozen_pin_matches": 2,
+      "software": {
+        "driver": {
+          "software": [
+            {
+              "label": "initial-temperature",
+              "errno": 0,
+              "value": 21308,
+              "guest_monotonic_ms": 547448
+            },
+            {
+              "label": "initial-humidity-cached",
+              "errno": 0,
+              "value": 64312,
+              "guest_monotonic_ms": 547538
+            },
+            {
+              "label": "malformed-crc",
+              "errno": 5,
+              "value": null,
+              "guest_monotonic_ms": 1031191
+            },
+            {
+              "label": "unexpected-value",
+              "errno": 0,
+              "value": 21992,
+              "guest_monotonic_ms": 1497417
+            },
+            {
+              "label": "recovered-temperature",
+              "errno": 0,
+              "value": 26093,
+              "guest_monotonic_ms": 1865198
+            },
+            {
+              "label": "recovered-humidity-cached",
+              "errno": 0,
+              "value": 64312,
+              "guest_monotonic_ms": 1865263
+            }
+          ],
+          "matches_frozen_pins": true,
+          "receipt_sha256": "0eb050fc5393a14c0781b61a53eefbe42dcc6aec872d04dc798e4968bf4b86cc"
+        },
+        "i2c-tools": {
+          "software": [
+            {
+              "label": "good",
+              "exit_status": 0,
+              "printed_bytes": [
+                97,
+                0,
+                32,
+                144,
+                0,
+                204
+              ]
+            },
+            {
+              "label": "crc-fault",
+              "exit_status": 0,
+              "printed_bytes": [
+                97,
+                0,
+                33,
+                144,
+                0,
+                204
+              ]
+            },
+            {
+              "label": "unexpected-value",
+              "exit_status": 0,
+              "printed_bytes": [
+                98,
+                0,
+                13,
+                144,
+                0,
+                204
+              ]
+            },
+            {
+              "label": "recovery",
+              "exit_status": 0,
+              "printed_bytes": [
+                104,
+                0,
+                227,
+                144,
+                0,
+                204
+              ]
+            }
+          ],
+          "matches_frozen_pins": true,
+          "receipt_sha256": "1bb7a402885bce2fe0dc7abed059c0fb1426920799c32121c07f3b3240525dd9"
+        }
+      }
+    },
+    "max31855": {
+      "qualified_boots": 5,
+      "files_identical": 25,
+      "observer_controls": 3,
+      "cases": [
+        "extra-0",
+        "extra-1",
+        "extra-7",
+        "missing-arm-control",
+        "no-advance-control"
+      ]
+    },
+    "delay": {
+      "qualified_boots": 84,
+      "pairs": 42,
+      "detected_controls": 4,
+      "display_prediction_discrepancies": 78,
+      "frames": 672,
+      "samples": 21504,
+      "uart_frames": 12684,
+      "idle_intervals": 672,
+      "boots": 84,
+      "paused_synchronous_guest_requests": 672
+    },
+    "prearmed": {
+      "qualified_boots": 2,
+      "queries": 2000,
+      "events": {
+        "none": 0,
+        "pulse": 1
+      },
+      "strict_captures": 3,
+      "pulse_poll_shift_ps": 5000000,
+      "same_input_controls": [
+        "fresh-rtl",
+        "archive-gates"
+      ]
+    },
+    "i2c20": {
+      "qualified_boots": 5,
+      "captures_identical_to_6x4": 10,
+      "audited_controls": 44,
+      "stale_rejection": 1
+    },
+    "i2c40": {
+      "qualified_boots": 5,
+      "uart_frames_per_busy_boot": [
+        781,
+        781,
+        781,
+        781,
+        781
+      ],
+      "negative_controls": 3,
+      "altered_observations_rejected": 44,
+      "stale_rejection": 1,
+      "incomplete_qmp_startups": 2
+    },
+    "mcp": {
+      "qualified_boots": 28,
+      "historical_read_completed": true,
+      "strict_matches": 22,
+      "independent_rtl_replays": 6,
+      "requests": 6770
+    },
+    "mcp-blocked": {
+      "qualified_boots": 11,
+      "historical_read_completed": false,
+      "strict_matches": 11,
+      "independent_rtl_replays": 0,
+      "requests": 2850
+    },
+    "gpio": {
+      "qualified_boots": 53,
+      "attempts": 53,
+      "unsuccessful_attempts": 0,
+      "known_driver_misses": [
+        "abi/capture_fix-v2-low-both-1500us",
+        "abi/capture_fix-v2-low-both-1800us"
+      ],
+      "busy_matches": 46,
+      "isolated_matches": 53,
+      "rtl_replays": 7
+    }
+  },
+  "gpio_exception": {
+    "strict_same_input_passed": false,
+    "exception": "clock/edge_snapshot-40mhz-phase12p5-v2-low-both-1500us",
+    "shift_ps": 25000,
+    "same_application_outcome": true,
+    "independent_gate_reproduction": true,
+    "archived_busy_bytes_equal": 46,
+    "archived_isolated_bytes_equal": 53,
+    "changed_requests_reproduced_on_rtl": 6,
+    "details": "gpio/trace-comparison.json"
+  },
+  "pin_difference": "A coincident I2C input and core rising edge in one 40 MHz GPIO recording changed the event pulse time by 25 ns. Both off-edge controls reproduce matching RTL and gate waveforms. The original mismatch is retained.",
+  "loader_engines": 4,
+  "eeprom_native_driver_cases": 18,
+  "prior_driver_timer_delta_ms": {
+    "normal_sleep_fixed": [
+      2,
+      3
+    ],
+    "normal_sleep_old": [
+      2,
+      3
+    ]
+  },
+  "timing_comparison": "draw/route03/HOSTED.md",
+  "hosted_prechecks": 10,
+  "verified_unchanged_fallback": true,
+  "timing": {
+    "fast_1p32V_m40C": {
+      "deadline_margin_ns": 2.8482099999999946,
+      "hold_slack_ns": 0.07916145740756922,
+      "input_output_slacks_ns": {
+        "input": 14.927168,
+        "output": 12.921042
+      },
+      "response_bound_ns": 97.15179,
+      "setup_slack_ns": 2.825918246060734
+    },
+    "slow_1p08V_125C": {
+      "deadline_margin_ns": 0.47799899999999695,
+      "hold_slack_ns": 0.6779959008344325,
+      "input_output_slacks_ns": {
+        "input": 14.975037,
+        "output": 10.502962
+      },
+      "response_bound_ns": 99.522001,
+      "setup_slack_ns": 0.31826009395373633
+    },
+    "typ_1p20V_25C": {
+      "deadline_margin_ns": 1.9878459999999905,
+      "hold_slack_ns": 0.28856473582964026,
+      "input_output_slacks_ns": {
+        "input": 14.940487,
+        "output": 12.047359
+      },
+      "response_bound_ns": 98.01215400000001,
+      "setup_slack_ns": 1.9209718803814593
+    }
+  },
+  "files": {
+    "linux/verified.json": "1a6b83718d544d7427933040301823b566c89e3f42777c9d368217965e0840a2",
+    "linux/gpio/trace-comparison.json": "5de495f4d7932d721378f3b5ac3b882e70780031fa95392dd9f17f140a8eed0c",
+    "protocols/verified.json": "ad79dc7373136074f85cd6252c1550051177286b756d4ea645254e7a265190e3",
+    "protocols/results/gpio-phase/verified.json": "5d9cbaae91e9465a75e00e34514973ad9c833d2fc7654e04af0167baf0b71dd8",
+    "eeprom/verified.json": "5e25aa129965a059f7f9abb39e03d632d9bfa07d752a91acb78f2e9c69873319",
+    "loader/verified.json": "725eb5f155c7bcdc1ccbe136c997ccdc888d9d1e54a5e4f6c79177f2e7264dd3",
+    "draw/route03/modbus/paired.json": "97a052eba0baadb4b1ca7e25e566dab4f441966af3a6f21db87013413b1bda99",
+    "draw/route03/speed/verified.json": "5e3f6a7a225b4ffe092578bd2811b788115ed124613ee3bdad70f472e8f9c016",
+    "draw/route03/trial/verified.json": "fc89e3b76760d936f5a75e79a325a919e4fff7dec543144e7944ad79d9c5ec0b",
+    "draw/route03/Build6-serial-draw-replay.zip": "340b6682fda80c36cfe9d505384ebd9ca4f1f764cc338b507a1df0c6c21093c0",
+    "linux/Buscraft-Build6-Linux-recordings.zip": "d997bc239d5b9e612da3b2102d815648f827bf2b2268cb6fbeaec5c39baf59c1",
+    "../hosted/attempt-02/physical-stream-comparison.json": "f58fb12d228ca65e3d7a60962ddbb18e8454e114384c97989a527b5a843a24d4",
+    "../hosted/attempt-02/physical-signoff-audit.json": "b61dc12edcc9d814a43f2214a823ecfd01882c6ed1048e30d5d94cbae9b6f1c4",
+    "linux/hosted-identity.json": "d7b00046a131cc1f360dbe99fc0f1feb81a94fa0eccfb36884716c744518d25c",
+    "protocols/hosted-identity.json": "8e4e667c78041716f1c9377f909bc611bcc27691551582f4f9e35b6d6c29ac77",
+    "draw/hosted-47606329584/receipt.json": "aac741025df72430a8fb3f01eaf79547ee7588f710d07f50eff4fc3e127bce5e",
+    "draw/route03/Build6-hosted-serial-draw-replay.zip": "3b3a7289cf0b36b5b3359889027bf813531bd551b4017701924026c3908c5974",
+    "draw/route03/HOSTED.md": "1ed19ec014f2c3db1d98edb1acc0a6fe7089cdee987adc8c989ba4184c6fba70",
+    "../hosted/attempt-02/verified.json": "2cc27600e57ec4d4302d0fc0dc7cd0f19350691a35e53690a59846317b5cb774",
+    "../hosted/after-attempt-02.json": "1b35fb29b76b26f8aff94d3b2d9b65f6850602fa53c9abe707488012dedd60db"
+  }
+}

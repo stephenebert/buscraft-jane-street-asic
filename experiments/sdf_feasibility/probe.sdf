@@ -1,0 +1,4 @@
+(DELAYFILE (SDFVERSION "3.0") (DESIGN "tb") (DATE "2026-10-02") (VENDOR "probe") (PROGRAM "probe") (VERSION "1") (DIVIDER .) (TIMESCALE 1ns)
+(CELL (CELLTYPE "sg13cmos5l_buf_1") (INSTANCE u_buf) (DELAY (ABSOLUTE (IOPATH A X (3:3:3) (3:3:3)))))
+(CELL (CELLTYPE "sg13cmos5l_dfrbp_1") (INSTANCE u_ff) (DELAY (ABSOLUTE (IOPATH (posedge CLK) Q (2:2:2) (2:2:2)) (IOPATH (negedge RESET_B) Q (2:2:2) (2:2:2)))) (TIMINGCHECK (SETUPHOLD (posedge D) (posedge CLK) (10:10:10) (10:10:10)) (SETUPHOLD (negedge D) (posedge CLK) (10:10:10) (10:10:10)) (RECREM (posedge RESET_B) (posedge CLK) (10:10:10) (10:10:10))))
+)

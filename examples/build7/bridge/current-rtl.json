@@ -1,0 +1,131 @@
+{
+  "clock_hz": 50000000,
+  "design": "RTL",
+  "sources_sha256": {
+    "RM_IHPSG13_1P_core_behavioral_bm_bist.v": "d0a6258f8e9c93d1d5b1f78c0a1d66f30d28b1ad8037e5e07f53d1a4e3670b12",
+    "RM_IHPSG13_1P_512x16_c2_bm_bist.v": "fc8a03068bc692d3db8e836446b0376a7bbf97ef1cbfda8fd1f29d77255eba01",
+    "flex_core.v": "789efacbf44d2e3ff11582a095cfdcbc270b65ddf800b597f26326e74430a278",
+    "flex_loader.v": "4db95f75833c462c280409747d881110bb2a7518555b1e417c86e4116a1bd96e",
+    "shared_sram.v": "8478f0a44459649f2ff43475cbd59e1ecfd88d50a2f84fcd205802d5b9e967ac",
+    "flex_top_6.v": "bfdd36eb58c992504663a2f395fcd244fae6c97b61cb651d732779e4cfaf9a04",
+    "parallel_tb.sv": "0545594a7cd2f9ced57dc21f1d58cf6d0623088137181bf1e5830bf594993cee",
+    "loader_tasks.vh": "de1a95e2a278dd7e83bce3975d0e4d045861162ab314e10803c958eb11b26e12"
+  },
+  "image_words": {
+    "healthy": [
+      53,
+      72,
+      54,
+      31
+    ],
+    "stale": [
+      53,
+      72,
+      54,
+      31
+    ],
+    "wrong-address": [
+      53,
+      72,
+      54,
+      31
+    ]
+  },
+  "captured_sha256": {
+    "healthy/e0.hex": "4a1c30170e361e5c46248fe04f829cba4d2461db38315b5345326ce3b09ec3e7",
+    "healthy/e1.hex": "99ecd95e4c85541afa96aac40712e5fd4087eedbe539552fce7b1869ed072ebc",
+    "healthy/e2.hex": "c2c23fed2c0932fd4cf58de89281427c8af423eb4432ccdf8c0c823dfaa8183d",
+    "healthy/e3.hex": "8c1eabefd55a42f042b1c905a0ad3a1ba62539275b0ae297c6dc3aecd16b251c",
+    "healthy/pins.csv": "ac80b388bcd63412af85025f43e3582399507b73f69424107522db70055abcea",
+    "healthy/requests.hex": "31038a92cfa8fdb734bc55fbc84358297ffdbdd41cf19268338ffcfbfce11cec",
+    "stale/e0.hex": "366e0477d2fdf26d9b4d803ec260d55a99487103dad4bcf27676b9abf326005c",
+    "stale/e1.hex": "99ecd95e4c85541afa96aac40712e5fd4087eedbe539552fce7b1869ed072ebc",
+    "stale/e2.hex": "c2c23fed2c0932fd4cf58de89281427c8af423eb4432ccdf8c0c823dfaa8183d",
+    "stale/e3.hex": "8c1eabefd55a42f042b1c905a0ad3a1ba62539275b0ae297c6dc3aecd16b251c",
+    "stale/pins.csv": "f61b23090f4ce1a9ab66744c5f80ebb507f03a67921a92b375c03aa4fbe332d6",
+    "stale/requests.hex": "31038a92cfa8fdb734bc55fbc84358297ffdbdd41cf19268338ffcfbfce11cec",
+    "wrong-address/e0.hex": "4a1c30170e361e5c46248fe04f829cba4d2461db38315b5345326ce3b09ec3e7",
+    "wrong-address/e1.hex": "99ecd95e4c85541afa96aac40712e5fd4087eedbe539552fce7b1869ed072ebc",
+    "wrong-address/e2.hex": "c2c23fed2c0932fd4cf58de89281427c8af423eb4432ccdf8c0c823dfaa8183d",
+    "wrong-address/e3.hex": "4a572a61f41a955cc9f5988069dccd9e4998ce1354e5b27dfb78d6a5e8078438",
+    "wrong-address/pins.csv": "ef9361ea387b82418ed634ade1dd99275f5b25b6196cbb1b5b6c968f7729763a",
+    "wrong-address/requests.hex": "31038a92cfa8fdb734bc55fbc84358297ffdbdd41cf19268338ffcfbfce11cec"
+  },
+  "decoded": {
+    "healthy": {
+      "hx711_words": [
+        "923456",
+        "923456",
+        "923456",
+        "61c387",
+        "61c387",
+        "61c387",
+        "923456"
+      ],
+      "alarm_intervals_cycles": [],
+      "spi_requests": "c7 35 80 01 55 aa 00 96 ff 7f f0 0f 42 18",
+      "spi_crc": "5b 8b 89 07 ac 5f 00 eb f3 7a de 2d c9 48",
+      "uart_bytes": "c7 5b 35 8b 80 89 01 07 55 ac aa 5f 00 00 96 eb ff f3 7f 7a f0 de 0f 2d 42 c9 18 48",
+      "uart_mismatched_pairs": [],
+      "spi_reply_samples_during_alarm_and_uart_cycles": []
+    },
+    "stale": {
+      "hx711_words": [
+        "923456",
+        "923456",
+        "923456",
+        "923456",
+        "61c387",
+        "61c387",
+        "923456"
+      ],
+      "alarm_intervals_cycles": [
+        [
+          32386,
+          32629
+        ]
+      ],
+      "spi_requests": "c7 35 80 01 55 aa 00 96 ff 7f f0 0f 42 18",
+      "spi_crc": "5b 8b 89 07 ac 5f 00 eb f3 7a de 2d c9 48",
+      "uart_bytes": "c7 5b 35 8b 80 89 01 07 55 ac aa 5f 00 00 96 eb ff f3 7f 7a f0 de 0f 2d 42 c9 18 48",
+      "uart_mismatched_pairs": [],
+      "spi_reply_samples_during_alarm_and_uart_cycles": [
+        32428,
+        32478,
+        32528,
+        32578
+      ]
+    },
+    "wrong-address": {
+      "hx711_words": [
+        "923456",
+        "923456",
+        "923456",
+        "61c387",
+        "61c387",
+        "61c387",
+        "923456"
+      ],
+      "alarm_intervals_cycles": [],
+      "spi_requests": "c7 35 80 01 55 aa 00 96 ff 7f f0 0f 42 18",
+      "spi_crc": "5b 8b 89 07 ac 5f 00 eb f3 7a de 2d c9 48",
+      "uart_bytes": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+      "uart_mismatched_pairs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "spi_reply_samples_during_alarm_and_uart_cycles": []
+    }
+  }
+}

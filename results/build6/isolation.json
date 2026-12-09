@@ -1,0 +1,4619 @@
+{
+  "totals": {
+    "rtl": {
+      "runs": 4,
+      "fault_runs": 3,
+      "overlapping_rounds": 12,
+      "bus_outcomes": 36,
+      "isolated_rejections": 3,
+      "healthy_peers_matched": 6,
+      "matched_edges": 2118,
+      "matched_challenge_edges": 720,
+      "faulted_buses_recovered": 3,
+      "minimum_challenge_overlap_ps": 81515625,
+      "mutations_rejected": 34
+    },
+    "control": {
+      "runs": 4,
+      "fault_runs": 3,
+      "overlapping_rounds": 12,
+      "bus_outcomes": 36,
+      "isolated_rejections": 3,
+      "healthy_peers_matched": 6,
+      "matched_edges": 2118,
+      "matched_challenge_edges": 720,
+      "faulted_buses_recovered": 3,
+      "minimum_challenge_overlap_ps": 81515625,
+      "mutations_rejected": 34
+    },
+    "fast": {
+      "runs": 4,
+      "fault_runs": 3,
+      "overlapping_rounds": 12,
+      "bus_outcomes": 36,
+      "isolated_rejections": 3,
+      "healthy_peers_matched": 6,
+      "matched_edges": 2118,
+      "matched_challenge_edges": 720,
+      "faulted_buses_recovered": 3,
+      "minimum_challenge_overlap_ps": 81515625,
+      "mutations_rejected": 34
+    },
+    "typ": {
+      "runs": 4,
+      "fault_runs": 3,
+      "overlapping_rounds": 12,
+      "bus_outcomes": 36,
+      "isolated_rejections": 3,
+      "healthy_peers_matched": 6,
+      "matched_edges": 2118,
+      "matched_challenge_edges": 720,
+      "faulted_buses_recovered": 3,
+      "minimum_challenge_overlap_ps": 81515625,
+      "mutations_rejected": 34
+    },
+    "slow": {
+      "runs": 4,
+      "fault_runs": 3,
+      "overlapping_rounds": 12,
+      "bus_outcomes": 36,
+      "isolated_rejections": 3,
+      "healthy_peers_matched": 6,
+      "matched_edges": 2118,
+      "matched_challenge_edges": 720,
+      "faulted_buses_recovered": 3,
+      "minimum_challenge_overlap_ps": 81515625,
+      "mutations_rejected": 34
+    }
+  },
+  "recordings": {
+    "rtl": {
+      "clean": {
+        "rounds": {
+          "valid": {
+            "can": {
+              "start_ps": 1536000000,
+              "end_ps": 1912000000,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                1896000000,
+                1904000000
+              ],
+              "sample_ps": 1900000000,
+              "ack_low_ps": [
+                1896387500,
+                1903712500
+              ],
+              "before_sample_ps": 3612500,
+              "after_sample_ps": 3712500,
+              "leading_guard_ps": 387500,
+              "trailing_guard_ps": 287500
+            },
+            "lin": {
+              "start_ps": 50000000,
+              "end_ps": 3417862500,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                1821337500,
+                2342137500,
+                2897112500
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966667
+            },
+            "smbus": {
+              "start_ps": 1422500000,
+              "end_ps": 2082500000,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7337500,
+              "min_after_sample_ps": 2587500,
+              "min_before_scl_rise_ps": 4837500,
+              "min_after_scl_fall_ps": 87500,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 7325000,
+            "drive_intervals_ps": [
+              [
+                1896387500,
+                1903712500
+              ]
+            ]
+          },
+          "challenge": {
+            "can": {
+              "start_ps": 5286003125,
+              "end_ps": 5662003125,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                5646003125,
+                5654003125
+              ],
+              "sample_ps": 5650003125,
+              "ack_low_ps": [
+                5646387500,
+                5653712500
+              ],
+              "before_sample_ps": 3615625,
+              "after_sample_ps": 3709375,
+              "leading_guard_ps": 384375,
+              "trailing_guard_ps": 290625
+            },
+            "lin": {
+              "start_ps": 3800009375,
+              "end_ps": 7167862500,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                5571337500,
+                6092137500,
+                6647112500
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966667
+            },
+            "smbus": {
+              "start_ps": 5172518750,
+              "end_ps": 5832518750,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7331250,
+              "min_after_sample_ps": 2593750,
+              "min_before_scl_rise_ps": 4831250,
+              "min_after_scl_fall_ps": 93750,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 7325000,
+            "drive_intervals_ps": [
+              [
+                5646387500,
+                5653712500
+              ]
+            ]
+          },
+          "recovery": {
+            "can": {
+              "start_ps": 8981981250,
+              "end_ps": 9381981250,
+              "id": 1855,
+              "data": 255,
+              "crc15": 32372,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                9365981250,
+                9373981250
+              ],
+              "sample_ps": 9369981250,
+              "ack_low_ps": [
+                9366362500,
+                9373687500
+              ],
+              "before_sample_ps": 3618750,
+              "after_sample_ps": 3706250,
+              "leading_guard_ps": 381250,
+              "trailing_guard_ps": 293750
+            },
+            "lin": {
+              "start_ps": 7530006250,
+              "end_ps": 10906587500,
+              "pid": 97,
+              "reply": [
+                192,
+                93,
+                128
+              ],
+              "byte_starts_ps": [
+                9301362500,
+                9822162500,
+                10385837500
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966667
+            },
+            "smbus": {
+              "start_ps": 9060021875,
+              "end_ps": 9720021875,
+              "bytes": [
+                84,
+                126,
+                22,
+                77,
+                85,
+                20,
+                77
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7334375,
+              "min_after_sample_ps": 2590625,
+              "min_before_scl_rise_ps": 4834375,
+              "min_after_scl_fall_ps": 90625,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 321959375,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          }
+        },
+        "mutations_rejected": {
+          "challenge lost CAN ACK": "CAN ACK decision",
+          "challenge lost LIN reply": "LIN early or missing drive",
+          "challenge wrong SMBus command ACK": "SMBus ACK decision",
+          "recovery lost CAN ACK": "CAN ACK decision",
+          "recovery lost LIN reply": "LIN early or missing drive",
+          "recovery wrong SMBus command ACK": "SMBus ACK decision",
+          "one ps SCL pulse": "loopback or SCL ownership"
+        },
+        "healthy_peers": {}
+      },
+      "can": {
+        "rounds": {
+          "valid": {
+            "can": {
+              "start_ps": 1536000000,
+              "end_ps": 1912000000,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                1896000000,
+                1904000000
+              ],
+              "sample_ps": 1900000000,
+              "ack_low_ps": [
+                1896387500,
+                1903712500
+              ],
+              "before_sample_ps": 3612500,
+              "after_sample_ps": 3712500,
+              "leading_guard_ps": 387500,
+              "trailing_guard_ps": 287500
+            },
+            "lin": {
+              "start_ps": 50000000,
+              "end_ps": 3417862500,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                1821337500,
+                2342137500,
+                2897112500
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966667
+            },
+            "smbus": {
+              "start_ps": 1422500000,
+              "end_ps": 2082500000,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7337500,
+              "min_after_sample_ps": 2587500,
+              "min_before_scl_rise_ps": 4837500,
+              "min_after_scl_fall_ps": 87500,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 7325000,
+            "drive_intervals_ps": [
+              [
+                1896387500,
+                1903712500
+              ]
+            ]
+          },
+          "challenge": {
+            "can": {
+              "start_ps": 5286003125,
+              "end_ps": 5662003125,
+              "id": 291,
+              "data": 173,
+              "crc15": 28682,
+              "forwarded_bits": 42,
+              "ack": false,
+              "ack_slot_ps": [
+                5646003125,
+                5654003125
+              ],
+              "sample_ps": 5650003125
+            },
+            "lin": {
+              "start_ps": 3800009375,
+              "end_ps": 7167862500,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                5571337500,
+                6092137500,
+                6647112500
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966667
+            },
+            "smbus": {
+              "start_ps": 5172518750,
+              "end_ps": 5832518750,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7331250,
+              "min_after_sample_ps": 2593750,
+              "min_before_scl_rise_ps": 4831250,
+              "min_after_scl_fall_ps": 93750,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          },
+          "recovery": {
+            "can": {
+              "start_ps": 8981981250,
+              "end_ps": 9381981250,
+              "id": 1855,
+              "data": 255,
+              "crc15": 32372,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                9365981250,
+                9373981250
+              ],
+              "sample_ps": 9369981250,
+              "ack_low_ps": [
+                9366362500,
+                9373687500
+              ],
+              "before_sample_ps": 3618750,
+              "after_sample_ps": 3706250,
+              "leading_guard_ps": 381250,
+              "trailing_guard_ps": 293750
+            },
+            "lin": {
+              "start_ps": 7530006250,
+              "end_ps": 10906587500,
+              "pid": 97,
+              "reply": [
+                192,
+                93,
+                128
+              ],
+              "byte_starts_ps": [
+                9301362500,
+                9822162500,
+                10385837500
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966667
+            },
+            "smbus": {
+              "start_ps": 9060021875,
+              "end_ps": 9720021875,
+              "bytes": [
+                84,
+                126,
+                22,
+                77,
+                85,
+                20,
+                77
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7334375,
+              "min_after_sample_ps": 2590625,
+              "min_before_scl_rise_ps": 4834375,
+              "min_after_scl_fall_ps": 90625,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 321959375,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          }
+        },
+        "mutations_rejected": {
+          "bad CRC acknowledged": "CAN ACK decision",
+          "challenge lost LIN reply": "LIN early or missing drive",
+          "challenge wrong SMBus command ACK": "SMBus ACK decision",
+          "recovery lost CAN ACK": "CAN ACK decision",
+          "recovery lost LIN reply": "LIN early or missing drive",
+          "recovery wrong SMBus command ACK": "SMBus ACK decision",
+          "one ps SCL pulse": "loopback or SCL ownership",
+          "one ps lin edge shift": "can fault altered a lin edge",
+          "one ps smbus edge shift": "can fault altered a smbus edge"
+        },
+        "healthy_peers": {
+          "lin": {
+            "matched_transitions": 44,
+            "matched_in_challenge": 16,
+            "max_displacement_ps": 0
+          },
+          "smbus": {
+            "matched_transitions": 50,
+            "matched_in_challenge": 14,
+            "max_displacement_ps": 0
+          }
+        }
+      },
+      "lin": {
+        "rounds": {
+          "valid": {
+            "can": {
+              "start_ps": 1536000000,
+              "end_ps": 1912000000,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                1896000000,
+                1904000000
+              ],
+              "sample_ps": 1900000000,
+              "ack_low_ps": [
+                1896387500,
+                1903712500
+              ],
+              "before_sample_ps": 3612500,
+              "after_sample_ps": 3712500,
+              "leading_guard_ps": 387500,
+              "trailing_guard_ps": 287500
+            },
+            "lin": {
+              "start_ps": 50000000,
+              "end_ps": 3417862500,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                1821337500,
+                2342137500,
+                2897112500
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966667
+            },
+            "smbus": {
+              "start_ps": 1422500000,
+              "end_ps": 2082500000,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7337500,
+              "min_after_sample_ps": 2587500,
+              "min_before_scl_rise_ps": 4837500,
+              "min_after_scl_fall_ps": 87500,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 7325000,
+            "drive_intervals_ps": [
+              [
+                1896387500,
+                1903712500
+              ]
+            ]
+          },
+          "challenge": {
+            "can": {
+              "start_ps": 5286003125,
+              "end_ps": 5662003125,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                5646003125,
+                5654003125
+              ],
+              "sample_ps": 5650003125,
+              "ack_low_ps": [
+                5646387500,
+                5653712500
+              ],
+              "before_sample_ps": 3615625,
+              "after_sample_ps": 3709375,
+              "leading_guard_ps": 384375,
+              "trailing_guard_ps": 290625
+            },
+            "lin": {
+              "start_ps": 3800009375,
+              "end_ps": 5570834375,
+              "pid": 210,
+              "reply": []
+            },
+            "smbus": {
+              "start_ps": 5172518750,
+              "end_ps": 5832518750,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7331250,
+              "min_after_sample_ps": 2593750,
+              "min_before_scl_rise_ps": 4831250,
+              "min_after_scl_fall_ps": 93750,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 284831250,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          },
+          "recovery": {
+            "can": {
+              "start_ps": 8981981250,
+              "end_ps": 9381981250,
+              "id": 1855,
+              "data": 255,
+              "crc15": 32372,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                9365981250,
+                9373981250
+              ],
+              "sample_ps": 9369981250,
+              "ack_low_ps": [
+                9366362500,
+                9373687500
+              ],
+              "before_sample_ps": 3618750,
+              "after_sample_ps": 3706250,
+              "leading_guard_ps": 381250,
+              "trailing_guard_ps": 293750
+            },
+            "lin": {
+              "start_ps": 7530006250,
+              "end_ps": 10906587500,
+              "pid": 97,
+              "reply": [
+                192,
+                93,
+                128
+              ],
+              "byte_starts_ps": [
+                9301362500,
+                9822162500,
+                10385837500
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966667
+            },
+            "smbus": {
+              "start_ps": 9060021875,
+              "end_ps": 9720021875,
+              "bytes": [
+                84,
+                126,
+                22,
+                77,
+                85,
+                20,
+                77
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7334375,
+              "min_after_sample_ps": 2590625,
+              "min_before_scl_rise_ps": 4834375,
+              "min_after_scl_fall_ps": 90625,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 321959375,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          }
+        },
+        "mutations_rejected": {
+          "challenge lost CAN ACK": "CAN ACK decision",
+          "bad PID answered": "LIN answered bad parity",
+          "challenge wrong SMBus command ACK": "SMBus ACK decision",
+          "recovery lost CAN ACK": "CAN ACK decision",
+          "recovery lost LIN reply": "LIN early or missing drive",
+          "recovery wrong SMBus command ACK": "SMBus ACK decision",
+          "one ps SCL pulse": "loopback or SCL ownership",
+          "one ps can edge shift": "lin fault altered a can edge",
+          "one ps smbus edge shift": "lin fault altered a smbus edge"
+        },
+        "healthy_peers": {
+          "can": {
+            "matched_transitions": 965,
+            "matched_in_challenge": 330,
+            "max_displacement_ps": 0
+          },
+          "smbus": {
+            "matched_transitions": 50,
+            "matched_in_challenge": 14,
+            "max_displacement_ps": 0
+          }
+        }
+      },
+      "smbus": {
+        "rounds": {
+          "valid": {
+            "can": {
+              "start_ps": 1536000000,
+              "end_ps": 1912000000,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                1896000000,
+                1904000000
+              ],
+              "sample_ps": 1900000000,
+              "ack_low_ps": [
+                1896387500,
+                1903712500
+              ],
+              "before_sample_ps": 3612500,
+              "after_sample_ps": 3712500,
+              "leading_guard_ps": 387500,
+              "trailing_guard_ps": 287500
+            },
+            "lin": {
+              "start_ps": 50000000,
+              "end_ps": 3417862500,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                1821337500,
+                2342137500,
+                2897112500
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966667
+            },
+            "smbus": {
+              "start_ps": 1422500000,
+              "end_ps": 2082500000,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7337500,
+              "min_after_sample_ps": 2587500,
+              "min_before_scl_rise_ps": 4837500,
+              "min_after_scl_fall_ps": 87500,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 7325000,
+            "drive_intervals_ps": [
+              [
+                1896387500,
+                1903712500
+              ]
+            ]
+          },
+          "challenge": {
+            "can": {
+              "start_ps": 5286003125,
+              "end_ps": 5662003125,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                5646003125,
+                5654003125
+              ],
+              "sample_ps": 5650003125,
+              "ack_low_ps": [
+                5646387500,
+                5653712500
+              ],
+              "before_sample_ps": 3615625,
+              "after_sample_ps": 3709375,
+              "leading_guard_ps": 384375,
+              "trailing_guard_ps": 290625
+            },
+            "lin": {
+              "start_ps": 3800009375,
+              "end_ps": 7167862500,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                5571337500,
+                6092137500,
+                6647112500
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966667
+            },
+            "smbus": {
+              "start_ps": 5172518750,
+              "end_ps": 5367518750,
+              "bytes": [
+                84,
+                145
+              ],
+              "command_ack": false,
+              "min_before_sample_ps": 17000000,
+              "min_after_sample_ps": 2593750,
+              "min_before_scl_rise_ps": 14500000,
+              "min_after_scl_fall_ps": 93750,
+              "read_handoff_release_ps": []
+            },
+            "transaction_overlap_ps": 81515625,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          },
+          "recovery": {
+            "can": {
+              "start_ps": 8981981250,
+              "end_ps": 9381981250,
+              "id": 1855,
+              "data": 255,
+              "crc15": 32372,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                9365981250,
+                9373981250
+              ],
+              "sample_ps": 9369981250,
+              "ack_low_ps": [
+                9366362500,
+                9373687500
+              ],
+              "before_sample_ps": 3618750,
+              "after_sample_ps": 3706250,
+              "leading_guard_ps": 381250,
+              "trailing_guard_ps": 293750
+            },
+            "lin": {
+              "start_ps": 7530006250,
+              "end_ps": 10906587500,
+              "pid": 97,
+              "reply": [
+                192,
+                93,
+                128
+              ],
+              "byte_starts_ps": [
+                9301362500,
+                9822162500,
+                10385837500
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966667
+            },
+            "smbus": {
+              "start_ps": 9060021875,
+              "end_ps": 9720021875,
+              "bytes": [
+                84,
+                126,
+                22,
+                77,
+                85,
+                20,
+                77
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7334375,
+              "min_after_sample_ps": 2590625,
+              "min_before_scl_rise_ps": 4834375,
+              "min_after_scl_fall_ps": 90625,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 321959375,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          }
+        },
+        "mutations_rejected": {
+          "challenge lost CAN ACK": "CAN ACK decision",
+          "challenge lost LIN reply": "LIN early or missing drive",
+          "challenge wrong SMBus command ACK": "SMBus ACK decision",
+          "recovery lost CAN ACK": "CAN ACK decision",
+          "recovery lost LIN reply": "LIN early or missing drive",
+          "recovery wrong SMBus command ACK": "SMBus ACK decision",
+          "one ps SCL pulse": "loopback or SCL ownership",
+          "one ps can edge shift": "smbus fault altered a can edge",
+          "one ps lin edge shift": "smbus fault altered a lin edge"
+        },
+        "healthy_peers": {
+          "can": {
+            "matched_transitions": 965,
+            "matched_in_challenge": 330,
+            "max_displacement_ps": 0
+          },
+          "lin": {
+            "matched_transitions": 44,
+            "matched_in_challenge": 16,
+            "max_displacement_ps": 0
+          }
+        }
+      }
+    },
+    "control": {
+      "clean": {
+        "rounds": {
+          "valid": {
+            "can": {
+              "start_ps": 1536000000,
+              "end_ps": 1912000000,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                1896000000,
+                1904000000
+              ],
+              "sample_ps": 1900000000,
+              "ack_low_ps": [
+                1896387500,
+                1903712500
+              ],
+              "before_sample_ps": 3612500,
+              "after_sample_ps": 3712500,
+              "leading_guard_ps": 387500,
+              "trailing_guard_ps": 287500
+            },
+            "lin": {
+              "start_ps": 50000000,
+              "end_ps": 3417862500,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                1821337500,
+                2342137500,
+                2897112500
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966667
+            },
+            "smbus": {
+              "start_ps": 1422500000,
+              "end_ps": 2082500000,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7337500,
+              "min_after_sample_ps": 2587500,
+              "min_before_scl_rise_ps": 4837500,
+              "min_after_scl_fall_ps": 87500,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 7325000,
+            "drive_intervals_ps": [
+              [
+                1896387500,
+                1903712500
+              ]
+            ]
+          },
+          "challenge": {
+            "can": {
+              "start_ps": 5286003125,
+              "end_ps": 5662003125,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                5646003125,
+                5654003125
+              ],
+              "sample_ps": 5650003125,
+              "ack_low_ps": [
+                5646387500,
+                5653712500
+              ],
+              "before_sample_ps": 3615625,
+              "after_sample_ps": 3709375,
+              "leading_guard_ps": 384375,
+              "trailing_guard_ps": 290625
+            },
+            "lin": {
+              "start_ps": 3800009375,
+              "end_ps": 7167862500,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                5571337500,
+                6092137500,
+                6647112500
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966667
+            },
+            "smbus": {
+              "start_ps": 5172518750,
+              "end_ps": 5832518750,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7331250,
+              "min_after_sample_ps": 2593750,
+              "min_before_scl_rise_ps": 4831250,
+              "min_after_scl_fall_ps": 93750,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 7325000,
+            "drive_intervals_ps": [
+              [
+                5646387500,
+                5653712500
+              ]
+            ]
+          },
+          "recovery": {
+            "can": {
+              "start_ps": 8981981250,
+              "end_ps": 9381981250,
+              "id": 1855,
+              "data": 255,
+              "crc15": 32372,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                9365981250,
+                9373981250
+              ],
+              "sample_ps": 9369981250,
+              "ack_low_ps": [
+                9366362500,
+                9373687500
+              ],
+              "before_sample_ps": 3618750,
+              "after_sample_ps": 3706250,
+              "leading_guard_ps": 381250,
+              "trailing_guard_ps": 293750
+            },
+            "lin": {
+              "start_ps": 7530006250,
+              "end_ps": 10906587500,
+              "pid": 97,
+              "reply": [
+                192,
+                93,
+                128
+              ],
+              "byte_starts_ps": [
+                9301362500,
+                9822162500,
+                10385837500
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966667
+            },
+            "smbus": {
+              "start_ps": 9060021875,
+              "end_ps": 9720021875,
+              "bytes": [
+                84,
+                126,
+                22,
+                77,
+                85,
+                20,
+                77
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7334375,
+              "min_after_sample_ps": 2590625,
+              "min_before_scl_rise_ps": 4834375,
+              "min_after_scl_fall_ps": 90625,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 321959375,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          }
+        },
+        "mutations_rejected": {
+          "challenge lost CAN ACK": "CAN ACK decision",
+          "challenge lost LIN reply": "LIN early or missing drive",
+          "challenge wrong SMBus command ACK": "SMBus ACK decision",
+          "recovery lost CAN ACK": "CAN ACK decision",
+          "recovery lost LIN reply": "LIN early or missing drive",
+          "recovery wrong SMBus command ACK": "SMBus ACK decision",
+          "one ps SCL pulse": "loopback or SCL ownership"
+        },
+        "healthy_peers": {}
+      },
+      "can": {
+        "rounds": {
+          "valid": {
+            "can": {
+              "start_ps": 1536000000,
+              "end_ps": 1912000000,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                1896000000,
+                1904000000
+              ],
+              "sample_ps": 1900000000,
+              "ack_low_ps": [
+                1896387500,
+                1903712500
+              ],
+              "before_sample_ps": 3612500,
+              "after_sample_ps": 3712500,
+              "leading_guard_ps": 387500,
+              "trailing_guard_ps": 287500
+            },
+            "lin": {
+              "start_ps": 50000000,
+              "end_ps": 3417862500,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                1821337500,
+                2342137500,
+                2897112500
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966667
+            },
+            "smbus": {
+              "start_ps": 1422500000,
+              "end_ps": 2082500000,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7337500,
+              "min_after_sample_ps": 2587500,
+              "min_before_scl_rise_ps": 4837500,
+              "min_after_scl_fall_ps": 87500,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 7325000,
+            "drive_intervals_ps": [
+              [
+                1896387500,
+                1903712500
+              ]
+            ]
+          },
+          "challenge": {
+            "can": {
+              "start_ps": 5286003125,
+              "end_ps": 5662003125,
+              "id": 291,
+              "data": 173,
+              "crc15": 28682,
+              "forwarded_bits": 42,
+              "ack": false,
+              "ack_slot_ps": [
+                5646003125,
+                5654003125
+              ],
+              "sample_ps": 5650003125
+            },
+            "lin": {
+              "start_ps": 3800009375,
+              "end_ps": 7167862500,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                5571337500,
+                6092137500,
+                6647112500
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966667
+            },
+            "smbus": {
+              "start_ps": 5172518750,
+              "end_ps": 5832518750,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7331250,
+              "min_after_sample_ps": 2593750,
+              "min_before_scl_rise_ps": 4831250,
+              "min_after_scl_fall_ps": 93750,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          },
+          "recovery": {
+            "can": {
+              "start_ps": 8981981250,
+              "end_ps": 9381981250,
+              "id": 1855,
+              "data": 255,
+              "crc15": 32372,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                9365981250,
+                9373981250
+              ],
+              "sample_ps": 9369981250,
+              "ack_low_ps": [
+                9366362500,
+                9373687500
+              ],
+              "before_sample_ps": 3618750,
+              "after_sample_ps": 3706250,
+              "leading_guard_ps": 381250,
+              "trailing_guard_ps": 293750
+            },
+            "lin": {
+              "start_ps": 7530006250,
+              "end_ps": 10906587500,
+              "pid": 97,
+              "reply": [
+                192,
+                93,
+                128
+              ],
+              "byte_starts_ps": [
+                9301362500,
+                9822162500,
+                10385837500
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966667
+            },
+            "smbus": {
+              "start_ps": 9060021875,
+              "end_ps": 9720021875,
+              "bytes": [
+                84,
+                126,
+                22,
+                77,
+                85,
+                20,
+                77
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7334375,
+              "min_after_sample_ps": 2590625,
+              "min_before_scl_rise_ps": 4834375,
+              "min_after_scl_fall_ps": 90625,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 321959375,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          }
+        },
+        "mutations_rejected": {
+          "bad CRC acknowledged": "CAN ACK decision",
+          "challenge lost LIN reply": "LIN early or missing drive",
+          "challenge wrong SMBus command ACK": "SMBus ACK decision",
+          "recovery lost CAN ACK": "CAN ACK decision",
+          "recovery lost LIN reply": "LIN early or missing drive",
+          "recovery wrong SMBus command ACK": "SMBus ACK decision",
+          "one ps SCL pulse": "loopback or SCL ownership",
+          "one ps lin edge shift": "can fault altered a lin edge",
+          "one ps smbus edge shift": "can fault altered a smbus edge"
+        },
+        "healthy_peers": {
+          "lin": {
+            "matched_transitions": 44,
+            "matched_in_challenge": 16,
+            "max_displacement_ps": 0
+          },
+          "smbus": {
+            "matched_transitions": 50,
+            "matched_in_challenge": 14,
+            "max_displacement_ps": 0
+          }
+        }
+      },
+      "lin": {
+        "rounds": {
+          "valid": {
+            "can": {
+              "start_ps": 1536000000,
+              "end_ps": 1912000000,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                1896000000,
+                1904000000
+              ],
+              "sample_ps": 1900000000,
+              "ack_low_ps": [
+                1896387500,
+                1903712500
+              ],
+              "before_sample_ps": 3612500,
+              "after_sample_ps": 3712500,
+              "leading_guard_ps": 387500,
+              "trailing_guard_ps": 287500
+            },
+            "lin": {
+              "start_ps": 50000000,
+              "end_ps": 3417862500,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                1821337500,
+                2342137500,
+                2897112500
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966667
+            },
+            "smbus": {
+              "start_ps": 1422500000,
+              "end_ps": 2082500000,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7337500,
+              "min_after_sample_ps": 2587500,
+              "min_before_scl_rise_ps": 4837500,
+              "min_after_scl_fall_ps": 87500,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 7325000,
+            "drive_intervals_ps": [
+              [
+                1896387500,
+                1903712500
+              ]
+            ]
+          },
+          "challenge": {
+            "can": {
+              "start_ps": 5286003125,
+              "end_ps": 5662003125,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                5646003125,
+                5654003125
+              ],
+              "sample_ps": 5650003125,
+              "ack_low_ps": [
+                5646387500,
+                5653712500
+              ],
+              "before_sample_ps": 3615625,
+              "after_sample_ps": 3709375,
+              "leading_guard_ps": 384375,
+              "trailing_guard_ps": 290625
+            },
+            "lin": {
+              "start_ps": 3800009375,
+              "end_ps": 5570834375,
+              "pid": 210,
+              "reply": []
+            },
+            "smbus": {
+              "start_ps": 5172518750,
+              "end_ps": 5832518750,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7331250,
+              "min_after_sample_ps": 2593750,
+              "min_before_scl_rise_ps": 4831250,
+              "min_after_scl_fall_ps": 93750,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 284831250,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          },
+          "recovery": {
+            "can": {
+              "start_ps": 8981981250,
+              "end_ps": 9381981250,
+              "id": 1855,
+              "data": 255,
+              "crc15": 32372,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                9365981250,
+                9373981250
+              ],
+              "sample_ps": 9369981250,
+              "ack_low_ps": [
+                9366362500,
+                9373687500
+              ],
+              "before_sample_ps": 3618750,
+              "after_sample_ps": 3706250,
+              "leading_guard_ps": 381250,
+              "trailing_guard_ps": 293750
+            },
+            "lin": {
+              "start_ps": 7530006250,
+              "end_ps": 10906587500,
+              "pid": 97,
+              "reply": [
+                192,
+                93,
+                128
+              ],
+              "byte_starts_ps": [
+                9301362500,
+                9822162500,
+                10385837500
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966667
+            },
+            "smbus": {
+              "start_ps": 9060021875,
+              "end_ps": 9720021875,
+              "bytes": [
+                84,
+                126,
+                22,
+                77,
+                85,
+                20,
+                77
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7334375,
+              "min_after_sample_ps": 2590625,
+              "min_before_scl_rise_ps": 4834375,
+              "min_after_scl_fall_ps": 90625,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 321959375,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          }
+        },
+        "mutations_rejected": {
+          "challenge lost CAN ACK": "CAN ACK decision",
+          "bad PID answered": "LIN answered bad parity",
+          "challenge wrong SMBus command ACK": "SMBus ACK decision",
+          "recovery lost CAN ACK": "CAN ACK decision",
+          "recovery lost LIN reply": "LIN early or missing drive",
+          "recovery wrong SMBus command ACK": "SMBus ACK decision",
+          "one ps SCL pulse": "loopback or SCL ownership",
+          "one ps can edge shift": "lin fault altered a can edge",
+          "one ps smbus edge shift": "lin fault altered a smbus edge"
+        },
+        "healthy_peers": {
+          "can": {
+            "matched_transitions": 965,
+            "matched_in_challenge": 330,
+            "max_displacement_ps": 0
+          },
+          "smbus": {
+            "matched_transitions": 50,
+            "matched_in_challenge": 14,
+            "max_displacement_ps": 0
+          }
+        }
+      },
+      "smbus": {
+        "rounds": {
+          "valid": {
+            "can": {
+              "start_ps": 1536000000,
+              "end_ps": 1912000000,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                1896000000,
+                1904000000
+              ],
+              "sample_ps": 1900000000,
+              "ack_low_ps": [
+                1896387500,
+                1903712500
+              ],
+              "before_sample_ps": 3612500,
+              "after_sample_ps": 3712500,
+              "leading_guard_ps": 387500,
+              "trailing_guard_ps": 287500
+            },
+            "lin": {
+              "start_ps": 50000000,
+              "end_ps": 3417862500,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                1821337500,
+                2342137500,
+                2897112500
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966667
+            },
+            "smbus": {
+              "start_ps": 1422500000,
+              "end_ps": 2082500000,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7337500,
+              "min_after_sample_ps": 2587500,
+              "min_before_scl_rise_ps": 4837500,
+              "min_after_scl_fall_ps": 87500,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 7325000,
+            "drive_intervals_ps": [
+              [
+                1896387500,
+                1903712500
+              ]
+            ]
+          },
+          "challenge": {
+            "can": {
+              "start_ps": 5286003125,
+              "end_ps": 5662003125,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                5646003125,
+                5654003125
+              ],
+              "sample_ps": 5650003125,
+              "ack_low_ps": [
+                5646387500,
+                5653712500
+              ],
+              "before_sample_ps": 3615625,
+              "after_sample_ps": 3709375,
+              "leading_guard_ps": 384375,
+              "trailing_guard_ps": 290625
+            },
+            "lin": {
+              "start_ps": 3800009375,
+              "end_ps": 7167862500,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                5571337500,
+                6092137500,
+                6647112500
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966667
+            },
+            "smbus": {
+              "start_ps": 5172518750,
+              "end_ps": 5367518750,
+              "bytes": [
+                84,
+                145
+              ],
+              "command_ack": false,
+              "min_before_sample_ps": 17000000,
+              "min_after_sample_ps": 2593750,
+              "min_before_scl_rise_ps": 14500000,
+              "min_after_scl_fall_ps": 93750,
+              "read_handoff_release_ps": []
+            },
+            "transaction_overlap_ps": 81515625,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          },
+          "recovery": {
+            "can": {
+              "start_ps": 8981981250,
+              "end_ps": 9381981250,
+              "id": 1855,
+              "data": 255,
+              "crc15": 32372,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                9365981250,
+                9373981250
+              ],
+              "sample_ps": 9369981250,
+              "ack_low_ps": [
+                9366362500,
+                9373687500
+              ],
+              "before_sample_ps": 3618750,
+              "after_sample_ps": 3706250,
+              "leading_guard_ps": 381250,
+              "trailing_guard_ps": 293750
+            },
+            "lin": {
+              "start_ps": 7530006250,
+              "end_ps": 10906587500,
+              "pid": 97,
+              "reply": [
+                192,
+                93,
+                128
+              ],
+              "byte_starts_ps": [
+                9301362500,
+                9822162500,
+                10385837500
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966667
+            },
+            "smbus": {
+              "start_ps": 9060021875,
+              "end_ps": 9720021875,
+              "bytes": [
+                84,
+                126,
+                22,
+                77,
+                85,
+                20,
+                77
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7334375,
+              "min_after_sample_ps": 2590625,
+              "min_before_scl_rise_ps": 4834375,
+              "min_after_scl_fall_ps": 90625,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 321959375,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          }
+        },
+        "mutations_rejected": {
+          "challenge lost CAN ACK": "CAN ACK decision",
+          "challenge lost LIN reply": "LIN early or missing drive",
+          "challenge wrong SMBus command ACK": "SMBus ACK decision",
+          "recovery lost CAN ACK": "CAN ACK decision",
+          "recovery lost LIN reply": "LIN early or missing drive",
+          "recovery wrong SMBus command ACK": "SMBus ACK decision",
+          "one ps SCL pulse": "loopback or SCL ownership",
+          "one ps can edge shift": "smbus fault altered a can edge",
+          "one ps lin edge shift": "smbus fault altered a lin edge"
+        },
+        "healthy_peers": {
+          "can": {
+            "matched_transitions": 965,
+            "matched_in_challenge": 330,
+            "max_displacement_ps": 0
+          },
+          "lin": {
+            "matched_transitions": 44,
+            "matched_in_challenge": 16,
+            "max_displacement_ps": 0
+          }
+        }
+      }
+    },
+    "fast": {
+      "clean": {
+        "rounds": {
+          "valid": {
+            "can": {
+              "start_ps": 1536000000,
+              "end_ps": 1912000000,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                1896000000,
+                1904000000
+              ],
+              "sample_ps": 1900000000,
+              "ack_low_ps": [
+                1896389600,
+                1903714550
+              ],
+              "before_sample_ps": 3610400,
+              "after_sample_ps": 3714550,
+              "leading_guard_ps": 389600,
+              "trailing_guard_ps": 285450
+            },
+            "lin": {
+              "start_ps": 50000000,
+              "end_ps": 3417864240,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                1821339240,
+                2342139240,
+                2897114240
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966627
+            },
+            "smbus": {
+              "start_ps": 1422500000,
+              "end_ps": 2082500000,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7335600,
+              "min_after_sample_ps": 2589390,
+              "min_before_scl_rise_ps": 4835600,
+              "min_after_scl_fall_ps": 89390,
+              "read_handoff_release_ps": [
+                50010
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 7324950,
+            "drive_intervals_ps": [
+              [
+                1896389600,
+                1903714550
+              ]
+            ]
+          },
+          "challenge": {
+            "can": {
+              "start_ps": 5286003125,
+              "end_ps": 5662003125,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                5646003125,
+                5654003125
+              ],
+              "sample_ps": 5650003125,
+              "ack_low_ps": [
+                5646389600,
+                5653714550
+              ],
+              "before_sample_ps": 3613525,
+              "after_sample_ps": 3711425,
+              "leading_guard_ps": 386475,
+              "trailing_guard_ps": 288575
+            },
+            "lin": {
+              "start_ps": 3800009375,
+              "end_ps": 7167864240,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                5571339240,
+                6092139240,
+                6647114240
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966627
+            },
+            "smbus": {
+              "start_ps": 5172518750,
+              "end_ps": 5832518750,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7329350,
+              "min_after_sample_ps": 2595640,
+              "min_before_scl_rise_ps": 4829350,
+              "min_after_scl_fall_ps": 95640,
+              "read_handoff_release_ps": [
+                50010
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 7324950,
+            "drive_intervals_ps": [
+              [
+                5646389600,
+                5653714550
+              ]
+            ]
+          },
+          "recovery": {
+            "can": {
+              "start_ps": 8981981250,
+              "end_ps": 9381981250,
+              "id": 1855,
+              "data": 255,
+              "crc15": 32372,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                9365981250,
+                9373981250
+              ],
+              "sample_ps": 9369981250,
+              "ack_low_ps": [
+                9366364600,
+                9373689550
+              ],
+              "before_sample_ps": 3616650,
+              "after_sample_ps": 3708300,
+              "leading_guard_ps": 383350,
+              "trailing_guard_ps": 291700
+            },
+            "lin": {
+              "start_ps": 7530006250,
+              "end_ps": 10906589240,
+              "pid": 97,
+              "reply": [
+                192,
+                93,
+                128
+              ],
+              "byte_starts_ps": [
+                9301364240,
+                9822164240,
+                10385839240
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966627
+            },
+            "smbus": {
+              "start_ps": 9060021875,
+              "end_ps": 9720021875,
+              "bytes": [
+                84,
+                126,
+                22,
+                77,
+                85,
+                20,
+                77
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7332475,
+              "min_after_sample_ps": 2592515,
+              "min_before_scl_rise_ps": 4832475,
+              "min_after_scl_fall_ps": 92515,
+              "read_handoff_release_ps": [
+                50010
+              ]
+            },
+            "transaction_overlap_ps": 321959375,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          }
+        },
+        "mutations_rejected": {
+          "challenge lost CAN ACK": "CAN ACK decision",
+          "challenge lost LIN reply": "LIN early or missing drive",
+          "challenge wrong SMBus command ACK": "SMBus ACK decision",
+          "recovery lost CAN ACK": "CAN ACK decision",
+          "recovery lost LIN reply": "LIN early or missing drive",
+          "recovery wrong SMBus command ACK": "SMBus ACK decision",
+          "one ps SCL pulse": "loopback or SCL ownership"
+        },
+        "healthy_peers": {},
+        "output_delay_range_ps": {
+          "can": [
+            2050,
+            2100
+          ],
+          "lin": [
+            1700,
+            1740
+          ],
+          "smbus": [
+            1890,
+            1900
+          ]
+        }
+      },
+      "can": {
+        "rounds": {
+          "valid": {
+            "can": {
+              "start_ps": 1536000000,
+              "end_ps": 1912000000,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                1896000000,
+                1904000000
+              ],
+              "sample_ps": 1900000000,
+              "ack_low_ps": [
+                1896389600,
+                1903714550
+              ],
+              "before_sample_ps": 3610400,
+              "after_sample_ps": 3714550,
+              "leading_guard_ps": 389600,
+              "trailing_guard_ps": 285450
+            },
+            "lin": {
+              "start_ps": 50000000,
+              "end_ps": 3417864240,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                1821339240,
+                2342139240,
+                2897114240
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966627
+            },
+            "smbus": {
+              "start_ps": 1422500000,
+              "end_ps": 2082500000,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7335600,
+              "min_after_sample_ps": 2589390,
+              "min_before_scl_rise_ps": 4835600,
+              "min_after_scl_fall_ps": 89390,
+              "read_handoff_release_ps": [
+                50010
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 7324950,
+            "drive_intervals_ps": [
+              [
+                1896389600,
+                1903714550
+              ]
+            ]
+          },
+          "challenge": {
+            "can": {
+              "start_ps": 5286003125,
+              "end_ps": 5662003125,
+              "id": 291,
+              "data": 173,
+              "crc15": 28682,
+              "forwarded_bits": 42,
+              "ack": false,
+              "ack_slot_ps": [
+                5646003125,
+                5654003125
+              ],
+              "sample_ps": 5650003125
+            },
+            "lin": {
+              "start_ps": 3800009375,
+              "end_ps": 7167864240,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                5571339240,
+                6092139240,
+                6647114240
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966627
+            },
+            "smbus": {
+              "start_ps": 5172518750,
+              "end_ps": 5832518750,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7329350,
+              "min_after_sample_ps": 2595640,
+              "min_before_scl_rise_ps": 4829350,
+              "min_after_scl_fall_ps": 95640,
+              "read_handoff_release_ps": [
+                50010
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          },
+          "recovery": {
+            "can": {
+              "start_ps": 8981981250,
+              "end_ps": 9381981250,
+              "id": 1855,
+              "data": 255,
+              "crc15": 32372,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                9365981250,
+                9373981250
+              ],
+              "sample_ps": 9369981250,
+              "ack_low_ps": [
+                9366364600,
+                9373689550
+              ],
+              "before_sample_ps": 3616650,
+              "after_sample_ps": 3708300,
+              "leading_guard_ps": 383350,
+              "trailing_guard_ps": 291700
+            },
+            "lin": {
+              "start_ps": 7530006250,
+              "end_ps": 10906589240,
+              "pid": 97,
+              "reply": [
+                192,
+                93,
+                128
+              ],
+              "byte_starts_ps": [
+                9301364240,
+                9822164240,
+                10385839240
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966627
+            },
+            "smbus": {
+              "start_ps": 9060021875,
+              "end_ps": 9720021875,
+              "bytes": [
+                84,
+                126,
+                22,
+                77,
+                85,
+                20,
+                77
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7332475,
+              "min_after_sample_ps": 2592515,
+              "min_before_scl_rise_ps": 4832475,
+              "min_after_scl_fall_ps": 92515,
+              "read_handoff_release_ps": [
+                50010
+              ]
+            },
+            "transaction_overlap_ps": 321959375,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          }
+        },
+        "mutations_rejected": {
+          "bad CRC acknowledged": "CAN ACK decision",
+          "challenge lost LIN reply": "LIN early or missing drive",
+          "challenge wrong SMBus command ACK": "SMBus ACK decision",
+          "recovery lost CAN ACK": "CAN ACK decision",
+          "recovery lost LIN reply": "LIN early or missing drive",
+          "recovery wrong SMBus command ACK": "SMBus ACK decision",
+          "one ps SCL pulse": "loopback or SCL ownership",
+          "one ps lin edge shift": "can fault altered a lin edge",
+          "one ps smbus edge shift": "can fault altered a smbus edge"
+        },
+        "healthy_peers": {
+          "lin": {
+            "matched_transitions": 44,
+            "matched_in_challenge": 16,
+            "max_displacement_ps": 0
+          },
+          "smbus": {
+            "matched_transitions": 50,
+            "matched_in_challenge": 14,
+            "max_displacement_ps": 0
+          }
+        },
+        "output_delay_range_ps": {
+          "can": [
+            2050,
+            2100
+          ],
+          "lin": [
+            1700,
+            1740
+          ],
+          "smbus": [
+            1890,
+            1900
+          ]
+        }
+      },
+      "lin": {
+        "rounds": {
+          "valid": {
+            "can": {
+              "start_ps": 1536000000,
+              "end_ps": 1912000000,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                1896000000,
+                1904000000
+              ],
+              "sample_ps": 1900000000,
+              "ack_low_ps": [
+                1896389600,
+                1903714550
+              ],
+              "before_sample_ps": 3610400,
+              "after_sample_ps": 3714550,
+              "leading_guard_ps": 389600,
+              "trailing_guard_ps": 285450
+            },
+            "lin": {
+              "start_ps": 50000000,
+              "end_ps": 3417864240,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                1821339240,
+                2342139240,
+                2897114240
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966627
+            },
+            "smbus": {
+              "start_ps": 1422500000,
+              "end_ps": 2082500000,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7335600,
+              "min_after_sample_ps": 2589390,
+              "min_before_scl_rise_ps": 4835600,
+              "min_after_scl_fall_ps": 89390,
+              "read_handoff_release_ps": [
+                50010
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 7324950,
+            "drive_intervals_ps": [
+              [
+                1896389600,
+                1903714550
+              ]
+            ]
+          },
+          "challenge": {
+            "can": {
+              "start_ps": 5286003125,
+              "end_ps": 5662003125,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                5646003125,
+                5654003125
+              ],
+              "sample_ps": 5650003125,
+              "ack_low_ps": [
+                5646389600,
+                5653714550
+              ],
+              "before_sample_ps": 3613525,
+              "after_sample_ps": 3711425,
+              "leading_guard_ps": 386475,
+              "trailing_guard_ps": 288575
+            },
+            "lin": {
+              "start_ps": 3800009375,
+              "end_ps": 5570834375,
+              "pid": 210,
+              "reply": []
+            },
+            "smbus": {
+              "start_ps": 5172518750,
+              "end_ps": 5832518750,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7329350,
+              "min_after_sample_ps": 2595640,
+              "min_before_scl_rise_ps": 4829350,
+              "min_after_scl_fall_ps": 95640,
+              "read_handoff_release_ps": [
+                50010
+              ]
+            },
+            "transaction_overlap_ps": 284831250,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          },
+          "recovery": {
+            "can": {
+              "start_ps": 8981981250,
+              "end_ps": 9381981250,
+              "id": 1855,
+              "data": 255,
+              "crc15": 32372,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                9365981250,
+                9373981250
+              ],
+              "sample_ps": 9369981250,
+              "ack_low_ps": [
+                9366364600,
+                9373689550
+              ],
+              "before_sample_ps": 3616650,
+              "after_sample_ps": 3708300,
+              "leading_guard_ps": 383350,
+              "trailing_guard_ps": 291700
+            },
+            "lin": {
+              "start_ps": 7530006250,
+              "end_ps": 10906589240,
+              "pid": 97,
+              "reply": [
+                192,
+                93,
+                128
+              ],
+              "byte_starts_ps": [
+                9301364240,
+                9822164240,
+                10385839240
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966627
+            },
+            "smbus": {
+              "start_ps": 9060021875,
+              "end_ps": 9720021875,
+              "bytes": [
+                84,
+                126,
+                22,
+                77,
+                85,
+                20,
+                77
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7332475,
+              "min_after_sample_ps": 2592515,
+              "min_before_scl_rise_ps": 4832475,
+              "min_after_scl_fall_ps": 92515,
+              "read_handoff_release_ps": [
+                50010
+              ]
+            },
+            "transaction_overlap_ps": 321959375,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          }
+        },
+        "mutations_rejected": {
+          "challenge lost CAN ACK": "CAN ACK decision",
+          "bad PID answered": "LIN answered bad parity",
+          "challenge wrong SMBus command ACK": "SMBus ACK decision",
+          "recovery lost CAN ACK": "CAN ACK decision",
+          "recovery lost LIN reply": "LIN early or missing drive",
+          "recovery wrong SMBus command ACK": "SMBus ACK decision",
+          "one ps SCL pulse": "loopback or SCL ownership",
+          "one ps can edge shift": "lin fault altered a can edge",
+          "one ps smbus edge shift": "lin fault altered a smbus edge"
+        },
+        "healthy_peers": {
+          "can": {
+            "matched_transitions": 965,
+            "matched_in_challenge": 330,
+            "max_displacement_ps": 0
+          },
+          "smbus": {
+            "matched_transitions": 50,
+            "matched_in_challenge": 14,
+            "max_displacement_ps": 0
+          }
+        },
+        "output_delay_range_ps": {
+          "can": [
+            2050,
+            2100
+          ],
+          "lin": [
+            1700,
+            1740
+          ],
+          "smbus": [
+            1890,
+            1900
+          ]
+        }
+      },
+      "smbus": {
+        "rounds": {
+          "valid": {
+            "can": {
+              "start_ps": 1536000000,
+              "end_ps": 1912000000,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                1896000000,
+                1904000000
+              ],
+              "sample_ps": 1900000000,
+              "ack_low_ps": [
+                1896389600,
+                1903714550
+              ],
+              "before_sample_ps": 3610400,
+              "after_sample_ps": 3714550,
+              "leading_guard_ps": 389600,
+              "trailing_guard_ps": 285450
+            },
+            "lin": {
+              "start_ps": 50000000,
+              "end_ps": 3417864240,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                1821339240,
+                2342139240,
+                2897114240
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966627
+            },
+            "smbus": {
+              "start_ps": 1422500000,
+              "end_ps": 2082500000,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7335600,
+              "min_after_sample_ps": 2589390,
+              "min_before_scl_rise_ps": 4835600,
+              "min_after_scl_fall_ps": 89390,
+              "read_handoff_release_ps": [
+                50010
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 7324950,
+            "drive_intervals_ps": [
+              [
+                1896389600,
+                1903714550
+              ]
+            ]
+          },
+          "challenge": {
+            "can": {
+              "start_ps": 5286003125,
+              "end_ps": 5662003125,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                5646003125,
+                5654003125
+              ],
+              "sample_ps": 5650003125,
+              "ack_low_ps": [
+                5646389600,
+                5653714550
+              ],
+              "before_sample_ps": 3613525,
+              "after_sample_ps": 3711425,
+              "leading_guard_ps": 386475,
+              "trailing_guard_ps": 288575
+            },
+            "lin": {
+              "start_ps": 3800009375,
+              "end_ps": 7167864240,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                5571339240,
+                6092139240,
+                6647114240
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966627
+            },
+            "smbus": {
+              "start_ps": 5172518750,
+              "end_ps": 5367518750,
+              "bytes": [
+                84,
+                145
+              ],
+              "command_ack": false,
+              "min_before_sample_ps": 17000000,
+              "min_after_sample_ps": 2595640,
+              "min_before_scl_rise_ps": 14500000,
+              "min_after_scl_fall_ps": 95640,
+              "read_handoff_release_ps": []
+            },
+            "transaction_overlap_ps": 81515625,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          },
+          "recovery": {
+            "can": {
+              "start_ps": 8981981250,
+              "end_ps": 9381981250,
+              "id": 1855,
+              "data": 255,
+              "crc15": 32372,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                9365981250,
+                9373981250
+              ],
+              "sample_ps": 9369981250,
+              "ack_low_ps": [
+                9366364600,
+                9373689550
+              ],
+              "before_sample_ps": 3616650,
+              "after_sample_ps": 3708300,
+              "leading_guard_ps": 383350,
+              "trailing_guard_ps": 291700
+            },
+            "lin": {
+              "start_ps": 7530006250,
+              "end_ps": 10906589240,
+              "pid": 97,
+              "reply": [
+                192,
+                93,
+                128
+              ],
+              "byte_starts_ps": [
+                9301364240,
+                9822164240,
+                10385839240
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966627
+            },
+            "smbus": {
+              "start_ps": 9060021875,
+              "end_ps": 9720021875,
+              "bytes": [
+                84,
+                126,
+                22,
+                77,
+                85,
+                20,
+                77
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7332475,
+              "min_after_sample_ps": 2592515,
+              "min_before_scl_rise_ps": 4832475,
+              "min_after_scl_fall_ps": 92515,
+              "read_handoff_release_ps": [
+                50010
+              ]
+            },
+            "transaction_overlap_ps": 321959375,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          }
+        },
+        "mutations_rejected": {
+          "challenge lost CAN ACK": "CAN ACK decision",
+          "challenge lost LIN reply": "LIN early or missing drive",
+          "challenge wrong SMBus command ACK": "SMBus ACK decision",
+          "recovery lost CAN ACK": "CAN ACK decision",
+          "recovery lost LIN reply": "LIN early or missing drive",
+          "recovery wrong SMBus command ACK": "SMBus ACK decision",
+          "one ps SCL pulse": "loopback or SCL ownership",
+          "one ps can edge shift": "smbus fault altered a can edge",
+          "one ps lin edge shift": "smbus fault altered a lin edge"
+        },
+        "healthy_peers": {
+          "can": {
+            "matched_transitions": 965,
+            "matched_in_challenge": 330,
+            "max_displacement_ps": 0
+          },
+          "lin": {
+            "matched_transitions": 44,
+            "matched_in_challenge": 16,
+            "max_displacement_ps": 0
+          }
+        },
+        "output_delay_range_ps": {
+          "can": [
+            2050,
+            2100
+          ],
+          "lin": [
+            1700,
+            1740
+          ],
+          "smbus": [
+            1890,
+            1900
+          ]
+        }
+      }
+    },
+    "typ": {
+      "clean": {
+        "rounds": {
+          "valid": {
+            "can": {
+              "start_ps": 1536000000,
+              "end_ps": 1912000000,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                1896000000,
+                1904000000
+              ],
+              "sample_ps": 1900000000,
+              "ack_low_ps": [
+                1896390750,
+                1903715660
+              ],
+              "before_sample_ps": 3609250,
+              "after_sample_ps": 3715660,
+              "leading_guard_ps": 390750,
+              "trailing_guard_ps": 284340
+            },
+            "lin": {
+              "start_ps": 50000000,
+              "end_ps": 3417865160,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                1821340160,
+                2342140160,
+                2897115160
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966547
+            },
+            "smbus": {
+              "start_ps": 1422500000,
+              "end_ps": 2082500000,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7334570,
+              "min_after_sample_ps": 2590390,
+              "min_before_scl_rise_ps": 4834570,
+              "min_after_scl_fall_ps": 90390,
+              "read_handoff_release_ps": [
+                50040
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 7324910,
+            "drive_intervals_ps": [
+              [
+                1896390750,
+                1903715660
+              ]
+            ]
+          },
+          "challenge": {
+            "can": {
+              "start_ps": 5286003125,
+              "end_ps": 5662003125,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                5646003125,
+                5654003125
+              ],
+              "sample_ps": 5650003125,
+              "ack_low_ps": [
+                5646390750,
+                5653715660
+              ],
+              "before_sample_ps": 3612375,
+              "after_sample_ps": 3712535,
+              "leading_guard_ps": 387625,
+              "trailing_guard_ps": 287465
+            },
+            "lin": {
+              "start_ps": 3800009375,
+              "end_ps": 7167865160,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                5571340160,
+                6092140160,
+                6647115160
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966547
+            },
+            "smbus": {
+              "start_ps": 5172518750,
+              "end_ps": 5832518750,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7328320,
+              "min_after_sample_ps": 2596640,
+              "min_before_scl_rise_ps": 4828320,
+              "min_after_scl_fall_ps": 96640,
+              "read_handoff_release_ps": [
+                50040
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 7324910,
+            "drive_intervals_ps": [
+              [
+                5646390750,
+                5653715660
+              ]
+            ]
+          },
+          "recovery": {
+            "can": {
+              "start_ps": 8981981250,
+              "end_ps": 9381981250,
+              "id": 1855,
+              "data": 255,
+              "crc15": 32372,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                9365981250,
+                9373981250
+              ],
+              "sample_ps": 9369981250,
+              "ack_low_ps": [
+                9366365750,
+                9373690660
+              ],
+              "before_sample_ps": 3615500,
+              "after_sample_ps": 3709410,
+              "leading_guard_ps": 384500,
+              "trailing_guard_ps": 290590
+            },
+            "lin": {
+              "start_ps": 7530006250,
+              "end_ps": 10906590160,
+              "pid": 97,
+              "reply": [
+                192,
+                93,
+                128
+              ],
+              "byte_starts_ps": [
+                9301365160,
+                9822165160,
+                10385840160
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966547
+            },
+            "smbus": {
+              "start_ps": 9060021875,
+              "end_ps": 9720021875,
+              "bytes": [
+                84,
+                126,
+                22,
+                77,
+                85,
+                20,
+                77
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7331445,
+              "min_after_sample_ps": 2593515,
+              "min_before_scl_rise_ps": 4831445,
+              "min_after_scl_fall_ps": 93515,
+              "read_handoff_release_ps": [
+                50040
+              ]
+            },
+            "transaction_overlap_ps": 321959375,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          }
+        },
+        "mutations_rejected": {
+          "challenge lost CAN ACK": "CAN ACK decision",
+          "challenge lost LIN reply": "LIN early or missing drive",
+          "challenge wrong SMBus command ACK": "SMBus ACK decision",
+          "recovery lost CAN ACK": "CAN ACK decision",
+          "recovery lost LIN reply": "LIN early or missing drive",
+          "recovery wrong SMBus command ACK": "SMBus ACK decision",
+          "one ps SCL pulse": "loopback or SCL ownership"
+        },
+        "healthy_peers": {},
+        "output_delay_range_ps": {
+          "can": [
+            3160,
+            3250
+          ],
+          "lin": [
+            2540,
+            2660
+          ],
+          "smbus": [
+            2890,
+            2930
+          ]
+        }
+      },
+      "can": {
+        "rounds": {
+          "valid": {
+            "can": {
+              "start_ps": 1536000000,
+              "end_ps": 1912000000,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                1896000000,
+                1904000000
+              ],
+              "sample_ps": 1900000000,
+              "ack_low_ps": [
+                1896390750,
+                1903715660
+              ],
+              "before_sample_ps": 3609250,
+              "after_sample_ps": 3715660,
+              "leading_guard_ps": 390750,
+              "trailing_guard_ps": 284340
+            },
+            "lin": {
+              "start_ps": 50000000,
+              "end_ps": 3417865160,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                1821340160,
+                2342140160,
+                2897115160
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966547
+            },
+            "smbus": {
+              "start_ps": 1422500000,
+              "end_ps": 2082500000,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7334570,
+              "min_after_sample_ps": 2590390,
+              "min_before_scl_rise_ps": 4834570,
+              "min_after_scl_fall_ps": 90390,
+              "read_handoff_release_ps": [
+                50040
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 7324910,
+            "drive_intervals_ps": [
+              [
+                1896390750,
+                1903715660
+              ]
+            ]
+          },
+          "challenge": {
+            "can": {
+              "start_ps": 5286003125,
+              "end_ps": 5662003125,
+              "id": 291,
+              "data": 173,
+              "crc15": 28682,
+              "forwarded_bits": 42,
+              "ack": false,
+              "ack_slot_ps": [
+                5646003125,
+                5654003125
+              ],
+              "sample_ps": 5650003125
+            },
+            "lin": {
+              "start_ps": 3800009375,
+              "end_ps": 7167865160,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                5571340160,
+                6092140160,
+                6647115160
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966547
+            },
+            "smbus": {
+              "start_ps": 5172518750,
+              "end_ps": 5832518750,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7328320,
+              "min_after_sample_ps": 2596640,
+              "min_before_scl_rise_ps": 4828320,
+              "min_after_scl_fall_ps": 96640,
+              "read_handoff_release_ps": [
+                50040
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          },
+          "recovery": {
+            "can": {
+              "start_ps": 8981981250,
+              "end_ps": 9381981250,
+              "id": 1855,
+              "data": 255,
+              "crc15": 32372,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                9365981250,
+                9373981250
+              ],
+              "sample_ps": 9369981250,
+              "ack_low_ps": [
+                9366365750,
+                9373690660
+              ],
+              "before_sample_ps": 3615500,
+              "after_sample_ps": 3709410,
+              "leading_guard_ps": 384500,
+              "trailing_guard_ps": 290590
+            },
+            "lin": {
+              "start_ps": 7530006250,
+              "end_ps": 10906590160,
+              "pid": 97,
+              "reply": [
+                192,
+                93,
+                128
+              ],
+              "byte_starts_ps": [
+                9301365160,
+                9822165160,
+                10385840160
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966547
+            },
+            "smbus": {
+              "start_ps": 9060021875,
+              "end_ps": 9720021875,
+              "bytes": [
+                84,
+                126,
+                22,
+                77,
+                85,
+                20,
+                77
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7331445,
+              "min_after_sample_ps": 2593515,
+              "min_before_scl_rise_ps": 4831445,
+              "min_after_scl_fall_ps": 93515,
+              "read_handoff_release_ps": [
+                50040
+              ]
+            },
+            "transaction_overlap_ps": 321959375,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          }
+        },
+        "mutations_rejected": {
+          "bad CRC acknowledged": "CAN ACK decision",
+          "challenge lost LIN reply": "LIN early or missing drive",
+          "challenge wrong SMBus command ACK": "SMBus ACK decision",
+          "recovery lost CAN ACK": "CAN ACK decision",
+          "recovery lost LIN reply": "LIN early or missing drive",
+          "recovery wrong SMBus command ACK": "SMBus ACK decision",
+          "one ps SCL pulse": "loopback or SCL ownership",
+          "one ps lin edge shift": "can fault altered a lin edge",
+          "one ps smbus edge shift": "can fault altered a smbus edge"
+        },
+        "healthy_peers": {
+          "lin": {
+            "matched_transitions": 44,
+            "matched_in_challenge": 16,
+            "max_displacement_ps": 0
+          },
+          "smbus": {
+            "matched_transitions": 50,
+            "matched_in_challenge": 14,
+            "max_displacement_ps": 0
+          }
+        },
+        "output_delay_range_ps": {
+          "can": [
+            3160,
+            3250
+          ],
+          "lin": [
+            2540,
+            2660
+          ],
+          "smbus": [
+            2890,
+            2930
+          ]
+        }
+      },
+      "lin": {
+        "rounds": {
+          "valid": {
+            "can": {
+              "start_ps": 1536000000,
+              "end_ps": 1912000000,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                1896000000,
+                1904000000
+              ],
+              "sample_ps": 1900000000,
+              "ack_low_ps": [
+                1896390750,
+                1903715660
+              ],
+              "before_sample_ps": 3609250,
+              "after_sample_ps": 3715660,
+              "leading_guard_ps": 390750,
+              "trailing_guard_ps": 284340
+            },
+            "lin": {
+              "start_ps": 50000000,
+              "end_ps": 3417865160,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                1821340160,
+                2342140160,
+                2897115160
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966547
+            },
+            "smbus": {
+              "start_ps": 1422500000,
+              "end_ps": 2082500000,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7334570,
+              "min_after_sample_ps": 2590390,
+              "min_before_scl_rise_ps": 4834570,
+              "min_after_scl_fall_ps": 90390,
+              "read_handoff_release_ps": [
+                50040
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 7324910,
+            "drive_intervals_ps": [
+              [
+                1896390750,
+                1903715660
+              ]
+            ]
+          },
+          "challenge": {
+            "can": {
+              "start_ps": 5286003125,
+              "end_ps": 5662003125,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                5646003125,
+                5654003125
+              ],
+              "sample_ps": 5650003125,
+              "ack_low_ps": [
+                5646390750,
+                5653715660
+              ],
+              "before_sample_ps": 3612375,
+              "after_sample_ps": 3712535,
+              "leading_guard_ps": 387625,
+              "trailing_guard_ps": 287465
+            },
+            "lin": {
+              "start_ps": 3800009375,
+              "end_ps": 5570834375,
+              "pid": 210,
+              "reply": []
+            },
+            "smbus": {
+              "start_ps": 5172518750,
+              "end_ps": 5832518750,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7328320,
+              "min_after_sample_ps": 2596640,
+              "min_before_scl_rise_ps": 4828320,
+              "min_after_scl_fall_ps": 96640,
+              "read_handoff_release_ps": [
+                50040
+              ]
+            },
+            "transaction_overlap_ps": 284831250,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          },
+          "recovery": {
+            "can": {
+              "start_ps": 8981981250,
+              "end_ps": 9381981250,
+              "id": 1855,
+              "data": 255,
+              "crc15": 32372,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                9365981250,
+                9373981250
+              ],
+              "sample_ps": 9369981250,
+              "ack_low_ps": [
+                9366365750,
+                9373690660
+              ],
+              "before_sample_ps": 3615500,
+              "after_sample_ps": 3709410,
+              "leading_guard_ps": 384500,
+              "trailing_guard_ps": 290590
+            },
+            "lin": {
+              "start_ps": 7530006250,
+              "end_ps": 10906590160,
+              "pid": 97,
+              "reply": [
+                192,
+                93,
+                128
+              ],
+              "byte_starts_ps": [
+                9301365160,
+                9822165160,
+                10385840160
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966547
+            },
+            "smbus": {
+              "start_ps": 9060021875,
+              "end_ps": 9720021875,
+              "bytes": [
+                84,
+                126,
+                22,
+                77,
+                85,
+                20,
+                77
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7331445,
+              "min_after_sample_ps": 2593515,
+              "min_before_scl_rise_ps": 4831445,
+              "min_after_scl_fall_ps": 93515,
+              "read_handoff_release_ps": [
+                50040
+              ]
+            },
+            "transaction_overlap_ps": 321959375,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          }
+        },
+        "mutations_rejected": {
+          "challenge lost CAN ACK": "CAN ACK decision",
+          "bad PID answered": "LIN answered bad parity",
+          "challenge wrong SMBus command ACK": "SMBus ACK decision",
+          "recovery lost CAN ACK": "CAN ACK decision",
+          "recovery lost LIN reply": "LIN early or missing drive",
+          "recovery wrong SMBus command ACK": "SMBus ACK decision",
+          "one ps SCL pulse": "loopback or SCL ownership",
+          "one ps can edge shift": "lin fault altered a can edge",
+          "one ps smbus edge shift": "lin fault altered a smbus edge"
+        },
+        "healthy_peers": {
+          "can": {
+            "matched_transitions": 965,
+            "matched_in_challenge": 330,
+            "max_displacement_ps": 0
+          },
+          "smbus": {
+            "matched_transitions": 50,
+            "matched_in_challenge": 14,
+            "max_displacement_ps": 0
+          }
+        },
+        "output_delay_range_ps": {
+          "can": [
+            3160,
+            3250
+          ],
+          "lin": [
+            2540,
+            2660
+          ],
+          "smbus": [
+            2890,
+            2930
+          ]
+        }
+      },
+      "smbus": {
+        "rounds": {
+          "valid": {
+            "can": {
+              "start_ps": 1536000000,
+              "end_ps": 1912000000,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                1896000000,
+                1904000000
+              ],
+              "sample_ps": 1900000000,
+              "ack_low_ps": [
+                1896390750,
+                1903715660
+              ],
+              "before_sample_ps": 3609250,
+              "after_sample_ps": 3715660,
+              "leading_guard_ps": 390750,
+              "trailing_guard_ps": 284340
+            },
+            "lin": {
+              "start_ps": 50000000,
+              "end_ps": 3417865160,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                1821340160,
+                2342140160,
+                2897115160
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966547
+            },
+            "smbus": {
+              "start_ps": 1422500000,
+              "end_ps": 2082500000,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7334570,
+              "min_after_sample_ps": 2590390,
+              "min_before_scl_rise_ps": 4834570,
+              "min_after_scl_fall_ps": 90390,
+              "read_handoff_release_ps": [
+                50040
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 7324910,
+            "drive_intervals_ps": [
+              [
+                1896390750,
+                1903715660
+              ]
+            ]
+          },
+          "challenge": {
+            "can": {
+              "start_ps": 5286003125,
+              "end_ps": 5662003125,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                5646003125,
+                5654003125
+              ],
+              "sample_ps": 5650003125,
+              "ack_low_ps": [
+                5646390750,
+                5653715660
+              ],
+              "before_sample_ps": 3612375,
+              "after_sample_ps": 3712535,
+              "leading_guard_ps": 387625,
+              "trailing_guard_ps": 287465
+            },
+            "lin": {
+              "start_ps": 3800009375,
+              "end_ps": 7167865160,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                5571340160,
+                6092140160,
+                6647115160
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966547
+            },
+            "smbus": {
+              "start_ps": 5172518750,
+              "end_ps": 5367518750,
+              "bytes": [
+                84,
+                145
+              ],
+              "command_ack": false,
+              "min_before_sample_ps": 17000000,
+              "min_after_sample_ps": 2596640,
+              "min_before_scl_rise_ps": 14500000,
+              "min_after_scl_fall_ps": 96640,
+              "read_handoff_release_ps": []
+            },
+            "transaction_overlap_ps": 81515625,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          },
+          "recovery": {
+            "can": {
+              "start_ps": 8981981250,
+              "end_ps": 9381981250,
+              "id": 1855,
+              "data": 255,
+              "crc15": 32372,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                9365981250,
+                9373981250
+              ],
+              "sample_ps": 9369981250,
+              "ack_low_ps": [
+                9366365750,
+                9373690660
+              ],
+              "before_sample_ps": 3615500,
+              "after_sample_ps": 3709410,
+              "leading_guard_ps": 384500,
+              "trailing_guard_ps": 290590
+            },
+            "lin": {
+              "start_ps": 7530006250,
+              "end_ps": 10906590160,
+              "pid": 97,
+              "reply": [
+                192,
+                93,
+                128
+              ],
+              "byte_starts_ps": [
+                9301365160,
+                9822165160,
+                10385840160
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966547
+            },
+            "smbus": {
+              "start_ps": 9060021875,
+              "end_ps": 9720021875,
+              "bytes": [
+                84,
+                126,
+                22,
+                77,
+                85,
+                20,
+                77
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7331445,
+              "min_after_sample_ps": 2593515,
+              "min_before_scl_rise_ps": 4831445,
+              "min_after_scl_fall_ps": 93515,
+              "read_handoff_release_ps": [
+                50040
+              ]
+            },
+            "transaction_overlap_ps": 321959375,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          }
+        },
+        "mutations_rejected": {
+          "challenge lost CAN ACK": "CAN ACK decision",
+          "challenge lost LIN reply": "LIN early or missing drive",
+          "challenge wrong SMBus command ACK": "SMBus ACK decision",
+          "recovery lost CAN ACK": "CAN ACK decision",
+          "recovery lost LIN reply": "LIN early or missing drive",
+          "recovery wrong SMBus command ACK": "SMBus ACK decision",
+          "one ps SCL pulse": "loopback or SCL ownership",
+          "one ps can edge shift": "smbus fault altered a can edge",
+          "one ps lin edge shift": "smbus fault altered a lin edge"
+        },
+        "healthy_peers": {
+          "can": {
+            "matched_transitions": 965,
+            "matched_in_challenge": 330,
+            "max_displacement_ps": 0
+          },
+          "lin": {
+            "matched_transitions": 44,
+            "matched_in_challenge": 16,
+            "max_displacement_ps": 0
+          }
+        },
+        "output_delay_range_ps": {
+          "can": [
+            3160,
+            3250
+          ],
+          "lin": [
+            2540,
+            2660
+          ],
+          "smbus": [
+            2890,
+            2930
+          ]
+        }
+      }
+    },
+    "slow": {
+      "clean": {
+        "rounds": {
+          "valid": {
+            "can": {
+              "start_ps": 1536000000,
+              "end_ps": 1912000000,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                1896000000,
+                1904000000
+              ],
+              "sample_ps": 1900000000,
+              "ack_low_ps": [
+                1896392630,
+                1903717550
+              ],
+              "before_sample_ps": 3607370,
+              "after_sample_ps": 3717550,
+              "leading_guard_ps": 392630,
+              "trailing_guard_ps": 282450
+            },
+            "lin": {
+              "start_ps": 50000000,
+              "end_ps": 3417866780,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                1821341780,
+                2342141780,
+                2897116780
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966517
+            },
+            "smbus": {
+              "start_ps": 1422500000,
+              "end_ps": 2082500000,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7332810,
+              "min_after_sample_ps": 2592190,
+              "min_before_scl_rise_ps": 4832810,
+              "min_after_scl_fall_ps": 92190,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 7324920,
+            "drive_intervals_ps": [
+              [
+                1896392630,
+                1903717550
+              ]
+            ]
+          },
+          "challenge": {
+            "can": {
+              "start_ps": 5286003125,
+              "end_ps": 5662003125,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                5646003125,
+                5654003125
+              ],
+              "sample_ps": 5650003125,
+              "ack_low_ps": [
+                5646392630,
+                5653717550
+              ],
+              "before_sample_ps": 3610495,
+              "after_sample_ps": 3714425,
+              "leading_guard_ps": 389505,
+              "trailing_guard_ps": 285575
+            },
+            "lin": {
+              "start_ps": 3800009375,
+              "end_ps": 7167866780,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                5571341780,
+                6092141780,
+                6647116780
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966517
+            },
+            "smbus": {
+              "start_ps": 5172518750,
+              "end_ps": 5832518750,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7326560,
+              "min_after_sample_ps": 2598440,
+              "min_before_scl_rise_ps": 4826560,
+              "min_after_scl_fall_ps": 98440,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 7324920,
+            "drive_intervals_ps": [
+              [
+                5646392630,
+                5653717550
+              ]
+            ]
+          },
+          "recovery": {
+            "can": {
+              "start_ps": 8981981250,
+              "end_ps": 9381981250,
+              "id": 1855,
+              "data": 255,
+              "crc15": 32372,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                9365981250,
+                9373981250
+              ],
+              "sample_ps": 9369981250,
+              "ack_low_ps": [
+                9366367630,
+                9373692550
+              ],
+              "before_sample_ps": 3613620,
+              "after_sample_ps": 3711300,
+              "leading_guard_ps": 386380,
+              "trailing_guard_ps": 288700
+            },
+            "lin": {
+              "start_ps": 7530006250,
+              "end_ps": 10906591780,
+              "pid": 97,
+              "reply": [
+                192,
+                93,
+                128
+              ],
+              "byte_starts_ps": [
+                9301366780,
+                9822166780,
+                10385841780
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966517
+            },
+            "smbus": {
+              "start_ps": 9060021875,
+              "end_ps": 9720021875,
+              "bytes": [
+                84,
+                126,
+                22,
+                77,
+                85,
+                20,
+                77
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7329685,
+              "min_after_sample_ps": 2595315,
+              "min_before_scl_rise_ps": 4829685,
+              "min_after_scl_fall_ps": 95315,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 321959375,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          }
+        },
+        "mutations_rejected": {
+          "challenge lost CAN ACK": "CAN ACK decision",
+          "challenge lost LIN reply": "LIN early or missing drive",
+          "challenge wrong SMBus command ACK": "SMBus ACK decision",
+          "recovery lost CAN ACK": "CAN ACK decision",
+          "recovery lost LIN reply": "LIN early or missing drive",
+          "recovery wrong SMBus command ACK": "SMBus ACK decision",
+          "one ps SCL pulse": "loopback or SCL ownership"
+        },
+        "healthy_peers": {},
+        "output_delay_range_ps": {
+          "can": [
+            5050,
+            5130
+          ],
+          "lin": [
+            4130,
+            4280
+          ],
+          "smbus": [
+            4690,
+            4690
+          ]
+        }
+      },
+      "can": {
+        "rounds": {
+          "valid": {
+            "can": {
+              "start_ps": 1536000000,
+              "end_ps": 1912000000,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                1896000000,
+                1904000000
+              ],
+              "sample_ps": 1900000000,
+              "ack_low_ps": [
+                1896392630,
+                1903717550
+              ],
+              "before_sample_ps": 3607370,
+              "after_sample_ps": 3717550,
+              "leading_guard_ps": 392630,
+              "trailing_guard_ps": 282450
+            },
+            "lin": {
+              "start_ps": 50000000,
+              "end_ps": 3417866780,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                1821341780,
+                2342141780,
+                2897116780
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966517
+            },
+            "smbus": {
+              "start_ps": 1422500000,
+              "end_ps": 2082500000,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7332810,
+              "min_after_sample_ps": 2592190,
+              "min_before_scl_rise_ps": 4832810,
+              "min_after_scl_fall_ps": 92190,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 7324920,
+            "drive_intervals_ps": [
+              [
+                1896392630,
+                1903717550
+              ]
+            ]
+          },
+          "challenge": {
+            "can": {
+              "start_ps": 5286003125,
+              "end_ps": 5662003125,
+              "id": 291,
+              "data": 173,
+              "crc15": 28682,
+              "forwarded_bits": 42,
+              "ack": false,
+              "ack_slot_ps": [
+                5646003125,
+                5654003125
+              ],
+              "sample_ps": 5650003125
+            },
+            "lin": {
+              "start_ps": 3800009375,
+              "end_ps": 7167866780,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                5571341780,
+                6092141780,
+                6647116780
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966517
+            },
+            "smbus": {
+              "start_ps": 5172518750,
+              "end_ps": 5832518750,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7326560,
+              "min_after_sample_ps": 2598440,
+              "min_before_scl_rise_ps": 4826560,
+              "min_after_scl_fall_ps": 98440,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          },
+          "recovery": {
+            "can": {
+              "start_ps": 8981981250,
+              "end_ps": 9381981250,
+              "id": 1855,
+              "data": 255,
+              "crc15": 32372,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                9365981250,
+                9373981250
+              ],
+              "sample_ps": 9369981250,
+              "ack_low_ps": [
+                9366367630,
+                9373692550
+              ],
+              "before_sample_ps": 3613620,
+              "after_sample_ps": 3711300,
+              "leading_guard_ps": 386380,
+              "trailing_guard_ps": 288700
+            },
+            "lin": {
+              "start_ps": 7530006250,
+              "end_ps": 10906591780,
+              "pid": 97,
+              "reply": [
+                192,
+                93,
+                128
+              ],
+              "byte_starts_ps": [
+                9301366780,
+                9822166780,
+                10385841780
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966517
+            },
+            "smbus": {
+              "start_ps": 9060021875,
+              "end_ps": 9720021875,
+              "bytes": [
+                84,
+                126,
+                22,
+                77,
+                85,
+                20,
+                77
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7329685,
+              "min_after_sample_ps": 2595315,
+              "min_before_scl_rise_ps": 4829685,
+              "min_after_scl_fall_ps": 95315,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 321959375,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          }
+        },
+        "mutations_rejected": {
+          "bad CRC acknowledged": "CAN ACK decision",
+          "challenge lost LIN reply": "LIN early or missing drive",
+          "challenge wrong SMBus command ACK": "SMBus ACK decision",
+          "recovery lost CAN ACK": "CAN ACK decision",
+          "recovery lost LIN reply": "LIN early or missing drive",
+          "recovery wrong SMBus command ACK": "SMBus ACK decision",
+          "one ps SCL pulse": "loopback or SCL ownership",
+          "one ps lin edge shift": "can fault altered a lin edge",
+          "one ps smbus edge shift": "can fault altered a smbus edge"
+        },
+        "healthy_peers": {
+          "lin": {
+            "matched_transitions": 44,
+            "matched_in_challenge": 16,
+            "max_displacement_ps": 0
+          },
+          "smbus": {
+            "matched_transitions": 50,
+            "matched_in_challenge": 14,
+            "max_displacement_ps": 0
+          }
+        },
+        "output_delay_range_ps": {
+          "can": [
+            5050,
+            5130
+          ],
+          "lin": [
+            4130,
+            4280
+          ],
+          "smbus": [
+            4690,
+            4690
+          ]
+        }
+      },
+      "lin": {
+        "rounds": {
+          "valid": {
+            "can": {
+              "start_ps": 1536000000,
+              "end_ps": 1912000000,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                1896000000,
+                1904000000
+              ],
+              "sample_ps": 1900000000,
+              "ack_low_ps": [
+                1896392630,
+                1903717550
+              ],
+              "before_sample_ps": 3607370,
+              "after_sample_ps": 3717550,
+              "leading_guard_ps": 392630,
+              "trailing_guard_ps": 282450
+            },
+            "lin": {
+              "start_ps": 50000000,
+              "end_ps": 3417866780,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                1821341780,
+                2342141780,
+                2897116780
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966517
+            },
+            "smbus": {
+              "start_ps": 1422500000,
+              "end_ps": 2082500000,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7332810,
+              "min_after_sample_ps": 2592190,
+              "min_before_scl_rise_ps": 4832810,
+              "min_after_scl_fall_ps": 92190,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 7324920,
+            "drive_intervals_ps": [
+              [
+                1896392630,
+                1903717550
+              ]
+            ]
+          },
+          "challenge": {
+            "can": {
+              "start_ps": 5286003125,
+              "end_ps": 5662003125,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                5646003125,
+                5654003125
+              ],
+              "sample_ps": 5650003125,
+              "ack_low_ps": [
+                5646392630,
+                5653717550
+              ],
+              "before_sample_ps": 3610495,
+              "after_sample_ps": 3714425,
+              "leading_guard_ps": 389505,
+              "trailing_guard_ps": 285575
+            },
+            "lin": {
+              "start_ps": 3800009375,
+              "end_ps": 5570834375,
+              "pid": 210,
+              "reply": []
+            },
+            "smbus": {
+              "start_ps": 5172518750,
+              "end_ps": 5832518750,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7326560,
+              "min_after_sample_ps": 2598440,
+              "min_before_scl_rise_ps": 4826560,
+              "min_after_scl_fall_ps": 98440,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 284831250,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          },
+          "recovery": {
+            "can": {
+              "start_ps": 8981981250,
+              "end_ps": 9381981250,
+              "id": 1855,
+              "data": 255,
+              "crc15": 32372,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                9365981250,
+                9373981250
+              ],
+              "sample_ps": 9369981250,
+              "ack_low_ps": [
+                9366367630,
+                9373692550
+              ],
+              "before_sample_ps": 3613620,
+              "after_sample_ps": 3711300,
+              "leading_guard_ps": 386380,
+              "trailing_guard_ps": 288700
+            },
+            "lin": {
+              "start_ps": 7530006250,
+              "end_ps": 10906591780,
+              "pid": 97,
+              "reply": [
+                192,
+                93,
+                128
+              ],
+              "byte_starts_ps": [
+                9301366780,
+                9822166780,
+                10385841780
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966517
+            },
+            "smbus": {
+              "start_ps": 9060021875,
+              "end_ps": 9720021875,
+              "bytes": [
+                84,
+                126,
+                22,
+                77,
+                85,
+                20,
+                77
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7329685,
+              "min_after_sample_ps": 2595315,
+              "min_before_scl_rise_ps": 4829685,
+              "min_after_scl_fall_ps": 95315,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 321959375,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          }
+        },
+        "mutations_rejected": {
+          "challenge lost CAN ACK": "CAN ACK decision",
+          "bad PID answered": "LIN answered bad parity",
+          "challenge wrong SMBus command ACK": "SMBus ACK decision",
+          "recovery lost CAN ACK": "CAN ACK decision",
+          "recovery lost LIN reply": "LIN early or missing drive",
+          "recovery wrong SMBus command ACK": "SMBus ACK decision",
+          "one ps SCL pulse": "loopback or SCL ownership",
+          "one ps can edge shift": "lin fault altered a can edge",
+          "one ps smbus edge shift": "lin fault altered a smbus edge"
+        },
+        "healthy_peers": {
+          "can": {
+            "matched_transitions": 965,
+            "matched_in_challenge": 330,
+            "max_displacement_ps": 0
+          },
+          "smbus": {
+            "matched_transitions": 50,
+            "matched_in_challenge": 14,
+            "max_displacement_ps": 0
+          }
+        },
+        "output_delay_range_ps": {
+          "can": [
+            5050,
+            5130
+          ],
+          "lin": [
+            4130,
+            4280
+          ],
+          "smbus": [
+            4690,
+            4690
+          ]
+        }
+      },
+      "smbus": {
+        "rounds": {
+          "valid": {
+            "can": {
+              "start_ps": 1536000000,
+              "end_ps": 1912000000,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                1896000000,
+                1904000000
+              ],
+              "sample_ps": 1900000000,
+              "ack_low_ps": [
+                1896392630,
+                1903717550
+              ],
+              "before_sample_ps": 3607370,
+              "after_sample_ps": 3717550,
+              "leading_guard_ps": 392630,
+              "trailing_guard_ps": 282450
+            },
+            "lin": {
+              "start_ps": 50000000,
+              "end_ps": 3417866780,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                1821341780,
+                2342141780,
+                2897116780
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966517
+            },
+            "smbus": {
+              "start_ps": 1422500000,
+              "end_ps": 2082500000,
+              "bytes": [
+                84,
+                144,
+                174,
+                63,
+                85,
+                1,
+                63
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7332810,
+              "min_after_sample_ps": 2592190,
+              "min_before_scl_rise_ps": 4832810,
+              "min_after_scl_fall_ps": 92190,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 376000000,
+            "drive_overlap_ps": 7324920,
+            "drive_intervals_ps": [
+              [
+                1896392630,
+                1903717550
+              ]
+            ]
+          },
+          "challenge": {
+            "can": {
+              "start_ps": 5286003125,
+              "end_ps": 5662003125,
+              "id": 291,
+              "data": 173,
+              "crc15": 28683,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                5646003125,
+                5654003125
+              ],
+              "sample_ps": 5650003125,
+              "ack_low_ps": [
+                5646392630,
+                5653717550
+              ],
+              "before_sample_ps": 3610495,
+              "after_sample_ps": 3714425,
+              "leading_guard_ps": 389505,
+              "trailing_guard_ps": 285575
+            },
+            "lin": {
+              "start_ps": 3800009375,
+              "end_ps": 7167866780,
+              "pid": 146,
+              "reply": [
+                60,
+                167,
+                137
+              ],
+              "byte_starts_ps": [
+                5571341780,
+                6092141780,
+                6647116780
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966517
+            },
+            "smbus": {
+              "start_ps": 5172518750,
+              "end_ps": 5367518750,
+              "bytes": [
+                84,
+                145
+              ],
+              "command_ack": false,
+              "min_before_sample_ps": 17000000,
+              "min_after_sample_ps": 2598440,
+              "min_before_scl_rise_ps": 14500000,
+              "min_after_scl_fall_ps": 98440,
+              "read_handoff_release_ps": []
+            },
+            "transaction_overlap_ps": 81515625,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          },
+          "recovery": {
+            "can": {
+              "start_ps": 8981981250,
+              "end_ps": 9381981250,
+              "id": 1855,
+              "data": 255,
+              "crc15": 32372,
+              "forwarded_bits": 42,
+              "ack": true,
+              "ack_slot_ps": [
+                9365981250,
+                9373981250
+              ],
+              "sample_ps": 9369981250,
+              "ack_low_ps": [
+                9366367630,
+                9373692550
+              ],
+              "before_sample_ps": 3613620,
+              "after_sample_ps": 3711300,
+              "leading_guard_ps": 386380,
+              "trailing_guard_ps": 288700
+            },
+            "lin": {
+              "start_ps": 7530006250,
+              "end_ps": 10906591780,
+              "pid": 97,
+              "reply": [
+                192,
+                93,
+                128
+              ],
+              "byte_starts_ps": [
+                9301366780,
+                9822166780,
+                10385841780
+              ],
+              "min_before_sample_ps": 26041667,
+              "min_after_sample_ps": 25966517
+            },
+            "smbus": {
+              "start_ps": 9060021875,
+              "end_ps": 9720021875,
+              "bytes": [
+                84,
+                126,
+                22,
+                77,
+                85,
+                20,
+                77
+              ],
+              "command_ack": true,
+              "min_before_sample_ps": 7329685,
+              "min_after_sample_ps": 2595315,
+              "min_before_scl_rise_ps": 4829685,
+              "min_after_scl_fall_ps": 95315,
+              "read_handoff_release_ps": [
+                50000
+              ]
+            },
+            "transaction_overlap_ps": 321959375,
+            "drive_overlap_ps": 0,
+            "drive_intervals_ps": []
+          }
+        },
+        "mutations_rejected": {
+          "challenge lost CAN ACK": "CAN ACK decision",
+          "challenge lost LIN reply": "LIN early or missing drive",
+          "challenge wrong SMBus command ACK": "SMBus ACK decision",
+          "recovery lost CAN ACK": "CAN ACK decision",
+          "recovery lost LIN reply": "LIN early or missing drive",
+          "recovery wrong SMBus command ACK": "SMBus ACK decision",
+          "one ps SCL pulse": "loopback or SCL ownership",
+          "one ps can edge shift": "smbus fault altered a can edge",
+          "one ps lin edge shift": "smbus fault altered a lin edge"
+        },
+        "healthy_peers": {
+          "can": {
+            "matched_transitions": 965,
+            "matched_in_challenge": 330,
+            "max_displacement_ps": 0
+          },
+          "lin": {
+            "matched_transitions": 44,
+            "matched_in_challenge": 16,
+            "max_displacement_ps": 0
+          }
+        },
+        "output_delay_range_ps": {
+          "can": [
+            5050,
+            5130
+          ],
+          "lin": [
+            4130,
+            4280
+          ],
+          "smbus": [
+            4690,
+            4690
+          ]
+        }
+      }
+    }
+  }
+}

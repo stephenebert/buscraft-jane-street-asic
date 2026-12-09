@@ -1,0 +1,29 @@
+{
+  "qualification_run": 47606329584,
+  "qualification_commit": "8c67d4f5e125fd1ad9d68d99d5c55915a255d552",
+  "layout_input_manifest_sha256": "df887319c84544f16c52fda4f99f3703e5297d39ddc53d748fc240df82dd6957",
+  "registered_input_count": 18,
+  "hosted_netlist_sha256": "9176ace2fe91cd1d73ce9142c52b5f1c22fcd08b3d3acf95a4e49a14b2c2f4cb",
+  "linux_cocotb_2_0_1_passed": {
+    "flex-quad-512": 6,
+    "flex-sram-512": 6,
+    "flex-v3": 6,
+    "flex-quad-512-gl": 6
+  },
+  "linux_python_tests_passed": 109,
+  "build6_public_port_cycles": {
+    "rtl": 571711,
+    "hosted_functional_gates": 571711
+  },
+  "firmware_pin_trace_matches_sha256": {
+    "buses": "657ebb3a90cd5a1153278e97f3d58adcef4eaafc7cd6f19ac64093da20d2cbe6",
+    "serial/stale": "44574005eb8775d4aa74ba2d5ffe72023733398233c34ef0576e41ed901a6a61",
+    "serial/healthy": "62109a2e7cc33de7037e4906e2be707e62f38779b9981818ecf0f7788f197489",
+    "serial/wrong-address": "0de221baaee24c799f8e1546145b3c3dbce9cd56b89f3058f8179573469f6a28"
+  },
+  "notes": [
+    "Local replay from a clean Build 5 archive with the Build 6 source overlay. No new hardening run.",
+    "Functional gate tests use the original hosted netlist. No delay annotation or physical measurements.",
+    "The native macOS development build of cocotb 2.1 reported six passes and crashed on teardown. The pinned Linux 2.0.1 runs produced complete XML reports and exited successfully."
+  ]
+}

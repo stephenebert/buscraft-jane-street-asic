@@ -1,0 +1,101 @@
+{
+  "area_increase": 2831,
+  "base_cts_area": 467144,
+  "baseline": {
+    "clock_fanout_distribution": {
+      "3": 6,
+      "4": 6,
+      "5": 133,
+      "6": 11,
+      "7": 30,
+      "8": 550,
+      "16": 8
+    },
+    "clock_net_count": 744,
+    "max_clock_fanout": 16,
+    "netlist_sha256": "14d27a1475873874a686b6a58353183e9b59e9de2c6eab71cfe6082c50ebb60a",
+    "over_8": {
+      "clknet_3_0_0_clk": 16,
+      "clknet_3_1_0_clk": 16,
+      "clknet_3_2_0_clk": 16,
+      "clknet_3_3_0_clk": 16,
+      "clknet_3_4_0_clk": 16,
+      "clknet_3_5_0_clk": 16,
+      "clknet_3_6_0_clk": 16,
+      "clknet_3_7_0_clk": 16
+    }
+  },
+  "extra_clock_buffers": 120,
+  "fifty_micron_trial_needed": false,
+  "fresh_typical_corner": {
+    "design__max_cap_violation__count__corner:nom_typ_1p20V_25C": 0,
+    "design__max_fanout_violation__count__corner:nom_typ_1p20V_25C": 0,
+    "design__max_slew_violation__count__corner:nom_typ_1p20V_25C": 0,
+    "timing__hold__ws__corner:nom_typ_1p20V_25C": -0.0666618,
+    "timing__setup__ws__corner:nom_typ_1p20V_25C": 27.3202
+  },
+  "recommendation": "Fresh full flow with CTS_DISTANCE_BETWEEN_BUFFERS=100, retaining all other constraints and checks. Do not claim timing closure from CTS-only trial; post-CTS hold repair has not run and current typical hold slack is negative.",
+  "resolved_config_changes": {
+    "CTS_DISTANCE_BETWEEN_BUFFERS": {
+      "after": 100,
+      "before": 0
+    }
+  },
+  "source_prior_readonly": true,
+  "status": "diagnostic_pass_for_clock_fanout",
+  "trial": {
+    "clock_fanout_distribution": {
+      "1": 2,
+      "2": 127,
+      "3": 6,
+      "4": 6,
+      "5": 133,
+      "6": 11,
+      "7": 30,
+      "8": 549
+    },
+    "clock_net_count": 864,
+    "max_clock_fanout": 8,
+    "netlist_sha256": "da1b3e2e63f6a79c4d4c1d4f14da774aba6f7a1f8ad2895e090e07b65f557509",
+    "over_8": {}
+  },
+  "trial_cts_area": 469975,
+  "unchanged_constraints": {
+    "CLOCK_PERIOD": 50,
+    "DIE_AREA": [
+      0,
+      0,
+      1289.28,
+      710.64
+    ],
+    "MAX_CAPACITANCE_CONSTRAINT": null,
+    "MAX_FANOUT_CONSTRAINT": 10,
+    "MAX_TRANSITION_CONSTRAINT": null
+  },
+  "unchanged_inputs": [
+    {
+      "name": "flex_core.v",
+      "sha256": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4"
+    },
+    {
+      "name": "flex_loader.v",
+      "sha256": "4556dc4d8e4946fca0c967f9bc4947cf2b5b91e08541cda28c7eb6ae585b659c"
+    },
+    {
+      "name": "flex_top.v",
+      "sha256": "790f28557f54be22a43e61c9b57b1cc773017ed632da00a90fe52e995a6b9495"
+    },
+    {
+      "name": "source-config.json",
+      "sha256": "e9634783359ff3dd48a2e118a394484157dd53ccaa1551fd1de5db920c2d9bf1"
+    },
+    {
+      "name": "official-resolved.json",
+      "sha256": "70cd1ee792cc03e0c141e4c361170f8b24369b2cf73f1555d664b073f0582771"
+    },
+    {
+      "name": "check_physical_reports.py",
+      "sha256": "567e2b31d7c4af9064cb89e3512d223e6fa0c357fe0f78402d90c9d2bbbfa8f4"
+    }
+  ]
+}

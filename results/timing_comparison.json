@@ -1,0 +1,1967 @@
+{
+  "status": "passed",
+  "runs": [
+    {
+      "repetition": 1,
+      "order": [
+        "analyzed_replay",
+        "direct_rtl"
+      ],
+      "analyzed_replay": {
+        "wall_seconds": 3.619383,
+        "analysis_seconds": 0.421969,
+        "replay_seconds": 3.197415,
+        "analysis": {
+          "contract_satisfied": true,
+          "rows": [
+            {
+              "bit_period_units": 480,
+              "bit_period_clocks": 30.0,
+              "phase_cells": 2,
+              "cases": 16,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 481,
+              "bit_period_clocks": 30.0625,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 482,
+              "bit_period_clocks": 30.125,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 483,
+              "bit_period_clocks": 30.1875,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 484,
+              "bit_period_clocks": 30.25,
+              "phase_cells": 8,
+              "cases": 64,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 485,
+              "bit_period_clocks": 30.3125,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 486,
+              "bit_period_clocks": 30.375,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 487,
+              "bit_period_clocks": 30.4375,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 488,
+              "bit_period_clocks": 30.5,
+              "phase_cells": 4,
+              "cases": 32,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 489,
+              "bit_period_clocks": 30.5625,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 490,
+              "bit_period_clocks": 30.625,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 491,
+              "bit_period_clocks": 30.6875,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 492,
+              "bit_period_clocks": 30.75,
+              "phase_cells": 8,
+              "cases": 64,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 493,
+              "bit_period_clocks": 30.8125,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 494,
+              "bit_period_clocks": 30.875,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 495,
+              "bit_period_clocks": 30.9375,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 496,
+              "bit_period_clocks": 31.0,
+              "phase_cells": 2,
+              "cases": 16,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 497,
+              "bit_period_clocks": 31.0625,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 498,
+              "bit_period_clocks": 31.125,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 499,
+              "bit_period_clocks": 31.1875,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 500,
+              "bit_period_clocks": 31.25,
+              "phase_cells": 8,
+              "cases": 64,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 501,
+              "bit_period_clocks": 31.3125,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 502,
+              "bit_period_clocks": 31.375,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 503,
+              "bit_period_clocks": 31.4375,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 504,
+              "bit_period_clocks": 31.5,
+              "phase_cells": 4,
+              "cases": 32,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 505,
+              "bit_period_clocks": 31.5625,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 506,
+              "bit_period_clocks": 31.625,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 507,
+              "bit_period_clocks": 31.6875,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 508,
+              "bit_period_clocks": 31.75,
+              "phase_cells": 8,
+              "cases": 64,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 509,
+              "bit_period_clocks": 31.8125,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 510,
+              "bit_period_clocks": 31.875,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 511,
+              "bit_period_clocks": 31.9375,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 512,
+              "bit_period_clocks": 32.0,
+              "phase_cells": 2,
+              "cases": 16,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 513,
+              "bit_period_clocks": 32.0625,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 514,
+              "bit_period_clocks": 32.125,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 515,
+              "bit_period_clocks": 32.1875,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 516,
+              "bit_period_clocks": 32.25,
+              "phase_cells": 8,
+              "cases": 64,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 517,
+              "bit_period_clocks": 32.3125,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 518,
+              "bit_period_clocks": 32.375,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 519,
+              "bit_period_clocks": 32.4375,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 520,
+              "bit_period_clocks": 32.5,
+              "phase_cells": 4,
+              "cases": 32,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            }
+          ],
+          "analyzed_cases": 5264,
+          "passing_rows": 41,
+          "total_rows": 41,
+          "commands_checked": 8,
+          "all_byte_values": false,
+          "counterexamples": 0,
+          "replay_cases": 56
+        },
+        "bundle_sha256": "1b1953681f85b9cce01c004d45a914c47a7a8f0a6fe9f7938b52522ec0c2940a",
+        "replay": {
+          "passed": true,
+          "cases": 56,
+          "counterexamples_reproduced": 0,
+          "violations": [],
+          "sources_unchanged": true,
+          "source_sha256": {
+            "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+            "src/project.v": "0219e0b86b9f9b606421147f8954c1590280523e5dc7bb503e81b0ba85f6d1d8",
+            "test/tb.v": "81a34c4aeff0a7c68e8d7282dc19ffd03ac11956e2cfe92b0eab86a2875e871f",
+            "test/Makefile": "f069672ed55efcb60ed85362b4f39c564c3383f83e830d399fffa166a21bb692",
+            "test/test_programmable_output.py": "768dccf71d941a24b9560ffd93661cd2fb73746e49e75ad45e0614485e52bd3d",
+            "tools/uart_program.py": "17ea53e92102eb2ea312ca3022d5b11db229e1e68b20dde2fb0e62e954cfcb64",
+            "tools/protocol_program.py": "34f2ccd64301666c9edc547b50023127f4a7ea2cdf6b378d28c0d5195b160c56",
+            "tools/spi_timing_contract.py": "80e7bbff0ce0b2a29c7c0fe2a543c007ffb193bc98856566196f3b292683f577",
+            "tools/program_timing.py": "5cf2adc824a915d314a1ee77a76192107b0693ba77ca2a92940daf960708d5d4",
+            "tools/check_spi_timing.py": "660d6a40aa4c1359b462b2c889c2657c634f228487215df9233b8087526e8c6e",
+            "tools/spi_timing_program.py": "3f17359125d64816ba7ceb5ff3497fefe3e8c58bbca873e805337d812f48a83a",
+            "tools/check_program_timing.py": "afd8db2f3a63311850e2aee25ace21f38fbf9dd951d2a2c9fa1d1957cf2319fb",
+            "test/test_spi_timing_contract.py": "54427596d3168a33e065339b1556c29e5b37aa8f53dae4dd1e590ed84cdc9311",
+            "test/test_uart_timing_contract.py": "9853d9b285d692b609b9f502546d0d29211bdc1a3c6bf67a9cfb064235ad7c90"
+          },
+          "returncode": 0,
+          "bundle_sha256": "1b1953681f85b9cce01c004d45a914c47a7a8f0a6fe9f7938b52522ec0c2940a",
+          "artifacts": {
+            "cases.json": "a3964087469848aaef20b4719538a9339408be9bb8b63de9b893e1349a86503c",
+            "rtl-metrics.json": "52adfcdca0011a069cbcf8709785da63a461ed6cc1bec78f66ca4677bee946cb",
+            "results.xml": "7afad48331f847a3b107e3cd0bbe358d7fa0e9b44e68b0083d0be5cb6c5ca6f8",
+            "simulation.log": "cedf1ca2fd53be9c814713de6501a28d2348d2af5832cdad361681ad278e9dc6"
+          }
+        }
+      },
+      "direct_rtl": {
+        "wall_seconds": 120.677033,
+        "cases": 5264,
+        "artifacts": {
+          "contract.json": "7ce0d5b9afdb80e96b9080031a19cb027384bde277e75f678b2384c90e47e015",
+          "rtl-metrics.json": "258c1f7f0a4c2f6eebe5334840123ea4458efcf2f1f167c788c1513cf2695c68",
+          "results.xml": "a53ec4e4623867b42bd945861579c48170fcf63edb4726c5a71b01c728a35fd8",
+          "simulation.log": "97b9ba9553fd6e7fdfd2779fcc4d17e383ed88f6cd54d5451ea1fce38d462927"
+        }
+      },
+      "agreement": {
+        "passed": true,
+        "exact_observations_compared": 5264,
+        "timing_rows_compared": 41,
+        "observations_sha256": "b35cd07a91b571bd44f2a5928f31b86dc3a5fada55b06b174c0d4d525fa222fa"
+      },
+      "audit_seconds": 0.4522,
+      "sources_unchanged": true
+    },
+    {
+      "repetition": 2,
+      "order": [
+        "direct_rtl",
+        "analyzed_replay"
+      ],
+      "direct_rtl": {
+        "wall_seconds": 122.926188,
+        "cases": 5264,
+        "artifacts": {
+          "contract.json": "7ce0d5b9afdb80e96b9080031a19cb027384bde277e75f678b2384c90e47e015",
+          "rtl-metrics.json": "258c1f7f0a4c2f6eebe5334840123ea4458efcf2f1f167c788c1513cf2695c68",
+          "results.xml": "39a6f067c7a4ddbba5781bfc13a7e51c689e31ed153a3d20328b67b46619f615",
+          "simulation.log": "6978146873e1995b9947e4111e4f50b7873030abe1f0d347c1bc56417d045280"
+        }
+      },
+      "analyzed_replay": {
+        "wall_seconds": 3.681348,
+        "analysis_seconds": 0.4327,
+        "replay_seconds": 3.248648,
+        "analysis": {
+          "contract_satisfied": true,
+          "rows": [
+            {
+              "bit_period_units": 480,
+              "bit_period_clocks": 30.0,
+              "phase_cells": 2,
+              "cases": 16,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 481,
+              "bit_period_clocks": 30.0625,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 482,
+              "bit_period_clocks": 30.125,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 483,
+              "bit_period_clocks": 30.1875,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 484,
+              "bit_period_clocks": 30.25,
+              "phase_cells": 8,
+              "cases": 64,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 485,
+              "bit_period_clocks": 30.3125,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 486,
+              "bit_period_clocks": 30.375,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 487,
+              "bit_period_clocks": 30.4375,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 488,
+              "bit_period_clocks": 30.5,
+              "phase_cells": 4,
+              "cases": 32,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 489,
+              "bit_period_clocks": 30.5625,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 490,
+              "bit_period_clocks": 30.625,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 491,
+              "bit_period_clocks": 30.6875,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 492,
+              "bit_period_clocks": 30.75,
+              "phase_cells": 8,
+              "cases": 64,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 493,
+              "bit_period_clocks": 30.8125,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 494,
+              "bit_period_clocks": 30.875,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 495,
+              "bit_period_clocks": 30.9375,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 496,
+              "bit_period_clocks": 31.0,
+              "phase_cells": 2,
+              "cases": 16,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 497,
+              "bit_period_clocks": 31.0625,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 498,
+              "bit_period_clocks": 31.125,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 499,
+              "bit_period_clocks": 31.1875,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 500,
+              "bit_period_clocks": 31.25,
+              "phase_cells": 8,
+              "cases": 64,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 501,
+              "bit_period_clocks": 31.3125,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 502,
+              "bit_period_clocks": 31.375,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 503,
+              "bit_period_clocks": 31.4375,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 504,
+              "bit_period_clocks": 31.5,
+              "phase_cells": 4,
+              "cases": 32,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 505,
+              "bit_period_clocks": 31.5625,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 506,
+              "bit_period_clocks": 31.625,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 507,
+              "bit_period_clocks": 31.6875,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 508,
+              "bit_period_clocks": 31.75,
+              "phase_cells": 8,
+              "cases": 64,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 509,
+              "bit_period_clocks": 31.8125,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 510,
+              "bit_period_clocks": 31.875,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 511,
+              "bit_period_clocks": 31.9375,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 512,
+              "bit_period_clocks": 32.0,
+              "phase_cells": 2,
+              "cases": 16,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 513,
+              "bit_period_clocks": 32.0625,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 514,
+              "bit_period_clocks": 32.125,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 515,
+              "bit_period_clocks": 32.1875,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 516,
+              "bit_period_clocks": 32.25,
+              "phase_cells": 8,
+              "cases": 64,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 517,
+              "bit_period_clocks": 32.3125,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 518,
+              "bit_period_clocks": 32.375,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 519,
+              "bit_period_clocks": 32.4375,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 520,
+              "bit_period_clocks": 32.5,
+              "phase_cells": 4,
+              "cases": 32,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            }
+          ],
+          "analyzed_cases": 5264,
+          "passing_rows": 41,
+          "total_rows": 41,
+          "commands_checked": 8,
+          "all_byte_values": false,
+          "counterexamples": 0,
+          "replay_cases": 56
+        },
+        "bundle_sha256": "1b1953681f85b9cce01c004d45a914c47a7a8f0a6fe9f7938b52522ec0c2940a",
+        "replay": {
+          "passed": true,
+          "cases": 56,
+          "counterexamples_reproduced": 0,
+          "violations": [],
+          "sources_unchanged": true,
+          "source_sha256": {
+            "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+            "src/project.v": "0219e0b86b9f9b606421147f8954c1590280523e5dc7bb503e81b0ba85f6d1d8",
+            "test/tb.v": "81a34c4aeff0a7c68e8d7282dc19ffd03ac11956e2cfe92b0eab86a2875e871f",
+            "test/Makefile": "f069672ed55efcb60ed85362b4f39c564c3383f83e830d399fffa166a21bb692",
+            "test/test_programmable_output.py": "768dccf71d941a24b9560ffd93661cd2fb73746e49e75ad45e0614485e52bd3d",
+            "tools/uart_program.py": "17ea53e92102eb2ea312ca3022d5b11db229e1e68b20dde2fb0e62e954cfcb64",
+            "tools/protocol_program.py": "34f2ccd64301666c9edc547b50023127f4a7ea2cdf6b378d28c0d5195b160c56",
+            "tools/spi_timing_contract.py": "80e7bbff0ce0b2a29c7c0fe2a543c007ffb193bc98856566196f3b292683f577",
+            "tools/program_timing.py": "5cf2adc824a915d314a1ee77a76192107b0693ba77ca2a92940daf960708d5d4",
+            "tools/check_spi_timing.py": "660d6a40aa4c1359b462b2c889c2657c634f228487215df9233b8087526e8c6e",
+            "tools/spi_timing_program.py": "3f17359125d64816ba7ceb5ff3497fefe3e8c58bbca873e805337d812f48a83a",
+            "tools/check_program_timing.py": "afd8db2f3a63311850e2aee25ace21f38fbf9dd951d2a2c9fa1d1957cf2319fb",
+            "test/test_spi_timing_contract.py": "54427596d3168a33e065339b1556c29e5b37aa8f53dae4dd1e590ed84cdc9311",
+            "test/test_uart_timing_contract.py": "9853d9b285d692b609b9f502546d0d29211bdc1a3c6bf67a9cfb064235ad7c90"
+          },
+          "returncode": 0,
+          "bundle_sha256": "1b1953681f85b9cce01c004d45a914c47a7a8f0a6fe9f7938b52522ec0c2940a",
+          "artifacts": {
+            "cases.json": "a3964087469848aaef20b4719538a9339408be9bb8b63de9b893e1349a86503c",
+            "rtl-metrics.json": "52adfcdca0011a069cbcf8709785da63a461ed6cc1bec78f66ca4677bee946cb",
+            "results.xml": "d70a65b0808a74107de95c54d82f00ebb0f210dc453c97a13e0284d5b66a0f61",
+            "simulation.log": "09317a199a5e4fe354e82d5723131931d44217161db3e92164cb11fda22e38fd"
+          }
+        }
+      },
+      "agreement": {
+        "passed": true,
+        "exact_observations_compared": 5264,
+        "timing_rows_compared": 41,
+        "observations_sha256": "b35cd07a91b571bd44f2a5928f31b86dc3a5fada55b06b174c0d4d525fa222fa"
+      },
+      "audit_seconds": 0.456278,
+      "sources_unchanged": true
+    },
+    {
+      "repetition": 3,
+      "order": [
+        "analyzed_replay",
+        "direct_rtl"
+      ],
+      "analyzed_replay": {
+        "wall_seconds": 3.714661,
+        "analysis_seconds": 0.432571,
+        "replay_seconds": 3.282089,
+        "analysis": {
+          "contract_satisfied": true,
+          "rows": [
+            {
+              "bit_period_units": 480,
+              "bit_period_clocks": 30.0,
+              "phase_cells": 2,
+              "cases": 16,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 481,
+              "bit_period_clocks": 30.0625,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 482,
+              "bit_period_clocks": 30.125,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 483,
+              "bit_period_clocks": 30.1875,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 484,
+              "bit_period_clocks": 30.25,
+              "phase_cells": 8,
+              "cases": 64,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 485,
+              "bit_period_clocks": 30.3125,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 486,
+              "bit_period_clocks": 30.375,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 487,
+              "bit_period_clocks": 30.4375,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 488,
+              "bit_period_clocks": 30.5,
+              "phase_cells": 4,
+              "cases": 32,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 489,
+              "bit_period_clocks": 30.5625,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 490,
+              "bit_period_clocks": 30.625,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 491,
+              "bit_period_clocks": 30.6875,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 492,
+              "bit_period_clocks": 30.75,
+              "phase_cells": 8,
+              "cases": 64,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 493,
+              "bit_period_clocks": 30.8125,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 494,
+              "bit_period_clocks": 30.875,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 495,
+              "bit_period_clocks": 30.9375,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 496,
+              "bit_period_clocks": 31.0,
+              "phase_cells": 2,
+              "cases": 16,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 497,
+              "bit_period_clocks": 31.0625,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 498,
+              "bit_period_clocks": 31.125,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 499,
+              "bit_period_clocks": 31.1875,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 500,
+              "bit_period_clocks": 31.25,
+              "phase_cells": 8,
+              "cases": 64,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 501,
+              "bit_period_clocks": 31.3125,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 502,
+              "bit_period_clocks": 31.375,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 503,
+              "bit_period_clocks": 31.4375,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 504,
+              "bit_period_clocks": 31.5,
+              "phase_cells": 4,
+              "cases": 32,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 505,
+              "bit_period_clocks": 31.5625,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 506,
+              "bit_period_clocks": 31.625,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 507,
+              "bit_period_clocks": 31.6875,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 508,
+              "bit_period_clocks": 31.75,
+              "phase_cells": 8,
+              "cases": 64,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 509,
+              "bit_period_clocks": 31.8125,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 510,
+              "bit_period_clocks": 31.875,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 511,
+              "bit_period_clocks": 31.9375,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 512,
+              "bit_period_clocks": 32.0,
+              "phase_cells": 2,
+              "cases": 16,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 513,
+              "bit_period_clocks": 32.0625,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 514,
+              "bit_period_clocks": 32.125,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 515,
+              "bit_period_clocks": 32.1875,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 516,
+              "bit_period_clocks": 32.25,
+              "phase_cells": 8,
+              "cases": 64,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 517,
+              "bit_period_clocks": 32.3125,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 518,
+              "bit_period_clocks": 32.375,
+              "phase_cells": 16,
+              "cases": 128,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 519,
+              "bit_period_clocks": 32.4375,
+              "phase_cells": 22,
+              "cases": 176,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            },
+            {
+              "bit_period_units": 520,
+              "bit_period_clocks": 32.5,
+              "phase_cells": 4,
+              "cases": 32,
+              "passed": true,
+              "failed_cases_by_requirement": {
+                "data": 0,
+                "completion": 0,
+                "ownership": 0
+              },
+              "counterexample": null
+            }
+          ],
+          "analyzed_cases": 5264,
+          "passing_rows": 41,
+          "total_rows": 41,
+          "commands_checked": 8,
+          "all_byte_values": false,
+          "counterexamples": 0,
+          "replay_cases": 56
+        },
+        "bundle_sha256": "1b1953681f85b9cce01c004d45a914c47a7a8f0a6fe9f7938b52522ec0c2940a",
+        "replay": {
+          "passed": true,
+          "cases": 56,
+          "counterexamples_reproduced": 0,
+          "violations": [],
+          "sources_unchanged": true,
+          "source_sha256": {
+            "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+            "src/project.v": "0219e0b86b9f9b606421147f8954c1590280523e5dc7bb503e81b0ba85f6d1d8",
+            "test/tb.v": "81a34c4aeff0a7c68e8d7282dc19ffd03ac11956e2cfe92b0eab86a2875e871f",
+            "test/Makefile": "f069672ed55efcb60ed85362b4f39c564c3383f83e830d399fffa166a21bb692",
+            "test/test_programmable_output.py": "768dccf71d941a24b9560ffd93661cd2fb73746e49e75ad45e0614485e52bd3d",
+            "tools/uart_program.py": "17ea53e92102eb2ea312ca3022d5b11db229e1e68b20dde2fb0e62e954cfcb64",
+            "tools/protocol_program.py": "34f2ccd64301666c9edc547b50023127f4a7ea2cdf6b378d28c0d5195b160c56",
+            "tools/spi_timing_contract.py": "80e7bbff0ce0b2a29c7c0fe2a543c007ffb193bc98856566196f3b292683f577",
+            "tools/program_timing.py": "5cf2adc824a915d314a1ee77a76192107b0693ba77ca2a92940daf960708d5d4",
+            "tools/check_spi_timing.py": "660d6a40aa4c1359b462b2c889c2657c634f228487215df9233b8087526e8c6e",
+            "tools/spi_timing_program.py": "3f17359125d64816ba7ceb5ff3497fefe3e8c58bbca873e805337d812f48a83a",
+            "tools/check_program_timing.py": "afd8db2f3a63311850e2aee25ace21f38fbf9dd951d2a2c9fa1d1957cf2319fb",
+            "test/test_spi_timing_contract.py": "54427596d3168a33e065339b1556c29e5b37aa8f53dae4dd1e590ed84cdc9311",
+            "test/test_uart_timing_contract.py": "9853d9b285d692b609b9f502546d0d29211bdc1a3c6bf67a9cfb064235ad7c90"
+          },
+          "returncode": 0,
+          "bundle_sha256": "1b1953681f85b9cce01c004d45a914c47a7a8f0a6fe9f7938b52522ec0c2940a",
+          "artifacts": {
+            "cases.json": "a3964087469848aaef20b4719538a9339408be9bb8b63de9b893e1349a86503c",
+            "rtl-metrics.json": "52adfcdca0011a069cbcf8709785da63a461ed6cc1bec78f66ca4677bee946cb",
+            "results.xml": "51b1aca9286eba78d1d17bfb12c4594f2f1d0164e41b48c495fcc97aee4034be",
+            "simulation.log": "c619dd47f47305f2d11f26c2c1ff1b945d51bfcea00df9690fab2ba2e9dd1833"
+          }
+        }
+      },
+      "direct_rtl": {
+        "wall_seconds": 123.076377,
+        "cases": 5264,
+        "artifacts": {
+          "contract.json": "7ce0d5b9afdb80e96b9080031a19cb027384bde277e75f678b2384c90e47e015",
+          "rtl-metrics.json": "258c1f7f0a4c2f6eebe5334840123ea4458efcf2f1f167c788c1513cf2695c68",
+          "results.xml": "c9a2ad7455a2d7e4cb825d59088050e2f00b3e84a103654478bde54b360545ba",
+          "simulation.log": "ac7f549ce1d43c4d43017da80418cf3cfb71376eb0bc18aa00707b7e851e8bc0"
+        }
+      },
+      "agreement": {
+        "passed": true,
+        "exact_observations_compared": 5264,
+        "timing_rows_compared": 41,
+        "observations_sha256": "b35cd07a91b571bd44f2a5928f31b86dc3a5fada55b06b174c0d4d525fa222fa"
+      },
+      "audit_seconds": 0.455242,
+      "sources_unchanged": true
+    }
+  ],
+  "limitations": [
+    "One deliberately constructed held-out UART revision; eight fixed byte values",
+    "Only the declared timing grid and ideal common-phase synchronization model",
+    "Both workflows must find the same failures; no unique-detection claim",
+    "Runtime covers these implementations on one machine, not all optimized RTL strategies",
+    "Checker performs model analysis plus selected RTL replays; baseline simulates every declared case",
+    "No measured development-time savings, physical timing claim or competition selection prediction"
+  ],
+  "contract": {
+    "schema_version": 1,
+    "name": "uart_held_out_start_alignment",
+    "protocol": "uart_rx",
+    "program": [
+      45056,
+      57600,
+      32772,
+      32768,
+      8207,
+      49159,
+      1,
+      24584,
+      8220,
+      36868,
+      8220,
+      28681,
+      49422,
+      1,
+      53248,
+      0
+    ],
+    "commands": [
+      0,
+      1,
+      85,
+      127,
+      128,
+      166,
+      254,
+      255
+    ],
+    "timing": {
+      "bit_period_units": [
+        480,
+        481,
+        482,
+        483,
+        484,
+        485,
+        486,
+        487,
+        488,
+        489,
+        490,
+        491,
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500,
+        501,
+        502,
+        503,
+        504,
+        505,
+        506,
+        507,
+        508,
+        509,
+        510,
+        511,
+        512,
+        513,
+        514,
+        515,
+        516,
+        517,
+        518,
+        519,
+        520
+      ],
+      "end_guard_clocks": 64
+    },
+    "model": "ideal_two_stage_common_phase"
+  },
+  "contract_sha256": "36712ffad3153ccb980a54d983b2c5b37b7e53800caca7523b2d5824747eef4e",
+  "declaration_revision": "4f2cb8115f9a7838d57e35c9c82d693f628ddf01",
+  "plan_sha256": "a253c48b3ff4c3989a9c3630980d5ce8a53ea6d6f4ea624a4a2982de7e13388b",
+  "source_sha256": {
+    "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+    "src/project.v": "0219e0b86b9f9b606421147f8954c1590280523e5dc7bb503e81b0ba85f6d1d8",
+    "test/tb.v": "81a34c4aeff0a7c68e8d7282dc19ffd03ac11956e2cfe92b0eab86a2875e871f",
+    "test/Makefile": "f069672ed55efcb60ed85362b4f39c564c3383f83e830d399fffa166a21bb692",
+    "test/test_programmable_output.py": "768dccf71d941a24b9560ffd93661cd2fb73746e49e75ad45e0614485e52bd3d",
+    "tools/uart_program.py": "17ea53e92102eb2ea312ca3022d5b11db229e1e68b20dde2fb0e62e954cfcb64",
+    "tools/protocol_program.py": "34f2ccd64301666c9edc547b50023127f4a7ea2cdf6b378d28c0d5195b160c56",
+    "tools/spi_timing_contract.py": "80e7bbff0ce0b2a29c7c0fe2a543c007ffb193bc98856566196f3b292683f577",
+    "tools/program_timing.py": "5cf2adc824a915d314a1ee77a76192107b0693ba77ca2a92940daf960708d5d4",
+    "tools/check_spi_timing.py": "660d6a40aa4c1359b462b2c889c2657c634f228487215df9233b8087526e8c6e",
+    "tools/spi_timing_program.py": "3f17359125d64816ba7ceb5ff3497fefe3e8c58bbca873e805337d812f48a83a",
+    "tools/check_program_timing.py": "afd8db2f3a63311850e2aee25ace21f38fbf9dd951d2a2c9fa1d1957cf2319fb",
+    "test/test_spi_timing_contract.py": "54427596d3168a33e065339b1556c29e5b37aa8f53dae4dd1e590ed84cdc9311",
+    "test/test_uart_timing_contract.py": "9853d9b285d692b609b9f502546d0d29211bdc1a3c6bf67a9cfb064235ad7c90",
+    "tools/check_timing_comparison.py": "aaf3944c1b2535dd41b4df493a066521085663a4d2068d0748f98b94d72f8348",
+    "test/test_uart_timing_baseline.py": "be67ce4d4f0b767e034f73a6d7d454a5423c62bb1b8cbc051e83b5e92f381154"
+  },
+  "cases_per_run": 5264,
+  "repetitions": 3,
+  "environment": {
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "processor": "arm",
+    "logical_cpus": 16,
+    "python": "3.9.6",
+    "cocotb": "2.0.1",
+    "simulator": "Icarus Verilog version 14.0 (devel) (s20260301-474-g5591c2dde-dirty)"
+  },
+  "timing_scope": "Fresh simulator process and compilation per method; checker includes analysis, bundle export and replay; direct RTL includes one program load and all frames; evidence audit excluded from both",
+  "summary": {
+    "direct_rtl_median_seconds": 122.926188,
+    "analyzed_replay_median_seconds": 3.681348,
+    "direct_rtl_range_seconds": [
+      120.677033,
+      123.076377
+    ],
+    "analyzed_replay_range_seconds": [
+      3.619383,
+      3.714661
+    ],
+    "direct_over_checker_ratio": 33.392,
+    "contract_satisfied": true,
+    "passing_rows": 41,
+    "total_rows": 41,
+    "modeled_cases_per_run": 5264,
+    "direct_rtl_cases_per_run": 5264,
+    "selected_rtl_replays_per_run": 56,
+    "exact_observations_match": true
+  }
+}

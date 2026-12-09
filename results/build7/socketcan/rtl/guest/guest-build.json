@@ -1,0 +1,66 @@
+{
+  "artifacts": {
+    "Image": "a19974ade7734e4185dc6b424f1f39eefcc1de7ef7a63170e439c85052f5f812",
+    "config": "9b0549781c5beb0fbae51310e75d1fa5e6e2a55913bcbe5ee93efa3072e9bea4",
+    "guest.sha256": "faa79d4d6c7046c5493263d5426d13b2eeb3f171f9010ba43c757b181527df57",
+    "initramfs.cpio.gz": "07a6aa49ff9fadb851728ca10f36d3fdba65e3646b66f39dcd572fd877c4696c",
+    "release": "a5b9c85a291e37fe98ea96d5ed6b020b761684ac9ff60da00198f9ca3a3b06c7",
+    "requested.config": "9a3c4b991cc550a89c3b50bca821d211ca50187f50d38b62e41fd8cce942988c",
+    "sources.sha256": "7d8833cec110e8b4dde9771cd6acda7041601225fcc67704f05ec90cc2c5c53e",
+    "versions": "a61589ac06d506e443df6c5ae8a72c2c8d0be62175c132acd1ff14b63d84979d"
+  },
+  "guest": [
+    "61781806ad3650b0b9d2b3fc6971e2bffdca967af1a95375abd0578bafff14fb  bin/busybox",
+    "1bb0a691e3df0a8d1253247ebf434946185489a6ccf33df06e0c6fe783aad779  bin/cansend",
+    "83f1e0e06ad5f0f4c6a6e46556bc7d8b88e048079426b919c0063b4312dbfa21  bin/candump",
+    "e4ac8ae1d81e4865e3aadedb962879cf9415903b3f2ba81ec75e9962b86ab8b0  lib/aarch64-linux-gnu/libc.so.6",
+    "17538b8f9889a470c061f69a8fea8124da89627311cd16546c133a89f09056df  lib/ld-linux-aarch64.so.1",
+    "679439244b6ddc5cdd0da70fdf77315430e68c6e900297f6f396b8612b813373  init",
+    "dd4c98e47b865ac34cdd8f1298c8bf538718632d556ad7f7faa03cf2d04b381b  relay"
+  ],
+  "image": "sha256:9c1b5f1b68600b668b88b0ed9e2400a76d72ed6bee65301a1435fc84d48450de",
+  "kernel": "5.13.0-rc1",
+  "qemu": [
+    "qemu-system-aarch64",
+    "-machine",
+    "virt",
+    "-cpu",
+    "cortex-a57",
+    "-smp",
+    "2",
+    "-m",
+    "256",
+    "-display",
+    "none",
+    "-serial",
+    "stdio",
+    "-monitor",
+    "none",
+    "-no-reboot",
+    "-nic",
+    "none",
+    "-kernel",
+    "/out/Image",
+    "-initrd",
+    "/out/initramfs.cpio.gz",
+    "-append",
+    "console=ttyAMA0 rdinit=/init panic=1"
+  ],
+  "sources": [
+    "fb0de76606e0c3141f856db092dc478f04b917243c5065af95b910aae629ce18  drivers/net/can/slcan.c",
+    "750e87f78647283a0f33038f0edfaf6f3975f957a457c16391e1b1605abeb5d6  net/can/af_can.c",
+    "14fb582001052743f863de86c4507ce77de242941ddfb8b64c5fa1e6dfeea55b  net/can/bcm.c",
+    "cd1d7dca90b44a4ebe222b982a0f2ee3de556d989e85296685049cf99f298a88  net/can/gw.c",
+    "d16c8b5a67d00cc4967920b24ca3bfd6984d9dd701a1bb38ca4a0c79131bbb0e  net/can/isotp.c",
+    "993f1ffe8d456da7cfb287aedbecdb1aee9e68c10909af2b6ddf49a67fba181f  net/can/proc.c",
+    "53b0eb87677fd969d6d5a17562abd22104afdd01406cb5920b12f1093eaab66c  net/can/raw.c"
+  ],
+  "tools": [
+    "gcc (Debian 12.2.0-14+deb12u1) 12.2.0",
+    "QEMU emulator version 7.2.22 (Debian 1:7.2+dfsg-7+deb12u18+b3)",
+    "busybox-static\t1:1.35.0-4+deb12u1+b1",
+    "libc6:arm64\t2.36-9+deb12u14",
+    "Package: can-utils",
+    "Version: 2020.11.0-1"
+  ]
+}

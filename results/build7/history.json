@@ -1,0 +1,573 @@
+{
+  "clock_hz": 50000000,
+  "netlist": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "complete": true,
+  "groups": {
+    "loader": {
+      "engines": 4,
+      "addresses_each": 512,
+      "words_per_program": 290,
+      "uart_bytes_each": 32,
+      "baud": 2500000
+    },
+    "CAN": {
+      "ACK": 17,
+      "silent": 22,
+      "clock_hz": 125000
+    },
+    "LIN": {
+      "headers": 8,
+      "replies": 4,
+      "baud": 19200
+    },
+    "SD": {
+      "transactions_per_view": 10,
+      "timing_views": [
+        "nom_fast_1p32V_m40C",
+        "nom_typ_1p20V_25C",
+        "nom_slow_1p08V_125C"
+      ],
+      "controls": [
+        "RTL",
+        "functional gates",
+        "no SDF"
+      ],
+      "changed_sample_setup_counts": {
+        "nom_fast_1p32V_m40C": 256,
+        "nom_typ_1p20V_25C": 256,
+        "nom_slow_1p08V_125C": 256
+      },
+      "timingcheck_sections_skipped": {
+        "nom_fast_1p32V_m40C": 3044,
+        "nom_typ_1p20V_25C": 3044,
+        "nom_slow_1p08V_125C": 3044
+      }
+    },
+    "EEPROM": {
+      "cases": 18,
+      "outcomes": {
+        "completed": 12,
+        "driver_error": 4,
+        "expected_rejection": 2
+      }
+    },
+    "FC03": {
+      "requests": 9,
+      "positive": 5,
+      "same_pins": true
+    },
+    "SMBus": {
+      "process": {
+        "words": 106,
+        "transactions": 10
+      },
+      "seven": {
+        "words": 128,
+        "transactions": 16
+      },
+      "eight": {
+        "words": 132,
+        "transactions": 18
+      }
+    },
+    "diagnostic": {
+      "stages": 9,
+      "engine1": 9,
+      "combined": 6,
+      "parser": 9
+    },
+    "PS2": {
+      "cases": 34,
+      "words": [
+        41
+      ],
+      "outcomes": {
+        "passed": 32,
+        "observed-limitation": 2
+      }
+    },
+    "Wiegand": {
+      "cases": 22,
+      "words": [
+        138,
+        142
+      ],
+      "outcomes": {
+        "passed": 22
+      }
+    },
+    "profiles": {
+      "cases": 70,
+      "blind": 18,
+      "sprint": 52
+    },
+    "triggers": {
+      "exact_raw": 960,
+      "qualified": 1740,
+      "same_pin_values": 1920,
+      "identical_outcomes": 1920
+    },
+    "MAX31855": {
+      "cases": 32,
+      "files": 224,
+      "frames": 244,
+      "watchdog": 2
+    },
+    "MCP": {
+      "cases": 39,
+      "raw_records_exact": 0,
+      "checks": 11643503,
+      "timebase": "archived half-clock numbers, compressed real time"
+    },
+    "MCP RPC": {
+      "guest_match": 35,
+      "archived_replays": 4
+    },
+    "T1 offset": {
+      "-2": true,
+      "0": false,
+      "2": true
+    },
+    "GPIO offset": {
+      "-2": true,
+      "0": false,
+      "2": true
+    },
+    "ordered T1": {
+      "input-first": [
+        [
+          340090001,
+          1
+        ]
+      ],
+      "clock-first": [
+        [
+          340110001,
+          1
+        ]
+      ]
+    },
+    "ordered GPIO": {
+      "input-first": [
+        5080310002,
+        6580310002
+      ],
+      "clock-first": [
+        5080330002,
+        6580330002
+      ]
+    },
+    "reset": {
+      "raw_disagreements": [
+        13,
+        14
+      ],
+      "no_outputs_enabled": true
+    },
+    "GPIO": {
+      "matched": 53,
+      "method": {
+        "fresh boot, exact archived RPC sequence": 48,
+        "archived RPC replay": 5
+      }
+    },
+    "libmodbus": [
+      {
+        "label": "read-first",
+        "rc": 1,
+        "errno": 0,
+        "value": 42300,
+        "timeout_ms": 120000,
+        "elapsed_us": 45874872,
+        "simulator_window_wall_ms": 45870.433,
+        "window_end_from_dispatch_ms": 45870.944,
+        "result_from_dispatch_ms": 45876.08
+      },
+      {
+        "label": "read-second",
+        "rc": 1,
+        "errno": 0,
+        "value": 38625,
+        "timeout_ms": 120000,
+        "elapsed_us": 45430878,
+        "simulator_window_wall_ms": 45427.71,
+        "window_end_from_dispatch_ms": 45429.171,
+        "result_from_dispatch_ms": 45432.556
+      },
+      {
+        "label": "checksum-corrupted",
+        "rc": -1,
+        "errno": 110,
+        "value": null,
+        "timeout_ms": 65000,
+        "elapsed_us": 65069253,
+        "simulator_window_wall_ms": 35485.548,
+        "window_end_from_dispatch_ms": 35486.505,
+        "result_from_dispatch_ms": 65071.696
+      },
+      {
+        "label": "retry-same-register",
+        "rc": 1,
+        "errno": 0,
+        "value": 42300,
+        "timeout_ms": 120000,
+        "elapsed_us": 45161438,
+        "simulator_window_wall_ms": 45156.867,
+        "window_end_from_dispatch_ms": 45158.977,
+        "result_from_dispatch_ms": 45163.38
+      }
+    ],
+    "explicit idle drain": {
+      "rows": 1090,
+      "outcomes": [
+        {
+          "label": "read-a",
+          "reply_hex": "110302a53c02c6",
+          "reply_delay_ps": 2059150001,
+          "linux_rc": 1,
+          "linux_errno": 0,
+          "linux_value": 42300,
+          "linux_elapsed_us": 45595910,
+          "wall_to_complete_pin_window_ms": 45594.213125
+        },
+        {
+          "label": "hold-read-a",
+          "reply_hex": "110302a53c02c6",
+          "reply_delay_ps": 2059150001,
+          "linux_rc": -1,
+          "linux_errno": 110,
+          "linux_value": null,
+          "linux_elapsed_us": 100107996,
+          "wall_to_complete_pin_window_ms": 45679.67575
+        },
+        {
+          "label": "read-b",
+          "reply_hex": "11030296e1d66f",
+          "reply_delay_ps": 2059150001,
+          "linux_rc": 1,
+          "linux_errno": 0,
+          "linux_value": 38625,
+          "linux_elapsed_us": 44489178,
+          "wall_to_complete_pin_window_ms": 44487.847125
+        }
+      ],
+      "input_queue_before": 7,
+      "input_queue_after": 0,
+      "descriptor": 3,
+      "same_descriptor": true,
+      "arms_per_engine": 1,
+      "connect_count": 1,
+      "close_count": 1,
+      "pin_sha256": "6ffd8790d9e1c150dde6b8e241f24f4fafffc59602e3a835c67a42a3d4050027"
+    },
+    "jtag20": {
+      "paired": 9,
+      "files": 18,
+      "history_match": 9,
+      "changed": []
+    },
+    "jtag40": {
+      "paired": 68,
+      "files": 204,
+      "history_match": 68,
+      "changed": []
+    },
+    "spi20": {
+      "paired": 55,
+      "files": 110,
+      "history_match": 47,
+      "changed": [
+        "timing-h4-p1",
+        "timing-h4-p13",
+        "timing-h4-p27",
+        "timing-h4-p49",
+        "timing-h6-p1",
+        "timing-h6-p13",
+        "timing-h6-p27",
+        "timing-h6-p49"
+      ],
+      "original_contract": {
+        "timing": {
+          "prior": {
+            "passed": 28,
+            "runs": 36,
+            "correct": 1884,
+            "echoes": 2320
+          },
+          "gates": {
+            "passed": 36,
+            "runs": 36,
+            "correct": 2320,
+            "echoes": 2320
+          }
+        },
+        "changed": {
+          "prior": {
+            "passed": 0,
+            "runs": 8,
+            "correct": 12,
+            "echoes": 448
+          },
+          "gates": {
+            "passed": 8,
+            "runs": 8,
+            "correct": 448,
+            "echoes": 448
+          }
+        },
+        "full": {
+          "prior": {
+            "passed": 8,
+            "runs": 8,
+            "correct": 2552,
+            "echoes": 2552
+          },
+          "gates": {
+            "passed": 8,
+            "runs": 8,
+            "correct": 2552,
+            "echoes": 2552
+          }
+        }
+      }
+    },
+    "spi40": {
+      "paired": 9,
+      "files": 27,
+      "history_match": 9,
+      "changed": []
+    },
+    "replies": {
+      "paired": 89,
+      "files": 339,
+      "history_match": 89,
+      "changed": []
+    },
+    "checksum": {
+      "paired": 28,
+      "files": 140,
+      "history_match": 28,
+      "changed": []
+    },
+    "prearmed": {
+      "paired": 28,
+      "files": 56,
+      "history_match": 28,
+      "changed": []
+    }
+  },
+  "waiting": {},
+  "failed": {},
+  "receipts": {
+    "loader/verified.json": "4cb728011ad95668e56e2faae3bea84582543c94db3b99f8377464c7bac057de",
+    "loader/rtl/verified.json": "3495bc88d9fbcbcab6ea502f067bd12ca12a036dbd7835892e360d1e904ce770",
+    "loader/gates/verified.json": "42d17782c236d1071a89f8b7477412a9102b97bbeeccc1b54d4b5b65f11c1a6d",
+    "draw/route08/trial/can/rtl/result.json": "5586c5993aba97b4ed1cbfe232a05d1dcac5598ed6114fe6b99ec1fd35404171",
+    "draw/route08/trial/can/gates/result.json": "3c5137c271b640a46705ed392dc2703e8ce1606474678ca7b4f85dae94c1bfde",
+    "draw/route08/trial/lin/rtl/result.json": "1b5956d7cd85bbc3f5db1f9cc5b47957a683cd64cbbb7d4c16584b54d9717657",
+    "draw/route08/trial/lin/gates/result.json": "4907ff89b8184edbf926db38fab4fe2c4a5fda66fbcbe8b817f112f0d6a58e97",
+    "draw/route08/trial/sd/timed/nom_fast_1p32V_m40C/result.json": "1bca8e44f13a67be70695c2fe3e63d56672da138088a3ec3426cdc8712fbc642",
+    "draw/route08/trial/sd/timed/nom_fast_1p32V_m40C/decoded.json": "bd0905eca00bfd102d065937efa3dcf74d5092f071970bca884f3c7ab19230dc",
+    "draw/route08/trial/sd/timed/nom_typ_1p20V_25C/result.json": "b54f9aee2a91460dc957acbddcac6b2999df4afd45f5a3be811f84eac64387a8",
+    "draw/route08/trial/sd/timed/nom_typ_1p20V_25C/decoded.json": "6672440dc3c2b8191b24416c0125747c54902de3844e00aee893bbd3269f3bb5",
+    "draw/route08/trial/sd/timed/nom_slow_1p08V_125C/result.json": "9f97eb9eba595720fb549d0d2464ee2002b54b26f20e411ac1c1d6d91153b4e8",
+    "draw/route08/trial/sd/timed/nom_slow_1p08V_125C/decoded.json": "5154d55ce93d66f6a7915e36dd3f2bbd60426aa6d483af6f6a13991971f54e9b",
+    "draw/route08/trial/sd/timed/no-sdf/result.json": "5956b5be82311a63bac546823085352a259201f807be6f45f380ee18f747b4cd",
+    "draw/route08/trial/sd/timed/no-sdf/decoded.json": "d5ecb83c1f995bca42522b551de0bbf6533f64f19122dd3e9dceb37eb2da0a12",
+    "draw/route08/trial/verified.json": "d138a03393f0111477bff9d6d84588bfb32236a082ef701c4a2bf1eef12306a8",
+    "eeprom/rtl/verified.json": "45bd874b35627047ceebfb020f823e5da9699a7748e1f21890aaa79a06d5b31c",
+    "eeprom/rtl/metrics.json": "5da2a2455558389d2c9c7090f83e1da9ee043687125c2f0dcd8799de02b879d9",
+    "eeprom/gates/verified.json": "cd96678a0103c2d11fe0352cabdab29a1bd53c2a0462973c38d6009775834734",
+    "eeprom/gates/metrics.json": "5da2a2455558389d2c9c7090f83e1da9ee043687125c2f0dcd8799de02b879d9",
+    "modbus/fc03-rtl/verified.json": "50a192d140a65ca5cc58e39cb3cd1abd6e612a0bfe5a75369aef995369d3b136",
+    "modbus/fc03-gates/verified.json": "a5cac3cdd2ddf689e3574867a47cb0ef43305b2d779148dd36c2e8b41647b039",
+    "components/rtl/process/verified.json": "4de2c11a0d47929c5f0a15eabd612eef6a0edf87821aa7c202011305711d1100",
+    "components/gates/process/verified.json": "09c59eb5219eae24ec90e500bf789f5e919b938ceaf07013cfa240f03f21c276",
+    "components/rtl/seven/verified.json": "938c20127c89f1156934ec65ebe5b84936515df1a321aa321eb14dbc6fcb34c0",
+    "components/gates/seven/verified.json": "bc2453e6c4c10ca6d626705affaa77a8381120469aa77ad70b9adabe0a3f085e",
+    "components/rtl/eight/verified.json": "e09e406e95eaca364337935f19a0fe0b1b01b47e76e43f1ab3e15d7b293cf00b",
+    "components/gates/eight/verified.json": "0eb8c79eb13fe015f5f0433a4cc5d0b5976b9ffa92d1eb1b13460af7b8e34732",
+    "components/rtl/verified.json": "cc546ab1a0dabd9699b9d78b41d395921bed2777457a4807e63321ab1a169c7f",
+    "components/gates/verified.json": "6294149b9c5b050a6148c25d3008f486b774596fa2589231439f1ee840b73577",
+    "keyboard/ps2/verified.json": "617ee3f9d9848c7443bd37b2d91aaa503dc572f31237f0c40c6effee5b93ba30",
+    "keyboard/ps2/rtl.json": "bf66f3651eb4a65b935cf7af2a8da1b9204937f0145920c560b0ef6d2131363a",
+    "keyboard/wiegand/verified.json": "5a512359b9b9821f07233349cb46491e9fa3e1881b0a392f2c2ead2eba539aff",
+    "keyboard/wiegand/rtl.json": "455e6062288c25d0c2ebbb678c17c0d1e6bd0f178c60d89de91c17421d563fb0",
+    "profiles/rtl/verified.json": "79627bd444cb13ac823ea68ca6aa248abcf891f2107db8d75089770a50f63df5",
+    "profiles/gates/verified.json": "bf339b7a3e27e7baae843c40c2862a59a40e5d68ae863d42e99df88636ae1611",
+    "triggers/rtl/e0-T1/verified.json": "74befa7cc6c6dbba4ef253db2af5059f03a6ccef8ff7d0297a7d46b4cb035924",
+    "triggers/gates/e0-T1/verified.json": "74befa7cc6c6dbba4ef253db2af5059f03a6ccef8ff7d0297a7d46b4cb035924",
+    "triggers/rtl/e0-T2/verified.json": "058532ab8a29cf29efd44723d665d6a55e746774d0dd488f5d49a5007cbe8e6f",
+    "triggers/gates/e0-T2/verified.json": "058532ab8a29cf29efd44723d665d6a55e746774d0dd488f5d49a5007cbe8e6f",
+    "triggers/rtl/e0-T3/verified.json": "788be2bc4f60dc7a298855c350747a59a93883b810b0535ef4cf30adf79486c9",
+    "triggers/gates/e0-T3/verified.json": "788be2bc4f60dc7a298855c350747a59a93883b810b0535ef4cf30adf79486c9",
+    "triggers/rtl/e0-T4/verified.json": "7cebbc9f254d1baa8bd2d23d59d06216f5cffe3396e7a800ff4efb757c654a82",
+    "triggers/gates/e0-T4/verified.json": "7cebbc9f254d1baa8bd2d23d59d06216f5cffe3396e7a800ff4efb757c654a82",
+    "triggers/rtl/e0-calibration/verified.json": "720ad4df26fcd50a087ab44f3e658f6b6ff79c3178b65f991cecb5ade8f9eae8",
+    "triggers/gates/e0-calibration/verified.json": "720ad4df26fcd50a087ab44f3e658f6b6ff79c3178b65f991cecb5ade8f9eae8",
+    "triggers/rtl/e0-external_repaired/verified.json": "720ad4df26fcd50a087ab44f3e658f6b6ff79c3178b65f991cecb5ade8f9eae8",
+    "triggers/gates/e0-external_repaired/verified.json": "720ad4df26fcd50a087ab44f3e658f6b6ff79c3178b65f991cecb5ade8f9eae8",
+    "triggers/rtl/e0-original_short_read/verified.json": "c822df016ea8e412189d3120275e633d8546913a3a000f0504a00a397aa7c05b",
+    "triggers/gates/e0-original_short_read/verified.json": "c822df016ea8e412189d3120275e633d8546913a3a000f0504a00a397aa7c05b",
+    "triggers/rtl/e0-wrong_pointer/verified.json": "498d3daf97463c9fadeb49684d0c77d4255ad938833b2441898d9f725ba9543d",
+    "triggers/gates/e0-wrong_pointer/verified.json": "498d3daf97463c9fadeb49684d0c77d4255ad938833b2441898d9f725ba9543d",
+    "triggers/rtl/e1-T1/verified.json": "505367150cafd465812750a4056d995b7f7d714e9ac4dff2bad690049500077b",
+    "triggers/gates/e1-T1/verified.json": "505367150cafd465812750a4056d995b7f7d714e9ac4dff2bad690049500077b",
+    "triggers/rtl/e1-T2/verified.json": "5ad161b1b4f9d6177f9000d542ebc9b8d4ecbbe9a951557b2702c9faab99efc4",
+    "triggers/gates/e1-T2/verified.json": "5ad161b1b4f9d6177f9000d542ebc9b8d4ecbbe9a951557b2702c9faab99efc4",
+    "triggers/rtl/e1-T3/verified.json": "96581100a8478f17d6c1f123e335510f8f11c0234fa5245b0733db6e4d92561d",
+    "triggers/gates/e1-T3/verified.json": "96581100a8478f17d6c1f123e335510f8f11c0234fa5245b0733db6e4d92561d",
+    "triggers/rtl/e1-T4/verified.json": "44beed85e2cf2b3add10979f17d76a95d429deb13e44ed099a7defa5ca5aab55",
+    "triggers/gates/e1-T4/verified.json": "44beed85e2cf2b3add10979f17d76a95d429deb13e44ed099a7defa5ca5aab55",
+    "triggers/rtl/e1-calibration/verified.json": "f7e06267c5deb61bed55919172a8fc16bc2f3c9ea6b24b97a276c41646636ff9",
+    "triggers/gates/e1-calibration/verified.json": "f7e06267c5deb61bed55919172a8fc16bc2f3c9ea6b24b97a276c41646636ff9",
+    "triggers/rtl/e1-external_repaired/verified.json": "f7e06267c5deb61bed55919172a8fc16bc2f3c9ea6b24b97a276c41646636ff9",
+    "triggers/gates/e1-external_repaired/verified.json": "f7e06267c5deb61bed55919172a8fc16bc2f3c9ea6b24b97a276c41646636ff9",
+    "triggers/rtl/e1-original_short_read/verified.json": "7f7334b738cb6310ba73881832bb2f3325a5a762002161b06ddcb082ed50eadd",
+    "triggers/gates/e1-original_short_read/verified.json": "7f7334b738cb6310ba73881832bb2f3325a5a762002161b06ddcb082ed50eadd",
+    "triggers/rtl/e1-wrong_pointer/verified.json": "15d1467be11930f96b74b97db3cc9fd123439b41095145af6b2018c08260ca87",
+    "triggers/gates/e1-wrong_pointer/verified.json": "15d1467be11930f96b74b97db3cc9fd123439b41095145af6b2018c08260ca87",
+    "sensors/rtl/verified.json": "4c17dfc5e8c76f2969220479608a9f307900cb23323bb2b16a1be493b1f4fc70",
+    "sensors/gates/verified.json": "63b3dd9d8e392fd5723131a5f9a2fa36f7b3e863bc9bc23ffadb5a53515c49dd",
+    "mcp/verified.json": "c345b72701f42bfd38b482654f3aafba53497deaffb0604642789acf460c8e70",
+    "mcp-rpc/verified.json": "044fd00e35da390cb4a068ac094bbf58d0c708be8f6c70bec085450a0c4d0f90",
+    "phase/verified.json": "d3da3b7513b487807967e2731586e214f0c8f614ac8e1de8df090eea2cd328a7",
+    "gpio/phase/verified.json": "a22f1ff66cb73dfb347691e030e85c0e5170827f5e32e62815aa1dd8b3958dab",
+    "ordered-t1/verified.json": "890cf99ace1dc164346788814f382271a8a388074978e8757fe6234b0446336a",
+    "gpio/ordered/verified.json": "c769a0251951b3c55cc9d5b55b62e341b16f9500d5aa8e6c7c68a2ac577a7ef1",
+    "gpio/phase/rtl/-2/checked.json": "d18f24fd117260928e6b44612b6d86f6b4a8f621213fdaca9ce909cec8db0d76",
+    "gpio/phase/gates/-2/checked.json": "32214bd5e21f400097214aa721fc4d3ad294144353716cac64c82b2d9f9e68fa",
+    "gpio/phase/rtl/2/checked.json": "3126801995ba54e3b081b06e0a167b6b2d39b8defdaabe7cb764b93431ccfb80",
+    "gpio/phase/gates/2/checked.json": "717837ce05dd109b8593287ffb778ca5a19585d627e094f1fd313f802f80b354",
+    "reset-probe/verified.json": "e5ea241db8d6c2ff4681f391f4ce53ee3671c9a5c6cb318bd54ef878dc3cd78c",
+    "gpio/verified.json": "60caed92be2fb96b302fe5999003e704388f8514ba6c4a3ed7104fe3f4cf7da2",
+    "modbus/capture01/verified.json": "57ea286828b88fb885389021a217094885a8d7c9fb1c84cba89e8f4ff0467b75",
+    "modbus/binding.json": "76ddca5ed854caf594169ea8c0732181037b097688d090078fbd3935a0b21f27",
+    "modbus/late/verified.json": "c0386820e40a49facaa714f93086e9e128798cdfac889e3418762a652cb1b96a",
+    "matrix/jtag20/verified.json": "b28210df9572d587012138fd67346cead3af69d655e9c45f329be7f22fb6e798",
+    "matrix/jtag20/application.json": "337bf2b8cf75a07e28edcc8a15a3600f9e10dd3522af090929661337e7626fa0",
+    "matrix/jtag40/verified.json": "661a6c2d3319218d2862fadda9679b596142eeb0dca9947e0931e1a95f677a82",
+    "matrix/jtag40/application.json": "ced861fb50169b0b724741175c0676697f30e9552a7b6716519adc810d97a0d4",
+    "matrix/spi20/verified.json": "d454e94c03d8760706daf26b03270dadae84aa12b91f3dba51a19be95c929f22",
+    "matrix/spi20/application.json": "214a41a224d5561bbe506997f7a9eb0206f4e930afe0b28ce80ca6373862a9b1",
+    "spi-recovery/contracts.json": "77e4ef01ee8f6d77d3cf2dd0e7a219799a8d40d56c1b6df3bc948fb21819716f",
+    "spi-recovery/prior/accepted-e0-p1/details.json": "82789934a52a7c2e5ddf26036c4e24231d87fb8c70b9d18db0e32450b56980f2",
+    "spi-recovery/prior/accepted-e0-p1/uart.json": "2ffa4ae676c8dd6d0165bd150f702727af6b67cf3b2505a934d1d91db332e146",
+    "spi-recovery/gates/accepted-e0-p1/details.json": "6ee559710c7674035a4febb377137cf8f8ea805bfd91a3c292e5f334cea14698",
+    "spi-recovery/gates/accepted-e0-p1/uart.json": "c6f47c45e74450a9f16b182ac25ae4fdf549ab12a226f636182040a53a96ebbb",
+    "spi-recovery/prior/accepted-e0-p13/details.json": "d85daa9540b8f25bece5af982aab5ae7540c5a52c64667ad0868c8b685de7f4b",
+    "spi-recovery/prior/accepted-e0-p13/uart.json": "b135d0a415c614e8143ddea87225b1492dfa017c5c3f06c8c2e29a71dea8f4f7",
+    "spi-recovery/gates/accepted-e0-p13/details.json": "8599511fca53ad7911ca3ccc6dbe7b52633bd6a3277c38c4ae9894f7f9c3a02c",
+    "spi-recovery/gates/accepted-e0-p13/uart.json": "e9a6e7727cbfd0516699aec26c41bc310e93ae077aa9f0162ea3bfd5ad7c296e",
+    "spi-recovery/prior/accepted-e0-p27/details.json": "dd8f0380cef25a3f79a725ab282fc548ad221484dc5ccab96283f095ecdd85dd",
+    "spi-recovery/prior/accepted-e0-p27/uart.json": "2524e69a19f26b880f40abe6e9c40bcf8066c0eec25cb4858c57423cc2966e06",
+    "spi-recovery/gates/accepted-e0-p27/details.json": "5efdb233597a12ca9efbeb3f2407a625bcc9230bb9968e9b408ab78b73204ca3",
+    "spi-recovery/gates/accepted-e0-p27/uart.json": "97d83f62aea64d4badcccafde0c0c3c65d3c4ceff2c1dcee9cf6dca6ab63009d",
+    "spi-recovery/prior/accepted-e0-p49/details.json": "f6cfa03362669aaf75609ee5f88cc7d99c1425eb1166a31d58bc7863fd3affe4",
+    "spi-recovery/prior/accepted-e0-p49/uart.json": "db05b8b56b17cd27bdb8f6382c7fb414a0852db47e48acc37dca6f54573a2464",
+    "spi-recovery/gates/accepted-e0-p49/details.json": "11240216b3ef900dcc8e96d8bc424abc9ff3c9027be420c27356004189bcfc75",
+    "spi-recovery/gates/accepted-e0-p49/uart.json": "10f5c939e8829c16b687115c889a6f41024222f48d88f2065e6a8709a9fc9996",
+    "spi-recovery/prior/accepted-e1-p1/details.json": "82789934a52a7c2e5ddf26036c4e24231d87fb8c70b9d18db0e32450b56980f2",
+    "spi-recovery/prior/accepted-e1-p1/uart.json": "9901145f61456e6a0ec34a74eb661cd52c05c68fcc571733651bd3d447685c74",
+    "spi-recovery/gates/accepted-e1-p1/details.json": "6ee559710c7674035a4febb377137cf8f8ea805bfd91a3c292e5f334cea14698",
+    "spi-recovery/gates/accepted-e1-p1/uart.json": "82b06b3551fad494cfab7c4abf361e733de8ac2ad633f74cfc114cdbe40c0cde",
+    "spi-recovery/prior/accepted-e1-p13/details.json": "d85daa9540b8f25bece5af982aab5ae7540c5a52c64667ad0868c8b685de7f4b",
+    "spi-recovery/prior/accepted-e1-p13/uart.json": "b41f55c6ab6b4e2f26d4faff29557cecc54f214fad9cbf1006c491f87f26dcab",
+    "spi-recovery/gates/accepted-e1-p13/details.json": "8599511fca53ad7911ca3ccc6dbe7b52633bd6a3277c38c4ae9894f7f9c3a02c",
+    "spi-recovery/gates/accepted-e1-p13/uart.json": "fd2aed9f9494711f6c7983547aa4139d1a4fa8f10bc1d5fdb51f9a77b1fe6e8c",
+    "spi-recovery/prior/accepted-e1-p27/details.json": "dd8f0380cef25a3f79a725ab282fc548ad221484dc5ccab96283f095ecdd85dd",
+    "spi-recovery/prior/accepted-e1-p27/uart.json": "b866266167816d0b7714b20f7ec46a7e53e8105cc0ef2de4be50fb68cf8d1cd3",
+    "spi-recovery/gates/accepted-e1-p27/details.json": "5efdb233597a12ca9efbeb3f2407a625bcc9230bb9968e9b408ab78b73204ca3",
+    "spi-recovery/gates/accepted-e1-p27/uart.json": "ecd1a0b711ed8cdc7557b2256141b8ff4613757f77660a95777965b04d67136b",
+    "spi-recovery/prior/accepted-e1-p49/details.json": "f6cfa03362669aaf75609ee5f88cc7d99c1425eb1166a31d58bc7863fd3affe4",
+    "spi-recovery/prior/accepted-e1-p49/uart.json": "fcd8fec176bd7f3435184dbb9b59ed47cb885125a932ff7da0f90a8f129b7aa3",
+    "spi-recovery/gates/accepted-e1-p49/details.json": "11240216b3ef900dcc8e96d8bc424abc9ff3c9027be420c27356004189bcfc75",
+    "spi-recovery/gates/accepted-e1-p49/uart.json": "00bade588de6971eb86759ea6a26f9a284741ac3f357377b2d2b24a9d8c785e7",
+    "spi-recovery/prior/baseline-abort-control/details.json": "79407d3c04a8659df2c302c7661bf435579f6857fadd2e5afa5f21a7c29a85dd",
+    "spi-recovery/gates/baseline-abort-control/details.json": "79407d3c04a8659df2c302c7661bf435579f6857fadd2e5afa5f21a7c29a85dd",
+    "spi-recovery/prior/baseline-supported/details.json": "73acd09a7d7ba92f76314b9b5a324c79415331b89d077abb9c7bb99997f036c2",
+    "spi-recovery/gates/baseline-supported/details.json": "73acd09a7d7ba92f76314b9b5a324c79415331b89d077abb9c7bb99997f036c2",
+    "spi-recovery/prior/no_cs_checks-abort-control/details.json": "b655c9fbdfd8ffbf032a2f52e077d8d6ec5073ff0b72077d4fc45e3097557dc5",
+    "spi-recovery/gates/no_cs_checks-abort-control/details.json": "b655c9fbdfd8ffbf032a2f52e077d8d6ec5073ff0b72077d4fc45e3097557dc5",
+    "spi-recovery/prior/timing-h10-p1/details.json": "4564c962bfd8613aeb21f4d821645080aba68b668c6b01501fec0f6113ca8b0c",
+    "spi-recovery/gates/timing-h10-p1/details.json": "cbf3edccc5c474ce76550de93d958f5fb17529476586f08ff0a95240247b876e",
+    "spi-recovery/prior/timing-h10-p13/details.json": "bad8a6281cbb002afa318d922483c70ce448cf3adaeb801b9e86b0850159e1bc",
+    "spi-recovery/gates/timing-h10-p13/details.json": "92a95b6a8f477c880843645368d9c5c5ba7d7cf8a88c8dbbd5229fe436e19ec3",
+    "spi-recovery/prior/timing-h10-p27/details.json": "43669a6e5779624dfefbdcbf201aa48b75f1cf9b022a7a6f8cf6d3f466dd77e0",
+    "spi-recovery/gates/timing-h10-p27/details.json": "ec4ce26c30d7b02eb8781aff769c8f5d0640a1b35201bf341d6b0e2a2d128785",
+    "spi-recovery/prior/timing-h10-p49/details.json": "e6d6b2845289c8a7d9fd81b4aad789321069f4a99b3a640838f3033847b4e74c",
+    "spi-recovery/gates/timing-h10-p49/details.json": "27002ccc8cec2b745656fcb4cba40236a423faf1f341b14f8d2695dc764ac979",
+    "spi-recovery/prior/timing-h12-p1/details.json": "75247fdf1d10ac43b090673e4d25f2068fd9eaa339ed180292713ae7990eea18",
+    "spi-recovery/gates/timing-h12-p1/details.json": "d130acc4248a8f9990b03c0388242d0f6fcefc0576c10537a7b6cebd6cb2f2d6",
+    "spi-recovery/prior/timing-h12-p13/details.json": "28702e1e3b08dee5f64bc4488433fe2c8f0c8e33528a789e3c0c2424270a7194",
+    "spi-recovery/gates/timing-h12-p13/details.json": "9d7e9dd02e9ee5f83e9b3f04dd251de320a6bfeff840d83bdd8086d5afd61ed9",
+    "spi-recovery/prior/timing-h12-p27/details.json": "79df89006482aa728f76f04aafd91ae1c9d62d6e997daa430c6d94ae22d47ed7",
+    "spi-recovery/gates/timing-h12-p27/details.json": "10ecf41feaf721e491909f3284bb3991d24335a3a07d423bca73c665261309eb",
+    "spi-recovery/prior/timing-h12-p49/details.json": "cd8dabb6e333425e38768e39a08408fdfd387fabfc4b5fdee5cc557b9a164f84",
+    "spi-recovery/gates/timing-h12-p49/details.json": "5cecea18b85a6f1b62ef617f6c2ca7dcba498f1f4a910f7e5d0d47579e917d7e",
+    "spi-recovery/prior/timing-h16-p1/details.json": "a12cae3bbdd876c487ea2c12a403c03f6a19f2a5ea5f9b18284c90e1cc789263",
+    "spi-recovery/gates/timing-h16-p1/details.json": "f91c979825d7fd404ef6ef20291dbfb8ac23f20e00fb9330e1cf855fd5949089",
+    "spi-recovery/prior/timing-h16-p13/details.json": "2431616b836137bb51b450631978faf47f786e5b939090d811cb0095b0212c7e",
+    "spi-recovery/gates/timing-h16-p13/details.json": "f4a28a6efed3a97202b3844868bdd823e4e455c6cca38a24bf8819c4592079d6",
+    "spi-recovery/prior/timing-h16-p27/details.json": "a8ff079e46e8f591cc710702cd3af6c6357634e9509c3d9f79feaf7272c788b5",
+    "spi-recovery/gates/timing-h16-p27/details.json": "a1849056530f8bb7ae1214a0b3ae48d662c8f21c86ee77d2298974bb88545ee6",
+    "spi-recovery/prior/timing-h16-p49/details.json": "effc466ff9916e6bedf10667c759de4be1d24ed11f5539d26ffc001367f16ba2",
+    "spi-recovery/gates/timing-h16-p49/details.json": "6196e2e57c5607c55256a191cdf5d4162933bd59587a515a411a83f02bb40191",
+    "spi-recovery/prior/timing-h20-p1/details.json": "638835539c01609a5c0aaf21a3d32828f6387435f63b398f660d0684ffa130b9",
+    "spi-recovery/gates/timing-h20-p1/details.json": "b8290d92aa312e4a72ef52df4b9f90ae62e554f3d66467c01a707e4929106f7b",
+    "spi-recovery/prior/timing-h20-p13/details.json": "933fd5e0c727765cff3fa8b848bac18777cb6f8831599aa328ed27f40a5478b1",
+    "spi-recovery/gates/timing-h20-p13/details.json": "c3b02b28d2153825ec8accebdd47ecfd1dbaf2f7322b14fd13d210930acf781a",
+    "spi-recovery/prior/timing-h20-p27/details.json": "87e68c6e83283b33436c651a28e56e794e947ab441d9ce9399ff8d8a43d92c66",
+    "spi-recovery/gates/timing-h20-p27/details.json": "d05f0f9807731134f1be4b1c7c38dc7ded2b54cda65187d179859aaa9d1bbaa0",
+    "spi-recovery/prior/timing-h20-p49/details.json": "59f59851a91109e6886e3ecda8494a10e6c8dd9132dbb177e9c1ad6a938439fc",
+    "spi-recovery/gates/timing-h20-p49/details.json": "ff45fba67effd0066b38f35dfdcf558c1e7d52806792e1b72a0c71dfbd5abce2",
+    "spi-recovery/prior/timing-h24-p1/details.json": "1c8ac8cc7254223857c3e948477c45f769740bb1ae34a60ffb1e8ef644571a86",
+    "spi-recovery/gates/timing-h24-p1/details.json": "4b33c1cb9a098acc353679dabea670fe6ea9ba4ae4056624bd87d73281f67068",
+    "spi-recovery/prior/timing-h24-p13/details.json": "aeb159ebddb730ce7f53aa5187b1ac87ef2937b43b17d31c7aedee917b2494bf",
+    "spi-recovery/gates/timing-h24-p13/details.json": "b7ba050eeb78470529d332eb4d7d9ebc459961803088cc0c097f7b1af6a11fe8",
+    "spi-recovery/prior/timing-h24-p27/details.json": "05b51da6d416c3eeda5a1b6157b904e4c414893b5a92974f51116628625d15d3",
+    "spi-recovery/gates/timing-h24-p27/details.json": "79e336e159fa850fa3e6734ec1e7fc5021b656d15e12e709f8b19f60727ea7ef",
+    "spi-recovery/prior/timing-h24-p49/details.json": "2d7fb74e647e7ae940c970a1eddb10e8e76fb59255c1ec2bd1ac8f5f840d9200",
+    "spi-recovery/gates/timing-h24-p49/details.json": "cb26e7ef0f2c72eb5d6bdea354a7940f0f6e894056924ef66e400ee37cc8d860",
+    "spi-recovery/prior/timing-h32-p1/details.json": "949be1034a232fdc0a43b7b518aa2c06866348eab3a03ee90c5fd61219ff871b",
+    "spi-recovery/gates/timing-h32-p1/details.json": "c19c71d167efb4378d8dff370b4a891bbf4356502b51a8e026f53b16fbd02b93",
+    "spi-recovery/prior/timing-h32-p13/details.json": "1c347a63df618d83f80377f5f1282d292bf4a9bb7267743b42c7480a7d2ec051",
+    "spi-recovery/gates/timing-h32-p13/details.json": "4ebea28850d3f41f1393cbaf288b5f2fabec12086a557a83a794bf4cdd9f8450",
+    "spi-recovery/prior/timing-h32-p27/details.json": "2bdeaa759c9fd9f628b72ccc1eb97f0c638fbf464a46e4c671186db296baeed1",
+    "spi-recovery/gates/timing-h32-p27/details.json": "64699a1f5a62755a285fe67c51b3cee491d5f723de1f6d60c6a1d0af9e47b700",
+    "spi-recovery/prior/timing-h32-p49/details.json": "3371409585d1c43f4bdfb1ec7fa654efd13c75b86149181434c32dc5f19c2202",
+    "spi-recovery/gates/timing-h32-p49/details.json": "b4a2b709550a4a3ca3ac0e35a3b0a5f2507b8d63bfce59ad2166406f8415bd63",
+    "spi-recovery/prior/timing-h4-p1/details.json": "7dcf0df1e5448e4ce71df10402961ed08f5d90575ab83b4756af52865e04afeb",
+    "spi-recovery/gates/timing-h4-p1/details.json": "7c7afa8337ec68afc8013f0727daab03cdb2586bd07c0251e04039414968cc3b",
+    "spi-recovery/prior/timing-h4-p13/details.json": "22599c6a1764939321ea000d9404329039f806b3c66a4f72121863c12a0387d4",
+    "spi-recovery/gates/timing-h4-p13/details.json": "e18ec492bf33b13237bef259d8a6b2e8da93b9e8251bb063f6b4f2dd6177af19",
+    "spi-recovery/prior/timing-h4-p27/details.json": "6b0087b5539142f9166f3d6c61583c4b0698135f75a8c5be2998b80636340cc6",
+    "spi-recovery/gates/timing-h4-p27/details.json": "7bd901e51f08f22428f6cd83ee43577508d05bbd1274b3f1c6e3f7ac4994f62f",
+    "spi-recovery/prior/timing-h4-p49/details.json": "018b736af261f998cee9bcec672eeee4ca7bec0498c68cec9c1e1035c33ad652",
+    "spi-recovery/gates/timing-h4-p49/details.json": "a721563addf47ae4a7138e8fac9b247800233b01f36744853e073b7249661fa2",
+    "spi-recovery/prior/timing-h6-p1/details.json": "3483c64f1344cb9f8ca17969f406ee734c1289988fdd824d99247222ec86ac66",
+    "spi-recovery/gates/timing-h6-p1/details.json": "f1edaa31b0eeaf51ce334322521191931a97279192a0bc9771c0b9900901d848",
+    "spi-recovery/prior/timing-h6-p13/details.json": "56a511c74efdd5cfdb0cab7857a064bb6509faadc68321a7bfd2fe32f3c3de38",
+    "spi-recovery/gates/timing-h6-p13/details.json": "1e3277c2885492c5840853aeab8f8c6c8baec71722fee265d865294facd65916",
+    "spi-recovery/prior/timing-h6-p27/details.json": "319afc11921c534150cff3978002e5201fbca012bb3eaa97bc2014345602448c",
+    "spi-recovery/gates/timing-h6-p27/details.json": "3ca25196376e0c2b693cdafde9c3fc2cd9d06cdd05633b7fa4d9f3cb8bceb5f9",
+    "spi-recovery/prior/timing-h6-p49/details.json": "5016526c7b7a5e06c57df65e7634319b652da85dc399893bb56a33c85af35584",
+    "spi-recovery/gates/timing-h6-p49/details.json": "6667c010c50c1e597b080541ee6fb19373f1b86f76f01165686d16fd68963248",
+    "spi-recovery/prior/timing-h8-p1/details.json": "247825b7fb1833165401a2c599ce0b7b4b1c201ac9ad7d17a094c1d4cdae85d3",
+    "spi-recovery/gates/timing-h8-p1/details.json": "c2d2dfcc4d37ce4b31d6bb2976a872fe8f9ab93b035cc91849c3b42470e294a9",
+    "spi-recovery/prior/timing-h8-p13/details.json": "35e55accbaec05cb3bf8595cef9e3ecf346c292202bceeebe2a56b70375f1cf7",
+    "spi-recovery/gates/timing-h8-p13/details.json": "f5317f31626d0ea662ea487fc264ebe80ec055f68c3dc8089ffadb2aac94ff27",
+    "spi-recovery/prior/timing-h8-p27/details.json": "f9011c98cb1c88b59ed064ad8e5cb9cd334d4206a7f996b144f38cf600d66e65",
+    "spi-recovery/gates/timing-h8-p27/details.json": "53ba626cdd60c70265e1a9a097e443d4920374016d147338d74b6bff40681983",
+    "spi-recovery/prior/timing-h8-p49/details.json": "29800af35a73d90008ff679bec24a7fc9b20632320359b474c62a9cb6c2aa262",
+    "spi-recovery/gates/timing-h8-p49/details.json": "da31e15f54535483b0e403f056cf6425f79daab8f3eaa7721502c35a0c5bf802",
+    "matrix/spi40/verified.json": "3bec3216de0f1c80d6df26756da791b05f8f0e5940a5029b1c5a9ae22df58adc",
+    "matrix/spi40/application.json": "fcead7b1a7bce97716f9d4f65b23c06ee28bbb1c5faaf4b138374257c99ddebc",
+    "matrix/replies/verified.json": "b98e1d65052e282cd0f40dddc275044eb97d11f253e4a7d82a66917a7c9ea6cb",
+    "matrix/replies/application.json": "9adfea5f22f0b4f4da5a83358ef1d4bf98bf3795d304af6d047696aab4243d65",
+    "matrix/checksum/verified.json": "fff44a93c06908085ee8a16fe09fceb6d44e28d11bbd6ea0d01f8976012b32ae",
+    "matrix/checksum/application.json": "27eb8b3b6915a2db60a24c0dfbc4398e85f06b11c7c4ac74f84314528b28752e",
+    "matrix/prearmed/verified.json": "17eed0e5d5a164f3e99b7681b36312eab001ad8dd72153fc9d4baf0feb052063",
+    "matrix/prearmed/application.json": "aa8a19baaa6126de18e6ef2255592ddd9d769b4393ba133a95a95dffc4e989c5"
+  }
+}

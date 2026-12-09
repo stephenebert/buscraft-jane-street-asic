@@ -1,0 +1,73 @@
+{
+  "status": "pass",
+  "cases": [
+    {
+      "name": "invalid_assembly_before_io",
+      "rejected": 12
+    },
+    {
+      "name": "legacy_branch_encodings_preserved",
+      "encoding_comparisons": 640,
+      "limit": "Encoding check only; actual high-target executions follow."
+    },
+    {
+      "name": "jmp_and_loop_label70_execute",
+      "target": 70,
+      "shifted_value": 4,
+      "shifts": 3,
+      "pins": 4,
+      "oe": 4
+    },
+    {
+      "name": "jmp_label127_and_boundary_resume",
+      "target": 127,
+      "words": 128,
+      "resume_past127_faulted": true
+    },
+    {
+      "name": "jpin_p3_level0_actual0_target70",
+      "target": 70,
+      "pin": 3,
+      "requested_level": 0,
+      "observed_input": 0,
+      "taken": true,
+      "output": 10,
+      "received": 0,
+      "instruction": 49862
+    },
+    {
+      "name": "jpin_p2_level1_actual1_target90",
+      "target": 90,
+      "pin": 2,
+      "requested_level": 1,
+      "observed_input": 1,
+      "taken": true,
+      "output": 10,
+      "received": 1,
+      "instruction": 50074
+    },
+    {
+      "name": "jpin_p1_level0_actual1_target110",
+      "target": 110,
+      "pin": 1,
+      "requested_level": 0,
+      "observed_input": 1,
+      "taken": false,
+      "output": 5,
+      "received": 1,
+      "instruction": 49774
+    },
+    {
+      "name": "jpin_p0_level1_actual0_target100",
+      "target": 100,
+      "pin": 0,
+      "requested_level": 1,
+      "observed_input": 0,
+      "taken": false,
+      "output": 5,
+      "received": 0,
+      "instruction": 49956
+    }
+  ],
+  "isa_sha256": "69b3c0391f958ab587035bdbd8064c3591df7c471bfa61a1d636da2c58bdedb4"
+}

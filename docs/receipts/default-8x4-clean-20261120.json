@@ -1,0 +1,400 @@
+{
+  "schema": "buscraft-default-8x4-clean-v1",
+  "date": "2026-11-20",
+  "status": "passed",
+  "hardware": "8x4 build 4",
+  "fabrication_source": "aaa84f5ec843263c904763b2558dfcdc01c125e6",
+  "primary_netlist_sha256": "440b56f90a1263222de0717d242922063084ef7611dd86c9cfddf9b3eb7936de",
+  "clean_runs": [
+    {
+      "commit": "cc8c925bebff875624dbe5a1d6aec80044ee5972",
+      "checkout_clean_after": true,
+      "verified_sha256": "3b91570b5236a91fd24e024d75aaac4ed61fe3e1a791dbcdb0ad390cd5259c41",
+      "audited_sha256": "8bc514c0144c79ce16c2beda3e43889bf837926d957dfad247c3ad9505ba92c1",
+      "released_layout_comparison": {
+        "status": "passed",
+        "views": [
+          {
+            "path": "gds/tt_um_stephen_ebert_flex.gds",
+            "match": "date_only",
+            "reference_sha256": "e7d6eeac3574ed37b21dac4cc7f1f929cc2e481646013d9e5e9e9fb9b6b787e5",
+            "rebuilt_sha256": "dc747039cf29378dc14788851f2475af28cc1336f6685a1c205e0f003bca6dba",
+            "reference_without_dates_sha256": "b9e5b4603e30177101c185d378772cbf0b1eff462878573d8d2c829e80e9dcce",
+            "rebuilt_without_dates_sha256": "b9e5b4603e30177101c185d378772cbf0b1eff462878573d8d2c829e80e9dcce",
+            "date_records": [
+              53,
+              53
+            ]
+          },
+          {
+            "path": "lef/tt_um_stephen_ebert_flex.lef",
+            "match": "identical",
+            "reference_sha256": "0216e913a751279e3a8dffd58622af4ce6824fa103d67e099d036f375cadf0ad",
+            "rebuilt_sha256": "0216e913a751279e3a8dffd58622af4ce6824fa103d67e099d036f375cadf0ad",
+            "reference_without_dates_sha256": "0216e913a751279e3a8dffd58622af4ce6824fa103d67e099d036f375cadf0ad",
+            "rebuilt_without_dates_sha256": "0216e913a751279e3a8dffd58622af4ce6824fa103d67e099d036f375cadf0ad",
+            "date_records": [
+              0,
+              0
+            ]
+          },
+          {
+            "path": "nl/tt_um_stephen_ebert_flex.nl.v",
+            "match": "identical",
+            "reference_sha256": "440b56f90a1263222de0717d242922063084ef7611dd86c9cfddf9b3eb7936de",
+            "rebuilt_sha256": "440b56f90a1263222de0717d242922063084ef7611dd86c9cfddf9b3eb7936de",
+            "reference_without_dates_sha256": "440b56f90a1263222de0717d242922063084ef7611dd86c9cfddf9b3eb7936de",
+            "rebuilt_without_dates_sha256": "440b56f90a1263222de0717d242922063084ef7611dd86c9cfddf9b3eb7936de",
+            "date_records": [
+              0,
+              0
+            ]
+          },
+          {
+            "path": "sdc/tt_um_stephen_ebert_flex.sdc",
+            "match": "identical",
+            "reference_sha256": "96106f03c7aa8ebed87a873e68db5609449d28b601fea4e2bfd1cb834be034b0",
+            "rebuilt_sha256": "96106f03c7aa8ebed87a873e68db5609449d28b601fea4e2bfd1cb834be034b0",
+            "reference_without_dates_sha256": "96106f03c7aa8ebed87a873e68db5609449d28b601fea4e2bfd1cb834be034b0",
+            "rebuilt_without_dates_sha256": "96106f03c7aa8ebed87a873e68db5609449d28b601fea4e2bfd1cb834be034b0",
+            "date_records": [
+              0,
+              0
+            ]
+          },
+          {
+            "path": "spef/nom/tt_um_stephen_ebert_flex.nom.spef",
+            "match": "date_only",
+            "reference_sha256": "d6e6f58c15715c0b44213e38e1c3c11513f2ce9981cf4e27d8ec61a3ce9f0ffd",
+            "rebuilt_sha256": "45c9ee348b80fa09dc4f914af97613e4d5c64daa7d9382ead63212fe5064def0",
+            "reference_without_dates_sha256": "dae894b01441152ead7c4d5f4b95d02ee7d7b596db84c740a22621588c134993",
+            "rebuilt_without_dates_sha256": "dae894b01441152ead7c4d5f4b95d02ee7d7b596db84c740a22621588c134993",
+            "date_records": [
+              1,
+              1
+            ]
+          },
+          {
+            "path": "sdf/nom_fast_1p32V_m40C/tt_um_stephen_ebert_flex__nom_fast_1p32V_m40C.sdf",
+            "match": "date_only",
+            "reference_sha256": "895479040b578cb6fafa8c6184972eb41d1dc3a4d105b8e3346c079acfed3b04",
+            "rebuilt_sha256": "11538479b442d5e218f560cc38c806da333d98b2cb2c4e8b9eecfd47499e4fab",
+            "reference_without_dates_sha256": "a2ad47be0cc8a6159ccbd7cbcf12b19ff0665976a027e311176622ce2f4ba0d8",
+            "rebuilt_without_dates_sha256": "a2ad47be0cc8a6159ccbd7cbcf12b19ff0665976a027e311176622ce2f4ba0d8",
+            "date_records": [
+              1,
+              1
+            ]
+          },
+          {
+            "path": "sdf/nom_typ_1p20V_25C/tt_um_stephen_ebert_flex__nom_typ_1p20V_25C.sdf",
+            "match": "date_only",
+            "reference_sha256": "623952d507231f3ec3cbeef4c3c2ae07acb066b1f362779421091dda439ac886",
+            "rebuilt_sha256": "0f3ec7f5d39bcdd1b1c3660d5d7af42386697a5ddeb9f59cf49e3c94eff50533",
+            "reference_without_dates_sha256": "d270f17cea059d38db8608dff1a0dbd288fffee3ac25d1d1e751910cceb6a879",
+            "rebuilt_without_dates_sha256": "d270f17cea059d38db8608dff1a0dbd288fffee3ac25d1d1e751910cceb6a879",
+            "date_records": [
+              1,
+              1
+            ]
+          },
+          {
+            "path": "sdf/nom_slow_1p08V_125C/tt_um_stephen_ebert_flex__nom_slow_1p08V_125C.sdf",
+            "match": "date_only",
+            "reference_sha256": "5ddebacd8479c0961e39a1af86fd5e74560a2b33debd8f17761fe66d2ed06943",
+            "rebuilt_sha256": "2cbfd46909fd890c2b6b8dd3c7dca58f5dd1cfe35f6f31a07a85846eb9cc4bb1",
+            "reference_without_dates_sha256": "6e9ef7d41229d2ea7cdf7ac48f0110fec972f2207c9c70e2dbf604dbe16a3705",
+            "rebuilt_without_dates_sha256": "6e9ef7d41229d2ea7cdf7ac48f0110fec972f2207c9c70e2dbf604dbe16a3705",
+            "date_records": [
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "commit": "aaa84f5ec843263c904763b2558dfcdc01c125e6",
+      "checkout_clean_after": true,
+      "verified_sha256": "9bdf4280f992f4660ddceeaeda7ff6f249d8d81dcc5f377ad2af0d4c795bbd6c",
+      "audited_sha256": "3d4e666209305e009efd509ebac046bb6ec585bfcbc2b90b436fdb84d0de4cc7",
+      "released_layout_comparison": {
+        "status": "passed",
+        "views": [
+          {
+            "path": "gds/tt_um_stephen_ebert_flex.gds",
+            "match": "date_only",
+            "reference_sha256": "e7d6eeac3574ed37b21dac4cc7f1f929cc2e481646013d9e5e9e9fb9b6b787e5",
+            "rebuilt_sha256": "953d8c7156557ab1b624ad3b22759a069ba767794db5490471bfc89545fdeb52",
+            "reference_without_dates_sha256": "b9e5b4603e30177101c185d378772cbf0b1eff462878573d8d2c829e80e9dcce",
+            "rebuilt_without_dates_sha256": "b9e5b4603e30177101c185d378772cbf0b1eff462878573d8d2c829e80e9dcce",
+            "date_records": [
+              53,
+              53
+            ]
+          },
+          {
+            "path": "lef/tt_um_stephen_ebert_flex.lef",
+            "match": "identical",
+            "reference_sha256": "0216e913a751279e3a8dffd58622af4ce6824fa103d67e099d036f375cadf0ad",
+            "rebuilt_sha256": "0216e913a751279e3a8dffd58622af4ce6824fa103d67e099d036f375cadf0ad",
+            "reference_without_dates_sha256": "0216e913a751279e3a8dffd58622af4ce6824fa103d67e099d036f375cadf0ad",
+            "rebuilt_without_dates_sha256": "0216e913a751279e3a8dffd58622af4ce6824fa103d67e099d036f375cadf0ad",
+            "date_records": [
+              0,
+              0
+            ]
+          },
+          {
+            "path": "nl/tt_um_stephen_ebert_flex.nl.v",
+            "match": "identical",
+            "reference_sha256": "440b56f90a1263222de0717d242922063084ef7611dd86c9cfddf9b3eb7936de",
+            "rebuilt_sha256": "440b56f90a1263222de0717d242922063084ef7611dd86c9cfddf9b3eb7936de",
+            "reference_without_dates_sha256": "440b56f90a1263222de0717d242922063084ef7611dd86c9cfddf9b3eb7936de",
+            "rebuilt_without_dates_sha256": "440b56f90a1263222de0717d242922063084ef7611dd86c9cfddf9b3eb7936de",
+            "date_records": [
+              0,
+              0
+            ]
+          },
+          {
+            "path": "sdc/tt_um_stephen_ebert_flex.sdc",
+            "match": "identical",
+            "reference_sha256": "96106f03c7aa8ebed87a873e68db5609449d28b601fea4e2bfd1cb834be034b0",
+            "rebuilt_sha256": "96106f03c7aa8ebed87a873e68db5609449d28b601fea4e2bfd1cb834be034b0",
+            "reference_without_dates_sha256": "96106f03c7aa8ebed87a873e68db5609449d28b601fea4e2bfd1cb834be034b0",
+            "rebuilt_without_dates_sha256": "96106f03c7aa8ebed87a873e68db5609449d28b601fea4e2bfd1cb834be034b0",
+            "date_records": [
+              0,
+              0
+            ]
+          },
+          {
+            "path": "spef/nom/tt_um_stephen_ebert_flex.nom.spef",
+            "match": "date_only",
+            "reference_sha256": "d6e6f58c15715c0b44213e38e1c3c11513f2ce9981cf4e27d8ec61a3ce9f0ffd",
+            "rebuilt_sha256": "941478eaec1899c03456c572b13de394026db02c0c0a9b64dada972606b4579c",
+            "reference_without_dates_sha256": "dae894b01441152ead7c4d5f4b95d02ee7d7b596db84c740a22621588c134993",
+            "rebuilt_without_dates_sha256": "dae894b01441152ead7c4d5f4b95d02ee7d7b596db84c740a22621588c134993",
+            "date_records": [
+              1,
+              1
+            ]
+          },
+          {
+            "path": "sdf/nom_fast_1p32V_m40C/tt_um_stephen_ebert_flex__nom_fast_1p32V_m40C.sdf",
+            "match": "date_only",
+            "reference_sha256": "895479040b578cb6fafa8c6184972eb41d1dc3a4d105b8e3346c079acfed3b04",
+            "rebuilt_sha256": "ebe8b8acfb4b1bc4a2f4494544085be16c7812ae201e1b7bdfd2c9cb7d47da6b",
+            "reference_without_dates_sha256": "a2ad47be0cc8a6159ccbd7cbcf12b19ff0665976a027e311176622ce2f4ba0d8",
+            "rebuilt_without_dates_sha256": "a2ad47be0cc8a6159ccbd7cbcf12b19ff0665976a027e311176622ce2f4ba0d8",
+            "date_records": [
+              1,
+              1
+            ]
+          },
+          {
+            "path": "sdf/nom_typ_1p20V_25C/tt_um_stephen_ebert_flex__nom_typ_1p20V_25C.sdf",
+            "match": "date_only",
+            "reference_sha256": "623952d507231f3ec3cbeef4c3c2ae07acb066b1f362779421091dda439ac886",
+            "rebuilt_sha256": "6daa4d62d93c52686bdb671bf2588a1a23a49449516d379db8d12bf9cefa5c68",
+            "reference_without_dates_sha256": "d270f17cea059d38db8608dff1a0dbd288fffee3ac25d1d1e751910cceb6a879",
+            "rebuilt_without_dates_sha256": "d270f17cea059d38db8608dff1a0dbd288fffee3ac25d1d1e751910cceb6a879",
+            "date_records": [
+              1,
+              1
+            ]
+          },
+          {
+            "path": "sdf/nom_slow_1p08V_125C/tt_um_stephen_ebert_flex__nom_slow_1p08V_125C.sdf",
+            "match": "date_only",
+            "reference_sha256": "5ddebacd8479c0961e39a1af86fd5e74560a2b33debd8f17761fe66d2ed06943",
+            "rebuilt_sha256": "f9958f010165ab5f63b2c37cf1e61a75285eef1151d2410c1c860cc6b19ca418",
+            "reference_without_dates_sha256": "6e9ef7d41229d2ea7cdf7ac48f0110fec972f2207c9c70e2dbf604dbe16a3705",
+            "rebuilt_without_dates_sha256": "6e9ef7d41229d2ea7cdf7ac48f0110fec972f2207c9c70e2dbf604dbe16a3705",
+            "date_records": [
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "tool_setup": {
+    "status": "passed",
+    "tool_revisions": {
+      "template": "4b1204ab387b5ab94db1d57067051d8d89a2f83c",
+      "action": "e7a50f8f46f9f8df4b2c9935bfeb1cbc6b6ae4f6",
+      "tt": "0922544e6c7f6126047c3fba720b0437fa32a1b8"
+    },
+    "pdk_file_or_symlink_count": 7669,
+    "pdk_tree_manifest_sha256": "7cddf0b6994e665e978a7f86d60ae5d73352b1fe196246d64941b9fc34889dcc",
+    "merged_config_sha256": "ad925467a8137b3c0ffbcdbdcaf913958fa7e379a0402f510a1c185360a14e3e",
+    "runtime": "pinned Docker image already present; generator venv and official PDK directory created anew"
+  },
+  "layout_export_policy": "The packet retains the original qualified exports. Both clean rebuilds are compared file by file. Only GDS library/structure dates and the single creation date in each SDF/SPEF are allowed to differ.",
+  "outline_um": [
+    1724.16,
+    710.64
+  ],
+  "clock_ns": 25,
+  "input_delay_ns": 10,
+  "output_delay_ns": 10,
+  "physical": {
+    "checks": 28,
+    "failed": [],
+    "standard_cell_area_um2": 587940,
+    "corner_slack_ns": {
+      "nom_fast_1p32V_m40C": {
+        "setup": 3.403867,
+        "hold": 0.142468
+      },
+      "nom_slow_1p08V_125C": {
+        "setup": 1.443869,
+        "hold": 0.689968
+      },
+      "nom_typ_1p20V_25C": {
+        "setup": 2.683514,
+        "hold": 0.34073
+      }
+    }
+  },
+  "flow_scope": "Pinned flow with Magic DRC and DEF/LEF-based LVS. The separate official precheck ran KLayout SG13CMOS5L DRC. In-flow KLayout XOR and Yosys EQY are disabled. The full flow log is included in the raw packet.",
+  "gate_test_counts": {
+    "errors": 0,
+    "failures": 0,
+    "passed": 6,
+    "skipped": 0
+  },
+  "official_precheck_cases": [
+    "Analog pin check",
+    "Boundary check",
+    "Cell name check",
+    "KLayout Checks",
+    "KLayout SG13CMOS5L DRC",
+    "KLayout pin label overlapping drawing",
+    "KLayout zero area",
+    "Layer check",
+    "Pin check",
+    "Verilog syntax check"
+  ],
+  "hardware_identification": {
+    "magic": 48369,
+    "loader_abi": 256,
+    "isa": 3,
+    "features": 63,
+    "program_words": 128,
+    "build_profile": 4
+  },
+  "fast_reader": {
+    "sampled_edges": 3750,
+    "missed_samples": 0,
+    "late_low_errors": 0,
+    "worst_sampled_ns": 97.847,
+    "modeled_margin_ns": 0.60459
+  },
+  "worst_response_bound_ns": 99.39541,
+  "raw_package": {
+    "name": "buscraft-8x4-clean-evidence.tar.gz",
+    "sha256": "9d44404cf440924ab365a2f0cf269cd5768becc61f5772494d415c49e112f8b3",
+    "restored_strict_result_sha256": "9bdf4280f992f4660ddceeaeda7ff6f249d8d81dcc5f377ad2af0d4c795bbd6c"
+  },
+  "software_and_extended_regression": {
+    "source_commit": "aaa84f5ec843263c904763b2558dfcdc01c125e6",
+    "tracked_files": 2776,
+    "tracked_files_identical_before_and_after": true,
+    "software": {
+      "selected_modules": 194,
+      "excluded_simulator_or_fixture_modules": 54,
+      "results": {
+        "cases": 2366,
+        "passed": 2366,
+        "failures": 0,
+        "errors": 0,
+        "skips": 0
+      },
+      "report_gz_sha256": "c61f62d84c5a45a6a249bc8ea59cbeb8c6da6ed5ad2b506d4b433f439d78b834"
+    },
+    "fixture_archives": {
+      "buscraft-regression-fixtures-20261018.zip": "b11ff1cb129d78014bfc31465b9acf092fc01594250c0fa61a9902ebba6f8b46",
+      "buscraft-regression-fpga-20261027.zip": "0805048c03eb05a02a4f74db80973e74aae5e6fc2af64640cabd5f98d1fd469b",
+      "buscraft-review-followup-9ee80c9.zip": "8ede5e74fda03d497f6f041aa31a3b78835149203d4b55f42051ea3dad9b14fb"
+    },
+    "runtime": {
+      "pytest": "8.4.2",
+      "cocotb": "2.0.1",
+      "pyserial": "3.5"
+    },
+    "physical_audit_of_existing_repaired_run": {
+      "exact_match": true,
+      "sha256": "00403d5a2b63dddfe1e2de2d020574727e67a667d9dc5e1eac41d16f4e936008"
+    },
+    "extended_rtl": {
+      "passed": 12,
+      "xml_sha256": "e331ad995ba990f7ab0c1549b038118d4ef1066856cf072b2e0a25476b5cf298"
+    },
+    "extended_gate": {
+      "passed": 12,
+      "xml_sha256": "97cde4ef16d345aeaa01222a77ba94fba587524df1ef676bd5e114c82775ae49",
+      "netlist_sha256": "440b56f90a1263222de0717d242922063084ef7611dd86c9cfddf9b3eb7936de",
+      "sdf": false
+    },
+    "mutation_sensitivity": {
+      "control_cases": 13,
+      "detected_defects": 9,
+      "report_sha256": "ed7e7b5cd061b414cf417aadfdde9ba418d0fb84cc36202b3c8956bdaf05c034"
+    }
+  },
+  "native_gate_and_software_regression": {
+    "source_commit": "c7a89ac16986f672234852f75c3b4c98a6082234",
+    "tracked_files": 2776,
+    "software_modules": 194,
+    "excluded_simulator_or_fixture_modules": 54,
+    "software_totals": {
+      "cases": 2366,
+      "passed": 2366,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0
+    },
+    "source_manifest_unchanged": true,
+    "report_sha256": "8b2d9bcf8becc3c830f483652cbc4660ff595488fe1ea29af6f337398b211872",
+    "native_gate_host": {
+      "platform": "Ubuntu 24.04 AMD64 in local container",
+      "simulator": "Icarus Verilog 13.0, official Tiny Tapeout .deb",
+      "cocotb": "2.0.1",
+      "python": "3.12",
+      "official_deb_sha256": "888bca6b06289ea8b55368d43db38dc88932938319ab40d45a763ce5114e8505",
+      "raw_result": {
+        "bound_to_final_export": true,
+        "cases": [
+          "both_engines_reach_upper_half_and_final_word",
+          "stopped_clock_reset_invalidates_both_programs",
+          "peer_loading_pause_and_fault_do_not_change_running_trace",
+          "routes_permissions_and_conflict_preserve_peer",
+          "stopped_clock_reset_restores_default_routes",
+          "byte_operations_and_clock_contract"
+        ],
+        "counts": {
+          "errors": 0,
+          "failures": 0,
+          "passed": 6,
+          "skipped": 0
+        },
+        "execution_source": "final_export",
+        "inputs_sha256": "a971837d4eb8d951b18fefd60c0d7703f00a4592e5ceb6538830257382eaf8b2",
+        "mode": "functional, no SDF",
+        "netlist_sha256": "440b56f90a1263222de0717d242922063084ef7611dd86c9cfddf9b3eb7936de",
+        "status": "passed",
+        "xml_sha256": "04ba97fa774beb78aed8fd66c32103f5d3d16a2a0d6606592a8f6a10e22c0d2b"
+      },
+      "full_sensor_verifier": "passed"
+    }
+  },
+  "limits": [
+    "Local pinned flow. No hosted job for this promotion.",
+    "Sensor fast-reader fixture uses SDF propagation, static timing and default pins. Functional gate tests use unannotated cell models.",
+    "Board and silicon operation are unmeasured."
+  ]
+}

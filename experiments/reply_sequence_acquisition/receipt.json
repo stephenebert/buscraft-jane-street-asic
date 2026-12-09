@@ -1,0 +1,470 @@
+{
+  "boot_payloads_verified": true,
+  "cached_runtime": "sha256:7d05ca9eaa9251de4bdcc00abf357c9c7e5fa8b860bbc763aa0a2d416decb21e",
+  "cases": [
+    {
+      "arm_handshake_sha256": "1ce00b62019aa3e7d56e263ca70f6e77f73cb06de7be4eb90dec5c5b2cfe51ee",
+      "checks": 345,
+      "console_sha256": "21c0146a345f5122ece6cc1340cce12e624ebf828ff1b9af0ae43787433839b7",
+      "direct_diagnostic_rows": [
+        "MX_DIRECT channel=temp errno=0 value=101",
+        "MX_DIRECT channel=temp_ambient errno=22"
+      ],
+      "extra_reads": 0,
+      "failures": {},
+      "initramfs_sha256": "2e448170ba7fe10edf9ba08efd9889b1cba123ffd3cd6ffbdc7b6bdc93f04bbb",
+      "metrics": {
+        "acquisition_UI_states": 1,
+        "acquisition_reads": 3,
+        "application_rows": [
+          "MX_DISPLAY raw=01941400 status=OK faults=NONE issue=NONE thermocouple_mC=25250.0000 ambient_mC=20000.0000",
+          "MX_DISPLAY raw=01951401 status=FAULT faults=OPEN_CIRCUIT issue=NONE thermocouple_mC=INVALID ambient_mC=UNQUALIFIED",
+          "MX_DISPLAY raw=ff5c1400 status=OK faults=NONE issue=NONE thermocouple_mC=-10250.0000 ambient_mC=20000.0000"
+        ],
+        "arm_duration_ns": 3975,
+        "diagnostic_reads": 5,
+        "expected_application_rows": [
+          "MX_DISPLAY raw=01941400 status=OK faults=NONE issue=NONE thermocouple_mC=25250.0000 ambient_mC=20000.0000",
+          "MX_DISPLAY raw=01951401 status=FAULT faults=OPEN_CIRCUIT issue=NONE thermocouple_mC=INVALID ambient_mC=UNQUALIFIED",
+          "MX_DISPLAY raw=ff5c1400 status=OK faults=NONE issue=NONE thermocouple_mC=-10250.0000 ambient_mC=20000.0000"
+        ],
+        "max_release_ns": 150,
+        "public_arm_requests": [
+          {
+            "engine": 0,
+            "nibble": 0,
+            "transport": 0
+          },
+          {
+            "engine": 0,
+            "nibble": 0,
+            "transport": 1
+          },
+          {
+            "engine": 0,
+            "nibble": 3,
+            "transport": 2
+          },
+          {
+            "engine": 0,
+            "nibble": 1,
+            "transport": 0
+          },
+          {
+            "engine": 0,
+            "nibble": 0,
+            "transport": 1
+          },
+          {
+            "engine": 0,
+            "nibble": 3,
+            "transport": 2
+          }
+        ],
+        "reloads": 0,
+        "uart_exact_frame_intervals": [
+          64050,
+          64075
+        ],
+        "uart_frames": 26,
+        "wire_words": [
+          "01941400",
+          "01951401",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "01941400",
+          "01951401",
+          "ff5c1400"
+        ]
+      },
+      "name": "extra-0",
+      "observed_pass": true,
+      "trace_sha256": "db8d3346bc70f8b61377713ddfbe47608af1439c67e17fa6002f54479c7ceab5"
+    },
+    {
+      "arm_handshake_sha256": "4e9e47dbc9f91c0c9e9c50561e2db37d668e6b5916452c8ac4bac9b43972f3ad",
+      "checks": 384,
+      "console_sha256": "45dd3be0826daef087159f993cf02b04777e49bb49b4a931f9b7d4c7e8cb8a9e",
+      "direct_diagnostic_rows": [
+        "MX_DIRECT channel=temp errno=0 value=101",
+        "MX_DIRECT channel=temp_ambient errno=22",
+        "MX_DIRECT channel=temp errno=0 value=-41"
+      ],
+      "extra_reads": 1,
+      "failures": {},
+      "initramfs_sha256": "be3642d1ba0392421017301d997e45f06a1af4291781c2d8cf35d4f911dae334",
+      "metrics": {
+        "acquisition_UI_states": 1,
+        "acquisition_reads": 3,
+        "application_rows": [
+          "MX_DISPLAY raw=01941400 status=OK faults=NONE issue=NONE thermocouple_mC=25250.0000 ambient_mC=20000.0000",
+          "MX_DISPLAY raw=01951401 status=FAULT faults=OPEN_CIRCUIT issue=NONE thermocouple_mC=INVALID ambient_mC=UNQUALIFIED",
+          "MX_DISPLAY raw=ff5c1400 status=OK faults=NONE issue=NONE thermocouple_mC=-10250.0000 ambient_mC=20000.0000"
+        ],
+        "arm_duration_ns": 3975,
+        "diagnostic_reads": 6,
+        "expected_application_rows": [
+          "MX_DISPLAY raw=01941400 status=OK faults=NONE issue=NONE thermocouple_mC=25250.0000 ambient_mC=20000.0000",
+          "MX_DISPLAY raw=01951401 status=FAULT faults=OPEN_CIRCUIT issue=NONE thermocouple_mC=INVALID ambient_mC=UNQUALIFIED",
+          "MX_DISPLAY raw=ff5c1400 status=OK faults=NONE issue=NONE thermocouple_mC=-10250.0000 ambient_mC=20000.0000"
+        ],
+        "max_release_ns": 150,
+        "public_arm_requests": [
+          {
+            "engine": 0,
+            "nibble": 0,
+            "transport": 0
+          },
+          {
+            "engine": 0,
+            "nibble": 0,
+            "transport": 1
+          },
+          {
+            "engine": 0,
+            "nibble": 3,
+            "transport": 2
+          },
+          {
+            "engine": 0,
+            "nibble": 1,
+            "transport": 0
+          },
+          {
+            "engine": 0,
+            "nibble": 0,
+            "transport": 1
+          },
+          {
+            "engine": 0,
+            "nibble": 3,
+            "transport": 2
+          }
+        ],
+        "reloads": 0,
+        "uart_exact_frame_intervals": [
+          64050,
+          64075
+        ],
+        "uart_frames": 29,
+        "wire_words": [
+          "01941400",
+          "01951401",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "01941400",
+          "01951401",
+          "ff5c1400"
+        ]
+      },
+      "name": "extra-1",
+      "observed_pass": true,
+      "trace_sha256": "e233485a5352fd74cf5d70621f357fc5799bddab59b216799312f05e07219fd7"
+    },
+    {
+      "arm_handshake_sha256": "add19ce05111e56bc3f668b7ae3ca57bbc6273386c27614b1067c4b108c4c337",
+      "checks": 618,
+      "console_sha256": "08e713744363de6e3e7daa151efd0a4cde13c322d23400d5fee3f67ddaacf3d3",
+      "direct_diagnostic_rows": [
+        "MX_DIRECT channel=temp errno=0 value=101",
+        "MX_DIRECT channel=temp_ambient errno=22",
+        "MX_DIRECT channel=temp errno=0 value=-41",
+        "MX_DIRECT channel=temp errno=0 value=-41",
+        "MX_DIRECT channel=temp errno=0 value=-41",
+        "MX_DIRECT channel=temp errno=0 value=-41",
+        "MX_DIRECT channel=temp errno=0 value=-41",
+        "MX_DIRECT channel=temp errno=0 value=-41",
+        "MX_DIRECT channel=temp errno=0 value=-41"
+      ],
+      "extra_reads": 7,
+      "failures": {},
+      "initramfs_sha256": "a961a72821c50df2ce02979438f622802ed211b2afa6167d4f0150078758817a",
+      "metrics": {
+        "acquisition_UI_states": 1,
+        "acquisition_reads": 3,
+        "application_rows": [
+          "MX_DISPLAY raw=01941400 status=OK faults=NONE issue=NONE thermocouple_mC=25250.0000 ambient_mC=20000.0000",
+          "MX_DISPLAY raw=01951401 status=FAULT faults=OPEN_CIRCUIT issue=NONE thermocouple_mC=INVALID ambient_mC=UNQUALIFIED",
+          "MX_DISPLAY raw=ff5c1400 status=OK faults=NONE issue=NONE thermocouple_mC=-10250.0000 ambient_mC=20000.0000"
+        ],
+        "arm_duration_ns": 3975,
+        "diagnostic_reads": 12,
+        "expected_application_rows": [
+          "MX_DISPLAY raw=01941400 status=OK faults=NONE issue=NONE thermocouple_mC=25250.0000 ambient_mC=20000.0000",
+          "MX_DISPLAY raw=01951401 status=FAULT faults=OPEN_CIRCUIT issue=NONE thermocouple_mC=INVALID ambient_mC=UNQUALIFIED",
+          "MX_DISPLAY raw=ff5c1400 status=OK faults=NONE issue=NONE thermocouple_mC=-10250.0000 ambient_mC=20000.0000"
+        ],
+        "max_release_ns": 150,
+        "public_arm_requests": [
+          {
+            "engine": 0,
+            "nibble": 0,
+            "transport": 0
+          },
+          {
+            "engine": 0,
+            "nibble": 0,
+            "transport": 1
+          },
+          {
+            "engine": 0,
+            "nibble": 3,
+            "transport": 2
+          },
+          {
+            "engine": 0,
+            "nibble": 1,
+            "transport": 0
+          },
+          {
+            "engine": 0,
+            "nibble": 0,
+            "transport": 1
+          },
+          {
+            "engine": 0,
+            "nibble": 3,
+            "transport": 2
+          }
+        ],
+        "reloads": 0,
+        "uart_exact_frame_intervals": [
+          64050,
+          64075
+        ],
+        "uart_frames": 49,
+        "wire_words": [
+          "01941400",
+          "01951401",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "01941400",
+          "01951401",
+          "ff5c1400"
+        ]
+      },
+      "name": "extra-7",
+      "observed_pass": true,
+      "trace_sha256": "519f386be5f933d40cf15bb675841a63353e7110b7e2b6614a1af3b14677f071"
+    },
+    {
+      "arm_handshake_sha256": "8dd33d71545c9dcf380e3ae0852aeda34c5457f52110ed7b9437ab92e15fd7f4",
+      "checks": 345,
+      "console_sha256": "10053753280686ce2062124decff8697ca3f71f0720ad3d071675b5d25ae1820",
+      "direct_diagnostic_rows": [
+        "MX_DIRECT channel=temp errno=0 value=101",
+        "MX_DIRECT channel=temp_ambient errno=22"
+      ],
+      "extra_reads": 0,
+      "failures": {
+        "arm_idle_bus": 1,
+        "arm_performed": 1,
+        "kernel_response_bytes": 1,
+        "literal_application_rows": 1,
+        "public_stop_start_only": 1,
+        "socket_bytes": 1,
+        "wire_bit_and_hold": 22,
+        "wire_word": 2
+      },
+      "initramfs_sha256": "82668bbcf33347b26ad875ed5ac9dfb2755430e8588ce27f6fd52c1b84bff9f6",
+      "metrics": {
+        "acquisition_UI_states": 1,
+        "acquisition_reads": 3,
+        "application_rows": [
+          "MX_DISPLAY raw=ff5c1400 status=OK faults=NONE issue=NONE thermocouple_mC=-10250.0000 ambient_mC=20000.0000",
+          "MX_DISPLAY raw=ff5c1400 status=OK faults=NONE issue=NONE thermocouple_mC=-10250.0000 ambient_mC=20000.0000",
+          "MX_DISPLAY raw=ff5c1400 status=OK faults=NONE issue=NONE thermocouple_mC=-10250.0000 ambient_mC=20000.0000"
+        ],
+        "arm_duration_ns": 0,
+        "diagnostic_reads": 5,
+        "expected_application_rows": [
+          "MX_DISPLAY raw=01941400 status=OK faults=NONE issue=NONE thermocouple_mC=25250.0000 ambient_mC=20000.0000",
+          "MX_DISPLAY raw=01951401 status=FAULT faults=OPEN_CIRCUIT issue=NONE thermocouple_mC=INVALID ambient_mC=UNQUALIFIED",
+          "MX_DISPLAY raw=ff5c1400 status=OK faults=NONE issue=NONE thermocouple_mC=-10250.0000 ambient_mC=20000.0000"
+        ],
+        "max_release_ns": 150,
+        "public_arm_requests": [],
+        "reloads": 0,
+        "uart_exact_frame_intervals": [
+          64050,
+          64075
+        ],
+        "uart_frames": 26,
+        "wire_words": [
+          "01941400",
+          "01951401",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400"
+        ]
+      },
+      "name": "missing-arm-control",
+      "observed_pass": false,
+      "trace_sha256": "459040b5fafd876bb3d371a300ccfe149dbbdce6674fe4776bdc9d67fe48ee06"
+    },
+    {
+      "arm_handshake_sha256": "1ce00b62019aa3e7d56e263ca70f6e77f73cb06de7be4eb90dec5c5b2cfe51ee",
+      "checks": 345,
+      "console_sha256": "37bd0a12a86f3c47892c16dd76a6dd313903ec2968d7bc2bb350dcb737669b50",
+      "direct_diagnostic_rows": [
+        "MX_DIRECT channel=temp errno=0 value=101",
+        "MX_DIRECT channel=temp_ambient errno=0 value=320"
+      ],
+      "extra_reads": 0,
+      "failures": {
+        "kernel_response_bytes": 1,
+        "literal_application_rows": 1,
+        "original_raw_diagnostics": 1,
+        "socket_bytes": 1,
+        "wire_bit_and_hold": 44,
+        "wire_word": 6
+      },
+      "initramfs_sha256": "756bad80d519181c15f3056b3c91f8166b1f207659db5d1d7679c9e6fe10776f",
+      "metrics": {
+        "acquisition_UI_states": 1,
+        "acquisition_reads": 3,
+        "application_rows": [
+          "MX_DISPLAY raw=01941400 status=OK faults=NONE issue=NONE thermocouple_mC=25250.0000 ambient_mC=20000.0000",
+          "MX_DISPLAY raw=01941400 status=OK faults=NONE issue=NONE thermocouple_mC=25250.0000 ambient_mC=20000.0000",
+          "MX_DISPLAY raw=01941400 status=OK faults=NONE issue=NONE thermocouple_mC=25250.0000 ambient_mC=20000.0000"
+        ],
+        "arm_duration_ns": 3975,
+        "diagnostic_reads": 5,
+        "expected_application_rows": [
+          "MX_DISPLAY raw=01941400 status=OK faults=NONE issue=NONE thermocouple_mC=25250.0000 ambient_mC=20000.0000",
+          "MX_DISPLAY raw=01951401 status=FAULT faults=OPEN_CIRCUIT issue=NONE thermocouple_mC=INVALID ambient_mC=UNQUALIFIED",
+          "MX_DISPLAY raw=ff5c1400 status=OK faults=NONE issue=NONE thermocouple_mC=-10250.0000 ambient_mC=20000.0000"
+        ],
+        "max_release_ns": 100,
+        "public_arm_requests": [
+          {
+            "engine": 0,
+            "nibble": 0,
+            "transport": 0
+          },
+          {
+            "engine": 0,
+            "nibble": 0,
+            "transport": 1
+          },
+          {
+            "engine": 0,
+            "nibble": 3,
+            "transport": 2
+          },
+          {
+            "engine": 0,
+            "nibble": 1,
+            "transport": 0
+          },
+          {
+            "engine": 0,
+            "nibble": 0,
+            "transport": 1
+          },
+          {
+            "engine": 0,
+            "nibble": 3,
+            "transport": 2
+          }
+        ],
+        "reloads": 0,
+        "uart_exact_frame_intervals": [
+          64050,
+          64075
+        ],
+        "uart_frames": 26,
+        "wire_words": [
+          "01941400",
+          "01941400",
+          "01941400",
+          "01941400",
+          "01941400",
+          "01941400",
+          "01941400",
+          "01941400"
+        ]
+      },
+      "name": "no-advance-control",
+      "observed_pass": false,
+      "trace_sha256": "5e4064559b2a30fcef47a720a6b8552bdc8aa5a3b686b942debc3be71c03f201"
+    }
+  ],
+  "corrected_runner_sha256": "4cde7242912e21417f05f1899bea3e561c8791cf6b09af6c68fee0e583fef753",
+  "dependencies": "Pinned cached runtime, kernel and fixture module; guest and unchanged specialized application rebuilt locally.",
+  "final_auditor_sha256": "9730433d1583d5046e221aec1e5475b99303fbfd7b39b5fa44bf8207ecc65dfb",
+  "final_verifier_sha256": "133bb7c22ded0ca6a74fbeb1c4eeab7370594495de89abbb3f108589f4922b38",
+  "firmware_sha256": "0cb8a895e175771ef9e4a9110d86de42d3045ab42a2d2e6db1f453433553db3d",
+  "firmware_words": 84,
+  "frozen_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "limits": [
+    "Real Linux and application on synthetic SPI fixture with functional RTL at40MHz.",
+    "RTL time pauses between IPC requests; no continuous physical host or controller latency claim.",
+    "One explicit public STOP/START arm is required after diagnostics and before acquisition.",
+    "No hardware FIFO, SDF delays or physical board/silicon measurements.",
+    "No second full execution claimed after correcting the negative-case classification."
+  ],
+  "network": "none",
+  "observer_controls": [
+    {
+      "error": "one_explicit_arm",
+      "name": "missing-arm-record",
+      "rejected": true
+    },
+    {
+      "error": "socket_bytes",
+      "name": "deleted-diagnostic-transfer",
+      "rejected": true
+    },
+    {
+      "error": "no_acquisition_host_writes",
+      "name": "hidden-acquisition-command",
+      "rejected": true
+    }
+  ],
+  "original_launch_sha256": "38c285fca25af9addf681883bfd12881df99506b21b01ab637019496636cc097",
+  "original_launch_status": "failed",
+  "original_process_exit_code": 1,
+  "original_result_sha256": "5737b4c23aba65e68ee87a51a73e5f842533f76bffa3204408fec0bd828755a8",
+  "original_result_status": "failed",
+  "plan_sha256": "beeef216d325ca6362c066f404963213689ea35f249980c42d272526400eec3b",
+  "raw_evidence": "experiments/reply_sequence_acquisition/evidence/full-linux-01",
+  "retained_failure": {
+    "explanation": "All five boots completed. The aggregate rejected the missing-arm negative because its failure allowlist omitted arm_idle_bus. The omitted arm has no duration and coincides with the next CS assertion; the interval helper therefore observes selected CS. Independent re-audit requires zero arm duration, no public commands, the expected wrong wire and application rows, and all generic SPI/UART/transport/completion invariants. No raw observation or original result was edited; no positive acceptance was relaxed.",
+    "observer_controls_sha256": "82b6f6ac0c7f1d9d0ff5435e18b86bc58d769ddc260bcbcd3a26c99e539d6b9d",
+    "original_launch_status": "failed",
+    "original_result_sha256": "5737b4c23aba65e68ee87a51a73e5f842533f76bffa3204408fec0bd828755a8",
+    "original_result_status": "failed",
+    "source_verifier_in_original_snapshot": false
+  },
+  "rtl_sha256": {
+    "src/flex_core.v": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5",
+    "src/flex_loader.v": "6767da25c2a206116e5a3894d1fddc0edfca32e678a60ac2886901ccc2e3e117",
+    "src/flex_top.v": "5b23fa519bdc061b959e2396bd9f692ce8db9b7269a8c497ba1487e496d4192f"
+  },
+  "source_before_execution_sha256": {
+    "experiments/reply_sequence_acquisition/.gitignore": "096fc199338b9db37c5095de54eb4b1106ebbe543043f6fbc888e221bd9b7c22",
+    "experiments/reply_sequence_acquisition/PLAN.md": "beeef216d325ca6362c066f404963213689ea35f249980c42d272526400eec3b",
+    "experiments/reply_sequence_acquisition/audit.py": "9730433d1583d5046e221aec1e5475b99303fbfd7b39b5fa44bf8207ecc65dfb",
+    "experiments/reply_sequence_acquisition/bridge.py": "d7fa7f55e56bf924f58355b99bb9c2dd431cc3038e57f8c4d741da768b349951",
+    "experiments/reply_sequence_acquisition/guest.py": "ad855d9a60ff18ca99882ab6629e221cd8ce7ead110d352f9baa2e0f9e3a1567",
+    "experiments/reply_sequence_acquisition/run.py": "01450046fcdb0ad35260780321767a14cd3758fa5fd62757c67b9f625128c967"
+  },
+  "status": "completed_observations_independently_verified",
+  "verification_report": "independent-verification-final.json",
+  "verification_sha256": "0d768692fda75310a45763f2919d5955df41659254ea2dbd49706a08ea1e436e"
+}

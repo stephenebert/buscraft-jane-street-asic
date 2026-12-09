@@ -1,0 +1,469 @@
+{
+  "status": "passed",
+  "source_commit": "b206537893759db7f3a6718292134f80ce27a1a4",
+  "checkout_type": "fresh detached Git worktree",
+  "command_exit_code": 0,
+  "command_elapsed_seconds": 7.067321124999999,
+  "launch_status": "passed",
+  "aggregate_status": "passed",
+  "ordinary_verification_status": "passed",
+  "retained_attempt_override_used": false,
+  "positive_boots": 3,
+  "faulty_controls_rejected": 2,
+  "observer_controls_rejected": 3,
+  "tracked_files_unchanged": 2617,
+  "public_traces_match_previous": true,
+  "archive": {
+    "path": "results/reply_sequence_acquisition_clean_20261031_evidence.tar.gz",
+    "bytes": 14152230,
+    "sha256": "8f02380540be87df289a582c0ee3d01e08b329e8e97de4a89077f52b1306948c",
+    "manifest_files": 323,
+    "restored_verification_matches": true
+  },
+  "dependencies": "Pinned cached Docker runtime, kernel and module reused; guest and application freshly compiled.",
+  "limits": [
+    "Synthetic Linux SPI fixture connected to functional RTL; chip time pauses during IPC.",
+    "No SDF, board or silicon measurements.",
+    "This run adds no new firmware, hardware design or solver checks."
+  ],
+  "frozen_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "both_repositories_private": true,
+  "spending_settings_changed": false,
+  "hosted_jobs_launched": 0,
+  "earlier_evidence_unchanged": true,
+  "independent_raw_review": {
+    "status": "passed",
+    "source_commit": "b206537893759db7f3a6718292134f80ce27a1a4",
+    "command_exit": 0,
+    "ordinary_verification_without_override": true,
+    "fresh_execution_evidence": [
+      "New output path enforced by the executed runner",
+      "Recorded command exit0 and elapsed7.067s",
+      "Five new QEMU console/command captures with unique socket paths and complete Linux boot/guest completion",
+      "New guest/app compile commands and output binaries; actual initramfs bytes checked",
+      "Capture timestamps fall inside command execution; old initramfs and consoles differ",
+      "Raw SPI and UART independently decoded from CSV; source snapshot matches the exact Git commit"
+    ],
+    "captured_source_files_checked": 120,
+    "cases": [
+      {
+        "name": "extra-0",
+        "extra": 0,
+        "diagnostic_reads": 5,
+        "acquisition_words": [
+          "01941400",
+          "01951401",
+          "ff5c1400"
+        ],
+        "raw_spi_words": [
+          "01941400",
+          "01951401",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "01941400",
+          "01951401",
+          "ff5c1400"
+        ],
+        "public_arm_requests": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        "uart_frames": 26,
+        "uart_intervals_ns": [
+          64050,
+          64075
+        ],
+        "passed": true,
+        "failure_counts": {},
+        "fresh_capture_mtimes": {
+          "console.log": true,
+          "initramfs.cpio.gz": true,
+          "execution.json": true,
+          "qemu-command.json": true
+        },
+        "boot_payloads_verified": true,
+        "earlier_comparison": {
+          "trace_sha256": "db8d3346bc70f8b61377713ddfbe47608af1439c67e17fa6002f54479c7ceab5",
+          "previous_trace_sha256": "db8d3346bc70f8b61377713ddfbe47608af1439c67e17fa6002f54479c7ceab5",
+          "trace_identical": true,
+          "console_identical": false,
+          "initramfs_identical": false
+        }
+      },
+      {
+        "name": "extra-1",
+        "extra": 1,
+        "diagnostic_reads": 6,
+        "acquisition_words": [
+          "01941400",
+          "01951401",
+          "ff5c1400"
+        ],
+        "raw_spi_words": [
+          "01941400",
+          "01951401",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "01941400",
+          "01951401",
+          "ff5c1400"
+        ],
+        "public_arm_requests": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        "uart_frames": 29,
+        "uart_intervals_ns": [
+          64050,
+          64075
+        ],
+        "passed": true,
+        "failure_counts": {},
+        "fresh_capture_mtimes": {
+          "console.log": true,
+          "initramfs.cpio.gz": true,
+          "execution.json": true,
+          "qemu-command.json": true
+        },
+        "boot_payloads_verified": true,
+        "earlier_comparison": {
+          "trace_sha256": "e233485a5352fd74cf5d70621f357fc5799bddab59b216799312f05e07219fd7",
+          "previous_trace_sha256": "e233485a5352fd74cf5d70621f357fc5799bddab59b216799312f05e07219fd7",
+          "trace_identical": true,
+          "console_identical": false,
+          "initramfs_identical": false
+        }
+      },
+      {
+        "name": "extra-7",
+        "extra": 7,
+        "diagnostic_reads": 12,
+        "acquisition_words": [
+          "01941400",
+          "01951401",
+          "ff5c1400"
+        ],
+        "raw_spi_words": [
+          "01941400",
+          "01951401",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "01941400",
+          "01951401",
+          "ff5c1400"
+        ],
+        "public_arm_requests": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        "uart_frames": 49,
+        "uart_intervals_ns": [
+          64050,
+          64075
+        ],
+        "passed": true,
+        "failure_counts": {},
+        "fresh_capture_mtimes": {
+          "console.log": true,
+          "initramfs.cpio.gz": true,
+          "execution.json": true,
+          "qemu-command.json": true
+        },
+        "boot_payloads_verified": true,
+        "earlier_comparison": {
+          "trace_sha256": "519f386be5f933d40cf15bb675841a63353e7110b7e2b6614a1af3b14677f071",
+          "previous_trace_sha256": "519f386be5f933d40cf15bb675841a63353e7110b7e2b6614a1af3b14677f071",
+          "trace_identical": true,
+          "console_identical": false,
+          "initramfs_identical": false
+        }
+      },
+      {
+        "name": "missing-arm-control",
+        "extra": 0,
+        "diagnostic_reads": 5,
+        "acquisition_words": [
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400"
+        ],
+        "raw_spi_words": [
+          "01941400",
+          "01951401",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400",
+          "ff5c1400"
+        ],
+        "public_arm_requests": [],
+        "uart_frames": 26,
+        "uart_intervals_ns": [
+          64050,
+          64075
+        ],
+        "passed": false,
+        "failure_counts": {
+          "arm_idle_bus": 1,
+          "arm_performed": 1,
+          "kernel_response_bytes": 1,
+          "literal_application_rows": 1,
+          "public_stop_start_only": 1,
+          "socket_bytes": 1,
+          "wire_bit_and_hold": 22,
+          "wire_word": 2
+        },
+        "fresh_capture_mtimes": {
+          "console.log": true,
+          "initramfs.cpio.gz": true,
+          "execution.json": true,
+          "qemu-command.json": true
+        },
+        "boot_payloads_verified": true,
+        "earlier_comparison": {
+          "trace_sha256": "459040b5fafd876bb3d371a300ccfe149dbbdce6674fe4776bdc9d67fe48ee06",
+          "previous_trace_sha256": "459040b5fafd876bb3d371a300ccfe149dbbdce6674fe4776bdc9d67fe48ee06",
+          "trace_identical": true,
+          "console_identical": false,
+          "initramfs_identical": false
+        }
+      },
+      {
+        "name": "no-advance-control",
+        "extra": 0,
+        "diagnostic_reads": 5,
+        "acquisition_words": [
+          "01941400",
+          "01941400",
+          "01941400"
+        ],
+        "raw_spi_words": [
+          "01941400",
+          "01941400",
+          "01941400",
+          "01941400",
+          "01941400",
+          "01941400",
+          "01941400",
+          "01941400"
+        ],
+        "public_arm_requests": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        "uart_frames": 26,
+        "uart_intervals_ns": [
+          64050,
+          64075
+        ],
+        "passed": false,
+        "failure_counts": {
+          "kernel_response_bytes": 1,
+          "literal_application_rows": 1,
+          "original_raw_diagnostics": 1,
+          "socket_bytes": 1,
+          "wire_bit_and_hold": 44,
+          "wire_word": 6
+        },
+        "fresh_capture_mtimes": {
+          "console.log": true,
+          "initramfs.cpio.gz": true,
+          "execution.json": true,
+          "qemu-command.json": true
+        },
+        "boot_payloads_verified": true,
+        "earlier_comparison": {
+          "trace_sha256": "5e4064559b2a30fcef47a720a6b8552bdc8aa5a3b686b942debc3be71c03f201",
+          "previous_trace_sha256": "5e4064559b2a30fcef47a720a6b8552bdc8aa5a3b686b942debc3be71c03f201",
+          "trace_identical": true,
+          "console_identical": false,
+          "initramfs_identical": false
+        }
+      }
+    ],
+    "observer_controls": [
+      {
+        "name": "missing-arm-record",
+        "detected": true,
+        "expected_failure": "one_explicit_arm"
+      },
+      {
+        "name": "deleted-diagnostic-transfer",
+        "detected": true,
+        "expected_failure": "socket_bytes"
+      },
+      {
+        "name": "hidden-acquisition-command",
+        "detected": true,
+        "expected_failure": "no_acquisition_host_writes"
+      }
+    ],
+    "tracked_checkout_clean": true,
+    "limits": [
+      "Fresh detached worktree from the local full-history repository, not a fresh remote clone.",
+      "Cached pinned Docker runtime, kernel and module; guest and unchanged application compiled fresh.",
+      "Synthetic SPI fixture connected to functional RTL; paused chip time during IPC, no host-latency measurement.",
+      "No SDF, board or silicon measurements; this review did not run another simulation."
+    ],
+    "review_script_sha256": "68c75fd2140921a19f9c060e14b1e6690b5e7216b343c682363875976cb042a9"
+  },
+  "schema": "buscraft-clean-acquisition-v1",
+  "package_verification": {
+    "status": "passed",
+    "archive": {
+      "bytes": 14152230,
+      "sha256": "8f02380540be87df289a582c0ee3d01e08b329e8e97de4a89077f52b1306948c"
+    },
+    "files": 323,
+    "omissions": [
+      {
+        "path": "extra-0/rootfs/",
+        "reason": "Redundant expanded boot tree; exact initramfs.cpio.gz retained and payloads verified."
+      },
+      {
+        "path": "extra-1/rootfs/",
+        "reason": "Redundant expanded boot tree; exact initramfs.cpio.gz retained and payloads verified."
+      },
+      {
+        "path": "extra-7/rootfs/",
+        "reason": "Redundant expanded boot tree; exact initramfs.cpio.gz retained and payloads verified."
+      },
+      {
+        "path": "missing-arm-control/rootfs/",
+        "reason": "Redundant expanded boot tree; exact initramfs.cpio.gz retained and payloads verified."
+      },
+      {
+        "path": "no-advance-control/rootfs/",
+        "reason": "Redundant expanded boot tree; exact initramfs.cpio.gz retained and payloads verified."
+      }
+    ],
+    "manifest_sha256": "0bced86f6c9acb36a8605ffa70b3ab9613e147fcf56f69eb066f8d70aaa9ab44",
+    "ordinary_restored_verification_matches": true,
+    "restored_verification_sha256": "af00e61a65517d453bb69856df3bf8d02a8e7c54b9159a709b8b821208dd0bae",
+    "restoration_executes_simulations": false
+  }
+}

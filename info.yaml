@@ -1,0 +1,45 @@
+{
+  "pinout": {
+    "ui[0]": "LOAD_REQUEST",
+    "ui[1]": "LOAD_COMMAND0",
+    "ui[2]": "LOAD_COMMAND1",
+    "ui[3]": "LOAD_ENGINE_LOW",
+    "ui[4]": "LOAD_NIBBLE0",
+    "ui[5]": "LOAD_NIBBLE1",
+    "ui[6]": "LOAD_NIBBLE2",
+    "ui[7]": "LOAD_NIBBLE3",
+    "uio[0]": "CONFIGURABLE_PROTOCOL_PIN0",
+    "uio[1]": "CONFIGURABLE_PROTOCOL_PIN1",
+    "uio[2]": "CONFIGURABLE_PROTOCOL_PIN2",
+    "uio[3]": "CONFIGURABLE_PROTOCOL_PIN3",
+    "uio[4]": "CONFIGURABLE_PROTOCOL_PIN4",
+    "uio[5]": "CONFIGURABLE_PROTOCOL_PIN5",
+    "uio[6]": "CONFIGURABLE_PROTOCOL_PIN6",
+    "uio[7]": "CONFIGURABLE_PROTOCOL_PIN7",
+    "uo[0]": "LOAD_ACK",
+    "uo[1]": "READ_DATA0",
+    "uo[2]": "READ_DATA1",
+    "uo[3]": "READ_DATA2",
+    "uo[4]": "READ_DATA3",
+    "uo[5]": "SELECTED_RUNNING",
+    "uo[6]": "SELECTED_DONE_OR_PAUSED",
+    "uo[7]": "SELECTED_ERROR"
+  },
+  "project": {
+    "author": "Stephen Ebert",
+    "clock_hz": 50000000,
+    "description": "Four programmable engines emulate peripherals and check their replies on the same pins.",
+    "discord": "",
+    "language": "Verilog",
+    "source_files": [
+      "flex_core.v",
+      "flex_loader.v",
+      "shared_sram.v",
+      "flex_top_6.v"
+    ],
+    "tiles": "8x4",
+    "title": "Buscraft programmable protocol timing",
+    "top_module": "tt_um_stephen_ebert_flex6"
+  },
+  "yaml_version": 6
+}

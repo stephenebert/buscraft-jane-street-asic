@@ -1,0 +1,166 @@
+{
+  "schema": "preinit-pulse-retained-history-v1",
+  "note": "Engineering attempts and fixture failures retained; they do not establish a comparative hardware advantage.",
+  "runs": [
+    {
+      "id": "wire-legacy-engineering",
+      "archive": "results/preinit_pulse_legacy_evidence.tar.gz",
+      "sha256": "1c3f569981546edef5cbbdf9b584df96220020df2362ef5dcd7f3556a9861798",
+      "bytes": 336107,
+      "meaning": "Original 59-word Tempo port missed first target after address-only STOP; focused eight-simulation engineering matrix.",
+      "verification": {
+        "schema": "preinit-pulse-restoration-v1",
+        "status": "passed",
+        "files": 103,
+        "comparison_status": "inconclusive",
+        "archive_sha256": "1c3f569981546edef5cbbdf9b584df96220020df2362ef5dcd7f3556a9861798",
+        "audit_sha256": "48a1b9f1a3916710479ca1f9c551034566f94cd6d70e0c9b2bb207ad0aa99b25",
+        "frozen_inputs": 62,
+        "source_files": 33,
+        "simulation_rerun": false,
+        "linux_rerun": false,
+        "linux_subfolder_hash_only": true,
+        "omitted_binaries_rechecked": false,
+        "source_authenticity_established": false
+      }
+    },
+    {
+      "id": "wire-recovery-engineering",
+      "archive": "results/preinit_pulse_recovery_evidence.tar.gz",
+      "sha256": "4dc33bd299091f0e6fa0e6f20701cda50f1bb760facd9f88e59d6ab2526605fa",
+      "bytes": 345351,
+      "meaning": "Shared parser port passed the focused eight-simulation address-only STOP matrix.",
+      "verification": {
+        "schema": "preinit-pulse-restoration-v1",
+        "status": "passed",
+        "files": 104,
+        "comparison_status": "qualified_tie",
+        "archive_sha256": "4dc33bd299091f0e6fa0e6f20701cda50f1bb760facd9f88e59d6ab2526605fa",
+        "audit_sha256": "81a47389d60e5274bfb92dbfdc083e62aac9d85c88c134ec0f9beb517daa1c9b",
+        "frozen_inputs": 63,
+        "source_files": 34,
+        "simulation_rerun": false,
+        "linux_rerun": false,
+        "linux_subfolder_hash_only": true,
+        "omitted_binaries_rechecked": false,
+        "source_authenticity_established": false
+      }
+    },
+    {
+      "id": "wire-candidate-v1",
+      "archive": "results/preinit_pulse_candidate_v1_evidence.tar.gz",
+      "sha256": "9da64ae4407cd5285aa7cc36d8eda99ce7fc9bcb706693764e9b3ada2780b11c",
+      "bytes": 1489035,
+      "meaning": "First full 56-simulation matrix: flex-v3 14/14 histories passed, Tempo port 13/14; first-target failure after normal configuration retained.",
+      "verification": {
+        "schema": "preinit-pulse-restoration-v1",
+        "status": "passed",
+        "files": 440,
+        "comparison_status": "inconclusive",
+        "archive_sha256": "9da64ae4407cd5285aa7cc36d8eda99ce7fc9bcb706693764e9b3ada2780b11c",
+        "audit_sha256": "18806b69da4a130ab5871e3fd5c365b61252465ae61a3007e01d5683821a11c6",
+        "frozen_inputs": 207,
+        "source_files": 34,
+        "simulation_rerun": false,
+        "linux_rerun": false,
+        "linux_subfolder_hash_only": true,
+        "omitted_binaries_rechecked": false,
+        "source_authenticity_established": false
+      }
+    },
+    {
+      "id": "wire-v2-engineering",
+      "archive": "results/preinit_pulse_v2_engineering_evidence.tar.gz",
+      "sha256": "07759f4218bf16d055dbb27688da6dfd670f2e863a1eb3b2dc9f44bd22a66615",
+      "bytes": 353566,
+      "meaning": "Native eight-simulation regression after three-instruction START qualification repair; qualified tie.",
+      "verification": {
+        "archive_sha256": "07759f4218bf16d055dbb27688da6dfd670f2e863a1eb3b2dc9f44bd22a66615",
+        "audit_sha256": "7fcd601c1b8b2cd1a4f81a46c5a6203c23289a77694c3e22d59e31b1e0cf00f8",
+        "comparison_status": "qualified_tie",
+        "files": 108,
+        "frozen_inputs": 67,
+        "linux_rerun": false,
+        "linux_subfolder_hash_only": true,
+        "omitted_binaries_rechecked": false,
+        "prior_archives_unchanged": true,
+        "schema": "preinit-pulse-restoration-v1",
+        "simulation_rerun": false,
+        "source_authenticity_established": false,
+        "source_files": 38,
+        "status": "passed"
+      }
+    },
+    {
+      "id": "linux-interrupted-01",
+      "archive": "results/preinit_linux_interrupted_evidence.tar.gz",
+      "sha256": "58e0adb66161f693c4744137377b257136a009cf789d87f248b1d5254127446b",
+      "bytes": 6157585,
+      "meaning": "Slow initial run interrupted before completed application outcomes.",
+      "verification": {
+        "schema": "preinit-interrupted-retention-v1",
+        "integrity": "passed",
+        "completed_experiment": false,
+        "files": 159,
+        "bytes": 6157585,
+        "sha256": "58e0adb66161f693c4744137377b257136a009cf789d87f248b1d5254127446b",
+        "reason": "Slow but advancing execution; interrupted to increase wall-clock allowance. No completed Linux outcome or hardware failure inferred."
+      }
+    },
+    {
+      "id": "linux-timeout-02",
+      "archive": "results/preinit_linux_timeout_evidence.tar.gz",
+      "sha256": "6a5e4ff782f1acf5b9b61e97f87b1b28a417fb643bf6ae5aae87ff7e5b015aae",
+      "bytes": 6182612,
+      "meaning": "Original guest wall-clock guard expired before fixed model-time observation completed.",
+      "verification": {
+        "schema": "preinit-interrupted-retention-v1",
+        "integrity": "passed",
+        "completed_experiment": false,
+        "files": 161,
+        "bytes": 6182612,
+        "sha256": "6a5e4ff782f1acf5b9b61e97f87b1b28a417fb643bf6ae5aae87ff7e5b015aae",
+        "reason": "Both Linux guests exhausted the120s infrastructure wall guard before completing1000 queries. Incomplete experiment, not a DUT failure. Equal guest guard extended in separately frozen replacement."
+      }
+    },
+    {
+      "id": "linux-reset-fixture-03",
+      "archive": "results/preinit_linux_reset_fixture_evidence.tar.gz",
+      "sha256": "001a905452953efff6e4c018dccb9d4eeae564de914ce197f8f771d2559088c3",
+      "bytes": 11683309,
+      "meaning": "Two flex-v3 cases qualified; both Tempo fixtures failed before QEMU because outputs were observed before synchronous reset received a clock edge.",
+      "verification": {
+        "bytes": 11683309,
+        "comparison_result": false,
+        "completed_case_audits": [
+          {
+            "id": "flex-v3-pulse",
+            "notifications": 1,
+            "status": "qualified",
+            "uart_frames": 217
+          },
+          {
+            "id": "flex-v3-none",
+            "notifications": 0,
+            "status": "qualified",
+            "uart_frames": 166
+          }
+        ],
+        "completed_experiment": false,
+        "files": 199,
+        "integrity": "passed",
+        "linux_rerun": false,
+        "omitted_files": 56,
+        "pre_qemu_fixture_failures": [
+          "tempo-none",
+          "tempo-pulse"
+        ],
+        "reason": "Two flex-v3 Linux boots completed. Both Tempo fixtures failed before QEMU launch while the observer tried to convert unresolved outputs before synchronous reset had received its first rising clock edge. This incomplete matrix is a fixture failure, not a comparative DUT result. Preserve source, logs, boot archives and raw observations; a separately frozen replacement will correct the observer startup.",
+        "schema": "preinit-interrupted-retention-v1",
+        "sha256": "001a905452953efff6e4c018dccb9d4eeae564de914ce197f8f771d2559088c3",
+        "simulation_rerun": false,
+        "source_unchanged": true
+      }
+    }
+  ]
+}

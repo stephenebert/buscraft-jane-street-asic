@@ -1,0 +1,55 @@
+/dts-v1/;
+/plugin/;
+/* Raspberry Pi 4B / BCM2711 only. BCM GPIO numbers, not header numbers.
+ * 2/3: I2C1 (header3/5);17: AND output (header11);27: other input(header13).
+ * MCP INTA and GPIO27 each drive a separate AND input. Never join them.
+ */
+/ {
+    compatible = "brcm,bcm2711";
+    fragment@0 {
+        target = <&i2c1>;
+        __overlay__ {
+            status = "okay";
+            clock-frequency = <83333>;
+            #address-cells = <1>;
+            #size-cells = <0>;
+            tt_mcp: gpio@20 {
+                compatible = "microchip,mcp23017";
+                reg = <0x20>;
+                gpio-controller;
+                #gpio-cells = <2>;
+                interrupt-controller;
+                #interrupt-cells = <2>;
+                #address-cells = <0>;
+                interrupt-parent = <&gpio>;
+                interrupts = <17 8>; /* IRQ_TYPE_LEVEL_LOW */
+                /* No drive-open-drain: preserve IOCON=0x08. */
+            };
+        };
+    };
+    fragment@2 {
+        target = <&gpio>;
+        __overlay__ {
+            tt_bridge_pins: tt_bridge_pins {
+                brcm,pins = <17 27>;
+                brcm,function = <0>; /* Inputs until GPIO consumer owns27. */
+                brcm,pull = <0>; /* Disable pulls; external pull-up holds27. */
+            };
+        };
+    };
+    fragment@1 {
+        target-path = "/";
+        __overlay__ {
+            tt_linux_bridge {
+                compatible = "protocol-emulator,linux-bridge-v1";
+                pinctrl-names = "default";
+                pinctrl-0 = <&tt_bridge_pins>;
+                interrupt-parent = <&gpio>;
+                interrupts = <17 8>;
+                parent-gpios = <&gpio 17 1>; /* GPIO_ACTIVE_LOW */
+                other-gpios = <&gpio 27 1>;
+                status = "okay";
+            };
+        };
+    };
+};

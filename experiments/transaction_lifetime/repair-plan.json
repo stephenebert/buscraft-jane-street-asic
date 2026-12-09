@@ -1,0 +1,47 @@
+{
+  "schema": "transaction-lifetime-repair-v1",
+  "date": "2026-10-04",
+  "status": "declared_before_candidate_implementation_and_execution",
+  "trigger": "Unchanged ours firmware failed two legal lifetime cases; unchanged Tempo passed four. Source-guided discovery, not automatic discovery.",
+  "preservation": "Leave original robust_trigger firmware,productionRTL,allpriorplans/reportsandrelease unchanged. New candidate only; no hardware or program-memory enlargement.",
+  "candidate": {
+    "data_byte_values": [
+      0,
+      1
+    ],
+    "max_words": 64,
+    "mechanism": "Consume each complete preceding data byte, check controller ACK and return to START search on NACK before counting targetbytebits. Retain full START detection. Specialize pointerfirstbit using known matched writeaddress RXLSB0 and avoid redundant pointerACKfallwait before STARTsearch.",
+    "unsupported_byte_index": "Explicit rejection in new compiler; oldcompilerunchanged."
+  },
+  "gates": [
+    {
+      "name": "original_qualification",
+      "cases": 112,
+      "description": "All exact frozen robust_trigger cases at both declared rates/phases and both recipes; compile once per recipe; original independentaudit functional checks reused with explicit newcompilerbinding."
+    },
+    {
+      "name": "transaction_lifetime",
+      "cases": 24,
+      "description": "Four STOP-terminated traces from original lifetimeplan at two rates and two phases=16; repeatedSTART short_then_unrelated andshort_then_target variants at those rates/phases=8. Indep rawdecoder, samezero/exactevent rules."
+    },
+    {
+      "name": "native_regression",
+      "cases": 84,
+      "description": "Existing robust native matrix, all7prefixes\u00d72rates\u00d72phases\u00d73historicalhandlers; peer/shim/sourceunchanged, onlycandidatefirmware. Independentnativewireandoutcome audit."
+    }
+  ],
+  "acceptance": [
+    "Programfits64words unchangedISA; declared recipescompile.",
+    "All112qualification and24lifetimecasesmeetrequirements.",
+    "All84nativecasesretainoriginalauthentichandleroutcomesandactualpinbinding.",
+    "EveryDUTandloader sourceunchanged; hostquiescent;onlyeventoutputenabled.",
+    "Keep failed builds/runs; never alter originalplans or reduce thisacceptance set aftermeasurement."
+  ],
+  "limits": [
+    "Candidatefirmwarerepair,notASICchange.",
+    "DigitalRTLonly; no newphysicalorfullLinux claim.",
+    "Discoverycamefromsourceinspection anddirectedtests,notautonomoussearch.",
+    "NooverallLoomorTemp superiority ornovelmethodclaimed.",
+    "Do not replace existingreviewerrelease untilseparatepackagingqualification."
+  ]
+}

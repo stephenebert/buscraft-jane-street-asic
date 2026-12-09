@@ -1,0 +1,239 @@
+{
+  "schema": "spi-recovery-supplement-v1",
+  "status": "passed",
+  "date": "2026-10-10",
+  "baseline_commit": "39baefd6d366a2acd9d109141b951e8599530738",
+  "starting_documentation_commit": "a49f9e15ff23c3864f25ebb0046508f3b4f4cf70",
+  "baseline_archive": {
+    "file": "protocol-emulator-flex-v3-39baefd6d366.zip",
+    "sha256": "d7e6675fb0837b4dd650025b5cd2ba1ab12f6e312deb533230bb3ace84021d85",
+    "unchanged": true
+  },
+  "scope": "Supplemental RTL simulation of new firmware on unchanged flex-v3; not a replacement release, routed replay, physical qualification or silicon test.",
+  "contract": {
+    "core_clock_hz": 20000000,
+    "mode": 0,
+    "byte_order": "MSB first",
+    "command_bytes": 1,
+    "reply_bytes": 1,
+    "reply": "echo command",
+    "half_period_clocks": 32,
+    "max_uniform_sclk_hz": 312500,
+    "cs_setup_clocks": 32,
+    "cs_high_clocks": 32,
+    "release_bound_clocks": 16,
+    "release_bound_ns": 800,
+    "default_watchdog_clocks": 65536,
+    "watchdog_margin_for_auto_recovery_clocks": 16
+  },
+  "programs": {
+    "candidate": {
+      "words": 34,
+      "sha256": "71c98ffc11742b05585bd254ae05915c42fc91b89234043010f026815f00d92f"
+    },
+    "baseline": {
+      "words": 22,
+      "sha256": "ef7ffa047976a6af9819b376c0e51c7ab682ceca9292e8dc8266c4c3e0e98e3b"
+    },
+    "uart": {
+      "words": 101,
+      "sha256": "76b59ac1d9244b0e1dbb9ace2dfb7921f792cb975a7ccd1dbf94570a93873807"
+    },
+    "no_cs_checks": {
+      "words": 34,
+      "sha256": "42506c6d10395a66af99a27a9fd3ca4e49e42c18c0ade1420c81c28c343ea588"
+    }
+  },
+  "baseline_files_byte_identical": [
+    "src/flex_core.v",
+    "src/flex_loader.v",
+    "src/flex_top.v",
+    "tools/protocol_program.py",
+    "tools/hardware_profile.py",
+    "tools/uart_program.py"
+  ],
+  "source_hashes": {
+    "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+    "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+    "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46",
+    "tools/protocol_program.py": "c464e838dddcd0b67448f6b59bd59886baa15974688a1670d935a101a5cedf51",
+    "tools/hardware_profile.py": "c885c368c111ee942f518ca0606c5bb25adac8b5fe73d6f4e02e36363d697513",
+    "tools/uart_program.py": "170b93d634ea46bb13e6821a4eb98dbf2098bcbae8f3f9c0bda419586322346b",
+    "experiments/spi_recovery/program.py": "7493709f9dc9e47084b1653d88a193817ea18690c0a5f8c45c698f2c888cb071",
+    "experiments/spi_recovery/testbench.v": "9e365ad7ce88999d2dee0d387946b75fd26ad6f74fb0af96b5a0bbfaadcb0a81",
+    "experiments/spi_recovery/run.py": "d3878557e942cc35778f30984fffc50c979bca4db61d83723bef1bd18df5c34f",
+    "experiments/spi_recovery/audit.py": "f65ff44573532e0b2d9e439c5a5a352f96d066b1f498535e8fda7d295db54338",
+    "experiments/spi_recovery/plan.md": "e508b3d4ab85beb519990674d496fbb79f4cf29a89dbfb4e10e87002a9ae6452"
+  },
+  "acceptance": {
+    "runs": 8,
+    "engine_roles": [
+      0,
+      1
+    ],
+    "spi_maps": {
+      "0": [
+        2,
+        5,
+        0,
+        7
+      ],
+      "1": [
+        6,
+        1,
+        4,
+        3
+      ]
+    },
+    "uart_peer_pins": {
+      "0": 1,
+      "1": 7
+    },
+    "phase_offsets_ns": [
+      1,
+      13,
+      27,
+      49
+    ],
+    "cases": 3072,
+    "case_kinds": {
+      "startup_selected": 8,
+      "valid": 2552,
+      "abort": 496,
+      "idle": 8,
+      "watchdog": 8
+    },
+    "complete_echoes": 2552,
+    "checks": 570632,
+    "worst_release_observed_ns": 399,
+    "observation_delay_ns": 1,
+    "uart_frames_concurrent": 3184,
+    "uart_frames_isolated": 3184,
+    "uart_output_and_enable_transitions_per_run": 2758,
+    "uart_exact_match": true,
+    "host_recovery_between_cases": false,
+    "stimulus_duration_ns_per_run": 25548500
+  },
+  "controls": {
+    "baseline_supported_single_frame": {
+      "admitted_behavior_passed": true,
+      "echo": {
+        "case": "single_supported_baseline_frame",
+        "expected": 165,
+        "observed": 165,
+        "driven": true
+      },
+      "final_status": "paused as documented",
+      "full_recovery_contract_passed": false
+    },
+    "negative": [
+      {
+        "name": "baseline-abort-control",
+        "failed_recovery_contract": true,
+        "failure_counts": {
+          "deselection_release_bound": 1,
+          "deselected_miso_reenabled": 1,
+          "case_execution_status": 1,
+          "final_spi_status": 1
+        }
+      },
+      {
+        "name": "no_cs_checks-abort-control",
+        "failed_recovery_contract": true,
+        "failure_counts": {
+          "deselection_release_bound": 1,
+          "deselected_miso_reenabled": 1
+        }
+      }
+    ]
+  },
+  "timing_characterization": [
+    {
+      "half_period_clocks": 4,
+      "passed_runs": 0,
+      "total_runs": 4,
+      "failure_counts": {
+        "reply_bit_mismatch": 860,
+        "reply_setup_hold": 1160,
+        "echo_not_complete_and_correct": 212
+      }
+    },
+    {
+      "half_period_clocks": 6,
+      "passed_runs": 0,
+      "total_runs": 4,
+      "failure_counts": {
+        "reply_setup_hold": 936,
+        "reply_bit_mismatch": 468,
+        "echo_not_complete_and_correct": 224
+      }
+    },
+    {
+      "half_period_clocks": 8,
+      "passed_runs": 4,
+      "total_runs": 4,
+      "failure_counts": {}
+    },
+    {
+      "half_period_clocks": 10,
+      "passed_runs": 4,
+      "total_runs": 4,
+      "failure_counts": {}
+    },
+    {
+      "half_period_clocks": 12,
+      "passed_runs": 4,
+      "total_runs": 4,
+      "failure_counts": {}
+    },
+    {
+      "half_period_clocks": 16,
+      "passed_runs": 4,
+      "total_runs": 4,
+      "failure_counts": {}
+    },
+    {
+      "half_period_clocks": 20,
+      "passed_runs": 4,
+      "total_runs": 4,
+      "failure_counts": {}
+    },
+    {
+      "half_period_clocks": 24,
+      "passed_runs": 4,
+      "total_runs": 4,
+      "failure_counts": {}
+    },
+    {
+      "half_period_clocks": 32,
+      "passed_runs": 4,
+      "total_runs": 4,
+      "failure_counts": {}
+    }
+  ],
+  "timing_scope": "Smaller engine0 matrix, four phases per point. Passing sampled faster points do not relax the 32-clock contract.",
+  "evidence": {
+    "archive": "spi_recovery_evidence.tar.gz",
+    "bytes": 3754462,
+    "sha256": "b9d094dbb4286e627bcf0831768d4a080f3557b128d0d1997df04dae2506b44f",
+    "manifest_members": 462,
+    "every_member_verified": true,
+    "full_report": "full/report.json",
+    "full_report_sha256": "635719d24978a294e5444c32d371923b712335f20a9402083a8fc43d769b7747",
+    "development_smoke": "development-smoke/report.json"
+  },
+  "reproducibility": {
+    "command": "python3 -B experiments/spi_recovery/run.py --output build/spi-recovery-new --iverilog /absolute/path/to/iverilog --vvp /absolute/path/to/vvp",
+    "simulator": "Native Icarus Verilog 14 development build, exact version and hashes retained",
+    "source_snapshots": true,
+    "simulated_runs": 55,
+    "network_used_by_simulation": false
+  },
+  "limitations": [
+    "Only mode0 command/echo transactions, not arbitrary length or FIFO streaming.",
+    "Output release is bounded firmware polling, not an asynchronous CS gate.",
+    "Watchdog faults require host restart; automatic recovery needs watchdog margin.",
+    "No measured pad, board or manufactured-silicon behavior.",
+    "Comparison is against this project's original example, not other GitHub projects."
+  ]
+}

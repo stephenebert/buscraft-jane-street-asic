@@ -1,0 +1,1286 @@
+{
+  "scope": "Actual isolated Linux handlers in a bounded behavioral environment; no full kernel, board, PIO or ASIC execution",
+  "python": "3.9.6",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "sources": {
+    "before": {
+      "commit": "fa6068fb7828b5778cf7d5905c4d8c05e6f231ac",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/fa6068fb7828b5778cf7d5905c4d8c05e6f231ac/drivers/iio/adc/ad_sigma_delta.c",
+      "sha256": "5e65e100d2aa17e4ac1d28986a31a8509aa8772426b7ef59c6c6320d8f5b5190"
+    },
+    "after": {
+      "commit": "a87ef09b1fdf75fdc2d6b386ff23a35589173055",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/a87ef09b1fdf75fdc2d6b386ff23a35589173055/drivers/iio/adc/ad_sigma_delta.c",
+      "sha256": "b4efc10bf7216593c59e41912a9c9fa04e38ac33df2fd36f8f9db5111ddf57f5"
+    }
+  },
+  "cases": 9324,
+  "payload_words": 259,
+  "checked_against_closed_form": 9324,
+  "model": {
+    "initial_gpio_level": 0,
+    "initial_irq_masked": true,
+    "initial_pending": false,
+    "chip_select": "held active",
+    "cs_en": 0,
+    "read_complete_slot": 49,
+    "enable_slot": 52,
+    "ready_slots": [
+      null,
+      50,
+      54
+    ],
+    "handler_latency_slots": 0,
+    "post_handler_spi_reads": "not modeled",
+    "spi_command_and_clock_waveform": "assumed, not executed"
+  },
+  "groups": [
+    {
+      "wiring": "shared",
+      "policy": "latch_masked",
+      "driver": "old",
+      "timing": "never",
+      "cases": 259,
+      "premature": 257,
+      "valid_completion": 0,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    },
+    {
+      "wiring": "shared",
+      "policy": "latch_masked",
+      "driver": "old",
+      "timing": "before_enable",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 259,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    },
+    {
+      "wiring": "shared",
+      "policy": "latch_masked",
+      "driver": "old",
+      "timing": "after_enable",
+      "cases": 259,
+      "premature": 257,
+      "valid_completion": 2,
+      "no_valid_completion_in_trace": 257,
+      "rejected": 0
+    },
+    {
+      "wiring": "shared",
+      "policy": "latch_masked",
+      "driver": "checked",
+      "timing": "never",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 0,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 257
+    },
+    {
+      "wiring": "shared",
+      "policy": "latch_masked",
+      "driver": "checked",
+      "timing": "before_enable",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 259,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    },
+    {
+      "wiring": "shared",
+      "policy": "latch_masked",
+      "driver": "checked",
+      "timing": "after_enable",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 259,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 257
+    },
+    {
+      "wiring": "shared",
+      "policy": "latch_masked",
+      "driver": "no_gpio",
+      "timing": "never",
+      "cases": 259,
+      "premature": 257,
+      "valid_completion": 0,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    },
+    {
+      "wiring": "shared",
+      "policy": "latch_masked",
+      "driver": "no_gpio",
+      "timing": "before_enable",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 259,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    },
+    {
+      "wiring": "shared",
+      "policy": "latch_masked",
+      "driver": "no_gpio",
+      "timing": "after_enable",
+      "cases": 259,
+      "premature": 257,
+      "valid_completion": 2,
+      "no_valid_completion_in_trace": 257,
+      "rejected": 0
+    },
+    {
+      "wiring": "shared",
+      "policy": "drop_masked",
+      "driver": "old",
+      "timing": "never",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 0,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    },
+    {
+      "wiring": "shared",
+      "policy": "drop_masked",
+      "driver": "old",
+      "timing": "before_enable",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 0,
+      "no_valid_completion_in_trace": 259,
+      "rejected": 0
+    },
+    {
+      "wiring": "shared",
+      "policy": "drop_masked",
+      "driver": "old",
+      "timing": "after_enable",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 259,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    },
+    {
+      "wiring": "shared",
+      "policy": "drop_masked",
+      "driver": "checked",
+      "timing": "never",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 0,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    },
+    {
+      "wiring": "shared",
+      "policy": "drop_masked",
+      "driver": "checked",
+      "timing": "before_enable",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 0,
+      "no_valid_completion_in_trace": 259,
+      "rejected": 0
+    },
+    {
+      "wiring": "shared",
+      "policy": "drop_masked",
+      "driver": "checked",
+      "timing": "after_enable",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 259,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    },
+    {
+      "wiring": "shared",
+      "policy": "drop_masked",
+      "driver": "no_gpio",
+      "timing": "never",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 0,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    },
+    {
+      "wiring": "shared",
+      "policy": "drop_masked",
+      "driver": "no_gpio",
+      "timing": "before_enable",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 0,
+      "no_valid_completion_in_trace": 259,
+      "rejected": 0
+    },
+    {
+      "wiring": "shared",
+      "policy": "drop_masked",
+      "driver": "no_gpio",
+      "timing": "after_enable",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 259,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    },
+    {
+      "wiring": "separate",
+      "policy": "latch_masked",
+      "driver": "old",
+      "timing": "never",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 0,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    },
+    {
+      "wiring": "separate",
+      "policy": "latch_masked",
+      "driver": "old",
+      "timing": "before_enable",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 259,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    },
+    {
+      "wiring": "separate",
+      "policy": "latch_masked",
+      "driver": "old",
+      "timing": "after_enable",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 259,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    },
+    {
+      "wiring": "separate",
+      "policy": "latch_masked",
+      "driver": "checked",
+      "timing": "never",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 0,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    },
+    {
+      "wiring": "separate",
+      "policy": "latch_masked",
+      "driver": "checked",
+      "timing": "before_enable",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 259,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    },
+    {
+      "wiring": "separate",
+      "policy": "latch_masked",
+      "driver": "checked",
+      "timing": "after_enable",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 259,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    },
+    {
+      "wiring": "separate",
+      "policy": "latch_masked",
+      "driver": "no_gpio",
+      "timing": "never",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 0,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    },
+    {
+      "wiring": "separate",
+      "policy": "latch_masked",
+      "driver": "no_gpio",
+      "timing": "before_enable",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 259,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    },
+    {
+      "wiring": "separate",
+      "policy": "latch_masked",
+      "driver": "no_gpio",
+      "timing": "after_enable",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 259,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    },
+    {
+      "wiring": "separate",
+      "policy": "drop_masked",
+      "driver": "old",
+      "timing": "never",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 0,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    },
+    {
+      "wiring": "separate",
+      "policy": "drop_masked",
+      "driver": "old",
+      "timing": "before_enable",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 0,
+      "no_valid_completion_in_trace": 259,
+      "rejected": 0
+    },
+    {
+      "wiring": "separate",
+      "policy": "drop_masked",
+      "driver": "old",
+      "timing": "after_enable",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 259,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    },
+    {
+      "wiring": "separate",
+      "policy": "drop_masked",
+      "driver": "checked",
+      "timing": "never",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 0,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    },
+    {
+      "wiring": "separate",
+      "policy": "drop_masked",
+      "driver": "checked",
+      "timing": "before_enable",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 0,
+      "no_valid_completion_in_trace": 259,
+      "rejected": 0
+    },
+    {
+      "wiring": "separate",
+      "policy": "drop_masked",
+      "driver": "checked",
+      "timing": "after_enable",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 259,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    },
+    {
+      "wiring": "separate",
+      "policy": "drop_masked",
+      "driver": "no_gpio",
+      "timing": "never",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 0,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    },
+    {
+      "wiring": "separate",
+      "policy": "drop_masked",
+      "driver": "no_gpio",
+      "timing": "before_enable",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 0,
+      "no_valid_completion_in_trace": 259,
+      "rejected": 0
+    },
+    {
+      "wiring": "separate",
+      "policy": "drop_masked",
+      "driver": "no_gpio",
+      "timing": "after_enable",
+      "cases": 259,
+      "premature": 0,
+      "valid_completion": 259,
+      "no_valid_completion_in_trace": 0,
+      "rejected": 0
+    }
+  ],
+  "witnesses": {
+    "shared_old": {
+      "supplied_word": "00a500",
+      "accepted": [
+        {
+          "slot": 52,
+          "conversion_ready": false
+        }
+      ],
+      "rejected_at": [],
+      "premature": true,
+      "valid_completion": false,
+      "no_valid_completion_in_trace": true,
+      "trace": [
+        {
+          "slot": 1,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 3,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 5,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 7,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 9,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 11,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 13,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 15,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 17,
+          "event": "payload",
+          "gpio_level": 1,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 19,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": true,
+          "pending": true
+        },
+        {
+          "slot": 21,
+          "event": "payload",
+          "gpio_level": 1,
+          "falling": false,
+          "pending": true
+        },
+        {
+          "slot": 23,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": true,
+          "pending": true
+        },
+        {
+          "slot": 25,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": true
+        },
+        {
+          "slot": 27,
+          "event": "payload",
+          "gpio_level": 1,
+          "falling": false,
+          "pending": true
+        },
+        {
+          "slot": 29,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": true,
+          "pending": true
+        },
+        {
+          "slot": 31,
+          "event": "payload",
+          "gpio_level": 1,
+          "falling": false,
+          "pending": true
+        },
+        {
+          "slot": 33,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": true,
+          "pending": true
+        },
+        {
+          "slot": 35,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": true
+        },
+        {
+          "slot": 37,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": true
+        },
+        {
+          "slot": 39,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": true
+        },
+        {
+          "slot": 41,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": true
+        },
+        {
+          "slot": 43,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": true
+        },
+        {
+          "slot": 45,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": true
+        },
+        {
+          "slot": 47,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": true
+        },
+        {
+          "slot": 49,
+          "event": "read_complete",
+          "gpio_level": 1,
+          "falling": false,
+          "pending": true
+        },
+        {
+          "slot": 52,
+          "event": "enable",
+          "pending": true,
+          "gpio_level": 1
+        },
+        {
+          "slot": 52,
+          "event": "handler",
+          "action": "accept",
+          "conversion_ready": false,
+          "gpio_level": 1
+        },
+        {
+          "slot": 54,
+          "event": "ready",
+          "gpio_level": 0,
+          "falling": true,
+          "pending": true
+        }
+      ]
+    },
+    "shared_checked": {
+      "supplied_word": "00a500",
+      "accepted": [
+        {
+          "slot": 54,
+          "conversion_ready": true
+        }
+      ],
+      "rejected_at": [
+        52
+      ],
+      "premature": false,
+      "valid_completion": true,
+      "no_valid_completion_in_trace": false,
+      "trace": [
+        {
+          "slot": 1,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 3,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 5,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 7,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 9,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 11,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 13,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 15,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 17,
+          "event": "payload",
+          "gpio_level": 1,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 19,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": true,
+          "pending": true
+        },
+        {
+          "slot": 21,
+          "event": "payload",
+          "gpio_level": 1,
+          "falling": false,
+          "pending": true
+        },
+        {
+          "slot": 23,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": true,
+          "pending": true
+        },
+        {
+          "slot": 25,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": true
+        },
+        {
+          "slot": 27,
+          "event": "payload",
+          "gpio_level": 1,
+          "falling": false,
+          "pending": true
+        },
+        {
+          "slot": 29,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": true,
+          "pending": true
+        },
+        {
+          "slot": 31,
+          "event": "payload",
+          "gpio_level": 1,
+          "falling": false,
+          "pending": true
+        },
+        {
+          "slot": 33,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": true,
+          "pending": true
+        },
+        {
+          "slot": 35,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": true
+        },
+        {
+          "slot": 37,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": true
+        },
+        {
+          "slot": 39,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": true
+        },
+        {
+          "slot": 41,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": true
+        },
+        {
+          "slot": 43,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": true
+        },
+        {
+          "slot": 45,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": true
+        },
+        {
+          "slot": 47,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": true
+        },
+        {
+          "slot": 49,
+          "event": "read_complete",
+          "gpio_level": 1,
+          "falling": false,
+          "pending": true
+        },
+        {
+          "slot": 52,
+          "event": "enable",
+          "pending": true,
+          "gpio_level": 1
+        },
+        {
+          "slot": 52,
+          "event": "handler",
+          "action": "reject",
+          "conversion_ready": false,
+          "gpio_level": 1
+        },
+        {
+          "slot": 54,
+          "event": "ready",
+          "gpio_level": 0,
+          "falling": true,
+          "pending": true
+        },
+        {
+          "slot": 54,
+          "event": "handler",
+          "action": "accept",
+          "conversion_ready": true,
+          "gpio_level": 0
+        }
+      ]
+    },
+    "separate_old": {
+      "supplied_word": "00a500",
+      "accepted": [
+        {
+          "slot": 54,
+          "conversion_ready": true
+        }
+      ],
+      "rejected_at": [],
+      "premature": false,
+      "valid_completion": true,
+      "no_valid_completion_in_trace": false,
+      "trace": [
+        {
+          "slot": 1,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 3,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 5,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 7,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 9,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 11,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 13,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 15,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 17,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 19,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 21,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 23,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 25,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 27,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 29,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 31,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 33,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 35,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 37,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 39,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 41,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 43,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 45,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 47,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 49,
+          "event": "read_complete",
+          "gpio_level": 1,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 52,
+          "event": "enable",
+          "pending": false,
+          "gpio_level": 1
+        },
+        {
+          "slot": 54,
+          "event": "ready",
+          "gpio_level": 0,
+          "falling": true,
+          "pending": true
+        },
+        {
+          "slot": 54,
+          "event": "handler",
+          "action": "accept",
+          "conversion_ready": true,
+          "gpio_level": 0
+        }
+      ]
+    },
+    "separate_checked": {
+      "supplied_word": "00a500",
+      "accepted": [
+        {
+          "slot": 54,
+          "conversion_ready": true
+        }
+      ],
+      "rejected_at": [],
+      "premature": false,
+      "valid_completion": true,
+      "no_valid_completion_in_trace": false,
+      "trace": [
+        {
+          "slot": 1,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 3,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 5,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 7,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 9,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 11,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 13,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 15,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 17,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 19,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 21,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 23,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 25,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 27,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 29,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 31,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 33,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 35,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 37,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 39,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 41,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 43,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 45,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 47,
+          "event": "payload",
+          "gpio_level": 0,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 49,
+          "event": "read_complete",
+          "gpio_level": 1,
+          "falling": false,
+          "pending": false
+        },
+        {
+          "slot": 52,
+          "event": "enable",
+          "pending": false,
+          "gpio_level": 1
+        },
+        {
+          "slot": 54,
+          "event": "ready",
+          "gpio_level": 0,
+          "falling": true,
+          "pending": true
+        },
+        {
+          "slot": 54,
+          "event": "handler",
+          "action": "accept",
+          "conversion_ready": true,
+          "gpio_level": 0
+        }
+      ]
+    }
+  }
+}

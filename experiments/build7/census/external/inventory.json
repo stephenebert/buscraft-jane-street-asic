@@ -1,0 +1,728 @@
+{
+  "ac97": {
+    "one_of": [
+      "out",
+      "in"
+    ],
+    "optional": [
+      "out",
+      "in",
+      "rst"
+    ],
+    "required": [
+      "sync",
+      "clk"
+    ],
+    "sha256": "34c0261a74e657f9a1460011bfc508490254310d0116b95142c08e8b4d09a89c",
+    "status": "eligible"
+  },
+  "am230x": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "sda"
+    ],
+    "sha256": "0dbefc37b9d1f211f7d6d70669427042a862dcd4cf99574150dd386972149362",
+    "status": "eligible"
+  },
+  "aud": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "audck",
+      "naudsync",
+      "audata3",
+      "audata2",
+      "audata1",
+      "audata0"
+    ],
+    "sha256": "2d99647f8c691c89f37ba0e5d08e0742239abd8d54c1c126ffb35cee32ccc062",
+    "status": "eligible"
+  },
+  "avr_pdi": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "reset",
+      "data"
+    ],
+    "sha256": "38b70b27e04dee48bb898b0e519b205f2af9064d72a917f2f065ff3286b968c9",
+    "status": "eligible"
+  },
+  "can": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "can_rx"
+    ],
+    "sha256": "4cd5b39d4e9c4bbafa0c77d79025a5ce6d99d14306362bf94930be41a074e9ff",
+    "status": "eligible"
+  },
+  "cec": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "cec"
+    ],
+    "sha256": "82ae11d1e4aa5fbf4b9739d0af06332ccbb3d1fbf602c6132d81c58d5224b0bf",
+    "status": "eligible"
+  },
+  "counter": {
+    "one_of": [],
+    "optional": [
+      "reset"
+    ],
+    "required": [
+      "data"
+    ],
+    "sha256": "475cfc469a7c8e15127ec27417964346e9dcfb9a340e053e7743d80c6ec0ba86",
+    "status": "measurement or generic bus"
+  },
+  "dali": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "dali"
+    ],
+    "sha256": "d065981ab4409cb4fd6233bb6538836665c128924e3851a93b0c6b8c9b98b648",
+    "status": "eligible"
+  },
+  "dcf77": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "data"
+    ],
+    "sha256": "38a43996592e5a47a2ffa324a5f4c19c22d0f0a24ac8bb70399dd2fce00fc388",
+    "status": "eligible"
+  },
+  "dmx512": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "dmx"
+    ],
+    "sha256": "58dc674602e84d80f67ff80c821831245e5dfcbedbdb9dc0a9bef0e43d395364",
+    "status": "eligible"
+  },
+  "dsi": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "dsi"
+    ],
+    "sha256": "893c41a8a57bcfbac9d5eb4ebb64282dc37f1b29d46d32e2a4ccf880c701d981",
+    "status": "eligible"
+  },
+  "em4100": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "data"
+    ],
+    "sha256": "3f9f89d481dd7a5ed4dd14e6139dacca07ec42d7ea49e90b165483198d52fbe7",
+    "status": "eligible"
+  },
+  "em4305": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "data"
+    ],
+    "sha256": "72dfb2bde1dbb3a79a798ad0ddb4a440bae786ba27b316172c07c3a6af9dff0f",
+    "status": "eligible"
+  },
+  "flexray": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "channel"
+    ],
+    "sha256": "8770cabbb13603b1b805645dee55c7856dbf27907e69c899cb7b52ad283e10ac",
+    "status": "eligible"
+  },
+  "gpib": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "dio1",
+      "dio2",
+      "dio3",
+      "dio4",
+      "dio5",
+      "dio6",
+      "dio7",
+      "dio8",
+      "eoi",
+      "dav",
+      "nrfd",
+      "ndac",
+      "ifc",
+      "srq",
+      "atn",
+      "ren"
+    ],
+    "sha256": "cf38a4cfb5b484c9943f9ec8a75abef81d3ef8fb1ae2819ff8fdff84baf3d1f0",
+    "status": "requires 16 pins"
+  },
+  "graycode": {
+    "one_of": [],
+    "optional": [
+      "d0",
+      "d1",
+      "d2",
+      "d3",
+      "d4",
+      "d5",
+      "d6",
+      "d7"
+    ],
+    "required": [],
+    "sha256": "1b1b87ea44d67d00e30c0a68e55c7854ef4b248cd31cab7b3486f7b1a67869ad",
+    "status": "measurement or generic bus"
+  },
+  "guess_bitrate": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "data"
+    ],
+    "sha256": "35ebca46e2fb90f57596acd80007ea1c10e5cd52e328b71fea3107730245d783",
+    "status": "measurement or generic bus"
+  },
+  "i2c": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "scl",
+      "sda"
+    ],
+    "sha256": "bd28a545d42d61b2c82688d8a3c056d09af3c968890312159fbc01dc807ea6ba",
+    "status": "eligible"
+  },
+  "i2s": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "sck",
+      "ws",
+      "sd"
+    ],
+    "sha256": "c49f3d2090c3359fcbf8d6d72f9aaef0497de471bd8db585b148bb3b717b1de6",
+    "status": "eligible"
+  },
+  "iec": {
+    "one_of": [],
+    "optional": [
+      "srq"
+    ],
+    "required": [
+      "data",
+      "clk",
+      "atn"
+    ],
+    "sha256": "2a01e40f87b226e01757fbf3c966779387766574977120433a466bdf6772a82e",
+    "status": "eligible"
+  },
+  "ieee488": {
+    "one_of": [],
+    "optional": [
+      "dio2",
+      "dio3",
+      "dio4",
+      "dio5",
+      "dio6",
+      "dio7",
+      "dio8",
+      "eoi",
+      "dav",
+      "nrfd",
+      "ndac",
+      "ifc",
+      "srq",
+      "atn",
+      "ren",
+      "clk"
+    ],
+    "required": [
+      "dio1"
+    ],
+    "sha256": "e2d8a271a0351e79a4e4a18f7ef22916d384512509ca8eb4c3eb47a48eb1c0e7",
+    "status": "parallel requires 10 pins, serial duplicates iec"
+  },
+  "ir_nec": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "ir"
+    ],
+    "sha256": "bb7224579a00fafd4856f57dc92f184ffed6239584e9e3fe37c370f27814f154",
+    "status": "eligible"
+  },
+  "ir_rc5": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "ir"
+    ],
+    "sha256": "ca8c8aa25bf55d7bc33f6f8a5c931d878dddc804fba7d725ac411d23845d9fb7",
+    "status": "eligible"
+  },
+  "ir_rc6": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "ir"
+    ],
+    "sha256": "3a01c310980e4f198da64740fffab46c93f2128a0d5c384ceb25034c7255d9e6",
+    "status": "eligible"
+  },
+  "jitter": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "clk",
+      "sig"
+    ],
+    "sha256": "b04c43ae14bcc7f34e7da9d86e0952846773798d8d0cd234cfcb68b6f5fd180c",
+    "status": "measurement or generic bus"
+  },
+  "jtag": {
+    "one_of": [],
+    "optional": [
+      "trst",
+      "srst",
+      "rtck"
+    ],
+    "required": [
+      "tdi",
+      "tdo",
+      "tck",
+      "tms"
+    ],
+    "sha256": "0cadf505dc7e10f0b4837d71ecf39e5bac6aa05d8af48112cdf0928e9ac5177b",
+    "status": "eligible"
+  },
+  "lpc": {
+    "one_of": [],
+    "optional": [
+      "lreset",
+      "ldrq",
+      "serirq",
+      "clkrun",
+      "lpme",
+      "lpcpd",
+      "lsmi"
+    ],
+    "required": [
+      "lframe",
+      "lclk",
+      "lad0",
+      "lad1",
+      "lad2",
+      "lad3"
+    ],
+    "sha256": "2efa66de8a491c2ae6ee424a048e170c46328bc44897d2973d1b01b3c15736f1",
+    "status": "eligible"
+  },
+  "maple_bus": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "sdcka",
+      "sdckb"
+    ],
+    "sha256": "93ba3470f327b87dbefaed328239caa6baf032c052f0d317ebd034887f6e78d7",
+    "status": "eligible"
+  },
+  "mcs48": {
+    "one_of": [],
+    "optional": [
+      "a12"
+    ],
+    "required": [
+      "ale",
+      "psen",
+      "d0",
+      "d1",
+      "d2",
+      "d3",
+      "d4",
+      "d5",
+      "d6",
+      "d7",
+      "a8",
+      "a9",
+      "a10",
+      "a11"
+    ],
+    "sha256": "5c8fdd798f508779c4625e233601a0a7932df40425f482f80d4d9f97d331c996",
+    "status": "requires 14 pins"
+  },
+  "mdio": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "mdc",
+      "mdio"
+    ],
+    "sha256": "cdfa40c459588387af512d11b3459f02dc61d8d2693c66da466f39dc9a712369",
+    "status": "eligible"
+  },
+  "microwire": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "cs",
+      "sk",
+      "si",
+      "so"
+    ],
+    "sha256": "67c27eb62dce27b274e3a2e46daf204806431abdcc190d25c41bc581ae6ca9ed",
+    "status": "eligible"
+  },
+  "miller": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "data"
+    ],
+    "sha256": "dae90179a3e76454579b15c04f97e0b4560edf0c72433ef465dfa19e3418700c",
+    "status": "eligible"
+  },
+  "morse": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "data"
+    ],
+    "sha256": "bf4de71c3b3d025a99d311a1cb84cdb5d05d8a83cefc1452ac05632117106f1f",
+    "status": "eligible"
+  },
+  "onewire_link": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "owr"
+    ],
+    "sha256": "08c440139dd0040a3aef5f0f694cf906e077fb4b08143b34d125f028b1b8a7d6",
+    "status": "eligible"
+  },
+  "ook": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "data"
+    ],
+    "sha256": "f4d9aa4c31ddf4617dba55eeabf5086ffc163331ba3bd3e3d23ffb86f0e0d722",
+    "status": "eligible"
+  },
+  "parallel": {
+    "one_of": [],
+    "optional": [
+      "clk",
+      "d0",
+      "d1",
+      "d2",
+      "d3",
+      "d4",
+      "d5",
+      "d6",
+      "d7"
+    ],
+    "required": [],
+    "sha256": "f0d8047d387e302593bcc5c4230466d52fdbe224b3ac5707faa5943efcdf33f1",
+    "status": "measurement or generic bus"
+  },
+  "ps2": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "clk",
+      "data"
+    ],
+    "sha256": "a9e766496e7e1236d1417e3853bb90f6778c207bd03dbde7b187a6695300aea8",
+    "status": "eligible"
+  },
+  "pwm": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "data"
+    ],
+    "sha256": "3fdf9ff5196269c9cfc16cf7df2b707d49a6affdc7a84e054622e6cd4518628b",
+    "status": "eligible"
+  },
+  "qi": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "qi"
+    ],
+    "sha256": "9c95119f1a512495d6b823567c58f5dd5c4ee5aed25c36f159e31ae9533e04a3",
+    "status": "eligible"
+  },
+  "rc_encode": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "data"
+    ],
+    "sha256": "ebc90a95d90285755108b5dc08d2da72625d40322876b5cb57d6b1a236ea2b07",
+    "status": "eligible"
+  },
+  "rgb_led_ws281x": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "din"
+    ],
+    "sha256": "1b6a5e19ba62fbaff05662bd1b655ad5578265ba31f308f66b2d927a1c670417",
+    "status": "eligible"
+  },
+  "sda2506": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "clk",
+      "d",
+      "ce"
+    ],
+    "sha256": "b824572001ca1690dc5fb6800c0a0d3ab3dc24b8b7007835f6e8a9b44f2c885c",
+    "status": "eligible"
+  },
+  "sdcard_sd": {
+    "one_of": [],
+    "optional": [
+      "dat0",
+      "dat1",
+      "dat2",
+      "dat3"
+    ],
+    "required": [
+      "cmd",
+      "clk"
+    ],
+    "sha256": "454fe125da0c6a7afdab6b6a885de5b0450fe62379b631bc4230b057884e7733",
+    "status": "eligible"
+  },
+  "seven_segment": {
+    "one_of": [],
+    "optional": [
+      "dp"
+    ],
+    "required": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g"
+    ],
+    "sha256": "9791f3531e0207dfb3b79091d950075c18c2868a4af37693d3e91587eca3137c",
+    "status": "eligible"
+  },
+  "signature": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "start",
+      "stop",
+      "clk",
+      "data"
+    ],
+    "sha256": "984f1d8c2ccd0cdbc535244dfa2e7b4ea88296887b8c2e48280d7d2909555277",
+    "status": "measurement or generic bus"
+  },
+  "spdif": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "data"
+    ],
+    "sha256": "b11214f865394d3c2da85b4306a072560a7cc7126316bc3eb39d8823c3c6a96f",
+    "status": "eligible"
+  },
+  "spi": {
+    "one_of": [
+      "miso",
+      "mosi"
+    ],
+    "optional": [
+      "miso",
+      "mosi",
+      "cs"
+    ],
+    "required": [
+      "clk"
+    ],
+    "sha256": "57d988e806614821d8aff561eca2f723f8a789e3b334755e8e97471e47bb212d",
+    "status": "eligible"
+  },
+  "st7735": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "cs",
+      "clk",
+      "mosi",
+      "dc"
+    ],
+    "sha256": "0f9877cc802c794d246969667d7c08f438923207377478a999a5d170bcfd99a6",
+    "status": "eligible"
+  },
+  "stepper_motor": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "step",
+      "dir"
+    ],
+    "sha256": "8aa75d79e80dc1298c057a554d150632a851c2826ef338a073f9dd4639dc8591",
+    "status": "eligible"
+  },
+  "swd": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "swclk",
+      "swdio"
+    ],
+    "sha256": "25228de8a073363f02267c0af87f83a87e8d72c95424eaab05887aba27f1c5fc",
+    "status": "eligible"
+  },
+  "swim": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "swim"
+    ],
+    "sha256": "6219541e73998cf02d1e578cda5e0475f44a18a89822de4690fc5c47d1b96db6",
+    "status": "eligible"
+  },
+  "t55xx": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "data"
+    ],
+    "sha256": "c1e5185cb4310a545b6f46104760baf45188a0dde7736e2c4f18e4e1de1d0702",
+    "status": "eligible"
+  },
+  "tdm_audio": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "clock",
+      "frame",
+      "data"
+    ],
+    "sha256": "ddf8ce8d41512abd03adb4f36513db9cfa5e787bb84b891a0cd9aa4a6ed5b336",
+    "status": "eligible"
+  },
+  "timing": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "data"
+    ],
+    "sha256": "3953bcea0b4af20d13fd14f3b7ed62452faf437cb509531f0735e5da440c0b4d",
+    "status": "measurement or generic bus"
+  },
+  "tlc5620": {
+    "one_of": [],
+    "optional": [
+      "load",
+      "ldac"
+    ],
+    "required": [
+      "clk",
+      "data"
+    ],
+    "sha256": "52837084783e140b3867d92d237ddf9a9f85fa589bbd2fd5b0ee51260249eb14",
+    "status": "eligible"
+  },
+  "uart": {
+    "one_of": [
+      "rx",
+      "tx"
+    ],
+    "optional": [
+      "rx",
+      "tx"
+    ],
+    "required": [],
+    "sha256": "51a29d0e51f9af21a60bcee2d2fb66410c90e348010ab3ab44898bdc1e97da62",
+    "status": "eligible"
+  },
+  "usb_power_delivery": {
+    "one_of": [],
+    "optional": [
+      "cc2"
+    ],
+    "required": [
+      "cc1"
+    ],
+    "sha256": "2431468fb7957f600d0db84fe9cdd4abb43fc6db7fde5312f8d0611da512f978",
+    "status": "eligible"
+  },
+  "usb_signalling": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "dp",
+      "dm"
+    ],
+    "sha256": "91c38c1de1fb3bedaac5c22d380ce8ecdce88d0accba4a1abf19e33207b9f4a9",
+    "status": "eligible"
+  },
+  "wiegand": {
+    "one_of": [],
+    "optional": [],
+    "required": [
+      "d0",
+      "d1"
+    ],
+    "sha256": "85bb2b1357a5e0adab3de849873f860d031c0d6c3f6880b6b3c271000df84899",
+    "status": "eligible"
+  },
+  "z80": {
+    "one_of": [],
+    "optional": [
+      "mreq",
+      "iorq",
+      "a0",
+      "a1",
+      "a2",
+      "a3",
+      "a4",
+      "a5",
+      "a6",
+      "a7",
+      "a8",
+      "a9",
+      "a10",
+      "a11",
+      "a12",
+      "a13",
+      "a14",
+      "a15"
+    ],
+    "required": [
+      "d0",
+      "d1",
+      "d2",
+      "d3",
+      "d4",
+      "d5",
+      "d6",
+      "d7",
+      "m1",
+      "rd",
+      "wr"
+    ],
+    "sha256": "5f04dab8cb450fa3be4ba50084ed0f9dabe0a2f0d3d3ed0f82ecdc1147dc0b80",
+    "status": "requires 11 pins"
+  }
+}

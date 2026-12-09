@@ -1,0 +1,1295 @@
+{
+  "netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "source_manifest_sha256": "b2ad76f50f721f6f9cefc7154ed406e690c7bf4983a207aaa327ded117cbaebd",
+  "clock_hz": 50000000,
+  "simulator": "Icarus Verilog, functional gates without SDF",
+  "buses": {
+    "aligned": {
+      "settled_count": 1489,
+      "settled_sha256": "8e964d0e3e2452abec3149c3d167328793e04440689e838e3f955f9109c0cc22",
+      "rtl_rows": 1489,
+      "gate_rows": 1535,
+      "rtl_sha256": "16ade614f7ca9ef1e53ffef54e3e85707f03addc6aaf3fe8de20a98ee4ecb38e",
+      "gate_sha256": "842cb4114c3daf7eee0af2fe10d9a958cb722a901f64ba9e9ddb377351f1aaef",
+      "stimulus_sha256": "e2a7c478a3a2e9a1beb577de40c7a1f76865d11131843f4400f329ddc1edce7b",
+      "decoded": {
+        "valid": {
+          "can": {
+            "start_ps": 1536000000,
+            "end_ps": 1912000000,
+            "id": 291,
+            "data": 173,
+            "crc15": 28683,
+            "forwarded_bits": 42,
+            "ack": true,
+            "ack_slot_ps": [
+              1896000000,
+              1904000000
+            ],
+            "sample_ps": 1900000000,
+            "ack_low_ps": [
+              1896350000,
+              1903670000
+            ],
+            "before_sample_ps": 3650000,
+            "after_sample_ps": 3670000,
+            "leading_guard_ps": 350000,
+            "trailing_guard_ps": 330000
+          },
+          "lin": {
+            "start_ps": 50000000,
+            "end_ps": 3411060000,
+            "pid": 146,
+            "reply": [
+              60,
+              167,
+              137
+            ],
+            "byte_starts_ps": [
+              1821290000,
+              2342130000,
+              2890310000
+            ],
+            "min_before_sample_ps": 26041667,
+            "min_after_sample_ps": 26011667
+          },
+          "smbus": {
+            "start_ps": 1422500000,
+            "end_ps": 2082500000,
+            "bytes": [
+              84,
+              144,
+              174,
+              63,
+              85,
+              1,
+              63
+            ],
+            "command_ack": true,
+            "min_before_sample_ps": 7370000,
+            "min_after_sample_ps": 2570000,
+            "min_before_scl_rise_ps": 4870000,
+            "min_after_scl_fall_ps": 70000,
+            "read_handoff_release_ps": [
+              40000
+            ]
+          },
+          "transaction_overlap_ps": 376000000,
+          "drive_overlap_ps": 7320000,
+          "drive_intervals_ps": [
+            [
+              1896350000,
+              1903670000
+            ]
+          ]
+        },
+        "malformed": {
+          "can": {
+            "start_ps": 5286000000,
+            "end_ps": 5662000000,
+            "id": 291,
+            "data": 173,
+            "crc15": 28682,
+            "forwarded_bits": 42,
+            "ack": false,
+            "ack_slot_ps": [
+              5646000000,
+              5654000000
+            ],
+            "sample_ps": 5650000000
+          },
+          "lin": {
+            "start_ps": 3800000000,
+            "end_ps": 5570825000,
+            "pid": 210,
+            "reply": []
+          },
+          "smbus": {
+            "start_ps": 5172500000,
+            "end_ps": 5367500000,
+            "bytes": [
+              84,
+              145
+            ],
+            "command_ack": false,
+            "min_before_sample_ps": 17000000,
+            "min_after_sample_ps": 2570000,
+            "min_before_scl_rise_ps": 14500000,
+            "min_after_scl_fall_ps": 70000,
+            "read_handoff_release_ps": []
+          },
+          "transaction_overlap_ps": 81500000,
+          "drive_overlap_ps": 0,
+          "drive_intervals_ps": []
+        },
+        "recovery": {
+          "can": {
+            "start_ps": 9012000000,
+            "end_ps": 9412000000,
+            "id": 1855,
+            "data": 255,
+            "crc15": 32372,
+            "forwarded_bits": 42,
+            "ack": true,
+            "ack_slot_ps": [
+              9396000000,
+              9404000000
+            ],
+            "sample_ps": 9400000000,
+            "ack_low_ps": [
+              9396350000,
+              9403670000
+            ],
+            "before_sample_ps": 3650000,
+            "after_sample_ps": 3670000,
+            "leading_guard_ps": 350000,
+            "trailing_guard_ps": 330000
+          },
+          "lin": {
+            "start_ps": 7550000000,
+            "end_ps": 10918040000,
+            "pid": 97,
+            "reply": [
+              192,
+              93,
+              128
+            ],
+            "byte_starts_ps": [
+              9321310000,
+              9842150000,
+              10397290000
+            ],
+            "min_before_sample_ps": 26041667,
+            "min_after_sample_ps": 26011667
+          },
+          "smbus": {
+            "start_ps": 8922500000,
+            "end_ps": 9582500000,
+            "bytes": [
+              84,
+              126,
+              22,
+              77,
+              85,
+              20,
+              77
+            ],
+            "command_ack": true,
+            "min_before_sample_ps": 7370000,
+            "min_after_sample_ps": 2570000,
+            "min_before_scl_rise_ps": 4870000,
+            "min_after_scl_fall_ps": 70000,
+            "read_handoff_release_ps": [
+              40000
+            ]
+          },
+          "transaction_overlap_ps": 400000000,
+          "drive_overlap_ps": 7320000,
+          "drive_intervals_ps": [
+            [
+              9396350000,
+              9403670000
+            ]
+          ]
+        }
+      }
+    },
+    "fine-a": {
+      "settled_count": 1495,
+      "settled_sha256": "50ad87348483d01b569dcde42c13297409455b691976f12d12ccdc76daee31ad",
+      "rtl_rows": 1495,
+      "gate_rows": 1541,
+      "rtl_sha256": "a7a357d3b953e2cc5eb82a065b98292e8b80ff2c17777ba16b3c5fe1849fc34d",
+      "gate_sha256": "0c8352e719403c9b76462e9e3e2f63b4829f65f8272e9372cb94e197e60a1ce5",
+      "stimulus_sha256": "39b107eb96b8eb3568792dd891ce0c7243c9e30783b42b3d6cf8b59df3286dda",
+      "decoded": {
+        "valid": {
+          "can": {
+            "start_ps": 1536003125,
+            "end_ps": 1912003125,
+            "id": 291,
+            "data": 173,
+            "crc15": 28683,
+            "forwarded_bits": 42,
+            "ack": true,
+            "ack_slot_ps": [
+              1896003125,
+              1904003125
+            ],
+            "sample_ps": 1900003125,
+            "ack_low_ps": [
+              1896350000,
+              1903670000
+            ],
+            "before_sample_ps": 3653125,
+            "after_sample_ps": 3666875,
+            "leading_guard_ps": 346875,
+            "trailing_guard_ps": 333125
+          },
+          "lin": {
+            "start_ps": 50009375,
+            "end_ps": 3411060000,
+            "pid": 146,
+            "reply": [
+              60,
+              167,
+              137
+            ],
+            "byte_starts_ps": [
+              1821290000,
+              2342130000,
+              2890310000
+            ],
+            "min_before_sample_ps": 26041667,
+            "min_after_sample_ps": 26011667
+          },
+          "smbus": {
+            "start_ps": 1422518750,
+            "end_ps": 2082518750,
+            "bytes": [
+              84,
+              144,
+              174,
+              63,
+              85,
+              1,
+              63
+            ],
+            "command_ack": true,
+            "min_before_sample_ps": 7368750,
+            "min_after_sample_ps": 2571250,
+            "min_before_scl_rise_ps": 4868750,
+            "min_after_scl_fall_ps": 71250,
+            "read_handoff_release_ps": [
+              40000
+            ]
+          },
+          "transaction_overlap_ps": 376000000,
+          "drive_overlap_ps": 7320000,
+          "drive_intervals_ps": [
+            [
+              1896350000,
+              1903670000
+            ]
+          ]
+        },
+        "malformed": {
+          "can": {
+            "start_ps": 5286003125,
+            "end_ps": 5662003125,
+            "id": 291,
+            "data": 173,
+            "crc15": 28682,
+            "forwarded_bits": 42,
+            "ack": false,
+            "ack_slot_ps": [
+              5646003125,
+              5654003125
+            ],
+            "sample_ps": 5650003125
+          },
+          "lin": {
+            "start_ps": 3800009375,
+            "end_ps": 5570834375,
+            "pid": 210,
+            "reply": []
+          },
+          "smbus": {
+            "start_ps": 5172518750,
+            "end_ps": 5367518750,
+            "bytes": [
+              84,
+              145
+            ],
+            "command_ack": false,
+            "min_before_sample_ps": 17000000,
+            "min_after_sample_ps": 2571250,
+            "min_before_scl_rise_ps": 14500000,
+            "min_after_scl_fall_ps": 71250,
+            "read_handoff_release_ps": []
+          },
+          "transaction_overlap_ps": 81515625,
+          "drive_overlap_ps": 0,
+          "drive_intervals_ps": []
+        },
+        "recovery": {
+          "can": {
+            "start_ps": 9012003125,
+            "end_ps": 9412003125,
+            "id": 1855,
+            "data": 255,
+            "crc15": 32372,
+            "forwarded_bits": 42,
+            "ack": true,
+            "ack_slot_ps": [
+              9396003125,
+              9404003125
+            ],
+            "sample_ps": 9400003125,
+            "ack_low_ps": [
+              9396350000,
+              9403670000
+            ],
+            "before_sample_ps": 3653125,
+            "after_sample_ps": 3666875,
+            "leading_guard_ps": 346875,
+            "trailing_guard_ps": 333125
+          },
+          "lin": {
+            "start_ps": 7550009375,
+            "end_ps": 10918040000,
+            "pid": 97,
+            "reply": [
+              192,
+              93,
+              128
+            ],
+            "byte_starts_ps": [
+              9321310000,
+              9842150000,
+              10397290000
+            ],
+            "min_before_sample_ps": 26041667,
+            "min_after_sample_ps": 26011667
+          },
+          "smbus": {
+            "start_ps": 8922518750,
+            "end_ps": 9582518750,
+            "bytes": [
+              84,
+              126,
+              22,
+              77,
+              85,
+              20,
+              77
+            ],
+            "command_ack": true,
+            "min_before_sample_ps": 7368750,
+            "min_after_sample_ps": 2571250,
+            "min_before_scl_rise_ps": 4868750,
+            "min_after_scl_fall_ps": 71250,
+            "read_handoff_release_ps": [
+              40000
+            ]
+          },
+          "transaction_overlap_ps": 400000000,
+          "drive_overlap_ps": 7320000,
+          "drive_intervals_ps": [
+            [
+              9396350000,
+              9403670000
+            ]
+          ]
+        }
+      }
+    },
+    "fine-b": {
+      "settled_count": 1495,
+      "settled_sha256": "0b6fec4125b15cdc1ee4ad7e77fb8cc1cdd424c2c8fc97423eb46f7dd8507e59",
+      "rtl_rows": 1495,
+      "gate_rows": 1541,
+      "rtl_sha256": "ddfddf4cc81bc061094f81ae6cacba551f55ef54bd7a6005f8dfa509ecfebdf9",
+      "gate_sha256": "2ef538a98e0c180f5a078e1bcba299d955d359b05e3ba07096c0ac415308425b",
+      "stimulus_sha256": "df85c3d894cbc04620fec3d8210669538b35459425dfefc10ca01ea431bb9675",
+      "decoded": {
+        "valid": {
+          "can": {
+            "start_ps": 1536021875,
+            "end_ps": 1912021875,
+            "id": 291,
+            "data": 173,
+            "crc15": 28683,
+            "forwarded_bits": 42,
+            "ack": true,
+            "ack_slot_ps": [
+              1896021875,
+              1904021875
+            ],
+            "sample_ps": 1900021875,
+            "ack_low_ps": [
+              1896370000,
+              1903690000
+            ],
+            "before_sample_ps": 3651875,
+            "after_sample_ps": 3668125,
+            "leading_guard_ps": 348125,
+            "trailing_guard_ps": 331875
+          },
+          "lin": {
+            "start_ps": 50015625,
+            "end_ps": 3411080000,
+            "pid": 146,
+            "reply": [
+              60,
+              167,
+              137
+            ],
+            "byte_starts_ps": [
+              1821310000,
+              2342150000,
+              2890330000
+            ],
+            "min_before_sample_ps": 26041667,
+            "min_after_sample_ps": 26011667
+          },
+          "smbus": {
+            "start_ps": 1422506250,
+            "end_ps": 2082506250,
+            "bytes": [
+              84,
+              144,
+              174,
+              63,
+              85,
+              1,
+              63
+            ],
+            "command_ack": true,
+            "min_before_sample_ps": 7376250,
+            "min_after_sample_ps": 2563750,
+            "min_before_scl_rise_ps": 4876250,
+            "min_after_scl_fall_ps": 63750,
+            "read_handoff_release_ps": [
+              40000
+            ]
+          },
+          "transaction_overlap_ps": 376000000,
+          "drive_overlap_ps": 7320000,
+          "drive_intervals_ps": [
+            [
+              1896370000,
+              1903690000
+            ]
+          ]
+        },
+        "malformed": {
+          "can": {
+            "start_ps": 5286021875,
+            "end_ps": 5662021875,
+            "id": 291,
+            "data": 173,
+            "crc15": 28682,
+            "forwarded_bits": 42,
+            "ack": false,
+            "ack_slot_ps": [
+              5646021875,
+              5654021875
+            ],
+            "sample_ps": 5650021875
+          },
+          "lin": {
+            "start_ps": 3800015625,
+            "end_ps": 5570840625,
+            "pid": 210,
+            "reply": []
+          },
+          "smbus": {
+            "start_ps": 5172506250,
+            "end_ps": 5367506250,
+            "bytes": [
+              84,
+              145
+            ],
+            "command_ack": false,
+            "min_before_sample_ps": 17000000,
+            "min_after_sample_ps": 2563750,
+            "min_before_scl_rise_ps": 14500000,
+            "min_after_scl_fall_ps": 63750,
+            "read_handoff_release_ps": []
+          },
+          "transaction_overlap_ps": 81484375,
+          "drive_overlap_ps": 0,
+          "drive_intervals_ps": []
+        },
+        "recovery": {
+          "can": {
+            "start_ps": 9012021875,
+            "end_ps": 9412021875,
+            "id": 1855,
+            "data": 255,
+            "crc15": 32372,
+            "forwarded_bits": 42,
+            "ack": true,
+            "ack_slot_ps": [
+              9396021875,
+              9404021875
+            ],
+            "sample_ps": 9400021875,
+            "ack_low_ps": [
+              9396370000,
+              9403690000
+            ],
+            "before_sample_ps": 3651875,
+            "after_sample_ps": 3668125,
+            "leading_guard_ps": 348125,
+            "trailing_guard_ps": 331875
+          },
+          "lin": {
+            "start_ps": 7550015625,
+            "end_ps": 10918060000,
+            "pid": 97,
+            "reply": [
+              192,
+              93,
+              128
+            ],
+            "byte_starts_ps": [
+              9321330000,
+              9842170000,
+              10397310000
+            ],
+            "min_before_sample_ps": 26041667,
+            "min_after_sample_ps": 26011667
+          },
+          "smbus": {
+            "start_ps": 8922506250,
+            "end_ps": 9582506250,
+            "bytes": [
+              84,
+              126,
+              22,
+              77,
+              85,
+              20,
+              77
+            ],
+            "command_ack": true,
+            "min_before_sample_ps": 7376250,
+            "min_after_sample_ps": 2563750,
+            "min_before_scl_rise_ps": 4876250,
+            "min_after_scl_fall_ps": 63750,
+            "read_handoff_release_ps": [
+              40000
+            ]
+          },
+          "transaction_overlap_ps": 400000000,
+          "drive_overlap_ps": 7320000,
+          "drive_intervals_ps": [
+            [
+              9396370000,
+              9403690000
+            ]
+          ]
+        }
+      }
+    },
+    "can-first": {
+      "settled_count": 1495,
+      "settled_sha256": "04aedd8f4f6100352e4cb05348933e6c745bb9d4ba5cabad43e5df51695c31a7",
+      "rtl_rows": 1495,
+      "gate_rows": 1541,
+      "rtl_sha256": "37348388d9051be01ff37e742a4971cc88c45eb1db9e094ea173777a6cff5b27",
+      "gate_sha256": "ee54004bebef3cb2b0b9f84e2946685377aea3bf5c50af839c7699d1a9f2a455",
+      "stimulus_sha256": "c2219115e51b76ebd64ce57c9321c172df14f87de5f0407e7a845de0c01f4869",
+      "decoded": {
+        "valid": {
+          "can": {
+            "start_ps": 1410996875,
+            "end_ps": 1786996875,
+            "id": 291,
+            "data": 173,
+            "crc15": 28683,
+            "forwarded_bits": 42,
+            "ack": true,
+            "ack_slot_ps": [
+              1770996875,
+              1778996875
+            ],
+            "sample_ps": 1774996875,
+            "ack_low_ps": [
+              1771350000,
+              1778670000
+            ],
+            "before_sample_ps": 3646875,
+            "after_sample_ps": 3673125,
+            "leading_guard_ps": 353125,
+            "trailing_guard_ps": 326875
+          },
+          "lin": {
+            "start_ps": 70006250,
+            "end_ps": 3431060000,
+            "pid": 146,
+            "reply": [
+              60,
+              167,
+              137
+            ],
+            "byte_starts_ps": [
+              1841290000,
+              2362130000,
+              2910310000
+            ],
+            "min_before_sample_ps": 26041667,
+            "min_after_sample_ps": 26011667
+          },
+          "smbus": {
+            "start_ps": 1462509375,
+            "end_ps": 2122509375,
+            "bytes": [
+              84,
+              144,
+              174,
+              63,
+              85,
+              1,
+              63
+            ],
+            "command_ack": true,
+            "min_before_sample_ps": 7379375,
+            "min_after_sample_ps": 2560625,
+            "min_before_scl_rise_ps": 4879375,
+            "min_after_scl_fall_ps": 60625,
+            "read_handoff_release_ps": [
+              40000
+            ]
+          },
+          "transaction_overlap_ps": 324487500,
+          "drive_overlap_ps": 0,
+          "drive_intervals_ps": []
+        },
+        "malformed": {
+          "can": {
+            "start_ps": 5160996875,
+            "end_ps": 5536996875,
+            "id": 291,
+            "data": 173,
+            "crc15": 28682,
+            "forwarded_bits": 42,
+            "ack": false,
+            "ack_slot_ps": [
+              5520996875,
+              5528996875
+            ],
+            "sample_ps": 5524996875
+          },
+          "lin": {
+            "start_ps": 3820006250,
+            "end_ps": 5590831250,
+            "pid": 210,
+            "reply": []
+          },
+          "smbus": {
+            "start_ps": 5212509375,
+            "end_ps": 5407509375,
+            "bytes": [
+              84,
+              145
+            ],
+            "command_ack": false,
+            "min_before_sample_ps": 17000000,
+            "min_after_sample_ps": 2560625,
+            "min_before_scl_rise_ps": 14500000,
+            "min_after_scl_fall_ps": 60625,
+            "read_handoff_release_ps": []
+          },
+          "transaction_overlap_ps": 195000000,
+          "drive_overlap_ps": 0,
+          "drive_intervals_ps": []
+        },
+        "recovery": {
+          "can": {
+            "start_ps": 8886996875,
+            "end_ps": 9286996875,
+            "id": 1855,
+            "data": 255,
+            "crc15": 32372,
+            "forwarded_bits": 42,
+            "ack": true,
+            "ack_slot_ps": [
+              9270996875,
+              9278996875
+            ],
+            "sample_ps": 9274996875,
+            "ack_low_ps": [
+              9271350000,
+              9278670000
+            ],
+            "before_sample_ps": 3646875,
+            "after_sample_ps": 3673125,
+            "leading_guard_ps": 353125,
+            "trailing_guard_ps": 326875
+          },
+          "lin": {
+            "start_ps": 7570006250,
+            "end_ps": 10938040000,
+            "pid": 97,
+            "reply": [
+              192,
+              93,
+              128
+            ],
+            "byte_starts_ps": [
+              9341310000,
+              9862150000,
+              10417290000
+            ],
+            "min_before_sample_ps": 26041667,
+            "min_after_sample_ps": 26011667
+          },
+          "smbus": {
+            "start_ps": 8962509375,
+            "end_ps": 9622509375,
+            "bytes": [
+              84,
+              126,
+              22,
+              77,
+              85,
+              20,
+              77
+            ],
+            "command_ack": true,
+            "min_before_sample_ps": 7379375,
+            "min_after_sample_ps": 2560625,
+            "min_before_scl_rise_ps": 4879375,
+            "min_after_scl_fall_ps": 60625,
+            "read_handoff_release_ps": [
+              40000
+            ]
+          },
+          "transaction_overlap_ps": 324487500,
+          "drive_overlap_ps": 0,
+          "drive_intervals_ps": []
+        }
+      }
+    },
+    "lin-late": {
+      "settled_count": 1495,
+      "settled_sha256": "9006eed4e3a6ec01e6213e3f28863da9633f61f8baba180b1ea543536622b52b",
+      "rtl_rows": 1495,
+      "gate_rows": 1541,
+      "rtl_sha256": "3b7d4f18c7fe34dcae8c0cb4898945bba6913cd3ee7875bffee32516b7823763",
+      "gate_sha256": "d0d4622c33de50e5ee77debdf0a39f2245ecf46f97a63a34945e58a1823bffcb",
+      "stimulus_sha256": "82d53daa0f60c7e42cc900ebd1027364d2adb516b2eb6de03988b52fcbcd055d",
+      "decoded": {
+        "valid": {
+          "can": {
+            "start_ps": 1561009375,
+            "end_ps": 1937009375,
+            "id": 291,
+            "data": 173,
+            "crc15": 28683,
+            "forwarded_bits": 42,
+            "ack": true,
+            "ack_slot_ps": [
+              1921009375,
+              1929009375
+            ],
+            "sample_ps": 1925009375,
+            "ack_low_ps": [
+              1921350000,
+              1928670000
+            ],
+            "before_sample_ps": 3659375,
+            "after_sample_ps": 3660625,
+            "leading_guard_ps": 340625,
+            "trailing_guard_ps": 339375
+          },
+          "lin": {
+            "start_ps": 85018750,
+            "end_ps": 3446080000,
+            "pid": 146,
+            "reply": [
+              60,
+              167,
+              137
+            ],
+            "byte_starts_ps": [
+              1856310000,
+              2377150000,
+              2925330000
+            ],
+            "min_before_sample_ps": 26041667,
+            "min_after_sample_ps": 26011667
+          },
+          "smbus": {
+            "start_ps": 1407496875,
+            "end_ps": 2067496875,
+            "bytes": [
+              84,
+              144,
+              174,
+              63,
+              85,
+              1,
+              63
+            ],
+            "command_ack": true,
+            "min_before_sample_ps": 7366875,
+            "min_after_sample_ps": 2573125,
+            "min_before_scl_rise_ps": 4866875,
+            "min_after_scl_fall_ps": 73125,
+            "read_handoff_release_ps": [
+              40000
+            ]
+          },
+          "transaction_overlap_ps": 376000000,
+          "drive_overlap_ps": 7320000,
+          "drive_intervals_ps": [
+            [
+              1921350000,
+              1928670000
+            ]
+          ]
+        },
+        "malformed": {
+          "can": {
+            "start_ps": 5311009375,
+            "end_ps": 5687009375,
+            "id": 291,
+            "data": 173,
+            "crc15": 28682,
+            "forwarded_bits": 42,
+            "ack": false,
+            "ack_slot_ps": [
+              5671009375,
+              5679009375
+            ],
+            "sample_ps": 5675009375
+          },
+          "lin": {
+            "start_ps": 3835018750,
+            "end_ps": 5605843750,
+            "pid": 210,
+            "reply": []
+          },
+          "smbus": {
+            "start_ps": 5157496875,
+            "end_ps": 5352496875,
+            "bytes": [
+              84,
+              145
+            ],
+            "command_ack": false,
+            "min_before_sample_ps": 17000000,
+            "min_after_sample_ps": 2573125,
+            "min_before_scl_rise_ps": 14500000,
+            "min_after_scl_fall_ps": 73125,
+            "read_handoff_release_ps": []
+          },
+          "transaction_overlap_ps": 41487500,
+          "drive_overlap_ps": 0,
+          "drive_intervals_ps": []
+        },
+        "recovery": {
+          "can": {
+            "start_ps": 9037009375,
+            "end_ps": 9437009375,
+            "id": 1855,
+            "data": 255,
+            "crc15": 32372,
+            "forwarded_bits": 42,
+            "ack": true,
+            "ack_slot_ps": [
+              9421009375,
+              9429009375
+            ],
+            "sample_ps": 9425009375,
+            "ack_low_ps": [
+              9421350000,
+              9428670000
+            ],
+            "before_sample_ps": 3659375,
+            "after_sample_ps": 3660625,
+            "leading_guard_ps": 340625,
+            "trailing_guard_ps": 339375
+          },
+          "lin": {
+            "start_ps": 7585018750,
+            "end_ps": 10953060000,
+            "pid": 97,
+            "reply": [
+              192,
+              93,
+              128
+            ],
+            "byte_starts_ps": [
+              9356330000,
+              9877170000,
+              10432310000
+            ],
+            "min_before_sample_ps": 26041667,
+            "min_after_sample_ps": 26011667
+          },
+          "smbus": {
+            "start_ps": 8907496875,
+            "end_ps": 9567496875,
+            "bytes": [
+              84,
+              126,
+              22,
+              77,
+              85,
+              20,
+              77
+            ],
+            "command_ack": true,
+            "min_before_sample_ps": 7366875,
+            "min_after_sample_ps": 2573125,
+            "min_before_scl_rise_ps": 4866875,
+            "min_after_scl_fall_ps": 73125,
+            "read_handoff_release_ps": [
+              40000
+            ]
+          },
+          "transaction_overlap_ps": 400000000,
+          "drive_overlap_ps": 6240000,
+          "drive_intervals_ps": [
+            [
+              9421350000,
+              9427590000
+            ]
+          ]
+        }
+      }
+    },
+    "smb-late": {
+      "settled_count": 1495,
+      "settled_sha256": "7f3bd720eb281fe82d10162045bd7221f264895db575301bd0948b3ab21113f7",
+      "rtl_rows": 1495,
+      "gate_rows": 1541,
+      "rtl_sha256": "474ec871493f0c28c523892afd2c7fab10a0894502d821965e900a5c36e3324c",
+      "gate_sha256": "29e42e9084384bad5a733f13da7aa6015e557889712e33bf920aeac15c93e388",
+      "stimulus_sha256": "1e9c87285fff1d2e82aa314197262a9d67e50c932f423ca4d81e4870d37fccd1",
+      "decoded": {
+        "valid": {
+          "can": {
+            "start_ps": 1505981250,
+            "end_ps": 1881981250,
+            "id": 291,
+            "data": 173,
+            "crc15": 28683,
+            "forwarded_bits": 42,
+            "ack": true,
+            "ack_slot_ps": [
+              1865981250,
+              1873981250
+            ],
+            "sample_ps": 1869981250,
+            "ack_low_ps": [
+              1866330000,
+              1873650000
+            ],
+            "before_sample_ps": 3651250,
+            "after_sample_ps": 3668750,
+            "leading_guard_ps": 348750,
+            "trailing_guard_ps": 331250
+          },
+          "lin": {
+            "start_ps": 30006250,
+            "end_ps": 3391060000,
+            "pid": 146,
+            "reply": [
+              60,
+              167,
+              137
+            ],
+            "byte_starts_ps": [
+              1801290000,
+              2322130000,
+              2870310000
+            ],
+            "min_before_sample_ps": 26041667,
+            "min_after_sample_ps": 26011667
+          },
+          "smbus": {
+            "start_ps": 1560021875,
+            "end_ps": 2220021875,
+            "bytes": [
+              84,
+              144,
+              174,
+              63,
+              85,
+              1,
+              63
+            ],
+            "command_ack": true,
+            "min_before_sample_ps": 7371875,
+            "min_after_sample_ps": 2568125,
+            "min_before_scl_rise_ps": 4871875,
+            "min_after_scl_fall_ps": 68125,
+            "read_handoff_release_ps": [
+              40000
+            ]
+          },
+          "transaction_overlap_ps": 321959375,
+          "drive_overlap_ps": 0,
+          "drive_intervals_ps": []
+        },
+        "malformed": {
+          "can": {
+            "start_ps": 5255981250,
+            "end_ps": 5631981250,
+            "id": 291,
+            "data": 173,
+            "crc15": 28682,
+            "forwarded_bits": 42,
+            "ack": false,
+            "ack_slot_ps": [
+              5615981250,
+              5623981250
+            ],
+            "sample_ps": 5619981250
+          },
+          "lin": {
+            "start_ps": 3780006250,
+            "end_ps": 5550831250,
+            "pid": 210,
+            "reply": []
+          },
+          "smbus": {
+            "start_ps": 5310021875,
+            "end_ps": 5505021875,
+            "bytes": [
+              84,
+              145
+            ],
+            "command_ack": false,
+            "min_before_sample_ps": 17000000,
+            "min_after_sample_ps": 2568125,
+            "min_before_scl_rise_ps": 14500000,
+            "min_after_scl_fall_ps": 68125,
+            "read_handoff_release_ps": []
+          },
+          "transaction_overlap_ps": 195000000,
+          "drive_overlap_ps": 0,
+          "drive_intervals_ps": []
+        },
+        "recovery": {
+          "can": {
+            "start_ps": 8981981250,
+            "end_ps": 9381981250,
+            "id": 1855,
+            "data": 255,
+            "crc15": 32372,
+            "forwarded_bits": 42,
+            "ack": true,
+            "ack_slot_ps": [
+              9365981250,
+              9373981250
+            ],
+            "sample_ps": 9369981250,
+            "ack_low_ps": [
+              9366330000,
+              9373650000
+            ],
+            "before_sample_ps": 3651250,
+            "after_sample_ps": 3668750,
+            "leading_guard_ps": 348750,
+            "trailing_guard_ps": 331250
+          },
+          "lin": {
+            "start_ps": 7530006250,
+            "end_ps": 10898040000,
+            "pid": 97,
+            "reply": [
+              192,
+              93,
+              128
+            ],
+            "byte_starts_ps": [
+              9301310000,
+              9822150000,
+              10377290000
+            ],
+            "min_before_sample_ps": 26041667,
+            "min_after_sample_ps": 26011667
+          },
+          "smbus": {
+            "start_ps": 9060021875,
+            "end_ps": 9720021875,
+            "bytes": [
+              84,
+              126,
+              22,
+              77,
+              85,
+              20,
+              77
+            ],
+            "command_ack": true,
+            "min_before_sample_ps": 7371875,
+            "min_after_sample_ps": 2568125,
+            "min_before_scl_rise_ps": 4871875,
+            "min_after_scl_fall_ps": 68125,
+            "read_handoff_release_ps": [
+              40000
+            ]
+          },
+          "transaction_overlap_ps": 321959375,
+          "drive_overlap_ps": 0,
+          "drive_intervals_ps": []
+        }
+      }
+    }
+  },
+  "bridge": {
+    "matched_files": {
+      "healthy/e0.hex": "4a1c30170e361e5c46248fe04f829cba4d2461db38315b5345326ce3b09ec3e7",
+      "healthy/e1.hex": "99ecd95e4c85541afa96aac40712e5fd4087eedbe539552fce7b1869ed072ebc",
+      "healthy/e2.hex": "5ff31d6faf55624758f5e5f700e5bf04c8f0001482c589387c9605634b2c5c51",
+      "healthy/e3.hex": "cf0ba7f541ec6a42e747b00ff86bcd4b64a6d53d54af6d4c7c7764c6e2c8cbe4",
+      "healthy/pins.csv": "f4ae7886b7eb84bb18256b6adbdf551ef8c410c38baf02d4c6a9a70fd19b50dd",
+      "healthy/requests.hex": "31038a92cfa8fdb734bc55fbc84358297ffdbdd41cf19268338ffcfbfce11cec",
+      "stale/e0.hex": "366e0477d2fdf26d9b4d803ec260d55a99487103dad4bcf27676b9abf326005c",
+      "stale/e1.hex": "99ecd95e4c85541afa96aac40712e5fd4087eedbe539552fce7b1869ed072ebc",
+      "stale/e2.hex": "5ff31d6faf55624758f5e5f700e5bf04c8f0001482c589387c9605634b2c5c51",
+      "stale/e3.hex": "cf0ba7f541ec6a42e747b00ff86bcd4b64a6d53d54af6d4c7c7764c6e2c8cbe4",
+      "stale/pins.csv": "2fc20e3345a07e516779ab0ed878fb2e4a8a924a6d6a27fc7e47d469062e4766",
+      "stale/requests.hex": "31038a92cfa8fdb734bc55fbc84358297ffdbdd41cf19268338ffcfbfce11cec",
+      "wrong-address/e0.hex": "4a1c30170e361e5c46248fe04f829cba4d2461db38315b5345326ce3b09ec3e7",
+      "wrong-address/e1.hex": "99ecd95e4c85541afa96aac40712e5fd4087eedbe539552fce7b1869ed072ebc",
+      "wrong-address/e2.hex": "5ff31d6faf55624758f5e5f700e5bf04c8f0001482c589387c9605634b2c5c51",
+      "wrong-address/e3.hex": "60554540b5b3110a3955bcab78867c7dacad3e519e29895869e069c18eeae119",
+      "wrong-address/pins.csv": "b2ce0b748296401d132eb15bf61089d05fa9bd67f18e7732340b9734c6cabcf3",
+      "wrong-address/requests.hex": "31038a92cfa8fdb734bc55fbc84358297ffdbdd41cf19268338ffcfbfce11cec"
+    },
+    "image_words": {
+      "healthy": [
+        53,
+        72,
+        36,
+        29
+      ],
+      "stale": [
+        53,
+        72,
+        36,
+        29
+      ],
+      "wrong-address": [
+        53,
+        72,
+        36,
+        29
+      ]
+    },
+    "decoded": {
+      "healthy": {
+        "hx711_words": [
+          "923456",
+          "923456",
+          "923456",
+          "61c387",
+          "61c387",
+          "61c387",
+          "923456"
+        ],
+        "alarm_intervals_cycles": [],
+        "spi_requests": "c7 35 80 01 55 aa 00 96 ff 7f f0 0f 42 18",
+        "spi_crc": "5b 8b 89 07 ac 5f 00 eb f3 7a de 2d c9 48",
+        "uart_bytes": "c7 5b 35 8b 80 89 01 07 55 ac aa 5f 00 00 96 eb ff f3 7f 7a f0 de 0f 2d 42 c9 18 48",
+        "uart_mismatched_pairs": [],
+        "spi_reply_samples_during_alarm_and_uart_cycles": []
+      },
+      "stale": {
+        "hx711_words": [
+          "923456",
+          "923456",
+          "923456",
+          "923456",
+          "61c387",
+          "61c387",
+          "923456"
+        ],
+        "alarm_intervals_cycles": [
+          [
+            32386,
+            32629
+          ]
+        ],
+        "spi_requests": "c7 35 80 01 55 aa 00 96 ff 7f f0 0f 42 18",
+        "spi_crc": "5b 8b 89 07 ac 5f 00 eb f3 7a de 2d c9 48",
+        "uart_bytes": "c7 5b 35 8b 80 89 01 07 55 ac aa 5f 00 00 96 eb ff f3 7f 7a f0 de 0f 2d 42 c9 18 48",
+        "uart_mismatched_pairs": [],
+        "spi_reply_samples_during_alarm_and_uart_cycles": [
+          32428,
+          32478,
+          32528,
+          32578
+        ]
+      },
+      "wrong-address": {
+        "hx711_words": [
+          "923456",
+          "923456",
+          "923456",
+          "61c387",
+          "61c387",
+          "61c387",
+          "923456"
+        ],
+        "alarm_intervals_cycles": [],
+        "spi_requests": "c7 35 80 01 55 aa 00 96 ff 7f f0 0f 42 18",
+        "spi_crc": "5b 8b 89 07 ac 5f 00 eb f3 7a de 2d c9 48",
+        "uart_bytes": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+        "uart_mismatched_pairs": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "spi_reply_samples_during_alarm_and_uart_cycles": []
+      }
+    }
+  },
+  "modbus": {
+    "raw_capture_sha256": "3dc284b4451c47bd3f25655a2f4afafbcd5bc44fa198f8095c77fac23eadaa00",
+    "image_sha256": "a3721065331175efecef30fe0966a4fbb1ee02f3553e9276f21240ff3ad060d2",
+    "decoded": {
+      "suite": "counter",
+      "replies": 2,
+      "rejections": 1,
+      "rows": 176,
+      "controls": {
+        "TX edge": "counter-ff TX start/stop",
+        "pin ownership": "pin ownership"
+      },
+      "observed": [
+        {
+          "case": "counter-ff",
+          "rx": "11030123000176ac",
+          "tx": "11030200ff39c7",
+          "delay_ps": 2058263042
+        },
+        {
+          "case": "bad-counter-crc",
+          "rx": "11030123000176ad",
+          "tx": "",
+          "delay_ps": null
+        },
+        {
+          "case": "counter-carry",
+          "rx": "11030123000176ac",
+          "tx": "11030201007817",
+          "delay_ps": 2058239839
+        }
+      ]
+    }
+  },
+  "completed": true,
+  "jobs": {
+    "gates/aligned.json": 206.481,
+    "gates/bridge.json": 83.851,
+    "gates/can-first.json": 203.58,
+    "gates/fine-a.json": 210.396,
+    "gates/fine-b.json": 205.982,
+    "gates/lin-late.json": 203.216,
+    "gates/modbus.json": 470.594,
+    "gates/smb-late.json": 203.504,
+    "rtl/all.json": 38.858,
+    "rtl/bridge.json": 3.005,
+    "rtl/modbus.json": 14.097
+  }
+}

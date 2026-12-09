@@ -1,0 +1,38 @@
+{
+  "status": "fail",
+  "cases": [
+    {
+      "name": "invalid_assembly_before_io",
+      "rejected": 12
+    },
+    {
+      "name": "legacy_branch_encodings_preserved",
+      "encoding_comparisons": 640,
+      "limit": "Encoding check only; actual high-target executions follow."
+    },
+    {
+      "name": "jmp_and_loop_label70_execute",
+      "target": 70,
+      "shifted_value": 4,
+      "shifts": 3,
+      "pins": 4,
+      "oe": 4
+    },
+    {
+      "name": "jmp_label127_and_boundary_resume",
+      "target": 127,
+      "words": 128,
+      "resume_past127_faulted": true
+    }
+  ],
+  "isa_sha256": "64850d597b7c998670451751a33b7a062f7f9ec374b596290459d386cddad397",
+  "failure_observation": {
+    "pins": 0,
+    "oe": 0,
+    "expected_pins": 10,
+    "expected_oe": 15
+  },
+  "active_case": "jpin_p3_level0_actual0_target70",
+  "failure": "unexpected public pins/OE: {'ui': 23, 'uo': 101, 'pins': 16, 'oe': 0, 'external': 247}",
+  "exception_type": "AssertionError"
+}

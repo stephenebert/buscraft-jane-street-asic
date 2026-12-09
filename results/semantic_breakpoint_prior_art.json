@@ -1,0 +1,698 @@
+{
+  "schema": "protocol-semantic-breakpoint-prior-art-v1",
+  "record_kind": "Bounded primary-source research and preservation record; no novelty test or new simulation.",
+  "review_date_local": "2026-09-27",
+  "timezone": "America/Los_Angeles",
+  "recorded_at_utc": "2026-09-28T02:43:34.403250+00:00",
+  "base_revision": "11c0e22845c4691185b205d0500d2d1917e5bfb8",
+  "status": "completed_bounded_review",
+  "conclusion": {
+    "generic_method_new": false,
+    "universal_uniqueness": "not established",
+    "stronger_predecessor": "Mx (ICSE 2013)",
+    "contribution": "Time-aware peripheral disagreement breakpoint demonstrated against an authentic historical driver regression.",
+    "completed_equivalent_in_cited_peripheral_paths": "not located; no global absence inferred",
+    "exclusive_asic_capability_claimed": false,
+    "comparative_detection_or_productivity_advantage_claimed": false
+  },
+  "scope": [
+    "Primary-source comparison of generic output mediation, peripheral interception, I2C tools and public competition-like implementations.",
+    "Exact snapshots for the cited sources; API extension possibilities remain open.",
+    "No external systems built, hardware tested, authors contacted, SSH used, or numerical experiment rerun."
+  ],
+  "queries_recorded_from_root_search": [
+    "I2C emulator differential device models breakpoint select response clock stretching",
+    "\"peripheral\" \"models\" \"divergence\" debugging",
+    "\"I2C\" \"emulation\" \"breakpoint\"",
+    "site:corelis.com \"I2C Exerciser\" \"pdf\"",
+    "\"peripheral\" \"differential debugging\" models",
+    "\"I2C\" \"shadow\" \"emulator\" models",
+    "site:corelis.com \"I2C Exerciser\" filetype:pdf"
+  ],
+  "query_scope_note": "These are root search queries, not a complete transcript of delegated source navigation or an exhaustive search.",
+  "sources": [
+    {
+      "id": "mx-paper",
+      "repo": null,
+      "commit": null,
+      "upstream_path": null,
+      "url": "https://srg.doc.ic.ac.uk/files/papers/mx-icse-13.pdf",
+      "retrieved_at_utc": "2026-09-28T02:40:01.026097+00:00",
+      "local_snapshot": "mx-paper.pdf",
+      "sha256": "3e0a7153fb703096067871fd16ef840ad2eca16a3530cfeb0e952d4a692ebc64",
+      "bytes": 424384,
+      "status": "retrieved",
+      "inspection": {
+        "kind": "primary_paper",
+        "sections": [
+          "II, printed p. 613",
+          "IV-A/B, printed pp. 614-615"
+        ],
+        "finding": "Generic compare-before-effects, select/retire and continue predecessor; implementation not source-audited."
+      }
+    },
+    {
+      "id": "qemu-design",
+      "repo": "qemu/qemu",
+      "commit": "81ce3a87737aa50716c42db8886082d12783e0a1",
+      "upstream_path": "docs/system/qemu-colo.rst",
+      "url": "https://raw.githubusercontent.com/qemu/qemu/81ce3a87737aa50716c42db8886082d12783e0a1/docs/system/qemu-colo.rst",
+      "retrieved_at_utc": "2026-09-28T02:40:01.026464+00:00",
+      "local_snapshot": "qemu-design.rst",
+      "sha256": "50452893b988095264e1afc4a04e39327384eaf1778557870ebd84711370c23b",
+      "bytes": 19567,
+      "status": "retrieved",
+      "inspection": {
+        "kind": "implementation_documentation",
+        "lines": [
+          [
+            14,
+            39
+          ]
+        ],
+        "finding": "Common requests, output comparison and replication/checkpoint policy."
+      }
+    },
+    {
+      "id": "qemu-compare",
+      "repo": "qemu/qemu",
+      "commit": "81ce3a87737aa50716c42db8886082d12783e0a1",
+      "upstream_path": "net/colo-compare.c",
+      "url": "https://raw.githubusercontent.com/qemu/qemu/81ce3a87737aa50716c42db8886082d12783e0a1/net/colo-compare.c",
+      "retrieved_at_utc": "2026-09-28T02:40:01.026620+00:00",
+      "local_snapshot": "qemu-compare.c",
+      "sha256": "5e2d70024fe14250b39feff92a90b1beb7d49a92b25f3d58490c9fd4f94f2228",
+      "bytes": 45208,
+      "status": "retrieved",
+      "inspection": {
+        "kind": "implementation",
+        "lines": [
+          [
+            664,
+            694
+          ],
+          [
+            1329,
+            1348
+          ]
+        ],
+        "finding": "Differing response retained; checkpoint requested; flush sends primary and discards secondary."
+      }
+    },
+    {
+      "id": "facedancer-proxy",
+      "repo": "greatscottgadgets/facedancer",
+      "commit": "9f1298856e8ec6871cca995ded3076ab89dd72cd",
+      "upstream_path": "facedancer/proxy.py",
+      "url": "https://raw.githubusercontent.com/greatscottgadgets/facedancer/9f1298856e8ec6871cca995ded3076ab89dd72cd/facedancer/proxy.py",
+      "retrieved_at_utc": "2026-09-28T02:40:01.026741+00:00",
+      "local_snapshot": "facedancer-proxy.py",
+      "sha256": "517c22d1f960be1f9da5940e91802312559681070263330b4a15b291e94a6275",
+      "bytes": 16892,
+      "status": "retrieved",
+      "inspection": {
+        "kind": "implementation",
+        "lines": [
+          [
+            206,
+            252
+          ],
+          [
+            289,
+            325
+          ]
+        ],
+        "finding": "Filters run before forwarding actual USB responses."
+      }
+    },
+    {
+      "id": "facedancer-filter",
+      "repo": "greatscottgadgets/facedancer",
+      "commit": "9f1298856e8ec6871cca995ded3076ab89dd72cd",
+      "upstream_path": "facedancer/filters/base.py",
+      "url": "https://raw.githubusercontent.com/greatscottgadgets/facedancer/9f1298856e8ec6871cca995ded3076ab89dd72cd/facedancer/filters/base.py",
+      "retrieved_at_utc": "2026-09-28T02:40:01.213402+00:00",
+      "local_snapshot": "facedancer-filter.py",
+      "sha256": "955ba4474254e4789618044fbb8ab3e1076592170c53bcd66aa77d239c6a8c1a",
+      "bytes": 4873,
+      "status": "retrieved",
+      "inspection": {
+        "kind": "implementation",
+        "lines": [
+          [
+            95,
+            109
+          ]
+        ],
+        "finding": "Response transformation or suppression contract."
+      }
+    },
+    {
+      "id": "avatar2-forward",
+      "repo": "avatartwo/avatar2",
+      "commit": "56a90cfe738886236dcbc3653756bdbdec6aaf92",
+      "upstream_path": "avatar2/avatar2.py",
+      "url": "https://raw.githubusercontent.com/avatartwo/avatar2/56a90cfe738886236dcbc3653756bdbdec6aaf92/avatar2/avatar2.py",
+      "retrieved_at_utc": "2026-09-28T02:40:01.213496+00:00",
+      "local_snapshot": "avatar2-forward.py",
+      "sha256": "be17b29df13f7c8d883d624785ea02ffc818750011878197f28e2fd2d5b321b6",
+      "bytes": 21231,
+      "status": "retrieved",
+      "inspection": {
+        "kind": "implementation",
+        "lines": [
+          [
+            427,
+            472
+          ]
+        ],
+        "finding": "Peripheral/forwarded read produces value before response is sent."
+      }
+    },
+    {
+      "id": "avatar2-peripheral",
+      "repo": "avatartwo/avatar2",
+      "commit": "56a90cfe738886236dcbc3653756bdbdec6aaf92",
+      "upstream_path": "avatar2/peripherals/avatar_peripheral.py",
+      "url": "https://raw.githubusercontent.com/avatartwo/avatar2/56a90cfe738886236dcbc3653756bdbdec6aaf92/avatar2/peripherals/avatar_peripheral.py",
+      "retrieved_at_utc": "2026-09-28T02:40:01.276119+00:00",
+      "local_snapshot": "avatar2-peripheral.py",
+      "sha256": "04fdb718aa37b9939be5f18457f60ba4993bf34d42f355291245f56cecc2c61e",
+      "bytes": 3251,
+      "status": "retrieved",
+      "inspection": {
+        "kind": "implementation",
+        "lines": [
+          [
+            41,
+            94
+          ]
+        ],
+        "finding": "Python read/write callback dispatch."
+      }
+    },
+    {
+      "id": "avatar2-orchestrator",
+      "repo": "avatartwo/avatar2",
+      "commit": "56a90cfe738886236dcbc3653756bdbdec6aaf92",
+      "upstream_path": "avatar2/plugins/orchestrator.py",
+      "url": "https://raw.githubusercontent.com/avatartwo/avatar2/56a90cfe738886236dcbc3653756bdbdec6aaf92/avatar2/plugins/orchestrator.py",
+      "retrieved_at_utc": "2026-09-28T02:40:01.350792+00:00",
+      "local_snapshot": "avatar2-orchestrator.py",
+      "sha256": "dacd0605792d7a64e21c8e9d5f236406809916140881748e16407604372b542f",
+      "bytes": 5736,
+      "status": "retrieved",
+      "inspection": {
+        "kind": "implementation",
+        "lines": [
+          [
+            49,
+            83
+          ]
+        ],
+        "finding": "Breakpoint-driven target execution transfer."
+      }
+    },
+    {
+      "id": "renode-compare",
+      "repo": "renode/renode",
+      "commit": "c43b4d1d8d981d1fadcd17baab93f343b3826ba2",
+      "upstream_path": "tools/gdb_compare/gdb_compare.py",
+      "url": "https://raw.githubusercontent.com/renode/renode/c43b4d1d8d981d1fadcd17baab93f343b3826ba2/tools/gdb_compare/gdb_compare.py",
+      "retrieved_at_utc": "2026-09-28T02:40:01.385408+00:00",
+      "local_snapshot": "renode-compare.py",
+      "sha256": "afa571f4d746723be156bca6bbe6d486c1d32fb40186edaf67ee50eb9ceb70e6",
+      "bytes": 30055,
+      "status": "retrieved",
+      "inspection": {
+        "kind": "implementation",
+        "lines": [
+          [
+            516,
+            575
+          ],
+          [
+            608,
+            654
+          ]
+        ],
+        "finding": "Differential execution inspection and restart-based localization."
+      }
+    },
+    {
+      "id": "renode-hook",
+      "repo": "renode/renode-infrastructure",
+      "commit": "c47c11a68db3292e0c1c49bd48b4c5658af382c0",
+      "upstream_path": "src/Emulator/Main/Peripherals/Bus/Wrappers/ReadHookWrapper.cs",
+      "url": "https://raw.githubusercontent.com/renode/renode-infrastructure/c47c11a68db3292e0c1c49bd48b4c5658af382c0/src/Emulator/Main/Peripherals/Bus/Wrappers/ReadHookWrapper.cs",
+      "retrieved_at_utc": "2026-09-28T02:40:01.400803+00:00",
+      "local_snapshot": "renode-hook.cs",
+      "sha256": "18165572a5d8b3a5d987890a2ab1419ce5fb821fc69cc10516f274dbb0ca2dae",
+      "bytes": 1235,
+      "status": "retrieved",
+      "inspection": {
+        "kind": "implementation",
+        "lines": [
+          [
+            23,
+            30
+          ]
+        ],
+        "finding": "Read-value replacement hook."
+      }
+    },
+    {
+      "id": "tempo-firmware",
+      "repo": "satyaammu93/jane-street-asic-2026",
+      "commit": "65e0a742c1f91ac730c137afea5e154287267d67",
+      "upstream_path": "protocol_emulator/firmware/README.md",
+      "url": "https://raw.githubusercontent.com/satyaammu93/jane-street-asic-2026/65e0a742c1f91ac730c137afea5e154287267d67/protocol_emulator/firmware/README.md",
+      "retrieved_at_utc": "2026-09-28T02:40:01.416881+00:00",
+      "local_snapshot": "tempo-firmware.md",
+      "sha256": "54b15559ec88a9dfa7b42a4eec83568691a6d2a5a526258a5343b77ed2514264",
+      "bytes": 6628,
+      "status": "retrieved",
+      "inspection": {
+        "kind": "implementation_documentation",
+        "lines": [
+          [
+            69,
+            99
+          ]
+        ],
+        "finding": "I2C controller examples use SCL-low FIFO stalls."
+      }
+    },
+    {
+      "id": "tempo-core",
+      "repo": "satyaammu93/jane-street-asic-2026",
+      "commit": "65e0a742c1f91ac730c137afea5e154287267d67",
+      "upstream_path": "protocol_emulator/src/tempo_core.v",
+      "url": "https://raw.githubusercontent.com/satyaammu93/jane-street-asic-2026/65e0a742c1f91ac730c137afea5e154287267d67/protocol_emulator/src/tempo_core.v",
+      "retrieved_at_utc": "2026-09-28T02:40:01.585731+00:00",
+      "local_snapshot": "tempo-core.v",
+      "sha256": "bebf84addbd0ed6131f4051b37f2668e27a4d363a180b98699dd395591578447",
+      "bytes": 11018,
+      "status": "retrieved",
+      "inspection": {
+        "kind": "implementation",
+        "lines": [
+          [
+            56,
+            79
+          ],
+          [
+            122,
+            150
+          ]
+        ],
+        "finding": "Blocking instructions and advancing counter during stalls."
+      }
+    },
+    {
+      "id": "tempo-host",
+      "repo": "satyaammu93/jane-street-asic-2026",
+      "commit": "65e0a742c1f91ac730c137afea5e154287267d67",
+      "upstream_path": "protocol_emulator/software/host.py",
+      "url": "https://raw.githubusercontent.com/satyaammu93/jane-street-asic-2026/65e0a742c1f91ac730c137afea5e154287267d67/protocol_emulator/software/host.py",
+      "retrieved_at_utc": "2026-09-28T02:40:01.591512+00:00",
+      "local_snapshot": "tempo-host.py",
+      "sha256": "4dc6e660d9ed71317083fbbb593c59aefac00f254fe82d95eb22f71075791f2b",
+      "bytes": 3188,
+      "status": "retrieved",
+      "inspection": {
+        "kind": "implementation",
+        "lines": [
+          [
+            54,
+            74
+          ]
+        ],
+        "finding": "Host TX/RX and capture interface."
+      }
+    },
+    {
+      "id": "tempo-architecture",
+      "repo": "satyaammu93/jane-street-asic-2026",
+      "commit": "65e0a742c1f91ac730c137afea5e154287267d67",
+      "upstream_path": "protocol_emulator/docs/architecture.md",
+      "url": "https://raw.githubusercontent.com/satyaammu93/jane-street-asic-2026/65e0a742c1f91ac730c137afea5e154287267d67/protocol_emulator/docs/architecture.md",
+      "retrieved_at_utc": "2026-09-28T02:40:01.655517+00:00",
+      "local_snapshot": "tempo-architecture.md",
+      "sha256": "12ba38c8c696056549df11483033df05fe5c41b8aa5a8c8ed7205e1f3a9814d0",
+      "bytes": 9942,
+      "status": "retrieved",
+      "inspection": {
+        "kind": "implementation_documentation",
+        "lines": [
+          [
+            13,
+            20
+          ]
+        ],
+        "finding": "External stop/HALT releases pads; blocked running program retains outputs."
+      }
+    },
+    {
+      "id": "gp-pae-sequencer",
+      "repo": "sjrai007/gp_pae",
+      "commit": "621f4326131681d3d76320b83e9d14375961ce3a",
+      "upstream_path": "hardcaml/lib/sequencer.ml",
+      "url": "https://raw.githubusercontent.com/sjrai007/gp_pae/621f4326131681d3d76320b83e9d14375961ce3a/hardcaml/lib/sequencer.ml",
+      "retrieved_at_utc": "2026-09-28T02:40:01.788991+00:00",
+      "local_snapshot": "gp-pae-sequencer.ml",
+      "sha256": "0b7877acda0188e5a84e9ee200832e9a6f3e3e6feb670fe76c93346fbba7b320",
+      "bytes": 10914,
+      "status": "retrieved",
+      "inspection": {
+        "kind": "implementation",
+        "lines": [
+          [
+            124,
+            141
+          ],
+          [
+            244,
+            284
+          ]
+        ],
+        "finding": "Blocking host readiness/transfers and retained state; stopping releases directions."
+      }
+    },
+    {
+      "id": "gp-pae-design",
+      "repo": "sjrai007/gp_pae",
+      "commit": "621f4326131681d3d76320b83e9d14375961ce3a",
+      "upstream_path": "hardcaml/lib/protocols/DESIGN.md",
+      "url": "https://raw.githubusercontent.com/sjrai007/gp_pae/621f4326131681d3d76320b83e9d14375961ce3a/hardcaml/lib/protocols/DESIGN.md",
+      "retrieved_at_utc": "2026-09-28T02:40:01.801066+00:00",
+      "local_snapshot": "gp-pae-design.md",
+      "sha256": "799f1ae28e993fe9fee9276e44dac67898e1431363bb45b67dc3ce6250a6e48f",
+      "bytes": 36882,
+      "status": "retrieved",
+      "inspection": {
+        "kind": "design_documentation",
+        "lines": [
+          [
+            10,
+            12
+          ],
+          [
+            593,
+            593
+          ]
+        ],
+        "finding": "Protocol design explicitly not implemented; I2C design scope excludes read-direction/repeated START."
+      }
+    },
+    {
+      "id": "gremlin-i2c",
+      "repo": "Vedant817/ProtocolGremlin",
+      "commit": "79aa13f2610650bbae8e0f807b6ef5b644ec9daf",
+      "upstream_path": "tools/i2c_model.py",
+      "url": "https://raw.githubusercontent.com/Vedant817/ProtocolGremlin/79aa13f2610650bbae8e0f807b6ef5b644ec9daf/tools/i2c_model.py",
+      "retrieved_at_utc": "2026-09-28T02:40:01.839974+00:00",
+      "local_snapshot": "gremlin-i2c.py",
+      "sha256": "1c979a0a6b065c17ea0f4dfa9948eb3c9feb088805c62ada779a23b0527d7110",
+      "bytes": 25532,
+      "status": "retrieved",
+      "inspection": {
+        "kind": "reference_model_implementation",
+        "lines": [
+          [
+            537,
+            576
+          ],
+          [
+            617,
+            636
+          ]
+        ],
+        "finding": "Single stateful Python slave; drives its ACK while starting programmed stretch."
+      }
+    },
+    {
+      "id": "gremlin-pipeline",
+      "repo": "Vedant817/ProtocolGremlin",
+      "commit": "79aa13f2610650bbae8e0f807b6ef5b644ec9daf",
+      "upstream_path": "tools/pipeline_model.py",
+      "url": "https://raw.githubusercontent.com/Vedant817/ProtocolGremlin/79aa13f2610650bbae8e0f807b6ef5b644ec9daf/tools/pipeline_model.py",
+      "retrieved_at_utc": "2026-09-28T02:40:01.994517+00:00",
+      "local_snapshot": "gremlin-pipeline.py",
+      "sha256": "36b8bec18ce5c7a683a9a67ee98328bd69e09c6392909caf01a4ae13dc7fa1db",
+      "bytes": 11554,
+      "status": "retrieved",
+      "inspection": {
+        "kind": "reference_model_implementation",
+        "lines": [
+          [
+            5,
+            15
+          ],
+          [
+            26,
+            36
+          ]
+        ],
+        "finding": "Classification and transformed echo."
+      }
+    },
+    {
+      "id": "corelis-manual",
+      "url": "https://www.corelis.com/downloads/busanalyzers/CAS-1000-I2C-E-Users-Manual-Edition-15.pdf",
+      "local_snapshot": "corelis-edition15.pdf",
+      "sha256": "d4da0a48db0b00fd4f14c566ce63b1d1da72ce7c2dd02af6aab306fd6cb6d2a4",
+      "bytes": 13638286,
+      "retrieved_at_utc": "2026-09-28T02:34:59.154048+00:00",
+      "status": "retrieved",
+      "inspection": {
+        "kind": "vendor_manual",
+        "edition": "15, August 2021",
+        "printed_pages": [
+          253,
+          257,
+          267,
+          272
+        ],
+        "pdf_pages_1_based": [
+          269,
+          273,
+          283,
+          288
+        ],
+        "finding": "Master-script breakpoints, slave byte buffer, no running-slave pause in that UI, programmed byte-position/duration stretch."
+      }
+    },
+    {
+      "repo": "aegion-dynamic/mimic-docs",
+      "commit": "18fb178f3f4cb3d3129f4ce68959b1c04b162408",
+      "upstream_path": "Mimic-Docs/src/I2C_TIMING.md",
+      "url": "https://raw.githubusercontent.com/aegion-dynamic/mimic-docs/18fb178f3f4cb3d3129f4ce68959b1c04b162408/Mimic-Docs/src/I2C_TIMING.md",
+      "sha256": "e935d73f9bc64e48f8d296bfed5322d9cd7ed6228e66e899838e9ca351478364",
+      "bytes": 832,
+      "id": "mimic-I2C_TIMING",
+      "local_snapshot": "mimic-I2C_TIMING.md",
+      "status": "retrieved",
+      "inspection": {
+        "kind": "documentation_only",
+        "sections": [
+          "complete retrieved Markdown document"
+        ],
+        "finding": "Adjacent documented facilities only; underlying firmware/engine not implementation-audited."
+      }
+    },
+    {
+      "repo": "aegion-dynamic/mimic-docs",
+      "commit": "18fb178f3f4cb3d3129f4ce68959b1c04b162408",
+      "upstream_path": "Mimic-Docs/src/HIL_SYNC.md",
+      "url": "https://raw.githubusercontent.com/aegion-dynamic/mimic-docs/18fb178f3f4cb3d3129f4ce68959b1c04b162408/Mimic-Docs/src/HIL_SYNC.md",
+      "sha256": "58f4780e71332a945805370c6ecd2aa0819ed413d50562ed588c4cf4c4ad674b",
+      "bytes": 1062,
+      "id": "mimic-HIL_SYNC",
+      "local_snapshot": "mimic-HIL_SYNC.md",
+      "status": "retrieved",
+      "inspection": {
+        "kind": "documentation_only",
+        "sections": [
+          "complete retrieved Markdown document"
+        ],
+        "finding": "Adjacent documented facilities only; underlying firmware/engine not implementation-audited."
+      }
+    },
+    {
+      "repo": "aegion-dynamic/mimic-docs",
+      "commit": "18fb178f3f4cb3d3129f4ce68959b1c04b162408",
+      "upstream_path": "Mimic-Docs/src/SENSOR_BASE.md",
+      "url": "https://raw.githubusercontent.com/aegion-dynamic/mimic-docs/18fb178f3f4cb3d3129f4ce68959b1c04b162408/Mimic-Docs/src/SENSOR_BASE.md",
+      "sha256": "02103fc76918f4a744b232084a2bdb999598c6834bf4cae8cf5b1cfe5bcfc411",
+      "bytes": 1358,
+      "id": "mimic-SENSOR_BASE",
+      "local_snapshot": "mimic-SENSOR_BASE.md",
+      "status": "retrieved",
+      "inspection": {
+        "kind": "documentation_only",
+        "sections": [
+          "complete retrieved Markdown document"
+        ],
+        "finding": "Adjacent documented facilities only; underlying firmware/engine not implementation-audited."
+      }
+    },
+    {
+      "repo": "w1ne/labwired-core",
+      "commit": "b11803c5bb605547a82ea6e812f475300c7dd707",
+      "upstream_path": "docs/golden_reference.md",
+      "url": "https://raw.githubusercontent.com/w1ne/labwired-core/b11803c5bb605547a82ea6e812f475300c7dd707/docs/golden_reference.md",
+      "sha256": "4c357c6a18b0b3de986308ae5b7cf670a12d45f29f329a79001106495583c757",
+      "bytes": 4876,
+      "id": "labwired-golden_reference",
+      "local_snapshot": "labwired-golden_reference.md",
+      "status": "retrieved",
+      "inspection": {
+        "kind": "documentation_only",
+        "sections": [
+          "complete retrieved Markdown document"
+        ],
+        "finding": "Adjacent documented facilities only; underlying firmware/engine not implementation-audited."
+      }
+    }
+  ],
+  "unavailable": [
+    {
+      "repo": "sheehanmunim/bitloom",
+      "attempted_urls": [
+        "https://api.github.com/repos/sheehanmunim/bitloom",
+        "https://github.com/sheehanmunim/bitloom"
+      ],
+      "observed_http_status": 404,
+      "historical_readme_commit": "30389e529ee6177781e8bd4e583f9d15afb962ac",
+      "limit": "Current HEAD and implementation not verified; historical cached README only, not counted as current comparison."
+    }
+  ],
+  "related_previously_reviewed_sources": {
+    "shadow": "https://srg.doc.ic.ac.uk/files/papers/shadow-icse-16.pdf",
+    "rp2040": "https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf",
+    "promira": "https://www.totalphase.com/support/articles/213706178-promira-serial-platform-i2c-spi-active-user-manual/",
+    "scope": "Historical review retained; not part of the newly hashed source set."
+  },
+  "snapshot_directory": "build/semantic-originality-review-20260927",
+  "redistribution": "Snapshots and vendor PDFs remain local ignored research data; manifest records references and hashes, not upstream file contents.",
+  "existing_project_evidence": {
+    "experiment_revision": "6ee173cb22b099a3a3789321c1caa3081d89fb2b",
+    "raw_report_sha256": "ce8577c70ca9abac69de0e2d2d71b324e5a3c5bdb490ea7fd6fcbb10ca82beea",
+    "file_sha256": {
+      "results/eeprom_breakpoint.json": "60a2b27b042f3f791d6da95c621c4c8539ed3edfdb07dd04c8d10fb0d0432ec0",
+      "experiments/eeprom_breakpoint.py": "b3e786b8df36efbb1b5d49f4614369cce2cc2a8e571ae20082d39069569545d3",
+      "test/test_eeprom_breakpoint.py": "687c60a83d871fa8489ef5e1db0874b429bba03e9a56f33682e202e22e2789c8",
+      "tools/audit_eeprom_driver_source.py": "468e4dfdac2eb04690dc78507c7699b61805f2c8bdc0a25e784d3c6b3e4144a8",
+      "tools/audit_eeprom_breakpoint_traces.py": "c8d71d7d8c012591db96522d4e80afbfb52e29bacc57454c9aae96ca04b4e254"
+    },
+    "aggregate": {
+      "primary_cases": 12,
+      "controls": 6,
+      "paired_baseline_matches": 8,
+      "firmware_words": 58,
+      "completed_driver_invocations": 16,
+      "expected_native_driver_errors": 4,
+      "expected_rejections": 2,
+      "minimum_sda_setup_clocks": 7,
+      "minimum_target_sda_hold_clocks": 6,
+      "maximum_driver_invocation_clocks": 121471
+    },
+    "interpretation": "Existing passing cases support bounded correctness and causal explanation; ordinary fixed-model baselines find the same bug."
+  },
+  "preserved_file_sha256": {
+    "src/project.v": "0219e0b86b9f9b606421147f8954c1590280523e5dc7bb503e81b0ba85f6d1d8",
+    "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+    "src/config.json": "e9634783359ff3dd48a2e118a394484157dd53ccaa1551fd1de5db920c2d9bf1",
+    "tools/check_physical_reports.py": "567e2b31d7c4af9064cb89e3512d223e6fa0c357fe0f78402d90c9d2bbbfa8f4",
+    ".github/workflows/gds.yaml": "48b3639e38518bb101d83acd8b5243a19298385ab41675498537ac891310d2c4",
+    "info.yaml": "0e69e88168efad00f47f2e6e749cea9c8aea3dac2440b91b63474e4e60cdb3a4",
+    "experiments/zephyr_i2c_source.py": "4c3d25424ed12c1050ab58b98d1fcb24cdeafab3a0365389cbf5122322712c48",
+    "results/i2c_target_checks.json": "4541846d803de7252b39524d2708d3a95febd1d892afbd3a8daae59b1e0b3b65",
+    "test/test_i2c_target.py": "ee4a374a3d09b31ed7be733a2f85cf1b02afe78e3d79fbb7ea3a90f7954d1c28",
+    "tools/check_i2c_target.py": "cc1f0ec5d45fa06edc75b2134b002a50939f9d12c1c7701da520f796d052caf8",
+    "tools/i2c_target_program.py": "504c493086ed6f3209e9b5964a36db4abeefce0b132b7361fce231e20fe67d31"
+  },
+  "preserved_prior_result_sha256": {
+    "results/affine_population.json": "f954e20ea862e06c2b1aa503c80905af41b14d7335799ec68c96932da1f53307",
+    "results/byte_population_checks.json": "2a5e06d216ac9dc4f21a788747e7dfc4cd2f49b0ed241f6f3df5e672c18e8966",
+    "results/byte_population_mapping.json": "f071b173e6043e8b5f03aebd86694bae5d314fe34d3071eb9bba103f1c0eb7ef",
+    "results/byte_population_timing.json": "4f56af0b994eaa968651a813e439e97fcb517ec880bdb25548a49ad798a20198",
+    "results/c_host_rtl.json": "5b12a8937231d7cb8451872e651dcf185e89d21beb4484b989b11954a998b10a",
+    "results/device_comparison.json": "23b7734b2811db6f6d28a356bfb6e0079f5c6ca53addd84542330581284b6240",
+    "results/device_pin_gate.json": "7a5869b3372291d98b6624664c6cd352b64a239a1ff2643a6bf94f7a0ea9a128",
+    "results/eeprom_breakpoint.json": "60a2b27b042f3f791d6da95c621c4c8539ed3edfdb07dd04c8d10fb0d0432ec0",
+    "results/fanout_repair_flow.json": "e24e4a96af9993022e473c574510f392e733f96f8a36da979ec48717f2a6c075",
+    "results/firmware_capability_gate.json": "5c509d7ea5fdd384d117eb74f544421a45c76302304f1764cd625ba1e1854530",
+    "results/frontier_capacity_gate.json": "9de1c34344c9a4d4c894e81e03df07b7ee950565928f02a4bb58b6cf4baeb63d",
+    "results/frontier_capacity_witness.json": "aacd0edab891c0fef78c94ba8061066d35f284077ec5f82e4a65aab1b5cef609",
+    "results/frontier_readout_gate.json": "f0792be8f4d507b85ea8ecd6103a63b461de82b605c57e19ab0c019c69b99d06",
+    "results/gate_protocol_local.json": "023bba622ddbdea434760b883681a6551fb5a5dc5f8ad2136b7518c401d867c0",
+    "results/gate_timing.json": "86eb703a8959ac9af298c015730f70ce6d21fdcdfa037a35110d5527cb4a192e",
+    "results/gate_timing_rtl_controls.json": "5f890785d0e235b92aad0b393e1162fd859af1136669fccfc9712618afcc84a5",
+    "results/generated_driver_regressions.json": "76878e7077bdecaf12e1bb4350220d229a3cc2cf06b0d836aa03ba21c1dc2139",
+    "results/hardware_demo_preparation.json": "f300ba5fb5fed69b636bb900682327e041dbf422dea03e6191f1e51790346a8f",
+    "results/mlxbf_address_regression.json": "3f3e110fcdf4b1beb6ffce2f2ef6ba8c337cdd9a46d28d7d819c7ab5185081ae",
+    "results/physical_closure_ci.json": "6fa3e6afbd07cb53dfd6b47327b517a0bdd3ac73524e14e75ffb3a494fb8def8",
+    "results/physical_closure_local.json": "98666cbf66fe0183ceae1f08ab2a1a17da3206a4a3c9aca3104133a84a9f8a89",
+    "results/population_recovery_gate.json": "89fa627c6cdd01a283aad2c194343232e4095075a49620aab39c180d76fd9a2e",
+    "results/precheck_connectivity_diagnostic.json": "594450dc54b72bacef17f271f13e3dd0e44558aaee46551c5846550d8d3574f2",
+    "results/programmable_io_area.json": "6b01fc84512e99c39f4799cf1668affd6b5d62fc6cd0a6b0dd3161d014ab295c",
+    "results/programmable_io_checks.json": "7064ac8c609eb184c74993e041ab69c6b5c2fe4b2243b94438778e8ce05a80ce",
+    "results/programmable_io_initial_physical.json": "35e0bdcca725ee6df1333e84eab2da3d87fac11f915172b81b52283f600c084a",
+    "results/release_audit.json": "a5a40993a4c155eb15a1272ba3a947b3bb063c2367e87bbc05bb732ede0eed36",
+    "results/reviewer_package.json": "3160bb44f188950c4a9894a504ac6459baa08f013ee59b035d0c318a620ee647",
+    "results/route_length_repair_flow.json": "5af8d389000f9a789c34355f239a91e5e1818e16aa6d7e7b4f043038cef214b9",
+    "results/route_repair_ci_checks.json": "dfd5a38545d40f5af9bb73b129a42e638b7884ffa60b12d794abfcabb5d0479c",
+    "results/rtl_mutations.json": "1cce255ada5c903754b913d4b8ba3a72d8b09a5dd56919ea75d833a18fe172ee",
+    "results/semantic_breakpoint.json": "611fde5a0d62cb68e8f1019dc90f69ea2bb309e725a70a788f19cb811ee64b0c",
+    "results/serial_origin_audit.json": "9a80cd95661eefae6408ed833f10a820cd038774915154989ebf4fddb88e9484",
+    "results/serial_origin_gate.json": "90e450f25e25ebc72043ea733557215e46c4090b3f874b3feb1eee42c993a90b",
+    "results/shared_pin_irq.json": "11387e5120d342967b9fe27c0819fcef6dfe3350017a944092dfd1063764a81e",
+    "results/spi_capability_gate.json": "a22ee19cada44aa6b3f3913115647ad1b4d947cb85af254baf23496ed869f13c",
+    "results/spi_datasheet.json": "d21049754c2c63e9268fdac228a885eab80e7969a800c4f4c5c8d8287a5b03a8",
+    "results/spi_g6_capability.json": "e053e170395c96e36bdad7a749ac4f9c772d3c10eac3f0bb8d8cac444c007665",
+    "results/spi_timing_contract.json": "310d1cb06a6ed98ca64865596b970ad79ffd7409812e20c3f07b5981e5b64003",
+    "results/stream_editor_gate.json": "0d9c1ec76c7b52e1bf3a198adde8a214263c31ef1ab303f3b171f87d05f67be1",
+    "results/submission_demo.json": "a15b8de74ab433a75707c8539a53b0279f8cb3f96ca96cba48bf9800d53df2ea",
+    "results/submission_demo_datasheet_labels.json": "f5f3872df734d0f35e42aa485d4607e11020ab12acffd7c9c546b81887a24d60",
+    "results/timing_baseline_controls.json": "55a09d3e1952c872bd75a695e66dce19ead0c704f6a865ba4a4ac183c80ad8c0",
+    "results/timing_comparison.json": "3f32c585478d40baaa0a3e1e5d2fb3223f1df2c15c6995c726fd47a3b50837de",
+    "results/timing_comparison_route_repair.json": "72c6059bb20288593540acb56daf593b9b50ced88154cd0fc35d124fc0dd2a92",
+    "results/timing_toolchain.json": "4ba610e86898f2b704799042eb3a7999752728a45bd240dde1bca87f0773466f",
+    "results/tmp117_compact_replay.json": "9f5803673b66dedb4dc5a8a15cb75f1359fc30075d699d3741776791e360a0b4",
+    "results/tmp117_conventional_area.json": "5dd7f6d936a445865bfd0fd7b9ab9e56dcc21f1ecce93e5f0ac475f255185a32",
+    "results/tmp117_conventional_rtl.json": "fe6628266905b6cdc0b8eef08fae33c566515d053ce351a14886afe0277fb7ff",
+    "results/tmp117_core_probe.json": "6ab6c770683a0674f1378b26a26ce90cc5f7f6454990c1225da258c383679083",
+    "results/tmp117_event_race.json": "288331f234846f3334567883939367da39de5b26b2278139667d5a6a5b8086b8",
+    "results/tmp117_isa_attempt.json": "bc1e673a2bb1cafb243cd4b4251a255635c2a0854ef9f6fb0864ac7c043fcc63",
+    "results/tmp117_isa_compact.json": "de7dc6aa5fe93208ef738b9fd359727645f8914fa29d330f744f61ed13c15d76",
+    "results/tmp117_isa_replay.json": "5629a6b5441cc0ad09651266e2489610261cded6cb265db4889f909ecf326beb",
+    "results/tmp117_lifecycle_attempt.json": "bdcfea6576d068e56c489d95591bb8becdff3235669c613de9b03e27b0ae7250",
+    "results/tmp117_long_timer_probe.json": "a6faa7eb89022ef011324f7163a22369fff609928a032e6d0965cd0d37cf15aa",
+    "results/tmp117_pin_gate.json": "cd6644b4cfb342e6f66d8c9d7022649b7a6ac7af766207cef47af19f0f2cb1fa",
+    "results/tmp117_read_clear.json": "0cde95ead908b8bdc1f656428d1b90439c869e7ab97efb7d2a31b5367f98409f",
+    "results/tmp117_sensor_gate.json": "fee234a06a529d3a5f22e55c95b400fcfce48db14e0e13ffb5338e0fab077a43",
+    "results/transaction_breakpoint.json": "ac086cbea826f11649133d712a49c0bb71e77d39efb86733c234bbb19039d3a8",
+    "results/uart_baseline_area.json": "10b6c54b3a36f423ea38d10967830190e14c0a839df5bb793f733b101b177be7",
+    "results/uart_baseline_initial_physical.json": "2ebc366893783802ad399f631d291cd9a02ac1cd06cfe44e849aa37f590f8425",
+    "results/uart_baseline_physical.json": "440ebb5447bf66108caa32e079fd5355f11cea07a2709ca14d8bfd0d6e016213",
+    "results/uart_ft232r.json": "3e08b6b203987841f3d162536c9204ab638685c60e45dec9abcf6785e301c5fc",
+    "results/uart_ft232r_testing.json": "861600dc59d0191b78e78b21440adaeb8ce634d80f0ee0e42833bfc18d6711d1",
+    "results/workflow_comparison.json": "14282a9e3c8d019eeb55e13d45b983eb103ab636c4757ac08492873e13c8441f",
+    "results/zephyr_i2c_regression.json": "6a5e4412f343a5ec8e2b84ae603312d265d3680452521466ac68923fde632a92"
+  },
+  "verification": {
+    "retrieved_snapshots_hashed": 23,
+    "protected_files_unchanged": 11,
+    "prior_tracked_results_unchanged": 67,
+    "source_line_ranges_valid": true
+  },
+  "limitations": [
+    "No exhaustive repository, literature or patent search.",
+    "Missing behavior from cited paths does not establish inability or global absence.",
+    "Mx was paper-reviewed, not implementation-audited.",
+    "MIMIC and LabWired entries are documentation-only observations.",
+    "Existing digital demonstration uses scripted choice, assisted framing and bounded timing; physical behavior and productivity remain unmeasured."
+  ]
+}

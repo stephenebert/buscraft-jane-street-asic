@@ -1,0 +1,225 @@
+{
+  "candidate_promoted": true,
+  "hardware_accessed": false,
+  "hardware_purchased": false,
+  "helper_cases": 14,
+  "hosted_ci": {
+    "inspected_commit": "c7e240f62656b7a174de933cca656bd76f139e52",
+    "path": "results/reset_integration_ci.json",
+    "sha256": "d23a3850be5926d0b70d835d296f8ef0e83d34987f020eb16074bf8c6c0794dd",
+    "status": "blocked_before_execution"
+  },
+  "instruction_core_changed": false,
+  "limitations": [
+    "Local digital and layout evidence; no manufactured-chip or physical-board measurement.",
+    "Recovery/removal under recorded reset input delay, not a phase-unrestricted metastability guarantee.",
+    "REQ=0, board ownership, two release edges, checked loading and explicit START remain required.",
+    "Final shuttle integration, public release and entry submission remain separate.",
+    "No novelty or competition-selection promise.",
+    "Inspected hosted test/GDS/mutation jobs did not execute because GitHub reports an account payment or spending-limit restriction; successful hosted execution remains pending."
+  ],
+  "physical_flow_repeated_for_source_path_change": false,
+  "physical_inputs_match_qualified_candidate": true,
+  "post_test_changes": "README historical-evidence correction, completed-result documentation/records, independent archive review binding and hosted-CI inspection only; executable reviewer inputs unchanged.",
+  "preservation": {
+    "baseline_file_count": 551,
+    "baseline_sha256": "101c813ac013912dce93e90a82050ce31a32266c2068d726e3d3379e1e0c4cba",
+    "changed_existing_files": {
+      ".github/workflows/test.yaml": {
+        "after": "98a81790223cfa72a5609bbe0cd4759d1da94d49be347e632851cffc4368ca7f",
+        "before": "e66577787f4dee33b3fe4247e8fbadd4e3554999160556588e3c6453c63631ef"
+      },
+      "README.md": {
+        "after": "b97c5d986c1eaf53ba38f1c68f2072e17da3c1cb7223eb5a1306d59b94871086",
+        "before": "e409f4ec629396e78959bcb22fe6c7baf3155c353523c121dce1726db0187fe6"
+      },
+      "demo/asic-startup/README.md": {
+        "after": "bacc765003132f80870f0cc37b2461b7b5abfea54887a58e4e58bbb0303957e3",
+        "before": "65433151997baa70c39497a439ce50b06b072142b6d0ae388c4b8b4dd22c1e11"
+      },
+      "demo/asic-startup/startup.py": {
+        "after": "bc1cd147002b1b5557b3bc6ef19ba7594d311c5507a4ced04126e7f5a428862d",
+        "before": "20605313a604ffa110009accd650697f286ba8e9a84b586cc20d7cbc68c8d8b9"
+      },
+      "demo/asic-startup/test_startup.py": {
+        "after": "d2644bee58316e541bcf16d8a9e40e4ab48bfd9490b509efde2ed68a09875295",
+        "before": "82064e7343a343262aa860d56b84957718297229347174ac7a83fb9f63d007cb"
+      },
+      "demo/eeprom-breakpoint/build_page.py": {
+        "after": "9ad84ccee6c853c2e0cf4a1d02f37f196b8ab0f4554d8be42af6afe1eeab08fe",
+        "before": "b9bac88f8b018974942f89f0f6884744138bf520a559796039b53aebbcc10259"
+      },
+      "docs/asic-reset-interface.md": {
+        "after": "14148e394c4edb0829600839cf1fc48bc4e5b00547be6e7da57f73576d66c6b5",
+        "before": "3222fbaf25df9484d38583f990541047109fb626ec5258805edf8b374e32c5d7"
+      },
+      "docs/competition-readiness.md": {
+        "after": "98e4e8ee1e81542ea8ae353e7ffbe1d7d167a8f59cf56e990ee8a052399fd18e",
+        "before": "2bc660643858734498fbb47c098d6acc064768575baa94fa6247201c95935316"
+      },
+      "docs/info.md": {
+        "after": "6169e1e1100b3b2f8f0b54c80dcc8a31d4e480ae7f58db94214f848168b46023",
+        "before": "34ca15bdf6bdae5a15288652ccb54390dbbb6d67bbeb3c640232ce46523e73da"
+      },
+      "docs/programmable-io.md": {
+        "after": "5c51a8e60e192e57bfd6fc58f54d313d68679d3a6736618932d21b2086843e1d",
+        "before": "f7c3fe88d78b4370e90640143acf78ce60c5fd134bee911127f61c54531f7ab8"
+      },
+      "docs/submission-contribution.md": {
+        "after": "a4c9a78cfc81df3bddb3b946b44391a81ac9119d57d1277bf9ee454b2fca34ba",
+        "before": "d02fa193fd6480fc3b944bfdb943b15405de1af1dcbec3a052888f2ce9768357"
+      },
+      "experiments/rtl/spi_capability_tb.v": {
+        "after": "c426712da004fb0db4f0957a5acd35b70263f0cf4df3b77c215e4f2914e9af5c",
+        "before": "0d955017aef73bbae3da94201097ed36751b42622c97c2d2b3ccc0fdf2f86bbe"
+      },
+      "src/project.v": {
+        "after": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c",
+        "before": "0219e0b86b9f9b606421147f8954c1590280523e5dc7bb503e81b0ba85f6d1d8"
+      },
+      "test/README.md": {
+        "after": "fe8bfc08dabbdf666eb67d66ace7372636a00fccc3834008924b7e60f0cd036b",
+        "before": "2224da51a2bf650fa082f81e86a4e2008b22b993847260a17bc32e80abf054a1"
+      },
+      "test/rtl_mutations.json": {
+        "after": "0d180f61a143e1041c596aacb36efe261e2e5e4e475f32a00c1347478851c956",
+        "before": "b7dbbb7dc4df5ff713913bba49c3dcdff4a0ddf695134edbd7c6327334fe42e6"
+      },
+      "test/test_programmable_output.py": {
+        "after": "8cbcb2ce30e0adc11169c13f26fe96317df033ac67530716dfc3e5308b0346b6",
+        "before": "ecdc61a6e0a7bcda484a41c68ac3ad11b19184766434047f989ff6fb320afd76"
+      }
+    },
+    "historical_results_unchanged": true,
+    "unchanged_existing_files": 535,
+    "unrelated_work_unchanged": true
+  },
+  "production_top_sha256": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c",
+  "public_release_performed": false,
+  "qualification_commit": "25e5c3e921c143291704d2bf7df807c4a6b8289f",
+  "qualification_evidence_archive_record": {
+    "path": "results/reset_qualification_evidence.json",
+    "sha256": "3906419588bf7069e9d7a7917a13f7614180a062e0f05de7652415a7ac601c8b"
+  },
+  "qualification_record_sha256": "ce53ef8399607515fa46b254e5788dacc85fff7c1a67d856dcb2fa6815343354",
+  "recorded_date": "2026-09-28",
+  "reports": {
+    "build/reset-integration-01/independent-final-review.json": "846de97ba0694dd128873ae1ee6ff6d2c2c3a23ccfc56ccc1df8b4cfb5524e15",
+    "build/reset-integration-01/readme-evidence-correction.json": "3fbd11848834c859369daf23e17da049edd50eeb62b77f40bcb8a276d6546fe5",
+    "build/reset-integration-01/ready-for-integration.json": "6aa8e16b52e3270ce5769a47deda5a67194aaefeb75176884a3f878a4fcd0ee4",
+    "build/reset-integration-01/reviewer-audit.json": "6832bbd1bc049dfa22d29af6a8e562b4fe650d51234263b6e8c68e910410b171",
+    "build/reset-integration-01/source-proposal.json": "7b516fcd5a96c13a58fb49fff9588c562fd41615b2eb269d8e3a53f6754dcbb8",
+    "build/reset-integration-01/trial/build/legacy-spi-startup/report.json": "895caeb3c3dfae0f0bfbc8478f3127197e717f2668f851d426ced60788993788",
+    "build/reset-integration-01/validation-resumed/report.json": "9c7912470c038fd89e3b7dd3e85b4f416cb7f84d3ae5f2c16f0d45818aac7e0a",
+    "build/reset-integration-helper-01/report.json": "a9ae862f975b3231a33f759f1c1d203477bfbe64798ac2b00b7c97d52f48298a",
+    "build/reset-qualification-evidence-review-01/report.json": "60e5211f4cc8d6dab8a0a75a21e6922ecf3c2659006120b311ba55244242be33",
+    "build/reset-reviewer-01/result/report.json": "832dd1a35b9fa88ec356e2da2605bb22b3200f7e2df80bcab3efffd8e8ef3f65"
+  },
+  "reviewer": {
+    "comparison_report": "build/reviewer-eeprom-container-03/result/report.json",
+    "comparison_report_sha256": "5c020e4d51e76000e29e9f9f3dda6efe3ecdb263a497a7a0f654b5983c9bc490",
+    "current_viewer_identity_verified": true,
+    "eeprom_byte_identical_traces": 18,
+    "environment": {
+      "eeprom_icarus_bin": "/opt/reviewer/icarus-bin",
+      "eeprom_source_cache": "/opt/reviewer/eeprom-sources",
+      "host_venv_absent": true,
+      "image_id": "sha256:1b4f09437ff5faf6971f4a226018a885865dfd6188e0e9a7a882c35ee64f155f",
+      "network": "none",
+      "platform": "linux/arm64",
+      "prior_builds_hidden": true,
+      "python_packages": {
+        "cocotb": "2.0.1",
+        "find-libpython": "0.5.1",
+        "setuptools": "80.9.0",
+        "wheel": "0.45.1"
+      },
+      "root_read_only": true,
+      "runtime_manifest_sha256": "065e8dba95955a06cbdff481052e5c1e12ea403955a6ef26d6586dfc97783838",
+      "source_read_only": true,
+      "suite_path": "/opt/oss-cad-suite"
+    },
+    "exact_adopted_rtl": {
+      "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+      "src/project.v": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c"
+    },
+    "host_status_sha256": "51dba4521304ee55b676943bfffae766960231529b7887d73f46dab672572dd7",
+    "observation_sha256": {
+      "eeprom/traces/early_ack_rejected.json": "84eb5d4c448cc809fd65c09bb10a1fb0c69d6a181fe16650abb86de3b9cb8512",
+      "eeprom/traces/fixed_fixed_busy.json": "783b339384543e91dc227993bdcb736cae90e1fd42a55d125777ceec19b62065",
+      "eeprom/traces/fixed_fixed_instant.json": "1f1ebfc588ebeb81071004c70b68ece36fb70682a0a70099850975e5f32568f5",
+      "eeprom/traces/fixed_old_busy.json": "efc421c3623d93e6f7970eb6863e5aebea3ffdcf53b9cbb48dd1d61e8c8d5160",
+      "eeprom/traces/fixed_old_instant.json": "8e49c305d3214b49432a36586dfe8fc45a258f7bdf11f0c058f6e446ec1b84f2",
+      "eeprom/traces/normal_sleep_fixed.json": "5f91014e136d88224cf7552fee7464a55a21f61f79245da9766bf0ff08fa2b92",
+      "eeprom/traces/normal_sleep_old.json": "ed13239785566294572060a40f21abfcbc68c996d403b0a8972f1ec397297019",
+      "eeprom/traces/paired_fixed_busy_0.json": "f893ab6eec5470aa2440e896d551dc4ec1ad2ab30bdd98dacf89acfe9cf64337",
+      "eeprom/traces/paired_fixed_busy_4096.json": "6260d6f71532118392c41c5f407227971e850fd2588b7ca64c65663669d3b3fe",
+      "eeprom/traces/paired_fixed_instant_0.json": "7298aa879f38f5be46b2ff7cc4feaf73d147aa54687f435221e14c85304209c5",
+      "eeprom/traces/paired_fixed_instant_4096.json": "87df7e91c57e287facda43a0b2f70778bd21aa359c3beb63ae8976f3fde46577",
+      "eeprom/traces/paired_old_busy_0.json": "3508be40b67b967c943678f3e77d07d27517b2bee968041bb89b5073bb782297",
+      "eeprom/traces/paired_old_busy_4096.json": "a48ec6ce489dee0723871f4b46f7f6e71976bb996bb183e2e1df7f5e70a686de",
+      "eeprom/traces/paired_old_instant_0.json": "9b2007ac4b413f87d4ae1e692ce8ed001f9100b03e7470784747786943d2dcec",
+      "eeprom/traces/paired_old_instant_4096.json": "c26a260cc253e233eabde8be69a108d455ff732066522e3a6931853f898716bc",
+      "eeprom/traces/ready_before_read_fixed.json": "ac89530a79f706e01591c7ae34506b97c5e6d7442f9004f4713c7ea0d0b1fb12",
+      "eeprom/traces/stale_choice_rejected.json": "80fc9b2aa0d90e7d8aa943b0fd326d7a58e3c430b901e2d12e660a2f6e672498",
+      "eeprom/traces/stuck_busy_fixed.json": "eb59c3f2339fba5d2fc2073893b8b5d9ed0e09fc12d6f36252c57ac20f19a568",
+      "spi/model/observations.jsonl": "cd7fda5334ac5617a6e66942a9ebf43823626cb4763df35e330c0d2eb3f94de9",
+      "spi/positive/early_compare.jsonl": "3837f9030ae260f2ad62b4dc71cb541261a4b17d34cfc526023b678a1a5d1032",
+      "spi/positive/early_compare.raw.jsonl": "291bb78154915520dfcb24c5e089801b46ec536a99223d9389af3af8b383ee90",
+      "spi/positive/observations.jsonl": "3837f9030ae260f2ad62b4dc71cb541261a4b17d34cfc526023b678a1a5d1032",
+      "spi/rtl/conservative.jsonl": "e32138839f9317299aa428cb05ea30c2b0a32c4dedaccd8e698407cc5dfd45a8",
+      "spi/rtl/conservative.raw.jsonl": "706db28876014093c430bc3353d870b65d94ab72899d407b97d95bc5ecd529fc",
+      "spi/rtl/early_compare.jsonl": "21cb755293bf72a12b05b723964f0929cd7e00ae31c6bedfbb6caea28825afaa",
+      "spi/rtl/early_compare.raw.jsonl": "52d6b077d3e1306a8fbcce14f4d304aa90a555eaf4e5bb27bce05db087a4a0b5",
+      "spi/rtl/mutated_write.jsonl": "ea52140f346ed988305e746cd1f05883208762c2f0251c26a6e118abc2a47c71",
+      "spi/rtl/mutated_write.raw.jsonl": "bf491b1d75ac82c2d07b31fe157c57254a91d4131b68bef27a751f6948dbe19d",
+      "spi/rtl/observations.jsonl": "81d843198e82773577e1cfdcf47bc0383d183301c6d5aa59eb357e2e8c8f148f",
+      "spi/rtl/wait9_repair.jsonl": "ae43e7085d28139343717283f49d1e541a87adb06a8d99e867ab5c8312d18cc2",
+      "spi/rtl/wait9_repair.raw.jsonl": "a87eb093adc41c598f38d00bc9b5af2f55e7a93fdca158714b96934d26e219ca",
+      "spi/shifted/early_compare.jsonl": "37811d59a35390633f4a5fef3f019a7e106d8180343913110594591365874e95",
+      "spi/shifted/early_compare.raw.jsonl": "1aee43f628d0783caa7c6abe4ccf19c3e400395059eccc6f6eb3c56f80fee620",
+      "spi/shifted/observations.jsonl": "37811d59a35390633f4a5fef3f019a7e106d8180343913110594591365874e95",
+      "uart/model/observations.jsonl": "a389108c18e4bb4664bad65d3d9b62682733861df0741cc8db5efd642f158de3",
+      "uart/rtl/aligned7_repair.raw.jsonl": "8a0f2f193a9d430b68cf6fbac994545b9c48d65a76f9f6cd7183c421e6a93bd9",
+      "uart/rtl/integer7.raw.jsonl": "3862f0312ee8e99b58d189a6a540ef0a0ab814218e1bf590a8ba916478f7b210",
+      "uart/rtl/mutated_stop_check.raw.jsonl": "177d845a7ac3cca4e32ddc7ec5f1aef0dafe5d36b20165bf07ed9249837c9604",
+      "uart/rtl/observations.jsonl": "1b5cd434b03e2688a6c0765656f468c91b087d0e1e1c4994d84e34ad382c0002",
+      "uart/shifted/aligned7_repair.raw.jsonl": "e2d23054efb6170bc4c915ec64e18f39c228b0c4f7d4ef6dee10aab1323c37d6",
+      "uart/shifted/observations.jsonl": "f4c39b76956be958dc0679d4dd8709560732cadd9ebad8ebd699d1624a9f0392"
+    },
+    "reviewer_report_sha256": "832dd1a35b9fa88ec356e2da2605bb22b3200f7e2df80bcab3efffd8e8ef3f65",
+    "source_commit": "32d4ccb9e2078ff45f69417aff20820809711abb",
+    "source_files_verified": 550,
+    "spi_uart_byte_identical_observations": 23,
+    "status": "passed",
+    "top_level_artifacts_verified": 13
+  },
+  "schema": "reset-production-integration-v1",
+  "source_files": {
+    ".github/workflows/test.yaml": "98a81790223cfa72a5609bbe0cd4759d1da94d49be347e632851cffc4368ca7f",
+    "demo/eeprom-breakpoint/build_page.py": "9ad84ccee6c853c2e0cf4a1d02f37f196b8ab0f4554d8be42af6afe1eeab08fe",
+    "experiments/rtl/spi_capability_tb.v": "c426712da004fb0db4f0957a5acd35b70263f0cf4df3b77c215e4f2914e9af5c",
+    "src/project.v": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c",
+    "test/rtl_mutations.json": "0d180f61a143e1041c596aacb36efe261e2e5e4e475f32a00c1347478851c956",
+    "test/test_eeprom_viewer_identity.py": "8c6b19a2ad1b908ae093738f72426cfc6b45aa53e02746761e826a84b48c5123",
+    "test/test_programmable_output.py": "8cbcb2ce30e0adc11169c13f26fe96317df033ac67530716dfc3e5308b0346b6",
+    "tools/check_reset_interface.py": "cb0bd05460f2cda540fee0ec26ac2bafa5291aecea0a46e42af29dcf8df0c8d4"
+  },
+  "status": "passed",
+  "tested_implementation_commit": "32d4ccb9e2078ff45f69417aff20820809711abb",
+  "trial_validation": {
+    "legacy_spi_cases": 48,
+    "legacy_spi_samples": 384,
+    "legacy_spi_transitions": 112,
+    "mutants_detected": 8,
+    "mutants_total": 8,
+    "mutation_inconclusive": 0,
+    "reporting_error_preserved_successful_checks_not_repeated": true,
+    "reset_cases": 24,
+    "reset_checks": 898,
+    "rtl_groups": 15,
+    "sdk_cases": 2,
+    "sdk_checks": 42,
+    "unit_checks": 140
+  }
+}

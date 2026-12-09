@@ -1,0 +1,68 @@
+{
+  "file": "Buscraft-equivalence.zip",
+  "bytes": 27709870,
+  "sha256": "bf4f4fc9c7036cb4f2cb79ad67fc57121e12d4f3c44d42ddd9ba81d59bddbd92",
+  "members": 40,
+  "route": "route08",
+  "netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "proof_receipt_sha256": "528ee3115b359ade4856f913a36d75d3922a95e41f7bad164a1eeaadaaa4b775",
+  "offline_check": "passed",
+  "altered_netlist": "rejected",
+  "rerun": "passed",
+  "fresh_receipt_sha256": "4c7ec0853a4449150385faefb3c7d591074f5f3fdc381d3df7f25e88676fd063",
+  "fresh_log_sha256": "2098e520f0a06275dffd9607a4b8fea5093dc1b63a61fb725aac1873bd1154a8",
+  "fresh_proof": {
+    "status": "passed",
+    "netlist_stage": "routed",
+    "preparation_sha256": "364e68bd2fe589e5489b15d9790a3111542e853483ea72c73620360bb97d992d",
+    "netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+    "exact_rtl_sources_sha256": {
+      "flex_core.v": "789efacbf44d2e3ff11582a095cfdcbc270b65ddf800b597f26326e74430a278",
+      "flex_loader.v": "4db95f75833c462c280409747d881110bb2a7518555b1e417c86e4116a1bd96e",
+      "shared_sram.v": "8478f0a44459649f2ff43475cbd59e1ecfd88d50a2f84fcd205802d5b9e967ac",
+      "flex_top_6.v": "bfdd36eb58c992504663a2f395fcd244fae6c97b61cb651d732779e4cfaf9a04"
+    },
+    "library_sha256": "34163f3e7de9f854afac57332ba06f1739b78e7ac35660a8a5ddd39c570124ad",
+    "sram_macro": "five IHP RM_IHPSG13_1P_512x16_c2_bm_bist",
+    "sram_model_sha256": "fc8a03068bc692d3db8e836446b0376a7bbf97ef1cbfda8fd1f29d77255eba01",
+    "die_inputs": 19,
+    "independent_symbolic_sram_returns": 80,
+    "die_outputs": 24,
+    "sram_input_bits_checked": 460,
+    "state_bits": 3044,
+    "eqy_proved_observations": 3528,
+    "eqy_partitions_passed": 675,
+    "eqy_uncovered_assumptions": [],
+    "eqy_log_sha256": "5e6924e31c4a6d0b64a2762db6426a7c877ea8e121e20f94bfc0e394ff254644",
+    "abc_one_step_comparands": 9616,
+    "abc_independent_rtl_x_operands": 5791,
+    "abc_log_sha256": "fad5cfd460b9f497ad9a09c4c350977db67671abc2bc49367f67241da18d944e",
+    "proof_tools": {
+      "yosys": "0.69+75 (git sha1 f0b945f63-dirty, Release, Clang /usr/local/osxcross/target/bin/aarch64-apple-darwin25.5-clang++ 21.1.8)",
+      "abc": "======== ABC command line \"version\"\nUC Berkeley, ABC 1.01 (compiled Sep 19 2026 06:21:55)"
+    },
+    "negative_control": {
+      "description": "Swap address bit 0 and bit 1 of shared SRAM in a private copy of the gate netlist. Re-run the full pair of proofs against the unchanged RTL.",
+      "gate_sha256": "675f8d4270749031db4fa08ba3fddb0f7d00f6367ca8f54ab1549506eaa782c4",
+      "abc": "unequal on both address outputs",
+      "eqy_failed_partitions": [
+        "tt_um_stephen_ebert_flex6.sram4_A_ADDR.0",
+        "tt_um_stephen_ebert_flex6.sram4_A_ADDR.1"
+      ],
+      "eqy_log_sha256": "c4077cde43e74ab347c861b2c2296c3d594b2999bd3611507e18054ea159d036",
+      "eqy_other_partitions_passed": 673
+    },
+    "scope": "Zero-delay digital functional equivalence, with common arbitrary present register state and five identical SRAMs in corresponding states. Arbitrary returning data is shared independently per bit and per macro. SRAM array internals, analog behavior, power, and timing are outside this proof.",
+    "eqy_output_observations": "Two serial inversions per output on each side. Removing these and register aliases restores the exact normalized designs. No partition takes an output as an independent input.",
+    "proof_script_sha256": {
+      "check.py": "137282a6efd6441ed86c33d3ef259ca3497a891aded5907b124525145918553f",
+      "negative.py": "323b6a7b58f2416034438b55206de2fbbdda1f9273cfa2da0f5ac702ce2faa74",
+      "observation.py": "c64be0027c28283a203760d288370a41840c28daaffdff3bc41c85a051eb5e19",
+      "prepare.py": "a0dae0443ef49bfe0aebebf89a819a49f6230a96a423379b0d7e466744115d24",
+      "replay.py": "28fa5ae1eabde65e51118570ef081b59fba94c2f73eb26473af0f03b08d8a6df",
+      "sequential.py": "fdb667825c8c5f2ca2b47d399f7fff30d9809585ef6601ae2dd8fabcb724fedb",
+      "step.py": "9423a5ffd880278c05e40d43af8f655f43e85047615615364a9e52abe3c99178",
+      "verify.py": "ec24cae1041f3243be28aaac623c53b72c3e907a1ebed95d1cf4325e56bbc8f0"
+    }
+  }
+}

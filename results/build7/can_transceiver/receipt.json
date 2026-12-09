@@ -1,0 +1,824 @@
+{
+  "alternate": [
+    {
+      "ack": "node",
+      "byte": "AB",
+      "crc": "77EB",
+      "differing_id_bit": null,
+      "fault": null,
+      "id": "223",
+      "start": "rx",
+      "stuff": [
+        17,
+        31,
+        38
+      ],
+      "winner": "peer"
+    },
+    {
+      "ack": "node",
+      "byte": "33",
+      "crc": "7BE8",
+      "differing_id_bit": 1,
+      "fault": null,
+      "id": "155",
+      "start": "race",
+      "stuff": [
+        17,
+        31,
+        39
+      ],
+      "winner": "peer"
+    },
+    {
+      "ack": "peer",
+      "byte": "0E",
+      "crc": "59F0",
+      "differing_id_bit": null,
+      "fault": null,
+      "id": "555",
+      "start": "retry",
+      "stuff": [
+        17,
+        39,
+        44
+      ],
+      "winner": "node"
+    },
+    {
+      "ack": "node",
+      "byte": "DC",
+      "crc": "5310",
+      "differing_id_bit": 11,
+      "fault": null,
+      "id": "554",
+      "start": "race",
+      "stuff": [
+        15
+      ],
+      "winner": "peer"
+    },
+    {
+      "ack": "peer",
+      "byte": "96",
+      "crc": "2273",
+      "differing_id_bit": null,
+      "fault": null,
+      "id": "555",
+      "start": "retry",
+      "stuff": [
+        17
+      ],
+      "winner": "node"
+    },
+    {
+      "ack": null,
+      "byte": "C7",
+      "crc": "4314",
+      "differing_id_bit": null,
+      "fault": "bad_crc",
+      "id": "258",
+      "start": "rx",
+      "stuff": [
+        14
+      ],
+      "winner": "peer"
+    },
+    {
+      "ack": "peer",
+      "byte": "79",
+      "crc": "0F71",
+      "differing_id_bit": 2,
+      "fault": null,
+      "id": "555",
+      "start": "race",
+      "stuff": [
+        17
+      ],
+      "winner": "node"
+    },
+    {
+      "ack": null,
+      "byte": "79",
+      "crc": "0F71",
+      "differing_id_bit": null,
+      "fault": "no_ack",
+      "id": "555",
+      "start": "tx",
+      "stuff": [
+        17
+      ],
+      "winner": "node"
+    },
+    {
+      "ack": "peer",
+      "byte": "79",
+      "crc": "0F71",
+      "differing_id_bit": null,
+      "fault": null,
+      "id": "555",
+      "start": "retry",
+      "stuff": [
+        17
+      ],
+      "winner": "node"
+    },
+    {
+      "ack": null,
+      "byte": "20",
+      "crc": "6FC0",
+      "differing_id_bit": 3,
+      "fault": "bad_crc",
+      "id": "455",
+      "start": "race",
+      "stuff": [
+        17,
+        28,
+        37,
+        44
+      ],
+      "winner": "peer"
+    },
+    {
+      "ack": "peer",
+      "byte": "79",
+      "crc": "0F71",
+      "differing_id_bit": null,
+      "fault": null,
+      "id": "555",
+      "start": "retry",
+      "stuff": [
+        17
+      ],
+      "winner": "node"
+    },
+    {
+      "ack": "node",
+      "byte": "08",
+      "crc": "1460",
+      "differing_id_bit": null,
+      "fault": null,
+      "id": "123",
+      "start": "rx",
+      "stuff": [
+        17,
+        30,
+        44
+      ],
+      "winner": "peer"
+    },
+    {
+      "ack": "peer",
+      "byte": "AD",
+      "crc": "2BFF",
+      "differing_id_bit": null,
+      "fault": null,
+      "id": "555",
+      "start": "tx",
+      "stuff": [
+        17,
+        38,
+        44
+      ],
+      "winner": "node"
+    }
+  ],
+  "bit_rate": 125000,
+  "clock_hz": 50000000,
+  "comparison": {
+    "alternate": "byte-identical",
+    "control": "byte-identical",
+    "primary": "byte-identical"
+  },
+  "engines": [
+    {
+      "engine": 0,
+      "hex_sha256": "cef8677ca5c7290bc5736d43b4f09a286b9627d26570bdbb511a594afa074348",
+      "route": "3A90",
+      "words": 289
+    },
+    {
+      "engine": 1,
+      "hex_sha256": "b6409684043d77505161c4064cc7c04aa45a75c287e97cc0cb9924bfdce3638d",
+      "route": "BC21",
+      "words": 140
+    },
+    {
+      "engine": 2,
+      "hex_sha256": "941d30be29e48f36824191c2e42f8a4cf96e783a176cf200a25be21f30608798",
+      "route": "076D",
+      "words": 178
+    },
+    {
+      "engine": 3,
+      "hex_sha256": "d07d1a5f7bfee967b35d1894c7f28658adc24c75530ade6d72b220fde5d5aa3b",
+      "route": "E321",
+      "words": 222
+    }
+  ],
+  "files": {
+    "../../../examples/build7/buses/can_ack.py": "7c9a9674b82ba6da1558560268147cedc17adceeaa27fbf6262de3fac707205f",
+    "../../hx711_timing/loader_tasks.vh": "de1a95e2a278dd7e83bce3975d0e4d045861162ab314e10803c958eb11b26e12",
+    "../can_arbitration/check.py": "4aadfd73719eb27e08a1703c3de7acdef7a2f85585a0e181d383953e067d43cd",
+    "../can_arbitration/firmware.py": "05eea688be89a374e6dc909f8a23b6f7e861b3638ce1e8cd2542f23856357a41",
+    "../can_arbitration/run.py": "d987545727c35c60e572cbc5b7f3e05d02cc5965e03f6c645caff0edf0399ad3",
+    "can_tb.sv": "0776eee76f5f8ebff1ad75be1997181715b0b9de95e102035e0f905f14404e43",
+    "check.py": "49dbc22367de074d1563d63682867455f03be63ed1d94499dbbb2c10c405cb5d",
+    "collect.py": "d038d9b8ca13012a6ebd8c7c0739ee9b89d26cf972189851682aaa97df0c703a",
+    "firmware.py": "667a00f2b446dce6107c2b7158d7e04f89de5769d5abefdb22e32ac1b04fe4ec",
+    "run.py": "2e0ec7016ea894e4e8aaadfddd76e862b0b57cb6dee2a60317e08746e63a0e65"
+  },
+  "hosted_commit": "d4c9104f1636c4fc74d7002ef7b7c588ccdb73af",
+  "netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "primary": [
+    {
+      "ack": "node",
+      "byte": "11",
+      "crc": "19ED",
+      "differing_id_bit": null,
+      "fault": null,
+      "id": "223",
+      "start": "rx",
+      "stuff": [
+        17
+      ],
+      "winner": "peer"
+    },
+    {
+      "ack": "node",
+      "byte": "A1",
+      "crc": "3AC7",
+      "differing_id_bit": 1,
+      "fault": null,
+      "id": "155",
+      "start": "race",
+      "stuff": [
+        17
+      ],
+      "winner": "peer"
+    },
+    {
+      "ack": "peer",
+      "byte": "B4",
+      "crc": "37F6",
+      "differing_id_bit": null,
+      "fault": null,
+      "id": "555",
+      "start": "retry",
+      "stuff": [
+        17,
+        37
+      ],
+      "winner": "node"
+    },
+    {
+      "ack": "node",
+      "byte": "5A",
+      "crc": "6767",
+      "differing_id_bit": 11,
+      "fault": null,
+      "id": "554",
+      "start": "race",
+      "stuff": [
+        15
+      ],
+      "winner": "peer"
+    },
+    {
+      "ack": "peer",
+      "byte": "04",
+      "crc": "635C",
+      "differing_id_bit": null,
+      "fault": null,
+      "id": "555",
+      "start": "retry",
+      "stuff": [
+        17,
+        25
+      ],
+      "winner": "node"
+    },
+    {
+      "ack": null,
+      "byte": "C7",
+      "crc": "4314",
+      "differing_id_bit": null,
+      "fault": "bad_crc",
+      "id": "258",
+      "start": "rx",
+      "stuff": [
+        14
+      ],
+      "winner": "peer"
+    },
+    {
+      "ack": "peer",
+      "byte": "FF",
+      "crc": "3B06",
+      "differing_id_bit": 2,
+      "fault": null,
+      "id": "555",
+      "start": "race",
+      "stuff": [
+        17,
+        24,
+        41
+      ],
+      "winner": "node"
+    },
+    {
+      "ack": null,
+      "byte": "FF",
+      "crc": "3B06",
+      "differing_id_bit": null,
+      "fault": "no_ack",
+      "id": "555",
+      "start": "tx",
+      "stuff": [
+        17,
+        24,
+        41
+      ],
+      "winner": "node"
+    },
+    {
+      "ack": "peer",
+      "byte": "FF",
+      "crc": "3B06",
+      "differing_id_bit": null,
+      "fault": null,
+      "id": "555",
+      "start": "retry",
+      "stuff": [
+        17,
+        24,
+        41
+      ],
+      "winner": "node"
+    },
+    {
+      "ack": null,
+      "byte": "20",
+      "crc": "6FC0",
+      "differing_id_bit": 3,
+      "fault": "bad_crc",
+      "id": "455",
+      "start": "race",
+      "stuff": [
+        17,
+        28,
+        37,
+        44
+      ],
+      "winner": "peer"
+    },
+    {
+      "ack": "peer",
+      "byte": "FF",
+      "crc": "3B06",
+      "differing_id_bit": null,
+      "fault": null,
+      "id": "555",
+      "start": "retry",
+      "stuff": [
+        17,
+        24,
+        41
+      ],
+      "winner": "node"
+    },
+    {
+      "ack": "node",
+      "byte": "CD",
+      "crc": "58E0",
+      "differing_id_bit": null,
+      "fault": null,
+      "id": "123",
+      "start": "rx",
+      "stuff": [
+        17,
+        43
+      ],
+      "winner": "peer"
+    },
+    {
+      "ack": "peer",
+      "byte": "68",
+      "crc": "677F",
+      "differing_id_bit": null,
+      "fault": null,
+      "id": "555",
+      "start": "tx",
+      "stuff": [
+        17,
+        41
+      ],
+      "winner": "node"
+    }
+  ],
+  "propagation": {
+    "inputs": {
+      "RM_IHPSG13_1P_512x16_c2_bm_bist.v": "fc8a03068bc692d3db8e836446b0376a7bbf97ef1cbfda8fd1f29d77255eba01",
+      "RM_IHPSG13_1P_core_behavioral_bm_bist.v": "d0a6258f8e9c93d1d5b1f78c0a1d66f30d28b1ad8037e5e07f53d1a4e3670b12",
+      "gates.v": "047fcf6bd3ef8f2d6a6339db3b2cca13db821759f986a7747e8d762d772112d2",
+      "sg13cmos5l_stdcell.v": "485945f1b167daa68354548f46c95bdbff7d931516fc5b4edd47f2e2cd555735",
+      "sg13cmos5l_udp.v": "5491a3edf7468792b5222e7abe057e0583a407c01b2086d4fd44a55b6cf88055",
+      "sram.v": "87427252028b2c1a5257207da37d27e108e8a64408e483fae44eb2db89e07187",
+      "tt_um_stephen_ebert_flex6.nl.v": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a"
+    },
+    "views": {
+      "nom_fast_1p32V_m40C": {
+        "adapted": "84dbe656843d13c081a8a08d0b4585b979ab651164f0543bd07f278753641580",
+        "arcs": {
+          "INTERCONNECT": 62854,
+          "IOPATH": 87969
+        },
+        "omitted_macro_checks": [
+          266,
+          266,
+          266,
+          266,
+          266
+        ],
+        "original": "b7051feb85dee8e83a0734150db856049512f6438a29e37e3a388d08bf2d4197",
+        "skipped_sections": 3044
+      },
+      "nom_slow_1p08V_125C": {
+        "adapted": "d3fbc243a56fc5dad3b27919e1625870a8b2b137a16eb11ef0c407bcdeb048d7",
+        "arcs": {
+          "INTERCONNECT": 62854,
+          "IOPATH": 87969
+        },
+        "omitted_macro_checks": [
+          266,
+          266,
+          266,
+          266,
+          266
+        ],
+        "original": "8e623712a5d5d0195eeeb3ddb32a6b1ccab7752da13a0eeae891c4d17638a9ef",
+        "skipped_sections": 3044
+      },
+      "nom_typ_1p20V_25C": {
+        "adapted": "a2c7f64ad47b29aca559370467ff1e93ec5ffeb769387dcb8a82da3ad7673730",
+        "arcs": {
+          "INTERCONNECT": 62854,
+          "IOPATH": 87969
+        },
+        "omitted_macro_checks": [
+          266,
+          266,
+          266,
+          266,
+          266
+        ],
+        "original": "6fe1744f86f85780792c8693e2fc846c3356d624a4b4fcab6761eaaf8ea9fe6d",
+        "skipped_sections": 3044
+      }
+    }
+  },
+  "qualification_sha256": "078cdfc2d79274c8cb2bf43053d4be08d5007b3e6753d91bdad30ac95a5c6ef5",
+  "run_id": 47674780883,
+  "runs": {
+    "alternate-gates": {
+      "checks": {
+        "ack_offsets_ps": [
+          [
+            390000,
+            6430000
+          ],
+          [
+            920000,
+            6960000
+          ],
+          [
+            920000,
+            6960000
+          ],
+          [
+            420000,
+            6460000
+          ]
+        ],
+        "max_data_edge_displacement_ps": 0,
+        "rejected": {
+          "disconnected_rxd": "incorrect RXD feedback",
+          "drive_rxd": "RXD must remain input and TXD output",
+          "hidden_drive": "TXD dominant after loss or during receive",
+          "missing_ack": "incorrect node ACK"
+        },
+        "rxd_edges": 352,
+        "starts_ps": [
+          128000000,
+          648270000,
+          1199410000,
+          1719630000,
+          2254770000,
+          2758770000,
+          3262990000,
+          3767150000,
+          4299330000,
+          4803550000,
+          5347730000,
+          5851730000,
+          6372030000
+        ]
+      },
+      "sha256": "042125aa941d7b8006f98bedbef18dc3d5dda42af2bd0046c340bf5b4e532ca3"
+    },
+    "alternate-rtl": {
+      "checks": {
+        "ack_offsets_ps": [
+          [
+            390000,
+            6430000
+          ],
+          [
+            920000,
+            6960000
+          ],
+          [
+            920000,
+            6960000
+          ],
+          [
+            420000,
+            6460000
+          ]
+        ],
+        "max_data_edge_displacement_ps": 0,
+        "rejected": {
+          "disconnected_rxd": "incorrect RXD feedback",
+          "drive_rxd": "RXD must remain input and TXD output",
+          "hidden_drive": "TXD dominant after loss or during receive",
+          "missing_ack": "incorrect node ACK"
+        },
+        "rxd_edges": 352,
+        "starts_ps": [
+          128000000,
+          648270000,
+          1199410000,
+          1719630000,
+          2254770000,
+          2758770000,
+          3262990000,
+          3767150000,
+          4299330000,
+          4803550000,
+          5347730000,
+          5851730000,
+          6372030000
+        ]
+      },
+      "sha256": "042125aa941d7b8006f98bedbef18dc3d5dda42af2bd0046c340bf5b4e532ca3"
+    },
+    "control-gates": {
+      "checks": {
+        "first_divergence_ps": 648270000,
+        "hidden_dominant_ps": 8000000,
+        "route": "576D"
+      },
+      "sha256": "e141f1c2d78191311a1e965cd0d273477f4219795d0241b24e084b2f6d014e44"
+    },
+    "control-rtl": {
+      "checks": {
+        "first_divergence_ps": 648270000,
+        "hidden_dominant_ps": 8000000,
+        "route": "576D"
+      },
+      "sha256": "e141f1c2d78191311a1e965cd0d273477f4219795d0241b24e084b2f6d014e44"
+    },
+    "gates": {
+      "checks": {
+        "ack_offsets_ps": [
+          [
+            390000,
+            6430000
+          ],
+          [
+            920000,
+            6960000
+          ],
+          [
+            920000,
+            6960000
+          ],
+          [
+            420000,
+            6460000
+          ]
+        ],
+        "max_data_edge_displacement_ps": 0,
+        "rejected": {
+          "disconnected_rxd": "incorrect RXD feedback",
+          "drive_rxd": "RXD must remain input and TXD output",
+          "hidden_drive": "TXD dominant after loss or during receive",
+          "missing_ack": "incorrect node ACK"
+        },
+        "rxd_edges": 352,
+        "starts_ps": [
+          128000000,
+          632270000,
+          1167410000,
+          1679630000,
+          2214770000,
+          2726770000,
+          3230990000,
+          3751150000,
+          4299330000,
+          4819550000,
+          5363730000,
+          5883730000,
+          6396030000
+        ]
+      },
+      "sha256": "fb998bcf0db5ddf79d4f091b38c648c528a24ce9357d100fc041ee3c4c2f5bd9"
+    },
+    "nom_fast_1p32V_m40C": {
+      "checks": {
+        "ack_offsets_ps": [
+          [
+            391670,
+            6431550
+          ],
+          [
+            920000,
+            6959880
+          ],
+          [
+            920000,
+            6959880
+          ],
+          [
+            420000,
+            6459880
+          ]
+        ],
+        "max_data_edge_displacement_ps": 120,
+        "rejected": {
+          "disconnected_rxd": "incorrect RXD feedback",
+          "drive_rxd": "RXD must remain input and TXD output",
+          "hidden_drive": "TXD dominant after loss or during receive",
+          "missing_ack": "incorrect node ACK"
+        },
+        "rxd_edges": 352,
+        "starts_ps": [
+          128000000,
+          632271670,
+          1167411670,
+          1679631670,
+          2214771670,
+          2726771670,
+          3230991670,
+          3751151670,
+          4299331670,
+          4819551670,
+          5363731670,
+          5883731670,
+          6396031670
+        ]
+      },
+      "sha256": "7de938b545ca77db8c20af1d4be6357a4148bbe5c859c201a37a7256a4ccd4db"
+    },
+    "nom_slow_1p08V_125C": {
+      "checks": {
+        "ack_offsets_ps": [
+          [
+            394030,
+            6433760
+          ],
+          [
+            920000,
+            6959730
+          ],
+          [
+            920000,
+            6959730
+          ],
+          [
+            420000,
+            6459730
+          ]
+        ],
+        "max_data_edge_displacement_ps": 270,
+        "rejected": {
+          "disconnected_rxd": "incorrect RXD feedback",
+          "drive_rxd": "RXD must remain input and TXD output",
+          "hidden_drive": "TXD dominant after loss or during receive",
+          "missing_ack": "incorrect node ACK"
+        },
+        "rxd_edges": 352,
+        "starts_ps": [
+          128000000,
+          632274030,
+          1167414030,
+          1679634030,
+          2214774030,
+          2726774030,
+          3230994030,
+          3751154030,
+          4299334030,
+          4819554030,
+          5363734030,
+          5883734030,
+          6396034030
+        ]
+      },
+      "sha256": "947394340183c595595493efc654516fffae90929287ad0efc36782903901012"
+    },
+    "nom_typ_1p20V_25C": {
+      "checks": {
+        "ack_offsets_ps": [
+          [
+            392540,
+            6432360
+          ],
+          [
+            920000,
+            6959820
+          ],
+          [
+            920000,
+            6959820
+          ],
+          [
+            420000,
+            6459820
+          ]
+        ],
+        "max_data_edge_displacement_ps": 180,
+        "rejected": {
+          "disconnected_rxd": "incorrect RXD feedback",
+          "drive_rxd": "RXD must remain input and TXD output",
+          "hidden_drive": "TXD dominant after loss or during receive",
+          "missing_ack": "incorrect node ACK"
+        },
+        "rxd_edges": 352,
+        "starts_ps": [
+          128000000,
+          632272540,
+          1167412540,
+          1679632540,
+          2214772540,
+          2726772540,
+          3230992540,
+          3751152540,
+          4299332540,
+          4819552540,
+          5363732540,
+          5883732540,
+          6396032540
+        ]
+      },
+      "sha256": "8766a48cd4094af888e12245dbb47437e819761a1fce5289150f98aaf18b8277"
+    },
+    "rtl": {
+      "checks": {
+        "ack_offsets_ps": [
+          [
+            390000,
+            6430000
+          ],
+          [
+            920000,
+            6960000
+          ],
+          [
+            920000,
+            6960000
+          ],
+          [
+            420000,
+            6460000
+          ]
+        ],
+        "max_data_edge_displacement_ps": 0,
+        "rejected": {
+          "disconnected_rxd": "incorrect RXD feedback",
+          "drive_rxd": "RXD must remain input and TXD output",
+          "hidden_drive": "TXD dominant after loss or during receive",
+          "missing_ack": "incorrect node ACK"
+        },
+        "rxd_edges": 352,
+        "starts_ps": [
+          128000000,
+          632270000,
+          1167410000,
+          1679630000,
+          2214770000,
+          2726770000,
+          3230990000,
+          3751150000,
+          4299330000,
+          4819550000,
+          5363730000,
+          5883730000,
+          6396030000
+        ]
+      },
+      "sha256": "fb998bcf0db5ddf79d4f091b38c648c528a24ce9357d100fc041ee3c4c2f5bd9"
+    }
+  },
+  "rxd_delay_ps": 80000,
+  "simulator": "Icarus Verilog runtime version 14.0 (devel) (s20260301-474-g5591c2dde-dirty)"
+}

@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "copied_evidence_only": true,
+  "controls": [
+    {
+      "control": "source_identity",
+      "rejected": true,
+      "reason": "current source differs from tested packet: src/flex_loader.v"
+    },
+    {
+      "control": "archive_identity",
+      "rejected": true,
+      "reason": "archive hash mismatch"
+    },
+    {
+      "control": "coherent_route_readback",
+      "rejected": true,
+      "reason": "active route readback missing or wrong"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "status": "passed",
+  "hardware_profile": "flex-v2",
+  "engine": 0,
+  "report": [
+    {
+      "name": "wrong_profile_rejected_before_io",
+      "cases": 4
+    },
+    {
+      "name": "128_words_high_pc_output_high",
+      "pins": {
+        "t_ps": 7846047034000,
+        "clk": 0,
+        "rst_n": 1,
+        "ena": 1,
+        "ui_in": 52,
+        "uio_in": 0,
+        "uo_out": 32,
+        "uio_out": 20,
+        "uio_oe": 4,
+        "pico_oe": 0,
+        "clock_owned": true
+      }
+    },
+    {
+      "name": "replacement_output_low",
+      "pins": {
+        "t_ps": 8162048900000,
+        "clk": 0,
+        "rst_n": 1,
+        "ena": 1,
+        "ui_in": 52,
+        "uio_in": 0,
+        "uo_out": 32,
+        "uio_out": 16,
+        "uio_oe": 4,
+        "pico_oe": 0,
+        "clock_owned": true
+      }
+    },
+    {
+      "name": "stop_releases_selected_pins",
+      "pins": {
+        "t_ps": 8192049082000,
+        "clk": 0,
+        "rst_n": 1,
+        "ena": 1,
+        "ui_in": 53,
+        "uio_in": 0,
+        "uo_out": 1,
+        "uio_out": 16,
+        "uio_oe": 0,
+        "pico_oe": 0,
+        "clock_owned": true
+      }
+    },
+    {
+      "name": "five_invalid_images_rejected_before_io"
+    },
+    {
+      "name": "fault_preserves_peer_without_global_reset",
+      "pins": {
+        "t_ps": 8712052164000,
+        "clk": 0,
+        "rst_n": 1,
+        "ena": 1,
+        "ui_in": 53,
+        "uio_in": 0,
+        "uo_out": 137,
+        "uio_out": 16,
+        "uio_oe": 16,
+        "pico_oe": 0,
+        "clock_owned": true
+      }
+    },
+    {
+      "name": "explicit_global_close",
+      "pins": {
+        "t_ps": 8712052170000,
+        "clk": 0,
+        "rst_n": 0,
+        "ena": 1,
+        "ui_in": 53,
+        "uio_in": 0,
+        "uo_out": 0,
+        "uio_out": 0,
+        "uio_oe": 0,
+        "pico_oe": 0,
+        "clock_owned": true
+      }
+    },
+    {
+      "name": "ack_timeout_invalidates_without_global_reset",
+      "pins": {
+        "t_ps": 8778052546000,
+        "clk": 0,
+        "rst_n": 1,
+        "ena": 1,
+        "ui_in": 1,
+        "uio_in": 0,
+        "uo_out": 1,
+        "uio_out": 17,
+        "uio_oe": 0,
+        "pico_oe": 0,
+        "clock_owned": true
+      }
+    },
+    {
+      "name": "ownership_refusal_without_global_reset",
+      "pins": {
+        "t_ps": 8808052726000,
+        "clk": 0,
+        "rst_n": 1,
+        "ena": 1,
+        "ui_in": 0,
+        "uio_in": 0,
+        "uo_out": 0,
+        "uio_out": 17,
+        "uio_oe": 0,
+        "pico_oe": 0,
+        "clock_owned": true
+      }
+    },
+    {
+      "name": "actual_ownership_released_without_global_reset",
+      "pins": {
+        "t_ps": 8838052907000,
+        "clk": 0,
+        "rst_n": 1,
+        "ena": 1,
+        "ui_in": 0,
+        "uio_in": 0,
+        "uo_out": 0,
+        "uio_out": 17,
+        "uio_oe": 0,
+        "pico_oe": 0,
+        "clock_owned": true
+      }
+    }
+  ]
+}

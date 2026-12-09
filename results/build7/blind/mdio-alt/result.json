@@ -1,0 +1,69 @@
+{
+  "alternate": true,
+  "clock_hz": 50000000,
+  "gates": {
+    "mutation_rejected": "read 7A94 after write FA94",
+    "observations": {
+      "frames": 9,
+      "immediate_recovery": true,
+      "max_launch_ns": 70,
+      "mdc_period_ns": 1000,
+      "min_launch_ns": 70,
+      "min_setup_to_next_rise_ns": 930,
+      "observed_output_changes": 29,
+      "phy2_silent": 1,
+      "preamble_bits": 32,
+      "reads": [
+        "FA94",
+        "94FA",
+        "0000",
+        "FFFF"
+      ],
+      "turnarounds_z0": 4,
+      "writes": [
+        "FA94",
+        "94FA",
+        "0000",
+        "FFFF"
+      ]
+    },
+    "pins_sha256": "a48899a54358514f7bbb5b8658af88d6808f53c744d322e06e85f905744d05e6",
+    "rows": 1202
+  },
+  "image_sha256": "215ad8fe50da201ebe9b0c4fc8475e3867298437a2dd092cbdc298388f4bfe1e",
+  "netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "peer_sha256": "b505f7b378046d0df705e34b68102833605be2739f217eef19191cc470369c4a",
+  "role": "mdio",
+  "rtl": {
+    "mutation_rejected": "read 7A94 after write FA94",
+    "observations": {
+      "frames": 9,
+      "immediate_recovery": true,
+      "max_launch_ns": 70,
+      "mdc_period_ns": 1000,
+      "min_launch_ns": 70,
+      "min_setup_to_next_rise_ns": 930,
+      "observed_output_changes": 29,
+      "phy2_silent": 1,
+      "preamble_bits": 32,
+      "reads": [
+        "FA94",
+        "94FA",
+        "0000",
+        "FFFF"
+      ],
+      "turnarounds_z0": 4,
+      "writes": [
+        "FA94",
+        "94FA",
+        "0000",
+        "FFFF"
+      ]
+    },
+    "pins_sha256": "a48899a54358514f7bbb5b8658af88d6808f53c744d322e06e85f905744d05e6",
+    "rows": 1202
+  },
+  "sdf": false,
+  "simulator": "Icarus Verilog version 14.0 (devel) (s20260301-474-g5591c2dde-dirty)",
+  "words": 75
+}

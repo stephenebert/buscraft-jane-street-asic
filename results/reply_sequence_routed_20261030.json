@@ -1,0 +1,127 @@
+{
+  "archive": {
+    "all_archived_file_hashes_verified": true,
+    "bytes": 8650752,
+    "local_path": "build/reply-sequence-routed-20261030-01/buscraft-routed-reply-evidence-20261030.tar.gz",
+    "manifest_sha256": "e3b9390db13b9c77e4124246002fafb3876badbcc091dbc49076c927398887ba",
+    "name": "buscraft-routed-reply-evidence-20261030.tar.gz",
+    "sha256": "45480c54573cc96cc88cddc7da03f2f2e2c0e7eb93c1b320aa1446be756c3500",
+    "verified_file_count": 2166
+  },
+  "candidate_rtl_sha256": {
+    "src/flex_core.v": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5",
+    "src/flex_loader.v": "6767da25c2a206116e5a3894d1fddc0edfca32e678a60ac2886901ccc2e3e117",
+    "src/flex_top.v": "5b23fa519bdc061b959e2396bd9f692ce8db9b7269a8c497ba1487e496d4192f"
+  },
+  "clock_period_ns": 25,
+  "compile_diagnostics": {
+    "assessment": "Icarus parsed unsupported timing declarations in the cell library. Specify paths are disabled by default in the recorded command. Functional primitives and UDPs remain outside those blocks. No cell/interconnect delays or dynamic setup/hold behavior are tested.",
+    "compile_exit_code": 0,
+    "compile_log_sha256": "22d9f0ab26c03caac58c255133c80e1d84ca0a14dac0d545463dc656946bc87d",
+    "other_diagnostic_lines": [],
+    "sdf_annotation": false,
+    "specify_enabled": false,
+    "unsupported_ifnone_timing_declarations": 68
+  },
+  "controls": {
+    "advance_abort": {
+      "passed": true,
+      "source": "original"
+    },
+    "advance_extra": {
+      "failure_counts": {
+        "high_phase_stability": 129,
+        "reply_bit": 129,
+        "sample_setup_hold": 129
+      },
+      "passed": true,
+      "source": "manual completion"
+    },
+    "no_advance": {
+      "passed": true,
+      "source": "original"
+    },
+    "no_watchdog": {
+      "passed": true,
+      "source": "original"
+    },
+    "wrong_data": {
+      "passed": true,
+      "source": "original"
+    }
+  },
+  "counts": {
+    "complete_public_trace_comparisons": 113,
+    "completed_simulations": 89,
+    "incorrect_firmware_controls": 5,
+    "isolated_runs": 42,
+    "logical_cases": 89,
+    "positive_runs": 42,
+    "restart_captures": 24,
+    "runtime_interruptions": 1,
+    "simulator_attempts": 90,
+    "uart_pairs": 42
+  },
+  "frozen_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "handoff": {
+    "both_repositories_private": true,
+    "committed_or_pushed": false,
+    "frozen_baseline_unchanged": true,
+    "github_actions_launched": false,
+    "production_rtl_unchanged": true,
+    "review_release_refreshed": false,
+    "spending_settings_changed": false,
+    "writeups_refreshed": false
+  },
+  "hardware_source_commit": "98374409c511082a9e077c2ec8c9e54bf7eab1be",
+  "independent_audit": {
+    "acceptance_exceptions": [],
+    "path": "build/reply-sequence-routed-20261030-01/independent-final.json",
+    "sha256": "2adf0573c414a77eaeb94f5ec29a40e51b422aee57ce800bac9f9646e3739855",
+    "status": "passed"
+  },
+  "limits": [
+    "Functional gate simulation without SDF or enabled specify paths.",
+    "Retained RTL reference and cached local tools; no fresh RTL or dependency rebuild.",
+    "No new physical-flow, electrical, board, package, temperature or silicon measurement.",
+    "The tested matrix does not establish absence of all bugs."
+  ],
+  "manual_completion": {
+    "automatic_retry": false,
+    "elapsed_seconds": 646.1853246669998,
+    "path": "experiments/reply_sequence_routed/evidence/advance-extra-completion-01",
+    "result_sha256": "ecc43fc02bd6a14b42052d1e27e42ce9fef3ecb1aa3d0f99ea70709040533af2",
+    "same_assertions": true,
+    "same_compiled_circuit": true,
+    "status": "passed"
+  },
+  "netlist_sha256": "656710879ddec533854adedc08bdba80c3f0ff79e4cbef399f67e1408dad4de2",
+  "original_run": {
+    "elapsed_seconds": 3600.4703639160034,
+    "failure": "Global 3600-second runner budget interrupted control-advance_extra before completion.",
+    "path": "experiments/reply_sequence_routed/evidence/full40-final-01",
+    "result_sha256": "be5d5bbfcb96bf432b8d9145dbca1581161ad5f076cb83d78145f2d75aef7855",
+    "status": "failed"
+  },
+  "primary_positive_metrics": {
+    "maximum_model_release_ns": 150,
+    "model_watchdog_range_ns": [
+      819287,
+      819300
+    ],
+    "sampled_bits": 27456,
+    "transactions": 1080,
+    "uart_frames_each_arm": 3228
+  },
+  "reference_result_sha256": "f1dfa581313ddb66b9a14f9ef5021c4643a2f67b044d4050f68d40df711c02d9",
+  "schema": "buscraft-routed-reply-matrix-v1",
+  "scope": "All 89 defined functional final-netlist cases compared against retained, source-matched RTL. The original invocation remains failed; the sole unfinished control was completed manually in a separate directory.",
+  "status": "passed-with-retained-runtime-timeout",
+  "test_tooling_sha256": {
+    "PLAN.md": "22dce22bb0cad5cf5b9bb90376a75b05998d6b78f8ad9eb3ded87ea7f1939657",
+    "README.md": "1381057e9c1ee33ce672e9a2d409af7512915275bccea0cc1cd6813a37feda50",
+    "RESULTS.md": "82e659e1174546383bb8f98c66283565ad0b35f1663d0871b6979360cfcf2d55",
+    "finish_control.py": "5e5bad8e8a80b8fc96ca5fe7b8ee81edde1f6112b79680eb6952faa4a8838612",
+    "run.py": "4fdf4ee8b37e6349d266951dcef5e42547e0bfaed14f50297f582653370728bd"
+  }
+}

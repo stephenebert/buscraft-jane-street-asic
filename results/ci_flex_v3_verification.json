@@ -1,0 +1,70 @@
+{
+  "attempts_retained": [
+    "attempt-01-empty-parser.json",
+    "attempt-02-wrapper-failure/"
+  ],
+  "checks": {
+    "firmware_pytest": 109,
+    "flex_v3_rtl": {
+      "failed": 0,
+      "passed": 5,
+      "skipped": 0
+    },
+    "legacy_reset_default_sdk": {
+      "cases": 2,
+      "checks": 42
+    },
+    "legacy_reset_full": {
+      "cases": 24,
+      "checks": 898
+    },
+    "legacy_rtl": {
+      "failed": 0,
+      "passed": 15,
+      "skipped": 0
+    },
+    "reviewer_pytest": 42,
+    "routing_binding_package_unittest": 40
+  },
+  "config_sha256": "74e13f66d823374ab215dead3f1938a61696695219fea27e53ebc771dd1250d7",
+  "date": "2026-10-11",
+  "evidence": {
+    "bytes": 166739,
+    "files": 45,
+    "manifest_sha256": "9dc7da15fc22ad25da179c459c717359da58e31ea773f34cffdfe091d64f059e",
+    "path": "results/ci_flex_v3_evidence.tar.gz",
+    "sha256": "b87e8c8c4690e73f7154aef9f3ae39c79dc6e82f3663f7d9d9e5ef263edbe4ba"
+  },
+  "limitations": [
+    "Cached pinned base runtime; pytest dependency setup was fresh. Its transitive packages are recorded, not hash-pinned by test/requirements.txt.",
+    "Local ARM64 execution is not the workflow's Ubuntu-hosted environment or a hosted Actions completion.",
+    "No new gate-level, placement, routing, timing, SDF or physical-hardware run.",
+    "Waveforms, simulator products, image layers and full source snapshot omitted from this compact archive; identities and reconstructable source delta are retained."
+  ],
+  "qualified_rtl_and_physical_settings_unchanged": true,
+  "review": "docs/ci-flex-v3-review.md",
+  "runtime": {
+    "base_image": "protocol-emulator-reviewer:c23ef8aecb69-arm64",
+    "base_image_id": "sha256:3116ac1dab5d67ac01e621238a8469bc1915064dd7e982b11d92794898223ff4",
+    "base_reused": true,
+    "cocotb": "2.0.1",
+    "cpus": 2,
+    "execution_image_id": "sha256:88ecfbbfa34110432173944c0148251e0f47216b21cece7b6e03aef4583a344f",
+    "execution_network": "none",
+    "memory": "4g",
+    "platform": "linux/arm64",
+    "pytest": "8.4.2",
+    "python": "3.11.14",
+    "test_requirements_installed": true
+  },
+  "schema": "ci-flex-v3-verification-v1",
+  "scope": "Local execution of all six verification run blocks from the repaired submission test workflow.",
+  "source_changed_paths": [
+    ".github/workflows/test.yaml",
+    "src/config.json"
+  ],
+  "source_commit": "89085e966ec6fc76b6359b25a2984078b355b9cd",
+  "source_manifest_sha256": "daa96fb9241451152f11704f512114e3310792eb95f1cdad04984baa7eec40a0",
+  "status": "passed",
+  "workflow_sha256": "cf3f406c642525902d57a0f51eab27cde429f75f72c528cfcb0f502bb0d80f47"
+}

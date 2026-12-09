@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "hardware_commit": "7618e9259abf21a20e74d1504e342b2a3f5e75df",
+  "rtl_sha256": {
+    "src/flex_core.v": "96dc23c7b820e167226baeadf480ddf430d054e8e45cb51a4752117d6703d9e9",
+    "src/flex_loader.v": "cfaf5d3c233aa6ce1c08df80a16f878a179bcf9beb7f03c22c054bb272262b2b",
+    "src/flex_top.v": "5b23fa519bdc061b959e2396bd9f692ce8db9b7269a8c497ba1487e496d4192f"
+  },
+  "historical_formal": {
+    "jobs": 10,
+    "distinct_property_sets": 9,
+    "witnesses": 13,
+    "negative_control_executions": 12
+  },
+  "extra_8x4_edge_checks": {
+    "proofs": [
+      "prepared edge transitions",
+      "arming invariant step",
+      "legacy instruction transition equivalence"
+    ],
+    "mutants": 3,
+    "operand_encodings": 32,
+    "edges": 256
+  },
+  "disabled_watchdog_and_boundaries": {
+    "proofs": 1,
+    "formal_mutations": 1,
+    "rx_transitions": 512,
+    "boundary_observations": 20,
+    "simulation_mutants": 8
+  },
+  "scope": "final RTL digital properties, ownership with unconstrained core outputs, actual core for STOP/watchdog/edge, binary modeled inputs and property preconditions; no board or silicon measurement.",
+  "evidence_sha256": {
+    "source-binding.json": "d5f036d5de336649f335b3df702996947ecc53d201d4aeed0a21b808812da08b",
+    "binding.diff": "8fec993dca8cff0caf656c4e7f6a176eceec142fcfcfcc828ad0adf7720785ac",
+    "formal-run-02/result.json": "4ed5adcffd8c7a6e13d3bbbc283b65ce0ca3155e8e2d6197215d07e7864839fe",
+    "formal-run-02/evidence-manifest.json": "89a6be60adf83551e3639bd094b060f95ac10b40ec88e3533c9df4330d41693d",
+    "edge-run-01/results.json": "8992202a67602956375388e7b372511d5a657e830de80d9b4692e050bfb99002",
+    "boundary-run-02/report.json": "137f75933434512b12f0422ec8764cfcf3cd5dd1c5656688513fbe4f1edc998a"
+  },
+  "independent_isa_replay": {
+    "transition_cases": 1311232,
+    "controls": 32,
+    "additional_edge_cases": 256,
+    "edge_case_subclasses": {
+      "arm": 128,
+      "hold": 64,
+      "consume": 64
+    },
+    "recorded_legal_in_encoding_sweep": 177520,
+    "recorded_invalid_in_encoding_sweep": 871056,
+    "rejected_mutants": 16,
+    "core_sha256": "96dc23c7b820e167226baeadf480ddf430d054e8e45cb51a4752117d6703d9e9",
+    "audit_sha256": "ad1cb9b3ce2fc953dba6707c27639be9589784af5688077c4d9c2390ff129ab8"
+  }
+}

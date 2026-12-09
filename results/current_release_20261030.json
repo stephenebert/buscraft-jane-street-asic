@@ -1,0 +1,378 @@
+{
+  "schema": "buscraft-current-release-verification-v1",
+  "status": "passed",
+  "date": "2026-10-30",
+  "tested_software_commit": "3e46a837dbc3e9a3da2fb8bdeca30877e88a707d",
+  "publication_source_note": "The final documentation/package commit is recorded separately in the release manifest. The source commits below identify the executions, not a later publication commit.",
+  "frozen_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "frozen_baseline_preserved": true,
+  "software": {
+    "receipt": {
+      "path": "build/release40-20261030-01/clean-03/build/full-regression/report.json",
+      "sha256": "c1cd5e5189e7671a963a280b201887e14954f314953114d07809700bda9ab955"
+    },
+    "source_commit": "3e46a837dbc3e9a3da2fb8bdeca30877e88a707d",
+    "cases": 2093,
+    "passed": 2093,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "module_executions": 172,
+    "explicitly_excluded_modules": 47,
+    "hashed_tracked_files": 2432,
+    "tracked_sources_unchanged": true
+  },
+  "earlier_clean_software": {
+    "receipt": {
+      "path": "build/release40-20261030-01/clean-02/build/full-regression/report.json",
+      "sha256": "8ae1337297affae9c0f69e5309112291c800833d63e51b1fed6eb98961e2b28e"
+    },
+    "source_commit": "5855384a4bf082440bd5fb9b0147d762fc3e42d8",
+    "cases": 2089,
+    "passed": 2089,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "module_executions": 171,
+    "explicitly_excluded_modules": 47,
+    "hashed_tracked_files": 2431,
+    "tracked_sources_unchanged": true
+  },
+  "normal_build_smokes": {
+    "source_commit": "5855384a4bf082440bd5fb9b0147d762fc3e42d8",
+    "hardware_and_smoke_sources_unchanged_at_tested_software_commit": true,
+    "source_paths_checked": [
+      "src/flex_core.v",
+      "src/flex_loader.v",
+      "src/flex_top.v",
+      "test/Makefile",
+      "test/flex_submission_tb.v",
+      "test/test_flex_submission.py",
+      "test/test_routing_submission.py",
+      "test/test_buscraft_submission.py"
+    ],
+    "functional_without_sdf": true,
+    "rtl": {
+      "receipt": {
+        "path": "build/release40-20261030-01/clean-02/build/rtl/results.xml",
+        "sha256": "60420fb30e7b03436ca85d8f213de03810934d97f68af77ccc602a62bfcca197"
+      },
+      "passed": 6,
+      "cases": [
+        "both_engines_reach_upper_half_and_final_word",
+        "stopped_clock_reset_invalidates_both_programs",
+        "peer_loading_pause_and_fault_do_not_change_running_trace",
+        "routes_permissions_and_conflict_preserve_peer",
+        "stopped_clock_reset_restores_default_routes",
+        "byte_operations_and_clock_contract"
+      ],
+      "compiled_image": {
+        "path": "build/release40-20261030-01/clean-02/build/rtl/sim/sim.vvp",
+        "sha256": "4b274a0b6505fa5787ba8ae13dd54eecfb6a1fd1abf007f8678a36263b3e43ec"
+      }
+    },
+    "gates": {
+      "receipt": {
+        "path": "build/release40-20261030-01/clean-02/build/gates/results.xml",
+        "sha256": "a00c4ce88d76767a50b57bdae3701d0fb1d8930a61d3efd2ea0a8193cb8d780f"
+      },
+      "passed": 6,
+      "cases": [
+        "both_engines_reach_upper_half_and_final_word",
+        "stopped_clock_reset_invalidates_both_programs",
+        "peer_loading_pause_and_fault_do_not_change_running_trace",
+        "routes_permissions_and_conflict_preserve_peer",
+        "stopped_clock_reset_restores_default_routes",
+        "byte_operations_and_clock_contract"
+      ],
+      "compiled_image": {
+        "path": "build/release40-20261030-01/clean-02/build/gates/sim/sim.vvp",
+        "sha256": "e0d25bbfcd082ca3cf079255f821b91a2adf61ba8c4135927ee96b21f1491cce"
+      }
+    }
+  },
+  "max31855_linux": {
+    "source_commit": "5855384a4bf082440bd5fb9b0147d762fc3e42d8",
+    "audit": {
+      "path": "build/release40-20261030-01/clean-02/build/max31855/audit.json",
+      "sha256": "16aa6048e5e1d27aa30bf508d35bab173d494ccc3b40aa40dcad25bff9a27ada"
+    },
+    "controls": {
+      "path": "build/release40-20261030-01/clean-02/build/max31855/controls/report.json",
+      "sha256": "4830bb72ffbcce949f135bde0d4eebd44bf6ebca89656adabf559d4235e91d13"
+    },
+    "execution_source_manifest": {
+      "path": "build/release40-20261030-01/clean-02/build/max31855/run/source-manifest.json",
+      "sha256": "f99ac0c24fd67c9d64880514fef6ecf4d88d29c699fe9b459125e43c804cd01c"
+    },
+    "checkout_source_manifest": {
+      "path": "build/release40-20261030-01/clean-02/build/max31855/run/checkout-source-manifest.json",
+      "sha256": "2458cbbdec56f0a7023186d153b0f046da42807c0e5344554e25d716b0a2d041"
+    },
+    "cases": 30,
+    "watchdog_cases": 2,
+    "rejected_corruption_controls": 24,
+    "clock_profiles_hz": [
+      20000000,
+      40000000
+    ],
+    "cached_kernel_and_helper_inputs": true,
+    "fresh_application_guests_and_wrappers": true,
+    "limits": [
+      "Matched frozen-core 20 MHz and candidate-core 40 MHz functional executions.",
+      "Frames reload through the public loader only between SPI transfers; UART keeps running.",
+      "Physical SPI timing, UART baud and sensor watchdog duration are preserved across clocks.",
+      "Real Linux driver, buffered application, retry and cleanup paths; cached kernel and helper sources; current application, guests and wrapper freshly compiled.",
+      "Synthetic fixed-contract SPI controller; chip time freezes during QEMU or IPC waits.",
+      "No analog sensor, SDF, board, package or silicon measurement."
+    ]
+  },
+  "checksum_recovery_routed": {
+    "source_commit": "5855384a4bf082440bd5fb9b0147d762fc3e42d8",
+    "source_files_unchanged_at_tested_software_commit": 25,
+    "comparison": {
+      "path": "build/release40-20261030-01/clean-02/build/checksum-routed-clean/comparison.json",
+      "sha256": "20201663dff6309ce472fd9c0ced06510043a15bbfa8bdcdfc71721967e7b7a6"
+    },
+    "source_check": {
+      "path": "build/release40-20261030-01/clean-02/build/checksum-routed-clean/source-check.json",
+      "sha256": "b2dd00aed8a2e0389c827f36cb9f88577eb16d2bc6c26e22dda754f45076e12b"
+    },
+    "source_manifest": {
+      "path": "build/release40-20261030-01/clean-02/build/checksum-routed-clean/source-manifest.json",
+      "sha256": "5a9ccc48d5a8654c41a06dece70a7635f8e43c7422fd368975b2e8c557a40ab1"
+    },
+    "declaration": {
+      "path": "build/release40-20261030-01/clean-02/build/checksum-routed-clean/declaration.json",
+      "sha256": "9a4fc990dacc145dc094406a26263f02504d4b44dd55b8c9220df34d30568e79"
+    },
+    "configurations": 14,
+    "positive_configurations": 10,
+    "deliberately_bad_programs": 4,
+    "fresh_simulations": 56,
+    "matched_rtl_gate_pairs": 28,
+    "matched_uart_pairs": 28,
+    "clock_period_ps": 25000,
+    "independent_review": {
+      "summary": {
+        "path": "build/release40-20261030-01/checksum-independent/summary.json",
+        "sha256": "37b2e8c975420bf5aa6380890c1ba5ef87095dd1e7b55689091eced3cc851c5b"
+      },
+      "review": {
+        "path": "build/release40-20261030-01/checksum-independent/review.json",
+        "sha256": "80e64316223a545baf99df357db661e3fa1d2e064399dbbc3a138b1793c415d6"
+      },
+      "verifier": {
+        "path": "build/release40-20261030-01/checksum-independent/verify.py",
+        "sha256": "b7c675462df7e875ed0540cd85f7496f28df50a70998a43ce78cf13435485814"
+      },
+      "bound_files": 752,
+      "clock_edges": 19974804,
+      "raw_trace_rows": 329972,
+      "rtl_positive_replies": 438,
+      "captures": 56,
+      "matched_UART_pairs": 28,
+      "gates_positive_replies": 438,
+      "matched_RTL_gate_pairs": 28,
+      "configurations": 14,
+      "rtl_negative_replies_examined": 8,
+      "rtl_negative_controls_rejected": 4,
+      "gates_negative_replies_examined": 8,
+      "gates_negative_controls_rejected": 4,
+      "raw_byte_identical_trace_pairs": 28
+    },
+    "limits": [
+      "No experiment modules imported. CRCs use independent polynomial division. This is a second evidence check, not a new simulation.",
+      "The primary observer remains responsible for the full response timing, recovery, watchdog and UART frame interpretation contracts.",
+      "RTL/gate public states mask only disabled output-latch bits and collapse consecutive equal states. All timestamps, output enables, resolved inputs, host inputs and status remain significant.",
+      "Public loader upload occurs before trace capture; supplied image hashes and the executed fixture bind upload, with no complete saved upload-bus transcript or instruction-memory readback.",
+      "Functional gate models without SDF, pad/package effects, board operation or silicon measurements.",
+      "Bounded 40 MHz matrix only. Engine 1 is representative, maximum length uses CRC-8/MAXIM only; no 20 MHz or complete one-byte sweep on gates."
+    ]
+  },
+  "fresh_runtime": {
+    "receipt": {
+      "path": "build/buscraft40-runtime-fresh-20261030-02/runtime.json",
+      "sha256": "3c3b444ec8a2bbc61c31e6001a7404bca22b9d8cd3b478cca59de020a9cfa780"
+    },
+    "base_reference": "python:3.11.14-slim-bookworm@sha256:65a93d69fa75478d554f4ad27c85c1e69fa184956261b4301ebaf6dbb0a3543d",
+    "reviewer_image": "sha256:8e342e08b49d88c02a480dfce0a3bddf28c2367f574a27988d0d6c63a8d0b434",
+    "linux_image": "sha256:a993fde856264fa5c57cc7cb545c2de53fb6e10c2ba3213defb78f3209d2f2f3",
+    "no_cache_builds": true,
+    "kernel_rebuilt": false
+  },
+  "fresh_runtime_recovery": {
+    "receipt": {
+      "path": "build/buscraft40-recovery-fresh-runtime-20261030-01/report.json",
+      "sha256": "dac65a4d2072c26874708519537a184f15a5954b4904f7c84555bd381e75e989"
+    },
+    "source_commit": "5855384a4bf082440bd5fb9b0147d762fc3e42d8",
+    "source_identity_kind": "git-checkout",
+    "positive_cases": 4,
+    "intended_rejected_controls": 1,
+    "matched_uart_cases": 5,
+    "clock_hz": 40000000,
+    "cached_kernel_and_fixture": true,
+    "limits": [
+      "Fresh guests, RTL and QEMU execution using verified cached kernel and fixture.",
+      "Runtime freshly built and qualified by the supplied receipt; exact live image rechecked.",
+      "No new kernel build. Functional simulation without SDF; no board or silicon measurement."
+    ]
+  },
+  "source_zip_recovery": {
+    "receipt": {
+      "path": "build/buscraft40-zip-check-20261030-01/recovery-from-source-zip/report.json",
+      "sha256": "a934069bab1f23de7112b94c81eb798af8abc622c427cff34a54271f33139452"
+    },
+    "source_commit": "3e46a837dbc3e9a3da2fb8bdeca30877e88a707d",
+    "source_identity_kind": "verified-packet-source",
+    "positive_cases": 4,
+    "intended_rejected_controls": 1,
+    "matched_uart_cases": 5,
+    "clock_hz": 40000000,
+    "cached_kernel_and_fixture": true,
+    "limits": [
+      "Fresh guests, RTL and QEMU execution using verified cached kernel and fixture.",
+      "Runtime freshly built and qualified by the supplied receipt; exact live image rechecked.",
+      "No new kernel build. Functional simulation without SDF; no board or silicon measurement."
+    ],
+    "extraction_and_copy_review": {
+      "path": "build/release40-20261030-01/new-receipts/source-zip-execution-review.json",
+      "sha256": "a35d620259d47c67f8202444f5dbf22e516fa68f07ceed11112f7d722cb334f2"
+    }
+  },
+  "physical_implementation": {
+    "qualification_record": {
+      "path": "results/hardware_margin_20261029.json",
+      "sha256": "d1454936253752f6a5ae8717c507b11ab02786f6a3df7b60924ec1c9b5767ee2"
+    },
+    "current_input_binding": {
+      "path": "build/release40-20261030-01/current-binding.json",
+      "sha256": "04e4b0c35ed9f3b6521892a916c730fed2452e858d0d7054cf87b489beb1088e"
+    },
+    "compact_reference": {
+      "path": "results/buscraft40_build_binding.json",
+      "sha256": "510f2aac70d0bb434b20903191aecd6d1a609d26c2664af45abe6781ca4f1c52"
+    },
+    "physical_archive": {
+      "bytes": 175022676,
+      "every_archived_file_verified": true,
+      "excluded": [
+        "compiled replay .vvp files",
+        "physical intermediates not bound by the audit or exported in final/"
+      ],
+      "files": 908,
+      "manifest_sha256": "3b5a9ea7b89504d76d21273091fcbc12e73ab7bda0d761e13b64f09fb49da561",
+      "path": "results/hardware_margin_20261029_evidence.tar.gz",
+      "sha256": "c225a64148e8b62b0dc7d913ca111946cb394e18d2bfebefadb8baea90776e5a"
+    },
+    "source_rtl_sha256": {
+      "src/flex_core.v": "ac574a7a398fe23e1d275e266706a111628ce7dc7665e4f739ff42d31acedb39",
+      "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+      "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46"
+    },
+    "clock_period_ns": 25,
+    "tiles": "6x4",
+    "passed_metric_checks": 28,
+    "passed_official_prechecks": 9,
+    "minimum_setup_slack_ns": 1.4990054066752605,
+    "minimum_hold_slack_ns": 0.14847923311120362,
+    "new_cad_run": false,
+    "timing_coverage": {
+      "nom_fast_1p32V_m40C": {
+        "check_setup_messages": "",
+        "fresh_raw_metrics_match_final": true,
+        "partially_unannotated_drivers": 0,
+        "propagated_clock_in_paths": true,
+        "raw_unannotated_drivers": 130,
+        "unannotated_outputs_confirmed_disconnected": 130,
+        "unconstrained_path_labels": [],
+        "unpropagated_clocks": []
+      },
+      "nom_slow_1p08V_125C": {
+        "check_setup_messages": "",
+        "fresh_raw_metrics_match_final": true,
+        "partially_unannotated_drivers": 0,
+        "propagated_clock_in_paths": true,
+        "raw_unannotated_drivers": 130,
+        "unannotated_outputs_confirmed_disconnected": 130,
+        "unconstrained_path_labels": [],
+        "unpropagated_clocks": []
+      },
+      "nom_typ_1p20V_25C": {
+        "check_setup_messages": "",
+        "fresh_raw_metrics_match_final": true,
+        "partially_unannotated_drivers": 0,
+        "propagated_clock_in_paths": true,
+        "raw_unannotated_drivers": 130,
+        "unannotated_outputs_confirmed_disconnected": 130,
+        "unconstrained_path_labels": [],
+        "unpropagated_clocks": []
+      }
+    },
+    "scope": "Retained implementation of the identical current RTL and physical settings. Block STA at nominal extracted RC and three cell PVT corners; no new full-chip or board qualification."
+  },
+  "retained_failed_attempts": [
+    {
+      "receipt": {
+        "path": "build/release40-20261030-01/new-receipts/failed-initial-software/report.json",
+        "sha256": "7c061afeef79f48fd3521bd9274d281b3d8e7ff50955b34cdaa1732d7283610e"
+      },
+      "status": "failed",
+      "source_commit": "e5da0204880fc41914b72aa172170eafc7bca525",
+      "totals": {
+        "cases": 2072,
+        "passed": 2042,
+        "failures": 30,
+        "errors": 0,
+        "skips": 0
+      },
+      "failed_modules": [
+        "demo/mcp23017-bringup/test_prepare_case.py",
+        "test/test_both_edge_evidence.py",
+        "test/test_hosted_smoke_summary.py",
+        "test/test_hosted_workspace.py",
+        "test/test_repair_reviewer.py",
+        "test/test_routing_ocaml_evidence.py",
+        "test/test_supplement_evidence_guards.py",
+        "test/test_witness_reduction_reviewer.py"
+      ],
+      "resolution": "Initial migration/reproducibility failures retained. The later clean-02 and clean-03 executions passed; historical evidence was preserved."
+    },
+    {
+      "receipt": {
+        "path": "build/buscraft40-runtime-fresh-20261030-01/runtime.json",
+        "sha256": "47d27eef95a0e76628042f211bc68bee283ce6e3b4ff0ebad37043d2e9afe742"
+      },
+      "status": "failed",
+      "reason": "BuildKit interpreted a local sha256 image reference as a registry image name. The next attempt used a unique local tag verified against the fresh parent image and layer ancestry."
+    },
+    {
+      "receipt": {
+        "path": "build/release40-20261030-01/new-receipts/failed-packet/initial-build-failure.json",
+        "sha256": "2598cfcd649f98eb847e983153bcc2719551da50a6826136d0edf8227488df97"
+      },
+      "status": "failed",
+      "reason": "The local archive verifier initially omitted the embedded physical manifest from its expected inventory. Corrected against the authoritative archive; original bytes unchanged."
+    }
+  ],
+  "third_party_source": {
+    "archive": {
+      "path": "build/release40-20261030-01/third-party/buscraft40-third-party-source.tar.gz",
+      "sha256": "a13c20ed7620ae51d5081acf366fc3438f039450fd77eaac4414e8dd310af0ef"
+    },
+    "archive_receipt": {
+      "path": "build/release40-20261030-01/third-party/archive-receipt.json",
+      "sha256": "dc12e1f05b9e3079d42ced840f0189c57c30acd1d2524aaa5c8a13963debe360"
+    },
+    "scope": "Exact BusyBox/glibc sources, licenses, static-app source and rebuild receipts; Linux sources are in the evidence packet."
+  },
+  "limits": [
+    "Bounded experiments and software regression are not an exhaustive proof that the design has no bugs.",
+    "Gate simulations are functional without SDF delays. No board, package, pads, temperature or silicon measurements were made.",
+    "Kernel and fixture binaries were restored and checked against retained identities; this release check did not rebuild them.",
+    "The no-cache runtime build and source-ZIP recovery were local. No new hosted physical build or paid service was used.",
+    "Physical STA has 10 ns I/O budgets at 25 ns; final shuttle timing, assembly, wiring and electrical compatibility still need board validation.",
+    "Historical archives and the frozen baseline retain their original names and bytes."
+  ]
+}

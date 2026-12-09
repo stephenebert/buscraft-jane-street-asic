@@ -1,0 +1,204 @@
+{
+  "schema": "buscraft-hosted-smoke-review-v1",
+  "date_local": "2026-10-27",
+  "timezone": "America/Los_Angeles",
+  "status": "passed",
+  "repository": "https://github.com/stephenebert/buscraft",
+  "run_id": 40606508492,
+  "run_url": "https://github.com/stephenebert/buscraft/actions/runs/40606508492",
+  "run_attempt": 1,
+  "source_sha": "e09bee8fe020855374152299888f0d0cfb19fb84",
+  "frozen_hardware_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "started_at_utc": "2026-10-28T00:05:43Z",
+  "completed_at_utc": "2026-10-28T00:08:25Z",
+  "job_seconds": 162,
+  "environment": {
+    "python": "3.11.17 (main, Oct  1 2026, 14:32:31) [GCC 13.3.0]",
+    "executable": "/opt/hostedtoolcache/Python/3.11.17/x64/bin/python",
+    "platform": "Linux-6.17.0-1022-azure-x86_64-with-glibc2.39",
+    "packages": {
+      "cocotb": "2.0.1",
+      "pytest": "8.4.2",
+      "pyserial": "3.5"
+    },
+    "tools": {
+      "iverilog": {
+        "exit_code": 0,
+        "version": "Icarus Verilog version 12.0 (stable) ()"
+      },
+      "vvp": {
+        "exit_code": 0,
+        "version": "Icarus Verilog runtime version 12.0 (stable) ()"
+      }
+    },
+    "python_optimize": 0
+  },
+  "counts": {
+    "software_modules": 22,
+    "software_cases": 229,
+    "rtl_cases": 10,
+    "loader_cases": 10
+  },
+  "software_modules": {
+    "test/test_controller_rejection_and_clock.py": 4,
+    "test/test_controller_failure_cleanup.py": 8,
+    "test/test_controller_interrupt_cleanup.py": 7,
+    "test/test_controller_program_memory.py": 10,
+    "test/test_fixture_reply_status.py": 1,
+    "test/test_linux_fixture_reply.py": 2,
+    "test/test_matrix_wrapper_outcome.py": 1,
+    "test/test_tooling_review_controls.py": 8,
+    "test/test_optimized_evidence_guards.py": 7,
+    "test/test_evidence_source_policy.py": 17,
+    "test/test_retained_source_versions.py": 6,
+    "test/test_flex_submission_binding.py": 7,
+    "test/test_package_flex_release.py": 14,
+    "test/test_routing_submission_binding.py": 14,
+    "test/test_package_routing_release.py": 26,
+    "test/test_rtl_test_results.py": 45,
+    "test/test_uart_program.py": 4,
+    "test/test_protocol_program.py": 4,
+    "test/test_assembler_guards.py": 10,
+    "test/test_firmware_validation.py": 9,
+    "experiments/stalled_host_linux/test_reproduce.py": 13,
+    "test/test_hosted_smoke_summary.py": 12
+  },
+  "rtl_cases": {
+    "current-top": [
+      {
+        "module": "test_flex_submission",
+        "name": "both_engines_reach_upper_half_and_final_word",
+        "status": "passed"
+      },
+      {
+        "module": "test_flex_submission",
+        "name": "stopped_clock_reset_invalidates_both_programs",
+        "status": "passed"
+      },
+      {
+        "module": "test_flex_submission",
+        "name": "peer_loading_pause_and_fault_do_not_change_running_trace",
+        "status": "passed"
+      },
+      {
+        "module": "test_routing_submission",
+        "name": "routes_permissions_and_conflict_preserve_peer",
+        "status": "passed"
+      },
+      {
+        "module": "test_routing_submission",
+        "name": "stopped_clock_reset_restores_default_routes",
+        "status": "passed"
+      }
+    ],
+    "boundaries": [
+      {
+        "module": "test_flex_boundaries",
+        "name": "wait_4095_has_exact_public_pin_interval",
+        "status": "passed"
+      },
+      {
+        "module": "test_flex_boundaries",
+        "name": "limit_zero_clears_an_active_watchdog",
+        "status": "passed"
+      },
+      {
+        "module": "test_flex_boundaries",
+        "name": "skipne_at_127_faults_without_wrapping",
+        "status": "passed"
+      },
+      {
+        "module": "test_flex_boundaries",
+        "name": "unwritten_final_word_faults_and_releases_outputs",
+        "status": "passed"
+      },
+      {
+        "module": "test_flex_boundaries",
+        "name": "rejected_paused_word_write_preserves_original_instruction",
+        "status": "passed"
+      }
+    ]
+  },
+  "loader_cases": [
+    {
+      "engine": 0,
+      "case": "stop_preserves_program_byte_and_address"
+    },
+    {
+      "engine": 0,
+      "case": "clear_invalidates_byte_and_fresh_load_works"
+    },
+    {
+      "engine": 0,
+      "case": "address_invalidates_byte"
+    },
+    {
+      "engine": 0,
+      "case": "stop_rolls_back_route_shadow_but_retains_argument"
+    },
+    {
+      "engine": 0,
+      "case": "clear_preserves_active_route_but_invalidates_argument"
+    },
+    {
+      "engine": 1,
+      "case": "stop_preserves_program_byte_and_address"
+    },
+    {
+      "engine": 1,
+      "case": "clear_invalidates_byte_and_fresh_load_works"
+    },
+    {
+      "engine": 1,
+      "case": "address_invalidates_byte"
+    },
+    {
+      "engine": 1,
+      "case": "stop_rolls_back_route_shadow_but_retains_argument"
+    },
+    {
+      "engine": 1,
+      "case": "clear_preserves_active_route_but_invalidates_argument"
+    }
+  ],
+  "verification": {
+    "all_job_steps_succeeded": true,
+    "annotation_count": 0,
+    "source_hashes_match_commit": true,
+    "frozen_rtl_bytes_unchanged": true,
+    "software_counts_agree_with_raw_logs": true,
+    "software_failures_errors_skips": 0,
+    "rtl_failures_errors_skips": 0,
+    "artifact_count": 0,
+    "evidence_artifacts_verified": 115,
+    "retained_source_files_verified": 412,
+    "external_baseline_archive": "not supplied to this run"
+  },
+  "raw_logs": {
+    "path": "results/hosted_smoke_20261027_logs.zip",
+    "bytes": 59066,
+    "sha256": "3fd004ec1f044a5ac27e19ac2d4086ec6ba1017311b090cc1af78502d5438406",
+    "case_receipt_member": "check/11_Record exact test identities and results in logs.txt"
+  },
+  "controls": {
+    "both_repositories_private": true,
+    "actions_restored_to_disabled": true,
+    "spending_limit_changed": false,
+    "artifact_or_cache_uploads": false,
+    "workflow_job_timeout_minutes": 20,
+    "automatic_retries": 0
+  },
+  "local_rehearsal": {
+    "source_sha": "e09bee8fe020855374152299888f0d0cfb19fb84",
+    "status": "passed",
+    "software_cases": 229,
+    "rtl_cases": 10,
+    "loader_cases": 10,
+    "runtime": "Reused local Linux container with Python 3.11.14; distinct from the fresh hosted Ubuntu environment."
+  },
+  "limits": [
+    "Bounded software checks and functional RTL only; not the complete software suite.",
+    "No full Linux, routed gates, SDF, physical design, board or silicon execution.",
+    "This summary does not retain waveforms; artifact-free runs retain the printed receipt in job logs."
+  ]
+}

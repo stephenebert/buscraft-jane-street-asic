@@ -1,0 +1,75 @@
+{
+  "schema": "loader-contract-v1",
+  "status": "passed",
+  "cases": [
+    {
+      "engine": 0,
+      "case": "stop_preserves_program_byte_and_address"
+    },
+    {
+      "engine": 0,
+      "case": "clear_invalidates_byte_and_fresh_load_works"
+    },
+    {
+      "engine": 0,
+      "case": "address_invalidates_byte"
+    },
+    {
+      "engine": 0,
+      "case": "stop_rolls_back_route_shadow_but_retains_argument"
+    },
+    {
+      "engine": 0,
+      "case": "clear_preserves_active_route_but_invalidates_argument"
+    },
+    {
+      "engine": 1,
+      "case": "stop_preserves_program_byte_and_address"
+    },
+    {
+      "engine": 1,
+      "case": "clear_invalidates_byte_and_fresh_load_works"
+    },
+    {
+      "engine": 1,
+      "case": "address_invalidates_byte"
+    },
+    {
+      "engine": 1,
+      "case": "stop_rolls_back_route_shadow_but_retains_argument"
+    },
+    {
+      "engine": 1,
+      "case": "clear_preserves_active_route_but_invalidates_argument"
+    }
+  ],
+  "source_sha256": {
+    "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+    "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+    "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46",
+    "experiments/loader_contract/testbench.v": "a9874f8970fca4ac94cfbefe441ea7efe4ad2a9ba2c80e4c58134080a334410c",
+    "experiments/loader_contract/run.py": "ad8c255d4ca2113362e803d25071a29b7ad62799b1982f82da15bcc0e510bf0c"
+  },
+  "commands": [
+    [
+      "/opt/oss-cad-suite/bin/iverilog",
+      "-g2012",
+      "-s",
+      "loader_contract_tb",
+      "-o",
+      "/evidence/loader-contract-01/test.vvp",
+      "/work/src/flex_core.v",
+      "/work/src/flex_loader.v",
+      "/work/src/flex_top.v",
+      "/work/experiments/loader_contract/testbench.v"
+    ],
+    [
+      "/opt/oss-cad-suite/bin/vvp",
+      "/evidence/loader-contract-01/test.vvp"
+    ]
+  ],
+  "scope": "Fresh functional RTL simulation through public ports; no SDF or hardware measurements.",
+  "runtime_image": "sha256:88ecfbbfa34110432173944c0148251e0f47216b21cece7b6e03aef4583a344f",
+  "simulation_log": "PASS engine=0 stop_preserves_program_byte_and_address\nPASS engine=0 clear_invalidates_byte_and_fresh_load_works\nPASS engine=0 address_invalidates_byte\nPASS engine=0 stop_rolls_back_route_shadow_but_retains_argument\nPASS engine=0 clear_preserves_active_route_but_invalidates_argument\nPASS engine=1 stop_preserves_program_byte_and_address\nPASS engine=1 clear_invalidates_byte_and_fresh_load_works\nPASS engine=1 address_invalidates_byte\nPASS engine=1 stop_rolls_back_route_shadow_but_retains_argument\nPASS engine=1 clear_preserves_active_route_but_invalidates_argument\nPASS all 10 loader contract cases\n/work/experiments/loader_contract/testbench.v:82: $finish called at 70500000 (1ps)\n",
+  "baseline_commit": "39baefd6d366a2acd9d109141b951e8599530738"
+}

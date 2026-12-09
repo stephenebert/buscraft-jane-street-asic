@@ -1,0 +1,51 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.91kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.11.14-slim-bookworm@sha256:65a93d69fa75478d554f4ad27c85c1e69fa184956261b4301ebaf6dbb0a3543d
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 117B done
+#3 DONE 0.0s
+
+#4 [1/8] FROM docker.io/library/python:3.11.14-slim-bookworm@sha256:65a93d69fa75478d554f4ad27c85c1e69fa184956261b4301ebaf6dbb0a3543d
+#4 resolve docker.io/library/python:3.11.14-slim-bookworm@sha256:65a93d69fa75478d554f4ad27c85c1e69fa184956261b4301ebaf6dbb0a3543d done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 16.03kB done
+#5 DONE 0.0s
+
+#6 [7/8] RUN python /opt/reviewer/install-runtime.py
+#6 CACHED
+
+#7 [3/8] COPY runtime-manifest.json install-runtime.py /opt/reviewer/
+#7 CACHED
+
+#8 [6/8] RUN rm -f /etc/apt/sources.list.d/debian.sources     && printf '%s\n'        'deb [check-valid-until=no] https://snapshot.debian.org/archive/debian/20260919T000000Z bookworm main'        'deb [check-valid-until=no] https://snapshot.debian.org/archive/debian-security/20260919T000000Z bookworm-security main'        > /etc/apt/sources.list.d/reviewer-snapshot.list     && apt-get update     && apt-get install --yes --no-install-recommends        git=1:2.39.5-0+deb12u3        git-man=1:2.39.5-0+deb12u3        ca-certificates=20230311+deb12u1        gcc=4:12.2.0-3 g++=4:12.2.0-3        libc6-dev=2.36-9+deb12u14 make=4.3-4.1     && git config --system --add safe.directory /work     && rm -rf /var/lib/apt/lists/*
+#8 CACHED
+
+#9 [4/8] COPY vvp-base-python.sh /opt/reviewer/icarus-bin/vvp
+#9 CACHED
+
+#10 [2/8] RUN test "$(dpkg --print-architecture)" = arm64
+#10 CACHED
+
+#11 [5/8] RUN chmod 755 /opt/reviewer/icarus-bin/vvp
+#11 CACHED
+
+#12 [8/8] WORKDIR /work
+#12 CACHED
+
+#13 exporting to image
+#13 exporting layers done
+#13 exporting manifest sha256:22b87a238c7e605fd652ade07491365290df3c9a967595994f2ce1e0de70c39a done
+#13 exporting config sha256:061c6db1322c8a38723be8c43f4fe151f509aeb72f2f4003fad34328c4a2d5bb done
+#13 exporting attestation manifest sha256:fe123eab9c0f7da2727fa8b7ac89c6b161f88a37152311846b65175a69e1f66d done
+#13 exporting manifest list sha256:877c7c19763ce76ddb78155e0e85ee2f8b057ac739a9bd33d6382235929c2937 done
+#13 naming to docker.io/library/protocol-emulator-reviewer:0308298d1332-arm64 done
+#13 unpacking to docker.io/library/protocol-emulator-reviewer:0308298d1332-arm64 done
+#13 DONE 0.0s

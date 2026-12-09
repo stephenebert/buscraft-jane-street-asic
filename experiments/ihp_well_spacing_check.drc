@@ -1,0 +1,146 @@
+# SPDX-License-Identifier: Apache-2.0
+# Connectivity/derivation expressions adapted from IHP-Open-PDK,
+# Copyright 2025 IHP PDK Authors, Apache License Version 2.0.
+# https://www.apache.org/licenses/LICENSE-2.0
+# Pinned revision: 2bbec755dc67ca3db0261c3d6163e15735d66710
+# Sources: ihp-sg13cmos5l/libs.tech/klayout/tech/drc/ihp-sg13cmos5l.drc
+# and rule_decks/feol/5_1_nwell.drc; shared SG13G2 layers_def.drc.
+#
+# Reduced diagnostic regression, NOT the official full DRC or a certified fix.
+# Gatecut subtracts poly from ALL FOUR active aliases used as conductors.
+# Inputs: -rd input=... -rd variant=separate|joined -rd mode=uncut|gatecut
+# Optional: -rd report=...lyrdb. An intentional NW.b1 marker is a PASS in the
+# separate/gatecut case. Assertions, not report emptiness, determine success.
+# Optional: -rd run_mode=deep|flat (default deep) for an independent hierarchy
+# control. Both modes retain the same connectivity and assertions.
+# Optional: -rd net_flatten=true|false (default false) controls
+# only post-extraction netlist inlining, before layer.nets annotation. This is
+# distinct from flattening the geometric DRC processing with run_mode=flat.
+
+$stdout.sync = true
+raise "input is required" unless $input
+raise "variant must be separate or joined" unless ["separate", "joined"].include?($variant)
+raise "mode must be uncut or gatecut" unless ["uncut", "gatecut"].include?($mode)
+$run_mode ||= "deep"
+raise "run_mode must be deep or flat" unless ["deep", "flat"].include?($run_mode)
+$net_flatten ||= "false"
+raise "net_flatten must be true or false" unless ["true", "false"].include?($net_flatten)
+source($input)
+report("IHP reduced two-well connectivity regression", $report) if $report
+$run_mode == "deep" ? deep : flat
+puts "DIAGNOSTIC variant=#{$variant} mode=#{$mode} run_mode=#{$run_mode} net_flatten=#{$net_flatten}"
+
+activ_drw = polygons(1, 0)
+gatpoly_drw = polygons(5, 0)
+cont_drw = polygons(6, 0)
+nsd_block = polygons(7, 21)
+psd_drw = polygons(14, 0)
+nwell_drw = polygons(31, 0)
+pwell_block = polygons(46, 21)
+digisub_drw = polygons(60, 0)
+res_mk = polygons(128, 0).join(polygons(24, 0))
+poly_con = gatpoly_drw.not(res_mk)
+metal1_con = polygons(8, 0).not(polygons(8, 29))
+metal2_con = polygons(10, 0).not(polygons(10, 29))
+metal3_con = polygons(30, 0).not(polygons(30, 29))
+metal4_con = polygons(50, 0).not(polygons(50, 29))
+topmetal1_con = polygons(126, 0).not(polygons(126, 29))
+via1_drw = polygons(19, 0)
+via2_drw = polygons(29, 0)
+via3_drw = polygons(49, 0)
+topvia1_drw = polygons(125, 0)
+
+chip = extent.sized(0.0)
+pwell_allowed = chip.not(pwell_block)
+digisub_gap = digisub_drw.not(digisub_drw.sized(-1.nm))
+pwell = pwell_allowed.not(nwell_drw).not(digisub_gap)
+nactiv = activ_drw.not(psd_drw.join(nsd_block))
+pactiv = activ_drw.and(psd_drw)
+ptap = pactiv.and(pwell)
+ntap = nactiv.and(nwell_drw)
+nact_fet = nactiv.and(pwell)
+pact_fet = pactiv.and(nwell_drw)
+nwell_ring = nwell_drw.with_holes
+pwell_sub = pwell.join(nwell_ring)
+
+if $mode == "gatecut"
+  nactiv_con = nactiv.not(gatpoly_drw)
+  pactiv_con = pactiv.not(gatpoly_drw)
+  nact_fet_con = nact_fet.not(gatpoly_drw)
+  pact_fet_con = pact_fet.not(gatpoly_drw)
+else
+  nactiv_con, pactiv_con = nactiv, pactiv
+  nact_fet_con, pact_fet_con = nact_fet, pact_fet
+end
+
+# All connectivity declarations from the pinned CMOS5L top deck, including
+# otherwise empty upper layers and substrate/well/tap connections.
+connect(pwell_sub, pwell)
+connect(pwell, ptap)
+connect(nwell_drw, ntap)
+connect(cont_drw, nactiv_con)
+connect(cont_drw, pactiv_con)
+connect(ntap, cont_drw)
+connect(ptap, cont_drw)
+connect(poly_con, cont_drw)
+connect(nact_fet_con, cont_drw)
+connect(pact_fet_con, cont_drw)
+connect(cont_drw, metal1_con)
+connect(metal1_con, via1_drw)
+connect(via1_drw, metal2_con)
+connect(metal2_con, via2_drw)
+connect(via2_drw, metal3_con)
+connect(metal3_con, via3_drw)
+connect(via3_drw, metal4_con)
+connect(metal4_con, topvia1_drw)
+connect(topvia1_drw, topmetal1_con)
+
+# Documented Netlist#flatten inlines each instance, preserving its own internal
+# nets. KLayout 0.30.4 Circuit::flatten_subcircuit calls the LayoutToNetlist
+# link_net_to_parent_circuit callback to retain geometry backannotation.
+# This experimental control changes neither the connection graph nor any
+# geometry-rule layer; it must pass the same unrelaxed spacing assertions.
+netlist.flatten if $net_flatten == "true"
+nwell_nets = nwell_drw.nets
+# Keep these observations before the unchanged assertions: an unsuccessful
+# case must show whether net extraction, annotation, or geometric clipping is
+# responsible. Region#each in KLayout 0.30 yields polygons with properties.
+puts "EXTRACTED_NETLIST_BEGIN"
+puts netlist.to_s
+puts "EXTRACTED_NETLIST_END"
+nwell_nets.data.each do |polygon|
+  puts "NWELL_NET bbox_dbu=#{polygon.bbox} properties=#{polygon.properties.inspect}"
+end
+metal1_con.nets.data.each do |polygon|
+  puts "METAL1_NET bbox_dbu=#{polygon.bbox} properties=#{polygon.properties.inspect}"
+end
+puts "GEOMETRY nwell=#{nwell_drw.count} annotated_nwell=#{nwell_nets.count} pwell=#{pwell.count} " \
+     "nactiv=#{nactiv_con.count} pactiv=#{pactiv_con.count} " \
+     "nact_fet=#{nact_fet_con.count} pact_fet=#{pact_fet_con.count} " \
+     "ptap=#{ptap.count} ntap=#{ntap.count}"
+# Official NW.b and NW.b1 values: 0.62 um and 1.80 um respectively.
+nw_b = nwell_nets.space(0.62.um, props_eq)
+nw_b1_pblk = pwell_block.interacting(nwell_drw)
+nw_b1_l1 = nwell_nets.space(1.80.um, props_ne).polygons
+nw_b1_l2 = nw_b1_pblk.sep(nwell_drw, 1.80.um, without_touching_edges).polygons
+nw_b1 = nw_b1_l1.join(nw_b1_l2).and(pwell)
+# Complementary same-net probe at 1.80 um proves that absence of NW.b1 is
+# attributable to net identity, rather than absent wells or excessive spacing.
+same_probe = nwell_nets.space(1.80.um, props_eq)
+nw_b_count, nw_b1_count, same_count = nw_b.count, nw_b1.count, same_probe.count
+puts "MEASURED NW.b=#{nw_b_count} NW.b1_before_pwell=#{nw_b1_l1.count} " \
+     "NW.b1_pwellblock=#{nw_b1_l2.count} NW.b1=#{nw_b1_count} same_probe=#{same_count}"
+expected_different = ($variant == "separate" && $mode == "gatecut")
+raise "unexpected same-net minimum-spacing violation" unless nw_b_count == 0
+if expected_different
+  raise "missing different-net NW.b1 witness" unless nw_b1_count > 0
+  raise "different wells incorrectly treated as same net" unless same_count == 0
+else
+  raise "unexpected different-net NW.b1 marker" unless nw_b1_count == 0
+  raise "missing same-net control witness" unless same_count > 0
+end
+nw_b.output("NW.b", "Same-net spacing below 0.62 um") if $report
+nw_b1.output("NW.b1", "Different-net spacing below 1.80 um, intentionally tested") if $report
+same_probe.output("same_net_control", "Same-net probe below 1.80 um") if $report
+puts "PASS variant=#{$variant} mode=#{$mode} run_mode=#{$run_mode} net_flatten=#{$net_flatten} " \
+     "NW.b=#{nw_b_count} NW.b1=#{nw_b1_count} same_probe=#{same_count}"

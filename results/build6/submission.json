@@ -1,0 +1,67 @@
+{
+  "evidence": {
+    "comparison.json": "f58fb12d228ca65e3d7a60962ddbb18e8454e114384c97989a527b5a843a24d4",
+    "concurrent.json": "abbefa31e1c06a8fe24048fb5e5d6b21ca9009beded839bb17f27a4f479197ad",
+    "equivalence.json": "e903acc6790951f12dcae600ec08a696664da1bee683753cac87f2084b4df6cb",
+    "gpio-comparison.json": "a91b67fc5401f94d267e7e6e126168d336839c3f58fda3b6af098ce4f01e9763",
+    "gpio-order.json": "fd0fe375ae907ab8ed354236e0dfd4d9eca48575690e87496cda40ecda068ae1",
+    "history.json": "8c39f8de5d2374d922b7e64f1a693b59ced9685ebfe4f10f98dee9ed3ee74c0c",
+    "hosted.json": "2cc27600e57ec4d4302d0fc0dc7cd0f19350691a35e53690a59846317b5cb774",
+    "hx711-bound.json": "8760aba01378c562635cce7e289049d13b0cf94cff1123cd4a37865d62fe5ae7",
+    "isolation.json": "940e67beb8a0043aa2376ea3957932229e0d2a58b9b196f5ef964b0713bccb63",
+    "linux.json": "1a6b83718d544d7427933040301823b566c89e3f42777c9d368217965e0840a2",
+    "prechecks.json": "c3eb30eceb197bd3dbc274af24afd39036fa74bb52803cfc54d5937790b0a2c2",
+    "proof.json": "b3f44d642ce5ee57bf771afbccfdc645cbb9352062ce9713b5ff592091e108ee",
+    "regression.json": "d149125178490dd5f25923cbd43ce52953d8f2a4079436d0a241a39c5e288388",
+    "signoff.json": "b61dc12edcc9d814a43f2214a823ecfd01882c6ed1048e30d5d94cbae9b6f1c4",
+    "spi.json": "6e7507322cb93820ba475a97379dffde0e6698acd786eda6eed2f34b2bb203d0",
+    "uart-crc.json": "196f24fa82161e4901efc120444e52f5990e87217e7a963f1f8a4ecb3a764a7b"
+  },
+  "files": {
+    "Buscraft-carryover.zip": "dd815965705092d52801a02ff5ed7f0c4075a23e6dbe42cad7af061588290cae",
+    "Buscraft-equivalence.zip": "6193c6c100fd3742c290a50d91830ccb8cc5f191efcb48b07d0d2ab4aea5f7e4",
+    "Buscraft-full-report.pdf": "613995681a477b4a4bb0e7f3f2bc5ad92bbbf7e7223b2202afc8b507ab1f811f",
+    "Buscraft-paper-source.zip": "7782f6cc06e87dc8c6edf662991e1c0179bbf5d725127f797e022ec8c779d3dc",
+    "Buscraft-physical.zip": "12e8be3fe5834b33882ead12f8802cb37a6394e7ac0b351e42873bccead99761",
+    "Buscraft-quick-review.zip": "99ea6e360a8de20901b5cec709fdf61d7a817e36c7b917d8a45784d63b618c7c",
+    "Buscraft-serial-timing.zip": "006e4f854966904e90f55feb4f0db3353c4e265caa714991bf8442758ea2faee"
+  },
+  "hardware": {
+    "clock_hz": 40000000,
+    "data_words": 512,
+    "design_files": {
+      "gds": "9bf5cdd869de6a142a79c35ace514aa373b9bd96078a4813f22e1b5b0cd43ffe",
+      "lef": "2ce347ed69baf956f71292e7fa907ed9cc497f889b42173a9b72850399304cdd",
+      "v": "9176ace2fe91cd1d73ce9142c52b5f1c22fcd08b3d3acf95a4e49a14b2c2f4cb"
+    },
+    "engineering_commit": "8c67d4f5e125fd1ad9d68d99d5c55915a255d552",
+    "engines": 4,
+    "hosted_run": 47606329584,
+    "input_manifest": "df887319c84544f16c52fda4f99f3703e5297d39ddc53d748fc240df82dd6957",
+    "instruction_words_per_engine": 512,
+    "profile": "flex-quad-512",
+    "top": "tt_um_stephen_ebert_flex6"
+  },
+  "manuscript": {
+    "compiled_pdf_sha256": "613995681a477b4a4bb0e7f3f2bc5ad92bbbf7e7223b2202afc8b507ab1f811f",
+    "files": {
+      "8 x 4 Build 6 Submission/concurrent.tex": "6b1a103cbf88b3be2807164c710247bf166c9c896c46742bba480468c44e8eb7",
+      "8 x 4 Build 6 Submission/draw.tex": "c5b6ddb2a09bfa0274143c62cc39cb974102560898f378074eed06ba92c4c595",
+      "8 x 4 Build 6 Submission/engines.tex": "8ace83f362976e940be9f125d2ae8346ea42c75cf21b4025c6e6e984e0265b2a",
+      "8 x 4 Build 6 Submission/figure-architecture.tex": "442913a02699d44ca09840f118ac7a1fc16b5dafb060e1e6a771a716fb60ae78",
+      "8 x 4 Build 6 Submission/identity.tex": "9ebb847136bb6c5cc80ac738b570ee5c4cc553b62d1c86c5fdf3ee066e4ce66c",
+      "8 x 4 Build 6 Submission/inheritance.tex": "1db0fbbd7ddd2934628cc976fec4d46fc9279f99a96a7b41550e2804e5e3f4fd",
+      "8 x 4 Build 6 Submission/layout.png": "a2ccb51eb75e413b8b6a473ad806cdb2c7b637944a289ca486466a3bc6920b77",
+      "8 x 4 Build 6 Submission/opening.tex": "91012e3606235390ea4b6b89c81bd936ade279af7a067795eb68a316744e1f2c",
+      "8 x 4 Build 6 Submission/recovery.tex": "8cab274b4416cce2b4ea76d190d2a336e379ee57c41d70ca4ad23647b1eda317",
+      "8 x 4 Build 6 Submission/references.tex": "7dba30cfaf7a82e835566b523d486fbd5d718c46701cccee531120e42ed5b7d1",
+      "8 x 4 Build 6 Submission/reproduce.tex": "02aaf80967cba4f70cf9eed6e6898e87ff7b32d44aedd2f98563d04c7cac6d55",
+      "8 x 4 Build 6 Submission/submission-build6.tex": "ad3551438312a95d1fda93f45961b6891eada15dcb13f8047132d4c51bcd0605",
+      "8 x 4 Build 6 Submission/timing.tex": "8fb52a09f5fcb6e5b016b6aa56c45e8ba59765491f0a6b68eae03ea6e3d0d76b"
+    },
+    "overleaf_build": "1a24ae65443-ef2c6e32e85ce83a",
+    "pages": 9,
+    "source": "docs/tex/8 x 4 Build 6 Submission/submission-build6.tex"
+  },
+  "tag": "buscraft-review-build6-quad"
+}

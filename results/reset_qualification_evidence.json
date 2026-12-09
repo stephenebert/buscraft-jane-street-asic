@@ -1,0 +1,37 @@
+{
+  "archive": {
+    "bytes": 76784457,
+    "manifest_sha256": "a46b003f8cc06f291eb33e3c87c11a5acbc149b62a2b45e349e24b361a047242",
+    "members_including_manifest": 1699,
+    "path": "build/reset-qualification-evidence-01/reset-qualification-evidence-25e5c3e.zip",
+    "payload_members": 1698,
+    "sha256": "48f485a2dad59260e49f4592a0ddc32229adfbf3da0f6cf2df5596dd46fee63e",
+    "uncompressed_payload_bytes": 631227956
+  },
+  "candidate_promoted_by_packaging": false,
+  "candidate_top_sha256": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c",
+  "exclusions": [
+    "Native tool installations, native Python source/build trees, wheels and caches",
+    "Unrelated I2C working files and ongoing integration evidence",
+    "Unselected intermediate physical geometry databases; all final views are retained"
+  ],
+  "limitations": [
+    "This is not a complete repository or bundled toolchain; use the recorded qualification checkout and pinned prerequisites.",
+    "Historical ARM64 runs differ from prior hosted x86-64 CI; no silicon measurement or selection claim."
+  ],
+  "published": false,
+  "qualification_commit": "25e5c3e921c143291704d2bf7df807c4a6b8289f",
+  "qualification_result_sha256": "ce53ef8399607515fa46b254e5788dacc85fff7c1a67d856dcb2fa6815343354",
+  "schema": "reset-qualification-evidence-archive-v1",
+  "scope": "Local evidence overlay of isolated candidate qualification: raw reports/logs/snapshots/final views, failed attempts, final bindings, source checkpoint and attribution. No production integration.",
+  "status": "verified_local_archive",
+  "uploaded": false,
+  "verification": {
+    "all_members_crc_and_sha256_verified": true,
+    "explicitly_materialized_pdk_links": 10,
+    "git_sources_from_exact_commit": true,
+    "original_evidence_unchanged": true,
+    "symlinks_in_archive": 0,
+    "verified_members": 1699
+  }
+}

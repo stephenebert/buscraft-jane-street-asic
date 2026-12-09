@@ -1,0 +1,399 @@
+{
+  "baseline_source": "39baefd6d366a2acd9d109141b951e8599530738",
+  "baseline_unchanged": true,
+  "comparisons": [
+    {
+      "candidate_bytes_identical": true,
+      "raw_trace_hashes_identical": true,
+      "raw_trace_pairs": 120,
+      "runtime": "arm",
+      "source_inventory_identical": true,
+      "variant": "good"
+    },
+    {
+      "candidate_bytes_identical": true,
+      "raw_trace_hashes_identical": true,
+      "raw_trace_pairs": 120,
+      "runtime": "amd",
+      "source_inventory_identical": true,
+      "variant": "good"
+    },
+    {
+      "candidate_bytes_identical": true,
+      "raw_trace_hashes_identical": true,
+      "raw_trace_pairs": 120,
+      "runtime": "arm",
+      "source_inventory_identical": true,
+      "variant": "bad"
+    },
+    {
+      "candidate_bytes_identical": true,
+      "raw_trace_hashes_identical": true,
+      "raw_trace_pairs": 120,
+      "runtime": "amd",
+      "source_inventory_identical": true,
+      "variant": "bad"
+    }
+  ],
+  "evidence": {
+    "bytes": 3059467,
+    "files": 1442,
+    "manifest_member": "MANIFEST.json",
+    "omissions_member": "OMISSIONS.json",
+    "path": "results/reviewer_preparation_evidence.tar.gz",
+    "sha256": "358cbea7426d8b076263993bf0b891afaecd4ce46bc6807a9cf4769651b6577c"
+  },
+  "execution_source": "ccbc61caf10916f85b272955309318857bd4a727",
+  "inspection": {
+    "html_links": {
+      "html_pages": 3,
+      "local_links_checked": 29,
+      "missing": [],
+      "scope": "All linked HTML in frozen reviewer report; static file presence and fetch/API scan, not browser-rendered QA"
+    },
+    "recovery_observation_reaudit": {
+      "cases": 2,
+      "corrupted_evidence_controls": 22,
+      "simulation_rerun": false,
+      "source_archive_sha256": "b25644cab4e97bc2afb9a9bcff361db5dabf8a75200e7277e609da5beee68914",
+      "status": "passed"
+    },
+    "submission_integrity": {
+      "artifacts_verified": 45,
+      "baseline_archive": "verified",
+      "clean_rehearsal_checked": true,
+      "fresh_dependency_execution_performed": false,
+      "historical_records": 4,
+      "physical_flow_rerun": false,
+      "retained_source_files_verified": 317,
+      "schema": "submission-index-check-v1",
+      "scope": "Integrity of indexed files and retained source snapshots; no restoration auditor or simulator executed.",
+      "simulation_rerun": false,
+      "status": "passed"
+    }
+  },
+  "launcher_tests": {
+    "passed": 11,
+    "scope": "input/architecture/source boundaries and timeout/interruption cleanup"
+  },
+  "limits": [
+    "Same physical Apple-silicon laptop. AMD64 execution is emulated, not native x86 host validation.",
+    "Independent participant is an AI agent using reused dependencies, not a human preference or productivity study.",
+    "Ideal digital recipe RTL qualification only. No new Linux boots, physical flow, SDF or silicon measurements.",
+    "Repeated fixed histories on multiple runtimes are not additional unique test cases.",
+    "File hashes record consistency and source identity, not cryptographic attestation."
+  ],
+  "onboarding": {
+    "discovered_documentation_issue": "Portable guide said 64 words; task recipe used 57. Later docs corrected to at most64; trial text remains unchanged.",
+    "fresh_local_clone": true,
+    "hints_received_after_assignment": [],
+    "hints_requested": [],
+    "human_study": false,
+    "native_second_machine": false,
+    "participant": "independent AI agent with no inherited parent history",
+    "qualification_retries": 0,
+    "record_member": "onboarding/onboarding.json",
+    "report_member": "onboarding/onboarding-report.md"
+  },
+  "original_launcher": {
+    "failure": "Docker builder startup, before any simulation",
+    "failure_retained": true,
+    "first_attempt_status": "invalid",
+    "fresh_full_runtime_claim": false,
+    "reference_runs": "documented immutable cached runtime; documentation-only working-tree edits; tested source snapshots retained"
+  },
+  "runs": [
+    {
+      "candidate_sha256": "756ddfdf63f3590d97e638acf3086c1479fe54e3c63467d67714f14fd3a0d17c",
+      "engine": 0,
+      "failed_cases": 0,
+      "hardware_profile": "flex-v3",
+      "id": "reference-good",
+      "passed_cases": 120,
+      "pin_mapping": [
+        6,
+        1,
+        4,
+        3
+      ],
+      "program_words": 64,
+      "qualified_hex_present": true,
+      "report_member": "reference-good/run/result/report.json",
+      "status": "qualified",
+      "writable_mask": 4
+    },
+    {
+      "candidate_sha256": "b0c256861e27ef0450cbe97eca9841dd061805f288c83dbab0daa427ee7b99cc",
+      "engine": 0,
+      "failed_cases": 24,
+      "hardware_profile": "flex-v3",
+      "id": "reference-bad",
+      "passed_cases": 96,
+      "pin_mapping": [
+        6,
+        1,
+        4,
+        3
+      ],
+      "program_words": 61,
+      "qualified_hex_present": false,
+      "report_member": "reference-bad/run/result/report.json",
+      "status": "rejected",
+      "writable_mask": 4
+    },
+    {
+      "candidate_sha256": "756ddfdf63f3590d97e638acf3086c1479fe54e3c63467d67714f14fd3a0d17c",
+      "container_cleanup": {
+        "attempted": true,
+        "complete": true,
+        "detail": "",
+        "exit_code": 0
+      },
+      "container_exit_code": 0,
+      "engine": 0,
+      "execution_mode": "same-architecture local container",
+      "failed_cases": 0,
+      "hardware_profile": "flex-v3",
+      "id": "portable-arm-good",
+      "passed_cases": 120,
+      "pin_mapping": [
+        6,
+        1,
+        4,
+        3
+      ],
+      "program_words": 64,
+      "qualified_hex_present": true,
+      "report_member": "portable-arm-good/execution/qualification/report.json",
+      "requested_platform": "linux/arm64",
+      "runtime_image": {
+        "Architecture": "arm64",
+        "Created": "2026-10-11T07:58:56.510311093Z",
+        "Id": "sha256:916d0cf773a50452993bb069e94bd0f85c798435e08ce0961a4c8a956d9b0703",
+        "Os": "linux",
+        "RepoDigests": [
+          "protocol-recipe@sha256:916d0cf773a50452993bb069e94bd0f85c798435e08ce0961a4c8a956d9b0703"
+        ]
+      },
+      "runtime_rebuilt": true,
+      "runtime_tools_sha256": "5bde1e302c6144cadcb960cd1d7f92cacc31d23fed5adace39a39d1342990ec4",
+      "source_archive_sha256": "615b8b4ad58b7044c9f1576773ffb792632de5abefd94eb94f84089654e45473",
+      "source_commit": "ccbc61caf10916f85b272955309318857bd4a727",
+      "source_tree": "4e06530ee9b964938a955505f8ef745d136bb657",
+      "status": "qualified",
+      "writable_mask": 4
+    },
+    {
+      "candidate_sha256": "b0c256861e27ef0450cbe97eca9841dd061805f288c83dbab0daa427ee7b99cc",
+      "container_cleanup": {
+        "attempted": true,
+        "complete": true,
+        "detail": "",
+        "exit_code": 0
+      },
+      "container_exit_code": 1,
+      "engine": 0,
+      "execution_mode": "same-architecture local container",
+      "failed_cases": 24,
+      "hardware_profile": "flex-v3",
+      "id": "portable-arm-bad",
+      "passed_cases": 96,
+      "pin_mapping": [
+        6,
+        1,
+        4,
+        3
+      ],
+      "program_words": 61,
+      "qualified_hex_present": false,
+      "report_member": "portable-arm-bad/execution/qualification/report.json",
+      "requested_platform": "linux/arm64",
+      "runtime_image": {
+        "Architecture": "arm64",
+        "Created": "2026-10-11T07:58:56.510311093Z",
+        "Id": "sha256:916d0cf773a50452993bb069e94bd0f85c798435e08ce0961a4c8a956d9b0703",
+        "Os": "linux",
+        "RepoDigests": [
+          "protocol-recipe@sha256:916d0cf773a50452993bb069e94bd0f85c798435e08ce0961a4c8a956d9b0703"
+        ]
+      },
+      "runtime_rebuilt": false,
+      "runtime_tools_sha256": "5bde1e302c6144cadcb960cd1d7f92cacc31d23fed5adace39a39d1342990ec4",
+      "source_archive_sha256": "615b8b4ad58b7044c9f1576773ffb792632de5abefd94eb94f84089654e45473",
+      "source_commit": "ccbc61caf10916f85b272955309318857bd4a727",
+      "source_tree": "4e06530ee9b964938a955505f8ef745d136bb657",
+      "status": "rejected",
+      "writable_mask": 4
+    },
+    {
+      "candidate_sha256": "756ddfdf63f3590d97e638acf3086c1479fe54e3c63467d67714f14fd3a0d17c",
+      "container_cleanup": {
+        "attempted": true,
+        "complete": true,
+        "detail": "",
+        "exit_code": 0
+      },
+      "container_exit_code": 0,
+      "engine": 0,
+      "execution_mode": "cross-architecture emulated local container",
+      "failed_cases": 0,
+      "hardware_profile": "flex-v3",
+      "id": "portable-amd-good",
+      "passed_cases": 120,
+      "pin_mapping": [
+        6,
+        1,
+        4,
+        3
+      ],
+      "program_words": 64,
+      "qualified_hex_present": true,
+      "report_member": "portable-amd-good/execution/qualification/report.json",
+      "requested_platform": "linux/amd64",
+      "runtime_image": {
+        "Architecture": "amd64",
+        "Created": "2026-10-11T07:59:15.131252213Z",
+        "Id": "sha256:27f748ac7d513f619451a04ade335ce8b1b7832217c4a41875ef5520c4c82ad6",
+        "Os": "linux",
+        "RepoDigests": [
+          "protocol-recipe@sha256:27f748ac7d513f619451a04ade335ce8b1b7832217c4a41875ef5520c4c82ad6"
+        ]
+      },
+      "runtime_rebuilt": true,
+      "runtime_tools_sha256": "8bb1cef727f8202567993f357166984ece5cc87b4098ac32dae99e825361427b",
+      "source_archive_sha256": "615b8b4ad58b7044c9f1576773ffb792632de5abefd94eb94f84089654e45473",
+      "source_commit": "ccbc61caf10916f85b272955309318857bd4a727",
+      "source_tree": "4e06530ee9b964938a955505f8ef745d136bb657",
+      "status": "qualified",
+      "writable_mask": 4
+    },
+    {
+      "candidate_sha256": "b0c256861e27ef0450cbe97eca9841dd061805f288c83dbab0daa427ee7b99cc",
+      "container_cleanup": {
+        "attempted": true,
+        "complete": true,
+        "detail": "",
+        "exit_code": 0
+      },
+      "container_exit_code": 1,
+      "engine": 0,
+      "execution_mode": "cross-architecture emulated local container",
+      "failed_cases": 24,
+      "hardware_profile": "flex-v3",
+      "id": "portable-amd-bad",
+      "passed_cases": 96,
+      "pin_mapping": [
+        6,
+        1,
+        4,
+        3
+      ],
+      "program_words": 61,
+      "qualified_hex_present": false,
+      "report_member": "portable-amd-bad/execution/qualification/report.json",
+      "requested_platform": "linux/amd64",
+      "runtime_image": {
+        "Architecture": "amd64",
+        "Created": "2026-10-11T07:59:15.131252213Z",
+        "Id": "sha256:27f748ac7d513f619451a04ade335ce8b1b7832217c4a41875ef5520c4c82ad6",
+        "Os": "linux",
+        "RepoDigests": [
+          "protocol-recipe@sha256:27f748ac7d513f619451a04ade335ce8b1b7832217c4a41875ef5520c4c82ad6"
+        ]
+      },
+      "runtime_rebuilt": false,
+      "runtime_tools_sha256": "8bb1cef727f8202567993f357166984ece5cc87b4098ac32dae99e825361427b",
+      "source_archive_sha256": "615b8b4ad58b7044c9f1576773ffb792632de5abefd94eb94f84089654e45473",
+      "source_commit": "ccbc61caf10916f85b272955309318857bd4a727",
+      "source_tree": "4e06530ee9b964938a955505f8ef745d136bb657",
+      "status": "rejected",
+      "writable_mask": 4
+    },
+    {
+      "candidate_sha256": "4249dce967e46669199c99336210d0ca25ccb73e8d9a2e55b76c0d820f8adb6c",
+      "container_cleanup": {
+        "attempted": true,
+        "complete": true,
+        "detail": "",
+        "exit_code": 0
+      },
+      "container_exit_code": 0,
+      "engine": 1,
+      "execution_mode": "same-architecture local container",
+      "failed_cases": 0,
+      "hardware_profile": "flex-v3",
+      "id": "onboarding-generated",
+      "passed_cases": 120,
+      "pin_mapping": [
+        7,
+        2,
+        5,
+        0
+      ],
+      "program_words": 57,
+      "qualified_hex_present": true,
+      "report_member": "onboarding-generated/execution/qualification/report.json",
+      "requested_platform": "linux/arm64",
+      "runtime_image": {
+        "Architecture": "arm64",
+        "Created": "2026-10-11T07:58:56.510311093Z",
+        "Id": "sha256:916d0cf773a50452993bb069e94bd0f85c798435e08ce0961a4c8a956d9b0703",
+        "Os": "linux",
+        "RepoDigests": [
+          "protocol-recipe@sha256:916d0cf773a50452993bb069e94bd0f85c798435e08ce0961a4c8a956d9b0703"
+        ]
+      },
+      "runtime_rebuilt": false,
+      "runtime_tools_sha256": "5bde1e302c6144cadcb960cd1d7f92cacc31d23fed5adace39a39d1342990ec4",
+      "source_archive_sha256": "615b8b4ad58b7044c9f1576773ffb792632de5abefd94eb94f84089654e45473",
+      "source_commit": "ccbc61caf10916f85b272955309318857bd4a727",
+      "source_tree": "4e06530ee9b964938a955505f8ef745d136bb657",
+      "status": "qualified",
+      "writable_mask": 4
+    },
+    {
+      "candidate_sha256": "756ddfdf63f3590d97e638acf3086c1479fe54e3c63467d67714f14fd3a0d17c",
+      "container_cleanup": {
+        "attempted": true,
+        "complete": true,
+        "detail": "",
+        "exit_code": 0
+      },
+      "container_exit_code": 1,
+      "engine": 1,
+      "execution_mode": "same-architecture local container",
+      "failed_cases": 78,
+      "hardware_profile": "flex-v3",
+      "id": "onboarding-supplied",
+      "passed_cases": 42,
+      "pin_mapping": [
+        7,
+        2,
+        5,
+        0
+      ],
+      "program_words": 64,
+      "qualified_hex_present": false,
+      "report_member": "onboarding-supplied/execution/qualification/report.json",
+      "requested_platform": "linux/arm64",
+      "runtime_image": {
+        "Architecture": "arm64",
+        "Created": "2026-10-11T07:58:56.510311093Z",
+        "Id": "sha256:916d0cf773a50452993bb069e94bd0f85c798435e08ce0961a4c8a956d9b0703",
+        "Os": "linux",
+        "RepoDigests": [
+          "protocol-recipe@sha256:916d0cf773a50452993bb069e94bd0f85c798435e08ce0961a4c8a956d9b0703"
+        ]
+      },
+      "runtime_rebuilt": false,
+      "runtime_tools_sha256": "5bde1e302c6144cadcb960cd1d7f92cacc31d23fed5adace39a39d1342990ec4",
+      "source_archive_sha256": "615b8b4ad58b7044c9f1576773ffb792632de5abefd94eb94f84089654e45473",
+      "source_commit": "ccbc61caf10916f85b272955309318857bd4a727",
+      "source_tree": "4e06530ee9b964938a955505f8ef745d136bb657",
+      "status": "rejected",
+      "writable_mask": 4
+    }
+  ],
+  "schema": "reviewer-preparation-v1",
+  "status": "local-checks-passed"
+}

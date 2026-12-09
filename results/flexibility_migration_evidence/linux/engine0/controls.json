@@ -1,0 +1,47 @@
+{
+  "schema": "full-linux-evidence-controls-v1",
+  "status": "passed",
+  "copied_evidence_only": true,
+  "controls": [
+    {
+      "control": "coherent_event_one_data_edge_early",
+      "rejected": true,
+      "reason": "input not in selected INTFB bit interval"
+    },
+    {
+      "control": "input_alias_mismatch",
+      "rejected": true,
+      "reason": "event/IRQ aliases disagree"
+    },
+    {
+      "control": "wrong_reported_firmware",
+      "rejected": true,
+      "reason": "loaded firmware differs from recorded firmware"
+    },
+    {
+      "control": "coherent_false_user_notification",
+      "rejected": true,
+      "reason": "wrong userspace notification count"
+    },
+    {
+      "control": "coherent_missing_pending_irq",
+      "rejected": true,
+      "reason": "wire IRQ does not follow input/read-clear contract"
+    },
+    {
+      "control": "case_identity_mismatch",
+      "rejected": true,
+      "reason": "condition mismatch"
+    },
+    {
+      "control": "wrong_candidate_engine",
+      "rejected": true,
+      "reason": "pin aliases disagree"
+    },
+    {
+      "control": "candidate_mislabeled_as_legacy",
+      "rejected": true,
+      "reason": "pin aliases disagree"
+    }
+  ]
+}

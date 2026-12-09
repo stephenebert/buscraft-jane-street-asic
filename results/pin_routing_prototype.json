@@ -1,0 +1,224 @@
+{
+  "baseline_commit": "b352ee58c043d0c8842faf3f10698f24f0f1e8c2",
+  "baseline_source_and_package_unchanged": true,
+  "compatibility": {
+    "directed_cases": 32,
+    "intentional_fixture_adaptation": "Formerly invalid selector 2 is now route readback; copied fixture uses invalid selector 6.",
+    "peer_trace_cycles": 16000,
+    "public_port_assertions": 11610
+  },
+  "functional": {
+    "decoded_uart_byte": 165,
+    "directed_cases": 151,
+    "host_cases": 7,
+    "host_peer_trace_cycles": 2048,
+    "input_mappings": 64,
+    "logic_levels_per_mapping": 2,
+    "output_mappings": 64,
+    "peer_trace_cycles": 5000,
+    "public_port_assertions": 1758,
+    "shared_uart_pins": [
+      6,
+      2
+    ]
+  },
+  "limits": [
+    "Established routing architecture; no new general verification-method claim.",
+    "No measured debugging advantage over capable alternatives.",
+    "Adapter migration and release checks remain required before promotion."
+  ],
+  "manufactured_hardware_tested": false,
+  "mapped_area": {
+    "baseline": "394519.3182",
+    "candidate": "412124.1768",
+    "declared_maximum_increase_percent": 10,
+    "increase_percent": "4.462356540694234627722724300",
+    "units": "same-library area units, not qualified routed geometry"
+  },
+  "official_precheck_status": "passed",
+  "physical": {
+    "baseline_standard_cell_area_um2": 560082,
+    "clock_period_ns": 50,
+    "core_area_um2": 902417,
+    "core_utilization_percent": 64.30940463222656,
+    "die_area_um": [
+      0,
+      0,
+      1289.28,
+      710.64
+    ],
+    "gds_transistor_lvs_performed": false,
+    "official_checks_passed": 9,
+    "routed_area_change_percent": 3.616791826911059,
+    "routed_cases": 183,
+    "standard_cell_area_um2": 580339,
+    "standard_cell_count": 34988,
+    "strict_checks_passed": 28
+  },
+  "physical_fit_verified": true,
+  "physical_flow_started": true,
+  "preserved_attempts": [
+    "build/pin-routing-functional-01",
+    "build/pin-routing-functional-02",
+    "build/pin-routing-controls-01",
+    "build/pin-routing-host-01",
+    "build/pin-routing-map-01",
+    "build/pin-routing-hazard-01",
+    "build/pin-routing-hazard-02",
+    "build/pin-routing-physical-01",
+    "build/pin-routing-precheck-01",
+    "build/pin-routing-precheck-02",
+    "build/pin-routing-routed-01",
+    "build/pin-routing-qualification-incomplete-control-01"
+  ],
+  "promoted_to_submission": false,
+  "receipts": {
+    "controls": {
+      "checked_in_copy": "results/pin_routing_evidence/controls.json",
+      "path": "build/pin-routing-controls-02/report.json",
+      "sha256": "0a7ae0e0b5efe200f8a39eb05382465d20cc393b103dc130961874461c4cb6c9",
+      "status": "pass"
+    },
+    "execution_helper": {
+      "checked_in_copy": "results/pin_routing_evidence/execution_helper.json",
+      "path": "build/pin-routing-execute-check-01/report.json",
+      "sha256": "c6e62ff7eb9b38a2491785253c8def37f8ebbd53ae291db186b5a9e77e10b32b",
+      "status": "pass"
+    },
+    "functional": {
+      "checked_in_copy": "results/pin_routing_evidence/functional.json",
+      "path": "build/pin-routing-functional-03/report.json",
+      "sha256": "9bd7e27db5cbc7e24aa95951ece67fae24f83ac72db0214015628c4a1f7645b5",
+      "status": "pass"
+    },
+    "host": {
+      "checked_in_copy": "results/pin_routing_evidence/host.json",
+      "path": "build/pin-routing-host-02/report.json",
+      "sha256": "28477e390ad71a75fee15ec8144a423afa24541b8853fb38d6193261d6155fc6",
+      "status": "pass"
+    },
+    "layout_render": {
+      "checked_in_copy": "results/pin_routing_evidence/layout.png",
+      "path": "build/pin-routing-physical-02/runs/candidate/final/render/tt_um_stephen_ebert_flex.png",
+      "sha256": "531206b0038ad08748f29bc57bd78a8ec1620904ad7c737e87e7a611cb5d9620",
+      "status": "recorded"
+    },
+    "mapping": {
+      "checked_in_copy": "results/pin_routing_evidence/mapping.json",
+      "path": "build/pin-routing-map-02/result.json",
+      "sha256": "cdc518d65aec714181ede743a9c62e279481b1633c7dd27e21584ad35d833c04",
+      "status": "screen_passed"
+    },
+    "official_precheck": {
+      "checked_in_copy": "results/pin_routing_evidence/official_precheck.json",
+      "path": "build/pin-routing-precheck-03/report.json",
+      "sha256": "70b41f67783b379ed5bec6a2bbabd67eca5b54daa4f18d3c0c646370429f338e",
+      "status": "passed"
+    },
+    "output_cone": {
+      "checked_in_copy": "results/pin_routing_evidence/output_cone.json",
+      "path": "build/pin-routing-hazard-03/report.json",
+      "sha256": "e8b6189db67e188066a89c58cee6ccd64db19cd985cd9370a409a56c3f1dede0",
+      "status": "pass"
+    },
+    "physical_completion": {
+      "checked_in_copy": "results/pin_routing_evidence/physical_completion.json",
+      "path": "build/pin-routing-physical-02/completion.json",
+      "sha256": "894f2f441ceb4c75c89564e19dd5f53d297876690640425d7ccccde396bb68ac",
+      "status": "passed"
+    },
+    "physical_metrics": {
+      "checked_in_copy": "results/pin_routing_evidence/physical_metrics.json",
+      "path": "build/pin-routing-physical-02/runs/candidate/final/metrics.json",
+      "sha256": "7c73bfa294a86113eed09d9ffa64a24a3c3586f479ff63b75690bc99495e3a18",
+      "status": "recorded"
+    },
+    "physical_postflight_inputs": {
+      "checked_in_copy": "results/pin_routing_evidence/physical_postflight_inputs.json",
+      "path": "build/pin-routing-qualification-01/postflight-inputs.json",
+      "sha256": "ec871f8622e87be6dfb11af85ebf5e238e5201f25f747a1b9fb5dbf52db9d7b5",
+      "status": "passed"
+    },
+    "physical_preflight": {
+      "checked_in_copy": "results/pin_routing_evidence/physical_preflight.json",
+      "path": "build/pin-routing-physical-02/preflight.json",
+      "sha256": "ce8920b8dec0853a71571cfa8f3b547815428e34e9bc2d613c3290cae167e4fd",
+      "status": "passed"
+    },
+    "physical_preparation": {
+      "checked_in_copy": "results/pin_routing_evidence/physical_preparation.json",
+      "path": "build/pin-routing-physical-02/preparation.json",
+      "sha256": "740c821199dd59059ae18d9a370c8d2307acdf8da60bf9d1afa6b26dda38e907",
+      "status": "prepared_and_preflight_passed"
+    },
+    "physical_qualification": {
+      "checked_in_copy": "results/pin_routing_evidence/physical_qualification.json",
+      "path": "build/pin-routing-qualification-01/report.json",
+      "sha256": "2e71a7d75eaaf3d043d230d85daac361359e1462788c604deec864e072260e67",
+      "status": "passed"
+    },
+    "physical_resolved": {
+      "checked_in_copy": "results/pin_routing_evidence/physical_resolved.json",
+      "path": "build/pin-routing-physical-02/runs/candidate/resolved.json",
+      "sha256": "5a6df2571df6cd4e0b5478989d1b2d19821c63b4127220eae5908e7a0ecc1f81",
+      "status": "recorded"
+    },
+    "routed": {
+      "checked_in_copy": "results/pin_routing_evidence/routed.json",
+      "path": "build/pin-routing-routed-02/report.json",
+      "sha256": "9262eef7f1c15c43002028bcdf2afc0ddefa20ef240373718480278f72ba73b2",
+      "status": "pass"
+    },
+    "routed_udp_provenance": {
+      "checked_in_copy": "results/pin_routing_evidence/routed_udp_provenance.json",
+      "path": "build/pin-routing-routed-support-01/udp-provenance.json",
+      "sha256": "48e7d6cb3ae56ce6cff6dd4e73b7609378faf6b4654e150c4e63e798be20d81f",
+      "status": "pass"
+    }
+  },
+  "resources": {
+    "any_logical_pin_can_select_any_physical_pin": true,
+    "engines": 2,
+    "logical_pins_per_engine": 4,
+    "output_ownership": "exclusive static reservations",
+    "physical_pins": 8,
+    "shared_input_observation": true,
+    "trigger_and_uart_spare_words": [
+      64,
+      27
+    ],
+    "words_per_engine": 128
+  },
+  "schema": "pin-routing-prototype-summary-v1",
+  "source_sha256": {
+    "docs/pin-routing-physical-review.md": "c2cf54ee517b654b17da388065b88ca173488660691b4b46d43f8747abb67ecb",
+    "docs/pin-routing-review.md": "97c8c49dfa8be34737f9527c7b5c46b9b08efd904114eb630ae04e84920d91b3",
+    "experiments/pin_routing/README.md": "06f1143ee97b4f9da59e73b043fdee7a499f6a378e95b8bd4df31acf78fba12d",
+    "experiments/pin_routing/check.py": "61559e85981bfc776694cda68673469706e55de9e170c637aebe4fddd8396107",
+    "experiments/pin_routing/controls/README.md": "333725be3f484edd970a2c1770ca19fadc62204ae1bc31b853b36c0588c94074",
+    "experiments/pin_routing/controls/binary_priority_top.v": "9f0a64f765d6ad3ed0df6826dc087067c93e4c8b97a31e5661cf3f2428273254",
+    "experiments/pin_routing/execute.py": "9235b0ee063422a6b2a62de490ad490ffb0e88cbddf30a6799e80fd1d1876d28",
+    "experiments/pin_routing/hazard_tb.v": "0eba4474cc63c265bf529c7404617d3eb81ac072f361b5bc12a2d6e75971f942",
+    "experiments/pin_routing/host.py": "6e86e41c46e54580a1c208929538c5408130f25d39482a5d6d6e442b1ee7dd15",
+    "experiments/pin_routing/host_check.py": "9a8cc9139f4b8df756398c1e5a32c1ccc3ec360dab233335eff3fb44d98faaaa",
+    "experiments/pin_routing/map.py": "19f6d705bc5cdac664450ed35da3a03bd8d1fc2718b193f543b17d0bf740747a",
+    "experiments/pin_routing/physical.py": "d2b93db487684712e72e24209712a43377386736b62db726ebcf933ad9601b8e",
+    "experiments/pin_routing/plan.md": "91c2ed462c7cd6308c76205b86ca1f3a42b17b3eb4624d3ce7c208505585dc95",
+    "experiments/pin_routing/precheck.py": "da898fc82941187003e7b58c4fdeaa300d714ddcdcf3eb15bd045f3701b6604a",
+    "experiments/pin_routing/qualify.py": "aa35436cb662ad710111bebd41446656c44147406056454dbdc1522bc2260249",
+    "experiments/pin_routing/route_hazard_check.py": "ffa8c0a67a901216265d6b24950315a7347be18eccb674a450b860a98675ecad",
+    "experiments/pin_routing/routed.py": "1d4ca40e3c9ffacc7aaa309acd25c8869a8d39550a6584db706fc6b03a4db763",
+    "experiments/pin_routing/rtl/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+    "experiments/pin_routing/rtl/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46",
+    "experiments/pin_routing/run.py": "84e7a270e1170f77ad76018add14338808332020566b472d212144e79abcc318",
+    "experiments/pin_routing/testbench.v": "56a9659d6bfe9260085e127cdf65de0aac122e0333129c02c5753ef103a2cbe0",
+    "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4"
+  },
+  "status": "physical_qualification_passed_pending_integration_and_release",
+  "structural_check": {
+    "conditional_sat_checks": 8,
+    "retained_original_counterexample": true,
+    "scope": "Extracted output logic, stable one-hot observed ownership column; no analog/SDF proof."
+  },
+  "timing_closure_verified": true
+}

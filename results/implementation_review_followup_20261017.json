@@ -1,0 +1,242 @@
+{
+  "schema": "implementation-review-followup-v1",
+  "status": "fixed_and_verified_locally",
+  "recorded_at_utc": "2026-10-18T01:43:52.827291+00:00",
+  "base_commit": "824d7e9d7a2c61e1f3c5502569d31f27e950baef",
+  "frozen_hardware_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "production_rtl_modified": false,
+  "committed": false,
+  "pushed": false,
+  "review_release_updated": false,
+  "live_writeups_updated": false,
+  "findings": {
+    "accepted": [
+      "Current source versus retained-evidence binding",
+      "Automated broad software regression including index tests",
+      "Detached replay pytest collection isolation",
+      "KeyboardInterrupt/SystemExit cleanup across controller and Linux host",
+      "GPIO v1 monotonic timestamp kernel floor",
+      "GPIO buffer overflow limitation documentation"
+    ],
+    "additional_reproduced": [
+      "Linux resource cleanup must attempt every handle and preserve the original failure"
+    ],
+    "not_changed": [
+      {
+        "item": "Production RTL",
+        "reason": "No new reproducible RTL defect was established; preserve frozen baseline."
+      },
+      {
+        "item": "Internal UART empty iterable helper",
+        "reason": "The public API already rejects an empty domain; no separate demonstrated defect."
+      },
+      {
+        "item": "Reject all mappings as firmware iterables",
+        "reason": "Iterable contract does not forbid integer-key mappings; no established correctness issue beyond already bounded input validation."
+      },
+      {
+        "item": "Rename historical exhaustive-decoder log text",
+        "reason": "Original receipt retained; current documentation states the exact bounded set of constructed states."
+      },
+      {
+        "item": "Performance optimization",
+        "reason": "No workload bottleneck or measured improvement justifies a behavioral change."
+      }
+    ],
+    "publishing": "No release, remote visibility, budget, Overleaf or Google Doc change in this follow-up."
+  },
+  "source_sha256": {
+    "demo/asic-bringup/continuous.py": "b3ebf3749c6c38a73044538ae0ed7360d438d398a0d437f925fa09c1bbb34812",
+    "demo/asic-bringup/loader.py": "cf7737162ed8e21054c34762a7dad1a9b3c93621ac064dc14555c0292e12ec8f",
+    "demo/asic-startup/startup.py": "915bacdadbeb457017a4f452711fbe5c969a00a83d96fe44b1e2180e7c0399fe",
+    "demo/eeprom-pico/test_session.py": "9ea13cfc6928dfb3db8d71b789a1160ee7e750e95fd197f19f86445faa038afc",
+    "docs/implementation-bug-review.md": "1c6d46e12d26622eccf38dad7e7029864c382661ec56cde74bb6a5e0e6542780",
+    "docs/implementation-review-followup.md": "3a270b9f77bbeac580f24f727a93d9ce55eeda7783dceca306223483fbd71e13",
+    "docs/release-regression.md": "e96457749e142c47307acbf70c180709823599161e9558e054b64c003b0b86ad",
+    "docs/submission-evidence.json": "6170fe83bdc82cd88086226e80a73f087a09c961750db703b01b47fed46239c3",
+    "docs/submission-index.md": "f3aaa79934b1a23aa8aeafd82801ffbebd3860d6f2e7ebac40612db49f046679",
+    "experiments/linux_host_bridge/README.md": "36882aefb6ec78d96a53f2922f845725ddaf218688a87f7d76d46d733e554c9c",
+    "experiments/linux_host_bridge/host.py": "87838f55707141a19753f609c73795516d0a7af80d38d32dc1ee2cb3340cbded",
+    "experiments/transaction_lifetime/repair_audit.py": "172a017a3a1831508f44ef1bcd9f65a85c1c2059fc8766eea5c7b1197a5ee27d",
+    "experiments/transaction_lifetime/reviewer.py": "c0dfa98e588bd90e8db90acf83613c15c00da399fc41646ddc3fdff4d02b3c46",
+    "experiments/transaction_lifetime/reviewer_audit.py": "5c78d8e7106bd1af35dc7c1ae9f0353c47f01727e689ff5856fbf214406a2661",
+    "experiments/witness_reduction/audit.py": "a5df8f71588216c3b8fb8a0b45d9b1b73dbfbf0c6507758f11f98e21dcd47ca4",
+    "experiments/witness_reduction/reviewer.py": "799df0e66a29d8b16e2656ea2ee5ce1b264e32c824470578e0e0f79701fcac8c",
+    "experiments/witness_reduction/reviewer_audit.py": "f69f8886b64adc4d4d0609593d03dbc6ccef82d43ae3305d9e89a149211a2297",
+    "results/evidence_source_policy.json": "c3412f62b570199f78ec1d921d2b48d198dd436032943225c0e9987f4119462d",
+    "results/firmware_timeout.json": "042d43e9c2d60a23f9939f691bb83c4bdea6bd985add2cedfdf9ad03f74fa0c7",
+    "results/firmware_timeout_evidence.tar.gz": "60468aa5e05137ff162024d583824b27c8ee7e5f4ac884bc7fbe507838365a30",
+    "results/pin_routing_ocaml/engine0.tar.gz": "ab3b3ed28478421968997bf28654cd17e3707ba3b98c5b8d503ec2f37f334fef",
+    "results/pin_routing_ocaml/engine1.tar.gz": "d526d569405738b5a62046619224efa0bda4b2237e10c530dacb83a438301e44",
+    "results/pin_routing_ocaml/manifest.json": "cc745a8cfd8cfcd8d9006e5d25b2a8a998a786b860b4312c343348836116380f",
+    "results/pin_routing_ocaml/receipt.json": "b9ab26cf1c44e90738907a2d0e152932e83158f67bc4b2085bc0bbb96ab6f6ee",
+    "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+    "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+    "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46",
+    "test/test_controller_interrupt_cleanup.py": "6144511bf5ccd5bf713e28f64ed8a386d9782f49f34652b5cca2288da753cfda",
+    "test/test_linux_host_cleanup.py": "eb8a68f63f7df48633b5285d21919efa21fe805b5190f16247b3a2cdea2e17fc",
+    "test/test_linux_host_clock.py": "d371b20f354e482894a7e51fcf37f71eaf0b74edd780f9a8ba3b311e0c3376c7",
+    "test/test_release_regression.py": "041cb971d4165139c47c07ae85f5bf1f97aa9c8948f53ab4780733a12d9ee577",
+    "test/test_repair_reviewer.py": "ac6e92316b81b63670da01a9548d7d67321075d1d4d91641408850cdd8d44916",
+    "test/test_retained_source_versions.py": "3c06d8e33306120a43599d86b20107645c7066c508b262bde8c3da420f13d9d4",
+    "test/test_routing_ocaml_evidence.py": "cb9398d65fffbebdc3740578e07f01f0503e16ce3ee3ed7a589218c7a167b4f7",
+    "test/test_submission_index_timeout.py": "2154108c713067586a7250aa28dc9137673e00b8d4a0d1af5c58eeec25e338cc",
+    "test/test_witness_reduction_reviewer.py": "60e327f585e7690585cde34add63e08c4f5dd4dbff3ff29fceeaa477f21bd84e",
+    "test/test_workflow_comparison_replay.py": "7819123c9fe535ec987d164d88c12f53ebc2e01b24b187fd20a562085ff4965e",
+    "tools/check_checker_followup_index.py": "b929394c2e4e1e56655849c0ad236583388c36627d0c04d34a5b632983904734",
+    "tools/check_firmware_timeout_index.py": "15c212bf605f91d6c5a3bb81999363b8c77f43afdae326efa0759f0c82ddb7fb",
+    "tools/check_routing_ocaml.py": "9b541525951d505dd539518f09b10ad7a61941b4f0608895a718a0b4f9962512",
+    "tools/check_workflow_comparison.py": "29d507c708b8d2a505bb1071f8768060f0bf6e8eb35da178ef16f1fa5483432a",
+    "tools/evidence_source_policy.py": "0f3c15b95d395c3e024a77510409eea6fea3c5cce8d949a1ba11f7c264567b7f",
+    "tools/replay_workflow_export.py": "854b5c8d862a2f89d5223e70bd7e62e648ca9be695238f499661bca399321f81",
+    "tools/retained_source_versions.py": "74dab52eeeeb2c0c4e915823818baeb66691525b754a07b8f3058254766b4caa",
+    "tools/run_release_regression.py": "1cff11dafcdf95142a8911e7882e335e151eb083d534d3bf1493a0063db271a9"
+  },
+  "software_regression": {
+    "status": "passed",
+    "cases": 1554,
+    "passed": 1554,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "executed_modules": 110,
+    "excluded_simulator_or_fixture_modules": 45,
+    "receipt": {
+      "path": "build/claude-followup-20261017-01/broad-02/report.json",
+      "sha256": "c596a0e08e1c1a57c9f93618ee602bad880811f5764be5799ae7b29df5e00c11"
+    },
+    "tracked_and_explicit_test_sources_unchanged_during_run": true,
+    "new_untracked_helper_sources_unchanged_during_run": true,
+    "scope": "All discovered tracked software modules and five explicitly included new test modules; simulator/fixture CLI exclusions listed in receipt."
+  },
+  "retained_index": {
+    "status": "passed",
+    "fixed": "Separate immutable historical execution sources from explicitly pinned current tools",
+    "source_parent_commit": "824d7e9d7a2c61e1f3c5502569d31f27e950baef",
+    "focused_tests": 88,
+    "index_artifacts": 115,
+    "retained_sources": 412,
+    "ocaml_histories": 480,
+    "fresh_wrapper_simulation": false,
+    "generated_firmware_and_bench_digests_checked": true,
+    "hardware_changed": false,
+    "receipts_or_archives_changed": false,
+    "files": {
+      "docs/submission-evidence.json": "6170fe83bdc82cd88086226e80a73f087a09c961750db703b01b47fed46239c3",
+      "experiments/transaction_lifetime/reviewer.py": "c0dfa98e588bd90e8db90acf83613c15c00da399fc41646ddc3fdff4d02b3c46",
+      "experiments/transaction_lifetime/reviewer_audit.py": "5c78d8e7106bd1af35dc7c1ae9f0353c47f01727e689ff5856fbf214406a2661",
+      "experiments/witness_reduction/reviewer.py": "799df0e66a29d8b16e2656ea2ee5ce1b264e32c824470578e0e0f79701fcac8c",
+      "experiments/witness_reduction/reviewer_audit.py": "f69f8886b64adc4d4d0609593d03dbc6ccef82d43ae3305d9e89a149211a2297",
+      "tools/check_checker_followup_index.py": "b929394c2e4e1e56655849c0ad236583388c36627d0c04d34a5b632983904734",
+      "tools/check_firmware_timeout_index.py": "15c212bf605f91d6c5a3bb81999363b8c77f43afdae326efa0759f0c82ddb7fb",
+      "tools/check_routing_ocaml.py": "9b541525951d505dd539518f09b10ad7a61941b4f0608895a718a0b4f9962512",
+      "tools/retained_source_versions.py": "74dab52eeeeb2c0c4e915823818baeb66691525b754a07b8f3058254766b4caa",
+      "test/test_witness_reduction_reviewer.py": "60e327f585e7690585cde34add63e08c4f5dd4dbff3ff29fceeaa477f21bd84e",
+      "test/test_repair_reviewer.py": "ac6e92316b81b63670da01a9548d7d67321075d1d4d91641408850cdd8d44916",
+      "test/test_routing_ocaml_evidence.py": "cb9398d65fffbebdc3740578e07f01f0503e16ce3ee3ed7a589218c7a167b4f7",
+      "test/test_submission_index_timeout.py": "2154108c713067586a7250aa28dc9137673e00b8d4a0d1af5c58eeec25e338cc",
+      "test/test_retained_source_versions.py": "3c06d8e33306120a43599d86b20107645c7066c508b262bde8c3da420f13d9d4"
+    },
+    "limits": [
+      "Old recorded executions are not current functional qualification.",
+      "Witness/repair wrapper materialization was tested; their full RTL/native experiments were not rerun.",
+      "No SDF or board/silicon measurements."
+    ],
+    "receipt": {
+      "path": "build/claude-followup-20261017-01/bindings/index-final.json",
+      "sha256": "91cfd961e4b4ad624b01236aa1c23a0c03d27a8c4828fee666e852387d96f863"
+    }
+  },
+  "controller": {
+    "micropython_cases": 13,
+    "cpython_cases": 13,
+    "heap": "128K",
+    "memory_after_gc": {
+      "allocated": 93952,
+      "free": 35584
+    },
+    "matching_source_files": 27,
+    "matching_public_trace_hashes": {
+      "pins": "db7d4d85520edd4eb918f5d89250e330ae5ce2836d01d19869d0a5cc1034b9f5",
+      "bus": "1161d5825b30dffd962982dc7f31c6b211c729c3f01e0a234b77dc5168cb5005",
+      "events": "f19120b22448931308433a50ba99cfe9258203b33d27bb8df1408eb03f45da7b",
+      "outputs": "90cb14e52dfc890c6aa419fb2bd642c00f3e71414f28779ec13b951e2bebaaff"
+    },
+    "comparison": {
+      "path": "build/claude-followup-20261017-01/controller-comparison.json",
+      "sha256": "7fd395fad49ac449dd5c5c85a7922b85a620591e60e11558ee2d3c0a13098dbb"
+    },
+    "micropython": {
+      "path": "build/claude-followup-20261017-01/controller-micropython-128k/audit.json",
+      "sha256": "f7f0e82e186cfc9776bcd2958f114a6ac39bffe57868a53a15deb94d867b72a6"
+    },
+    "cpython": {
+      "path": "build/claude-followup-20261017-01/controller-cpython/audit.json",
+      "sha256": "969ec04b6b140316148393d0d8f0ecdde58055c14e9a38d7c54fad9b4f94e14e"
+    },
+    "interruption_controls": {
+      "path": "build/claude-followup-20261017-01/interrupts/result.json",
+      "sha256": "eef3559e57bb84199a846aa32a8f7e2f66ddda53d8c678b98877572b9c70af4c"
+    },
+    "linux_host_cleanup_controls": {
+      "path": "build/claude-followup-20261017-01/interrupts/host-result.json",
+      "sha256": "1f9951bae61a451d28291cbcbcc8711a51e5afe41532146b2d3c6b45f6c0cabd"
+    }
+  },
+  "detached_replay": {
+    "spi_cases": 2,
+    "uart_cases": 2,
+    "receipt": {
+      "path": "build/claude-followup-20261017-01/suite/detached-smoke-current-entrypoint/audit.json",
+      "sha256": "cac50b5b1f6377ca65ca478799b235cf08d10f6ddbe5e30ee9080d1ae2d15fd2"
+    },
+    "scope": "Bounded fresh detached SPI/UART pin replay on historical legacy RTL; no SDF or physical measurement."
+  },
+  "fixture_setup": {
+    "fresh_board_package_builds_and_tests": {
+      "path": "build/claude-followup-20261017-01/interrupts/historical-demo-restoration.json",
+      "sha256": "83a89d1c3a2fa6a468f25877ee1045f70675cd705b21c25c8a6ef24fa44b3384"
+    },
+    "historical_restoration_and_observer_limit": {
+      "path": "build/claude-followup-20261017-01/fixtures/result.json",
+      "sha256": "ae796cce4868cd19c328f5a71aecd8a5c75afa5505616b510c57634057c62b41"
+    },
+    "pinned_linux_inputs": {
+      "path": "build/claude-followup-20261017-01/debugfs-source-restoration.json",
+      "sha256": "87b8df7b3844b366998270f7bbe129720bcfbd36fdafc7acd32ef8b16c19f5cd"
+    },
+    "limits": [
+      "Older routed-repair fixture passes nine controls with its original verified observer closure; current observer source lock rejects it.",
+      "The separate legacy FPGA/firmware builds supply software test fixtures, not new ASIC physical qualification."
+    ]
+  },
+  "initial_broad_run": {
+    "status": "failed",
+    "cases": 1573,
+    "passed": 1486,
+    "failures": 44,
+    "errors": 14,
+    "skips": 29,
+    "receipt": {
+      "path": "build/claude-followup-20261017-01/broad/report.json",
+      "sha256": "12b9fde24afd036e39420e92b693c35bfc283378788e40f442914e7c0a141aed"
+    },
+    "causes": "Missing dependencies/fixtures and CLI-initialized tests invoked through pytest. Preserved rather than overwritten."
+  },
+  "preservation": {
+    "path": "build/claude-followup-20261017-01/bindings/preservation.json",
+    "sha256": "c8bf839784cefa6ef6d49f025a30d16eac225a2516728640d5abc6e8ae4ebaee"
+  },
+  "repository_settings": {
+    "path": "build/claude-followup-20261017-01/final-settings.json",
+    "sha256": "8161a1660df3083df974ef809b3e2686fbfc53ef01661dd3d1bed31f9e0a7690"
+  },
+  "limits": [
+    "Reused cached local simulators/toolchains; no clean dependency rebuild claimed.",
+    "Controller replay uses Unix MicroPython, a board-shaped facade and digital RTL; no actual board SDK/USB execution.",
+    "Free heap is a post-collection snapshot, not peak use or available board RAM.",
+    "No new ASIC placement/routing, SDF simulation, analog/thermal analysis or board/silicon measurement.",
+    "Historical results retain original source identities; old executions do not qualify current software.",
+    "Repairs remain local; existing releases and live write-ups have not been replaced."
+  ]
+}

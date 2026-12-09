@@ -1,0 +1,63 @@
+{
+  "schema": "buscraft-production-adapter-integration-v1",
+  "status": "passed",
+  "production_sha256": {
+    "demo/asic-bringup/loader.py": "3b82675d177879a681b7ebc407eaf8c3ad202f9a77963c4115fbdde079758a78",
+    "demo/asic-bringup/continuous.py": "0999071321d828f2de28a0c0b82e5cc6f60b5d05821790ba2a94e82083c080f9",
+    "experiments/linux_host_bridge/host.py": "38450e1b9a1b4ac423c83ef2ba3551877989109a95384f2e788cd86fb4d955ee"
+  },
+  "actual_rtl_sha256": {
+    "src/flex_core.v": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5",
+    "src/flex_loader.v": "6767da25c2a206116e5a3894d1fddc0edfca32e678a60ac2886901ccc2e3e117",
+    "src/flex_top.v": "5b23fa519bdc061b959e2396bd9f692ce8db9b7269a8c497ba1487e496d4192f"
+  },
+  "rtl_report": {
+    "path": "build/identity-adapters-04/result.json",
+    "sha256": "422ff47c6c06b40c1c79ec4e923ef0aca96102fd810d8985bfa68810471f6986"
+  },
+  "unit_report": {
+    "path": "build/identity-adapter-unit-01/result.json",
+    "sha256": "77892b90cff177fe7462f5cd95f2f721bcf16d1aafa605f0c9eee391c4cdfd84",
+    "tests": 138
+  },
+  "runtime_cases": {
+    "cpython": 9,
+    "baseline": 2,
+    "frozen": 2,
+    "micropython": 9
+  },
+  "heap_bytes": 131072,
+  "retained_attempts": [
+    {
+      "attempt": 1,
+      "status": "failed",
+      "reason": "Test facade used unsupported MicroPython __dict__.update; replaced with setattr loop."
+    },
+    {
+      "attempt": 2,
+      "status": "passed",
+      "reason": "Initial8cases in CPython/MicroPython and2old-hardware controls."
+    },
+    {
+      "attempt": 3,
+      "status": "failed",
+      "reason": "Added40MHz/frozen checks; test assumed error-field iteration order. Circuit refusal was correct; match common error prefix."
+    },
+    {
+      "attempt": 4,
+      "status": "passed",
+      "reason": "Final9cases in both runtimes plus2eachpriorbyte-op/frozen controls."
+    }
+  ],
+  "raw_archive": {
+    "path": "build/identity-adapter-evidence-01.tar.gz",
+    "sha256": "6216db7d21b6427db2b88c7ed91b58cb2f0392a4490259168eab56c976c58281",
+    "bytes": 8007147
+  },
+  "limitations": [
+    "SDK-shaped facade uses actual RTL public ASIC responses; not SDK internals or RP2040/RP2350 execution.",
+    "128KiB Unix MicroPython heap test does not measure installed SDK heap or peak live allocation.",
+    "No physical waveform, voltage, wiring, USB timing or silicon result. Functional clock stepping only.",
+    "ContinuousLoader remains the MCP P2 event trial facade; generic sensors use diagnostic Link/Engine with owned clock."
+  ]
+}

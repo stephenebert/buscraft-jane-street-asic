@@ -1,0 +1,2513 @@
+{
+  "schema": 1,
+  "passed": true,
+  "scope": "Matched cycle-level parallel-rule/CPU/sequential-scan dispatchers with identical generic datapath and wire frontends",
+  "contract": {
+    "core_hz": 20000000,
+    "clock_half_cycles": 100,
+    "nominal_bus_hz": 100000,
+    "sensor_period": 310000,
+    "input_sampling": "old second synchronizer stage",
+    "autonomous_order": "timer/producer before same-clock frontend commit",
+    "spi_enable": "direct physical-CS mask; state transitions consume synchronized CS",
+    "sensor_read": "read-address ACK rising+2 clocks",
+    "sensor_write": "last config-data ACK rising+2 clocks",
+    "spi_read": "fall after eighth command rise+2 clocks",
+    "spi_finish": "sixteenth data rise+2 clocks",
+    "fifo_depth": 8
+  },
+  "summary": {
+    "sensor_lifecycles": 8,
+    "sensor_boundaries": 6,
+    "sensor_negative_controls": 7,
+    "fifo_cases": 8,
+    "dispatcher_instances_per_case": 3,
+    "simulated_clocks_per_dispatcher": 5448435,
+    "max_prepare_cycles": {
+      "rules": 1,
+      "cpu": 24,
+      "scan": 4
+    }
+  },
+  "sensor_lifecycles": [
+    {
+      "name": "lifecycle",
+      "old": 3200,
+      "new": 3201,
+      "stalled": false,
+      "stopped_pointer": false,
+      "first_status": 9220,
+      "discarded_first_then_second": 1028,
+      "temperature": 3201,
+      "evidence": {
+        "passed": true,
+        "clocks": 348135,
+        "samples": 99,
+        "reads": [
+          {
+            "tick": 13734,
+            "address": 1,
+            "response": 3076
+          },
+          {
+            "tick": 23634,
+            "address": 0,
+            "response": 3200
+          },
+          {
+            "tick": 324337,
+            "address": 1,
+            "response": 9220
+          },
+          {
+            "tick": 334237,
+            "address": 1,
+            "response": 1028
+          },
+          {
+            "tick": 344137,
+            "address": 0,
+            "response": 3201
+          }
+        ],
+        "writes": [
+          {
+            "tick": 7434,
+            "address": 1,
+            "response": null
+          }
+        ],
+        "alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 324337,
+            "level": 1
+          }
+        ],
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 19,
+          "scan": 3
+        },
+        "expected_errors": [
+          [],
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "name": "lifecycle",
+      "old": 3200,
+      "new": 3201,
+      "stalled": true,
+      "stopped_pointer": false,
+      "first_status": 9220,
+      "discarded_first_then_second": 1028,
+      "temperature": 3201,
+      "evidence": {
+        "passed": true,
+        "clocks": 344235,
+        "samples": 99,
+        "reads": [
+          {
+            "tick": 13734,
+            "address": 1,
+            "response": 3076
+          },
+          {
+            "tick": 23634,
+            "address": 0,
+            "response": 3200
+          },
+          {
+            "tick": 320437,
+            "address": 1,
+            "response": 9220
+          },
+          {
+            "tick": 330337,
+            "address": 1,
+            "response": 1028
+          },
+          {
+            "tick": 340237,
+            "address": 0,
+            "response": 3201
+          }
+        ],
+        "writes": [
+          {
+            "tick": 7434,
+            "address": 1,
+            "response": null
+          }
+        ],
+        "alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 320437,
+            "level": 1
+          }
+        ],
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 19,
+          "scan": 3
+        },
+        "expected_errors": [
+          [],
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "name": "lifecycle",
+      "old": 0,
+      "new": 62336,
+      "stalled": false,
+      "stopped_pointer": true,
+      "first_status": 9220,
+      "discarded_first_then_second": 1028,
+      "temperature": 62336,
+      "evidence": {
+        "passed": true,
+        "clocks": 349035,
+        "samples": 99,
+        "reads": [
+          {
+            "tick": 14034,
+            "address": 1,
+            "response": 3076
+          },
+          {
+            "tick": 24234,
+            "address": 0,
+            "response": 0
+          },
+          {
+            "tick": 324637,
+            "address": 1,
+            "response": 9220
+          },
+          {
+            "tick": 334837,
+            "address": 1,
+            "response": 1028
+          },
+          {
+            "tick": 345037,
+            "address": 0,
+            "response": 62336
+          }
+        ],
+        "writes": [
+          {
+            "tick": 7434,
+            "address": 1,
+            "response": null
+          }
+        ],
+        "alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 324637,
+            "level": 1
+          }
+        ],
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 19,
+          "scan": 3
+        },
+        "expected_errors": [
+          [],
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "name": "lifecycle",
+      "old": 0,
+      "new": 62336,
+      "stalled": true,
+      "stopped_pointer": true,
+      "first_status": 9220,
+      "discarded_first_then_second": 1028,
+      "temperature": 62336,
+      "evidence": {
+        "passed": true,
+        "clocks": 344835,
+        "samples": 99,
+        "reads": [
+          {
+            "tick": 14034,
+            "address": 1,
+            "response": 3076
+          },
+          {
+            "tick": 24234,
+            "address": 0,
+            "response": 0
+          },
+          {
+            "tick": 320437,
+            "address": 1,
+            "response": 9220
+          },
+          {
+            "tick": 330637,
+            "address": 1,
+            "response": 1028
+          },
+          {
+            "tick": 340837,
+            "address": 0,
+            "response": 62336
+          }
+        ],
+        "writes": [
+          {
+            "tick": 7434,
+            "address": 1,
+            "response": null
+          }
+        ],
+        "alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 320437,
+            "level": 1
+          }
+        ],
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 19,
+          "scan": 3
+        },
+        "expected_errors": [
+          [],
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "name": "lifecycle",
+      "old": 62336,
+      "new": 12800,
+      "stalled": false,
+      "stopped_pointer": false,
+      "first_status": 9220,
+      "discarded_first_then_second": 1028,
+      "temperature": 12800,
+      "evidence": {
+        "passed": true,
+        "clocks": 348135,
+        "samples": 99,
+        "reads": [
+          {
+            "tick": 13734,
+            "address": 1,
+            "response": 3076
+          },
+          {
+            "tick": 23634,
+            "address": 0,
+            "response": 62336
+          },
+          {
+            "tick": 324337,
+            "address": 1,
+            "response": 9220
+          },
+          {
+            "tick": 334237,
+            "address": 1,
+            "response": 1028
+          },
+          {
+            "tick": 344137,
+            "address": 0,
+            "response": 12800
+          }
+        ],
+        "writes": [
+          {
+            "tick": 7434,
+            "address": 1,
+            "response": null
+          }
+        ],
+        "alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 324337,
+            "level": 1
+          }
+        ],
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 19,
+          "scan": 3
+        },
+        "expected_errors": [
+          [],
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "name": "lifecycle",
+      "old": 62336,
+      "new": 12800,
+      "stalled": true,
+      "stopped_pointer": false,
+      "first_status": 9220,
+      "discarded_first_then_second": 1028,
+      "temperature": 12800,
+      "evidence": {
+        "passed": true,
+        "clocks": 344235,
+        "samples": 99,
+        "reads": [
+          {
+            "tick": 13734,
+            "address": 1,
+            "response": 3076
+          },
+          {
+            "tick": 23634,
+            "address": 0,
+            "response": 62336
+          },
+          {
+            "tick": 320437,
+            "address": 1,
+            "response": 9220
+          },
+          {
+            "tick": 330337,
+            "address": 1,
+            "response": 1028
+          },
+          {
+            "tick": 340237,
+            "address": 0,
+            "response": 12800
+          }
+        ],
+        "writes": [
+          {
+            "tick": 7434,
+            "address": 1,
+            "response": null
+          }
+        ],
+        "alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 320437,
+            "level": 1
+          }
+        ],
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 19,
+          "scan": 3
+        },
+        "expected_errors": [
+          [],
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "name": "lifecycle",
+      "old": 12800,
+      "new": 0,
+      "stalled": false,
+      "stopped_pointer": true,
+      "first_status": 9220,
+      "discarded_first_then_second": 1028,
+      "temperature": 0,
+      "evidence": {
+        "passed": true,
+        "clocks": 349035,
+        "samples": 99,
+        "reads": [
+          {
+            "tick": 14034,
+            "address": 1,
+            "response": 3076
+          },
+          {
+            "tick": 24234,
+            "address": 0,
+            "response": 12800
+          },
+          {
+            "tick": 324637,
+            "address": 1,
+            "response": 9220
+          },
+          {
+            "tick": 334837,
+            "address": 1,
+            "response": 1028
+          },
+          {
+            "tick": 345037,
+            "address": 0,
+            "response": 0
+          }
+        ],
+        "writes": [
+          {
+            "tick": 7434,
+            "address": 1,
+            "response": null
+          }
+        ],
+        "alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 324637,
+            "level": 1
+          }
+        ],
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 19,
+          "scan": 3
+        },
+        "expected_errors": [
+          [],
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "name": "lifecycle",
+      "old": 12800,
+      "new": 0,
+      "stalled": true,
+      "stopped_pointer": true,
+      "first_status": 9220,
+      "discarded_first_then_second": 1028,
+      "temperature": 0,
+      "evidence": {
+        "passed": true,
+        "clocks": 344835,
+        "samples": 99,
+        "reads": [
+          {
+            "tick": 14034,
+            "address": 1,
+            "response": 3076
+          },
+          {
+            "tick": 24234,
+            "address": 0,
+            "response": 12800
+          },
+          {
+            "tick": 320437,
+            "address": 1,
+            "response": 9220
+          },
+          {
+            "tick": 330637,
+            "address": 1,
+            "response": 1028
+          },
+          {
+            "tick": 340837,
+            "address": 0,
+            "response": 0
+          }
+        ],
+        "writes": [
+          {
+            "tick": 7434,
+            "address": 1,
+            "response": null
+          }
+        ],
+        "alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 320437,
+            "level": 1
+          }
+        ],
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 19,
+          "scan": 3
+        },
+        "expected_errors": [
+          [],
+          [],
+          []
+        ]
+      }
+    }
+  ],
+  "sensor_boundaries": [
+    {
+      "name": "boundary",
+      "offset": -2,
+      "register": 1,
+      "result": 3076,
+      "followup": 9220,
+      "evidence": {
+        "passed": true,
+        "clocks": 331330,
+        "samples": 42,
+        "reads": [
+          {
+            "tick": 317432,
+            "address": 1,
+            "response": 3076
+          },
+          {
+            "tick": 327332,
+            "address": 1,
+            "response": 9220
+          }
+        ],
+        "writes": [
+          {
+            "tick": 7434,
+            "address": 1,
+            "response": null
+          }
+        ],
+        "alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 327332,
+            "level": 1
+          }
+        ],
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 19,
+          "scan": 3
+        },
+        "expected_errors": [
+          [],
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "name": "boundary",
+      "offset": -1,
+      "register": 1,
+      "result": 3076,
+      "followup": 9220,
+      "evidence": {
+        "passed": true,
+        "clocks": 331331,
+        "samples": 42,
+        "reads": [
+          {
+            "tick": 317433,
+            "address": 1,
+            "response": 3076
+          },
+          {
+            "tick": 327333,
+            "address": 1,
+            "response": 9220
+          }
+        ],
+        "writes": [
+          {
+            "tick": 7434,
+            "address": 1,
+            "response": null
+          }
+        ],
+        "alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 327333,
+            "level": 1
+          }
+        ],
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 19,
+          "scan": 3
+        },
+        "expected_errors": [
+          [],
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "name": "boundary",
+      "offset": 0,
+      "register": 1,
+      "result": 9220,
+      "followup": 1028,
+      "evidence": {
+        "passed": true,
+        "clocks": 331332,
+        "samples": 42,
+        "reads": [
+          {
+            "tick": 317434,
+            "address": 1,
+            "response": 9220
+          },
+          {
+            "tick": 327334,
+            "address": 1,
+            "response": 1028
+          }
+        ],
+        "writes": [
+          {
+            "tick": 7434,
+            "address": 1,
+            "response": null
+          }
+        ],
+        "alerts": [],
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 19,
+          "scan": 3
+        },
+        "expected_errors": [
+          [],
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "name": "boundary",
+      "offset": 1,
+      "register": 1,
+      "result": 9220,
+      "followup": 1028,
+      "evidence": {
+        "passed": true,
+        "clocks": 331333,
+        "samples": 42,
+        "reads": [
+          {
+            "tick": 317435,
+            "address": 1,
+            "response": 9220
+          },
+          {
+            "tick": 327335,
+            "address": 1,
+            "response": 1028
+          }
+        ],
+        "writes": [
+          {
+            "tick": 7434,
+            "address": 1,
+            "response": null
+          }
+        ],
+        "alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 317435,
+            "level": 1
+          }
+        ],
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 19,
+          "scan": 3
+        },
+        "expected_errors": [
+          [],
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "name": "boundary",
+      "offset": 2,
+      "register": 1,
+      "result": 9220,
+      "followup": 1028,
+      "evidence": {
+        "passed": true,
+        "clocks": 331334,
+        "samples": 42,
+        "reads": [
+          {
+            "tick": 317436,
+            "address": 1,
+            "response": 9220
+          },
+          {
+            "tick": 327336,
+            "address": 1,
+            "response": 1028
+          }
+        ],
+        "writes": [
+          {
+            "tick": 7434,
+            "address": 1,
+            "response": null
+          }
+        ],
+        "alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 317436,
+            "level": 1
+          }
+        ],
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 19,
+          "scan": 3
+        },
+        "expected_errors": [
+          [],
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "name": "midword_completion",
+      "offset": -1800,
+      "register": 0,
+      "result": 0,
+      "followup": 9220,
+      "evidence": {
+        "passed": true,
+        "clocks": 329532,
+        "samples": 42,
+        "reads": [
+          {
+            "tick": 315634,
+            "address": 0,
+            "response": 0
+          },
+          {
+            "tick": 325534,
+            "address": 1,
+            "response": 9220
+          }
+        ],
+        "writes": [
+          {
+            "tick": 7434,
+            "address": 1,
+            "response": null
+          }
+        ],
+        "alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 325534,
+            "level": 1
+          }
+        ],
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 19,
+          "scan": 3
+        },
+        "expected_errors": [
+          [],
+          [],
+          []
+        ]
+      }
+    }
+  ],
+  "sensor_negative_controls": [
+    {
+      "name": "address",
+      "evidence": {
+        "passed": true,
+        "clocks": 12332,
+        "samples": 20,
+        "reads": [
+          {
+            "tick": 8334,
+            "address": 0,
+            "response": 3200
+          }
+        ],
+        "writes": [],
+        "alerts": [],
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 5,
+          "scan": 1
+        },
+        "expected_errors": [
+          [
+            {
+              "tick": 1834,
+              "event": "nack",
+              "reason": "address",
+              "value": 146
+            }
+          ],
+          [
+            {
+              "tick": 1834,
+              "event": "nack",
+              "reason": "address",
+              "value": 146
+            }
+          ],
+          [
+            {
+              "tick": 1834,
+              "event": "nack",
+              "reason": "address",
+              "value": 146
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "pointer",
+      "evidence": {
+        "passed": true,
+        "clocks": 14132,
+        "samples": 21,
+        "reads": [
+          {
+            "tick": 10134,
+            "address": 0,
+            "response": 3200
+          }
+        ],
+        "writes": [],
+        "alerts": [],
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 5,
+          "scan": 1
+        },
+        "expected_errors": [
+          [
+            {
+              "tick": 3634,
+              "event": "nack",
+              "reason": "pointer",
+              "value": 2
+            }
+          ],
+          [
+            {
+              "tick": 3634,
+              "event": "nack",
+              "reason": "pointer",
+              "value": 2
+            }
+          ],
+          [
+            {
+              "tick": 3634,
+              "event": "nack",
+              "reason": "pointer",
+              "value": 2
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "configuration",
+      "evidence": {
+        "passed": true,
+        "clocks": 17732,
+        "samples": 23,
+        "reads": [
+          {
+            "tick": 13734,
+            "address": 0,
+            "response": 3200
+          }
+        ],
+        "writes": [],
+        "alerts": [],
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 24,
+          "scan": 4
+        },
+        "expected_errors": [
+          [
+            {
+              "tick": 7334,
+              "event": "nack",
+              "reason": "descriptor_rejected"
+            }
+          ],
+          [
+            {
+              "tick": 7334,
+              "event": "nack",
+              "reason": "descriptor_rejected"
+            }
+          ],
+          [
+            {
+              "tick": 7334,
+              "event": "nack",
+              "reason": "descriptor_rejected"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "readonly_write",
+      "evidence": {
+        "passed": true,
+        "clocks": 15932,
+        "samples": 22,
+        "reads": [
+          {
+            "tick": 11934,
+            "address": 0,
+            "response": 3200
+          }
+        ],
+        "writes": [],
+        "alerts": [],
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 5,
+          "scan": 1
+        },
+        "expected_errors": [
+          [
+            {
+              "tick": 5434,
+              "event": "nack",
+              "reason": "extra_write",
+              "address": 0,
+              "value": 18
+            }
+          ],
+          [
+            {
+              "tick": 5434,
+              "event": "nack",
+              "reason": "extra_write",
+              "address": 0,
+              "value": 18
+            }
+          ],
+          [
+            {
+              "tick": 5434,
+              "event": "nack",
+              "reason": "extra_write",
+              "address": 0,
+              "value": 18
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "partial_write",
+      "evidence": {
+        "passed": true,
+        "clocks": 15932,
+        "samples": 22,
+        "reads": [
+          {
+            "tick": 11934,
+            "address": 0,
+            "response": 3200
+          }
+        ],
+        "writes": [],
+        "alerts": [],
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 5,
+          "scan": 1
+        },
+        "expected_errors": [
+          [],
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "name": "busy_retrigger",
+      "evidence": {
+        "passed": true,
+        "clocks": 25532,
+        "samples": 27,
+        "reads": [
+          {
+            "tick": 21534,
+            "address": 0,
+            "response": 3200
+          }
+        ],
+        "writes": [
+          {
+            "tick": 7434,
+            "address": 1,
+            "response": null
+          }
+        ],
+        "alerts": [],
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 24,
+          "scan": 4
+        },
+        "expected_errors": [
+          [
+            {
+              "tick": 15134,
+              "event": "nack",
+              "reason": "descriptor_rejected"
+            }
+          ],
+          [
+            {
+              "tick": 15134,
+              "event": "nack",
+              "reason": "descriptor_rejected"
+            }
+          ],
+          [
+            {
+              "tick": 15134,
+              "event": "nack",
+              "reason": "descriptor_rejected"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "early_nack",
+      "evidence": {
+        "passed": true,
+        "clocks": 335445,
+        "samples": 34,
+        "reads": [
+          {
+            "tick": 323347,
+            "address": 1,
+            "response": 9220
+          },
+          {
+            "tick": 331447,
+            "address": 1,
+            "response": 1028
+          }
+        ],
+        "writes": [
+          {
+            "tick": 7434,
+            "address": 1,
+            "response": null
+          }
+        ],
+        "alerts": [
+          {
+            "tick": 317434,
+            "level": 0
+          },
+          {
+            "tick": 323347,
+            "level": 1
+          }
+        ],
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 19,
+          "scan": 3
+        },
+        "expected_errors": [
+          [],
+          [],
+          []
+        ]
+      }
+    }
+  ],
+  "fifo_cases": [
+    {
+      "name": "empty_then_arrival",
+      "evidence": {
+        "passed": true,
+        "clocks": 15032,
+        "samples": 48,
+        "reads": [
+          {
+            "command": 128,
+            "bits": 16,
+            "snapshot_tick": 1734,
+            "finish_tick": 4834,
+            "returned": 65535,
+            "expected_word": 65535,
+            "stall_bit": null,
+            "stalled_clocks": 0
+          },
+          {
+            "command": 129,
+            "bits": 16,
+            "snapshot_tick": 6734,
+            "finish_tick": 9834,
+            "returned": 3,
+            "expected_word": 3,
+            "stall_bit": null,
+            "stalled_clocks": 0
+          },
+          {
+            "command": 128,
+            "bits": 16,
+            "snapshot_tick": 11734,
+            "finish_tick": 14834,
+            "returned": 4660,
+            "expected_word": 4660,
+            "stall_bit": null,
+            "stalled_clocks": 0
+          }
+        ],
+        "expected_commits": [
+          {
+            "tick": 1734,
+            "kind": 0,
+            "address": 0,
+            "response": 65535
+          },
+          {
+            "tick": 4834,
+            "kind": 2,
+            "address": 0
+          },
+          {
+            "tick": 6734,
+            "kind": 0,
+            "address": 1,
+            "response": 3
+          },
+          {
+            "tick": 9834,
+            "kind": 2,
+            "address": 1
+          },
+          {
+            "tick": 11734,
+            "kind": 0,
+            "address": 0,
+            "response": 4660
+          },
+          {
+            "tick": 14834,
+            "kind": 2,
+            "address": 0
+          }
+        ],
+        "oracle_events": [
+          {
+            "tick": 1734,
+            "event": "snapshot",
+            "address": 0,
+            "word": 65535,
+            "valid": false
+          },
+          {
+            "tick": 2000,
+            "event": "produce",
+            "word": 4660,
+            "dropped": false
+          },
+          {
+            "tick": 4000,
+            "event": "produce",
+            "word": 4661,
+            "dropped": false
+          },
+          {
+            "tick": 4834,
+            "event": "finish",
+            "address": 0,
+            "popped": null
+          },
+          {
+            "tick": 6000,
+            "event": "produce",
+            "word": 4662,
+            "dropped": false
+          },
+          {
+            "tick": 6734,
+            "event": "snapshot",
+            "address": 1,
+            "word": 3,
+            "valid": false
+          },
+          {
+            "tick": 8000,
+            "event": "produce",
+            "word": 4663,
+            "dropped": false
+          },
+          {
+            "tick": 9834,
+            "event": "finish",
+            "address": 1,
+            "popped": null
+          },
+          {
+            "tick": 10000,
+            "event": "produce",
+            "word": 4664,
+            "dropped": false
+          },
+          {
+            "tick": 11734,
+            "event": "snapshot",
+            "address": 0,
+            "word": 4660,
+            "valid": true
+          },
+          {
+            "tick": 12000,
+            "event": "produce",
+            "word": 4665,
+            "dropped": false
+          },
+          {
+            "tick": 14000,
+            "event": "produce",
+            "word": 4666,
+            "dropped": false
+          },
+          {
+            "tick": 14834,
+            "event": "finish",
+            "address": 0,
+            "popped": 4660
+          }
+        ],
+        "final_words": [
+          4661,
+          4662,
+          4663,
+          4664,
+          4665,
+          4666
+        ],
+        "overflow": false,
+        "next_produced_word": 4667,
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 14,
+          "scan": 4
+        }
+      }
+    },
+    {
+      "name": "partial_read",
+      "evidence": {
+        "passed": true,
+        "clocks": 13432,
+        "samples": 40,
+        "reads": [
+          {
+            "command": 128,
+            "bits": 8,
+            "snapshot_tick": 1734,
+            "finish_tick": null,
+            "returned": 18,
+            "expected_word": 4660,
+            "stall_bit": null,
+            "stalled_clocks": 0
+          },
+          {
+            "command": 128,
+            "bits": 16,
+            "snapshot_tick": 5134,
+            "finish_tick": 8234,
+            "returned": 4660,
+            "expected_word": 4660,
+            "stall_bit": null,
+            "stalled_clocks": 0
+          },
+          {
+            "command": 128,
+            "bits": 16,
+            "snapshot_tick": 10134,
+            "finish_tick": 13234,
+            "returned": 4661,
+            "expected_word": 4661,
+            "stall_bit": null,
+            "stalled_clocks": 0
+          }
+        ],
+        "expected_commits": [
+          {
+            "tick": 1734,
+            "kind": 0,
+            "address": 0,
+            "response": 4660
+          },
+          {
+            "tick": 5134,
+            "kind": 0,
+            "address": 0,
+            "response": 4660
+          },
+          {
+            "tick": 8234,
+            "kind": 2,
+            "address": 0
+          },
+          {
+            "tick": 10134,
+            "kind": 0,
+            "address": 0,
+            "response": 4661
+          },
+          {
+            "tick": 13234,
+            "kind": 2,
+            "address": 0
+          }
+        ],
+        "oracle_events": [
+          {
+            "tick": 1000,
+            "event": "produce",
+            "word": 4660,
+            "dropped": false
+          },
+          {
+            "tick": 1734,
+            "event": "snapshot",
+            "address": 0,
+            "word": 4660,
+            "valid": true
+          },
+          {
+            "tick": 2000,
+            "event": "produce",
+            "word": 4661,
+            "dropped": false
+          },
+          {
+            "tick": 3000,
+            "event": "produce",
+            "word": 4662,
+            "dropped": false
+          },
+          {
+            "tick": 4000,
+            "event": "produce",
+            "word": 4663,
+            "dropped": false
+          },
+          {
+            "tick": 5000,
+            "event": "produce",
+            "word": 4664,
+            "dropped": false
+          },
+          {
+            "tick": 5134,
+            "event": "snapshot",
+            "address": 0,
+            "word": 4660,
+            "valid": true
+          },
+          {
+            "tick": 6000,
+            "event": "produce",
+            "word": 4665,
+            "dropped": false
+          },
+          {
+            "tick": 7000,
+            "event": "produce",
+            "word": 4666,
+            "dropped": false
+          },
+          {
+            "tick": 8000,
+            "event": "produce",
+            "word": 4667,
+            "dropped": false
+          },
+          {
+            "tick": 8234,
+            "event": "finish",
+            "address": 0,
+            "popped": 4660
+          },
+          {
+            "tick": 9000,
+            "event": "produce",
+            "word": 4668,
+            "dropped": false
+          },
+          {
+            "tick": 10000,
+            "event": "produce",
+            "word": 4669,
+            "dropped": true
+          },
+          {
+            "tick": 10134,
+            "event": "snapshot",
+            "address": 0,
+            "word": 4661,
+            "valid": true
+          },
+          {
+            "tick": 11000,
+            "event": "produce",
+            "word": 4670,
+            "dropped": true
+          },
+          {
+            "tick": 12000,
+            "event": "produce",
+            "word": 4671,
+            "dropped": true
+          },
+          {
+            "tick": 13000,
+            "event": "produce",
+            "word": 4672,
+            "dropped": true
+          },
+          {
+            "tick": 13234,
+            "event": "finish",
+            "address": 0,
+            "popped": 4661
+          }
+        ],
+        "final_words": [
+          4662,
+          4663,
+          4664,
+          4665,
+          4666,
+          4667,
+          4668
+        ],
+        "overflow": true,
+        "next_produced_word": 4673,
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 11,
+          "scan": 3
+        }
+      }
+    },
+    {
+      "name": "zero_data_abort",
+      "evidence": {
+        "passed": true,
+        "clocks": 6832,
+        "samples": 16,
+        "reads": [
+          {
+            "command": 128,
+            "bits": 0,
+            "snapshot_tick": null,
+            "finish_tick": null,
+            "returned": 0,
+            "expected_word": null,
+            "stall_bit": null,
+            "stalled_clocks": 0
+          },
+          {
+            "command": 128,
+            "bits": 16,
+            "snapshot_tick": 3534,
+            "finish_tick": 6634,
+            "returned": 4660,
+            "expected_word": 4660,
+            "stall_bit": null,
+            "stalled_clocks": 0
+          }
+        ],
+        "expected_commits": [
+          {
+            "tick": 3534,
+            "kind": 0,
+            "address": 0,
+            "response": 4660
+          },
+          {
+            "tick": 6634,
+            "kind": 2,
+            "address": 0
+          }
+        ],
+        "oracle_events": [
+          {
+            "tick": 1000,
+            "event": "produce",
+            "word": 4660,
+            "dropped": false
+          },
+          {
+            "tick": 2000,
+            "event": "produce",
+            "word": 4661,
+            "dropped": false
+          },
+          {
+            "tick": 3000,
+            "event": "produce",
+            "word": 4662,
+            "dropped": false
+          },
+          {
+            "tick": 3534,
+            "event": "snapshot",
+            "address": 0,
+            "word": 4660,
+            "valid": true
+          },
+          {
+            "tick": 4000,
+            "event": "produce",
+            "word": 4663,
+            "dropped": false
+          },
+          {
+            "tick": 5000,
+            "event": "produce",
+            "word": 4664,
+            "dropped": false
+          },
+          {
+            "tick": 6000,
+            "event": "produce",
+            "word": 4665,
+            "dropped": false
+          },
+          {
+            "tick": 6634,
+            "event": "finish",
+            "address": 0,
+            "popped": 4660
+          }
+        ],
+        "final_words": [
+          4661,
+          4662,
+          4663,
+          4664,
+          4665
+        ],
+        "overflow": false,
+        "next_produced_word": 4666,
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 11,
+          "scan": 3
+        }
+      }
+    },
+    {
+      "name": "full_drop",
+      "evidence": {
+        "passed": true,
+        "clocks": 25001,
+        "samples": 48,
+        "reads": [
+          {
+            "command": 129,
+            "bits": 16,
+            "snapshot_tick": 11703,
+            "finish_tick": 14803,
+            "returned": 264,
+            "expected_word": 264,
+            "stall_bit": null,
+            "stalled_clocks": 0
+          },
+          {
+            "command": 128,
+            "bits": 16,
+            "snapshot_tick": 16703,
+            "finish_tick": 19803,
+            "returned": 4660,
+            "expected_word": 4660,
+            "stall_bit": null,
+            "stalled_clocks": 0
+          },
+          {
+            "command": 128,
+            "bits": 16,
+            "snapshot_tick": 21703,
+            "finish_tick": 24803,
+            "returned": 4661,
+            "expected_word": 4661,
+            "stall_bit": null,
+            "stalled_clocks": 0
+          }
+        ],
+        "expected_commits": [
+          {
+            "tick": 11703,
+            "kind": 0,
+            "address": 1,
+            "response": 264
+          },
+          {
+            "tick": 14803,
+            "kind": 2,
+            "address": 1
+          },
+          {
+            "tick": 16703,
+            "kind": 0,
+            "address": 0,
+            "response": 4660
+          },
+          {
+            "tick": 19803,
+            "kind": 2,
+            "address": 0
+          },
+          {
+            "tick": 21703,
+            "kind": 0,
+            "address": 0,
+            "response": 4661
+          },
+          {
+            "tick": 24803,
+            "kind": 2,
+            "address": 0
+          }
+        ],
+        "oracle_events": [
+          {
+            "tick": 1000,
+            "event": "produce",
+            "word": 4660,
+            "dropped": false
+          },
+          {
+            "tick": 2000,
+            "event": "produce",
+            "word": 4661,
+            "dropped": false
+          },
+          {
+            "tick": 3000,
+            "event": "produce",
+            "word": 4662,
+            "dropped": false
+          },
+          {
+            "tick": 4000,
+            "event": "produce",
+            "word": 4663,
+            "dropped": false
+          },
+          {
+            "tick": 5000,
+            "event": "produce",
+            "word": 4664,
+            "dropped": false
+          },
+          {
+            "tick": 6000,
+            "event": "produce",
+            "word": 4665,
+            "dropped": false
+          },
+          {
+            "tick": 7000,
+            "event": "produce",
+            "word": 4666,
+            "dropped": false
+          },
+          {
+            "tick": 8000,
+            "event": "produce",
+            "word": 4667,
+            "dropped": false
+          },
+          {
+            "tick": 9000,
+            "event": "produce",
+            "word": 4668,
+            "dropped": true
+          },
+          {
+            "tick": 10000,
+            "event": "produce",
+            "word": 4669,
+            "dropped": true
+          },
+          {
+            "tick": 11000,
+            "event": "produce",
+            "word": 4670,
+            "dropped": true
+          },
+          {
+            "tick": 11703,
+            "event": "snapshot",
+            "address": 1,
+            "word": 264,
+            "valid": false
+          },
+          {
+            "tick": 12000,
+            "event": "produce",
+            "word": 4671,
+            "dropped": true
+          },
+          {
+            "tick": 13000,
+            "event": "produce",
+            "word": 4672,
+            "dropped": true
+          },
+          {
+            "tick": 14000,
+            "event": "produce",
+            "word": 4673,
+            "dropped": true
+          },
+          {
+            "tick": 14803,
+            "event": "finish",
+            "address": 1,
+            "popped": null
+          },
+          {
+            "tick": 15000,
+            "event": "produce",
+            "word": 4674,
+            "dropped": true
+          },
+          {
+            "tick": 16000,
+            "event": "produce",
+            "word": 4675,
+            "dropped": true
+          },
+          {
+            "tick": 16703,
+            "event": "snapshot",
+            "address": 0,
+            "word": 4660,
+            "valid": true
+          },
+          {
+            "tick": 17000,
+            "event": "produce",
+            "word": 4676,
+            "dropped": true
+          },
+          {
+            "tick": 18000,
+            "event": "produce",
+            "word": 4677,
+            "dropped": true
+          },
+          {
+            "tick": 19000,
+            "event": "produce",
+            "word": 4678,
+            "dropped": true
+          },
+          {
+            "tick": 19803,
+            "event": "finish",
+            "address": 0,
+            "popped": 4660
+          },
+          {
+            "tick": 20000,
+            "event": "produce",
+            "word": 4679,
+            "dropped": false
+          },
+          {
+            "tick": 21000,
+            "event": "produce",
+            "word": 4680,
+            "dropped": true
+          },
+          {
+            "tick": 21703,
+            "event": "snapshot",
+            "address": 0,
+            "word": 4661,
+            "valid": true
+          },
+          {
+            "tick": 22000,
+            "event": "produce",
+            "word": 4681,
+            "dropped": true
+          },
+          {
+            "tick": 23000,
+            "event": "produce",
+            "word": 4682,
+            "dropped": true
+          },
+          {
+            "tick": 24000,
+            "event": "produce",
+            "word": 4683,
+            "dropped": true
+          },
+          {
+            "tick": 24803,
+            "event": "finish",
+            "address": 0,
+            "popped": 4661
+          },
+          {
+            "tick": 25000,
+            "event": "produce",
+            "word": 4684,
+            "dropped": false
+          }
+        ],
+        "final_words": [
+          4662,
+          4663,
+          4664,
+          4665,
+          4666,
+          4667,
+          4679,
+          4684
+        ],
+        "overflow": true,
+        "next_produced_word": 4685,
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 14,
+          "scan": 4
+        }
+      }
+    },
+    {
+      "name": "full_produce_pop_tie",
+      "evidence": {
+        "passed": true,
+        "clocks": 95198,
+        "samples": 32,
+        "reads": [
+          {
+            "command": 128,
+            "bits": 16,
+            "snapshot_tick": 86900,
+            "finish_tick": 90000,
+            "returned": 4660,
+            "expected_word": 4660,
+            "stall_bit": null,
+            "stalled_clocks": 0
+          },
+          {
+            "command": 129,
+            "bits": 16,
+            "snapshot_tick": 91900,
+            "finish_tick": 95000,
+            "returned": 263,
+            "expected_word": 263,
+            "stall_bit": null,
+            "stalled_clocks": 0
+          }
+        ],
+        "expected_commits": [
+          {
+            "tick": 86900,
+            "kind": 0,
+            "address": 0,
+            "response": 4660
+          },
+          {
+            "tick": 90000,
+            "kind": 2,
+            "address": 0
+          },
+          {
+            "tick": 91900,
+            "kind": 0,
+            "address": 1,
+            "response": 263
+          },
+          {
+            "tick": 95000,
+            "kind": 2,
+            "address": 1
+          }
+        ],
+        "oracle_events": [
+          {
+            "tick": 10000,
+            "event": "produce",
+            "word": 4660,
+            "dropped": false
+          },
+          {
+            "tick": 20000,
+            "event": "produce",
+            "word": 4661,
+            "dropped": false
+          },
+          {
+            "tick": 30000,
+            "event": "produce",
+            "word": 4662,
+            "dropped": false
+          },
+          {
+            "tick": 40000,
+            "event": "produce",
+            "word": 4663,
+            "dropped": false
+          },
+          {
+            "tick": 50000,
+            "event": "produce",
+            "word": 4664,
+            "dropped": false
+          },
+          {
+            "tick": 60000,
+            "event": "produce",
+            "word": 4665,
+            "dropped": false
+          },
+          {
+            "tick": 70000,
+            "event": "produce",
+            "word": 4666,
+            "dropped": false
+          },
+          {
+            "tick": 80000,
+            "event": "produce",
+            "word": 4667,
+            "dropped": false
+          },
+          {
+            "tick": 86900,
+            "event": "snapshot",
+            "address": 0,
+            "word": 4660,
+            "valid": true
+          },
+          {
+            "tick": 90000,
+            "event": "produce",
+            "word": 4668,
+            "dropped": true
+          },
+          {
+            "tick": 90000,
+            "event": "finish",
+            "address": 0,
+            "popped": 4660
+          },
+          {
+            "tick": 91900,
+            "event": "snapshot",
+            "address": 1,
+            "word": 263,
+            "valid": false
+          },
+          {
+            "tick": 95000,
+            "event": "finish",
+            "address": 1,
+            "popped": null
+          }
+        ],
+        "final_words": [
+          4661,
+          4662,
+          4663,
+          4664,
+          4665,
+          4666,
+          4667
+        ],
+        "overflow": true,
+        "next_produced_word": 4669,
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 14,
+          "scan": 4
+        }
+      }
+    },
+    {
+      "name": "nonfull_produce_pop_tie",
+      "evidence": {
+        "passed": true,
+        "clocks": 30198,
+        "samples": 48,
+        "reads": [
+          {
+            "command": 128,
+            "bits": 16,
+            "snapshot_tick": 16900,
+            "finish_tick": 20000,
+            "returned": 4660,
+            "expected_word": 4660,
+            "stall_bit": null,
+            "stalled_clocks": 0
+          },
+          {
+            "command": 129,
+            "bits": 16,
+            "snapshot_tick": 21900,
+            "finish_tick": 25000,
+            "returned": 1,
+            "expected_word": 1,
+            "stall_bit": null,
+            "stalled_clocks": 0
+          },
+          {
+            "command": 128,
+            "bits": 16,
+            "snapshot_tick": 26900,
+            "finish_tick": 30000,
+            "returned": 4661,
+            "expected_word": 4661,
+            "stall_bit": null,
+            "stalled_clocks": 0
+          }
+        ],
+        "expected_commits": [
+          {
+            "tick": 16900,
+            "kind": 0,
+            "address": 0,
+            "response": 4660
+          },
+          {
+            "tick": 20000,
+            "kind": 2,
+            "address": 0
+          },
+          {
+            "tick": 21900,
+            "kind": 0,
+            "address": 1,
+            "response": 1
+          },
+          {
+            "tick": 25000,
+            "kind": 2,
+            "address": 1
+          },
+          {
+            "tick": 26900,
+            "kind": 0,
+            "address": 0,
+            "response": 4661
+          },
+          {
+            "tick": 30000,
+            "kind": 2,
+            "address": 0
+          }
+        ],
+        "oracle_events": [
+          {
+            "tick": 10000,
+            "event": "produce",
+            "word": 4660,
+            "dropped": false
+          },
+          {
+            "tick": 16900,
+            "event": "snapshot",
+            "address": 0,
+            "word": 4660,
+            "valid": true
+          },
+          {
+            "tick": 20000,
+            "event": "produce",
+            "word": 4661,
+            "dropped": false
+          },
+          {
+            "tick": 20000,
+            "event": "finish",
+            "address": 0,
+            "popped": 4660
+          },
+          {
+            "tick": 21900,
+            "event": "snapshot",
+            "address": 1,
+            "word": 1,
+            "valid": false
+          },
+          {
+            "tick": 25000,
+            "event": "finish",
+            "address": 1,
+            "popped": null
+          },
+          {
+            "tick": 26900,
+            "event": "snapshot",
+            "address": 0,
+            "word": 4661,
+            "valid": true
+          },
+          {
+            "tick": 30000,
+            "event": "produce",
+            "word": 4662,
+            "dropped": false
+          },
+          {
+            "tick": 30000,
+            "event": "finish",
+            "address": 0,
+            "popped": 4661
+          }
+        ],
+        "final_words": [
+          4662
+        ],
+        "overflow": false,
+        "next_produced_word": 4663,
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 14,
+          "scan": 4
+        }
+      }
+    },
+    {
+      "name": "clock_stall",
+      "evidence": {
+        "passed": true,
+        "clocks": 57001,
+        "samples": 48,
+        "reads": [
+          {
+            "command": 128,
+            "bits": 16,
+            "snapshot_tick": 12703,
+            "finish_tick": 46803,
+            "returned": 4660,
+            "expected_word": 4660,
+            "stall_bit": 5,
+            "stalled_clocks": 31000
+          },
+          {
+            "command": 129,
+            "bits": 16,
+            "snapshot_tick": 48703,
+            "finish_tick": 51803,
+            "returned": 3,
+            "expected_word": 3,
+            "stall_bit": null,
+            "stalled_clocks": 0
+          },
+          {
+            "command": 128,
+            "bits": 16,
+            "snapshot_tick": 53703,
+            "finish_tick": 56803,
+            "returned": 4661,
+            "expected_word": 4661,
+            "stall_bit": null,
+            "stalled_clocks": 0
+          }
+        ],
+        "expected_commits": [
+          {
+            "tick": 12703,
+            "kind": 0,
+            "address": 0,
+            "response": 4660
+          },
+          {
+            "tick": 46803,
+            "kind": 2,
+            "address": 0
+          },
+          {
+            "tick": 48703,
+            "kind": 0,
+            "address": 1,
+            "response": 3
+          },
+          {
+            "tick": 51803,
+            "kind": 2,
+            "address": 1
+          },
+          {
+            "tick": 53703,
+            "kind": 0,
+            "address": 0,
+            "response": 4661
+          },
+          {
+            "tick": 56803,
+            "kind": 2,
+            "address": 0
+          }
+        ],
+        "oracle_events": [
+          {
+            "tick": 10000,
+            "event": "produce",
+            "word": 4660,
+            "dropped": false
+          },
+          {
+            "tick": 12703,
+            "event": "snapshot",
+            "address": 0,
+            "word": 4660,
+            "valid": true
+          },
+          {
+            "tick": 20000,
+            "event": "produce",
+            "word": 4661,
+            "dropped": false
+          },
+          {
+            "tick": 30000,
+            "event": "produce",
+            "word": 4662,
+            "dropped": false
+          },
+          {
+            "tick": 40000,
+            "event": "produce",
+            "word": 4663,
+            "dropped": false
+          },
+          {
+            "tick": 46803,
+            "event": "finish",
+            "address": 0,
+            "popped": 4660
+          },
+          {
+            "tick": 48703,
+            "event": "snapshot",
+            "address": 1,
+            "word": 3,
+            "valid": false
+          },
+          {
+            "tick": 50000,
+            "event": "produce",
+            "word": 4664,
+            "dropped": false
+          },
+          {
+            "tick": 51803,
+            "event": "finish",
+            "address": 1,
+            "popped": null
+          },
+          {
+            "tick": 53703,
+            "event": "snapshot",
+            "address": 0,
+            "word": 4661,
+            "valid": true
+          },
+          {
+            "tick": 56803,
+            "event": "finish",
+            "address": 0,
+            "popped": 4661
+          }
+        ],
+        "final_words": [
+          4662,
+          4663,
+          4664
+        ],
+        "overflow": false,
+        "next_produced_word": 4665,
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 14,
+          "scan": 4
+        }
+      }
+    },
+    {
+      "name": "invalid_command",
+      "evidence": {
+        "passed": true,
+        "clocks": 10032,
+        "samples": 32,
+        "reads": [
+          {
+            "command": 0,
+            "bits": 16,
+            "snapshot_tick": null,
+            "finish_tick": null,
+            "returned": 65535,
+            "expected_word": 65535,
+            "stall_bit": null,
+            "stalled_clocks": 0
+          },
+          {
+            "command": 129,
+            "bits": 16,
+            "snapshot_tick": 6734,
+            "finish_tick": 9834,
+            "returned": 0,
+            "expected_word": 0,
+            "stall_bit": null,
+            "stalled_clocks": 0
+          }
+        ],
+        "expected_commits": [
+          {
+            "tick": 6734,
+            "kind": 0,
+            "address": 1,
+            "response": 0
+          },
+          {
+            "tick": 9834,
+            "kind": 2,
+            "address": 1
+          }
+        ],
+        "oracle_events": [
+          {
+            "tick": 6734,
+            "event": "snapshot",
+            "address": 1,
+            "word": 0,
+            "valid": false
+          },
+          {
+            "tick": 9834,
+            "event": "finish",
+            "address": 1,
+            "popped": null
+          },
+          {
+            "tick": 10000,
+            "event": "produce",
+            "word": 4660,
+            "dropped": false
+          }
+        ],
+        "final_words": [
+          4660
+        ],
+        "overflow": false,
+        "next_produced_word": 4661,
+        "dispatcher_prepare_max": {
+          "rules": 1,
+          "cpu": 14,
+          "scan": 4
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "Python cycle models; no RTL, synthesis, physical timing or area result for these downloaded behavior engines",
+    "The FIFO is an explicitly defined abstract device, not emulation of an identified commercial sensor",
+    "The same frontend and atomic datapath are intentionally shared by all three dispatchers; this does not independently validate those shared components",
+    "Independent clock/event oracles and sampled data validate the exercised wire behavior only",
+    "Configured sensor subset excludes analog conversion, EEPROM, general-call reset, continuous mode and I2C timeout",
+    "Four-pin digital synchronizers and direct CS mask do not prove electrical or metastability behavior"
+  ],
+  "source_sha256": {
+    "experiments/device_pin_gate.py": "f8bf8d61542959e59b175fb4da6e74eb7e32ad6a58f16f2e24dbb72a8a9bcdca",
+    "experiments/device_frontends.py": "f776dbbb34bfbe20c03426995e91cee957903da9dcaa13c5fc6e44190f5e1c61",
+    "experiments/device_behavior.py": "82c9f622abff8da071169de355c688d0bf7ca9eb26ec44af783a54fc72e56db8",
+    "experiments/device_dispatch.py": "25bbdfb1d001f9dcbc0c05e38989cbece9d5a04d319803ea93d34af1f4a46757",
+    "experiments/device_rule_scan.py": "23458025e8afb9b01817581a2810d4469ee42aaa081748c55b161b2432e95163",
+    "experiments/tmp117_reference.py": "4431ba3585728c75da50bb195389cdde522cb4ad7c199032aa84038686bfd397"
+  }
+}

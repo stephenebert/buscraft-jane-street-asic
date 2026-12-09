@@ -1,0 +1,79 @@
+{
+  "baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "candidate_core_sha256": "ac574a7a398fe23e1d275e266706a111628ce7dc7665e4f739ff42d31acedb39",
+  "date": "2026-10-29",
+  "execution_auditor_sha256": "4089e0ae3fceab38dc8914e310257e2c6a61a796e1533643a2f08ea090f1c0e3",
+  "final_auditor_sha256": "01577e3fe9a304d2b87ece9bb5543109f5c8deca904ed5521ddd3f774e24add9",
+  "final_source_hashes": {
+    "experiments/max31855_clock40/README.md": "3393fc827cfff0380b469985c0cd33437d69b2dd97dffe0ffa636e4de847878a",
+    "experiments/max31855_clock40/audit.py": "01577e3fe9a304d2b87ece9bb5543109f5c8deca904ed5521ddd3f774e24add9",
+    "experiments/max31855_clock40/bridge.py": "b1e533edaaaa6e62ea368fe59a341c11f8a4cf63d7cee0c62ad6cc54fdf1d696",
+    "experiments/max31855_clock40/controls.py": "5ea7f109e327017a331687496fdf8d3b4f4a7846a7825c0e419b87b8719d0bed",
+    "experiments/max31855_clock40/plan.py": "abeb1cdf6da14e9d984fc47251faaacc7780fcca957c0752b7f7724fe64ba941",
+    "experiments/max31855_clock40/run.py": "9254461675535371a13d69edaf68a3ca992f8ed464aabc31f13afcbad1710311",
+    "experiments/max31855_clock40/test_clock40.py": "cddfd151c9bde9c3cd735010988991dd57fdcee964ce319f2fc572d89c55105d"
+  },
+  "limits": [
+    "Frozen baseline and production RTL unchanged; 20 MHz remains the supported default; 40 MHz is experimental.",
+    "Cached kernel, fixture and helper dependencies; current application, guests and wrapper compiled afresh.",
+    "Existing sensor program uses base ISA; byte-operation firmware is tested separately.",
+    "Replies reload through the public loader between transfers; chip time pauses during guest/IPC waits.",
+    "UART counts span different loading/instruction durations; UART bit period is unchanged.",
+    "No SDF, analog sensor, physical board, package or silicon measurement.",
+    "Raw evidence and cached dependencies are local ignored files, not included in a clean checkout."
+  ],
+  "local_evidence_directory": "build/max31855-clock40-20261029-01",
+  "observer_correction": "The original observer accepted a truncated image inventory. The unchanged full observations pass the stricter image, reload, final-image and launch-length binding; the earlier false-pass observation is retained.",
+  "receipts": {
+    "baseline-preserved.json": "9144595814dc52779f8d4b2bd7837520e1a063a0e72e08b3890adf6468fd2908",
+    "controls-01/report.json": "db3a46d7db05db6c7ae303df47cb3ba4cd265ed027a73bdcfa92e075b883105f",
+    "controls-02/report.json": "f9bbe5d741592cca7e7fe813d676079f3d4490a91210f06373b59f99ce8f76d2",
+    "execution-context.json": "0523968b1533df080fe0e179e9d4ee10c61afffde37e9b003fc997d37eea4e8c",
+    "focused-tests-02.log": "7a1906cd8c620c2b0bf1b717bbeaa719fb9722968c620ea9fc18ef73efdad712",
+    "focused-tests.log": "c8a9108cbf04246a0332d3ebebab52304a00148c85b3e9b5beed63ad1fd2601b",
+    "full-01-audit.json": "4ea26fbbc3f735711c39f44f54573abc4633e7a9b5bc41151919d696a0d0ad6a",
+    "full-01-file-manifest.json": "6fd3c69ff6540a9c512165fc38a7d4cdba10abade9f34b467808e4ce4a34f683",
+    "full-01-reaudit.json": "49d8afc69c36057625de95e14656ba6aeea10260d58eb6064dff438c1cf1932e",
+    "review-gap-01/incomplete-image-inventory.json": "770e8a4e88b32ab92a6b1ca9b5e0052f0d05ca63e7f623b7df311d0341d81318"
+  },
+  "results": [
+    {
+      "clock_period_ps": 50000,
+      "clock_profile": "supported-20mhz-v1",
+      "linux_boots": 15,
+      "linux_clock_edges": 726838,
+      "linux_uart_frames": 561,
+      "maximum_output_release_ns": 213,
+      "sampled_bits": 3904,
+      "specialized_display_rows": 37,
+      "spi_transfers": 122,
+      "watchdog_fault_ns": 819363,
+      "watchdog_uart_frames": 13
+    },
+    {
+      "clock_period_ps": 25000,
+      "clock_profile": "experimental-40mhz-v1",
+      "linux_boots": 15,
+      "linux_clock_edges": 1244101,
+      "linux_uart_frames": 473,
+      "maximum_output_release_ns": 126,
+      "sampled_bits": 3904,
+      "specialized_display_rows": 37,
+      "spi_transfers": 122,
+      "watchdog_fault_ns": 819301,
+      "watchdog_uart_frames": 13
+    }
+  ],
+  "schema": "max31855-clock40-result-v1",
+  "source_manifest_sha256": "f85bc252e998362b35d9ef813dfa1b0c56361e755f999e872774fddc97aab790",
+  "sources_unchanged_during_execution": true,
+  "specialized_binary_sha256": "b2fae4577e1b9cb22ddf824d7c8a88ba690b2b4c6dab3bba984d2ddeb4478898",
+  "specialized_c_source_sha256": "ef413f86e1536b3a9040815acf944628a3ac60b0a6a6a13ff45f0aab7c4d90de",
+  "status": "passed after stricter independent re-audit of unchanged observations",
+  "tests": {
+    "actual_capture_mutations_rejected": 24,
+    "focused_passed": 38,
+    "focused_skipped": 0,
+    "watchdog_probes": 2
+  }
+}

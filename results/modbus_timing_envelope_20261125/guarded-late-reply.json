@@ -1,0 +1,93 @@
+{
+  "status": "passed",
+  "scope": "Private guarded bridge regression on modeled pins and a real Linux PTY",
+  "pin_captures_byte_identical": true,
+  "models": {
+    "rtl": {
+      "rows": 1090,
+      "outcomes": [
+        {
+          "label": "read-a",
+          "reply_hex": "110302a53c02c6",
+          "reply_delay_ps": 2056437501,
+          "linux_rc": 1,
+          "linux_errno": 0,
+          "linux_value": 42300,
+          "linux_elapsed_us": 2226595,
+          "wall_to_complete_pin_window_ms": 2223.800625
+        },
+        {
+          "label": "hold-read-a",
+          "reply_hex": "110302a53c02c6",
+          "reply_delay_ps": 2056437501,
+          "linux_rc": -1,
+          "linux_errno": 110,
+          "linux_value": null,
+          "linux_elapsed_us": 10015083,
+          "wall_to_complete_pin_window_ms": 2217.365834
+        },
+        {
+          "label": "read-b",
+          "reply_hex": "11030296e1d66f",
+          "reply_delay_ps": 2056437501,
+          "linux_rc": 1,
+          "linux_errno": 0,
+          "linux_value": 38625,
+          "linux_elapsed_us": 2217646,
+          "wall_to_complete_pin_window_ms": 2215.096458
+        }
+      ],
+      "input_queue_before": 7,
+      "input_queue_after": 0,
+      "descriptor": 3,
+      "same_descriptor": true,
+      "arms_per_engine": 1,
+      "connect_count": 1,
+      "close_count": 1,
+      "pin_sha256": "81d3fde8a10db1672eb97817d31395642dfbfc2b0996bcfaefedb2e06a0ed668"
+    },
+    "gates": {
+      "rows": 1090,
+      "outcomes": [
+        {
+          "label": "read-a",
+          "reply_hex": "110302a53c02c6",
+          "reply_delay_ps": 2056437501,
+          "linux_rc": 1,
+          "linux_errno": 0,
+          "linux_value": 42300,
+          "linux_elapsed_us": 41257829,
+          "wall_to_complete_pin_window_ms": 41255.832583
+        },
+        {
+          "label": "hold-read-a",
+          "reply_hex": "110302a53c02c6",
+          "reply_delay_ps": 2056437501,
+          "linux_rc": -1,
+          "linux_errno": 110,
+          "linux_value": null,
+          "linux_elapsed_us": 100100316,
+          "wall_to_complete_pin_window_ms": 40456.916542
+        },
+        {
+          "label": "read-b",
+          "reply_hex": "11030296e1d66f",
+          "reply_delay_ps": 2056437501,
+          "linux_rc": 1,
+          "linux_errno": 0,
+          "linux_value": 38625,
+          "linux_elapsed_us": 39417028,
+          "wall_to_complete_pin_window_ms": 39414.048125
+        }
+      ],
+      "input_queue_before": 7,
+      "input_queue_after": 0,
+      "descriptor": 3,
+      "same_descriptor": true,
+      "arms_per_engine": 1,
+      "connect_count": 1,
+      "close_count": 1,
+      "pin_sha256": "81d3fde8a10db1672eb97817d31395642dfbfc2b0996bcfaefedb2e06a0ed668"
+    }
+  }
+}

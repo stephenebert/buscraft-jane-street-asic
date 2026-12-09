@@ -1,0 +1,44 @@
+{
+  "acceptance_report_sha256": "cf210a32b546d68021cc9919656b959fe81ca1302ad9cb0498ee29b7bc197e21",
+  "exports_sha256": {
+    "gds": "73f38005755204cd936c1ac870b082ea9e3aeca5a609e116f36fd6bbc751a548",
+    "lef": "14be95a1e16aa7f3194021a122c87aa900bab1f6a8856384657e3b858c2b9809",
+    "netlist": "c317725c4ce3e4a1f6edc17c7be701c05ed2a07f5564078b03c6fd2144cc5680",
+    "sdc": "75bb240b42ecc64146242e52f44c4bec3d22fb720d8179805bec0c8ab5ea6d21",
+    "sdf_fast_1p32V_m40C": "94c0a22908be6001218d2fd4cc42c148fc27ac444a2c38b9a2e6d3db0a3a402f",
+    "sdf_slow_1p08V_125C": "2734dbc05e3812787e1c51d748567fc3479d7009bf8f1c6412506382506ebfaa",
+    "sdf_typ_1p20V_25C": "7f657894d9f30727a33444e602ea501edf65991099f4270129afdd1ffc72efd9",
+    "spef": "6649c017319f732baa33e11ab8d82460f0f188b79b3f04e9453aa6ed53b1ed0e"
+  },
+  "local_checks": {
+    "functional_gates": {
+      "errors": 0,
+      "failures": 0,
+      "passed": 6,
+      "skipped": 0
+    },
+    "modeled_bound_ns": "99.638884",
+    "physical_metrics_passed": 28,
+    "prechecks": {
+      "errors": 0,
+      "failures": 0,
+      "passed": 10,
+      "skipped": 0
+    },
+    "sdf_edges": 3750,
+    "sdf_missed": 0,
+    "worst_observed_ns": "98.194"
+  },
+  "scope": "Local stock layout with project routing constraints. Hosted outputs require independent checks.",
+  "source_sha256": {
+    "docs/info.md": "0f72984325c1be8c06c5dca90711337832d9d013025887d5248f66fa9f349b95",
+    "info.yaml": "32d50da7f4d6223a9afc92cb775e6842b9de5ab25da5ae42841b9de3468f3b71",
+    "src/config.json": "1f9116cf367e240e8b0c7cf0af5bf99e16b4a3397561ec332e69cb082d4968f4",
+    "src/flex_core.v": "96dc23c7b820e167226baeadf480ddf430d054e8e45cb51a4752117d6703d9e9",
+    "src/flex_loader.v": "cfaf5d3c233aa6ce1c08df80a16f878a179bcf9beb7f03c22c054bb272262b2b",
+    "src/flex_top.v": "5b23fa519bdc061b959e2396bd9f692ce8db9b7269a8c497ba1487e496d4192f",
+    "src/sensor_route.sdc": "d95d12776e4c2fe1ad330ee80ffef1d668518ae10f27ba2a04a083f6b54bc7c4",
+    "src/signoff.sdc": "0c2cfb673584de94f51a613449c9546ab867b9c46b45f428166755b79a28074a"
+  },
+  "stock_signoff_sdc_sha256": "96106f03c7aa8ebed87a873e68db5609449d28b601fea4e2bfd1cb834be034b0"
+}

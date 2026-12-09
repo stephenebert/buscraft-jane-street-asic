@@ -1,0 +1,15 @@
+{
+  "status": "fail",
+  "cases": [
+    {
+      "name": "invalid_arguments_before_io",
+      "invalid_images": 6,
+      "invalid_engines": 4,
+      "invalid_register_values": 6
+    }
+  ],
+  "adapter_sha256": "34305e576c6fe0b9a4f75e5213c2eb4bacfb83a2299300e01c4d7817ec13a252",
+  "active_case": "two_engine_views_share_req_and_isolate_loads",
+  "failure": "engine 1 rejected command or has an execution fault",
+  "exception_type": "CommandRejected"
+}

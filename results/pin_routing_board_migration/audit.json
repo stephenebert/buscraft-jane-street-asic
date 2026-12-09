@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "board_runs": [
+    {
+      "kind": "manual",
+      "engine": 0,
+      "route_commits": 13,
+      "cross_bank_configurations": 6
+    },
+    {
+      "kind": "manual",
+      "engine": 1,
+      "route_commits": 13,
+      "cross_bank_configurations": 6
+    },
+    {
+      "kind": "continuous",
+      "engine": 0,
+      "route_commits": 13,
+      "cross_bank_configurations": 6
+    },
+    {
+      "kind": "continuous",
+      "engine": 1,
+      "route_commits": 13,
+      "cross_bank_configurations": 6
+    }
+  ],
+  "linux_cases": 9,
+  "race_cases": 30,
+  "source_bindings": 98,
+  "archive_members": 926,
+  "console_suffix_normalizations": 0,
+  "historical_prior_files": 5,
+  "scope": "Fresh SDK-shaped manual and continuous RTL tests on both engines, 9 real-kernel Linux cases on engine0 and 30 race-window boots on engine1. Cross-bank maps [2,0,5,3] and [6,4,1,7] select physical event pins UIO5 and UIO1 after explicit peer P1 permission release/readback. Validates these concrete maps, not exhaustive arbitrary-route coverage. Checker re-audits archived raw digital observations, not a new simulation or boot."
+}

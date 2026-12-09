@@ -1,0 +1,75 @@
+{
+  "caption": "Qualified Buscraft layout, 1,289.28 \u00d7 710.64 \u00b5m. Left: the full outline and Metal4, with the magnified region marked. Right: actual Metal1, Via1 and Metal2 geometry with placed-cell outlines from the qualified GDS and LEF. Other layers are omitted for legibility. This is a rendering of the retained layout, not a chip photograph or a new physical check.",
+  "cell_outline_count": 189,
+  "design": "tt_um_stephen_ebert_flex",
+  "die": [
+    0,
+    0,
+    1289.28,
+    710.64
+  ],
+  "direct_flattening_check": {
+    "Metal1": {
+      "clipped_area_um2": 868.1318499999952,
+      "difference_area_um2": 0,
+      "flattened_polygons": 468601
+    },
+    "Metal2": {
+      "clipped_area_um2": 228.24385000000214,
+      "difference_area_um2": 0,
+      "flattened_polygons": 378807
+    },
+    "Via1": {
+      "clipped_area_um2": 12.288249999999408,
+      "difference_area_um2": 0,
+      "flattened_polygons": 127619
+    }
+  },
+  "extraction": "GDS polygons and PATH geometry, including hierarchy transforms, clipped to region; layer-wise union, 0.001 um grid. Cell placement boxes use qualified LEF sizes and GDS reference transforms.",
+  "figure_sha256": {
+    "png": "5ce5f29a2d9c045ef4d47155d416e9b2ffcdb758390504a53cb3431daedaec7d",
+    "svg": "b50ac3aced98c3905617a48a163eced33cec0bd50ef678a9040016f4c7c16477"
+  },
+  "gds_grid_um": 0.001,
+  "gdstk_version": "1.0.1",
+  "geometry_sha256": "81cd4ea08e98458cf735957fcd12c80b738edab67dc938d56def376047ea703c",
+  "intersecting_gds_references": 717,
+  "layers": {
+    "Metal1": [
+      8,
+      0
+    ],
+    "Metal2": [
+      10,
+      0
+    ],
+    "Metal4": [
+      50,
+      0
+    ],
+    "Via1": [
+      19,
+      0
+    ]
+  },
+  "limits": "Selected layers only; no net ownership, engine boundaries, signal/power classification or new physical checks inferred.",
+  "polygon_counts": {
+    "Metal1": 642,
+    "Metal2": 264,
+    "Via1": 345
+  },
+  "qualification_sha256": "2e71a7d75eaaf3d043d230d85daac361359e1462788c604deec864e072260e67",
+  "region": [
+    610.0,
+    330.0,
+    670.0,
+    366.0
+  ],
+  "schema": "qualified-layout-detail-v1",
+  "sources_sha256": {
+    "cell_lef": "c47c436758ae87288324aa1f5a84fcc8faf813bf19df1a400b32258fff4e1219",
+    "gds": "b60b836091920093c9a72cad900b94bbcc065852a7756981b52ffc7810d8dc86",
+    "layer_map": "b02e4d9966222e13c9fd2b994f1a8951d4d748afea128ce3f5b2360feab12c68"
+  },
+  "units": "micrometres"
+}

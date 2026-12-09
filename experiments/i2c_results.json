@@ -1,0 +1,2504 @@
+{
+  "scope": "Sampled digital simulation and Python host processing only; no physical, RTL, or transport measurements.",
+  "environment": {
+    "python": "3.9.6",
+    "implementation": "CPython",
+    "os": "Darwin",
+    "os_release": "25.6.0",
+    "machine": "arm64"
+  },
+  "compiled_baseline": {
+    "version": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+    "flags": "-std=c++17 -O3 -Wall -Wextra -pedantic",
+    "source_sha256": "876bff4ab1f741ca9b646864903bcf6b21cacf07ecc350c15cb0b7a554fdba2b"
+  },
+  "parameters": {
+    "output": "experiments/i2c_results.json",
+    "repeats": 3,
+    "frames": 8,
+    "minimum_seconds": 0.05,
+    "skip_cpp": false
+  },
+  "methodology": {
+    "measured_path": "Deserialize captured bytes, validate tail, classify dwell, decode and retain equal event receipts and first disagreement.",
+    "not_timed": "Waveform generation, binary encoding, independent oracle checks, hashing, JSON reporting, and physical acquisition/transport.",
+    "baseline": "Flat explicit banks in Python and C++ receive the same normalization and dwell classification; neither performs interval splitting. C++ implements the decoder independently.",
+    "masked": "State-keyed membership bitmasks also share nonadjacent threshold regions; same full outputs as intervals and bank.",
+    "two_receiver_baseline": "Additional smaller task for two known thresholds (5,7), not an equivalent-output substitute for an unknown family.",
+    "gc": "Enabled during all timings, collected before each sample; tracemalloc only in separate memory run.",
+    "capture_format": "24-byte header plus 9 bytes per changed pin batch; absolute uint64 tick and packed SCL/SDA. This is a specified encoding, not a lower bound.",
+    "tail": "Header records observed capture end. Final levels must be observed unchanged for at least maximum ticks.",
+    "tick_ns": "10 ns is a simulation unit, not an attainable ASIC resolution or analog timing guarantee.",
+    "threshold_range": "1..8 is the narrow experiment; 1..64 is a scaling stress study, not 64 validated real-device settings.",
+    "lookahead": "Calculated recent-edge occupancy only; excludes classifier state, groups, receipts and queues. Implementation materializes full capture.",
+    "unmeasured": [
+      "Capture acquisition and USB transport",
+      "Device receiver/filter accuracy",
+      "Compiled grouped or SIMD/bit-parallel decoders",
+      "Mapped RTL area, power and timing",
+      "C++ peak allocated memory"
+    ]
+  },
+  "causal_cases": [
+    {
+      "case": "clean",
+      "fixture": "i2c_clean.json",
+      "capture": "i2c_clean.capture",
+      "capture_sha256": "b79fbe5c512f385a8ded6537745bf167c311ecc24a29abe7efaac1fbb4a6fc6c",
+      "injection": null,
+      "final_bus": [
+        1,
+        1
+      ],
+      "endpoint_assertions": {
+        "controller_released": true,
+        "injector_released": true,
+        "target_holds_sda": false,
+        "bus_released": true,
+        "sda_held_after_controller_release": false,
+        "target_observed_stop": true
+      },
+      "target_actual_bytes": [
+        160,
+        10
+      ],
+      "actual_target_events_match_passive_prediction": true,
+      "raw_runs_ending_at_first_disagreement": [],
+      "analysis": {
+        "peak_adjacent_regions": 2,
+        "peak_distinct_states": null,
+        "final_adjacent_regions": 1,
+        "distinct_final_states": 1,
+        "decoder_state_visits": 56,
+        "event_receipts": 6,
+        "event_receipts_json_bytes": 128,
+        "first_disagreement": null,
+        "complete_output_sha256": "09510d782d89cfd074afca5ba3422dcb06ec5d96c17e5379500ba99813d8db05"
+      },
+      "bytes_by_threshold": {
+        "1": [
+          160,
+          10
+        ],
+        "2": [
+          160,
+          10
+        ],
+        "3": [
+          160,
+          10
+        ],
+        "4": [
+          160,
+          10
+        ],
+        "5": [
+          160,
+          10
+        ],
+        "6": [
+          160,
+          10
+        ],
+        "7": [
+          160,
+          10
+        ],
+        "8": [
+          160,
+          10
+        ]
+      }
+    },
+    {
+      "case": "false_clock",
+      "fixture": "i2c_false_clock.json",
+      "capture": "i2c_false_clock.capture",
+      "capture_sha256": "f7084a6b8e5d2ab0fb6c64171baa0e15260b91f1a4d325194c2b5ec9f66ed36e",
+      "injection": {
+        "start_tick": 2960,
+        "end_tick": 2966,
+        "width_ticks": 6,
+        "pin": "scl",
+        "drive": "pull_low",
+        "trigger": "fourth ordinary data high"
+      },
+      "final_bus": [
+        1,
+        0
+      ],
+      "endpoint_assertions": {
+        "controller_released": true,
+        "injector_released": true,
+        "target_holds_sda": true,
+        "bus_released": false,
+        "sda_held_after_controller_release": true,
+        "target_observed_stop": false
+      },
+      "target_actual_bytes": [
+        160,
+        5
+      ],
+      "actual_target_events_match_passive_prediction": true,
+      "raw_runs_ending_at_first_disagreement": [
+        {
+          "wire": "SCL",
+          "level": 0,
+          "start_tick": 2960,
+          "end_tick": 2966,
+          "width_ticks": 6
+        }
+      ],
+      "analysis": {
+        "peak_adjacent_regions": 2,
+        "peak_distinct_states": null,
+        "final_adjacent_regions": 2,
+        "distinct_final_states": 2,
+        "decoder_state_visits": 67,
+        "event_receipts": 7,
+        "event_receipts_json_bytes": 141,
+        "first_disagreement": {
+          "normalized_tick": 2966,
+          "earliest_observation_tick": 2974,
+          "raw_events": [
+            [
+              0,
+              1,
+              8
+            ]
+          ],
+          "regions": [
+            {
+              "thresholds": [
+                1,
+                6
+              ],
+              "active": true,
+              "bits": 5,
+              "value": 0,
+              "output": null
+            },
+            {
+              "thresholds": [
+                7,
+                8
+              ],
+              "active": true,
+              "bits": 4,
+              "value": 0,
+              "output": null
+            }
+          ]
+        },
+        "complete_output_sha256": "7aafd5824af152d9bbec71ea90f967d6ea0e1c6d37a1a858c73324b19d36cc73"
+      },
+      "bytes_by_threshold": {
+        "1": [
+          160,
+          2
+        ],
+        "2": [
+          160,
+          2
+        ],
+        "3": [
+          160,
+          2
+        ],
+        "4": [
+          160,
+          2
+        ],
+        "5": [
+          160,
+          2
+        ],
+        "6": [
+          160,
+          2
+        ],
+        "7": [
+          160,
+          5
+        ],
+        "8": [
+          160,
+          5
+        ]
+      }
+    }
+  ],
+  "benchmarks": [
+    {
+      "case": "clean_writes",
+      "threshold_count": 8,
+      "raw_edge_batches": 1640,
+      "assumed_tick_ns": 10,
+      "observed_duration_seconds": 0.00248008,
+      "capture_sha256": "e357f9312fedd17ae4546554d7f44ecbd3aa540a9d1f871b698ba408bb21c873",
+      "encoded_capture_bytes": 14784,
+      "average_edge_batches_per_second": 661268.9913228606,
+      "peak_edge_batches_in_1us_window": 1,
+      "required_transport_bytes_per_second_for_this_encoding": 5961098.029095836,
+      "lookahead_ticks": 8,
+      "lookahead_edge_record_peak": 1,
+      "lookahead_edge_record_bytes_only": 9,
+      "eight_region_capacity_result": {
+        "status": "complete",
+        "peak_groups": 1
+      },
+      "grouped_speedup_over_bank": 2.9898109748568054,
+      "methods": {
+        "grouped": {
+          "receiver_thresholds": [
+            1,
+            8
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.005263850000000003,
+            "min_seconds": 0.005258008299999994,
+            "max_seconds": 0.00532507499999999,
+            "samples_seconds": [
+              0.005263850000000003,
+              0.005258008299999994,
+              0.00532507499999999
+            ],
+            "batch_repetitions": 10,
+            "peak_python_allocated_bytes": 781648,
+            "edge_batches_per_second": 311559.02998755645,
+            "processing_to_capture_duration_ratio": 2.122451695106611
+          },
+          "output": {
+            "peak_adjacent_regions": 1,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 1640,
+            "event_receipts": 160,
+            "event_receipts_json_bytes": 3545,
+            "first_disagreement": null,
+            "complete_output_sha256": "aeb0b2593e79d706a885509699b86cf766f8e29a9eaa50739f43a06ff2942fe8"
+          }
+        },
+        "masked": {
+          "receiver_thresholds": [
+            1,
+            8
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.00529770833333333,
+            "min_seconds": 0.0052944260000000005,
+            "max_seconds": 0.005642125000000004,
+            "samples_seconds": [
+              0.0052944260000000005,
+              0.00529770833333333,
+              0.005642125000000004
+            ],
+            "batch_repetitions": 9,
+            "peak_python_allocated_bytes": 781104,
+            "edge_batches_per_second": 309567.8162727597,
+            "processing_to_capture_duration_ratio": 2.136103808479295
+          },
+          "output": {
+            "peak_adjacent_regions": 1,
+            "peak_distinct_states": 1,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 1640,
+            "event_receipts": 160,
+            "event_receipts_json_bytes": 3545,
+            "first_disagreement": null,
+            "complete_output_sha256": "aeb0b2593e79d706a885509699b86cf766f8e29a9eaa50739f43a06ff2942fe8"
+          }
+        },
+        "normalized_bank": {
+          "receiver_thresholds": [
+            1,
+            8
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.015737916500000004,
+            "min_seconds": 0.015633072999999997,
+            "max_seconds": 0.015982781249999967,
+            "samples_seconds": [
+              0.015737916500000004,
+              0.015982781249999967,
+              0.015633072999999997
+            ],
+            "batch_repetitions": 4,
+            "peak_python_allocated_bytes": 854720,
+            "edge_batches_per_second": 104206.93234711212,
+            "processing_to_capture_duration_ratio": 6.345729371633175
+          },
+          "output": {
+            "peak_adjacent_regions": 1,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 13120,
+            "event_receipts": 160,
+            "event_receipts_json_bytes": 3545,
+            "first_disagreement": null,
+            "complete_output_sha256": "aeb0b2593e79d706a885509699b86cf766f8e29a9eaa50739f43a06ff2942fe8"
+          }
+        },
+        "two_known_receivers": {
+          "receiver_thresholds": [
+            5,
+            7
+          ],
+          "threshold_description": "explicit list",
+          "timing": {
+            "median_seconds": 0.006513486111111133,
+            "min_seconds": 0.006360226888888882,
+            "max_seconds": 0.006534689777777775,
+            "samples_seconds": [
+              0.006360226888888882,
+              0.006513486111111133,
+              0.006534689777777775
+            ],
+            "batch_repetitions": 9,
+            "peak_python_allocated_bytes": 837936,
+            "edge_batches_per_second": 251785.29162783967,
+            "processing_to_capture_duration_ratio": 2.6263209699328787
+          },
+          "output": {
+            "peak_adjacent_regions": 2,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 2,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 3280,
+            "event_receipts": 160,
+            "event_receipts_json_bytes": 3385,
+            "first_disagreement": null,
+            "complete_output_sha256": "726972f6037ad450714f5c2ba8a1ea148f500bd910dc6ad706a29a94a872c92d"
+          }
+        },
+        "compiled_bank": {
+          "receiver_thresholds": [
+            1,
+            8
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 5.40767412109375e-05,
+            "min_seconds": 5.30858974609375e-05,
+            "max_seconds": 5.53167724609375e-05,
+            "samples_seconds": [
+              5.30858974609375e-05,
+              5.40767412109375e-05,
+              5.53167724609375e-05
+            ],
+            "batch_repetitions": 1024,
+            "edge_batches_per_second": 30327271.26811953,
+            "processing_to_capture_duration_ratio": 0.02180443421620976,
+            "peak_python_allocated_bytes": null
+          },
+          "output": {
+            "peak_adjacent_regions": 1,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 13120,
+            "event_receipts": 160,
+            "event_receipts_json_bytes": 3545,
+            "first_disagreement": null,
+            "complete_output_sha256": "aeb0b2593e79d706a885509699b86cf766f8e29a9eaa50739f43a06ff2942fe8"
+          },
+          "complete_output_matches_python": true
+        }
+      }
+    },
+    {
+      "case": "extra_clock_pulses",
+      "threshold_count": 8,
+      "raw_edge_batches": 1656,
+      "assumed_tick_ns": 10,
+      "observed_duration_seconds": 0.00249056,
+      "capture_sha256": "d6bedc27d3ff49623e18775badf5d29ccdcd46974b9afa661f4ed9f8987da3f5",
+      "encoded_capture_bytes": 14928,
+      "average_edge_batches_per_second": 664910.702813825,
+      "peak_edge_batches_in_1us_window": 2,
+      "required_transport_bytes_per_second_for_this_encoding": 5993832.712321727,
+      "lookahead_ticks": 8,
+      "lookahead_edge_record_peak": 2,
+      "lookahead_edge_record_bytes_only": 18,
+      "eight_region_capacity_result": {
+        "status": "complete",
+        "peak_groups": 2
+      },
+      "grouped_speedup_over_bank": 2.398754312965363,
+      "methods": {
+        "grouped": {
+          "receiver_thresholds": [
+            1,
+            8
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.006038060222222185,
+            "min_seconds": 0.005946532444444418,
+            "max_seconds": 0.006112458333333354,
+            "samples_seconds": [
+              0.006112458333333354,
+              0.005946532444444418,
+              0.006038060222222185
+            ],
+            "batch_repetitions": 9,
+            "peak_python_allocated_bytes": 813332,
+            "edge_batches_per_second": 274260.26555769314,
+            "processing_to_capture_duration_ratio": 2.4243785422644644
+          },
+          "output": {
+            "peak_adjacent_regions": 2,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 2500,
+            "event_receipts": 240,
+            "event_receipts_json_bytes": 5204,
+            "first_disagreement": {
+              "normalized_tick": 15250,
+              "earliest_observation_tick": 15258,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  6
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    1,
+                    6
+                  ],
+                  "active": true,
+                  "bits": 5,
+                  "value": 19,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    7,
+                    8
+                  ],
+                  "active": true,
+                  "bits": 4,
+                  "value": 9,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "d2e758372c297b51a2a44f9fb1b1936426ab6321466bdd0be16c79b1d68a17a5"
+          }
+        },
+        "masked": {
+          "receiver_thresholds": [
+            1,
+            8
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.0058987083333333044,
+            "min_seconds": 0.005882499999999988,
+            "max_seconds": 0.00592029166666667,
+            "samples_seconds": [
+              0.005882499999999988,
+              0.00592029166666667,
+              0.0058987083333333044
+            ],
+            "batch_repetitions": 9,
+            "peak_python_allocated_bytes": 808428,
+            "edge_batches_per_second": 280739.42741702066,
+            "processing_to_capture_duration_ratio": 2.368426511842037
+          },
+          "output": {
+            "peak_adjacent_regions": 2,
+            "peak_distinct_states": 2,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 2500,
+            "event_receipts": 240,
+            "event_receipts_json_bytes": 5204,
+            "first_disagreement": {
+              "normalized_tick": 15250,
+              "earliest_observation_tick": 15258,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  6
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    1,
+                    6
+                  ],
+                  "active": true,
+                  "bits": 5,
+                  "value": 19,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    7,
+                    8
+                  ],
+                  "active": true,
+                  "bits": 4,
+                  "value": 9,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "d2e758372c297b51a2a44f9fb1b1936426ab6321466bdd0be16c79b1d68a17a5"
+          }
+        },
+        "normalized_bank": {
+          "receiver_thresholds": [
+            1,
+            8
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.014483823000000062,
+            "min_seconds": 0.014419656250000079,
+            "max_seconds": 0.014533666750000007,
+            "samples_seconds": [
+              0.014483823000000062,
+              0.014533666750000007,
+              0.014419656250000079
+            ],
+            "batch_repetitions": 4,
+            "peak_python_allocated_bytes": 869308,
+            "edge_batches_per_second": 114334.4543771346,
+            "processing_to_capture_duration_ratio": 5.815488484517563
+          },
+          "output": {
+            "peak_adjacent_regions": 2,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 13248,
+            "event_receipts": 240,
+            "event_receipts_json_bytes": 5204,
+            "first_disagreement": {
+              "normalized_tick": 15250,
+              "earliest_observation_tick": 15258,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  6
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    1,
+                    6
+                  ],
+                  "active": true,
+                  "bits": 5,
+                  "value": 19,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    7,
+                    8
+                  ],
+                  "active": true,
+                  "bits": 4,
+                  "value": 9,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "d2e758372c297b51a2a44f9fb1b1936426ab6321466bdd0be16c79b1d68a17a5"
+          }
+        },
+        "two_known_receivers": {
+          "receiver_thresholds": [
+            5,
+            7
+          ],
+          "threshold_description": "explicit list",
+          "timing": {
+            "median_seconds": 0.00597050466666666,
+            "min_seconds": 0.005947166666666664,
+            "max_seconds": 0.005976444444444439,
+            "samples_seconds": [
+              0.005976444444444439,
+              0.005947166666666664,
+              0.00597050466666666
+            ],
+            "batch_repetitions": 9,
+            "peak_python_allocated_bytes": 847980,
+            "edge_batches_per_second": 277363.4880892819,
+            "processing_to_capture_duration_ratio": 2.3972538973831825
+          },
+          "output": {
+            "peak_adjacent_regions": 2,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 2,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 3312,
+            "event_receipts": 240,
+            "event_receipts_json_bytes": 5044,
+            "first_disagreement": {
+              "normalized_tick": 15250,
+              "earliest_observation_tick": 15258,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  6
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    5,
+                    5
+                  ],
+                  "active": true,
+                  "bits": 5,
+                  "value": 19,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    7,
+                    7
+                  ],
+                  "active": true,
+                  "bits": 4,
+                  "value": 9,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "c96a137effde6d0aa19d70f54fede8d636e61687790f70f11248bfe38458d9f9"
+          }
+        },
+        "compiled_bank": {
+          "receiver_thresholds": [
+            1,
+            8
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 5.1121623046875e-05,
+            "min_seconds": 5.0517375e-05,
+            "max_seconds": 5.1540974609375e-05,
+            "samples_seconds": [
+              5.1121623046875e-05,
+              5.0517375e-05,
+              5.1540974609375e-05
+            ],
+            "batch_repetitions": 1024,
+            "edge_batches_per_second": 32393337.717027538,
+            "processing_to_capture_duration_ratio": 0.020526155983744618,
+            "peak_python_allocated_bytes": null
+          },
+          "output": {
+            "peak_adjacent_regions": 2,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 13248,
+            "event_receipts": 240,
+            "event_receipts_json_bytes": 5204,
+            "first_disagreement": {
+              "normalized_tick": 15250,
+              "earliest_observation_tick": 15258,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  6
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    1,
+                    6
+                  ],
+                  "active": true,
+                  "bits": 5,
+                  "value": 19,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    7,
+                    8
+                  ],
+                  "active": true,
+                  "bits": 4,
+                  "value": 9,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "d2e758372c297b51a2a44f9fb1b1936426ab6321466bdd0be16c79b1d68a17a5"
+          },
+          "complete_output_matches_python": true
+        }
+      }
+    },
+    {
+      "case": "increasing_pulse_widths",
+      "threshold_count": 8,
+      "raw_edge_batches": 160,
+      "assumed_tick_ns": 10,
+      "observed_duration_seconds": 1.336e-05,
+      "capture_sha256": "0f5c9448c71eec0502a151c3671ee19c2bb4f223f123464d49980e714fba0d6f",
+      "encoded_capture_bytes": 1464,
+      "average_edge_batches_per_second": 11976047.904191617,
+      "peak_edge_batches_in_1us_window": 15,
+      "required_transport_bytes_per_second_for_this_encoding": 109580838.32335329,
+      "lookahead_ticks": 8,
+      "lookahead_edge_record_peak": 2,
+      "lookahead_edge_record_bytes_only": 18,
+      "eight_region_capacity_result": {
+        "status": "complete",
+        "peak_groups": 8
+      },
+      "grouped_speedup_over_bank": 1.0981285949435484,
+      "methods": {
+        "grouped": {
+          "receiver_thresholds": [
+            1,
+            8
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.0012679583333333373,
+            "min_seconds": 0.0012664880952380894,
+            "max_seconds": 0.0012696616904761854,
+            "samples_seconds": [
+              0.0012664880952380894,
+              0.0012696616904761854,
+              0.0012679583333333373
+            ],
+            "batch_repetitions": 42,
+            "peak_python_allocated_bytes": 106288,
+            "edge_batches_per_second": 126187.11182675522,
+            "processing_to_capture_duration_ratio": 94.9070608782438
+          },
+          "output": {
+            "peak_adjacent_regions": 8,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 832,
+            "event_receipts": 40,
+            "event_receipts_json_bytes": 768,
+            "first_disagreement": {
+              "normalized_tick": 20,
+              "earliest_observation_tick": 28,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  1
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    1,
+                    1
+                  ],
+                  "active": true,
+                  "bits": 1,
+                  "value": 0,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    2,
+                    8
+                  ],
+                  "active": true,
+                  "bits": 0,
+                  "value": 0,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "a40688920893f52f7764ecd68f4ed388c44c3bc42c41c1bdb94d922b4ea82b3d"
+          }
+        },
+        "masked": {
+          "receiver_thresholds": [
+            1,
+            8
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.0011115157333333335,
+            "min_seconds": 0.0011029296444444428,
+            "max_seconds": 0.0011199898,
+            "samples_seconds": [
+              0.0011115157333333335,
+              0.0011199898,
+              0.0011029296444444428
+            ],
+            "batch_repetitions": 45,
+            "peak_python_allocated_bytes": 101112,
+            "edge_batches_per_second": 143947.58004924926,
+            "processing_to_capture_duration_ratio": 83.19728542914173
+          },
+          "output": {
+            "peak_adjacent_regions": 8,
+            "peak_distinct_states": 8,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 832,
+            "event_receipts": 40,
+            "event_receipts_json_bytes": 768,
+            "first_disagreement": {
+              "normalized_tick": 20,
+              "earliest_observation_tick": 28,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  1
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    1,
+                    1
+                  ],
+                  "active": true,
+                  "bits": 1,
+                  "value": 0,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    2,
+                    8
+                  ],
+                  "active": true,
+                  "bits": 0,
+                  "value": 0,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "a40688920893f52f7764ecd68f4ed388c44c3bc42c41c1bdb94d922b4ea82b3d"
+          }
+        },
+        "normalized_bank": {
+          "receiver_thresholds": [
+            1,
+            8
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.001392381303030301,
+            "min_seconds": 0.001386698212121212,
+            "max_seconds": 0.001398554303030301,
+            "samples_seconds": [
+              0.001386698212121212,
+              0.001398554303030301,
+              0.001392381303030301
+            ],
+            "batch_repetitions": 33,
+            "peak_python_allocated_bytes": 135184,
+            "edge_batches_per_second": 114911.05177280457,
+            "processing_to_capture_duration_ratio": 104.22015741244768
+          },
+          "output": {
+            "peak_adjacent_regions": 8,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 1280,
+            "event_receipts": 40,
+            "event_receipts_json_bytes": 768,
+            "first_disagreement": {
+              "normalized_tick": 20,
+              "earliest_observation_tick": 28,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  1
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    1,
+                    1
+                  ],
+                  "active": true,
+                  "bits": 1,
+                  "value": 0,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    2,
+                    8
+                  ],
+                  "active": true,
+                  "bits": 0,
+                  "value": 0,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "a40688920893f52f7764ecd68f4ed388c44c3bc42c41c1bdb94d922b4ea82b3d"
+          }
+        },
+        "two_known_receivers": {
+          "receiver_thresholds": [
+            5,
+            7
+          ],
+          "threshold_description": "explicit list",
+          "timing": {
+            "median_seconds": 0.0005472903593750009,
+            "min_seconds": 0.0005417675781249978,
+            "max_seconds": 0.0005511152343749964,
+            "samples_seconds": [
+              0.0005472903593750009,
+              0.0005417675781249978,
+              0.0005511152343749964
+            ],
+            "batch_repetitions": 64,
+            "peak_python_allocated_bytes": 90824,
+            "edge_batches_per_second": 292349.38503707264,
+            "processing_to_capture_duration_ratio": 40.96484725860785
+          },
+          "output": {
+            "peak_adjacent_regions": 2,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 2,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 320,
+            "event_receipts": 16,
+            "event_receipts_json_bytes": 346,
+            "first_disagreement": {
+              "normalized_tick": 70,
+              "earliest_observation_tick": 78,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  5
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    5,
+                    5
+                  ],
+                  "active": true,
+                  "bits": 1,
+                  "value": 0,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    7,
+                    7
+                  ],
+                  "active": true,
+                  "bits": 0,
+                  "value": 0,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "99ffb8f899b9d585851ee430eb1c12c3d6c6f3cd7161ec1c1246a19780ca43dc"
+          }
+        },
+        "compiled_bank": {
+          "receiver_thresholds": [
+            1,
+            8
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 5.33319091796875e-06,
+            "min_seconds": 5.2363306884765624e-06,
+            "max_seconds": 5.35595703125e-06,
+            "samples_seconds": [
+              5.35595703125e-06,
+              5.33319091796875e-06,
+              5.2363306884765624e-06
+            ],
+            "batch_repetitions": 16384,
+            "edge_batches_per_second": 30000801.10781767,
+            "processing_to_capture_duration_ratio": 0.3991909369737088,
+            "peak_python_allocated_bytes": null
+          },
+          "output": {
+            "peak_adjacent_regions": 8,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 1280,
+            "event_receipts": 40,
+            "event_receipts_json_bytes": 768,
+            "first_disagreement": {
+              "normalized_tick": 20,
+              "earliest_observation_tick": 28,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  1
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    1,
+                    1
+                  ],
+                  "active": true,
+                  "bits": 1,
+                  "value": 0,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    2,
+                    8
+                  ],
+                  "active": true,
+                  "bits": 0,
+                  "value": 0,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "a40688920893f52f7764ecd68f4ed388c44c3bc42c41c1bdb94d922b4ea82b3d"
+          },
+          "complete_output_matches_python": true
+        }
+      }
+    },
+    {
+      "case": "seeded_dense_pulses",
+      "threshold_count": 8,
+      "raw_edge_batches": 160,
+      "assumed_tick_ns": 10,
+      "observed_duration_seconds": 1.343e-05,
+      "capture_sha256": "1d2df4a838ae1da0430994200a75bdae7eff6c02ab837936d47d8f45ccaa0c46",
+      "encoded_capture_bytes": 1464,
+      "average_edge_batches_per_second": 11913626.209977662,
+      "peak_edge_batches_in_1us_window": 15,
+      "required_transport_bytes_per_second_for_this_encoding": 109009679.8212956,
+      "lookahead_ticks": 8,
+      "lookahead_edge_record_peak": 2,
+      "lookahead_edge_record_bytes_only": 18,
+      "eight_region_capacity_result": {
+        "status": "complete",
+        "peak_groups": 6
+      },
+      "grouped_speedup_over_bank": 1.4082423605842966,
+      "methods": {
+        "grouped": {
+          "receiver_thresholds": [
+            1,
+            8
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.0009852977291666676,
+            "min_seconds": 0.0009746371666666623,
+            "max_seconds": 0.0009899149166666676,
+            "samples_seconds": [
+              0.0009852977291666676,
+              0.0009746371666666623,
+              0.0009899149166666676
+            ],
+            "batch_repetitions": 48,
+            "peak_python_allocated_bytes": 104108,
+            "edge_batches_per_second": 162387.46448276375,
+            "processing_to_capture_duration_ratio": 73.36543031769676
+          },
+          "output": {
+            "peak_adjacent_regions": 6,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 604,
+            "event_receipts": 35,
+            "event_receipts_json_bytes": 685,
+            "first_disagreement": {
+              "normalized_tick": 38,
+              "earliest_observation_tick": 46,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  7
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    1,
+                    7
+                  ],
+                  "active": true,
+                  "bits": 2,
+                  "value": 0,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    8,
+                    8
+                  ],
+                  "active": true,
+                  "bits": 1,
+                  "value": 0,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "0902e4d93dec7d11319db995dc8da39d2530c65e769b4eddaf55d909e47abaaa"
+          }
+        },
+        "masked": {
+          "receiver_thresholds": [
+            1,
+            8
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.0009020302909090849,
+            "min_seconds": 0.0008848590909090959,
+            "max_seconds": 0.0009062371272727274,
+            "samples_seconds": [
+              0.0008848590909090959,
+              0.0009062371272727274,
+              0.0009020302909090849
+            ],
+            "batch_repetitions": 55,
+            "peak_python_allocated_bytes": 98796,
+            "edge_batches_per_second": 177377.63533278764,
+            "processing_to_capture_duration_ratio": 67.16532322480155
+          },
+          "output": {
+            "peak_adjacent_regions": 6,
+            "peak_distinct_states": 6,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 604,
+            "event_receipts": 35,
+            "event_receipts_json_bytes": 685,
+            "first_disagreement": {
+              "normalized_tick": 38,
+              "earliest_observation_tick": 46,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  7
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    1,
+                    7
+                  ],
+                  "active": true,
+                  "bits": 2,
+                  "value": 0,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    8,
+                    8
+                  ],
+                  "active": true,
+                  "bits": 1,
+                  "value": 0,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "0902e4d93dec7d11319db995dc8da39d2530c65e769b4eddaf55d909e47abaaa"
+          }
+        },
+        "normalized_bank": {
+          "receiver_thresholds": [
+            1,
+            8
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.001387538000000015,
+            "min_seconds": 0.0013637794117647003,
+            "max_seconds": 0.001398508558823534,
+            "samples_seconds": [
+              0.0013637794117647003,
+              0.001398508558823534,
+              0.001387538000000015
+            ],
+            "batch_repetitions": 34,
+            "peak_python_allocated_bytes": 134156,
+            "edge_batches_per_second": 115312.1572165939,
+            "processing_to_capture_duration_ratio": 103.31630677587601
+          },
+          "output": {
+            "peak_adjacent_regions": 6,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 1280,
+            "event_receipts": 35,
+            "event_receipts_json_bytes": 685,
+            "first_disagreement": {
+              "normalized_tick": 38,
+              "earliest_observation_tick": 46,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  7
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    1,
+                    7
+                  ],
+                  "active": true,
+                  "bits": 2,
+                  "value": 0,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    8,
+                    8
+                  ],
+                  "active": true,
+                  "bits": 1,
+                  "value": 0,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "0902e4d93dec7d11319db995dc8da39d2530c65e769b4eddaf55d909e47abaaa"
+          }
+        },
+        "two_known_receivers": {
+          "receiver_thresholds": [
+            5,
+            7
+          ],
+          "threshold_description": "explicit list",
+          "timing": {
+            "median_seconds": 0.000548983718749993,
+            "min_seconds": 0.000547581390624996,
+            "max_seconds": 0.0005515748750000021,
+            "samples_seconds": [
+              0.0005515748750000021,
+              0.000547581390624996,
+              0.000548983718749993
+            ],
+            "batch_repetitions": 64,
+            "peak_python_allocated_bytes": 90996,
+            "edge_batches_per_second": 291447.62319055945,
+            "processing_to_capture_duration_ratio": 40.87741762844326
+          },
+          "output": {
+            "peak_adjacent_regions": 2,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 2,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 320,
+            "event_receipts": 16,
+            "event_receipts_json_bytes": 348,
+            "first_disagreement": {
+              "normalized_tick": 218,
+              "earliest_observation_tick": 226,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  5
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    5,
+                    5
+                  ],
+                  "active": true,
+                  "bits": 1,
+                  "value": 0,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    7,
+                    7
+                  ],
+                  "active": true,
+                  "bits": 0,
+                  "value": 0,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "dd8b64c6fc7df933d70cac6268143af54c5b07e29ada39d356884e30c3629bed"
+          }
+        },
+        "compiled_bank": {
+          "receiver_thresholds": [
+            1,
+            8
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 5.709139526367188e-06,
+            "min_seconds": 5.587773620605469e-06,
+            "max_seconds": 5.755190551757812e-06,
+            "samples_seconds": [
+              5.587773620605469e-06,
+              5.755190551757812e-06,
+              5.709139526367188e-06
+            ],
+            "batch_repetitions": 16384,
+            "edge_batches_per_second": 28025239.050657857,
+            "processing_to_capture_duration_ratio": 0.4251034643609224,
+            "peak_python_allocated_bytes": null
+          },
+          "output": {
+            "peak_adjacent_regions": 6,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 1280,
+            "event_receipts": 35,
+            "event_receipts_json_bytes": 685,
+            "first_disagreement": {
+              "normalized_tick": 38,
+              "earliest_observation_tick": 46,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  7
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    1,
+                    7
+                  ],
+                  "active": true,
+                  "bits": 2,
+                  "value": 0,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    8,
+                    8
+                  ],
+                  "active": true,
+                  "bits": 1,
+                  "value": 0,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "0902e4d93dec7d11319db995dc8da39d2530c65e769b4eddaf55d909e47abaaa"
+          },
+          "complete_output_matches_python": true
+        }
+      }
+    },
+    {
+      "case": "clean_writes",
+      "threshold_count": 64,
+      "raw_edge_batches": 1640,
+      "assumed_tick_ns": 10,
+      "observed_duration_seconds": 0.00248064,
+      "capture_sha256": "b45991104a331515631e962d6e0da75446bfa732b5bb14cd6f3feeed934f02cb",
+      "encoded_capture_bytes": 14784,
+      "average_edge_batches_per_second": 661119.7110423116,
+      "peak_edge_batches_in_1us_window": 1,
+      "required_transport_bytes_per_second_for_this_encoding": 5959752.321981424,
+      "lookahead_ticks": 64,
+      "lookahead_edge_record_peak": 1,
+      "lookahead_edge_record_bytes_only": 9,
+      "eight_region_capacity_result": {
+        "status": "complete",
+        "peak_groups": 1
+      },
+      "grouped_speedup_over_bank": 19.239732774045503,
+      "methods": {
+        "grouped": {
+          "receiver_thresholds": [
+            1,
+            64
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.005035783299999963,
+            "min_seconds": 0.005028187500000047,
+            "max_seconds": 0.00509918340000004,
+            "samples_seconds": [
+              0.005028187500000047,
+              0.00509918340000004,
+              0.005035783299999963
+            ],
+            "batch_repetitions": 10,
+            "peak_python_allocated_bytes": 782096,
+            "edge_batches_per_second": 325669.2955791033,
+            "processing_to_capture_duration_ratio": 2.0300339025412644
+          },
+          "output": {
+            "peak_adjacent_regions": 1,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 1640,
+            "event_receipts": 160,
+            "event_receipts_json_bytes": 6265,
+            "first_disagreement": null,
+            "complete_output_sha256": "d8fd161bef579c96e574702a552c43da69ecddeed548390119c178b6d8d90296"
+          }
+        },
+        "masked": {
+          "receiver_thresholds": [
+            1,
+            64
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.005251694444444411,
+            "min_seconds": 0.005214300888888918,
+            "max_seconds": 0.0052653286666667475,
+            "samples_seconds": [
+              0.005214300888888918,
+              0.0052653286666667475,
+              0.005251694444444411
+            ],
+            "batch_repetitions": 9,
+            "peak_python_allocated_bytes": 781104,
+            "edge_batches_per_second": 312280.1635451012,
+            "processing_to_capture_duration_ratio": 2.1170723863375627
+          },
+          "output": {
+            "peak_adjacent_regions": 1,
+            "peak_distinct_states": 1,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 1640,
+            "event_receipts": 160,
+            "event_receipts_json_bytes": 6265,
+            "first_disagreement": null,
+            "complete_output_sha256": "d8fd161bef579c96e574702a552c43da69ecddeed548390119c178b6d8d90296"
+          }
+        },
+        "normalized_bank": {
+          "receiver_thresholds": [
+            1,
+            64
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.0968871250000003,
+            "min_seconds": 0.09603241699999998,
+            "max_seconds": 0.09705662500000045,
+            "samples_seconds": [
+              0.09705662500000045,
+              0.09603241699999998,
+              0.0968871250000003
+            ],
+            "batch_repetitions": 1,
+            "peak_python_allocated_bytes": 870300,
+            "edge_batches_per_second": 16926.913663709136,
+            "processing_to_capture_duration_ratio": 39.05730980714666
+          },
+          "output": {
+            "peak_adjacent_regions": 1,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 104960,
+            "event_receipts": 160,
+            "event_receipts_json_bytes": 6265,
+            "first_disagreement": null,
+            "complete_output_sha256": "d8fd161bef579c96e574702a552c43da69ecddeed548390119c178b6d8d90296"
+          }
+        },
+        "compiled_bank": {
+          "receiver_thresholds": [
+            1,
+            64
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.0003445546875,
+            "min_seconds": 0.0003435760078125,
+            "max_seconds": 0.00034918441015625,
+            "samples_seconds": [
+              0.0003435760078125,
+              0.00034918441015625,
+              0.0003445546875
+            ],
+            "batch_repetitions": 256,
+            "edge_batches_per_second": 4759766.909280548,
+            "processing_to_capture_duration_ratio": 0.13889749721845976,
+            "peak_python_allocated_bytes": null
+          },
+          "output": {
+            "peak_adjacent_regions": 1,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 104960,
+            "event_receipts": 160,
+            "event_receipts_json_bytes": 6265,
+            "first_disagreement": null,
+            "complete_output_sha256": "d8fd161bef579c96e574702a552c43da69ecddeed548390119c178b6d8d90296"
+          },
+          "complete_output_matches_python": true
+        }
+      }
+    },
+    {
+      "case": "extra_clock_pulses",
+      "threshold_count": 64,
+      "raw_edge_batches": 1656,
+      "assumed_tick_ns": 10,
+      "observed_duration_seconds": 0.00249112,
+      "capture_sha256": "c4985b28250aafea19010d9683351469e86c8b77900346ee557f32ba9021de7d",
+      "encoded_capture_bytes": 14928,
+      "average_edge_batches_per_second": 664761.2318956936,
+      "peak_edge_batches_in_1us_window": 2,
+      "required_transport_bytes_per_second_for_this_encoding": 5992485.307813353,
+      "lookahead_ticks": 64,
+      "lookahead_edge_record_peak": 2,
+      "lookahead_edge_record_bytes_only": 18,
+      "eight_region_capacity_result": {
+        "status": "complete",
+        "peak_groups": 2
+      },
+      "grouped_speedup_over_bank": 15.395581593749508,
+      "methods": {
+        "grouped": {
+          "receiver_thresholds": [
+            1,
+            64
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.005763138888888896,
+            "min_seconds": 0.005719620333333274,
+            "max_seconds": 0.005771175999999952,
+            "samples_seconds": [
+              0.005771175999999952,
+              0.005719620333333274,
+              0.005763138888888896
+            ],
+            "batch_repetitions": 9,
+            "peak_python_allocated_bytes": 819504,
+            "edge_batches_per_second": 287343.4133598103,
+            "processing_to_capture_duration_ratio": 2.3134730116930924
+          },
+          "output": {
+            "peak_adjacent_regions": 2,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 2500,
+            "event_receipts": 240,
+            "event_receipts_json_bytes": 7924,
+            "first_disagreement": {
+              "normalized_tick": 15250,
+              "earliest_observation_tick": 15314,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  6
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    1,
+                    6
+                  ],
+                  "active": true,
+                  "bits": 5,
+                  "value": 19,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    7,
+                    64
+                  ],
+                  "active": true,
+                  "bits": 4,
+                  "value": 9,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "4fbadebe84aa61e065963148b511ec7ebf900ce471eae230df4434397236da93"
+          }
+        },
+        "masked": {
+          "receiver_thresholds": [
+            1,
+            64
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.005980527777777726,
+            "min_seconds": 0.005825185222222196,
+            "max_seconds": 0.006003120333333278,
+            "samples_seconds": [
+              0.005980527777777726,
+              0.006003120333333278,
+              0.005825185222222196
+            ],
+            "batch_repetitions": 9,
+            "peak_python_allocated_bytes": 814260,
+            "edge_batches_per_second": 276898.6386374322,
+            "processing_to_capture_duration_ratio": 2.4007385343852268
+          },
+          "output": {
+            "peak_adjacent_regions": 2,
+            "peak_distinct_states": 2,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 2500,
+            "event_receipts": 240,
+            "event_receipts_json_bytes": 7924,
+            "first_disagreement": {
+              "normalized_tick": 15250,
+              "earliest_observation_tick": 15314,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  6
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    1,
+                    6
+                  ],
+                  "active": true,
+                  "bits": 5,
+                  "value": 19,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    7,
+                    64
+                  ],
+                  "active": true,
+                  "bits": 4,
+                  "value": 9,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "4fbadebe84aa61e065963148b511ec7ebf900ce471eae230df4434397236da93"
+          }
+        },
+        "normalized_bank": {
+          "receiver_thresholds": [
+            1,
+            64
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.08872687499999987,
+            "min_seconds": 0.0886218750000003,
+            "max_seconds": 0.08911958300000045,
+            "samples_seconds": [
+              0.0886218750000003,
+              0.08911958300000045,
+              0.08872687499999987
+            ],
+            "batch_repetitions": 1,
+            "peak_python_allocated_bytes": 884888,
+            "edge_batches_per_second": 18664.01808922046,
+            "processing_to_capture_duration_ratio": 35.61726251645841
+          },
+          "output": {
+            "peak_adjacent_regions": 2,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 105984,
+            "event_receipts": 240,
+            "event_receipts_json_bytes": 7924,
+            "first_disagreement": {
+              "normalized_tick": 15250,
+              "earliest_observation_tick": 15314,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  6
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    1,
+                    6
+                  ],
+                  "active": true,
+                  "bits": 5,
+                  "value": 19,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    7,
+                    64
+                  ],
+                  "active": true,
+                  "bits": 4,
+                  "value": 9,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "4fbadebe84aa61e065963148b511ec7ebf900ce471eae230df4434397236da93"
+          }
+        },
+        "compiled_bank": {
+          "receiver_thresholds": [
+            1,
+            64
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.00030828873828125,
+            "min_seconds": 0.0003036787109375,
+            "max_seconds": 0.0003118474921875,
+            "samples_seconds": [
+              0.0003036787109375,
+              0.0003118474921875,
+              0.00030828873828125
+            ],
+            "batch_repetitions": 256,
+            "edge_batches_per_second": 5371587.717515782,
+            "processing_to_capture_duration_ratio": 0.12375507333297874,
+            "peak_python_allocated_bytes": null
+          },
+          "output": {
+            "peak_adjacent_regions": 2,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 105984,
+            "event_receipts": 240,
+            "event_receipts_json_bytes": 7924,
+            "first_disagreement": {
+              "normalized_tick": 15250,
+              "earliest_observation_tick": 15314,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  6
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    1,
+                    6
+                  ],
+                  "active": true,
+                  "bits": 5,
+                  "value": 19,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    7,
+                    64
+                  ],
+                  "active": true,
+                  "bits": 4,
+                  "value": 9,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "4fbadebe84aa61e065963148b511ec7ebf900ce471eae230df4434397236da93"
+          },
+          "complete_output_matches_python": true
+        }
+      }
+    },
+    {
+      "case": "increasing_pulse_widths",
+      "threshold_count": 64,
+      "raw_edge_batches": 1056,
+      "assumed_tick_ns": 10,
+      "observed_duration_seconds": 0.00053136,
+      "capture_sha256": "98f0bb9627a9e9d75e0d3812b6290fb294cefef63f881d14b1d1477f90cd255f",
+      "encoded_capture_bytes": 9528,
+      "average_edge_batches_per_second": 1987353.206865402,
+      "peak_edge_batches_in_1us_window": 4,
+      "required_transport_bytes_per_second_for_this_encoding": 17931345.980126467,
+      "lookahead_ticks": 64,
+      "lookahead_edge_record_peak": 2,
+      "lookahead_edge_record_bytes_only": 18,
+      "eight_region_capacity_result": {
+        "status": "inconclusive",
+        "overflow_tick": 622,
+        "peak_groups": 9,
+        "capacity": 8
+      },
+      "grouped_speedup_over_bank": 1.3346708142455228,
+      "methods": {
+        "grouped": {
+          "receiver_thresholds": [
+            1,
+            64
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.043874270999999965,
+            "min_seconds": 0.0435916875000002,
+            "max_seconds": 0.04520566700000028,
+            "samples_seconds": [
+              0.0435916875000002,
+              0.043874270999999965,
+              0.04520566700000028
+            ],
+            "batch_repetitions": 2,
+            "peak_python_allocated_bytes": 719176,
+            "edge_batches_per_second": 24068.77598034622,
+            "processing_to_capture_duration_ratio": 82.56976626016252
+          },
+          "output": {
+            "peak_adjacent_regions": 64,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 35328,
+            "event_receipts": 936,
+            "event_receipts_json_bytes": 24882,
+            "first_disagreement": {
+              "normalized_tick": 132,
+              "earliest_observation_tick": 196,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  1
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    1,
+                    1
+                  ],
+                  "active": true,
+                  "bits": 1,
+                  "value": 0,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    2,
+                    64
+                  ],
+                  "active": true,
+                  "bits": 0,
+                  "value": 0,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "b6ccad6fb48affefabfe77576fda78c8b9aca338e084e47be95b5776257ab3b5"
+          }
+        },
+        "masked": {
+          "receiver_thresholds": [
+            1,
+            64
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.012627739500000068,
+            "min_seconds": 0.012601114500000232,
+            "max_seconds": 0.01266304149999975,
+            "samples_seconds": [
+              0.012601114500000232,
+              0.01266304149999975,
+              0.012627739500000068
+            ],
+            "batch_repetitions": 4,
+            "peak_python_allocated_bytes": 692484,
+            "edge_batches_per_second": 83625.41846860194,
+            "processing_to_capture_duration_ratio": 23.764941847335265
+          },
+          "output": {
+            "peak_adjacent_regions": 64,
+            "peak_distinct_states": 10,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 9808,
+            "event_receipts": 936,
+            "event_receipts_json_bytes": 24882,
+            "first_disagreement": {
+              "normalized_tick": 132,
+              "earliest_observation_tick": 196,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  1
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    1,
+                    1
+                  ],
+                  "active": true,
+                  "bits": 1,
+                  "value": 0,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    2,
+                    64
+                  ],
+                  "active": true,
+                  "bits": 0,
+                  "value": 0,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "b6ccad6fb48affefabfe77576fda78c8b9aca338e084e47be95b5776257ab3b5"
+          }
+        },
+        "normalized_bank": {
+          "receiver_thresholds": [
+            1,
+            64
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.05855770899999868,
+            "min_seconds": 0.057480416000000645,
+            "max_seconds": 0.05858083300000061,
+            "samples_seconds": [
+              0.05858083300000061,
+              0.057480416000000645,
+              0.05855770899999868
+            ],
+            "batch_repetitions": 1,
+            "peak_python_allocated_bytes": 719720,
+            "edge_batches_per_second": 18033.49239636448,
+            "processing_to_capture_duration_ratio": 110.20345716651362
+          },
+          "output": {
+            "peak_adjacent_regions": 64,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 67584,
+            "event_receipts": 936,
+            "event_receipts_json_bytes": 24882,
+            "first_disagreement": {
+              "normalized_tick": 132,
+              "earliest_observation_tick": 196,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  1
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    1,
+                    1
+                  ],
+                  "active": true,
+                  "bits": 1,
+                  "value": 0,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    2,
+                    64
+                  ],
+                  "active": true,
+                  "bits": 0,
+                  "value": 0,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "b6ccad6fb48affefabfe77576fda78c8b9aca338e084e47be95b5776257ab3b5"
+          }
+        },
+        "compiled_bank": {
+          "receiver_thresholds": [
+            1,
+            64
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.0002044454765625,
+            "min_seconds": 0.00020226725390625,
+            "max_seconds": 0.00020834814453125,
+            "samples_seconds": [
+              0.0002044454765625,
+              0.00020834814453125,
+              0.00020226725390625
+            ],
+            "batch_repetitions": 256,
+            "edge_batches_per_second": 5165191.315334265,
+            "processing_to_capture_duration_ratio": 0.38475887639735773,
+            "peak_python_allocated_bytes": null
+          },
+          "output": {
+            "peak_adjacent_regions": 64,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 67584,
+            "event_receipts": 936,
+            "event_receipts_json_bytes": 24882,
+            "first_disagreement": {
+              "normalized_tick": 132,
+              "earliest_observation_tick": 196,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  1
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    1,
+                    1
+                  ],
+                  "active": true,
+                  "bits": 1,
+                  "value": 0,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    2,
+                    64
+                  ],
+                  "active": true,
+                  "bits": 0,
+                  "value": 0,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "b6ccad6fb48affefabfe77576fda78c8b9aca338e084e47be95b5776257ab3b5"
+          },
+          "complete_output_matches_python": true
+        }
+      }
+    },
+    {
+      "case": "seeded_dense_pulses",
+      "threshold_count": 64,
+      "raw_edge_batches": 1056,
+      "assumed_tick_ns": 10,
+      "observed_duration_seconds": 0.00053571,
+      "capture_sha256": "096c9bb8659cda2cef30c372eeb977f25ada3aa09b2b9bfd15f14c82bcee649e",
+      "encoded_capture_bytes": 9528,
+      "average_edge_batches_per_second": 1971215.769726158,
+      "peak_edge_batches_in_1us_window": 4,
+      "required_transport_bytes_per_second_for_this_encoding": 17785742.28593829,
+      "lookahead_ticks": 64,
+      "lookahead_edge_record_peak": 2,
+      "lookahead_edge_record_bytes_only": 18,
+      "eight_region_capacity_result": {
+        "status": "inconclusive",
+        "overflow_tick": 895,
+        "peak_groups": 9,
+        "capacity": 8
+      },
+      "grouped_speedup_over_bank": 1.7551820628770374,
+      "methods": {
+        "grouped": {
+          "receiver_thresholds": [
+            1,
+            64
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.0331278545,
+            "min_seconds": 0.03281856250000015,
+            "max_seconds": 0.03312866650000057,
+            "samples_seconds": [
+              0.0331278545,
+              0.03312866650000057,
+              0.03281856250000015
+            ],
+            "batch_repetitions": 2,
+            "peak_python_allocated_bytes": 692160,
+            "edge_batches_per_second": 31876.49837088001,
+            "processing_to_capture_duration_ratio": 61.8391564465849
+          },
+          "output": {
+            "peak_adjacent_regions": 45,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 25954,
+            "event_receipts": 747,
+            "event_receipts_json_bytes": 19906,
+            "first_disagreement": {
+              "normalized_tick": 132,
+              "earliest_observation_tick": 196,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  63
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    1,
+                    63
+                  ],
+                  "active": true,
+                  "bits": 1,
+                  "value": 0,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    64,
+                    64
+                  ],
+                  "active": true,
+                  "bits": 0,
+                  "value": 0,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "9ddc571fc421f2c2522938fecee4ff74da8ce0e8107bded741d673e73e843334"
+          }
+        },
+        "masked": {
+          "receiver_thresholds": [
+            1,
+            64
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.01620422924999998,
+            "min_seconds": 0.016119406249999635,
+            "max_seconds": 0.016412208250000226,
+            "samples_seconds": [
+              0.016412208250000226,
+              0.016119406249999635,
+              0.01620422924999998
+            ],
+            "batch_repetitions": 4,
+            "peak_python_allocated_bytes": 673956,
+            "edge_batches_per_second": 65168.17206841241,
+            "processing_to_capture_duration_ratio": 30.24813658509264
+          },
+          "output": {
+            "peak_adjacent_regions": 45,
+            "peak_distinct_states": 18,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 13428,
+            "event_receipts": 747,
+            "event_receipts_json_bytes": 19906,
+            "first_disagreement": {
+              "normalized_tick": 132,
+              "earliest_observation_tick": 196,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  63
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    1,
+                    63
+                  ],
+                  "active": true,
+                  "bits": 1,
+                  "value": 0,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    64,
+                    64
+                  ],
+                  "active": true,
+                  "bits": 0,
+                  "value": 0,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "9ddc571fc421f2c2522938fecee4ff74da8ce0e8107bded741d673e73e843334"
+          }
+        },
+        "normalized_bank": {
+          "receiver_thresholds": [
+            1,
+            64
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.05814541600000034,
+            "min_seconds": 0.05776954099999898,
+            "max_seconds": 0.05850879199999959,
+            "samples_seconds": [
+              0.05850879199999959,
+              0.05776954099999898,
+              0.05814541600000034
+            ],
+            "batch_repetitions": 1,
+            "peak_python_allocated_bytes": 695384,
+            "edge_batches_per_second": 18161.362883705122,
+            "processing_to_capture_duration_ratio": 108.53897817849273
+          },
+          "output": {
+            "peak_adjacent_regions": 45,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 67584,
+            "event_receipts": 747,
+            "event_receipts_json_bytes": 19906,
+            "first_disagreement": {
+              "normalized_tick": 132,
+              "earliest_observation_tick": 196,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  63
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    1,
+                    63
+                  ],
+                  "active": true,
+                  "bits": 1,
+                  "value": 0,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    64,
+                    64
+                  ],
+                  "active": true,
+                  "bits": 0,
+                  "value": 0,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "9ddc571fc421f2c2522938fecee4ff74da8ce0e8107bded741d673e73e843334"
+          }
+        },
+        "compiled_bank": {
+          "receiver_thresholds": [
+            1,
+            64
+          ],
+          "threshold_description": "inclusive range",
+          "timing": {
+            "median_seconds": 0.00023797607421875,
+            "min_seconds": 0.00023771028515625,
+            "max_seconds": 0.00024627392578125,
+            "samples_seconds": [
+              0.00023797607421875,
+              0.00023771028515625,
+              0.00024627392578125
+            ],
+            "batch_repetitions": 256,
+            "edge_batches_per_second": 4437420.877147987,
+            "processing_to_capture_duration_ratio": 0.4442255590128054,
+            "peak_python_allocated_bytes": null
+          },
+          "output": {
+            "peak_adjacent_regions": 45,
+            "peak_distinct_states": null,
+            "final_adjacent_regions": 1,
+            "distinct_final_states": 1,
+            "decoder_state_visits": 67584,
+            "event_receipts": 747,
+            "event_receipts_json_bytes": 19906,
+            "first_disagreement": {
+              "normalized_tick": 132,
+              "earliest_observation_tick": 196,
+              "raw_events": [
+                [
+                  0,
+                  1,
+                  63
+                ]
+              ],
+              "regions": [
+                {
+                  "thresholds": [
+                    1,
+                    63
+                  ],
+                  "active": true,
+                  "bits": 1,
+                  "value": 0,
+                  "output": null
+                },
+                {
+                  "thresholds": [
+                    64,
+                    64
+                  ],
+                  "active": true,
+                  "bits": 0,
+                  "value": 0,
+                  "output": null
+                }
+              ]
+            },
+            "complete_output_sha256": "9ddc571fc421f2c2522938fecee4ff74da8ce0e8107bded741d673e73e843334"
+          },
+          "complete_output_matches_python": true
+        }
+      }
+    }
+  ],
+  "causal_pulse_width_sweep": [
+    {
+      "width_ticks": 1,
+      "target_data": 10,
+      "bus_released": true,
+      "target_holds_sda": false
+    },
+    {
+      "width_ticks": 2,
+      "target_data": 10,
+      "bus_released": true,
+      "target_holds_sda": false
+    },
+    {
+      "width_ticks": 3,
+      "target_data": 10,
+      "bus_released": true,
+      "target_holds_sda": false
+    },
+    {
+      "width_ticks": 4,
+      "target_data": 10,
+      "bus_released": true,
+      "target_holds_sda": false
+    },
+    {
+      "width_ticks": 5,
+      "target_data": 5,
+      "bus_released": false,
+      "target_holds_sda": true
+    },
+    {
+      "width_ticks": 6,
+      "target_data": 5,
+      "bus_released": false,
+      "target_holds_sda": true
+    },
+    {
+      "width_ticks": 7,
+      "target_data": 2,
+      "bus_released": true,
+      "target_holds_sda": false
+    },
+    {
+      "width_ticks": 8,
+      "target_data": 2,
+      "bus_released": true,
+      "target_holds_sda": false
+    },
+    {
+      "width_ticks": 9,
+      "target_data": 2,
+      "bus_released": true,
+      "target_holds_sda": false
+    },
+    {
+      "width_ticks": 10,
+      "target_data": 2,
+      "bus_released": true,
+      "target_holds_sda": false
+    }
+  ],
+  "decision_check": {
+    "rule": "Withdraw host decoder throughput as the reason for dedicated monitor RTL if compiled 64-receiver processing is faster than each modeled capture duration.",
+    "compiled_bank_faster_than_capture_all_64_receiver_workloads": true,
+    "scope": "A CPU-stage result on these synthetic traces only. It cannot prove acquisition/USB streaming, device fidelity, silicon advantage, or novelty."
+  }
+}

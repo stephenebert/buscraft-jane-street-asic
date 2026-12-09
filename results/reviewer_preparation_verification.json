@@ -1,0 +1,83 @@
+{
+  "archive_sha256": "358cbea7426d8b076263993bf0b891afaecd4ce46bc6807a9cf4769651b6577c",
+  "cases": [
+    {
+      "exit_code": 0,
+      "failed_cases": 0,
+      "id": "reference-good",
+      "passed_cases": 120,
+      "report_identical": true,
+      "report_sha256": "ba98ce779199392009e081959f4f2ee08cfa4afa42c3f3c913bf50d257e8fd4e",
+      "status": "qualified"
+    },
+    {
+      "exit_code": 1,
+      "failed_cases": 24,
+      "id": "reference-bad",
+      "passed_cases": 96,
+      "report_identical": true,
+      "report_sha256": "95f68fd5939fe9d7a0ccb3ab11e5619f3c93be8bbc761c30faf04a926b7a3857",
+      "status": "rejected"
+    },
+    {
+      "exit_code": 0,
+      "failed_cases": 0,
+      "id": "portable-arm-good",
+      "passed_cases": 120,
+      "report_identical": true,
+      "report_sha256": "d63c2b2d5f604db70b601cfdf3d6972d7e8548fa7487e13ed83ae1eb704253a1",
+      "status": "qualified"
+    },
+    {
+      "exit_code": 1,
+      "failed_cases": 24,
+      "id": "portable-arm-bad",
+      "passed_cases": 96,
+      "report_identical": true,
+      "report_sha256": "368e975ab46df13343f77d589538a93e7e783ce9e3fd6ab8e7fad6145152053a",
+      "status": "rejected"
+    },
+    {
+      "exit_code": 0,
+      "failed_cases": 0,
+      "id": "portable-amd-good",
+      "passed_cases": 120,
+      "report_identical": true,
+      "report_sha256": "d63c2b2d5f604db70b601cfdf3d6972d7e8548fa7487e13ed83ae1eb704253a1",
+      "status": "qualified"
+    },
+    {
+      "exit_code": 1,
+      "failed_cases": 24,
+      "id": "portable-amd-bad",
+      "passed_cases": 96,
+      "report_identical": true,
+      "report_sha256": "368e975ab46df13343f77d589538a93e7e783ce9e3fd6ab8e7fad6145152053a",
+      "status": "rejected"
+    },
+    {
+      "exit_code": 0,
+      "failed_cases": 0,
+      "id": "onboarding-generated",
+      "passed_cases": 120,
+      "report_identical": true,
+      "report_sha256": "2f02aae4b196804b84a12cad32284d440a58c0d55ce4bde35e8da172db8ef493",
+      "status": "qualified"
+    },
+    {
+      "exit_code": 1,
+      "failed_cases": 78,
+      "id": "onboarding-supplied",
+      "passed_cases": 42,
+      "report_identical": true,
+      "report_sha256": "782cae61be81ec9f30de1b1192ef59f30726bde0887e07771bc906583dbae054",
+      "status": "rejected"
+    }
+  ],
+  "dependency_build_rerun": false,
+  "manifest_files_verified": 1441,
+  "schema": "reviewer-preparation-restoration-v1",
+  "scope": "Verify archive identities and re-audit all eight retained qualification runs; no new simulation.",
+  "simulation_rerun": false,
+  "status": "verified"
+}

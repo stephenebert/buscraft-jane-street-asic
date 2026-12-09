@@ -1,0 +1,9 @@
+{
+  "captured_from": "build/current-formal-review-20261105-01/attempt-02/byte/witness/edges.csv",
+  "core_sha256": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5",
+  "historical_audit_result": "failed: selected instruction differs from uploaded program",
+  "raw_rtl_result": "BYTE_WITNESS_PASS cycles=274 expiry_instruction=4600",
+  "reason": "Historical observer expected PC-based fetch after stop; diagnostic core correctly selects recorded host program address while stopped.",
+  "schema": "current-diagnostic-byte-trace-fixture-v1",
+  "sha256": "28fc7f49c813d4f33b1cb99bbf3fd3b66fecac98ce5d69a74508c5b211718b86"
+}

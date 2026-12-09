@@ -1,0 +1,96 @@
+{
+  "archive": {
+    "bytes": 106208174,
+    "members": 585,
+    "path": "build/release-candidate-01/package/protocol-emulator-release-candidate-0eac18a.zip",
+    "sha256": "0e19ca91eda19bb096a5c023af57831fb6960186659e5b03752469388e7bb178"
+  },
+  "bench_instruction_correction": {
+    "files": [
+      "docs/eeprom-bench-checklist.md",
+      "fpga/ulx3s/README.md"
+    ],
+    "new_flow_required_for_documentation_fix": false,
+    "old_images_and_reports_preserved": true,
+    "qualified_bitstream": "build/reset-fpga-qualification-02/fpga-build/candidate-eeprom-ulx3s.bit",
+    "sha256": "5b9a7c0b214b76488caf51b83e3eed25ac502a87d63c6cea92a672256bb163f4"
+  },
+  "github_actions_run": false,
+  "hardware_accessed": false,
+  "hardware_purchased": false,
+  "history_screen": {
+    "path": "build/release-candidate-review-01/history-screen.json",
+    "sha256": "c8363fdc8b4fbec0c8dea60833a7e06de6bdd24a43ee5b51a88456152bd1cd7d"
+  },
+  "independent_review": {
+    "path": "build/release-candidate-review-01/final-review.json",
+    "sha256": "de405c0d98a6f45ad0ec0736f1363fe40f93ff322bb7aef4a8b14ee663199150"
+  },
+  "judge_brief": {
+    "path": "docs/judges-brief.md",
+    "sha256": "395e9990ed3500cbd36c1585dbee33d4e20666e7018cb62118370b226f861a55"
+  },
+  "limits": [
+    "The archive freezes source at the recorded commit; this completion receipt is added afterward, not retroactively inside it.",
+    "Packaging verified existing measurements; it did not rerun the simulation or physical flow.",
+    "The saved reviewer physical summary remains historical 83f1680; current qualification is separately bound to 25e5c3e and adopted 32d4ccb.",
+    "The diagnostic pilot was a 16/16 ceiling tie; no added diagnostic accuracy, human productivity or award probability is demonstrated.",
+    "No real board or silicon measurement; final shuttle integration and analog behavior remain unmeasured.",
+    "Artifacts remain on this computer; no separate-device backup or publication was performed.",
+    "The source/evidence package is not a complete offline toolchain or a ready-to-connect hardware kit."
+  ],
+  "packaging_report": {
+    "path": "build/release-candidate-01/package/report.json",
+    "sha256": "293646e714600b4bde97dc577cfb1b288af25a994f56dd2811491fb2f30befe6"
+  },
+  "parts_audit": {
+    "path": "build/parts-readiness-20260928/manifest.json",
+    "sha256": "5274095991689c6a7618c7f37020b75cb5cf5261750098f9f8728fe38fad86cb"
+  },
+  "parts_readiness": {
+    "path": "docs/parts-readiness-update.md",
+    "sha256": "7782b19be411dc3ef0580ed19f897b4638bd01a3940dca84fc024df1ac30c36f"
+  },
+  "preparation_review": {
+    "path": "build/release-candidate-review-01/preparation-review.json",
+    "sha256": "1ea503f14a2b2817c314adbb3d2b2442a5a5cade17d6237b37bae02ea32c8bce"
+  },
+  "protected_work_sha256_unchanged": {
+    "experiments/zephyr_i2c_source.py": "4c3d25424ed12c1050ab58b98d1fcb24cdeafab3a0365389cbf5122322712c48",
+    "results/i2c_target_checks.json": "4541846d803de7252b39524d2708d3a95febd1d892afbd3a8daae59b1e0b3b65",
+    "test/test_i2c_target.py": "ee4a374a3d09b31ed7be733a2f85cf1b02afe78e3d79fbb7ea3a90f7954d1c28",
+    "tools/check_i2c_target.py": "cc1f0ec5d45fa06edc75b2134b002a50939f9d12c1c7701da520f796d052caf8",
+    "tools/i2c_target_program.py": "504c493086ed6f3209e9b5964a36db4abeefce0b132b7361fce231e20fe67d31"
+  },
+  "published": false,
+  "pushed": false,
+  "recorded_at_utc": "2026-09-29T05:27:06.665131+00:00",
+  "release_guide": {
+    "path": "docs/release-candidate.md",
+    "sha256": "56b8bb191fcf01c70826a05e4dd85d0bcee90a92b139406d824cb906df9d0122"
+  },
+  "remaining_purchase_details": [
+    "Exact offered FPGA PCB revision, FPGA marking, fitted headers and bank voltage",
+    "Exact mating removable connector assemblies and constrained isolation arrangement"
+  ],
+  "remaining_release_work": [
+    "Hosted execution after the account can run jobs; user deferred GitHub until October",
+    "Public release and final competition submission"
+  ],
+  "schema": "local-release-candidate-completion-v1",
+  "seller_contacted": false,
+  "source_commit": "0eac18a563a2547e41250d350b92ef38a3c01703",
+  "status": "prepared_and_independently_verified_locally",
+  "submitted": false,
+  "verification": {
+    "all_three_nested_archive_payloads_sha256_crc_verified": true,
+    "bounded_history_credential_screen_no_matches": true,
+    "current_layout_matches_qualified_inputs_and_views": true,
+    "full_history_clone_from_actual_archive": true,
+    "new_experiments_run": false,
+    "original_reviewer_results_preserved": true,
+    "outer_archive_members": 585,
+    "packaging_rejection_controls_passed": 5,
+    "source_files": 565
+  }
+}

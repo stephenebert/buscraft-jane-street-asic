@@ -1,0 +1,44 @@
+{
+  "baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "jobs": {
+    "loader_gating": [
+      "baseline",
+      "resume_without_pause",
+      "write_without_staging"
+    ],
+    "ownership_induction": [
+      "baseline",
+      "missing_conflict_gate",
+      "wrong_owner_bank"
+    ],
+    "stopped_core_closure": [
+      "baseline",
+      "resume_restarts_core"
+    ]
+  },
+  "limits": {
+    "induction_maxsteps": 32,
+    "per_attempt_seconds": 120,
+    "physical": "Sampled digital state only, no CDC/delay/pad behavior."
+  },
+  "original_inputs_sha256": {
+    "experiments/formal_ownership/README.md": "e0fd926070d95a8b48defd201bc62c7b98262850f7215dc9aca3df1d1d98ba7d",
+    "experiments/formal_ownership/core_abstract.v": "9cada3c387c82b9658b2aac2eeb7db047c9546132507a6a393f14ed0cd424932",
+    "experiments/formal_ownership/loader_properties.vh": "52105dae825cc5a8c9c6b39a7c777749527fe099d9228ef5eb767ee0aac7e6cf",
+    "experiments/formal_ownership/plan.json": "9c12ab057c07b030cb11cd625149bc3c2cf8216c054f93063826e102b9249172",
+    "experiments/formal_ownership/plan.sha256": "5f8cece2401bb3f2cd95864c11e72d110caef4d5f58dd6bd77b597ef3aeb8bd3",
+    "experiments/formal_ownership/run.py": "1b485f9aa812c460f2c2b48f47f874a742955815d9bfc1c12cc1303953ba81a7",
+    "experiments/formal_ownership/top_properties.vh": "d4581c0faea5bcd5506a7e89f207e9203836a76f82118b693c31ebce5ced3c6d",
+    "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+    "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+    "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46"
+  },
+  "proof_scope": {
+    "core": "Universal binary transition from released stopped state; stale RESUME/write inputs cannot restart without START. Existing STOP/expiry proofs establish released stopped entry. This is a compositional argument, not an end-to-end top/core induction proof.",
+    "loader": "Additional assertions on actual loader command strobes with same top/core abstraction and reset assumption.",
+    "ownership": "Exact prior observer/assertion set, actual top and loaders, unconstrained core outputs, initial sampled reset only; temporal induction with real base-case counterexamples required from both mutants."
+  },
+  "reviewed_head": "03f5ce1",
+  "schema": "formal-followup-plan-v1",
+  "success": "Baseline proofs succeed and all mutants have real counterexamples; timeout or induction nonconvergence is not successful mutation detection."
+}

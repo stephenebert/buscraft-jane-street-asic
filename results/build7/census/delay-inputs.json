@@ -1,0 +1,61 @@
+{
+  "inputs": {
+    "tt_um_stephen_ebert_flex6.nl.v": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+    "RM_IHPSG13_1P_512x16_c2_bm_bist.v": "fc8a03068bc692d3db8e836446b0376a7bbf97ef1cbfda8fd1f29d77255eba01",
+    "RM_IHPSG13_1P_core_behavioral_bm_bist.v": "d0a6258f8e9c93d1d5b1f78c0a1d66f30d28b1ad8037e5e07f53d1a4e3670b12",
+    "sram.v": "87427252028b2c1a5257207da37d27e108e8a64408e483fae44eb2db89e07187",
+    "sg13cmos5l_udp.v": "5491a3edf7468792b5222e7abe057e0583a407c01b2086d4fd44a55b6cf88055",
+    "sg13cmos5l_stdcell.v": "485945f1b167daa68354548f46c95bdbff7d931516fc5b4edd47f2e2cd555735",
+    "gates.v": "047fcf6bd3ef8f2d6a6339db3b2cca13db821759f986a7747e8d762d772112d2"
+  },
+  "views": {
+    "nom_fast_1p32V_m40C": {
+      "original": "b7051feb85dee8e83a0734150db856049512f6438a29e37e3a388d08bf2d4197",
+      "adapted": "84dbe656843d13c081a8a08d0b4585b979ab651164f0543bd07f278753641580",
+      "arcs": {
+        "INTERCONNECT": 62854,
+        "IOPATH": 87969
+      },
+      "omitted_macro_checks": [
+        266,
+        266,
+        266,
+        266,
+        266
+      ],
+      "skipped_sections": 3044
+    },
+    "nom_slow_1p08V_125C": {
+      "original": "8e623712a5d5d0195eeeb3ddb32a6b1ccab7752da13a0eeae891c4d17638a9ef",
+      "adapted": "d3fbc243a56fc5dad3b27919e1625870a8b2b137a16eb11ef0c407bcdeb048d7",
+      "arcs": {
+        "INTERCONNECT": 62854,
+        "IOPATH": 87969
+      },
+      "omitted_macro_checks": [
+        266,
+        266,
+        266,
+        266,
+        266
+      ],
+      "skipped_sections": 3044
+    },
+    "nom_typ_1p20V_25C": {
+      "original": "6fe1744f86f85780792c8693e2fc846c3356d624a4b4fcab6761eaaf8ea9fe6d",
+      "adapted": "a2c7f64ad47b29aca559370467ff1e93ec5ffeb769387dcb8a82da3ad7673730",
+      "arcs": {
+        "INTERCONNECT": 62854,
+        "IOPATH": 87969
+      },
+      "omitted_macro_checks": [
+        266,
+        266,
+        266,
+        266,
+        266
+      ],
+      "skipped_sections": 3044
+    }
+  }
+}

@@ -1,0 +1,10 @@
+#!/bin/sh
+# SPDX-License-Identifier: Apache-2.0
+set -eu
+p=/sys/bus/usb/devices/1-1
+echo "SPEED $(cat "$p/speed")"
+echo "CONFIG $(cat "$p/bConfigurationValue")"
+echo "DEVNUM $(cat "$p/devnum")"
+echo "DESCRIPTORS $(xxd -p -c 100 "$p/descriptors")"
+echo "LSUSB"
+/bin/lsusb -s "001:$(cat "$p/devnum")"

@@ -1,0 +1,31 @@
+Traceback (most recent call last):
+  File "/work/demo/asic-startup/startup.py", line 87, in prepare
+    loader_idle()
+  File "/work/demo/asic-startup/startup.py", line 72, in loader_idle
+    check(tt.uio_in.value & 7 == 0, "request/command not quiescent")
+  File "/work/demo/asic-startup/startup.py", line 45, in check
+    raise StartupError(message)
+startup.StartupError: request/command not quiescent
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/work/experiments/continuous_board/client.py", line 113, in <module>
+    try: run(Remote(sock.makefile('rwb',buffering=0)))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/experiments/continuous_board/client.py", line 43, in run
+    loader = make(); loaded = loader.replace(words); arm = loader.arm()
+             ^^^^^^
+  File "/work/experiments/continuous_board/client.py", line 33, in make
+    return ContinuousLoader(board, board.design, board.sleep_ms, board.sleep_us,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/demo/asic-bringup/continuous.py", line 22, in __init__
+    super().__init__(tt, design, sleep_ms, **kwargs)
+  File "/work/demo/asic-bringup/loader.py", line 42, in __init__
+    self.startup_record = prepare(tt, design, sleep_ms,
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/demo/asic-startup/startup.py", line 121, in prepare
+    raise StartupError("startup failed: %s; cleanup errors: %s" % (error, failures))
+startup.StartupError: startup failed: request/command not quiescent; cleanup errors: []

@@ -1,0 +1,71 @@
+{
+  "status": "passed",
+  "schema_version": 1,
+  "scope": "Mapped standard-cell area of ordinary TMP117-subset FSM, registers and countdown",
+  "sources_sha256": {
+    "experiments/rtl/tmp117_conventional_target.v": "646ad8bb733e86c23ef5e8352578ebf94a8557a659f941b62da647a1543a4afe",
+    "tools/measure_tmp117_conventional.py": "d0aac30d67c6b253df277b287e20555510d1aa8c9708ce14c8a558c5d7042e7a",
+    "experiments/measure_byte_population.py": "ac5f9757ecfac4466ed5b1220e1eb28da75f1f95d829c5a8a2c222a364f824dc",
+    "docs/tmp117-conventional-rtl-contract.md": "8a6065fb07614d2f65fa2503fff7b36999dbe61822bf0ce695cc180c62c205c6",
+    "results/tmp117_conventional_rtl.json": "fe6628266905b6cdc0b8eef08fae33c566515d053ce351a14886afe0277fb7ff"
+  },
+  "yosys": "Yosys 0.69+75 (git sha1 f0b945f63-dirty, Release, Clang /usr/local/osxcross/target/bin/aarch64-apple-darwin25.5-clang++ 21.1.8)",
+  "library": "sg13cmos5l_stdcell_typ_1p20V_25C.lib",
+  "liberty_sha256": "34163f3e7de9f854afac57332ba06f1739b78e7ac35660a8a5ddd39c570124ad",
+  "pdk_revision": "2bbec755dc67ca3db0261c3d6163e15735d66710",
+  "mapped_cells": 777,
+  "cell_area_um2": 13073.886,
+  "flip_flop_cells": 153,
+  "cell_types": {
+    "sg13cmos5l_a21o_1": 4,
+    "sg13cmos5l_a21oi_1": 99,
+    "sg13cmos5l_a221oi_1": 14,
+    "sg13cmos5l_a22oi_1": 18,
+    "sg13cmos5l_and2_1": 6,
+    "sg13cmos5l_and4_1": 1,
+    "sg13cmos5l_dfrbpq_1": 153,
+    "sg13cmos5l_inv_1": 63,
+    "sg13cmos5l_mux2_1": 14,
+    "sg13cmos5l_nand2_1": 48,
+    "sg13cmos5l_nand2b_1": 34,
+    "sg13cmos5l_nand3_1": 17,
+    "sg13cmos5l_nand3b_1": 5,
+    "sg13cmos5l_nand4_1": 5,
+    "sg13cmos5l_nor2_1": 98,
+    "sg13cmos5l_nor2b_1": 12,
+    "sg13cmos5l_nor3_1": 14,
+    "sg13cmos5l_nor4_1": 14,
+    "sg13cmos5l_o21ai_1": 133,
+    "sg13cmos5l_or2_1": 6,
+    "sg13cmos5l_or4_1": 6,
+    "sg13cmos5l_xnor2_1": 9,
+    "sg13cmos5l_xor2_1": 4
+  },
+  "retained_named_state_bits": {
+    "initial_value": 16,
+    "next_value": 16,
+    "reload": 19,
+    "temperature": 16,
+    "remaining": 19,
+    "read_shift": 16
+  },
+  "no_latches": true,
+  "timing_analyzed": false,
+  "physical_fit_analyzed": false,
+  "included": [
+    "I2C address, pointer, write and read state machine and two input synchronizer stages",
+    "Initial/next temperature and duration setup registers plus disabled-only parallel decoder",
+    "Current result, countdown, ready/ALERT and 16-bit atomic response snapshot"
+  ],
+  "excluded": [
+    "Serial host transport, physical pads, clock tree, placement and routing",
+    "Writable instruction memory and support for other devices or protocols",
+    "Analog sensor behavior and unselected TMP117 features"
+  ],
+  "artifacts": {
+    "build/tmp117-conventional-area/map.ys": "35966ce43e46befea7416df3289bdb388dd4d9918303646bae5c8c12392f5e06",
+    "build/tmp117-conventional-area/yosys.log": "b4c44f7fd93f2272b362a382f09fecf7a7a47ce8c54cb270c857d65712390a4e",
+    "build/tmp117-conventional-area/mapped.json": "0e0224d2e912536ca946636ac4343cf5bc34b6752e20f730e5bc2c2571f4f13c",
+    "build/tmp117-conventional-area/mapped.v": "919395f0fe226499b2aa31190256a19a607775ecda22b7260be7f857cfbeba06"
+  }
+}

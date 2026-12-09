@@ -1,0 +1,35 @@
+{
+  "schema": "spi-recovery-routed-restoration-v1",
+  "status": "passed",
+  "evidence_sha256": "dc575dd483703f14b67b05add1ce7c738fd027fa535873f6bc681a93814e49f2",
+  "summary_sha256": "e2bd166b336d65aa1cfe871e5a241fbcd3d96c2861b5e2c47c5c935bc27e7054",
+  "verified_archive_files": 1366,
+  "source_files_verified": 19,
+  "qualified_netlist_sha256": "a2e9e592a68e114d3f5daf34e1c95585e80f6bb964d04e5b526b6b6575c2d061",
+  "cell_models_verified": 3,
+  "raw_runs_reaudited_per_implementation": 47,
+  "uart_pairs_reaudited_per_implementation": 8,
+  "exact_public_trace_pairs": 55,
+  "raw_byte_identical_pairs": 55,
+  "acceptance_per_implementation": {
+    "rtl": {
+      "runs": 8,
+      "cases": 3072,
+      "complete_echoes": 2552,
+      "worst_release_observed_ns": 399,
+      "uart_frames_concurrent": 3184,
+      "uart_frames_isolated": 3184
+    },
+    "gates": {
+      "runs": 8,
+      "cases": 3072,
+      "complete_echoes": 2552,
+      "worst_release_observed_ns": 399,
+      "uart_frames_concurrent": 3184,
+      "uart_frames_isolated": 3184
+    }
+  },
+  "simulation_rerun": false,
+  "physical_flow_rerun": false,
+  "scope": "Verified retained archive and source bindings, regenerated stimulus and re-audited raw public observations; no simulator or physical flow executed."
+}

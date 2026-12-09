@@ -1,0 +1,28 @@
+{
+  "schema": "jtag-flex-plan-v1",
+  "baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "role": "Host-directed JTAG controller; no dedicated protocol logic or target emulation in the chip",
+  "acceptance": [
+    "Resident firmware fits one 128-word engine; production RTL remains byte-identical to flex-v3",
+    "For three synthetic IDs on each engine: reset TAP with five high-TMS clocks, read exactly 32 IDCODE bits, select four-bit BYPASS instruction, and observe the one-bit delay over 16 input bits",
+    "All transfers use public loader, pause, write-TX/count/PC, resume and received-byte readback ports; no DUT hierarchy access",
+    "Independent pin-trace audit reconstructs TAP state, IR/DR scan lengths, bit ordering, TMS/TDI stability while TCK is high, low pause levels and readback values",
+    "Peer UART transmits repeating JG bytes with correct start/data/stop bits and 64-core-clock bit periods throughout; at least two complete frames overlap JTAG work",
+    "Wrong TDO data, wrong TAP navigation and wrong firmware sample pin each fail the same audit",
+    "An exact saved-source repeat produces identical observations and audit outcomes"
+  ],
+  "cases": [
+    {"idcode": "12345679", "bypass_tx": "a596"},
+    {"idcode": "a5c36987", "bypass_tx": "005a"},
+    {"idcode": "0f0f0f0f", "bypass_tx": "ff81"}
+  ],
+  "clock_ns": 50,
+  "uart_bit_clocks": 64,
+  "limits": [
+    "Behavioral four-bit-IR, one-device TAP implements IDCODE and BYPASS only; synthetic IDs do not represent tested commercial devices",
+    "Host supplies TAP navigation and byte chunks; firmware does not discover chains, execute SVF, program flash or provide processor debugging",
+    "No target timing delays, SDF, voltage, signal-integrity or physical measurements",
+    "This bounded simulation does not establish full IEEE 1149.1 conformance or maximum frequency",
+    "Watchdog is disabled in this interactive fixture; STOP releases the controller outputs"
+  ]
+}

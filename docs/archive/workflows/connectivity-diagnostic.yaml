@@ -1,0 +1,109 @@
+# Private diagnostic only. This does not replace or waive the official precheck.
+# Bootstrap adapted from TinyTapeout/tt-gds-action/precheck at the pinned ref.
+name: connectivity diagnostic
+
+on:
+  workflow_dispatch:
+    inputs:
+      artifact_run_id:
+        description: GDS run whose tt_submission artifact should be checked
+        required: true
+        type: string
+      run_mode:
+        description: Geometric processing mode for this diagnostic
+        required: true
+        default: default
+        type: choice
+        options:
+          - default
+          - deep
+          - flat
+
+permissions:
+  contents: read
+  actions: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  diagnostic:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      PDK: ihp-sg13cmos5l
+      PDK_ROOT: /home/runner/pdk
+      QT_QPA_PLATFORM: offscreen
+      DIAGNOSTIC_RUN_MODE: ${{ inputs.run_mode }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/checkout@v6
+        with:
+          repository: TinyTapeout/tt-support-tools
+          ref: f6bf5c587fba4a4a8abd4c0a03234fccfbf6e61e
+          path: tt
+      - uses: actions/checkout@v6
+        with:
+          repository: TinyTapeout/tt-gds-action
+          ref: 3412659307918422f3f0727917cf9b499aaca588
+          path: build/gds-action
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: tt/precheck/requirements.txt
+      - name: Install pinned precheck dependencies and PDK
+        run: |
+          pip install -r tt/precheck/requirements.txt
+          bash build/gds-action/install_sg13cmos5l.sh
+      - name: Install Nix
+        uses: rikhuijzer/cache-install@c46c673b14b0780c6749d7a45f26ebc07c8c7388
+        with:
+          key: nix-connectivity-${{ hashFiles('tt/precheck/default.nix') }}
+          nix_file: tt/precheck/default.nix
+      - name: Build Nix packages
+        working-directory: tt/precheck
+        run: nix-build
+      - name: Generate public two-well fixtures
+        run: |
+          python experiments/ihp_well_spacing_fixture.py --library "$PDK_ROOT/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/gds/sg13cmos5l_stdcell.gds"
+      - name: Check original and candidate connectivity
+        run: |
+          nix-shell tt/precheck/default.nix --run 'bash tools/run_connectivity_regression.sh'
+      - name: Apply recorded diagnostic repair
+        run: |
+          python tools/patch_ihp_connectivity.py "$PDK_ROOT/ihp-sg13cmos5l/libs.tech/klayout/tech/drc/ihp-sg13cmos5l.drc" --evidence-dir build/connectivity-patch --run-mode "$DIAGNOSTIC_RUN_MODE"
+      - name: Download source submission
+        uses: actions/download-artifact@v7
+        with:
+          name: tt_submission
+          path: build/download
+          run-id: ${{ inputs.artifact_run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Run full precheck with candidate deck
+        timeout-minutes: 25
+        run: |
+          nix-shell tt/precheck/default.nix --run 'bash tools/run_diagnostic_precheck.sh' 2>&1 | tee build/diagnostic-precheck.log
+      - name: Record diagnostic scope
+        if: always()
+        run: |
+          echo 'This run uses a candidate connectivity repair and does not certify the official unmodified precheck.' >> "$GITHUB_STEP_SUMMARY"
+          if [ -f tt/precheck/reports/results.md ]; then
+            cat tt/precheck/reports/results.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Upload diagnostic evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: connectivity_diagnostic
+          path: |
+            build/ihp-well-spacing
+            build/connectivity-patch
+            build/diagnostic-precheck.log
+            build/diagnostic-layout.sha256
+            build/diagnostic-source-commit.txt
+            build/download/**/pdk.json
+            build/download/**/commit_id.json
+            build/download/**/info.yaml
+            tt/precheck/reports

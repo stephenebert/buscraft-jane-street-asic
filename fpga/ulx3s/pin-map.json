@@ -1,0 +1,325 @@
+{
+  "revision": "cc1817d28f9d111e109465ecef8577c49e9a100f",
+  "note": "Proposed signal assignment derived from PCB pads, vendor pinout and documented header-number convention; purchased board not inspected",
+  "signals": [
+    {
+      "signal": "loader_data[0]",
+      "board_net": "GP0",
+      "ball": "B11",
+      "header": "J1",
+      "schematic_female_angled_pin": 6,
+      "male_vertical_pin": 5,
+      "bank": "0",
+      "vendor_pin_function": "PT65A",
+      "direction": "input"
+    },
+    {
+      "signal": "loader_data[1]",
+      "board_net": "GN0",
+      "ball": "C11",
+      "header": "J1",
+      "schematic_female_angled_pin": 5,
+      "male_vertical_pin": 6,
+      "bank": "0",
+      "vendor_pin_function": "PT65B",
+      "direction": "input"
+    },
+    {
+      "signal": "loader_data[2]",
+      "board_net": "GP1",
+      "ball": "A10",
+      "header": "J1",
+      "schematic_female_angled_pin": 8,
+      "male_vertical_pin": 7,
+      "bank": "0",
+      "vendor_pin_function": "PT63A",
+      "direction": "input"
+    },
+    {
+      "signal": "loader_data[3]",
+      "board_net": "GN1",
+      "ball": "A11",
+      "header": "J1",
+      "schematic_female_angled_pin": 7,
+      "male_vertical_pin": 8,
+      "bank": "0",
+      "vendor_pin_function": "PT63B",
+      "direction": "input"
+    },
+    {
+      "signal": "loader_data[4]",
+      "board_net": "GP2",
+      "ball": "A9",
+      "header": "J1",
+      "schematic_female_angled_pin": 10,
+      "male_vertical_pin": 9,
+      "bank": "0",
+      "vendor_pin_function": "PT60A",
+      "direction": "input"
+    },
+    {
+      "signal": "loader_data[5]",
+      "board_net": "GN2",
+      "ball": "B10",
+      "header": "J1",
+      "schematic_female_angled_pin": 9,
+      "male_vertical_pin": 10,
+      "bank": "0",
+      "vendor_pin_function": "PT60B",
+      "direction": "input"
+    },
+    {
+      "signal": "loader_data[6]",
+      "board_net": "GP3",
+      "ball": "B9",
+      "header": "J1",
+      "schematic_female_angled_pin": 12,
+      "male_vertical_pin": 11,
+      "bank": "0",
+      "vendor_pin_function": "PT58A",
+      "direction": "input"
+    },
+    {
+      "signal": "loader_data[7]",
+      "board_net": "GN3",
+      "ball": "C10",
+      "header": "J1",
+      "schematic_female_angled_pin": 11,
+      "male_vertical_pin": 12,
+      "bank": "0",
+      "vendor_pin_function": "PT58B",
+      "direction": "input"
+    },
+    {
+      "signal": "loader_request",
+      "board_net": "GP4",
+      "ball": "A7",
+      "header": "J1",
+      "schematic_female_angled_pin": 14,
+      "male_vertical_pin": 13,
+      "bank": "0",
+      "vendor_pin_function": "PT18A",
+      "direction": "input"
+    },
+    {
+      "signal": "loader_command[0]",
+      "board_net": "GN4",
+      "ball": "A8",
+      "header": "J1",
+      "schematic_female_angled_pin": 13,
+      "male_vertical_pin": 14,
+      "bank": "0",
+      "vendor_pin_function": "PT18B",
+      "direction": "input"
+    },
+    {
+      "signal": "loader_command[1]",
+      "board_net": "GP5",
+      "ball": "C8",
+      "header": "J1",
+      "schematic_female_angled_pin": 16,
+      "male_vertical_pin": 15,
+      "bank": "0",
+      "vendor_pin_function": "PT15A",
+      "direction": "input"
+    },
+    {
+      "signal": "loader_acknowledge",
+      "board_net": "GN5",
+      "ball": "B8",
+      "header": "J1",
+      "schematic_female_angled_pin": 15,
+      "male_vertical_pin": 16,
+      "bank": "0",
+      "vendor_pin_function": "PT15B",
+      "direction": "output"
+    },
+    {
+      "signal": "status[0]",
+      "board_net": "GP6",
+      "ball": "C6",
+      "header": "J1",
+      "schematic_female_angled_pin": 18,
+      "male_vertical_pin": 17,
+      "bank": "0",
+      "vendor_pin_function": "PT11A",
+      "direction": "output"
+    },
+    {
+      "signal": "status[1]",
+      "board_net": "GN6",
+      "ball": "C7",
+      "header": "J1",
+      "schematic_female_angled_pin": 17,
+      "male_vertical_pin": 18,
+      "bank": "0",
+      "vendor_pin_function": "PT11B",
+      "direction": "output"
+    },
+    {
+      "signal": "status[2]",
+      "board_net": "GP7",
+      "ball": "A6",
+      "header": "J1",
+      "schematic_female_angled_pin": 24,
+      "male_vertical_pin": 23,
+      "bank": "0",
+      "vendor_pin_function": "PT4A",
+      "direction": "output"
+    },
+    {
+      "signal": "status[3]",
+      "board_net": "GN7",
+      "ball": "B6",
+      "header": "J1",
+      "schematic_female_angled_pin": 23,
+      "male_vertical_pin": 24,
+      "bank": "0",
+      "vendor_pin_function": "PT4B",
+      "direction": "output"
+    },
+    {
+      "signal": "status[4]",
+      "board_net": "GP8",
+      "ball": "A4",
+      "header": "J1",
+      "schematic_female_angled_pin": 26,
+      "male_vertical_pin": 25,
+      "bank": "7",
+      "vendor_pin_function": "PL11A",
+      "direction": "output"
+    },
+    {
+      "signal": "status[5]",
+      "board_net": "GN8",
+      "ball": "A5",
+      "header": "J1",
+      "schematic_female_angled_pin": 25,
+      "male_vertical_pin": 26,
+      "bank": "7",
+      "vendor_pin_function": "PL11B",
+      "direction": "output"
+    },
+    {
+      "signal": "status[6]",
+      "board_net": "GP9",
+      "ball": "A2",
+      "header": "J1",
+      "schematic_female_angled_pin": 28,
+      "male_vertical_pin": 27,
+      "bank": "7",
+      "vendor_pin_function": "PL35A",
+      "direction": "output"
+    },
+    {
+      "signal": "status[7]",
+      "board_net": "GN9",
+      "ball": "B1",
+      "header": "J1",
+      "schematic_female_angled_pin": 27,
+      "male_vertical_pin": 28,
+      "bank": "7",
+      "vendor_pin_function": "PL35B",
+      "direction": "output"
+    },
+    {
+      "signal": "reset_n",
+      "board_net": "GP10",
+      "ball": "C4",
+      "header": "J1",
+      "schematic_female_angled_pin": 30,
+      "male_vertical_pin": 29,
+      "bank": "7",
+      "vendor_pin_function": "PL14A",
+      "direction": "input"
+    },
+    {
+      "signal": "clock_probe",
+      "board_net": "GN10",
+      "ball": "B4",
+      "header": "J1",
+      "schematic_female_angled_pin": 29,
+      "male_vertical_pin": 30,
+      "bank": "7",
+      "vendor_pin_function": "PL14B",
+      "direction": "output"
+    },
+    {
+      "signal": "sda",
+      "board_net": "GP18",
+      "ball": "H18",
+      "header": "J2",
+      "schematic_female_angled_pin": 14,
+      "male_vertical_pin": 13,
+      "bank": "2",
+      "vendor_pin_function": "PR20A",
+      "direction": "inout"
+    },
+    {
+      "signal": "scl",
+      "board_net": "GN18",
+      "ball": "H17",
+      "header": "J2",
+      "schematic_female_angled_pin": 13,
+      "male_vertical_pin": 14,
+      "bank": "2",
+      "vendor_pin_function": "PR20B",
+      "direction": "inout"
+    },
+    {
+      "signal": "clk25",
+      "ball": "G2",
+      "board_net": "CLK_25MHz",
+      "direction": "input",
+      "bank": "6",
+      "vendor_pin_function": "PL47A"
+    },
+    {
+      "signal": "wifi_en",
+      "ball": "J5",
+      "board_net": "WIFI_EN",
+      "direction": "output",
+      "bank": "6",
+      "constant": 0,
+      "vendor_pin_function": "PL50B"
+    },
+    {
+      "signal": "sdram_clk",
+      "ball": "F19",
+      "board_net": "SDRAM_CLK",
+      "direction": "output",
+      "bank": "2",
+      "constant": 0,
+      "vendor_pin_function": "PR38B"
+    },
+    {
+      "signal": "sdram_cke",
+      "ball": "F20",
+      "board_net": "SDRAM_CKE",
+      "direction": "output",
+      "bank": "2",
+      "constant": 0,
+      "vendor_pin_function": "PR38C"
+    },
+    {
+      "signal": "sdram_csn",
+      "ball": "P20",
+      "board_net": "SDRAM_nCS",
+      "direction": "output",
+      "bank": "3",
+      "constant": 1,
+      "vendor_pin_function": "PR86A"
+    },
+    {
+      "signal": "shutdown",
+      "ball": "G16",
+      "board_net": "SHUTDOWN",
+      "direction": "output",
+      "bank": "2",
+      "vendor_pin_function": "PR17C",
+      "constant": 0
+    }
+  ],
+  "board": "ULX3S v3.1.7, LFE5U-85F-6BG381C",
+  "scope": "Engineering pin assignment verified against pinned source, not an inspected physical board. Verify revision, connector orientation, voltage selector and continuity before wiring."
+}

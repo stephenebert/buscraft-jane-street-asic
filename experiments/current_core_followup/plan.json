@@ -1,0 +1,116 @@
+{
+  "schema": "buscraft-current-core-followup-plan-v1",
+  "frozen_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "core_sha256": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5",
+  "transitions": 512,
+  "pass_marker": "PASS followup RX transfer cases 512",
+  "control_cases": 20,
+  "control_marker": "PASS followup control cases 20",
+  "testbench": {
+    "path": "followup_tb.v",
+    "top": "current_core_followup_tb",
+    "sha256": "8711fa33fcb728e5c85bc7ba88838627b32381b24542c8bb6416cbe15f3484f3"
+  },
+  "property": {
+    "path": "watchdog_disabled.vh",
+    "sha256": "62273d79a76c14e746fee38f34688d76f34ffc0cd7366d28f164e4db58ff7c17"
+  },
+  "mutations": [
+    {
+      "name": "mutant-watchdog-wrap",
+      "changes": [
+        {
+          "old": "if (watchdog != 0) watchdog <= watchdog - 1'b1;",
+          "new": "watchdog <= watchdog - 1'b1;",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "mutant-tx-from-pc-strobe",
+      "changes": [
+        {
+          "old": "if (write_tx) shift_register <= host_data;",
+          "new": "if (write_pc) shift_register <= host_data;",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "mutant-pc-from-count-strobe",
+      "changes": [
+        {
+          "old": "if (write_pc) pc <= {1'b0, host_data[6:0]};",
+          "new": "if (write_count) pc <= {1'b0, host_data[6:0]};",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "mutant-count-from-tx-strobe",
+      "changes": [
+        {
+          "old": "if (write_count) loop_counter <= host_data;",
+          "new": "if (write_tx) loop_counter <= host_data;",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "mutant-active-program-data",
+      "changes": [
+        {
+          "old": "if (rst_n && enable && !running && program_write)",
+          "new": "if (rst_n && enable && program_write)",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "mutant-active-program-valid",
+      "changes": [
+        {
+          "old": "if (program_write && !running)",
+          "new": "if (program_write)",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "mutant-rx-copy-swap",
+      "changes": [
+        {
+          "old": "else shift_register <= received;",
+          "new": "else shift_register <= {received[7:4],received[1],received[2],received[3],received[0]};",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "mutant-rx-reverse-swap",
+      "changes": [
+        {
+          "old": "shift_register <= {received[0], received[1],\n                                            received[2], received[3], received[4],\n                                            received[5], received[6], received[7]};",
+          "new": "shift_register <= {received[0], received[3],\n                                            received[2], received[1], received[4],\n                                            received[5], received[6], received[7]};",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "rx_transfer_cases": 512,
+    "watchdog_zero_controls": 6,
+    "individual_host_strobe_controls": 6,
+    "active_program_write_controls": 4,
+    "stopped_readback_checks": 4,
+    "control_cases": 20
+  },
+  "limits": [
+    "Additive finite checks on constructed core states; not exhaustive state space or reset reachability.",
+    "Six watchdog-zero controls include an explicit LIMIT rearming exception; the property excludes only a LIMIT that actually executes.",
+    "The proof checks a universal binary one-step preservation property, not arbitrary program termination, loader behavior or physical timing.",
+    "Four of the twenty controls are combinational readback observations after constructing a stopped state.",
+    "Functional simulation without SDF; the 10 ns clock is scheduling only, not frequency qualification.",
+    "No production RTL change; previous instruction and formal evidence remains unchanged."
+  ]
+}

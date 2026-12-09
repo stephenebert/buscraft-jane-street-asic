@@ -1,0 +1,50 @@
+{
+  "schema": "hosted-review-package-verification-v1",
+  "status": "passed",
+  "documentation_commit": "2f9260705b3db7ea6513376fa5f3ed7811257e54",
+  "hosted_build_commit": "5e537ad857f2fd96554e14f0e3de3108ee21ecc8",
+  "engineering_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "run_id": 38198023828,
+  "release": {
+    "id": 410101400,
+    "tag": "hosted-flex-v3-38198023828-1",
+    "draft": true,
+    "repository": "stephenebert/protocol-emulator-submission",
+    "original_assets_unchanged": true
+  },
+  "supplement": {
+    "name": "hosted-review-supplement.zip",
+    "asset_id": 633067232,
+    "bytes": 3725095,
+    "sha256": "a1219008e7d62b7b1b9ea6b095a42dfcb735eed8feab04532b75af3c661cf5be",
+    "files": 64,
+    "zip_round_trip_verified": true,
+    "downloaded_bytes_verified": true
+  },
+  "restoration": {
+    "fresh_directory": true,
+    "manifest_verified": true,
+    "manifest_files": 63,
+    "shipped_command_passed": true,
+    "python_dependencies": "Standard library only; packaged auditor dependency closure.",
+    "archive_source": "Previously hash-verified archive supplied as a local hard link; no evidence bytes changed.",
+    "audit_record": "results/hosted_flex_v3_packet_restore.json",
+    "audit_record_sha256": "d6197ac6d1555e3d3e6e117da0c6b68dfd34d938ee8ef70f271d0b76b6ffebb8",
+    "physical_checks": 28,
+    "official_prechecks": 9,
+    "functional_gate_tests": 5,
+    "new_build_or_simulation": false
+  },
+  "controls": {
+    "both_repositories_private_verified": true,
+    "submission_actions_disabled_verified": true,
+    "spending_limit_changed": false,
+    "production_rtl_changed": false,
+    "engineering_baseline_changed": false
+  },
+  "limits": [
+    "No SDF simulation, board or silicon measurements.",
+    "The gate input file was not archived; its identity relies on the archived in-run measurement and copy/compile log.",
+    "API receipts and console logs are saved observations, not a new query or independent rerun."
+  ]
+}

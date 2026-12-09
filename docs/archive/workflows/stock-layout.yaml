@@ -1,0 +1,7 @@
+name: Stock Tiny Tapeout layout
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  layout:
+    uses: ./.github/workflows/gds.yaml

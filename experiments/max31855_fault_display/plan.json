@@ -1,0 +1,32 @@
+{
+  "schema": "max31855-fault-display-acceptance-v1",
+  "scope": "Opt-in specialized userspace example; unchanged driver, guest, fixture and frozen RTL",
+  "policy": "Retain raw32bit hex in every row. Decode flags before shifting temperatures. Suppress both numbers on faults or malformed frames. ambient UNQUALIFIED is a conservative display policy, not a physical invalidity claim.",
+  "datasheet": "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX31855.pdf",
+  "datasheet_revision": "Rev 5; Tables 2 and 3, page 10",
+  "actual_linux_profiles": {
+    "room": "MX_DISPLAY raw=01941400 status=OK faults=NONE issue=NONE thermocouple_mC=25250.0000 ambient_mC=20000.0000",
+    "negative": "MX_DISPLAY raw=ff5c1400 status=OK faults=NONE issue=NONE thermocouple_mC=-10250.0000 ambient_mC=20000.0000",
+    "hot": "MX_DISPLAY raw=4e205500 status=OK faults=NONE issue=NONE thermocouple_mC=1250000.0000 ambient_mC=85000.0000",
+    "cold": "MX_DISPLAY raw=f060f7f0 status=OK faults=NONE issue=NONE thermocouple_mC=-250000.0000 ambient_mC=-8062.5000",
+    "zero": "MX_DISPLAY raw=00000000 status=OK faults=NONE issue=NONE thermocouple_mC=0.0000 ambient_mC=0.0000",
+    "open": "MX_DISPLAY raw=01951401 status=FAULT faults=OPEN_CIRCUIT issue=NONE thermocouple_mC=INVALID ambient_mC=UNQUALIFIED",
+    "short_ground": "MX_DISPLAY raw=01951402 status=FAULT faults=SHORT_TO_GND issue=NONE thermocouple_mC=INVALID ambient_mC=UNQUALIFIED",
+    "short_supply": "MX_DISPLAY raw=01951404 status=FAULT faults=SHORT_TO_VCC issue=NONE thermocouple_mC=INVALID ambient_mC=UNQUALIFIED"
+  },
+  "extra_decoder_controls": {
+    "80008000": "MX_DISPLAY raw=80008000 status=OK faults=NONE issue=NONE thermocouple_mC=-2048000.0000 ambient_mC=-128000.0000",
+    "7ffc7ff0": "MX_DISPLAY raw=7ffc7ff0 status=OK faults=NONE issue=NONE thermocouple_mC=2047750.0000 ambient_mC=127937.5000",
+    "fffcfff0": "MX_DISPLAY raw=fffcfff0 status=OK faults=NONE issue=NONE thermocouple_mC=-250.0000 ambient_mC=-62.5000",
+    "00040010": "MX_DISPLAY raw=00040010 status=OK faults=NONE issue=NONE thermocouple_mC=250.0000 ambient_mC=62.5000",
+    "01971400": "MX_DISPLAY raw=01971400 status=INVALID_FRAME faults=NONE issue=RESERVED_BITS|FAULT_MISMATCH thermocouple_mC=INVALID ambient_mC=INVALID_FRAME",
+    "01961400": "MX_DISPLAY raw=01961400 status=INVALID_FRAME faults=NONE issue=RESERVED_BITS thermocouple_mC=INVALID ambient_mC=INVALID_FRAME",
+    "01941408": "MX_DISPLAY raw=01941408 status=INVALID_FRAME faults=NONE issue=RESERVED_BITS thermocouple_mC=INVALID ambient_mC=INVALID_FRAME",
+    "0195140f": "MX_DISPLAY raw=0195140f status=INVALID_FRAME faults=OPEN_CIRCUIT|SHORT_TO_GND|SHORT_TO_VCC issue=RESERVED_BITS thermocouple_mC=INVALID ambient_mC=INVALID_FRAME"
+  },
+  "status_matrix": "All16 D16/detail combinations at fixed temperature fields, including all7 nonempty fault-label subsets; D16 must equal Boolean(detail).",
+  "metadata_rejections": ["other_device", "max6675_layout", "timestamp_enabled", "missing_channel", "reversed_index", "wrong_name", "wrong_generic", "wrong_endian", "unsigned", "wrong_storage", "wrong_bits", "wrong_shift", "wrong_mask", "generic_ambient_scale", "nan_scale", "offset"],
+  "bad_scan_lengths": [0, 1, 2, 3, 5, 8],
+  "generic_examples": "Original generic and separately scale-repaired utility binary/source bytes remain unchanged. Specialized validation rejects other devices before writes.",
+  "limits": ["Only original8profiles are full Linux/RTL executions; malformed/combined/extreme controls are compiled application tests", "Representable bit extremes are decoder tests, not qualified physical sensor ranges", "Artificial fixed frames; no analog sensor, board, SDF or silicon measurement"]
+}

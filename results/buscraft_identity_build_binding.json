@@ -1,0 +1,150 @@
+{
+  "archive": {
+    "bytes": 121506187,
+    "name": "buscraft-identity-evidence.tar.gz",
+    "sha256": "a9fb892fc0a40366b93d583e83296fb099a6b44a21f9b75cce468e427cc5eefe"
+  },
+  "frozen_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "limits": [
+    "Local pinned tools; not a newly executed hosted workflow.",
+    "Extracted timing uses three cell PVT corners and nominal RC with block I/O budgets.",
+    "Gate simulations are functional without SDF. No board, package or silicon measurements.",
+    "Sequence gate coverage is 16 representative frames, not the complete RTL matrix.",
+    "Qualification does not promote the candidate or migrate production adapters."
+  ],
+  "members": {
+    "config": {
+      "archive_member": "candidate/build/bringup-candidate-20261030-01/physical-full-01/input/config.json",
+      "bytes": 1554,
+      "content": {
+        "BOTTOM_MARGIN_MULT": 1,
+        "CLOCK_PERIOD": 25,
+        "CLOCK_PORT": "clk",
+        "CTS_DISTANCE_BETWEEN_BUFFERS": 100,
+        "CTS_SINK_CLUSTERING_SIZE": 8,
+        "DESIGN_NAME": "tt_um_stephen_ebert_flex",
+        "DESIGN_REPAIR_BUFFER_OUTPUT_PORTS": 0,
+        "DIE_AREA": "0 0 1289.28 710.64",
+        "FP_DEF_TEMPLATE": "/assets/tt/tech/ihp-sg13cmos5l/def/tt_block_6x4_pgvdd.def",
+        "FP_IO_HLENGTH": 2,
+        "FP_IO_VLENGTH": 2,
+        "FP_PDN_MULTILAYER": 0,
+        "FP_PDN_VPITCH": 50.0,
+        "FP_PDN_VWIDTH": 2.1,
+        "FP_SIZING": "absolute",
+        "GND_PIN": "VGND",
+        "GRT_ALLOW_CONGESTION": 1,
+        "GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH": 250,
+        "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.15,
+        "GRT_RESIZER_SETUP_SLACK_MARGIN": 2.0,
+        "IO_DELAY_CONSTRAINT": 40.0,
+        "LEFT_MARGIN_MULT": 6,
+        "LINTER_INCLUDE_PDK_MODELS": 1,
+        "MAGIC_DEF_LABELS": 0,
+        "MAGIC_WRITE_LEF_PINONLY": 1,
+        "OPENROAD_THREADS": 4,
+        "PL_RESIZER_HOLD_SLACK_MARGIN": 0.1,
+        "PL_RESIZER_SETUP_SLACK_MARGIN": 2.0,
+        "PL_TARGET_DENSITY_PCT": 60,
+        "RIGHT_MARGIN_MULT": 6,
+        "RT_MAX_LAYER": "Metal4",
+        "RUN_CTS": 1,
+        "RUN_KLAYOUT_DRC": 0,
+        "RUN_KLAYOUT_XOR": 0,
+        "RUN_LINTER": 1,
+        "RUN_POST_GRT_DESIGN_REPAIR": true,
+        "RUN_POST_GRT_RESIZER_TIMING": true,
+        "TOP_MARGIN_MULT": 1,
+        "VDD_PIN": "VPWR",
+        "VERILOG_FILES": [
+          "/input/flex_core.v",
+          "/input/flex_loader.v",
+          "/input/flex_top.v"
+        ],
+        "meta": {
+          "flow": "Classic",
+          "substituting_steps": [
+            [
+              "OpenROAD.RepairDesignPostGRT",
+              null
+            ],
+            [
+              "+OpenROAD.RepairAntennas",
+              "OpenROAD.RepairDesignPostGRT"
+            ]
+          ]
+        }
+      },
+      "sha256": "549bff418ea80b4f3c69bb010668703fb5cdfb2fba4211a6ed07f600b56d856f"
+    },
+    "metadata": {
+      "archive_member": "candidate/build/bringup-candidate-20261030-01/physical-precheck-01/input/info.yaml",
+      "bytes": 1341,
+      "content": {
+        "pinout": {
+          "ui[0]": "LOAD_REQUEST",
+          "ui[1]": "LOAD_COMMAND0",
+          "ui[2]": "LOAD_COMMAND1",
+          "ui[3]": "LOAD_ENGINE",
+          "ui[4]": "LOAD_NIBBLE0",
+          "ui[5]": "LOAD_NIBBLE1",
+          "ui[6]": "LOAD_NIBBLE2",
+          "ui[7]": "LOAD_NIBBLE3",
+          "uio[0]": "CONFIGURABLE_PROTOCOL_PIN0",
+          "uio[1]": "CONFIGURABLE_PROTOCOL_PIN1",
+          "uio[2]": "CONFIGURABLE_PROTOCOL_PIN2",
+          "uio[3]": "CONFIGURABLE_PROTOCOL_PIN3",
+          "uio[4]": "CONFIGURABLE_PROTOCOL_PIN4",
+          "uio[5]": "CONFIGURABLE_PROTOCOL_PIN5",
+          "uio[6]": "CONFIGURABLE_PROTOCOL_PIN6",
+          "uio[7]": "CONFIGURABLE_PROTOCOL_PIN7",
+          "uo[0]": "LOAD_ACK",
+          "uo[1]": "READ_DATA0",
+          "uo[2]": "READ_DATA1",
+          "uo[3]": "READ_DATA2",
+          "uo[4]": "READ_DATA3",
+          "uo[5]": "SELECTED_RUNNING",
+          "uo[6]": "SELECTED_DONE_OR_PAUSED",
+          "uo[7]": "SELECTED_ERROR"
+        },
+        "project": {
+          "author": "Stephen Ebert",
+          "clock_hz": 40000000,
+          "description": "Two programmable engines with byte operations, loader identity, stopped instruction readback and configurable protocol pins.",
+          "language": "Verilog",
+          "source_files": [
+            "flex_core.v",
+            "flex_loader.v",
+            "flex_top.v"
+          ],
+          "tiles": "6x4",
+          "title": "Buscraft identity and instruction readback candidate",
+          "top_module": "tt_um_stephen_ebert_flex"
+        },
+        "yaml_version": 6
+      },
+      "sha256": "68514234105b89a5675a5aa76ff40bd4a68c40c3d352e862f3e853ce56d96ccf"
+    },
+    "physical_audit": {
+      "archive_member": "candidate/build/bringup-candidate-20261030-01/physical-full-audit-01/report.json",
+      "bytes": 57042,
+      "sha256": "3ff5af22b1f123447c67dd1e763787636e98b1ead56d02111abafbef7745f32d"
+    },
+    "qualification": {
+      "archive_member": "candidate/build/bringup-candidate-20261030-01/qualification-01.json",
+      "bytes": 2737,
+      "sha256": "9cddb3952ddbf778ee9d57d951da0f339498e6c088ad4427af0d1e6cf68747ee"
+    }
+  },
+  "physical_audit_sha256": "3ff5af22b1f123447c67dd1e763787636e98b1ead56d02111abafbef7745f32d",
+  "physical_manifest": {
+    "path": "results/buscraft_identity_evidence_manifest.json",
+    "sha256": "ceed03e8ae50e8c06911b2ca0e27d1a32b4b9463f85e0da2bea08f3909518ea3"
+  },
+  "physical_record": {
+    "path": "experiments/identity_physical/qualification_receipt.json",
+    "sha256": "9c9f59097fd6809994fe2bf0cf2d8b2c0d9e56bd7bf33b35cd61550719366984"
+  },
+  "qualification_report_sha256": "9cddb3952ddbf778ee9d57d951da0f339498e6c088ad4427af0d1e6cf68747ee",
+  "schema": "buscraft-identity-build-reference-v1"
+}

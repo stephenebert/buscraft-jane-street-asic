@@ -1,0 +1,82 @@
+{
+  "schema": "debugging-advantage-feasibility-v1",
+  "observed_at_utc": "2026-10-03T05:37:27.447253+00:00",
+  "user_local_date": "2026-10-02",
+  "baseline_commit": "c0b592b77916344de1767778f2096391176c29a4",
+  "status": "source_review_complete_no_new_comparative_trial_justified",
+  "request": "Investigate whether a practical debugging advantage over the capable comparators can be established.",
+  "source_sha256": {
+    "tools/live_eeprom_session.py": "9d10144269463edee53c97ae848c40e8e042826f1f6c737c07e968098449dd01",
+    "test/test_live_eeprom_session.py": "469754fac5e9b7a09df8f27b446ff3e97a76765adda81fb47e9dcf3ad338b2ba",
+    "experiments/eeprom_breakpoint.py": "b3e786b8df36efbb1b5d49f4614369cce2cc2a8e571ae20082d39069569545d3",
+    "test/test_eeprom_breakpoint.py": "687c60a83d871fa8489ef5e1db0874b429bba03e9a56f33682e202e22e2789c8",
+    "experiments/mcp23017_effect_model.py": "c69b362c7ae5cedd269dd3a4f467cb474e8edfde9aa1fe83edbe8a89ec99a1a6",
+    "test/test_mcp23017_effect_integration.py": "a2ffff766e0741bab414a65931abbce9842548c4f6c57b1dee17560d7c427c99",
+    "docs/live-debugging-pilot-plan.md": "95bd01f289b33862dde518fb80bd1f1ef4f2f9a0d05f67d39824151e60e234e3",
+    "docs/live-debugging-pilot-review.md": "95be98065aa1f09339f1b4e250d3751ba30d18d09e78098eb73d8f6ebb887b10",
+    "docs/diagnostic-pilot-review.md": "fd5d29d58f1bc5cbcc5955d2fdf478112e09ebc4053c0758cc3dc8fd91d3353d",
+    "docs/spi-capability-review.md": "5a9673be42c954608f7a5df54df64c9c0448cba62a60361000cb183b6368bdb7",
+    "docs/spi-g6-capability-review.md": "88fb937ca39f90540d5d5d5ed2654c264f867e87e83ea2fe3394ab87b4fdcf04",
+    "docs/semantic-breakpoint-distinction.md": "6249a03add84f91d82e2092bdeb8e506f669b4f22b4977b7d28b5468ef6ac37d",
+    "results/live_debugging_pilot.json": "fd6810570adc853a9fab71d1fd5a536d53402f3992e4a70a1402369a1b0993c4",
+    "results/diagnostic_pilot.json": "ec0a8cab029cfa3490ea1e245096c9354cc523c786cae850433cadb8a059922a",
+    "results/mcp23017_effect_breakpoint.json": "a6c26054db84fb15fc678b1bcb75ad06a51fd8ba071f8bd4434660cf3089f551"
+  },
+  "scope_correction": "Prior outcomes concern capable in-house comparators sharing the engine and safety machinery, not measured off-the-shelf product setup or convenience.",
+  "mechanism_findings": {
+    "generic_equivalent_option": "--arm generic --hold disagreement",
+    "treatment_equivalent_option": "--arm semantic --hold disagreement",
+    "shared_fixture_methods": [
+      "should_pause",
+      "observation",
+      "choose",
+      "respond"
+    ],
+    "shared_mediation_methods": [
+      "EepromSession.authorize",
+      "EepromSession.mark_launched"
+    ],
+    "distinction": "The arm chooses a default hold predicate and is retained as metadata. Explicit disagreement configuration enters the same reviewed behavior path.",
+    "limit": "Source inspection, not formal execution equivalence, a new simulation, or a human effort measurement."
+  },
+  "hypotheses": [
+    {
+      "question": "Higher live diagnostic accuracy or fewer restarts",
+      "decision": "Do not repeat current pilot; comparator already exposes equivalent mechanism."
+    },
+    {
+      "question": "Less effort implementing a new device adapter",
+      "decision": "Unmeasured; current device-specific session classes do not establish reusable public adapter savings."
+    },
+    {
+      "question": "Better firmware-fix versus chip-limit decisions",
+      "decision": "Useful existing evidence, but conventional dependency reasoning already predicted the synthetic bound; no new comparative trial justified."
+    }
+  ],
+  "external_primary_documentation": [
+    {
+      "url": "https://renode.readthedocs.io/en/latest/basic/using-python.html",
+      "purpose": "Check native programmable peripheral/hook facilities that a fair comparator must be allowed."
+    },
+    {
+      "url": "https://renode.readthedocs.io/en/latest/advanced/writing-peripherals.html",
+      "purpose": "Check model/register framework; no executed Renode port or usability result claimed."
+    }
+  ],
+  "prior_ties_preserved": true,
+  "new_participants": 0,
+  "new_simulations": 0,
+  "human_productivity_measured": false,
+  "external_product_benchmark_run": false,
+  "new_adapter_or_asic_implementation": false,
+  "parts_or_hardware_accessed": false,
+  "protected_files_unchanged": 70,
+  "prior_result_records_unchanged": 102,
+  "next_gate": "Only consider one frozen adapter study if an actual reusable integration and independently capable ordinary API expose a concrete setup-work difference. Permit equivalent callbacks and preserve ties; do not weaken the comparator.",
+  "assessment": {
+    "path": "docs/debugging-advantage-feasibility.md",
+    "sha256": "0762f8164c9956e34a27e7a3de352fe0d6e66430ba38a8b7162c2a496c7189bf"
+  },
+  "published": false,
+  "pushed": false
+}

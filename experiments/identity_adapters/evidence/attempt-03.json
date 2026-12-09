@@ -1,0 +1,127 @@
+{
+  "schema": "identity-production-adapters-v1",
+  "status": "failed",
+  "sources": {
+    "src/flex_core.v": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5",
+    "src/flex_loader.v": "6767da25c2a206116e5a3894d1fddc0edfca32e678a60ac2886901ccc2e3e117",
+    "src/flex_top.v": "5b23fa519bdc061b959e2396bd9f692ce8db9b7269a8c497ba1487e496d4192f",
+    "demo/asic-startup/startup.py": "915bacdadbeb457017a4f452711fbe5c969a00a83d96fe44b1e2180e7c0399fe",
+    "demo/asic-bringup/loader.py": "3b82675d177879a681b7ebc407eaf8c3ad202f9a77963c4115fbdde079758a78",
+    "demo/asic-bringup/continuous.py": "0999071321d828f2de28a0c0b82e5cc6f60b5d05821790ba2a94e82083c080f9",
+    "demo/asic-bringup/clock_profiles.py": "38ce04033e4916c60755e4d5344f3f1db7f58e064854b68fc10c9913a0cb92c3",
+    "demo/asic-bringup/diagnostic_host.py": "85f45fc4b937114dbc3defea477f5cc28a3a1d59a77e55a4a2df8c8286430a17",
+    "demo/asic-bringup/flex_host.py": "6cae2b8b1718c243f259a4269f31d7a76fd6589bad7b070f5c830e50504f8a0d",
+    "demo/asic-bringup/routing_host.py": "71fa9dba2ad3a6625b4809dfbada7e466a4ee0cb0aeb8460bebb543780967f58",
+    "experiments/linux_host_bridge/host.py": "38450e1b9a1b4ac423c83ef2ba3551877989109a95384f2e788cd86fb4d955ee",
+    "experiments/identity_adapters/client.py": "f15ccb27e5bfae6b80763cce960193fcf4a5c838e80c6cdc6c6724688e45d13a",
+    "experiments/identity_adapters/bridge.v": "296e8ba9fa0d5a8fae3b29cad54ad49636d408daca86e6237aa69d3232238d27",
+    "experiments/identity_adapters/run.py": "265e7ed0fb9c1e72ad0c251489935b09c7efdaa2dee3c178bb75797441d11e03",
+    "experiments/identity_adapters/PLAN.md": "8baefe38b72c52ebf8dd5850d083a79c648ac0e20313f3244c4bb22e0dc159d0",
+    "experiments/identity_host/run.py": "75ba43fb4eace0fca5cafac3433e5d3069df23bb63a0934d22539ce7946b4c93",
+    "experiments/identity_micropython/run.py": "345b03382394117fdbb1a3e50eac94064cbb38cb69d7395aa338b6238de88c8b",
+    "tools/diagnostic_upload.py": "ff2521c7d4cf6c2032a9b6d6c66d4f0623aaa0ace5eb91fe25d57b08a560db01",
+    "tools/program_upload.py": "1c8b69dc6723401d035ff3efd78556dcbf580023d33ca8775be7cd10e9e56ab3",
+    "tools/protocol_program.py": "9c4afc98f5239593de2d045d1b4675b4014be11642ba1d38d8c12bd47278542b",
+    "tools/hardware_profile.py": "fa6df3060dad22474fe3a9cba044c366cb84d3b69b14bb64cba8c309e9945f91",
+    "test/test_controller_diagnostic.py": "ca9ab115e3fef8893bd2c5157788d81cdfe58b48755a83859e4a74e4988a18c0",
+    "test/test_linux_host_diagnostic.py": "4ff8c400efded645a5e0297b80e07c758c083ecaadc7d6a66e59e748e97675a9"
+  },
+  "tools": {
+    "bin/iverilog": "8de905f21f15a875807196b7bd7a29dfc6f5250aa90696e40850370da1677ffd",
+    "bin/vvp": "0be7cf5374b78d3e8c8044338b3a2b4998f66c07cf8f6075e623b1e0001f596d",
+    "libexec/iverilog": "9a03f8f4978256f7155e69a5d96a94a018a2f93084db15e8d819bd0c1f82eef9",
+    "libexec/vvp": "5db693fa4ee7be86480f3dc06e4ac290c4b47309ae708bbdc0d6282ce3b7f321"
+  },
+  "scope": "Actual production board adapter methods with SDK-shaped facade and public-pin RTL. No SDK internals, physical board, electrical, wall-clock upload latency or PWM qualification.",
+  "baseline_sources": {
+    "revision": "9c9ca33e41893ab51810c647d0118c54be37b3cf",
+    "sha256": {
+      "flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+      "flex_core.v": "ac574a7a398fe23e1d275e266706a111628ce7dc7665e4f739ff42d31acedb39",
+      "flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46"
+    }
+  },
+  "frozen_sources": {
+    "revision": "39baefd6d366a2acd9d109141b951e8599530738",
+    "sha256": {
+      "flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+      "flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+      "flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46"
+    }
+  },
+  "cpython": {
+    "status": "passed",
+    "cases": [
+      "manual_verified_engine0_3_words",
+      "manual_verified_engine1_128_words",
+      "paused_readback_refused",
+      "clear_invalidates_start_authorization",
+      "corrupt_upload_refused_peer_preserved_then_explicit_close",
+      "ownership_loss_releases_without_global_reset",
+      "continuous_reset_handover_verified_arm_event_finish",
+      "continuous_peer_corruption_never_starts",
+      "explicit_40mhz_contract_verified_arm_event_finish"
+    ],
+    "initial_free": null,
+    "final_free": null,
+    "stats": {
+      "starts": 6,
+      "writes": 311,
+      "corruptions": 2
+    },
+    "command": [
+      "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+      "-u",
+      "experiments/identity_adapters/client.py"
+    ],
+    "elapsed_seconds": 11.91216025
+  },
+  "baseline": {
+    "status": "passed",
+    "cases": [
+      "old_hardware_refused_before_writes",
+      "explicit_legacy_upload_starts"
+    ],
+    "initial_free": null,
+    "final_free": null,
+    "stats": {
+      "starts": 1,
+      "writes": 7,
+      "corruptions": 0
+    },
+    "command": [
+      "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+      "-u",
+      "experiments/identity_adapters/client.py",
+      "old"
+    ],
+    "elapsed_seconds": 0.05900916699999925
+  },
+  "frozen": {
+    "status": "passed",
+    "cases": [
+      "old_hardware_refused_before_writes",
+      "explicit_legacy_upload_starts"
+    ],
+    "initial_free": null,
+    "final_free": null,
+    "stats": {
+      "starts": 1,
+      "writes": 7,
+      "corruptions": 0
+    },
+    "command": [
+      "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+      "-u",
+      "experiments/identity_adapters/client.py",
+      "old"
+    ],
+    "elapsed_seconds": 0.0593620829999999
+  },
+  "micropython_runtime": {
+    "image": "sha256:98961383f16613376b697650e444095510b8b00dfe95179e8ab6a314991ebe8b",
+    "binary_sha256": "289fea435e23c025598b4983ea19d2962a0cdab916d853b8ddeb1cf0c03dd9d8",
+    "heap_bytes": 131072
+  },
+  "error": "RuntimeError('adapter client exited before result: 1')"
+}

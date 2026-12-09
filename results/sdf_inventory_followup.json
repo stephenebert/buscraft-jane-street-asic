@@ -1,0 +1,89 @@
+{
+  "archive": {
+    "bytes": 25786,
+    "path": "results/sdf_inventory_followup_evidence.tar.gz",
+    "sha256": "0ca1987257e5063bcf874f52fe14d295ab130c603cabc7b69453b6ba3757efac"
+  },
+  "auditor_sources": [
+    "audit.py",
+    "run.py",
+    "verify.py",
+    "regressions.py",
+    "package_followup.py",
+    "README.md"
+  ],
+  "engineering_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "files": {
+    "LICENSE-project": {
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "auditor/README.md": {
+      "bytes": 4852,
+      "sha256": "39bd2dfa0c8084a1d3ce378fc7610ed334e54e2bed0b51e254decc64a4b7f2bf"
+    },
+    "auditor/audit.py": {
+      "bytes": 15971,
+      "sha256": "23b42cd0a440b3b27528b3f5b6d8518fd240930fc7ecdf530a6c85ee4f129cf4"
+    },
+    "auditor/package_followup.py": {
+      "bytes": 4218,
+      "sha256": "42c60da1f9aa9af6386db06905692d2396b7ba8b9b0c86b3492ad61a420c1983"
+    },
+    "auditor/regressions.py": {
+      "bytes": 6179,
+      "sha256": "ea1bd6fb2bb4b06e6ee36d6c1af277cd7b737b0e628fa2afd3f1f4413432673a"
+    },
+    "auditor/run.py": {
+      "bytes": 7708,
+      "sha256": "10ee7bf20674a9e82d47d8f7adbcd0cba5bb38c70349f8217c6da70df34900e3"
+    },
+    "auditor/verify.py": {
+      "bytes": 6604,
+      "sha256": "09598f1a28c88b21f1aa98edc8be47602a07812745d836088a265f951b5652d0"
+    },
+    "development-notes.json": {
+      "bytes": 447,
+      "sha256": "aeabdb3903b87a97e3311d7fe170d14eee4f8f4a79240c0cec727ffe70356569"
+    },
+    "original-defect.json": {
+      "bytes": 6762,
+      "sha256": "e4f75facaefe2207726984a62d2523ee6ba2e522da54e49af4ce88870855160e"
+    },
+    "original-index.json": {
+      "bytes": 6134,
+      "sha256": "61a74a5ee9ddf9cee51548e977449b2840f86d0758370c833a3927bd91c9fac8"
+    },
+    "report.json": {
+      "bytes": 36349,
+      "sha256": "cf9031f2c692fa680ccbb9f133e580f5e9c8c39da35eee4e5e7ef5e4d8fa076b"
+    },
+    "review.md": {
+      "bytes": 5472,
+      "sha256": "93dc1d7ec8d6b1bebfa18709026b10a6593c3c6b3822ccd878a6be012aa23ea3"
+    }
+  },
+  "historical_incorrect_acceptances_reproduced": 10,
+  "hosted_run_id": "38198023828",
+  "hosted_source_commit": "5e537ad857f2fd96554e14f0e3de3108ee21ecc8",
+  "inventories": 6,
+  "limits": [
+    "Structural inventory, not full SDF numeric-delay semantics or library arc coverage.",
+    "No simulator annotation or SDF timing-check execution was performed.",
+    "128 disconnected clock-load outputs remain explicitly recorded per file.",
+    "Existing gate tests are functional without SDF. No board or silicon measurements."
+  ],
+  "netlist_sha256": "a2e9e592a68e114d3f5daf34e1c95585e80f6bb964d04e5b526b6b6575c2d061",
+  "original_archive": {
+    "bytes": 9345983,
+    "path": "results/sdf_inventory_evidence.tar.gz",
+    "sha256": "bf8b90c19ec41b79da3f8d915d39720c812b04f19cc8f5cc672ae4cda68337d5"
+  },
+  "original_index": {
+    "path": "results/sdf_inventory.json",
+    "sha256": "61a74a5ee9ddf9cee51548e977449b2840f86d0758370c833a3927bd91c9fac8"
+  },
+  "schema": "sdf-inventory-checker-followup-v1",
+  "sdf_rejection_controls": 19,
+  "status": "passed_with_documented_limits"
+}

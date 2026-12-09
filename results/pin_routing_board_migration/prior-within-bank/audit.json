@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "board_runs": [
+    {
+      "kind": "manual",
+      "engine": 0,
+      "route_commits": 7
+    },
+    {
+      "kind": "manual",
+      "engine": 1,
+      "route_commits": 7
+    },
+    {
+      "kind": "continuous",
+      "engine": 0,
+      "route_commits": 7
+    },
+    {
+      "kind": "continuous",
+      "engine": 1,
+      "route_commits": 7
+    }
+  ],
+  "linux_cases": 9,
+  "race_cases": 30,
+  "source_bindings": 95,
+  "archive_members": 910,
+  "console_suffix_normalizations": 1,
+  "scope": "Fresh SDK-shaped manual and continuous RTL tests on both engines, 9 real-kernel Linux cases on engine0 and 30 race-window boots on engine1; nondefault routes and permissions. Checker re-audits archived raw digital observations, not a new simulation or boot."
+}

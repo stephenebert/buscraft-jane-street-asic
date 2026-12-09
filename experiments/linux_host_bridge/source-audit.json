@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "review_date_local": "2026-10-04",
+  "timezone": "America/Los_Angeles",
+  "retrieved_at_utc": "2026-10-05T03:49:58.988217+00:00",
+  "scope": "Bounded public primary-source review. No organizer contact; no physical hardware test. Hashes describe bytes retrieved, not immutable live-page content.",
+  "confirmed_final_shuttle_identity": false,
+  "candidate_schedule_name": "TTIHP27a",
+  "candidate_schedule_relationship": "Schedule match only; organizer has not explicitly bound competition entry to this run in reviewed announcement.",
+  "confirmed_competition_board_revision": false,
+  "confirmed_final_cmos5l_electrical_limits": false,
+  "sources": [
+    {
+      "id": "competition",
+      "url": "https://blog.janestreet.com/protocol-emulator-asic-competition/",
+      "resolved_url": "https://blog.janestreet.com/protocol-emulator-asic-competition/",
+      "sha256": "fe6c9555ac897c0b7cc545154cf838ff03cedd1bd2b94f8b9b31ff1210c2c654",
+      "bytes": 37263,
+      "retrieved": true
+    },
+    {
+      "id": "tt_schedule",
+      "url": "https://tinytapeout.com/chips/",
+      "resolved_url": "https://tinytapeout.com/chips/",
+      "sha256": "c731b533f423032cc36963ccf8193979c9b0374f99fdaf57d6bdc86a2e2bb6a3",
+      "bytes": 97013,
+      "retrieved": true
+    },
+    {
+      "id": "etr_overview",
+      "url": "https://tinytapeout.com/specs/pcb-etr/",
+      "resolved_url": "https://tinytapeout.com/specs/pcb-etr/",
+      "sha256": "0703d54df5fd0d09c935a01e0ca0c6312b95f032570aec5861e57b80ab09a7e1",
+      "bytes": 90689,
+      "retrieved": true
+    },
+    {
+      "id": "tt_gpio_scope",
+      "url": "https://tinytapeout.com/specs/gpio/",
+      "resolved_url": "https://tinytapeout.com/specs/gpio/",
+      "sha256": "fb56b88a5fc8b4bb4dfc826ca00d11ac51699d572329661ed1c72a140928a018",
+      "bytes": 93266,
+      "retrieved": true
+    },
+    {
+      "id": "pi_gpio",
+      "url": "https://raw.githubusercontent.com/raspberrypi/documentation/287523e617dd92cbe006057d7c0514667d790fb2/documentation/asciidoc/computers/raspberry-pi/gpio-on-raspberry-pi.adoc",
+      "resolved_url": "https://raw.githubusercontent.com/raspberrypi/documentation/287523e617dd92cbe006057d7c0514667d790fb2/documentation/asciidoc/computers/raspberry-pi/gpio-on-raspberry-pi.adoc",
+      "sha256": "6867ef1baafbb3be2c96b82266ba04c4344e09aad3c6276d588adeec24560b04",
+      "bytes": 6940,
+      "retrieved": true
+    },
+    {
+      "id": "pi_pinout",
+      "url": "https://raw.githubusercontent.com/raspberrypi/documentation/287523e617dd92cbe006057d7c0514667d790fb2/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png",
+      "resolved_url": "https://raw.githubusercontent.com/raspberrypi/documentation/287523e617dd92cbe006057d7c0514667d790fb2/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png",
+      "sha256": "646c2db09e9eb5894440b22c9fe1b9623dfd4ecefcf3aaae7f554e5fd8c1c934",
+      "bytes": 206936,
+      "retrieved": true
+    },
+    {
+      "id": "bcm_gpio_driver",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/50bdc4d44110acb5f45670227b16b9fbbaf08527/drivers/pinctrl/bcm/pinctrl-bcm2835.c",
+      "resolved_url": "https://raw.githubusercontent.com/torvalds/linux/50bdc4d44110acb5f45670227b16b9fbbaf08527/drivers/pinctrl/bcm/pinctrl-bcm2835.c",
+      "sha256": "c38e4210d5adf77fa2f42e55a42d5274fd9d8d37613bb3af0af25ffe9148fa5f",
+      "bytes": 34766,
+      "retrieved": true
+    },
+    {
+      "id": "bcm_i2c_driver",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/50bdc4d44110acb5f45670227b16b9fbbaf08527/drivers/i2c/busses/i2c-bcm2835.c",
+      "resolved_url": "https://raw.githubusercontent.com/torvalds/linux/50bdc4d44110acb5f45670227b16b9fbbaf08527/drivers/i2c/busses/i2c-bcm2835.c",
+      "sha256": "1183f70070029d9d4adc3b30648301d528008d7f7130d27d92ee4fd06908869e",
+      "bytes": 13713,
+      "retrieved": true
+    },
+    {
+      "id": "bcm_i2c_pinmux",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/50bdc4d44110acb5f45670227b16b9fbbaf08527/arch/arm/boot/dts/bcm283x.dtsi",
+      "resolved_url": "https://raw.githubusercontent.com/torvalds/linux/50bdc4d44110acb5f45670227b16b9fbbaf08527/arch/arm/boot/dts/bcm283x.dtsi",
+      "sha256": "afb4ab3cc20d70ac92afc810446e42b6c24a5b21d704ddc1b4985cbe37b4c74f",
+      "bytes": 12331,
+      "retrieved": true
+    },
+    {
+      "id": "pi4_base_dts",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/50bdc4d44110acb5f45670227b16b9fbbaf08527/arch/arm/boot/dts/bcm2711-rpi-4-b.dts",
+      "resolved_url": "https://raw.githubusercontent.com/torvalds/linux/50bdc4d44110acb5f45670227b16b9fbbaf08527/arch/arm/boot/dts/bcm2711-rpi-4-b.dts",
+      "sha256": "54cd7939c55d3701dd586b2d269c57b836161bfd9a3c01d1d4a948820df4e3b2",
+      "bytes": 5844,
+      "retrieved": true
+    },
+    {
+      "id": "mcp_irq_driver",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/50bdc4d44110acb5f45670227b16b9fbbaf08527/drivers/pinctrl/pinctrl-mcp23s08.c",
+      "resolved_url": "https://raw.githubusercontent.com/torvalds/linux/50bdc4d44110acb5f45670227b16b9fbbaf08527/drivers/pinctrl/pinctrl-mcp23s08.c",
+      "sha256": "2169d84cd90e4c9278962098188886a198b220aad6e74e9ae0cd970e2124c6e3",
+      "bytes": 17322,
+      "retrieved": true
+    },
+    {
+      "id": "and_gate",
+      "url": "https://www.ti.com/lit/gpn/SN74LVC1G97",
+      "resolved_url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g97.pdf?ts=1791103176427",
+      "sha256": "53e8bc4d0f966f6e1d8d28987240f17a07e94bec6658ebc92ab322dccae7f416",
+      "bytes": 2101651,
+      "retrieved": true
+    },
+    {
+      "id": "mcp_datasheet",
+      "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23017-MCP23S17-16-Bit-IO-Expander-with-Serial-Interface-DS20001952.pdf",
+      "resolved_url": "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23017-MCP23S17-16-Bit-IO-Expander-with-Serial-Interface-DS20001952.pdf",
+      "sha256": "955825379d383249df4c1784f6598c252ccab121ef3aff6065ec6d8bf0cbc34b",
+      "bytes": 2033164,
+      "retrieved": true
+    }
+  ],
+  "resolved_references": [
+    {
+      "repository": "TinyTapeout/tt-demo-pcb",
+      "ref": "main",
+      "commit": "bbf3dd1f771d5aed249b07ddf130b3ddc8261d60",
+      "commit_date": "2026-08-29T09:24:50Z",
+      "api_url": "https://api.github.com/repos/TinyTapeout/tt-demo-pcb/commits/main",
+      "response_sha256": "794e8f89fc1fec2cb4dbf7bcaf462fcf3658c9f5e03a3f7f8db31d43ad1a066d"
+    },
+    {
+      "repository": "TinyTapeout/tt-micropython-firmware",
+      "ref": "main",
+      "commit": "d485c7a9986336024e35d790568fca33be1c5665",
+      "commit_date": "2026-09-08T21:45:28Z",
+      "api_url": "https://api.github.com/repos/TinyTapeout/tt-micropython-firmware/commits/main",
+      "response_sha256": "0e2597cbbfae2a2c4584837e9aad7a1e2a8181ed9c4c1b113a62bb99e672d8d1"
+    },
+    {
+      "repository": "TinyTapeout/ttihp-verilog-template",
+      "ref": "cmos5l",
+      "commit": "b86a2a781484bcab7ba522dc5de540086695a430",
+      "commit_date": "2026-06-24T19:44:01Z",
+      "api_url": "https://api.github.com/repos/TinyTapeout/ttihp-verilog-template/commits/cmos5l",
+      "response_sha256": "3ccb9896e58418fdc9f662ae9c200cbfd84508e9bcf8f102e3879114d7811dfc"
+    },
+    {
+      "repository": "TinyTapeout/tt-multiplexer",
+      "ref": "ihp-sg13cmos5l",
+      "commit": "3e496494ee9f543ec4b84e5e71bdaee25e958ce1",
+      "commit_date": "2026-03-28T21:01:01Z",
+      "api_url": "https://api.github.com/repos/TinyTapeout/tt-multiplexer/commits/ihp-sg13cmos5l",
+      "response_sha256": "0773b792d101bab6972771ecade618aeb59ad8cea34c543402d9e39913bbe8b0"
+    },
+    {
+      "repository": "TinyTapeout/breakout-pcb",
+      "ref": "main",
+      "commit": "4b6545f85a403a3ef598b47fe115e317cda28e46",
+      "commit_date": "2026-09-19T16:48:55Z",
+      "api_url": "https://api.github.com/repos/TinyTapeout/breakout-pcb/commits/main",
+      "response_sha256": "049e0dad02f204cd39519332de8c38cf6e47127cfe83df92d1c41436b1c917d7"
+    }
+  ],
+  "source_findings": {
+    "pi4_gpio_controller": "pinctrl-bcm2835 BCM2711 gpiochip can_sleep=false; IRQ_TYPE_LEVEL_LOW configures GPLEN0 and handle_level_irq",
+    "pi4_i2c": "i2c1 GPIO2/3 ALT0; i2c-bcm2835 consumes clock-frequency, rounds divider up to next even integer; FEDL=divider/16 and REDL=divider/4; I2C_FUNC_I2C | I2C_FUNC_SMBUS_EMUL",
+    "historical_mcp_irq": "IRQF_ONESHOT | IRQF_SHARED | IRQF_TRIGGER_LOW unless explicitly active-high",
+    "pi_bus_pulls": "Official docs explicitly say fixed pull-ups on GPIO2/3; do not assume earlier 4.7k envelope is the Pi physical network.",
+    "tt_general_gpio": "SKY130-specific pad limits are not final CMOS5L limits",
+    "candidate_irq_gate": {
+      "part": "Texas Instruments SN74LVC1G97DBV (6-pin SOT-23)",
+      "configuration": {
+        "1_In1": "GND",
+        "2_GND": "GND",
+        "3_In0": "MCP23017 INTA",
+        "4_Y": "Pi GPIO17 parent IRQ input",
+        "5_VCC": "qualified 3.3V rail",
+        "6_In2": "Pi GPIO27 other IRQ output"
+      },
+      "function": "Y = In0 AND In2 when In1 = 0",
+      "reviewed_datasheet": "SCES416N January 2017",
+      "qualification_limits": "Schmitt inputs avoid the plain 1G08 slew requirement. Gate input thresholds tabulated at 3.0V, not a separate 3.3V point. MCP INT drive points at 1.8/4.5V do not supply a complete worst-case 3.3V DC chain. Confirm actual loaded logic margins before running; never invent interpolation as guaranteed bounds."
+    }
+  }
+}

@@ -1,0 +1,2108 @@
+{
+  "captures_sha256": "321b23a910252ed1199ee8753150abf4942b5f9ae42a9b18a93dab2ba128950e",
+  "cases": {
+    "mode0-base": {
+      "controls": {
+        "gates": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ],
+        "rtl": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ]
+      },
+      "pins": {
+        "active_half_ps": [
+          200000,
+          200000
+        ],
+        "clocks": 32,
+        "cpha": 0,
+        "cpol": 0,
+        "cs_low_ps": 13240000,
+        "cs_to_first_edge_ps": 180000,
+        "idle_half_ps": [
+          200000,
+          200000
+        ],
+        "interbyte_idle_ps": [
+          280000,
+          280000,
+          280000
+        ],
+        "interbyte_periods_ps": [
+          480000,
+          480000,
+          480000
+        ],
+        "last_edge_to_cs_ps": 220000,
+        "miso": "5C E2 81 36",
+        "miso_hold_ps": 220000,
+        "miso_outside_launch_ps": [],
+        "miso_plus_140ns": "5C E2 81 36",
+        "miso_setup_ps": 160000,
+        "mosi": "03 AC 70 4D",
+        "mosi_hold_ps": 240000,
+        "mosi_setup_ps": 160000,
+        "period_counts_ps": {
+          "400000": 28
+        },
+        "undriven_samples": []
+      },
+      "raw_csv_identical": true,
+      "row_counts": {
+        "gates": 100,
+        "rtl": 100
+      },
+      "sha256": {
+        "gates": "391f947631b56b7871cb0a8fe98ac606dd2571c478df8eaeacb85cb66b8bfa0d",
+        "rtl": "391f947631b56b7871cb0a8fe98ac606dd2571c478df8eaeacb85cb66b8bfa0d"
+      },
+      "sigrok": {
+        "miso": "5C E2 81 36",
+        "mosi": "03 AC 70 4D"
+      }
+    },
+    "mode0-changed": {
+      "controls": {
+        "gates": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ],
+        "rtl": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ]
+      },
+      "pins": {
+        "active_half_ps": [
+          200000,
+          200000
+        ],
+        "clocks": 32,
+        "cpha": 0,
+        "cpol": 0,
+        "cs_low_ps": 13240000,
+        "cs_to_first_edge_ps": 180000,
+        "idle_half_ps": [
+          200000,
+          200000
+        ],
+        "interbyte_idle_ps": [
+          280000,
+          280000,
+          280000
+        ],
+        "interbyte_periods_ps": [
+          480000,
+          480000,
+          480000
+        ],
+        "last_edge_to_cs_ps": 220000,
+        "miso": "A3 1D 7E C9",
+        "miso_hold_ps": 220000,
+        "miso_outside_launch_ps": [],
+        "miso_plus_140ns": "A3 1D 7E C9",
+        "miso_setup_ps": 160000,
+        "mosi": "03 AC 70 4D",
+        "mosi_hold_ps": 240000,
+        "mosi_setup_ps": 160000,
+        "period_counts_ps": {
+          "400000": 28
+        },
+        "undriven_samples": []
+      },
+      "raw_csv_identical": true,
+      "row_counts": {
+        "gates": 100,
+        "rtl": 100
+      },
+      "sha256": {
+        "gates": "d4bbeb4eab45fbe7ac713c17535b5ef33c91ae86d3c43d058bcb3713e9959c4b",
+        "rtl": "d4bbeb4eab45fbe7ac713c17535b5ef33c91ae86d3c43d058bcb3713e9959c4b"
+      },
+      "sigrok": {
+        "miso": "A3 1D 7E C9",
+        "mosi": "03 AC 70 4D"
+      }
+    },
+    "mode0-early19": {
+      "controls": {
+        "gates": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ],
+        "rtl": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ]
+      },
+      "pins": {
+        "active_half_ps": [
+          200000,
+          200000
+        ],
+        "clocks": 32,
+        "cpha": 0,
+        "cpol": 0,
+        "cs_low_ps": 13240000,
+        "cs_to_first_edge_ps": 180000,
+        "idle_half_ps": [
+          200000,
+          200000
+        ],
+        "interbyte_idle_ps": [
+          280000,
+          280000,
+          280000
+        ],
+        "interbyte_periods_ps": [
+          480000,
+          480000,
+          480000
+        ],
+        "last_edge_to_cs_ps": 220000,
+        "miso": "5C E2 81 36",
+        "miso_hold_ps": 219000,
+        "miso_outside_launch_ps": [],
+        "miso_plus_140ns": "5C E2 81 36",
+        "miso_setup_ps": 161000,
+        "mosi": "03 AC 70 4D",
+        "mosi_hold_ps": 240000,
+        "mosi_setup_ps": 160000,
+        "period_counts_ps": {
+          "400000": 28
+        },
+        "undriven_samples": []
+      },
+      "raw_csv_identical": true,
+      "row_counts": {
+        "gates": 100,
+        "rtl": 100
+      },
+      "sha256": {
+        "gates": "3d176692c78e6dc6afb752e40131d265d847b7c569311920c80d57cd781dc587",
+        "rtl": "3d176692c78e6dc6afb752e40131d265d847b7c569311920c80d57cd781dc587"
+      },
+      "sigrok": {
+        "miso": "5C E2 81 36",
+        "mosi": "03 AC 70 4D"
+      }
+    },
+    "mode0-later21": {
+      "controls": {
+        "gates": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ],
+        "rtl": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ]
+      },
+      "pins": {
+        "active_half_ps": [
+          200000,
+          200000
+        ],
+        "clocks": 32,
+        "cpha": 0,
+        "cpol": 0,
+        "cs_low_ps": 13240000,
+        "cs_to_first_edge_ps": 180000,
+        "idle_half_ps": [
+          200000,
+          200000
+        ],
+        "interbyte_idle_ps": [
+          280000,
+          280000,
+          280000
+        ],
+        "interbyte_periods_ps": [
+          480000,
+          480000,
+          480000
+        ],
+        "last_edge_to_cs_ps": 220000,
+        "miso": "5C E2 81 36",
+        "miso_hold_ps": 221000,
+        "miso_outside_launch_ps": [],
+        "miso_plus_140ns": "5C E2 81 36",
+        "miso_setup_ps": 159000,
+        "mosi": "03 AC 70 4D",
+        "mosi_hold_ps": 240000,
+        "mosi_setup_ps": 160000,
+        "period_counts_ps": {
+          "400000": 28
+        },
+        "undriven_samples": []
+      },
+      "raw_csv_identical": true,
+      "row_counts": {
+        "gates": 100,
+        "rtl": 100
+      },
+      "sha256": {
+        "gates": "51c2481897ca58f0a60ad72263391659b2fc710fa58784dc2812391da5cf1609",
+        "rtl": "51c2481897ca58f0a60ad72263391659b2fc710fa58784dc2812391da5cf1609"
+      },
+      "sigrok": {
+        "miso": "5C E2 81 36",
+        "mosi": "03 AC 70 4D"
+      }
+    },
+    "mode0-missed": {
+      "controls": {
+        "gates": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ],
+        "rtl": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ]
+      },
+      "pins": {
+        "active_half_ps": [
+          200000,
+          200000
+        ],
+        "clocks": 32,
+        "cpha": 0,
+        "cpol": 0,
+        "cs_low_ps": 13240000,
+        "cs_to_first_edge_ps": 180000,
+        "idle_half_ps": [
+          200000,
+          200000
+        ],
+        "interbyte_idle_ps": [
+          280000,
+          280000,
+          280000
+        ],
+        "interbyte_periods_ps": [
+          480000,
+          480000,
+          480000
+        ],
+        "last_edge_to_cs_ps": 220000,
+        "miso": "AE 71 40 9B",
+        "miso_hold_ps": 40000,
+        "miso_outside_launch_ps": [
+          [
+            0,
+            40000
+          ],
+          [
+            1,
+            40000
+          ],
+          [
+            2,
+            40000
+          ],
+          [
+            3,
+            40000
+          ],
+          [
+            6,
+            40000
+          ],
+          [
+            8,
+            40000
+          ],
+          [
+            11,
+            40000
+          ],
+          [
+            14,
+            40000
+          ],
+          [
+            15,
+            40000
+          ],
+          [
+            16,
+            40000
+          ],
+          [
+            17,
+            40000
+          ],
+          [
+            23,
+            40000
+          ],
+          [
+            24,
+            40000
+          ],
+          [
+            26,
+            40000
+          ],
+          [
+            28,
+            40000
+          ],
+          [
+            29,
+            40000
+          ],
+          [
+            31,
+            40000
+          ]
+        ],
+        "miso_plus_140ns": "5C E2 81 36",
+        "miso_setup_ps": 180000,
+        "mosi": "03 AC 70 4D",
+        "mosi_hold_ps": 240000,
+        "mosi_setup_ps": 160000,
+        "period_counts_ps": {
+          "400000": 28
+        },
+        "undriven_samples": [
+          0
+        ]
+      },
+      "raw_csv_identical": true,
+      "row_counts": {
+        "gates": 100,
+        "rtl": 100
+      },
+      "sha256": {
+        "gates": "1e02147936c3ce05b84057c5e27c5b9dd7fe2c486af581006d7e376cb1e9928f",
+        "rtl": "1e02147936c3ce05b84057c5e27c5b9dd7fe2c486af581006d7e376cb1e9928f"
+      },
+      "sigrok": {
+        "miso": "AE 71 40 9B",
+        "mosi": "03 AC 70 4D"
+      }
+    },
+    "mode0-pulse": {
+      "controls": {
+        "gates": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ],
+        "rtl": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ]
+      },
+      "pins": {
+        "active_half_ps": [
+          200000,
+          200000
+        ],
+        "clocks": 32,
+        "cpha": 0,
+        "cpol": 0,
+        "cs_low_ps": 13240000,
+        "cs_to_first_edge_ps": 180000,
+        "idle_half_ps": [
+          200000,
+          200000
+        ],
+        "interbyte_idle_ps": [
+          280000,
+          280000,
+          280000
+        ],
+        "interbyte_periods_ps": [
+          480000,
+          480000,
+          480000
+        ],
+        "last_edge_to_cs_ps": 220000,
+        "miso": "5C E2 81 36",
+        "miso_hold_ps": 60000,
+        "miso_outside_launch_ps": [
+          [
+            0,
+            60000
+          ],
+          [
+            0,
+            180000
+          ]
+        ],
+        "miso_plus_140ns": "DC E2 81 36",
+        "miso_setup_ps": 160000,
+        "mosi": "03 AC 70 4D",
+        "mosi_hold_ps": 240000,
+        "mosi_setup_ps": 160000,
+        "period_counts_ps": {
+          "400000": 28
+        },
+        "undriven_samples": []
+      },
+      "raw_csv_identical": true,
+      "row_counts": {
+        "gates": 102,
+        "rtl": 102
+      },
+      "sha256": {
+        "gates": "bf1155a3a96f189a9d3e7c6971e4af707e8f57c2fe2b1d172449dc3de250b12a",
+        "rtl": "bf1155a3a96f189a9d3e7c6971e4af707e8f57c2fe2b1d172449dc3de250b12a"
+      },
+      "sigrok": {
+        "miso": "5C E2 81 36",
+        "mosi": "03 AC 70 4D"
+      }
+    },
+    "mode1-base": {
+      "controls": {
+        "gates": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ],
+        "rtl": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ]
+      },
+      "pins": {
+        "active_half_ps": [
+          200000,
+          200000
+        ],
+        "clocks": 32,
+        "cpha": 1,
+        "cpol": 0,
+        "cs_low_ps": 13300000,
+        "cs_to_first_edge_ps": 200000,
+        "idle_half_ps": [
+          200000,
+          200000
+        ],
+        "interbyte_idle_ps": [
+          320000,
+          280000,
+          280000
+        ],
+        "interbyte_periods_ps": [
+          520000,
+          480000,
+          480000
+        ],
+        "last_edge_to_cs_ps": 220000,
+        "miso": "5C E2 81 36",
+        "miso_hold_ps": 220000,
+        "miso_outside_launch_ps": [],
+        "miso_plus_140ns": "5C E2 81 36",
+        "miso_setup_ps": 180000,
+        "mosi": "03 AC 70 4D",
+        "mosi_hold_ps": 220000,
+        "mosi_setup_ps": 180000,
+        "period_counts_ps": {
+          "400000": 28
+        },
+        "undriven_samples": []
+      },
+      "raw_csv_identical": false,
+      "row_counts": {
+        "gates": 93,
+        "rtl": 100
+      },
+      "sha256": {
+        "gates": "77f7890c5da4c97e6ed9627a9549c996c99c28ef926a6753796a3b2e1da45baf",
+        "rtl": "017255617f05b7327af82b76c64decdeb3a7637d91dad015ff3f8386fe544bb6"
+      },
+      "sigrok": {
+        "miso": "5C E2 81 36",
+        "mosi": "03 AC 70 4D"
+      }
+    },
+    "mode1-changed": {
+      "controls": {
+        "gates": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ],
+        "rtl": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ]
+      },
+      "pins": {
+        "active_half_ps": [
+          200000,
+          200000
+        ],
+        "clocks": 32,
+        "cpha": 1,
+        "cpol": 0,
+        "cs_low_ps": 13300000,
+        "cs_to_first_edge_ps": 200000,
+        "idle_half_ps": [
+          200000,
+          200000
+        ],
+        "interbyte_idle_ps": [
+          320000,
+          280000,
+          280000
+        ],
+        "interbyte_periods_ps": [
+          520000,
+          480000,
+          480000
+        ],
+        "last_edge_to_cs_ps": 220000,
+        "miso": "A3 1D 7E C9",
+        "miso_hold_ps": 220000,
+        "miso_outside_launch_ps": [],
+        "miso_plus_140ns": "A3 1D 7E C9",
+        "miso_setup_ps": 180000,
+        "mosi": "03 AC 70 4D",
+        "mosi_hold_ps": 220000,
+        "mosi_setup_ps": 180000,
+        "period_counts_ps": {
+          "400000": 28
+        },
+        "undriven_samples": []
+      },
+      "raw_csv_identical": false,
+      "row_counts": {
+        "gates": 93,
+        "rtl": 100
+      },
+      "sha256": {
+        "gates": "ffd0fc6ae9ea85936d014a66e011008aaf87955666f196e6fd812efbc63068b3",
+        "rtl": "267667eeea19f481d67f7ab6b7c6631a57cfe1fc1633b9b0985f016d0e5ee506"
+      },
+      "sigrok": {
+        "miso": "A3 1D 7E C9",
+        "mosi": "03 AC 70 4D"
+      }
+    },
+    "mode1-early19": {
+      "controls": {
+        "gates": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ],
+        "rtl": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ]
+      },
+      "pins": {
+        "active_half_ps": [
+          200000,
+          200000
+        ],
+        "clocks": 32,
+        "cpha": 1,
+        "cpol": 0,
+        "cs_low_ps": 13300000,
+        "cs_to_first_edge_ps": 200000,
+        "idle_half_ps": [
+          200000,
+          200000
+        ],
+        "interbyte_idle_ps": [
+          320000,
+          280000,
+          280000
+        ],
+        "interbyte_periods_ps": [
+          520000,
+          480000,
+          480000
+        ],
+        "last_edge_to_cs_ps": 220000,
+        "miso": "5C E2 81 36",
+        "miso_hold_ps": 219000,
+        "miso_outside_launch_ps": [],
+        "miso_plus_140ns": "5C E2 81 36",
+        "miso_setup_ps": 181000,
+        "mosi": "03 AC 70 4D",
+        "mosi_hold_ps": 220000,
+        "mosi_setup_ps": 180000,
+        "period_counts_ps": {
+          "400000": 28
+        },
+        "undriven_samples": []
+      },
+      "raw_csv_identical": true,
+      "row_counts": {
+        "gates": 100,
+        "rtl": 100
+      },
+      "sha256": {
+        "gates": "7032f3e633a705d9ed10891e289fdf9a62e798fd9393d9215e28ac811c4d807b",
+        "rtl": "7032f3e633a705d9ed10891e289fdf9a62e798fd9393d9215e28ac811c4d807b"
+      },
+      "sigrok": {
+        "miso": "5C E2 81 36",
+        "mosi": "03 AC 70 4D"
+      }
+    },
+    "mode1-later21": {
+      "controls": {
+        "gates": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ],
+        "rtl": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ]
+      },
+      "pins": {
+        "active_half_ps": [
+          200000,
+          200000
+        ],
+        "clocks": 32,
+        "cpha": 1,
+        "cpol": 0,
+        "cs_low_ps": 13300000,
+        "cs_to_first_edge_ps": 200000,
+        "idle_half_ps": [
+          200000,
+          200000
+        ],
+        "interbyte_idle_ps": [
+          320000,
+          280000,
+          280000
+        ],
+        "interbyte_periods_ps": [
+          520000,
+          480000,
+          480000
+        ],
+        "last_edge_to_cs_ps": 220000,
+        "miso": "5C E2 81 36",
+        "miso_hold_ps": 220000,
+        "miso_outside_launch_ps": [],
+        "miso_plus_140ns": "5C E2 81 36",
+        "miso_setup_ps": 179000,
+        "mosi": "03 AC 70 4D",
+        "mosi_hold_ps": 220000,
+        "mosi_setup_ps": 180000,
+        "period_counts_ps": {
+          "400000": 28
+        },
+        "undriven_samples": []
+      },
+      "raw_csv_identical": true,
+      "row_counts": {
+        "gates": 100,
+        "rtl": 100
+      },
+      "sha256": {
+        "gates": "335eacc9d9a571b0dce4a973dd5e34f192e6fc5f8efedc4f70dc98317ce8c194",
+        "rtl": "335eacc9d9a571b0dce4a973dd5e34f192e6fc5f8efedc4f70dc98317ce8c194"
+      },
+      "sigrok": {
+        "miso": "5C E2 81 36",
+        "mosi": "03 AC 70 4D"
+      }
+    },
+    "mode1-missed": {
+      "controls": {
+        "gates": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ],
+        "rtl": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ]
+      },
+      "pins": {
+        "active_half_ps": [
+          200000,
+          200000
+        ],
+        "clocks": 32,
+        "cpha": 1,
+        "cpol": 0,
+        "cs_low_ps": 13300000,
+        "cs_to_first_edge_ps": 200000,
+        "idle_half_ps": [
+          200000,
+          200000
+        ],
+        "interbyte_idle_ps": [
+          320000,
+          280000,
+          280000
+        ],
+        "interbyte_periods_ps": [
+          520000,
+          480000,
+          480000
+        ],
+        "last_edge_to_cs_ps": 220000,
+        "miso": "AE 71 40 9B",
+        "miso_hold_ps": 40000,
+        "miso_outside_launch_ps": [
+          [
+            0,
+            40000
+          ],
+          [
+            1,
+            40000
+          ],
+          [
+            2,
+            40000
+          ],
+          [
+            3,
+            40000
+          ],
+          [
+            6,
+            40000
+          ],
+          [
+            8,
+            40000
+          ],
+          [
+            11,
+            40000
+          ],
+          [
+            14,
+            40000
+          ],
+          [
+            15,
+            40000
+          ],
+          [
+            16,
+            40000
+          ],
+          [
+            17,
+            40000
+          ],
+          [
+            23,
+            40000
+          ],
+          [
+            24,
+            40000
+          ],
+          [
+            26,
+            40000
+          ],
+          [
+            28,
+            40000
+          ],
+          [
+            29,
+            40000
+          ],
+          [
+            31,
+            40000
+          ]
+        ],
+        "miso_plus_140ns": "5C E2 81 36",
+        "miso_setup_ps": 360000,
+        "mosi": "03 AC 70 4D",
+        "mosi_hold_ps": 220000,
+        "mosi_setup_ps": 180000,
+        "period_counts_ps": {
+          "400000": 28
+        },
+        "undriven_samples": [
+          0
+        ]
+      },
+      "raw_csv_identical": true,
+      "row_counts": {
+        "gates": 100,
+        "rtl": 100
+      },
+      "sha256": {
+        "gates": "09edd27df7b0fc748eef037a4e05d53a289d753af818453961200db862c56070",
+        "rtl": "09edd27df7b0fc748eef037a4e05d53a289d753af818453961200db862c56070"
+      },
+      "sigrok": {
+        "miso": "AE 71 40 9B",
+        "mosi": "03 AC 70 4D"
+      }
+    },
+    "mode1-pulse": {
+      "controls": {
+        "gates": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ],
+        "rtl": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ]
+      },
+      "pins": {
+        "active_half_ps": [
+          200000,
+          200000
+        ],
+        "clocks": 32,
+        "cpha": 1,
+        "cpol": 0,
+        "cs_low_ps": 13300000,
+        "cs_to_first_edge_ps": 200000,
+        "idle_half_ps": [
+          200000,
+          200000
+        ],
+        "interbyte_idle_ps": [
+          320000,
+          280000,
+          280000
+        ],
+        "interbyte_periods_ps": [
+          520000,
+          480000,
+          480000
+        ],
+        "last_edge_to_cs_ps": 220000,
+        "miso": "5C E2 81 36",
+        "miso_hold_ps": 60000,
+        "miso_outside_launch_ps": [
+          [
+            0,
+            60000
+          ],
+          [
+            0,
+            180000
+          ]
+        ],
+        "miso_plus_140ns": "DC E2 81 36",
+        "miso_setup_ps": 180000,
+        "mosi": "03 AC 70 4D",
+        "mosi_hold_ps": 220000,
+        "mosi_setup_ps": 180000,
+        "period_counts_ps": {
+          "400000": 28
+        },
+        "undriven_samples": []
+      },
+      "raw_csv_identical": false,
+      "row_counts": {
+        "gates": 95,
+        "rtl": 102
+      },
+      "sha256": {
+        "gates": "5be788e870da366e81cc0a31ca33fb3a1037a0787ec9ed6e879147b168163fd9",
+        "rtl": "f7cc3528c65dc89489fd9ff7fe128a045487f16ba905b279d661a0d41c1cd15a"
+      },
+      "sigrok": {
+        "miso": "5C E2 81 36",
+        "mosi": "03 AC 70 4D"
+      }
+    },
+    "mode2-base": {
+      "controls": {
+        "gates": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ],
+        "rtl": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ]
+      },
+      "pins": {
+        "active_half_ps": [
+          200000,
+          200000
+        ],
+        "clocks": 32,
+        "cpha": 0,
+        "cpol": 1,
+        "cs_low_ps": 13240000,
+        "cs_to_first_edge_ps": 180000,
+        "idle_half_ps": [
+          200000,
+          200000
+        ],
+        "interbyte_idle_ps": [
+          280000,
+          280000,
+          280000
+        ],
+        "interbyte_periods_ps": [
+          480000,
+          480000,
+          480000
+        ],
+        "last_edge_to_cs_ps": 220000,
+        "miso": "5C E2 81 36",
+        "miso_hold_ps": 220000,
+        "miso_outside_launch_ps": [],
+        "miso_plus_140ns": "5C E2 81 36",
+        "miso_setup_ps": 160000,
+        "mosi": "03 AC 70 4D",
+        "mosi_hold_ps": 240000,
+        "mosi_setup_ps": 160000,
+        "period_counts_ps": {
+          "400000": 28
+        },
+        "undriven_samples": []
+      },
+      "raw_csv_identical": true,
+      "row_counts": {
+        "gates": 100,
+        "rtl": 100
+      },
+      "sha256": {
+        "gates": "dbd58a5ad9cf454042f7df3992677ffe57dc164b942284e2f946c7d5eed472ba",
+        "rtl": "dbd58a5ad9cf454042f7df3992677ffe57dc164b942284e2f946c7d5eed472ba"
+      },
+      "sigrok": {
+        "miso": "5C E2 81 36",
+        "mosi": "03 AC 70 4D"
+      }
+    },
+    "mode2-changed": {
+      "controls": {
+        "gates": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ],
+        "rtl": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ]
+      },
+      "pins": {
+        "active_half_ps": [
+          200000,
+          200000
+        ],
+        "clocks": 32,
+        "cpha": 0,
+        "cpol": 1,
+        "cs_low_ps": 13240000,
+        "cs_to_first_edge_ps": 180000,
+        "idle_half_ps": [
+          200000,
+          200000
+        ],
+        "interbyte_idle_ps": [
+          280000,
+          280000,
+          280000
+        ],
+        "interbyte_periods_ps": [
+          480000,
+          480000,
+          480000
+        ],
+        "last_edge_to_cs_ps": 220000,
+        "miso": "A3 1D 7E C9",
+        "miso_hold_ps": 220000,
+        "miso_outside_launch_ps": [],
+        "miso_plus_140ns": "A3 1D 7E C9",
+        "miso_setup_ps": 160000,
+        "mosi": "03 AC 70 4D",
+        "mosi_hold_ps": 240000,
+        "mosi_setup_ps": 160000,
+        "period_counts_ps": {
+          "400000": 28
+        },
+        "undriven_samples": []
+      },
+      "raw_csv_identical": true,
+      "row_counts": {
+        "gates": 100,
+        "rtl": 100
+      },
+      "sha256": {
+        "gates": "aafa08d6edea636d0e6eee70d2cf4a11730a637414b467c78b995567d206a90d",
+        "rtl": "aafa08d6edea636d0e6eee70d2cf4a11730a637414b467c78b995567d206a90d"
+      },
+      "sigrok": {
+        "miso": "A3 1D 7E C9",
+        "mosi": "03 AC 70 4D"
+      }
+    },
+    "mode2-early19": {
+      "controls": {
+        "gates": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ],
+        "rtl": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ]
+      },
+      "pins": {
+        "active_half_ps": [
+          200000,
+          200000
+        ],
+        "clocks": 32,
+        "cpha": 0,
+        "cpol": 1,
+        "cs_low_ps": 13240000,
+        "cs_to_first_edge_ps": 180000,
+        "idle_half_ps": [
+          200000,
+          200000
+        ],
+        "interbyte_idle_ps": [
+          280000,
+          280000,
+          280000
+        ],
+        "interbyte_periods_ps": [
+          480000,
+          480000,
+          480000
+        ],
+        "last_edge_to_cs_ps": 220000,
+        "miso": "5C E2 81 36",
+        "miso_hold_ps": 219000,
+        "miso_outside_launch_ps": [],
+        "miso_plus_140ns": "5C E2 81 36",
+        "miso_setup_ps": 161000,
+        "mosi": "03 AC 70 4D",
+        "mosi_hold_ps": 240000,
+        "mosi_setup_ps": 160000,
+        "period_counts_ps": {
+          "400000": 28
+        },
+        "undriven_samples": []
+      },
+      "raw_csv_identical": true,
+      "row_counts": {
+        "gates": 100,
+        "rtl": 100
+      },
+      "sha256": {
+        "gates": "591f17773b74029aa1cccb112219669f33bdd75d8224a0b3bffdcaf44f76a21a",
+        "rtl": "591f17773b74029aa1cccb112219669f33bdd75d8224a0b3bffdcaf44f76a21a"
+      },
+      "sigrok": {
+        "miso": "5C E2 81 36",
+        "mosi": "03 AC 70 4D"
+      }
+    },
+    "mode2-later21": {
+      "controls": {
+        "gates": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ],
+        "rtl": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ]
+      },
+      "pins": {
+        "active_half_ps": [
+          200000,
+          200000
+        ],
+        "clocks": 32,
+        "cpha": 0,
+        "cpol": 1,
+        "cs_low_ps": 13240000,
+        "cs_to_first_edge_ps": 180000,
+        "idle_half_ps": [
+          200000,
+          200000
+        ],
+        "interbyte_idle_ps": [
+          280000,
+          280000,
+          280000
+        ],
+        "interbyte_periods_ps": [
+          480000,
+          480000,
+          480000
+        ],
+        "last_edge_to_cs_ps": 220000,
+        "miso": "5C E2 81 36",
+        "miso_hold_ps": 221000,
+        "miso_outside_launch_ps": [],
+        "miso_plus_140ns": "5C E2 81 36",
+        "miso_setup_ps": 159000,
+        "mosi": "03 AC 70 4D",
+        "mosi_hold_ps": 240000,
+        "mosi_setup_ps": 160000,
+        "period_counts_ps": {
+          "400000": 28
+        },
+        "undriven_samples": []
+      },
+      "raw_csv_identical": true,
+      "row_counts": {
+        "gates": 100,
+        "rtl": 100
+      },
+      "sha256": {
+        "gates": "06e5e3c481bd3fe00bb8a5afd00767443e31ddf8b01aead3392c47caa61297fa",
+        "rtl": "06e5e3c481bd3fe00bb8a5afd00767443e31ddf8b01aead3392c47caa61297fa"
+      },
+      "sigrok": {
+        "miso": "5C E2 81 36",
+        "mosi": "03 AC 70 4D"
+      }
+    },
+    "mode2-missed": {
+      "controls": {
+        "gates": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ],
+        "rtl": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ]
+      },
+      "pins": {
+        "active_half_ps": [
+          200000,
+          200000
+        ],
+        "clocks": 32,
+        "cpha": 0,
+        "cpol": 1,
+        "cs_low_ps": 13240000,
+        "cs_to_first_edge_ps": 180000,
+        "idle_half_ps": [
+          200000,
+          200000
+        ],
+        "interbyte_idle_ps": [
+          280000,
+          280000,
+          280000
+        ],
+        "interbyte_periods_ps": [
+          480000,
+          480000,
+          480000
+        ],
+        "last_edge_to_cs_ps": 220000,
+        "miso": "AE 71 40 9B",
+        "miso_hold_ps": 40000,
+        "miso_outside_launch_ps": [
+          [
+            0,
+            40000
+          ],
+          [
+            1,
+            40000
+          ],
+          [
+            2,
+            40000
+          ],
+          [
+            3,
+            40000
+          ],
+          [
+            6,
+            40000
+          ],
+          [
+            8,
+            40000
+          ],
+          [
+            11,
+            40000
+          ],
+          [
+            14,
+            40000
+          ],
+          [
+            15,
+            40000
+          ],
+          [
+            16,
+            40000
+          ],
+          [
+            17,
+            40000
+          ],
+          [
+            23,
+            40000
+          ],
+          [
+            24,
+            40000
+          ],
+          [
+            26,
+            40000
+          ],
+          [
+            28,
+            40000
+          ],
+          [
+            29,
+            40000
+          ],
+          [
+            31,
+            40000
+          ]
+        ],
+        "miso_plus_140ns": "5C E2 81 36",
+        "miso_setup_ps": 180000,
+        "mosi": "03 AC 70 4D",
+        "mosi_hold_ps": 240000,
+        "mosi_setup_ps": 160000,
+        "period_counts_ps": {
+          "400000": 28
+        },
+        "undriven_samples": [
+          0
+        ]
+      },
+      "raw_csv_identical": true,
+      "row_counts": {
+        "gates": 100,
+        "rtl": 100
+      },
+      "sha256": {
+        "gates": "6fbd2d012811d6c80cd9fbb0700fa624d15aede7bec2cb0cfbb91284d8c3a054",
+        "rtl": "6fbd2d012811d6c80cd9fbb0700fa624d15aede7bec2cb0cfbb91284d8c3a054"
+      },
+      "sigrok": {
+        "miso": "AE 71 40 9B",
+        "mosi": "03 AC 70 4D"
+      }
+    },
+    "mode2-pulse": {
+      "controls": {
+        "gates": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ],
+        "rtl": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ]
+      },
+      "pins": {
+        "active_half_ps": [
+          200000,
+          200000
+        ],
+        "clocks": 32,
+        "cpha": 0,
+        "cpol": 1,
+        "cs_low_ps": 13240000,
+        "cs_to_first_edge_ps": 180000,
+        "idle_half_ps": [
+          200000,
+          200000
+        ],
+        "interbyte_idle_ps": [
+          280000,
+          280000,
+          280000
+        ],
+        "interbyte_periods_ps": [
+          480000,
+          480000,
+          480000
+        ],
+        "last_edge_to_cs_ps": 220000,
+        "miso": "5C E2 81 36",
+        "miso_hold_ps": 60000,
+        "miso_outside_launch_ps": [
+          [
+            0,
+            60000
+          ],
+          [
+            0,
+            180000
+          ]
+        ],
+        "miso_plus_140ns": "DC E2 81 36",
+        "miso_setup_ps": 160000,
+        "mosi": "03 AC 70 4D",
+        "mosi_hold_ps": 240000,
+        "mosi_setup_ps": 160000,
+        "period_counts_ps": {
+          "400000": 28
+        },
+        "undriven_samples": []
+      },
+      "raw_csv_identical": true,
+      "row_counts": {
+        "gates": 102,
+        "rtl": 102
+      },
+      "sha256": {
+        "gates": "88dae50c39ea063631bf292ddd0bd094619e96a29bf4beb680861bdf39c0604f",
+        "rtl": "88dae50c39ea063631bf292ddd0bd094619e96a29bf4beb680861bdf39c0604f"
+      },
+      "sigrok": {
+        "miso": "5C E2 81 36",
+        "mosi": "03 AC 70 4D"
+      }
+    },
+    "mode3-base": {
+      "controls": {
+        "gates": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ],
+        "rtl": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ]
+      },
+      "pins": {
+        "active_half_ps": [
+          200000,
+          200000
+        ],
+        "clocks": 32,
+        "cpha": 1,
+        "cpol": 1,
+        "cs_low_ps": 13300000,
+        "cs_to_first_edge_ps": 200000,
+        "idle_half_ps": [
+          200000,
+          200000
+        ],
+        "interbyte_idle_ps": [
+          320000,
+          280000,
+          280000
+        ],
+        "interbyte_periods_ps": [
+          520000,
+          480000,
+          480000
+        ],
+        "last_edge_to_cs_ps": 220000,
+        "miso": "5C E2 81 36",
+        "miso_hold_ps": 220000,
+        "miso_outside_launch_ps": [],
+        "miso_plus_140ns": "5C E2 81 36",
+        "miso_setup_ps": 180000,
+        "mosi": "03 AC 70 4D",
+        "mosi_hold_ps": 220000,
+        "mosi_setup_ps": 180000,
+        "period_counts_ps": {
+          "400000": 28
+        },
+        "undriven_samples": []
+      },
+      "raw_csv_identical": false,
+      "row_counts": {
+        "gates": 93,
+        "rtl": 100
+      },
+      "sha256": {
+        "gates": "0123296da756eae0e2c892223981f8fc70f9e2896f51e808b368110a8dd44d1f",
+        "rtl": "114b2a9a65cc085f42db640c303db5bf94966bd81d03a70d0ae01766b2838747"
+      },
+      "sigrok": {
+        "miso": "5C E2 81 36",
+        "mosi": "03 AC 70 4D"
+      }
+    },
+    "mode3-changed": {
+      "controls": {
+        "gates": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ],
+        "rtl": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ]
+      },
+      "pins": {
+        "active_half_ps": [
+          200000,
+          200000
+        ],
+        "clocks": 32,
+        "cpha": 1,
+        "cpol": 1,
+        "cs_low_ps": 13300000,
+        "cs_to_first_edge_ps": 200000,
+        "idle_half_ps": [
+          200000,
+          200000
+        ],
+        "interbyte_idle_ps": [
+          320000,
+          280000,
+          280000
+        ],
+        "interbyte_periods_ps": [
+          520000,
+          480000,
+          480000
+        ],
+        "last_edge_to_cs_ps": 220000,
+        "miso": "A3 1D 7E C9",
+        "miso_hold_ps": 220000,
+        "miso_outside_launch_ps": [],
+        "miso_plus_140ns": "A3 1D 7E C9",
+        "miso_setup_ps": 180000,
+        "mosi": "03 AC 70 4D",
+        "mosi_hold_ps": 220000,
+        "mosi_setup_ps": 180000,
+        "period_counts_ps": {
+          "400000": 28
+        },
+        "undriven_samples": []
+      },
+      "raw_csv_identical": false,
+      "row_counts": {
+        "gates": 93,
+        "rtl": 100
+      },
+      "sha256": {
+        "gates": "4ef7ea5679df4a489c5140dd229f24b1456685064b00cca1e6033582ad1ed145",
+        "rtl": "cda0064dc912f824ef4e8bbce3c8c4eb3340c8092f45e7bf17c2dc11995b289d"
+      },
+      "sigrok": {
+        "miso": "A3 1D 7E C9",
+        "mosi": "03 AC 70 4D"
+      }
+    },
+    "mode3-early19": {
+      "controls": {
+        "gates": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ],
+        "rtl": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ]
+      },
+      "pins": {
+        "active_half_ps": [
+          200000,
+          200000
+        ],
+        "clocks": 32,
+        "cpha": 1,
+        "cpol": 1,
+        "cs_low_ps": 13300000,
+        "cs_to_first_edge_ps": 200000,
+        "idle_half_ps": [
+          200000,
+          200000
+        ],
+        "interbyte_idle_ps": [
+          320000,
+          280000,
+          280000
+        ],
+        "interbyte_periods_ps": [
+          520000,
+          480000,
+          480000
+        ],
+        "last_edge_to_cs_ps": 220000,
+        "miso": "5C E2 81 36",
+        "miso_hold_ps": 219000,
+        "miso_outside_launch_ps": [],
+        "miso_plus_140ns": "5C E2 81 36",
+        "miso_setup_ps": 181000,
+        "mosi": "03 AC 70 4D",
+        "mosi_hold_ps": 220000,
+        "mosi_setup_ps": 180000,
+        "period_counts_ps": {
+          "400000": 28
+        },
+        "undriven_samples": []
+      },
+      "raw_csv_identical": true,
+      "row_counts": {
+        "gates": 100,
+        "rtl": 100
+      },
+      "sha256": {
+        "gates": "7717e96a0835e90345e8723868b41ce7682d9d9fd95e3bf85024967c44e78f10",
+        "rtl": "7717e96a0835e90345e8723868b41ce7682d9d9fd95e3bf85024967c44e78f10"
+      },
+      "sigrok": {
+        "miso": "5C E2 81 36",
+        "mosi": "03 AC 70 4D"
+      }
+    },
+    "mode3-later21": {
+      "controls": {
+        "gates": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ],
+        "rtl": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ]
+      },
+      "pins": {
+        "active_half_ps": [
+          200000,
+          200000
+        ],
+        "clocks": 32,
+        "cpha": 1,
+        "cpol": 1,
+        "cs_low_ps": 13300000,
+        "cs_to_first_edge_ps": 200000,
+        "idle_half_ps": [
+          200000,
+          200000
+        ],
+        "interbyte_idle_ps": [
+          320000,
+          280000,
+          280000
+        ],
+        "interbyte_periods_ps": [
+          520000,
+          480000,
+          480000
+        ],
+        "last_edge_to_cs_ps": 220000,
+        "miso": "5C E2 81 36",
+        "miso_hold_ps": 220000,
+        "miso_outside_launch_ps": [],
+        "miso_plus_140ns": "5C E2 81 36",
+        "miso_setup_ps": 179000,
+        "mosi": "03 AC 70 4D",
+        "mosi_hold_ps": 220000,
+        "mosi_setup_ps": 180000,
+        "period_counts_ps": {
+          "400000": 28
+        },
+        "undriven_samples": []
+      },
+      "raw_csv_identical": true,
+      "row_counts": {
+        "gates": 100,
+        "rtl": 100
+      },
+      "sha256": {
+        "gates": "d98e0eebad34385788373474593a2e69f53131e49c8997919eb1614875b8cfd0",
+        "rtl": "d98e0eebad34385788373474593a2e69f53131e49c8997919eb1614875b8cfd0"
+      },
+      "sigrok": {
+        "miso": "5C E2 81 36",
+        "mosi": "03 AC 70 4D"
+      }
+    },
+    "mode3-missed": {
+      "controls": {
+        "gates": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ],
+        "rtl": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ]
+      },
+      "pins": {
+        "active_half_ps": [
+          200000,
+          200000
+        ],
+        "clocks": 32,
+        "cpha": 1,
+        "cpol": 1,
+        "cs_low_ps": 13300000,
+        "cs_to_first_edge_ps": 200000,
+        "idle_half_ps": [
+          200000,
+          200000
+        ],
+        "interbyte_idle_ps": [
+          320000,
+          280000,
+          280000
+        ],
+        "interbyte_periods_ps": [
+          520000,
+          480000,
+          480000
+        ],
+        "last_edge_to_cs_ps": 220000,
+        "miso": "AE 71 40 9B",
+        "miso_hold_ps": 40000,
+        "miso_outside_launch_ps": [
+          [
+            0,
+            40000
+          ],
+          [
+            1,
+            40000
+          ],
+          [
+            2,
+            40000
+          ],
+          [
+            3,
+            40000
+          ],
+          [
+            6,
+            40000
+          ],
+          [
+            8,
+            40000
+          ],
+          [
+            11,
+            40000
+          ],
+          [
+            14,
+            40000
+          ],
+          [
+            15,
+            40000
+          ],
+          [
+            16,
+            40000
+          ],
+          [
+            17,
+            40000
+          ],
+          [
+            23,
+            40000
+          ],
+          [
+            24,
+            40000
+          ],
+          [
+            26,
+            40000
+          ],
+          [
+            28,
+            40000
+          ],
+          [
+            29,
+            40000
+          ],
+          [
+            31,
+            40000
+          ]
+        ],
+        "miso_plus_140ns": "5C E2 81 36",
+        "miso_setup_ps": 360000,
+        "mosi": "03 AC 70 4D",
+        "mosi_hold_ps": 220000,
+        "mosi_setup_ps": 180000,
+        "period_counts_ps": {
+          "400000": 28
+        },
+        "undriven_samples": [
+          0
+        ]
+      },
+      "raw_csv_identical": true,
+      "row_counts": {
+        "gates": 100,
+        "rtl": 100
+      },
+      "sha256": {
+        "gates": "6ee661119c44178087481f669fb107f89a5311f6aa3cf7f1b0cbbc65ac181384",
+        "rtl": "6ee661119c44178087481f669fb107f89a5311f6aa3cf7f1b0cbbc65ac181384"
+      },
+      "sigrok": {
+        "miso": "AE 71 40 9B",
+        "mosi": "03 AC 70 4D"
+      }
+    },
+    "mode3-pulse": {
+      "controls": {
+        "gates": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ],
+        "rtl": [
+          "missing_select",
+          "wrong_idle",
+          "lost_clock",
+          "shifted_clock",
+          "collision",
+          "mosi_value",
+          "miso_value"
+        ]
+      },
+      "pins": {
+        "active_half_ps": [
+          200000,
+          200000
+        ],
+        "clocks": 32,
+        "cpha": 1,
+        "cpol": 1,
+        "cs_low_ps": 13300000,
+        "cs_to_first_edge_ps": 200000,
+        "idle_half_ps": [
+          200000,
+          200000
+        ],
+        "interbyte_idle_ps": [
+          320000,
+          280000,
+          280000
+        ],
+        "interbyte_periods_ps": [
+          520000,
+          480000,
+          480000
+        ],
+        "last_edge_to_cs_ps": 220000,
+        "miso": "5C E2 81 36",
+        "miso_hold_ps": 60000,
+        "miso_outside_launch_ps": [
+          [
+            0,
+            60000
+          ],
+          [
+            0,
+            180000
+          ]
+        ],
+        "miso_plus_140ns": "DC E2 81 36",
+        "miso_setup_ps": 180000,
+        "mosi": "03 AC 70 4D",
+        "mosi_hold_ps": 220000,
+        "mosi_setup_ps": 180000,
+        "period_counts_ps": {
+          "400000": 28
+        },
+        "undriven_samples": []
+      },
+      "raw_csv_identical": false,
+      "row_counts": {
+        "gates": 95,
+        "rtl": 102
+      },
+      "sha256": {
+        "gates": "95762e6f1b2e23947fb86f31dd28763a1bbe9ff0729c7cec3ece63333da019f2",
+        "rtl": "68aed183d7cf76fb5ac9949cfd8cdb764ea75a911d7d1795e7a61fcded5fc785"
+      },
+      "sigrok": {
+        "miso": "5C E2 81 36",
+        "mosi": "03 AC 70 4D"
+      }
+    }
+  },
+  "clock_hz": 50000000,
+  "decoder_sha256": "57d988e806614821d8aff561eca2f723f8a789e3b334755e8e97471e47bb212d",
+  "firmware": {
+    "0": {
+      "sha256": "77894063ba6edb5de9880cabd23e16ad0a369253f67556919f9e1f909363b934",
+      "words": 59
+    },
+    "1": {
+      "sha256": "70a76f1a421d8f0a8c92665774aaa7fad9b2fc49a52b6a725f8e463e1f3e7948",
+      "words": 60
+    },
+    "2": {
+      "sha256": "169060e640b1ca6ed0235d520d4bae42dabdeaa5ba667dd0e2c78449fa6ff2c0",
+      "words": 59
+    },
+    "3": {
+      "sha256": "e24321f46a3b4bbd891285ebbec91e8c089bc46f6e1674897c78f40a5663e600",
+      "words": 60
+    }
+  },
+  "fixture_sha256": {
+    "19": "21f4bc88fbfc3d4e6f6d362e0e86544dbc40063bd8e87525b51476c974e2e6a9",
+    "20": "cd6ff72675e214ea8c5a3d094f04345961206e987c638682cb0dd05f19da117a",
+    "21": "7b4644f2b77e6ea21520610cbdc603fb32a55147e47018ee0dd3f1f44ce995ee"
+  },
+  "hosted_netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "sdf": false,
+  "target_launch_controls_ns": {
+    "early19": 19,
+    "later21": 21
+  }
+}

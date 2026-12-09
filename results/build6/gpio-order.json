@@ -1,0 +1,329 @@
+{
+  "clock_crosscheck": {
+    "netlist_sha256": "9176ace2fe91cd1d73ce9142c52b5f1c22fcd08b3d3acf95a4e49a14b2c2f4cb",
+    "fixture_sha256": "07b6f223d2e5828453d7e84e420000e8b4c61b022b388b39c6194b9e4f8abab6",
+    "baseline_sha256": "6ed673e9ec81654f12072a93cd9f51e8b1a14c33adc60a76545f7d17316a5380",
+    "launched": 1038596,
+    "sampled": 1038596,
+    "positive_edges": 519298,
+    "physical_timestamp_mismatches": 0,
+    "observations_sha256": "fd307c079c458190c5a5e07fa312e23c3ead75f71fd9ab290e5dd5ca416156a1"
+  },
+  "run": "47606329584",
+  "workflow_commit": "8c67d4f5e125fd1ad9d68d99d5c55915a255d552",
+  "netlist_sha256": "9176ace2fe91cd1d73ce9142c52b5f1c22fcd08b3d3acf95a4e49a14b2c2f4cb",
+  "old_tb_sha256": "87679b6098d35f02dc1af0212c678176119f6afbf2eb34932b4479d280cce63a",
+  "ordered_tb_sha256": "6ed673e9ec81654f12072a93cd9f51e8b1a14c33adc60a76545f7d17316a5380",
+  "patch_sha256": "69c2cd14e1089697a68f9fae7dbe7bf8d34030b8082c818544684b6fd71eba74",
+  "original_exact_check": false,
+  "new_ordered_exact_check": true,
+  "corrected_capture_matches_archive": true,
+  "historic_rpc_and_clock_identical": true,
+  "old_gate_offset_ps": 25000,
+  "fixed_gate_offset_ps": 0,
+  "phase_controls_checked": 4,
+  "noncoincident_controls_checked": 4,
+  "sdf": false,
+  "observations": {
+    "ordered-gates-+0ps-coincident": {
+      "fixture": "ordered",
+      "model": "gates",
+      "shift_ps": 0,
+      "archive_case": "clock/edge_snapshot-40mhz-phase12p5-v2-low-both-1500us",
+      "requests": 1019,
+      "pin_rows": 6484,
+      "transfers": 17,
+      "guest_notifications": 2,
+      "pulse_edges_ps": [
+        5107387502,
+        6607387502
+      ],
+      "reference_sha256": "fd307c079c458190c5a5e07fa312e23c3ead75f71fd9ab290e5dd5ca416156a1",
+      "record_sha256": "fd307c079c458190c5a5e07fa312e23c3ead75f71fd9ab290e5dd5ca416156a1",
+      "matches_original": true,
+      "isolated_uart_sha256": "5661f7305e7c050654a9a8d9b6bc75b8350d3fae9ca6c1fc697be27c3b7f5577",
+      "clock": {
+        "rises": 519298,
+        "first_ps": 12501,
+        "last_ps": 12982437501,
+        "minimum_period_ps": 25000,
+        "maximum_period_ps": 25000
+      }
+    },
+    "ordered-rtl-+0ps-coincident": {
+      "fixture": "ordered",
+      "model": "rtl",
+      "shift_ps": 0,
+      "archive_case": "clock/edge_snapshot-40mhz-phase12p5-v2-low-both-1500us",
+      "requests": 1019,
+      "pin_rows": 6484,
+      "transfers": 17,
+      "guest_notifications": 2,
+      "pulse_edges_ps": [
+        5107387502,
+        6607387502
+      ],
+      "reference_sha256": "fd307c079c458190c5a5e07fa312e23c3ead75f71fd9ab290e5dd5ca416156a1",
+      "record_sha256": "fd307c079c458190c5a5e07fa312e23c3ead75f71fd9ab290e5dd5ca416156a1",
+      "matches_original": true,
+      "isolated_uart_sha256": null,
+      "clock": {
+        "rises": 519298,
+        "first_ps": 12501,
+        "last_ps": 12982437501,
+        "minimum_period_ps": 25000,
+        "maximum_period_ps": 25000
+      }
+    },
+    "old-gates-+0ps-coincident": {
+      "fixture": "old",
+      "model": "gates",
+      "shift_ps": 0,
+      "archive_case": "clock/edge_snapshot-40mhz-phase12p5-v2-low-both-1500us",
+      "requests": 1019,
+      "pin_rows": 6485,
+      "transfers": 17,
+      "guest_notifications": 2,
+      "pulse_edges_ps": [
+        5107412502,
+        6607412502
+      ],
+      "reference_sha256": "fd307c079c458190c5a5e07fa312e23c3ead75f71fd9ab290e5dd5ca416156a1",
+      "record_sha256": "1722f609b83a125349cbe797aa90da327cf531cc977beb5546b0935067267fef",
+      "matches_original": false,
+      "isolated_uart_sha256": null,
+      "clock": {
+        "rises": 519298,
+        "first_ps": 12501,
+        "last_ps": 12982437501,
+        "minimum_period_ps": 25000,
+        "maximum_period_ps": 25000
+      }
+    },
+    "old-rtl-+0ps-coincident": {
+      "fixture": "old",
+      "model": "rtl",
+      "shift_ps": 0,
+      "archive_case": "clock/edge_snapshot-40mhz-phase12p5-v2-low-both-1500us",
+      "requests": 1019,
+      "pin_rows": 6484,
+      "transfers": 17,
+      "guest_notifications": 2,
+      "pulse_edges_ps": [
+        5107387502,
+        6607387502
+      ],
+      "reference_sha256": "fd307c079c458190c5a5e07fa312e23c3ead75f71fd9ab290e5dd5ca416156a1",
+      "record_sha256": "fd307c079c458190c5a5e07fa312e23c3ead75f71fd9ab290e5dd5ca416156a1",
+      "matches_original": true,
+      "isolated_uart_sha256": null,
+      "clock": {
+        "rises": 519298,
+        "first_ps": 12501,
+        "last_ps": 12982437501,
+        "minimum_period_ps": 25000,
+        "maximum_period_ps": 25000
+      }
+    },
+    "ordered-gates--2ps-coincident": {
+      "fixture": "ordered",
+      "model": "gates",
+      "shift_ps": -2,
+      "archive_case": "clock/edge_snapshot-40mhz-phase12p5-v2-low-both-1500us",
+      "requests": 1019,
+      "pin_rows": 6484,
+      "transfers": 17,
+      "guest_notifications": 2,
+      "pulse_edges_ps": [
+        5107387502,
+        6607387502
+      ],
+      "reference_sha256": "fd307c079c458190c5a5e07fa312e23c3ead75f71fd9ab290e5dd5ca416156a1",
+      "record_sha256": "0322a6413be0d3f2e77fb2a3e54bfa2dd10f2f86cf221fb4ed8ab9ca7c50f5dd",
+      "matches_original": false,
+      "isolated_uart_sha256": null,
+      "clock": {
+        "rises": 519298,
+        "first_ps": 12501,
+        "last_ps": 12982437501,
+        "minimum_period_ps": 25000,
+        "maximum_period_ps": 25000
+      }
+    },
+    "ordered-rtl--2ps-coincident": {
+      "fixture": "ordered",
+      "model": "rtl",
+      "shift_ps": -2,
+      "archive_case": "clock/edge_snapshot-40mhz-phase12p5-v2-low-both-1500us",
+      "requests": 1019,
+      "pin_rows": 6484,
+      "transfers": 17,
+      "guest_notifications": 2,
+      "pulse_edges_ps": [
+        5107387502,
+        6607387502
+      ],
+      "reference_sha256": "fd307c079c458190c5a5e07fa312e23c3ead75f71fd9ab290e5dd5ca416156a1",
+      "record_sha256": "0322a6413be0d3f2e77fb2a3e54bfa2dd10f2f86cf221fb4ed8ab9ca7c50f5dd",
+      "matches_original": false,
+      "isolated_uart_sha256": null,
+      "clock": {
+        "rises": 519298,
+        "first_ps": 12501,
+        "last_ps": 12982437501,
+        "minimum_period_ps": 25000,
+        "maximum_period_ps": 25000
+      }
+    },
+    "ordered-gates-+2ps-coincident": {
+      "fixture": "ordered",
+      "model": "gates",
+      "shift_ps": 2,
+      "archive_case": "clock/edge_snapshot-40mhz-phase12p5-v2-low-both-1500us",
+      "requests": 1019,
+      "pin_rows": 6485,
+      "transfers": 17,
+      "guest_notifications": 2,
+      "pulse_edges_ps": [
+        5107412502,
+        6607412502
+      ],
+      "reference_sha256": "fd307c079c458190c5a5e07fa312e23c3ead75f71fd9ab290e5dd5ca416156a1",
+      "record_sha256": "97d1d23e1edd8570296dfde5769029f75039d3595799c80e2977be54c9d12025",
+      "matches_original": false,
+      "isolated_uart_sha256": null,
+      "clock": {
+        "rises": 519298,
+        "first_ps": 12501,
+        "last_ps": 12982437501,
+        "minimum_period_ps": 25000,
+        "maximum_period_ps": 25000
+      }
+    },
+    "ordered-rtl-+2ps-coincident": {
+      "fixture": "ordered",
+      "model": "rtl",
+      "shift_ps": 2,
+      "archive_case": "clock/edge_snapshot-40mhz-phase12p5-v2-low-both-1500us",
+      "requests": 1019,
+      "pin_rows": 6485,
+      "transfers": 17,
+      "guest_notifications": 2,
+      "pulse_edges_ps": [
+        5107412502,
+        6607412502
+      ],
+      "reference_sha256": "fd307c079c458190c5a5e07fa312e23c3ead75f71fd9ab290e5dd5ca416156a1",
+      "record_sha256": "97d1d23e1edd8570296dfde5769029f75039d3595799c80e2977be54c9d12025",
+      "matches_original": false,
+      "isolated_uart_sha256": null,
+      "clock": {
+        "rises": 519298,
+        "first_ps": 12501,
+        "last_ps": 12982437501,
+        "minimum_period_ps": 25000,
+        "maximum_period_ps": 25000
+      }
+    },
+    "ordered-gates-+0ps-40mhz": {
+      "fixture": "ordered",
+      "model": "gates",
+      "shift_ps": 0,
+      "archive_case": "clock/edge_snapshot-40mhz-phase0-v2-low-both-1500us",
+      "requests": 1019,
+      "pin_rows": 6486,
+      "transfers": 17,
+      "guest_notifications": 2,
+      "pulse_edges_ps": [
+        5107387502,
+        6607387502
+      ],
+      "reference_sha256": "1d1a8dccb37f85750097f4a1c1eaacf2794faee988bc83c2e352f1fccaf06001",
+      "record_sha256": "1d1a8dccb37f85750097f4a1c1eaacf2794faee988bc83c2e352f1fccaf06001",
+      "matches_original": true,
+      "isolated_uart_sha256": null,
+      "clock": {
+        "rises": 519298,
+        "first_ps": 12501,
+        "last_ps": 12982437501,
+        "minimum_period_ps": 25000,
+        "maximum_period_ps": 25000
+      }
+    },
+    "ordered-rtl-+0ps-40mhz": {
+      "fixture": "ordered",
+      "model": "rtl",
+      "shift_ps": 0,
+      "archive_case": "clock/edge_snapshot-40mhz-phase0-v2-low-both-1500us",
+      "requests": 1019,
+      "pin_rows": 6486,
+      "transfers": 17,
+      "guest_notifications": 2,
+      "pulse_edges_ps": [
+        5107387502,
+        6607387502
+      ],
+      "reference_sha256": "1d1a8dccb37f85750097f4a1c1eaacf2794faee988bc83c2e352f1fccaf06001",
+      "record_sha256": "1d1a8dccb37f85750097f4a1c1eaacf2794faee988bc83c2e352f1fccaf06001",
+      "matches_original": true,
+      "isolated_uart_sha256": null,
+      "clock": {
+        "rises": 519298,
+        "first_ps": 12501,
+        "last_ps": 12982437501,
+        "minimum_period_ps": 25000,
+        "maximum_period_ps": 25000
+      }
+    },
+    "ordered-gates-+0ps-20mhz": {
+      "fixture": "ordered",
+      "model": "gates",
+      "shift_ps": 0,
+      "archive_case": "clock/edge_snapshot-20mhz-phase0-v2-low-both-1500us",
+      "requests": 1019,
+      "pin_rows": 6362,
+      "transfers": 17,
+      "guest_notifications": 2,
+      "pulse_edges_ps": [
+        5244275002,
+        6744275002
+      ],
+      "reference_sha256": "a134f743637b9f33a35d3edda0d4972cbeabc7a4d8e2786e156450b493d40616",
+      "record_sha256": "a134f743637b9f33a35d3edda0d4972cbeabc7a4d8e2786e156450b493d40616",
+      "matches_original": true,
+      "isolated_uart_sha256": null,
+      "clock": {
+        "rises": 262388,
+        "first_ps": 25001,
+        "last_ps": 13119375001,
+        "minimum_period_ps": 50000,
+        "maximum_period_ps": 50000
+      }
+    },
+    "ordered-rtl-+0ps-20mhz": {
+      "fixture": "ordered",
+      "model": "rtl",
+      "shift_ps": 0,
+      "archive_case": "clock/edge_snapshot-20mhz-phase0-v2-low-both-1500us",
+      "requests": 1019,
+      "pin_rows": 6362,
+      "transfers": 17,
+      "guest_notifications": 2,
+      "pulse_edges_ps": [
+        5244275002,
+        6744275002
+      ],
+      "reference_sha256": "a134f743637b9f33a35d3edda0d4972cbeabc7a4d8e2786e156450b493d40616",
+      "record_sha256": "a134f743637b9f33a35d3edda0d4972cbeabc7a4d8e2786e156450b493d40616",
+      "matches_original": true,
+      "isolated_uart_sha256": null,
+      "clock": {
+        "rises": 262388,
+        "first_ps": 25001,
+        "last_ps": 13119375001,
+        "minimum_period_ps": 50000,
+        "maximum_period_ps": 50000
+      }
+    }
+  }
+}

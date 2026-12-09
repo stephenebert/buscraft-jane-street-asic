@@ -1,0 +1,51 @@
+{
+  "run_id": "47674780883",
+  "commit": "d4c9104f1636c4fc74d7002ef7b7c588ccdb73af",
+  "netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "spef_sha256": "93f89ccce89b3998da8d0dd71cbb721bdf7fa188f3128a0a8c0a2e05cfa4ece4",
+  "original_sdc_sha256": "1f835b901915945ff9045438091b02a28da50678c3106815b5c9c98d785c8cdf",
+  "stock_sdc_sha256": "67f1433291f35f215f9ba09ea935f28921ee50b2458b92490e3774051fb7ea97",
+  "capture_register": "_36806_",
+  "launch_register": "_36212_",
+  "clock_ns": 20,
+  "external_delay_each_way_ns": 10,
+  "corners": {
+    "fast_1p32V_m40C": {
+      "full_chip_fixed_io_setup_ns": 5.860851,
+      "full_chip_fixed_io_hold_ns": 0.149471,
+      "response_bound_ns": 82.86824,
+      "deadline_margin_ns": 17.13176,
+      "input_output_slacks_ns": {
+        "input": 9.581144,
+        "output": 7.550616
+      },
+      "setup_slack_ns": 7.86085174758546,
+      "hold_slack_ns": 0.14947121741176142
+    },
+    "typ_1p20V_25C": {
+      "full_chip_fixed_io_setup_ns": 3.807007,
+      "full_chip_fixed_io_hold_ns": 0.349362,
+      "response_bound_ns": 84.087248,
+      "deadline_margin_ns": 15.912751999999998,
+      "input_output_slacks_ns": {
+        "input": 9.436808,
+        "output": 6.475944
+      },
+      "setup_slack_ns": 5.807007483680554,
+      "hold_slack_ns": 0.3493615495782873
+    },
+    "slow_1p08V_125C": {
+      "full_chip_fixed_io_setup_ns": 0.386967,
+      "full_chip_fixed_io_hold_ns": 0.706066,
+      "response_bound_ns": 86.236536,
+      "deadline_margin_ns": 13.763463999999999,
+      "input_output_slacks_ns": {
+        "input": 9.181021,
+        "output": 4.582443
+      },
+      "setup_slack_ns": 2.3869671359542517,
+      "hold_slack_ns": 0.7060658924045089
+    }
+  },
+  "closed_and_under_100ns": true
+}

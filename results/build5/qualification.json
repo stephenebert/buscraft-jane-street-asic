@@ -1,0 +1,79 @@
+{
+  "qualified": true,
+  "run_id": 47580951758,
+  "hardware_source_commit": "b9b700af98c2558b3c906119b592400776c1032f",
+  "workflow_commit": "aef7812c0f71e6aea8221eacdca53f38fd0c47b3",
+  "netlist_sha256": "992dd80c7b8d66cc4a1c4513c858c0a2f91a613fb0bf03e1e7a0276a458f2fb8",
+  "gds_sha256": "7a2636a4e1484072e499cfa9a9a36487ee713f47c796a6017085158597682c43",
+  "lef_sha256": "89be9fb8c99ed09c03396a7380ff4ab39e1e182dc88632629edc7dd43210cedf",
+  "precheck_pass": 10,
+  "official_precheck_xml_sha256": "6192deb8c8a530517db924db985035309d885a6a66495aa6a340d2607172b1f0",
+  "hx711": {
+    "worst_bound_ns": 99.558165,
+    "clock_ns": 25,
+    "external_delay_each_way_ns": 10,
+    "corners": {
+      "fast_1p32V_m40C": {
+        "response_bound_ns": 97.140123,
+        "deadline_margin_ns": 2.8598769999999973,
+        "input_output_slacks_ns": {
+          "input": 14.689383,
+          "output": 13.170494
+        },
+        "setup_slack_ns": 3.349614014301227,
+        "hold_slack_ns": 0.1422974556241069
+      },
+      "typ_1p20V_25C": {
+        "response_bound_ns": 98.00646,
+        "deadline_margin_ns": 1.9935399999999959,
+        "input_output_slacks_ns": {
+          "input": 14.590714,
+          "output": 12.402826
+        },
+        "setup_slack_ns": 2.576291253251982,
+        "hold_slack_ns": 0.333554415751223
+      },
+      "slow_1p08V_125C": {
+        "response_bound_ns": 99.558165,
+        "deadline_margin_ns": 0.44183499999999754,
+        "input_output_slacks_ns": {
+          "input": 14.411542,
+          "output": 11.030293
+        },
+        "setup_slack_ns": 1.287372911378998,
+        "hold_slack_ns": 0.7000508149092742
+      }
+    }
+  },
+  "equivalence": {
+    "eqy_partitions_passed": 268,
+    "abc_one_step_comparands": 4801,
+    "state_bits": 1531,
+    "scope": "Zero-delay digital functional equivalence, with common arbitrary present register state and two identical SRAMs in corresponding states. Arbitrary returning data is shared independently per bit and per engine. SRAM array internals, analog behavior, power, and timing are outside this proof."
+  },
+  "carryover_studies": 18,
+  "firmware_profiles_replay_cases": 70,
+  "draw": [
+    "sd-spi-r7",
+    "can-ack",
+    "lin-responder"
+  ],
+  "physical_measurement": false,
+  "verification_kits": {
+    "Buscraft-carryover.zip": "3503222ead9c739b044576c83c5b76fb7d983cae9b095cc63c2f2af2d665fa1f",
+    "Buscraft-equivalence.zip": "8048c89c90302a0d332d46d4059b3a481b92f33819dedd5344af2f789d9eff08",
+    "Buscraft-firmware-profiles.zip": "5718e3b6194ec7248a9915b61ba11946fc8244bf5e932f5d8e2dc00f7f3f4bc1",
+    "Buscraft-physical.zip": "b967f638bb18bd11fc35f556856f2b2f662632654669b558fd3b64b9dd4c6c4f",
+    "Buscraft-serial-timing.zip": "c2c8428bc6217b5471dd9ae7ffcb90a6b37509d31740386045283e4a66cb3f48"
+  },
+  "physical_and_equivalence_checks": {
+    "physical_report_sha256": "9c69ac8c00d0fa6948fec71a399e32a386c823ec995e8aa2ca483f61cd0ce5ca",
+    "proof_sha256": "eb9b959bacb45524f76cd9e6085037ae4336c9efd71e9a09858253bb38eb1507",
+    "timing_files": {
+      "nom_fast_1p32V_m40C": "90450ca8264e206f7b185f7a35c5405f088d83889b7714c103e457dfcf377f0d",
+      "nom_slow_1p08V_125C": "97052c3f7b298cc764a00a19a4cbb07267938e7f9461b155465acff775bca991",
+      "nom_typ_1p20V_25C": "cccd709031f480f3bcb889a2be0134876e6e13a1acd5120761759cee76ea3e0c"
+    }
+  },
+  "offline_application_kit_sha256": "814eebe85ac2d9cdafd4f5e6bd702d04652c70fdeb293011f3b4bf2bf72d794a"
+}

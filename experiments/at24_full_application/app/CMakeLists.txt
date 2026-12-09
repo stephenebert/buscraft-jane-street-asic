@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.13.1)
+find_package(Zephyr REQUIRED HINTS $ENV{ZEPHYR_BASE})
+project(at24_full_application)
+target_sources(app PRIVATE src/main.c)
+target_sources(drivers__i2c PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src/controller.c)

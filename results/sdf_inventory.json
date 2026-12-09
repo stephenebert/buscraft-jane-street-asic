@@ -1,0 +1,163 @@
+{
+  "archive": {
+    "bytes": 9345983,
+    "path": "results/sdf_inventory_evidence.tar.gz",
+    "sha256": "bf8b90c19ec41b79da3f8d915d39720c812b04f19cc8f5cc672ae4cda68337d5"
+  },
+  "engineering_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "files": {
+    "auditor/README.md": {
+      "bytes": 3537,
+      "sha256": "75fde3ffe85218f05aa836766308edc0f4b7042fc7fa9339696842642949ddab"
+    },
+    "auditor/audit.py": {
+      "bytes": 11016,
+      "sha256": "c67b632c181041a9e9c4768141a7370acf071019b8ea922b14f916db9df90d8f"
+    },
+    "auditor/package.py": {
+      "bytes": 2569,
+      "sha256": "827267159c483b6c06028cf299c035f5ee60a278285e4697397a4c6014f7c492"
+    },
+    "auditor/run.py": {
+      "bytes": 7447,
+      "sha256": "490e8c8fe21537c401e86a4d1b703767d5425dd88addc3f9066cb067bc4d005b"
+    },
+    "auditor/verify.py": {
+      "bytes": 4655,
+      "sha256": "99059a2f94c94716cd3ea9f138ff3839dbdc6087031655a19a688c020443bbdf"
+    },
+    "capture.json": {
+      "bytes": 2586,
+      "sha256": "178c71b9e1f76838155ab68dbed5898e8a4c0967dc38be913d45575ae4afbfb7"
+    },
+    "development-observations/audit.log": {
+      "bytes": 321,
+      "sha256": "be851b5b4e28ea9eebf57321ed338c0627e4f507fb665e1cf1e32969403565a0"
+    },
+    "development-observations/notes.json": {
+      "bytes": 786,
+      "sha256": "95200a9de6903172518105e7e226dd277e45b175c63dcc180f42e289a820b3f0"
+    },
+    "development-observations/parser-qualification-02.log": {
+      "bytes": 613,
+      "sha256": "aeb526bfebc26fac50d14582e8c8f16168b1c97f94b62d1c10e0a4a195c25d1b"
+    },
+    "development-observations/parser-qualification-03.log": {
+      "bytes": 494,
+      "sha256": "fa4d0b7f29716d6818bddeb2c0f68259d76d99de096606ae73af0ff06199dfc3"
+    },
+    "development-observations/parser-qualification-04.log": {
+      "bytes": 4068,
+      "sha256": "176b6833f3a5045279123dcff8d62e63a43cfa8cee3331fc876732e09a6d559a"
+    },
+    "development-observations/parser-qualification.log": {
+      "bytes": 516,
+      "sha256": "1dfcd71032698007e27fd85367a964ecab820cf5d1084b22088b33fa136c976b"
+    },
+    "inputs/PDK-SOURCES": {
+      "bytes": 54,
+      "sha256": "38db3c8334e9f1fee0be3e0a9bb5bfe8a9dcdc02ad6bbd23a82372eaffdcfe55"
+    },
+    "inputs/hosted/netlist.v": {
+      "bytes": 5602872,
+      "sha256": "a2e9e592a68e114d3f5daf34e1c95585e80f6bb964d04e5b526b6b6575c2d061"
+    },
+    "inputs/hosted/nom_fast_1p32V_m40C.sdf": {
+      "bytes": 17804534,
+      "sha256": "64c9a002cea82261829c5ceab4301dabdf97d86e44959c986a1b656f46f06216"
+    },
+    "inputs/hosted/nom_slow_1p08V_125C.sdf": {
+      "bytes": 17804534,
+      "sha256": "f7ec1869680dd9a1ff2ccd0e5b7b193cab6f79b8282fc6c9c5cb6773684c3f9d"
+    },
+    "inputs/hosted/nom_typ_1p20V_25C.sdf": {
+      "bytes": 17804532,
+      "sha256": "6e2cc0b01b43a5535524f6af2e2c705c0938294e8b486f6492de473b41e9e693"
+    },
+    "inputs/hosted_flex_v3.json": {
+      "bytes": 4058,
+      "sha256": "a4b8e0eefaaf5e48575b6d83cf1c8a7e0e493e1021438c436492559f6e92fa33"
+    },
+    "inputs/local/netlist.v": {
+      "bytes": 5602872,
+      "sha256": "a2e9e592a68e114d3f5daf34e1c95585e80f6bb964d04e5b526b6b6575c2d061"
+    },
+    "inputs/local/nom_fast_1p32V_m40C.sdf": {
+      "bytes": 17804534,
+      "sha256": "b237545b0c58bbda768dc4e238ecf01f7a120190fe12fa23377d7099bf341477"
+    },
+    "inputs/local/nom_slow_1p08V_125C.sdf": {
+      "bytes": 17804534,
+      "sha256": "e19a29e37bd8b5093f0ab7b68abd5fb43da9c02f60777044f174ecd2eee807fd"
+    },
+    "inputs/local/nom_typ_1p20V_25C.sdf": {
+      "bytes": 17804532,
+      "sha256": "6112521cb13ce6c83435b6fda65f0a3dfb2869d52ebc1969cf3272f6f9408674"
+    },
+    "inputs/physical_qualification.json": {
+      "bytes": 237049,
+      "sha256": "2e71a7d75eaaf3d043d230d85daac361359e1462788c604deec864e072260e67"
+    },
+    "inputs/run-receipt.json": {
+      "bytes": 171624,
+      "sha256": "a34091b2458366ce1e518770bc8db45d494ea5d4953124bda6d9ec17ce911146"
+    },
+    "inputs/sg13cmos5l_stdcell.v": {
+      "bytes": 83886,
+      "sha256": "b0adbc84c8f78feb01c3d8d9d55e9818ee6502347d336f3a1f846e6a5d64e0a2"
+    },
+    "licenses/LICENSE-IHP": {
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "licenses/LICENSE-project": {
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "licenses/NOTICE-project": {
+      "bytes": 5997,
+      "sha256": "f5ff2a41e38db7a6ce7401ace1c62d3ec40b061c79d04eae946b9c895a0a859c"
+    },
+    "report.json": {
+      "bytes": 33184,
+      "sha256": "fe570d357315fc81af210bc451155ef0b37421e5a367a6cf49cbe3ad294557b2"
+    },
+    "review.md": {
+      "bytes": 3894,
+      "sha256": "0fbb86ee65a94a939bbb059674b928c2ddab2aba520c912c50547a73ba204470"
+    }
+  },
+  "hosted_run_id": "38198023828",
+  "hosted_source_commit": "5e537ad857f2fd96554e14f0e3de3108ee21ecc8",
+  "inventories": 6,
+  "limits": [
+    "Structural inventory, not full SDF numeric-delay semantics or library arc coverage.",
+    "No simulator annotation or SDF timing-check execution was performed.",
+    "128 disconnected clock-load outputs remain explicitly recorded per file.",
+    "Existing gate tests are functional without SDF. No board or silicon measurements."
+  ],
+  "local_hosted_comparison": {
+    "nom_fast_1p32V_m40C": {
+      "equal_after_only_DATE_normalization": true,
+      "hosted_date": "Mon Oct 12 04:11:43 2026",
+      "local_date": "Sat Oct 10 02:56:29 2026",
+      "raw_bytes_equal": false
+    },
+    "nom_slow_1p08V_125C": {
+      "equal_after_only_DATE_normalization": true,
+      "hosted_date": "Mon Oct 12 04:11:43 2026",
+      "local_date": "Sat Oct 10 02:56:29 2026",
+      "raw_bytes_equal": false
+    },
+    "nom_typ_1p20V_25C": {
+      "equal_after_only_DATE_normalization": true,
+      "hosted_date": "Mon Oct 12 04:12:09 2026",
+      "local_date": "Sat Oct 10 02:56:29 2026",
+      "raw_bytes_equal": false
+    }
+  },
+  "netlist_sha256": "a2e9e592a68e114d3f5daf34e1c95585e80f6bb964d04e5b526b6b6575c2d061",
+  "schema": "sdf-inventory-supplement-v1",
+  "sdf_rejection_controls": 7,
+  "status": "passed_with_documented_limits"
+}

@@ -1,0 +1,93 @@
+{
+  "schema": "buscraft-software-edge-case-repair-v1",
+  "created_utc": "2026-10-28T06:32:50.399454+00:00",
+  "tested_code_commit": "6016588ce452b61b66f58049b5857cdbd74bf932",
+  "status": "passed",
+  "fixes": [
+    "Invalidate controller ARM session and release Pico drive if post-START status or receipt construction fails; do not monitor a failed ARM response.",
+    "Validate complete decimal tokens and destination ranges in the specialized MAX31855 utility before narrowing or IIO access; preserve count -1.",
+    "Make recovery runner acceptance checks independent of Python optimization; bind source, runtime, fixture, config and plan before starting tools."
+  ],
+  "source_sha256": {
+    "demo/asic-bringup/continuous.py": "554300127978d69917427a7ab6942feb8c91af43fac761252b7aabe2a69797fa",
+    "experiments/application_recovery_paths/run.py": "576cdfee370cb171524b1d5069a48f9a2947b0dc04acf978289d463a024b5f15",
+    "experiments/max31855_fault_display/build.py": "bc2e574c8d1fc4552b4c07bfc9ce626df5426a577e8b11645db3de28f6af6361",
+    "test/test_application_recovery_validation.py": "d4950dab1b319bd19e49cb380f6d12e4d080253f86f1f2547160703a25cfc661",
+    "test/test_controller_arm_failure.py": "a32d2e04557985531fbae2c1557303d663234ff20a05a83a7448f7670391ac2e",
+    "test/test_max31855_cli_validation.py": "139b4cc31e0795e264e16156cfbd233fe4d58ae91fcd8234db6105e7deba9f37"
+  },
+  "software": {
+    "cases": 1810,
+    "passed": 1810,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "modules": 143,
+    "excluded_modules": 46,
+    "report": "results/software_edge_case_regression_20261028.json.gz",
+    "sha256": "dbde165dd8caf640a8f72ba4ddd701f941c3d15abe9bd290f8b06cec1b6381f0"
+  },
+  "clean_checkout": true,
+  "source_unchanged_during_run": true,
+  "dependency_scope": "Qualified Python environment and documented hash-checked fixture archives reused; no dependency rebuild.",
+  "new_regression_methods": 16,
+  "focused_tests": {
+    "controller_methods": 7,
+    "sensor_methods": 6,
+    "sensor_full_main_cli_invocations": 120,
+    "runner_methods": 3,
+    "runner_subprocess_controls": 100,
+    "note": "These methods are included in the software suite, not additional tests to add to its total."
+  },
+  "fresh_controller_execution": {
+    "runtimes": [
+      "Unix MicroPython with 128 KiB heap",
+      "CPython"
+    ],
+    "matching_case_results": 13,
+    "matching_source_files": 27,
+    "matching_public_trace_hashes": {
+      "pins": "db7d4d85520edd4eb918f5d89250e330ae5ce2836d01d19869d0a5cc1034b9f5",
+      "bus": "1161d5825b30dffd962982dc7f31c6b211c729c3f01e0a234b77dc5168cb5005",
+      "events": "f19120b22448931308433a50ba99cfe9258203b33d27bb8df1408eb03f45da7b",
+      "outputs": "90cb14e52dfc890c6aa419fb2bd642c00f3e71414f28779ec13b951e2bebaaff"
+    },
+    "source_binding": "Executed before commit using these exact source bytes; every captured file was subsequently verified against tested_code_commit.",
+    "comparison_in_archive": "runtime-comparison.json"
+  },
+  "fresh_sensor_controls": {
+    "compiled_arm64_utility_sha256": "ff9e49f3a4aab37666405a7d220f3aa35332919c6e2180b964cb8af478d77b84",
+    "display_read_layout_controls": 65,
+    "audit_checks": 67,
+    "cli_reproduction_controls": 6
+  },
+  "frozen_hardware_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "hardware_sha256": {
+    "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+    "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+    "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46",
+    "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+    "src/project.v": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c"
+  },
+  "notice_sha256": "453f2c7c63f60e4e0ec1e2334c912c86e4e59565b124b530f3124ed5c84248fa",
+  "preservation": {
+    "preexisting_untracked_files_unchanged": 77,
+    "production_rtl_unchanged": true,
+    "historical_evidence_unchanged": true
+  },
+  "evidence": {
+    "path": "results/software_edge_case_repair_20261028_evidence.tar.gz",
+    "sha256": "c451ecd0f5d8a2bebf12a4f82db532d04a6a9743c335514313ce20542e684f61",
+    "bytes": 233134,
+    "files": 416,
+    "scope": "Commands, raw software logs/XML, source snapshots and runtime summaries. Large runtime pin/RPC traces remain local with hashes; this compact archive is not a self-contained simulator replay."
+  },
+  "limits": [
+    "Controller failure injection uses deterministic CPython callbacks. The fresh 13-case MicroPython/RTL workload does not inject physical heap exhaustion.",
+    "Recovery invalidates the host session and attempts Pico release; it does not stop or reset the ASIC engine or its peer. Clock/watchdog and global CLOSE remain the recovery mechanisms.",
+    "The sensor utility and controls were rebuilt using a cached qualified runtime. No new Linux boots were executed.",
+    "Existing application packets were replayed under their original identities, not relabeled as new executions.",
+    "Functional RTL simulation, without SDF, board or silicon measurements.",
+    "No Overleaf/PDF or review-release refresh in this code repair."
+  ]
+}

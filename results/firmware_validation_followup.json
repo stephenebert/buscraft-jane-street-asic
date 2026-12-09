@@ -1,0 +1,139 @@
+{
+  "schema": "firmware-validation-followup-v1",
+  "status": "pass",
+  "baseline_commit": "4f6be70829f0c18d479b0c724cd2fe81853b6e31",
+  "change": "Validate final firmware images and reject every out-of-image host label; keep deliberate terminal PAUSE exceptions local to their fixtures.",
+  "api": "validate_words(words, profile=\"legacy-v1\", *, labels=None, allow_terminal_pause=False) -> checked list copy",
+  "sources": {
+    "tools/protocol_program.py": "b8c5c35191f42af23477c034ab37ffcdf5d3374d437aeb750c006325e87f588c",
+    "tools/uart_program.py": "2085dd35e91fd028c0059cf99e191684e4c4ba017fe8e9f0fbf211723cb5e041",
+    "experiments/flexibility/firmware.py": "2c9a01a6e24b62c2d177f98ec4a663437ec99885f892c618027556f75aba5be9",
+    "experiments/flexibility/isa.py": "11eefef4abf8b9e0f17a27683b34259c1a825cbffe4fb64d806f31ed0cdc6c0b",
+    "experiments/flexibility/check_isa.py": "873fbc598cb0157c6ff6f1072f470feb8f97efeaf6146593f929c0972af7f468",
+    "experiments/short_pulse_linux/program.py": "7d3b6255cd66adfe6a0b353624b5e619f8056d2346789e87dca9058e431ce2cf",
+    "test/test_firmware_validation.py": "79c8d7dd0019e1464386a6b1f953d694a9738555c08c0a3ee9612938acdc2ad2",
+    "test/test_assembler_guards.py": "da9f6698aa64b1986fefd6a9ad145deb256c553b9f0d130f88ee1befd5e56ccb",
+    "test/test_uart_program.py": "262bb04ad7107007ca4ba14ab9352b7f88261addf50502fd6bf607c3b3837823",
+    "test/test_protocol_program.py": "85e5deb5bc8f3cfec2cde33794b82b486ac5c4f8b8b19a928438f108e61e2e2a",
+    "test/test_flex_timing_profile.py": "f3db60addc8c3ef542d309a5b80ef8679360f964873f719e9bf38ae490b4bacf"
+  },
+  "baseline_generator_sources": {
+    "tools/protocol_program.py": "d4dd09cd497a12d2b757168dca2f8775b53990b6d5e5b586f80883c939d63da1",
+    "tools/uart_program.py": "170b93d634ea46bb13e6821a4eb98dbf2098bcbae8f3f9c0bda419586322346b",
+    "experiments/flexibility/isa.py": "f031e97f0aba287660728460d39238d7bbfadeefd39e14bf88f38e5d371e2cb5",
+    "experiments/flexibility/firmware.py": "417a775be1b3df23901343549479c484dc07846673b03c28170db280d66e26d2",
+    "experiments/short_pulse_linux/program.py": "28e2f04ee5febcf886a68e84c55cbc1b6c14fbc6b8a2e24ac7e748d42732cdd7"
+  },
+  "comparison": {
+    "images": 2509,
+    "all_words_and_labels_identical": true,
+    "encoding": "16-bit words, little endian",
+    "matrix": [
+      "UART: every single byte 0..255, periods 3/128/4097, all three hardware profiles; all allowed payload lengths using bytes(range(length)) at those periods.",
+      "Protocol generators: UART RX, SPI master/target, I2C read/write, breakpoint at minimum/maximum selected parameters for all three profiles.",
+      "Long UART: every length 1..14 at periods 3/128/4097 plus default payload.",
+      "Short pulse: default repeating UART, delays 1/200/4096/40000 with pulse widths 1/36000/40000 and none/persistent output modes.",
+      "Candidate ISA: all six existing high-address instruction images, including intentional terminal-PAUSE fixtures."
+    ],
+    "by_generator": {
+      "tools.uart_program.uart_program": {
+        "count": 2406,
+        "ordered_image_hashes_sha256": "f1ccacae7d4a72358bdfa6ce34dc0815c58452dc94f137137642036950b5d596"
+      },
+      "tools.protocol_program.uart_rx_program": {
+        "count": 6,
+        "ordered_image_hashes_sha256": "cdd32546e23ff575c0f7c0ca6c2566804bd81ab4cf998892e7bd2e38ef2acabc"
+      },
+      "tools.protocol_program.spi_master_program": {
+        "count": 6,
+        "ordered_image_hashes_sha256": "fe024473f306724b2a565c78b6d79533a1eeda9a302f320c85f08a5d8bd4285e"
+      },
+      "tools.protocol_program.spi_target_program": {
+        "count": 3,
+        "ordered_image_hashes_sha256": "59d94b4ad45653338dc146d35acedb113e87c02ba01e4f2e9408b557e19973c5"
+      },
+      "tools.protocol_program.i2c_write_program": {
+        "count": 6,
+        "ordered_image_hashes_sha256": "04110a6c70a6faccced037262e2158c42d83426d218107ecb12202ee91526e65"
+      },
+      "tools.protocol_program.i2c_read_program": {
+        "count": 6,
+        "ordered_image_hashes_sha256": "ee02514b1fc7f4592e2dc2219617d457b729ceafe0acc0424d564deaaec8d630"
+      },
+      "tools.protocol_program.breakpoint_swd_program": {
+        "count": 6,
+        "ordered_image_hashes_sha256": "9edeaf83546774447f8fcb2281d1fad3153698470502a4924a38475d7b00dd4b"
+      },
+      "experiments.flexibility.firmware.long_uart": {
+        "count": 43,
+        "ordered_image_hashes_sha256": "9663cdb0872722992756b80246d4fd53610ef805d93b68361e21f8d1fe0a7c72"
+      },
+      "experiments.short_pulse_linux.program.uart_firmware": {
+        "count": 1,
+        "ordered_image_hashes_sha256": "c6e3a2a513e246808b227def5f58ee1bc1e8424411c915cb34dd792ee22d2de5"
+      },
+      "experiments.short_pulse_linux.program.firmware": {
+        "count": 20,
+        "ordered_image_hashes_sha256": "afddf78528754a7d03046a0735a915c8b5ad951ba021e75d4c06edb2a5616389"
+      },
+      "experiments.flexibility.isa.jump_loop70": {
+        "count": 1,
+        "ordered_image_hashes_sha256": "976368170199657fe1a5b4458f603bed06336cc2dcf5acdd5d21df26b1e5a0a7"
+      },
+      "experiments.flexibility.isa.jump127": {
+        "count": 1,
+        "ordered_image_hashes_sha256": "d211bae9719f883693eea47d10a3c86a5e647fa84290541a0ef1cfb5cfa8982b"
+      },
+      "experiments.flexibility.isa.jpin_p3_level0_actual0_target70": {
+        "count": 1,
+        "ordered_image_hashes_sha256": "97b76f0ccfc5d1b85a2fef18365dd54bf08e7930821da4659b7ed2dbba007442"
+      },
+      "experiments.flexibility.isa.jpin_p2_level1_actual1_target90": {
+        "count": 1,
+        "ordered_image_hashes_sha256": "31dcecd525bd3e15d558a3bb7b517bdf072226620d732b60c054bacb4a3f7567"
+      },
+      "experiments.flexibility.isa.jpin_p1_level0_actual1_target110": {
+        "count": 1,
+        "ordered_image_hashes_sha256": "cec06d3f755de5fbf0a8c2d9c41127b88561b098095bc16f5fc66496fedbcfd0"
+      },
+      "experiments.flexibility.isa.jpin_p0_level1_actual0_target100": {
+        "count": 1,
+        "ordered_image_hashes_sha256": "4fadc9d0e0539a6764ba48b9d06cce3b4474c2d53dbb84efb3aa6127c083e1bd"
+      }
+    }
+  },
+  "tests": [
+    {
+      "name": "unit",
+      "returncode": 0,
+      "output": "...........................\n----------------------------------------------------------------------\nRan 27 tests in 0.065s\n\nOK"
+    },
+    {
+      "name": "optimized-unit",
+      "returncode": 0,
+      "output": "...........................\n----------------------------------------------------------------------\nRan 27 tests in 0.062s\n\nOK"
+    },
+    {
+      "name": "profile-pytest",
+      "returncode": 0,
+      "output": "..................................................                       [100%]\n50 passed in 0.14s"
+    }
+  ],
+  "test_runtime": {
+    "native_python": "3.9.6",
+    "docker_image": "sha256:88ecfbbfa34110432173944c0148251e0f47216b21cece7b6e03aef4583a344f",
+    "docker_network": "none",
+    "docker_pull": "never"
+  },
+  "reproduce_tests": [
+    "python3 -m unittest test.test_firmware_validation test.test_assembler_guards test.test_uart_program test.test_protocol_program",
+    "python3 -O -m unittest test.test_firmware_validation test.test_assembler_guards test.test_uart_program test.test_protocol_program",
+    "python3 -m pytest -q test/test_assembler_guards.py test/test_firmware_validation.py test/test_uart_program.py test/test_protocol_program.py test/test_flex_timing_profile.py"
+  ],
+  "limits": [
+    "Structural validation conservatively checks encodings and loaded control flow; it does not prove protocol behavior or termination.",
+    "Generator comparison covers the listed matrix, not all possible programs.",
+    "No production RTL, qualified images, historical receipts, physical archives or instruction timing changed.",
+    "This receipt adds no new HDL execution, SDF timing simulation or board/silicon measurement."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "full-linux-rtl-plan-v1",
+  "status": "declared_before_execution",
+  "date": "2026-10-04",
+  "kernel_base": "50bdc4d44110acb5f45670227b16b9fbbaf08527",
+  "source_variants": {
+    "old": "50bdc4d44110acb5f45670227b16b9fbbaf08527",
+    "race_fix": "897120d41e7afd9da435cb00041a142aeeb53c07",
+    "complete_fix": "884af72c90016cfccd5717439c86b48702cbf184"
+  },
+  "conditions": ["none", "before", "late"],
+  "fresh_guest_per_case": true,
+  "core_clock_hz": 20000000,
+  "bus_half_period_core_cycles": 100,
+  "source_phase_core_cycles": 0,
+  "model_identity_independent_of_driver_variant": true,
+  "irq": "modeled level-low parent, real Linux threaded dispatch and userspace GPIO event",
+  "initial_service": "explicit separate shared-IRQ source",
+  "late_input": "actual RTL P2 after selected third falling bit of INTFB, unchanged repaired 64-word program",
+  "expected": {
+    "old": {"none": {"events": 0}, "before": {"events": 1}, "late": {"events": 0, "pending": 0}},
+    "race_fix": {"none": {"events": 0, "lock_leak": true}, "before": {"events": 1}, "late": {"events": 0, "pending": 1, "lock_leak": true}},
+    "complete_fix": {"none": {"events": 0}, "before": {"events": 1}, "late": {"events": 1, "pending": 0}}
+  },
+  "must_preserve": ["failed builds", "failed runs", "unaltered upstream drivers", "raw wire traces", "full boot and RPC logs"],
+  "not_established": ["physical board behavior", "manufactured silicon", "real-time guest-to-pin timing", "all legal traffic", "human preference", "competitive superiority"]
+}

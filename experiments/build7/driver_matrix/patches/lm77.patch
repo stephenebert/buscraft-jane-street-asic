@@ -1,0 +1,87 @@
+--- a/drivers/hwmon/lm77.c
++++ b/drivers/hwmon/lm77.c
+@@ -83,7 +83,7 @@
+  * All registers are word-sized, except for the configuration register.
+  * The LM77 uses the high-byte first convention.
+  */
+-static u16 lm77_read_value(struct i2c_client *client, u8 reg)
++static int lm77_read_value(struct i2c_client *client, u8 reg)
+ {
+ 	if (reg == LM77_REG_CONF)
+ 		return i2c_smbus_read_byte_data(client, reg);
+@@ -103,7 +103,8 @@
+ {
+ 	struct lm77_data *data = dev_get_drvdata(dev);
+ 	struct i2c_client *client = data->client;
+-	int i;
++	int temp[t_num_temp];
++	int i, ret;
+ 
+ 	mutex_lock(&data->update_lock);
+ 
+@@ -111,12 +112,17 @@
+ 	    || !data->valid) {
+ 		dev_dbg(&client->dev, "Starting lm77 update\n");
+ 		for (i = 0; i < t_num_temp; i++) {
+-			data->temp[i] =
+-			  LM77_TEMP_FROM_REG(lm77_read_value(client,
+-							     temp_regs[i]));
++			ret = lm77_read_value(client, temp_regs[i]);
++			if (ret < 0)
++				goto fail;
++			temp[i] = LM77_TEMP_FROM_REG(ret);
+ 		}
+-		data->alarms =
+-			lm77_read_value(client, LM77_REG_TEMP) & 0x0007;
++		ret = lm77_read_value(client, LM77_REG_TEMP);
++		if (ret < 0)
++			goto fail;
++
++		memcpy(data->temp, temp, sizeof(temp));
++		data->alarms = ret & 0x0007;
+ 		data->last_updated = jiffies;
+ 		data->valid = true;
+ 	}
+@@ -124,6 +130,11 @@
+ 	mutex_unlock(&data->update_lock);
+ 
+ 	return data;
++
++fail:
++	data->valid = false;
++	mutex_unlock(&data->update_lock);
++	return ERR_PTR(ret);
+ }
+ 
+ /* sysfs stuff */
+@@ -133,6 +144,9 @@
+ {
+ 	struct sensor_device_attribute *attr = to_sensor_dev_attr(devattr);
+ 	struct lm77_data *data = lm77_update_device(dev);
++
++	if (IS_ERR(data))
++		return PTR_ERR(data);
+ 
+ 	return sprintf(buf, "%d\n", data->temp[attr->index]);
+ }
+@@ -144,6 +158,9 @@
+ 	struct lm77_data *data = lm77_update_device(dev);
+ 	int nr = attr->index;
+ 	int temp;
++
++	if (IS_ERR(data))
++		return PTR_ERR(data);
+ 
+ 	temp = nr == t_min ? data->temp[nr] + data->temp[t_hyst] :
+ 			     data->temp[nr] - data->temp[t_hyst];
+@@ -205,6 +222,10 @@
+ {
+ 	int bitnr = to_sensor_dev_attr(attr)->index;
+ 	struct lm77_data *data = lm77_update_device(dev);
++
++	if (IS_ERR(data))
++		return PTR_ERR(data);
++
+ 	return sprintf(buf, "%u\n", (data->alarms >> bitnr) & 1);
+ }
+ 

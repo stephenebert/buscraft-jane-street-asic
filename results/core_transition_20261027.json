@@ -1,0 +1,49 @@
+{
+  "schema": "buscraft-bounded-core-transition-result-v1",
+  "status": "passed",
+  "date": "2026-10-27",
+  "base_commit": "9fe0aa80db5a562dad1f4f83c2c468822c949865",
+  "hardware_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "source_sha256": {
+    "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+    "experiments/core_transition/core_transition_tb.v": "536dc9d22a6020e426eedcac736e32fe9650cd0086a593e69bfdea6650928368",
+    "experiments/core_transition/mutant-fault-drive.v": "d3195976c836c659dd8906134e7a34208500a71c5e59f226dfd17d5f132571fe",
+    "experiments/core_transition/mutant-jpin-upper.v": "d2b1b443301f6931fce0e592e4898cc07af767f11a08d67539f6a1332c437259",
+    "experiments/core_transition/mutant-rx-reverse.v": "3fff2c986f376dce7932631fded914f85d7469a1ea571149bb79de0f261dd388",
+    "experiments/core_transition/fixtures.json": "dc10d6c23b8acf19c432a56b8c202a00ee8f32646a9e02db9feac1d5f7e3280a",
+    "experiments/core_transition/run.py": "0ee5331c4573736c8619b4baad686d1a28730d9e7abff3f59b9cf770dc6c44e8"
+  },
+  "production_core_matches_frozen_baseline": true,
+  "instruction_words": 65536,
+  "constructed_states_per_instruction": 8,
+  "transitions": 524288,
+  "baseline_passed": true,
+  "negative_controls": [
+    {
+      "name": "mutant-fault-drive",
+      "returncode": 1,
+      "log_sha256": "46d843eea552ddeb8e2325b9f901b76fa426fa6deb414c816bc69aa28220a5e7",
+      "accepted": true
+    },
+    {
+      "name": "mutant-jpin-upper",
+      "returncode": 1,
+      "log_sha256": "bb55338f9a776f271e8c749023912ee71b050a7b6e7844b3c0f32f28fff0be39",
+      "accepted": true
+    },
+    {
+      "name": "mutant-rx-reverse",
+      "returncode": 1,
+      "log_sha256": "2df2ab97dee8ba2b12e4439c17032d86c4d9d4d681d975e2b3cac92b70778d20",
+      "accepted": true
+    }
+  ],
+  "raw_report": "build/claude-review-alignment-20261027-01/core-transition/report.json",
+  "raw_report_sha256": "a242d0d86b3df4ebfc021757e3e3270fe7349e1d8ae0d5125eda1f0b4606ef98",
+  "dependencies": "Reused local Icarus Verilog/VVP installation; no fresh dependency build.",
+  "limits": [
+    "All 65536 instructions in eight constructed binary states; 524288 one-step comparisons.",
+    "Not all states, reset reachability, temporal execution, routing or pad timing.",
+    "Three deliberate source-copy faults must fail with the specific transition mismatch, not a compile error."
+  ]
+}

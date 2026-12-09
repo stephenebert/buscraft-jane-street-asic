@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "controls": [
+    {
+      "module": "experiments.linux_integration.run",
+      "exit_code": 1,
+      "rejected_before_output_creation": true,
+      "reason": "ValueError: Engine is outside the selected hardware profile"
+    },
+    {
+      "module": "experiments.race_window.run",
+      "exit_code": 1,
+      "rejected_before_output_creation": true,
+      "reason": "ValueError: Engine is outside the selected hardware profile"
+    }
+  ]
+}

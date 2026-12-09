@@ -1,0 +1,1854 @@
+{
+  "cases": {
+    "ad7414-121": {
+      "adapter_errno": 121,
+      "address": 72,
+      "address_nacks": 1,
+      "alarm_phases": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "alarms": 5,
+      "controller_acks": 10,
+      "controller_nacks": 33,
+      "driver": "ad7414",
+      "exchanges": 35,
+      "expected_alarms": 5,
+      "marked_reads": 11,
+      "measurements": [
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "baseline",
+          "mC": 24000,
+          "phase": 1,
+          "rx": "1800",
+          "seq": 3
+        },
+        {
+          "alarm_ns": 655730,
+          "errno": 0,
+          "kind": "stale",
+          "mC": 24000,
+          "phase": 2,
+          "rx": "1800",
+          "seq": 6
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 3,
+          "rx": "1c00",
+          "seq": 9
+        },
+        {
+          "alarm_ns": 1372050,
+          "errno": 0,
+          "kind": "wrong",
+          "mC": 31000,
+          "phase": 4,
+          "rx": "1f00",
+          "seq": 12
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 5,
+          "rx": "1c00",
+          "seq": 15
+        },
+        {
+          "alarm_ns": 2088370,
+          "errno": 0,
+          "kind": "zero",
+          "mC": 0,
+          "phase": 6,
+          "rx": "0000",
+          "seq": 18
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 7,
+          "rx": "1c00",
+          "seq": 21
+        },
+        {
+          "alarm_ns": 2781770,
+          "errno": 0,
+          "kind": "nack",
+          "mC": 28000,
+          "phase": 8,
+          "rx": null,
+          "seq": 24
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 9,
+          "rx": "1c00",
+          "seq": 27
+        },
+        {
+          "alarm_ns": 3472610,
+          "errno": 0,
+          "kind": "late",
+          "mC": -114000,
+          "phase": 10,
+          "rx": "8e00",
+          "seq": 30
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 11,
+          "rx": "1c00",
+          "seq": 33
+        }
+      ],
+      "read_bytes": 43,
+      "recoveries": 5,
+      "repeated_starts": 34,
+      "starts": 35,
+      "stops": 35,
+      "target_acks": 104,
+      "target_words": 96,
+      "timing_ns": {
+        "alarm_width": 180,
+        "min_period": 2640,
+        "min_sda_setup": 1110,
+        "scl_high": 1320,
+        "scl_low_max": 1760,
+        "scl_low_min": 1320
+      },
+      "trace_sha256": "a38d2bfc293ab3df98655f97d2c6e611848c0acbee7f843e18a717c96ede509f",
+      "unmarked_measurement_reads": 0,
+      "watcher_words": 56,
+      "write_bytes": 36
+    },
+    "ds1621-121": {
+      "adapter_errno": 121,
+      "address": 72,
+      "address_nacks": 1,
+      "alarm_phases": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "alarms": 5,
+      "controller_acks": 32,
+      "controller_nacks": 44,
+      "driver": "ds1621",
+      "exchanges": 46,
+      "expected_alarms": 5,
+      "marked_reads": 11,
+      "measurements": [
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "baseline",
+          "mC": 24000,
+          "phase": 1,
+          "rx": "1800",
+          "seq": 4
+        },
+        {
+          "alarm_ns": 902570,
+          "errno": 0,
+          "kind": "stale",
+          "mC": 24000,
+          "phase": 2,
+          "rx": "1800",
+          "seq": 8
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 3,
+          "rx": "1c00",
+          "seq": 12
+        },
+        {
+          "alarm_ns": 1938330,
+          "errno": 0,
+          "kind": "wrong",
+          "mC": 31000,
+          "phase": 4,
+          "rx": "1f00",
+          "seq": 16
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 5,
+          "rx": "1c00",
+          "seq": 20
+        },
+        {
+          "alarm_ns": 2974090,
+          "errno": 0,
+          "kind": "zero",
+          "mC": 0,
+          "phase": 6,
+          "rx": "0000",
+          "seq": 24
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 7,
+          "rx": "1c00",
+          "seq": 28
+        },
+        {
+          "alarm_ns": 3986930,
+          "errno": 0,
+          "kind": "nack",
+          "mC": -438,
+          "phase": 8,
+          "rx": null,
+          "seq": 32
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 9,
+          "rx": "1c00",
+          "seq": 36
+        },
+        {
+          "alarm_ns": 4997210,
+          "errno": 0,
+          "kind": "late",
+          "mC": -114000,
+          "phase": 10,
+          "rx": "8e00",
+          "seq": 40
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 11,
+          "rx": "1c00",
+          "seq": 44
+        }
+      ],
+      "read_bytes": 76,
+      "recoveries": 5,
+      "repeated_starts": 45,
+      "starts": 46,
+      "stops": 46,
+      "target_acks": 136,
+      "target_words": 96,
+      "timing_ns": {
+        "alarm_width": 180,
+        "min_period": 2640,
+        "min_sda_setup": 1110,
+        "scl_high": 1320,
+        "scl_low_max": 1760,
+        "scl_low_min": 1320
+      },
+      "trace_sha256": "c86cf4db73bcc8af924b58488ee2a2d2dbd216f29c2610b6247d802fe80880c7",
+      "unmarked_measurement_reads": 0,
+      "watcher_words": 56,
+      "write_bytes": 46
+    },
+    "ds1621-6": {
+      "adapter_errno": 6,
+      "address": 72,
+      "address_nacks": 1,
+      "alarm_phases": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "alarms": 5,
+      "controller_acks": 32,
+      "controller_nacks": 44,
+      "driver": "ds1621",
+      "exchanges": 46,
+      "expected_alarms": 5,
+      "marked_reads": 11,
+      "measurements": [
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "baseline",
+          "mC": 24000,
+          "phase": 1,
+          "rx": "1800",
+          "seq": 4
+        },
+        {
+          "alarm_ns": 902570,
+          "errno": 0,
+          "kind": "stale",
+          "mC": 24000,
+          "phase": 2,
+          "rx": "1800",
+          "seq": 8
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 3,
+          "rx": "1c00",
+          "seq": 12
+        },
+        {
+          "alarm_ns": 1938330,
+          "errno": 0,
+          "kind": "wrong",
+          "mC": 31000,
+          "phase": 4,
+          "rx": "1f00",
+          "seq": 16
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 5,
+          "rx": "1c00",
+          "seq": 20
+        },
+        {
+          "alarm_ns": 2974090,
+          "errno": 0,
+          "kind": "zero",
+          "mC": 0,
+          "phase": 6,
+          "rx": "0000",
+          "seq": 24
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 7,
+          "rx": "1c00",
+          "seq": 28
+        },
+        {
+          "alarm_ns": 3986930,
+          "errno": 0,
+          "kind": "nack",
+          "mC": 0,
+          "phase": 8,
+          "rx": null,
+          "seq": 32
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 9,
+          "rx": "1c00",
+          "seq": 36
+        },
+        {
+          "alarm_ns": 4997210,
+          "errno": 0,
+          "kind": "late",
+          "mC": -114000,
+          "phase": 10,
+          "rx": "8e00",
+          "seq": 40
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 11,
+          "rx": "1c00",
+          "seq": 44
+        }
+      ],
+      "read_bytes": 76,
+      "recoveries": 5,
+      "repeated_starts": 45,
+      "starts": 46,
+      "stops": 46,
+      "target_acks": 136,
+      "target_words": 96,
+      "timing_ns": {
+        "alarm_width": 180,
+        "min_period": 2640,
+        "min_sda_setup": 1110,
+        "scl_high": 1320,
+        "scl_low_max": 1760,
+        "scl_low_min": 1320
+      },
+      "trace_sha256": "c86cf4db73bcc8af924b58488ee2a2d2dbd216f29c2610b6247d802fe80880c7",
+      "unmarked_measurement_reads": 0,
+      "watcher_words": 56,
+      "write_bytes": 46
+    },
+    "lm73-121": {
+      "adapter_errno": 121,
+      "address": 72,
+      "address_nacks": 1,
+      "alarm_phases": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "alarms": 5,
+      "controller_acks": 10,
+      "controller_nacks": 11,
+      "driver": "lm73",
+      "exchanges": 12,
+      "expected_alarms": 5,
+      "marked_reads": 11,
+      "measurements": [
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "baseline",
+          "mC": 24000,
+          "phase": 1,
+          "rx": "0c00",
+          "seq": 2
+        },
+        {
+          "alarm_ns": 349930,
+          "errno": 0,
+          "kind": "stale",
+          "mC": 24000,
+          "phase": 2,
+          "rx": "0c00",
+          "seq": 3
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 3,
+          "rx": "0e00",
+          "seq": 4
+        },
+        {
+          "alarm_ns": 620970,
+          "errno": 0,
+          "kind": "wrong",
+          "mC": 32000,
+          "phase": 4,
+          "rx": "1000",
+          "seq": 5
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 5,
+          "rx": "0e00",
+          "seq": 6
+        },
+        {
+          "alarm_ns": 892010,
+          "errno": 0,
+          "kind": "zero",
+          "mC": 0,
+          "phase": 6,
+          "rx": "0000",
+          "seq": 7
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 7,
+          "rx": "0e00",
+          "seq": 8
+        },
+        {
+          "alarm_ns": 1140130,
+          "errno": 121,
+          "kind": "nack",
+          "mC": null,
+          "phase": 8,
+          "rx": null,
+          "seq": 9
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 9,
+          "rx": "0e00",
+          "seq": 10
+        },
+        {
+          "alarm_ns": 1385690,
+          "errno": 0,
+          "kind": "late",
+          "mC": -242000,
+          "phase": 10,
+          "rx": "8700",
+          "seq": 11
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 11,
+          "rx": "0e00",
+          "seq": 12
+        }
+      ],
+      "read_bytes": 21,
+      "recoveries": 5,
+      "repeated_starts": 12,
+      "starts": 12,
+      "stops": 12,
+      "target_acks": 35,
+      "target_words": 96,
+      "timing_ns": {
+        "alarm_width": 180,
+        "min_period": 2640,
+        "min_sda_setup": 1110,
+        "scl_high": 1320,
+        "scl_low_max": 1760,
+        "scl_low_min": 1320
+      },
+      "trace_sha256": "947d43832ddce50b0cfa5fdeee9b85bb8add8a01bb2ebc9e01412dfc91140293",
+      "unmarked_measurement_reads": 0,
+      "watcher_words": 56,
+      "write_bytes": 12
+    },
+    "lm75-121": {
+      "adapter_errno": 121,
+      "address": 72,
+      "address_nacks": 1,
+      "alarm_phases": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "alarms": 5,
+      "controller_acks": 10,
+      "controller_nacks": 11,
+      "driver": "lm75",
+      "exchanges": 12,
+      "expected_alarms": 5,
+      "marked_reads": 11,
+      "measurements": [
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "baseline",
+          "mC": 24000,
+          "phase": 1,
+          "rx": "1800",
+          "seq": 2
+        },
+        {
+          "alarm_ns": 349930,
+          "errno": 0,
+          "kind": "stale",
+          "mC": 24000,
+          "phase": 2,
+          "rx": "1800",
+          "seq": 3
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 3,
+          "rx": "1c00",
+          "seq": 4
+        },
+        {
+          "alarm_ns": 620970,
+          "errno": 0,
+          "kind": "wrong",
+          "mC": 31000,
+          "phase": 4,
+          "rx": "1f00",
+          "seq": 5
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 5,
+          "rx": "1c00",
+          "seq": 6
+        },
+        {
+          "alarm_ns": 892010,
+          "errno": 0,
+          "kind": "zero",
+          "mC": 0,
+          "phase": 6,
+          "rx": "0000",
+          "seq": 7
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 7,
+          "rx": "1c00",
+          "seq": 8
+        },
+        {
+          "alarm_ns": 1140130,
+          "errno": 121,
+          "kind": "nack",
+          "mC": null,
+          "phase": 8,
+          "rx": null,
+          "seq": 9
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 9,
+          "rx": "1c00",
+          "seq": 10
+        },
+        {
+          "alarm_ns": 1385690,
+          "errno": 0,
+          "kind": "late",
+          "mC": -114000,
+          "phase": 10,
+          "rx": "8e00",
+          "seq": 11
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 11,
+          "rx": "1c00",
+          "seq": 12
+        }
+      ],
+      "read_bytes": 21,
+      "recoveries": 5,
+      "repeated_starts": 12,
+      "starts": 12,
+      "stops": 12,
+      "target_acks": 35,
+      "target_words": 96,
+      "timing_ns": {
+        "alarm_width": 180,
+        "min_period": 2640,
+        "min_sda_setup": 1110,
+        "scl_high": 1320,
+        "scl_low_max": 1760,
+        "scl_low_min": 1320
+      },
+      "trace_sha256": "173ec283038a850ebbc934e03bb590898b9f0875ccb1fd7e92472193d5d17da1",
+      "unmarked_measurement_reads": 0,
+      "watcher_words": 56,
+      "write_bytes": 12
+    },
+    "lm77-121": {
+      "adapter_errno": 121,
+      "address": 72,
+      "address_nacks": 1,
+      "alarm_phases": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "alarms": 5,
+      "controller_acks": 65,
+      "controller_nacks": 66,
+      "driver": "lm77",
+      "exchanges": 67,
+      "expected_alarms": 5,
+      "marked_reads": 11,
+      "measurements": [
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "baseline",
+          "mC": 16000,
+          "phase": 1,
+          "rx": "0100",
+          "seq": 2
+        },
+        {
+          "alarm_ns": 1027530,
+          "errno": 0,
+          "kind": "stale",
+          "mC": 16000,
+          "phase": 2,
+          "rx": "0100",
+          "seq": 8
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 32000,
+          "phase": 3,
+          "rx": "0200",
+          "seq": 14
+        },
+        {
+          "alarm_ns": 2653770,
+          "errno": 0,
+          "kind": "wrong",
+          "mC": 48000,
+          "phase": 4,
+          "rx": "0300",
+          "seq": 20
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 32000,
+          "phase": 5,
+          "rx": "0200",
+          "seq": 26
+        },
+        {
+          "alarm_ns": 4280010,
+          "errno": 0,
+          "kind": "zero",
+          "mC": 0,
+          "phase": 6,
+          "rx": "0000",
+          "seq": 32
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 32000,
+          "phase": 7,
+          "rx": "0200",
+          "seq": 38
+        },
+        {
+          "alarm_ns": 5883330,
+          "errno": 0,
+          "kind": "nack",
+          "mC": -7500,
+          "phase": 8,
+          "rx": null,
+          "seq": 44
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 32000,
+          "phase": 9,
+          "rx": "0200",
+          "seq": 50
+        },
+        {
+          "alarm_ns": 7484090,
+          "errno": 0,
+          "kind": "late",
+          "mC": -2032000,
+          "phase": 10,
+          "rx": "8100",
+          "seq": 56
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 32000,
+          "phase": 11,
+          "rx": "0200",
+          "seq": 62
+        }
+      ],
+      "read_bytes": 131,
+      "recoveries": 5,
+      "repeated_starts": 67,
+      "starts": 67,
+      "stops": 67,
+      "target_acks": 200,
+      "target_words": 96,
+      "timing_ns": {
+        "alarm_width": 180,
+        "min_period": 2640,
+        "min_sda_setup": 1110,
+        "scl_high": 1320,
+        "scl_low_max": 1760,
+        "scl_low_min": 1320
+      },
+      "trace_sha256": "d85218cf70705e52d54449e6628a94ef13a62ba39f6f8e68935e85d99e927a8a",
+      "unmarked_measurement_reads": 11,
+      "watcher_words": 56,
+      "write_bytes": 67
+    },
+    "lm77-6": {
+      "adapter_errno": 6,
+      "address": 72,
+      "address_nacks": 1,
+      "alarm_phases": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "alarms": 5,
+      "controller_acks": 65,
+      "controller_nacks": 66,
+      "driver": "lm77",
+      "exchanges": 67,
+      "expected_alarms": 5,
+      "marked_reads": 11,
+      "measurements": [
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "baseline",
+          "mC": 16000,
+          "phase": 1,
+          "rx": "0100",
+          "seq": 2
+        },
+        {
+          "alarm_ns": 1027530,
+          "errno": 0,
+          "kind": "stale",
+          "mC": 16000,
+          "phase": 2,
+          "rx": "0100",
+          "seq": 8
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 32000,
+          "phase": 3,
+          "rx": "0200",
+          "seq": 14
+        },
+        {
+          "alarm_ns": 2653770,
+          "errno": 0,
+          "kind": "wrong",
+          "mC": 48000,
+          "phase": 4,
+          "rx": "0300",
+          "seq": 20
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 32000,
+          "phase": 5,
+          "rx": "0200",
+          "seq": 26
+        },
+        {
+          "alarm_ns": 4280010,
+          "errno": 0,
+          "kind": "zero",
+          "mC": 0,
+          "phase": 6,
+          "rx": "0000",
+          "seq": 32
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 32000,
+          "phase": 7,
+          "rx": "0200",
+          "seq": 38
+        },
+        {
+          "alarm_ns": 5883330,
+          "errno": 0,
+          "kind": "nack",
+          "mC": 0,
+          "phase": 8,
+          "rx": null,
+          "seq": 44
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 32000,
+          "phase": 9,
+          "rx": "0200",
+          "seq": 50
+        },
+        {
+          "alarm_ns": 7484090,
+          "errno": 0,
+          "kind": "late",
+          "mC": -2032000,
+          "phase": 10,
+          "rx": "8100",
+          "seq": 56
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 32000,
+          "phase": 11,
+          "rx": "0200",
+          "seq": 62
+        }
+      ],
+      "read_bytes": 131,
+      "recoveries": 5,
+      "repeated_starts": 67,
+      "starts": 67,
+      "stops": 67,
+      "target_acks": 200,
+      "target_words": 96,
+      "timing_ns": {
+        "alarm_width": 180,
+        "min_period": 2640,
+        "min_sda_setup": 1110,
+        "scl_high": 1320,
+        "scl_low_max": 1760,
+        "scl_low_min": 1320
+      },
+      "trace_sha256": "d85218cf70705e52d54449e6628a94ef13a62ba39f6f8e68935e85d99e927a8a",
+      "unmarked_measurement_reads": 11,
+      "watcher_words": 56,
+      "write_bytes": 67
+    },
+    "lm92-121": {
+      "adapter_errno": 121,
+      "address": 72,
+      "address_nacks": 1,
+      "alarm_phases": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "alarms": 5,
+      "controller_acks": 10,
+      "controller_nacks": 11,
+      "driver": "lm92",
+      "exchanges": 12,
+      "expected_alarms": 5,
+      "marked_reads": 11,
+      "measurements": [
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "baseline",
+          "mC": 24000,
+          "phase": 1,
+          "rx": "0c00",
+          "seq": 2
+        },
+        {
+          "alarm_ns": 349930,
+          "errno": 0,
+          "kind": "stale",
+          "mC": 24000,
+          "phase": 2,
+          "rx": "0c00",
+          "seq": 3
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 3,
+          "rx": "0e00",
+          "seq": 4
+        },
+        {
+          "alarm_ns": 620970,
+          "errno": 0,
+          "kind": "wrong",
+          "mC": 32000,
+          "phase": 4,
+          "rx": "1000",
+          "seq": 5
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 5,
+          "rx": "0e00",
+          "seq": 6
+        },
+        {
+          "alarm_ns": 892010,
+          "errno": 0,
+          "kind": "zero",
+          "mC": 0,
+          "phase": 6,
+          "rx": "0000",
+          "seq": 7
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 7,
+          "rx": "0e00",
+          "seq": 8
+        },
+        {
+          "alarm_ns": 1140130,
+          "errno": 121,
+          "kind": "nack",
+          "mC": null,
+          "phase": 8,
+          "rx": null,
+          "seq": 9
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 9,
+          "rx": "0e00",
+          "seq": 10
+        },
+        {
+          "alarm_ns": 1385690,
+          "errno": 0,
+          "kind": "late",
+          "mC": -242000,
+          "phase": 10,
+          "rx": "8700",
+          "seq": 11
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 11,
+          "rx": "0e00",
+          "seq": 12
+        }
+      ],
+      "read_bytes": 21,
+      "recoveries": 5,
+      "repeated_starts": 12,
+      "starts": 12,
+      "stops": 12,
+      "target_acks": 35,
+      "target_words": 96,
+      "timing_ns": {
+        "alarm_width": 180,
+        "min_period": 2640,
+        "min_sda_setup": 1110,
+        "scl_high": 1320,
+        "scl_low_max": 1760,
+        "scl_low_min": 1320
+      },
+      "trace_sha256": "597fbde9e5c6372bad7bae842635240190b423779dc2d49d2d8519b087cbe927",
+      "unmarked_measurement_reads": 0,
+      "watcher_words": 56,
+      "write_bytes": 12
+    },
+    "max1619-121": {
+      "adapter_errno": 121,
+      "address": 76,
+      "address_nacks": 1,
+      "alarm_phases": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "alarms": 5,
+      "controller_acks": 0,
+      "controller_nacks": 11,
+      "driver": "max1619",
+      "exchanges": 13,
+      "expected_alarms": 5,
+      "marked_reads": 11,
+      "measurements": [
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "baseline",
+          "mC": 24000,
+          "phase": 1,
+          "rx": "18",
+          "seq": 3
+        },
+        {
+          "alarm_ns": 408890,
+          "errno": 0,
+          "kind": "stale",
+          "mC": 24000,
+          "phase": 2,
+          "rx": "18",
+          "seq": 4
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 3,
+          "rx": "1c",
+          "seq": 5
+        },
+        {
+          "alarm_ns": 631530,
+          "errno": 0,
+          "kind": "wrong",
+          "mC": 31000,
+          "phase": 4,
+          "rx": "1f",
+          "seq": 6
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 5,
+          "rx": "1c",
+          "seq": 7
+        },
+        {
+          "alarm_ns": 854170,
+          "errno": 0,
+          "kind": "zero",
+          "mC": 0,
+          "phase": 6,
+          "rx": "00",
+          "seq": 8
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 7,
+          "rx": "1c",
+          "seq": 9
+        },
+        {
+          "alarm_ns": 1053890,
+          "errno": 121,
+          "kind": "nack",
+          "mC": null,
+          "phase": 8,
+          "rx": null,
+          "seq": 10
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 9,
+          "rx": "1c",
+          "seq": 11
+        },
+        {
+          "alarm_ns": 1275250,
+          "errno": 0,
+          "kind": "late",
+          "mC": -114000,
+          "phase": 10,
+          "rx": "8e",
+          "seq": 12
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 11,
+          "rx": "1c",
+          "seq": 13
+        }
+      ],
+      "read_bytes": 11,
+      "recoveries": 5,
+      "repeated_starts": 12,
+      "starts": 13,
+      "stops": 13,
+      "target_acks": 38,
+      "target_words": 96,
+      "timing_ns": {
+        "alarm_width": 180,
+        "min_period": 2640,
+        "min_sda_setup": 1110,
+        "scl_high": 1320,
+        "scl_low_max": 1760,
+        "scl_low_min": 1320
+      },
+      "trace_sha256": "0c6521d84f4eca7f7202c5572686ccd6408442c702156802ef4d09c74dec4d22",
+      "unmarked_measurement_reads": 0,
+      "watcher_words": 56,
+      "write_bytes": 14
+    },
+    "sht21-121": {
+      "adapter_errno": 121,
+      "address": 64,
+      "address_nacks": 1,
+      "alarm_phases": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "alarms": 5,
+      "controller_acks": 20,
+      "controller_nacks": 20,
+      "driver": "sht21",
+      "exchanges": 21,
+      "expected_alarms": 5,
+      "marked_reads": 11,
+      "measurements": [
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "baseline",
+          "mC": 19731,
+          "phase": 1,
+          "rx": "6100",
+          "seq": 1
+        },
+        {
+          "alarm_ns": 374130,
+          "errno": 0,
+          "kind": "stale",
+          "mC": 19731,
+          "phase": 2,
+          "rx": "6100",
+          "seq": 3
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 24536,
+          "phase": 3,
+          "rx": "6800",
+          "seq": 5
+        },
+        {
+          "alarm_ns": 916210,
+          "errno": 0,
+          "kind": "wrong",
+          "mC": 30027,
+          "phase": 4,
+          "rx": "7000",
+          "seq": 7
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 24536,
+          "phase": 5,
+          "rx": "6800",
+          "seq": 9
+        },
+        {
+          "alarm_ns": 1458290,
+          "errno": 0,
+          "kind": "zero",
+          "mC": -46850,
+          "phase": 6,
+          "rx": "0000",
+          "seq": 11
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 24536,
+          "phase": 7,
+          "rx": "6800",
+          "seq": 13
+        },
+        {
+          "alarm_ns": 1977450,
+          "errno": 121,
+          "kind": "nack",
+          "mC": null,
+          "phase": 8,
+          "rx": null,
+          "seq": 15
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 24536,
+          "phase": 9,
+          "rx": "6800",
+          "seq": 16
+        },
+        {
+          "alarm_ns": 2358530,
+          "errno": 0,
+          "kind": "late",
+          "mC": 76703,
+          "phase": 10,
+          "rx": "b400",
+          "seq": 18
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 24536,
+          "phase": 11,
+          "rx": "6800",
+          "seq": 20
+        }
+      ],
+      "read_bytes": 40,
+      "recoveries": 5,
+      "repeated_starts": 21,
+      "starts": 21,
+      "stops": 21,
+      "target_acks": 62,
+      "target_words": 96,
+      "timing_ns": {
+        "alarm_width": 180,
+        "min_period": 2640,
+        "min_sda_setup": 1110,
+        "scl_high": 1320,
+        "scl_low_max": 1760,
+        "scl_low_min": 1320
+      },
+      "trace_sha256": "7a0537d9c706f72eb696933bfe3dc09bf874aa2eb8fd6e97c89c53c9dac51ded",
+      "unmarked_measurement_reads": 0,
+      "watcher_words": 56,
+      "write_bytes": 21
+    },
+    "sht4x-121": {
+      "adapter_errno": 121,
+      "address": 68,
+      "address_nacks": 1,
+      "alarm_phases": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12
+      ],
+      "alarms": 6,
+      "controller_acks": 60,
+      "controller_nacks": 12,
+      "driver": "sht4x",
+      "exchanges": 27,
+      "expected_alarms": 6,
+      "marked_reads": 13,
+      "measurements": [
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "baseline",
+          "mC": 21308,
+          "phase": 1,
+          "rx": "6100209000cc",
+          "seq": 3,
+          "temperature_crc_valid": true
+        },
+        {
+          "alarm_ns": 407570,
+          "errno": 0,
+          "kind": "stale",
+          "mC": 21308,
+          "phase": 2,
+          "rx": "6100209000cc",
+          "seq": 5,
+          "temperature_crc_valid": true
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 26093,
+          "phase": 3,
+          "rx": "6800e39000cc",
+          "seq": 7,
+          "temperature_crc_valid": true
+        },
+        {
+          "alarm_ns": 885410,
+          "errno": 0,
+          "kind": "wrong",
+          "mC": 31562,
+          "phase": 4,
+          "rx": "7000ba9000cc",
+          "seq": 9,
+          "temperature_crc_valid": true
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 26093,
+          "phase": 5,
+          "rx": "6800e39000cc",
+          "seq": 11,
+          "temperature_crc_valid": true
+        },
+        {
+          "alarm_ns": 1363250,
+          "errno": 0,
+          "kind": "zero",
+          "mC": -45000,
+          "phase": 6,
+          "rx": "0000819000cc",
+          "seq": 13,
+          "temperature_crc_valid": true
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 26093,
+          "phase": 7,
+          "rx": "6800e39000cc",
+          "seq": 15,
+          "temperature_crc_valid": true
+        },
+        {
+          "alarm_ns": 1818170,
+          "errno": 121,
+          "kind": "nack",
+          "mC": null,
+          "phase": 8,
+          "rx": null,
+          "seq": 17
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 26093,
+          "phase": 9,
+          "rx": "6800e39000cc",
+          "seq": 19,
+          "temperature_crc_valid": true
+        },
+        {
+          "alarm_ns": 2173730,
+          "errno": 5,
+          "kind": "late",
+          "mC": null,
+          "phase": 10,
+          "rx": "b400e39000cc",
+          "seq": 21,
+          "temperature_crc_valid": false
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 26093,
+          "phase": 11,
+          "rx": "6800e39000cc",
+          "seq": 23,
+          "temperature_crc_valid": true
+        },
+        {
+          "alarm_ns": 2699970,
+          "errno": 5,
+          "kind": "crc",
+          "mC": null,
+          "phase": 12,
+          "rx": "6800e29000cc",
+          "seq": 25,
+          "temperature_crc_valid": false
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 26093,
+          "phase": 13,
+          "rx": "6800e39000cc",
+          "seq": 27,
+          "temperature_crc_valid": true
+        }
+      ],
+      "read_bytes": 72,
+      "recoveries": 6,
+      "repeated_starts": 0,
+      "starts": 27,
+      "stops": 27,
+      "target_acks": 40,
+      "target_words": 146,
+      "timing_ns": {
+        "alarm_width": 180,
+        "min_period": 2640,
+        "min_sda_setup": 1090,
+        "scl_high": 1320,
+        "scl_low_max": 1760,
+        "scl_low_min": 1320
+      },
+      "trace_sha256": "f1b69e4e710273056fca640bba209f548038004cda314721b9e6feaca05022d4",
+      "unmarked_measurement_reads": 0,
+      "watcher_words": 96,
+      "write_bytes": 14
+    },
+    "tmp103-121": {
+      "adapter_errno": 121,
+      "address": 72,
+      "address_nacks": 1,
+      "alarm_phases": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "alarms": 5,
+      "controller_acks": 0,
+      "controller_nacks": 11,
+      "driver": "tmp103",
+      "exchanges": 13,
+      "expected_alarms": 5,
+      "marked_reads": 11,
+      "measurements": [
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "baseline",
+          "mC": 24000,
+          "phase": 1,
+          "rx": "18",
+          "seq": 3
+        },
+        {
+          "alarm_ns": 408890,
+          "errno": 0,
+          "kind": "stale",
+          "mC": 24000,
+          "phase": 2,
+          "rx": "18",
+          "seq": 4
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 3,
+          "rx": "1c",
+          "seq": 5
+        },
+        {
+          "alarm_ns": 631530,
+          "errno": 0,
+          "kind": "wrong",
+          "mC": 31000,
+          "phase": 4,
+          "rx": "1f",
+          "seq": 6
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 5,
+          "rx": "1c",
+          "seq": 7
+        },
+        {
+          "alarm_ns": 854170,
+          "errno": 0,
+          "kind": "zero",
+          "mC": 0,
+          "phase": 6,
+          "rx": "00",
+          "seq": 8
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 7,
+          "rx": "1c",
+          "seq": 9
+        },
+        {
+          "alarm_ns": 1053890,
+          "errno": 121,
+          "kind": "nack",
+          "mC": null,
+          "phase": 8,
+          "rx": null,
+          "seq": 10
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 9,
+          "rx": "1c",
+          "seq": 11
+        },
+        {
+          "alarm_ns": 1275250,
+          "errno": 0,
+          "kind": "late",
+          "mC": -114000,
+          "phase": 10,
+          "rx": "8e",
+          "seq": 12
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 11,
+          "rx": "1c",
+          "seq": 13
+        }
+      ],
+      "read_bytes": 11,
+      "recoveries": 5,
+      "repeated_starts": 12,
+      "starts": 13,
+      "stops": 13,
+      "target_acks": 38,
+      "target_words": 96,
+      "timing_ns": {
+        "alarm_width": 180,
+        "min_period": 2640,
+        "min_sda_setup": 1110,
+        "scl_high": 1320,
+        "scl_low_max": 1760,
+        "scl_low_min": 1320
+      },
+      "trace_sha256": "e9529ebae46fb617a2dd357a0857fd9dd4d9034566ef77ebe4986eadfc727ebb",
+      "unmarked_measurement_reads": 0,
+      "watcher_words": 56,
+      "write_bytes": 14
+    },
+    "tmp108-121": {
+      "adapter_errno": 121,
+      "address": 72,
+      "address_nacks": 1,
+      "alarm_phases": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "alarms": 5,
+      "controller_acks": 11,
+      "controller_nacks": 11,
+      "driver": "tmp108",
+      "exchanges": 13,
+      "expected_alarms": 5,
+      "marked_reads": 11,
+      "measurements": [
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "baseline",
+          "mC": 24000,
+          "phase": 1,
+          "rx": "1800",
+          "seq": 3
+        },
+        {
+          "alarm_ns": 481490,
+          "errno": 0,
+          "kind": "stale",
+          "mC": 24000,
+          "phase": 2,
+          "rx": "1800",
+          "seq": 4
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 3,
+          "rx": "1c00",
+          "seq": 5
+        },
+        {
+          "alarm_ns": 752530,
+          "errno": 0,
+          "kind": "wrong",
+          "mC": 31000,
+          "phase": 4,
+          "rx": "1f00",
+          "seq": 6
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 5,
+          "rx": "1c00",
+          "seq": 7
+        },
+        {
+          "alarm_ns": 1023570,
+          "errno": 0,
+          "kind": "zero",
+          "mC": 0,
+          "phase": 6,
+          "rx": "0000",
+          "seq": 8
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 7,
+          "rx": "1c00",
+          "seq": 9
+        },
+        {
+          "alarm_ns": 1271690,
+          "errno": 121,
+          "kind": "nack",
+          "mC": null,
+          "phase": 8,
+          "rx": null,
+          "seq": 10
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 9,
+          "rx": "1c00",
+          "seq": 11
+        },
+        {
+          "alarm_ns": 1517250,
+          "errno": 0,
+          "kind": "late",
+          "mC": -114000,
+          "phase": 10,
+          "rx": "8e00",
+          "seq": 12
+        },
+        {
+          "alarm_ns": null,
+          "errno": 0,
+          "kind": "normal",
+          "mC": 28000,
+          "phase": 11,
+          "rx": "1c00",
+          "seq": 13
+        }
+      ],
+      "read_bytes": 22,
+      "recoveries": 5,
+      "repeated_starts": 12,
+      "starts": 13,
+      "stops": 13,
+      "target_acks": 39,
+      "target_words": 96,
+      "timing_ns": {
+        "alarm_width": 180,
+        "min_period": 2640,
+        "min_sda_setup": 1110,
+        "scl_high": 1320,
+        "scl_low_max": 1760,
+        "scl_low_min": 1320
+      },
+      "trace_sha256": "70479d640a70e98cbedf61002e8a4f410d11289e6892bf2707b399c94e4cb26b",
+      "unmarked_measurement_reads": 0,
+      "watcher_words": 56,
+      "write_bytes": 15
+    }
+  },
+  "linux": "6.12.0",
+  "netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "primary": {
+    "alarms": 56,
+    "drivers": 11,
+    "errors": 10,
+    "faults": 56,
+    "marked_reads": 123,
+    "normal_recoveries": 56,
+    "numeric": 46,
+    "transfers_per_model": 271
+  }
+}

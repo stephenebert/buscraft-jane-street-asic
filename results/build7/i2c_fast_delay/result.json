@@ -1,0 +1,1510 @@
+{
+  "hosted_netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "manifest_sha256": "3f2d5d47ab6484e818f552b3b9413f34670eeb3b65924d410466329008243481",
+  "measurements": {
+    "adaptive": {
+      "combined": {
+        "nom_fast_1p32V_m40C": {
+          "all_bit_high_ns": [
+            1099.95,
+            1099.95
+          ],
+          "all_low_ns": [
+            1400.05,
+            1400.05
+          ],
+          "clock_khz": [
+            400.0
+          ],
+          "elapsed_ns": 142200.069,
+          "first_data_change_ns": 320.12,
+          "last_data_change_ns": 403.0,
+          "max_ack_valid_ns": 403.0,
+          "max_data_valid_ns": 403.0,
+          "meets_period_limit": true,
+          "min_rise_period_ns": 2500.0,
+          "min_sda_setup_ns": 997.05,
+          "mutations_detected": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit"
+          ],
+          "peer_only_scl_low_ns": [],
+          "period_counts_ns": {
+            "2500.000": 52
+          },
+          "restart_setup_ns": [
+            1100.07
+          ],
+          "rise_intervals": 55,
+          "rx": [
+            105,
+            163,
+            92
+          ],
+          "scl_high_ns": [
+            1099.95,
+            1099.95
+          ],
+          "scl_low_ns": [
+            1400.05,
+            1400.05
+          ],
+          "sha256": {
+            "diagnostics.txt": "226c43d8cdd213d77d6397dd021f169d4b452d1f8f7d20f099db91d3e70edeec",
+            "loader.csv": "1e91365f3e2fd7d7af97041b1d8de8278f1acda76656756a94bfb343f2d327dd",
+            "pins.csv": "fc494e308ca2bdc749218c217135171bf84376de2aee4c6586fe9a6b4f9ea7ae"
+          },
+          "short_intervals_ns": [],
+          "short_periods": 0,
+          "start_hold_ns": [
+            1099.88,
+            1099.88
+          ],
+          "starts_ns": [
+            1532.254,
+            50132.254
+          ],
+          "stop_ns": 143732.323,
+          "stop_setup_ns": 1100.139,
+          "terminal": "pause",
+          "terminal_ns": 145472.557,
+          "wire": [
+            "90A 12A",
+            "91A 69A A3A 5CN"
+          ]
+        },
+        "nom_slow_1p08V_125C": {
+          "all_bit_high_ns": [
+            1099.91,
+            1099.91
+          ],
+          "all_low_ns": [
+            1400.09,
+            1400.09
+          ],
+          "clock_khz": [
+            400.0
+          ],
+          "elapsed_ns": 142200.2,
+          "first_data_change_ns": 320.239,
+          "last_data_change_ns": 403.0,
+          "max_ack_valid_ns": 403.0,
+          "max_data_valid_ns": 403.0,
+          "meets_period_limit": true,
+          "min_rise_period_ns": 2500.0,
+          "min_sda_setup_ns": 997.09,
+          "mutations_detected": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit"
+          ],
+          "peer_only_scl_low_ns": [],
+          "period_counts_ns": {
+            "2500.000": 52
+          },
+          "restart_setup_ns": [
+            1100.149
+          ],
+          "rise_intervals": 55,
+          "rx": [
+            105,
+            163,
+            92
+          ],
+          "scl_high_ns": [
+            1099.91,
+            1099.91
+          ],
+          "scl_low_ns": [
+            1400.09,
+            1400.09
+          ],
+          "sha256": {
+            "diagnostics.txt": "226c43d8cdd213d77d6397dd021f169d4b452d1f8f7d20f099db91d3e70edeec",
+            "loader.csv": "1e91365f3e2fd7d7af97041b1d8de8278f1acda76656756a94bfb343f2d327dd",
+            "pins.csv": "3488cc628b516278fe22714e721cb1d1b6e14ffebafea79b84d3293c29fb7083"
+          },
+          "short_intervals_ns": [],
+          "short_periods": 0,
+          "start_hold_ns": [
+            1099.761,
+            1099.761
+          ],
+          "starts_ns": [
+            1535.268,
+            50135.268
+          ],
+          "stop_ns": 143735.468,
+          "stop_setup_ns": 1100.349,
+          "terminal": "pause",
+          "terminal_ns": 145476.071,
+          "wire": [
+            "90A 12A",
+            "91A 69A A3A 5CN"
+          ]
+        },
+        "nom_typ_1p20V_25C": {
+          "all_bit_high_ns": [
+            1099.96,
+            1099.96
+          ],
+          "all_low_ns": [
+            1400.04,
+            1400.04
+          ],
+          "clock_khz": [
+            400.0
+          ],
+          "elapsed_ns": 142200.13,
+          "first_data_change_ns": 320.159,
+          "last_data_change_ns": 403.0,
+          "max_ack_valid_ns": 403.0,
+          "max_data_valid_ns": 403.0,
+          "meets_period_limit": true,
+          "min_rise_period_ns": 2500.0,
+          "min_sda_setup_ns": 997.04,
+          "mutations_detected": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit"
+          ],
+          "peer_only_scl_low_ns": [],
+          "period_counts_ns": {
+            "2500.000": 52
+          },
+          "restart_setup_ns": [
+            1100.119
+          ],
+          "rise_intervals": 55,
+          "rx": [
+            105,
+            163,
+            92
+          ],
+          "scl_high_ns": [
+            1099.96,
+            1099.96
+          ],
+          "scl_low_ns": [
+            1400.04,
+            1400.04
+          ],
+          "sha256": {
+            "diagnostics.txt": "226c43d8cdd213d77d6397dd021f169d4b452d1f8f7d20f099db91d3e70edeec",
+            "loader.csv": "1e91365f3e2fd7d7af97041b1d8de8278f1acda76656756a94bfb343f2d327dd",
+            "pins.csv": "e854e4a00a7cecf9d151f5caca17d177d60c19454e0919e6790a3abe1ea59365"
+          },
+          "short_intervals_ns": [],
+          "short_periods": 0,
+          "start_hold_ns": [
+            1099.841,
+            1099.841
+          ],
+          "starts_ns": [
+            1533.322,
+            50133.322
+          ],
+          "stop_ns": 143733.452,
+          "stop_setup_ns": 1100.249,
+          "terminal": "pause",
+          "terminal_ns": 145473.845,
+          "wire": [
+            "90A 12A",
+            "91A 69A A3A 5CN"
+          ]
+        }
+      },
+      "image_sha256": "15e66dc27434912cf26d0cbb250df0b7b3aade78a3e57c1a05085b179c8a5815",
+      "stretched": {
+        "nom_fast_1p32V_m40C": {
+          "all_bit_high_ns": [
+            1099.95,
+            1117.0
+          ],
+          "all_low_ns": [
+            1400.05,
+            15903.0
+          ],
+          "clock_khz": [
+            400.0,
+            397.290479
+          ],
+          "elapsed_ns": 156720.069,
+          "first_data_change_ns": 320.12,
+          "last_data_change_ns": 403.0,
+          "max_ack_valid_ns": 403.0,
+          "max_data_valid_ns": 403.0,
+          "meets_period_limit": true,
+          "min_rise_period_ns": 2500.0,
+          "min_sda_setup_ns": 997.05,
+          "mutations_detected": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit",
+            "absent_stretch"
+          ],
+          "peer_only_scl_low_ns": [
+            14502.95
+          ],
+          "period_counts_ns": {
+            "2500.000": 50,
+            "2517.050": 1
+          },
+          "post_stretch_interval_ns": 2517.05,
+          "restart_setup_ns": [
+            1100.07
+          ],
+          "rise_intervals": 55,
+          "rx": [
+            105,
+            163,
+            92
+          ],
+          "scl_high_ns": [
+            1099.95,
+            1099.95
+          ],
+          "scl_low_ns": [
+            1400.05,
+            1400.05
+          ],
+          "sha256": {
+            "diagnostics.txt": "226c43d8cdd213d77d6397dd021f169d4b452d1f8f7d20f099db91d3e70edeec",
+            "loader.csv": "675091061137be94c1d6211b4d022fb62a2c8ff2b5a2320ceaac47f286e5bbcf",
+            "pins.csv": "d2f0fcb9c386ededc487530e7bc8e7723edd674fcee68d1854943122355ef77d"
+          },
+          "short_intervals_ns": [],
+          "short_periods": 0,
+          "start_hold_ns": [
+            1099.88,
+            1099.88
+          ],
+          "starts_ns": [
+            1532.254,
+            50132.254
+          ],
+          "stop_ns": 158252.323,
+          "stop_setup_ns": 1100.139,
+          "stretch_high_ns": 1117.0,
+          "stretch_interval_ns": 17002.95,
+          "terminal": "pause",
+          "terminal_ns": 160032.557,
+          "wire": [
+            "90A 12A",
+            "91A 69A A3A 5CN"
+          ]
+        },
+        "nom_slow_1p08V_125C": {
+          "all_bit_high_ns": [
+            1099.91,
+            1117.0
+          ],
+          "all_low_ns": [
+            1400.09,
+            15903.0
+          ],
+          "clock_khz": [
+            400.0,
+            397.284165
+          ],
+          "elapsed_ns": 156720.2,
+          "first_data_change_ns": 320.239,
+          "last_data_change_ns": 403.0,
+          "max_ack_valid_ns": 403.0,
+          "max_data_valid_ns": 403.0,
+          "meets_period_limit": true,
+          "min_rise_period_ns": 2500.0,
+          "min_sda_setup_ns": 997.09,
+          "mutations_detected": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit",
+            "absent_stretch"
+          ],
+          "peer_only_scl_low_ns": [
+            14502.91
+          ],
+          "period_counts_ns": {
+            "2500.000": 50,
+            "2517.090": 1
+          },
+          "post_stretch_interval_ns": 2517.09,
+          "restart_setup_ns": [
+            1100.149
+          ],
+          "rise_intervals": 55,
+          "rx": [
+            105,
+            163,
+            92
+          ],
+          "scl_high_ns": [
+            1099.91,
+            1099.91
+          ],
+          "scl_low_ns": [
+            1400.09,
+            1400.09
+          ],
+          "sha256": {
+            "diagnostics.txt": "226c43d8cdd213d77d6397dd021f169d4b452d1f8f7d20f099db91d3e70edeec",
+            "loader.csv": "675091061137be94c1d6211b4d022fb62a2c8ff2b5a2320ceaac47f286e5bbcf",
+            "pins.csv": "e73faddd1ef8920af593427e113114962cb65f2c2a032860a4f64b4868077257"
+          },
+          "short_intervals_ns": [],
+          "short_periods": 0,
+          "start_hold_ns": [
+            1099.761,
+            1099.761
+          ],
+          "starts_ns": [
+            1535.268,
+            50135.268
+          ],
+          "stop_ns": 158255.468,
+          "stop_setup_ns": 1100.349,
+          "stretch_high_ns": 1117.0,
+          "stretch_interval_ns": 17002.91,
+          "terminal": "pause",
+          "terminal_ns": 160036.071,
+          "wire": [
+            "90A 12A",
+            "91A 69A A3A 5CN"
+          ]
+        },
+        "nom_typ_1p20V_25C": {
+          "all_bit_high_ns": [
+            1099.96,
+            1117.0
+          ],
+          "all_low_ns": [
+            1400.04,
+            15903.0
+          ],
+          "clock_khz": [
+            400.0,
+            397.292057
+          ],
+          "elapsed_ns": 156720.13,
+          "first_data_change_ns": 320.159,
+          "last_data_change_ns": 403.0,
+          "max_ack_valid_ns": 403.0,
+          "max_data_valid_ns": 403.0,
+          "meets_period_limit": true,
+          "min_rise_period_ns": 2500.0,
+          "min_sda_setup_ns": 997.04,
+          "mutations_detected": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit",
+            "absent_stretch"
+          ],
+          "peer_only_scl_low_ns": [
+            14502.96
+          ],
+          "period_counts_ns": {
+            "2500.000": 50,
+            "2517.040": 1
+          },
+          "post_stretch_interval_ns": 2517.04,
+          "restart_setup_ns": [
+            1100.119
+          ],
+          "rise_intervals": 55,
+          "rx": [
+            105,
+            163,
+            92
+          ],
+          "scl_high_ns": [
+            1099.96,
+            1099.96
+          ],
+          "scl_low_ns": [
+            1400.04,
+            1400.04
+          ],
+          "sha256": {
+            "diagnostics.txt": "226c43d8cdd213d77d6397dd021f169d4b452d1f8f7d20f099db91d3e70edeec",
+            "loader.csv": "675091061137be94c1d6211b4d022fb62a2c8ff2b5a2320ceaac47f286e5bbcf",
+            "pins.csv": "14a01aec0feb09d24f674cd67249c73ef4f8b0bfe4204a08bc6d750faa4a8343"
+          },
+          "short_intervals_ns": [],
+          "short_periods": 0,
+          "start_hold_ns": [
+            1099.841,
+            1099.841
+          ],
+          "starts_ns": [
+            1533.322,
+            50133.322
+          ],
+          "stop_ns": 158253.452,
+          "stop_setup_ns": 1100.249,
+          "stretch_high_ns": 1117.0,
+          "stretch_interval_ns": 17002.96,
+          "terminal": "pause",
+          "terminal_ns": 160033.845,
+          "wire": [
+            "90A 12A",
+            "91A 69A A3A 5CN"
+          ]
+        }
+      },
+      "words": 208
+    },
+    "fixed": {
+      "combined": {
+        "nom_fast_1p32V_m40C": {
+          "all_bit_high_ns": [
+            1099.95,
+            1099.95
+          ],
+          "all_low_ns": [
+            1400.05,
+            1400.05
+          ],
+          "clock_khz": [
+            400.0
+          ],
+          "elapsed_ns": 142200.069,
+          "first_data_change_ns": 320.12,
+          "last_data_change_ns": 403.0,
+          "max_ack_valid_ns": 403.0,
+          "max_data_valid_ns": 403.0,
+          "meets_period_limit": true,
+          "min_rise_period_ns": 2500.0,
+          "min_sda_setup_ns": 997.05,
+          "mutations_detected": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit"
+          ],
+          "peer_only_scl_low_ns": [],
+          "period_counts_ns": {
+            "2500.000": 52
+          },
+          "restart_setup_ns": [
+            1100.07
+          ],
+          "rise_intervals": 55,
+          "rx": [
+            105,
+            163,
+            92
+          ],
+          "scl_high_ns": [
+            1099.95,
+            1099.95
+          ],
+          "scl_low_ns": [
+            1400.05,
+            1400.05
+          ],
+          "sha256": {
+            "diagnostics.txt": "b51119f984fa340d46a88f84a60f7ea10867c10742c7e6aa164f5fa43ca6e84c",
+            "loader.csv": "bfdf504b92aaa381fc51cef0d7dcd4eff18d63643ee783b41a5bf5d750eccab6",
+            "pins.csv": "ace436dc05fcce312dd525450c41eb7b78857ded38a5dc68b7db01cfed6eba7b"
+          },
+          "short_intervals_ns": [],
+          "short_periods": 0,
+          "start_hold_ns": [
+            1099.88,
+            1099.88
+          ],
+          "starts_ns": [
+            1532.254,
+            50132.254
+          ],
+          "stop_ns": 143732.323,
+          "stop_setup_ns": 1100.139,
+          "terminal": "pause",
+          "terminal_ns": 145512.557,
+          "wire": [
+            "90A 12A",
+            "91A 69A A3A 5CN"
+          ]
+        },
+        "nom_slow_1p08V_125C": {
+          "all_bit_high_ns": [
+            1099.91,
+            1099.91
+          ],
+          "all_low_ns": [
+            1400.09,
+            1400.09
+          ],
+          "clock_khz": [
+            400.0
+          ],
+          "elapsed_ns": 142200.2,
+          "first_data_change_ns": 320.239,
+          "last_data_change_ns": 403.0,
+          "max_ack_valid_ns": 403.0,
+          "max_data_valid_ns": 403.0,
+          "meets_period_limit": true,
+          "min_rise_period_ns": 2500.0,
+          "min_sda_setup_ns": 997.09,
+          "mutations_detected": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit"
+          ],
+          "peer_only_scl_low_ns": [],
+          "period_counts_ns": {
+            "2500.000": 52
+          },
+          "restart_setup_ns": [
+            1100.149
+          ],
+          "rise_intervals": 55,
+          "rx": [
+            105,
+            163,
+            92
+          ],
+          "scl_high_ns": [
+            1099.91,
+            1099.91
+          ],
+          "scl_low_ns": [
+            1400.09,
+            1400.09
+          ],
+          "sha256": {
+            "diagnostics.txt": "b51119f984fa340d46a88f84a60f7ea10867c10742c7e6aa164f5fa43ca6e84c",
+            "loader.csv": "bfdf504b92aaa381fc51cef0d7dcd4eff18d63643ee783b41a5bf5d750eccab6",
+            "pins.csv": "64b59db4907306b03eba18268fe9db14df75f5baef89427d7816da629c3dfe36"
+          },
+          "short_intervals_ns": [],
+          "short_periods": 0,
+          "start_hold_ns": [
+            1099.761,
+            1099.761
+          ],
+          "starts_ns": [
+            1535.268,
+            50135.268
+          ],
+          "stop_ns": 143735.468,
+          "stop_setup_ns": 1100.349,
+          "terminal": "pause",
+          "terminal_ns": 145516.071,
+          "wire": [
+            "90A 12A",
+            "91A 69A A3A 5CN"
+          ]
+        },
+        "nom_typ_1p20V_25C": {
+          "all_bit_high_ns": [
+            1099.96,
+            1099.96
+          ],
+          "all_low_ns": [
+            1400.04,
+            1400.04
+          ],
+          "clock_khz": [
+            400.0
+          ],
+          "elapsed_ns": 142200.13,
+          "first_data_change_ns": 320.159,
+          "last_data_change_ns": 403.0,
+          "max_ack_valid_ns": 403.0,
+          "max_data_valid_ns": 403.0,
+          "meets_period_limit": true,
+          "min_rise_period_ns": 2500.0,
+          "min_sda_setup_ns": 997.04,
+          "mutations_detected": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit"
+          ],
+          "peer_only_scl_low_ns": [],
+          "period_counts_ns": {
+            "2500.000": 52
+          },
+          "restart_setup_ns": [
+            1100.119
+          ],
+          "rise_intervals": 55,
+          "rx": [
+            105,
+            163,
+            92
+          ],
+          "scl_high_ns": [
+            1099.96,
+            1099.96
+          ],
+          "scl_low_ns": [
+            1400.04,
+            1400.04
+          ],
+          "sha256": {
+            "diagnostics.txt": "b51119f984fa340d46a88f84a60f7ea10867c10742c7e6aa164f5fa43ca6e84c",
+            "loader.csv": "bfdf504b92aaa381fc51cef0d7dcd4eff18d63643ee783b41a5bf5d750eccab6",
+            "pins.csv": "5cc29759b81583aba50c969e20c322b77b1e9bfbbc2fa3d0e3d64b58ee2f3d08"
+          },
+          "short_intervals_ns": [],
+          "short_periods": 0,
+          "start_hold_ns": [
+            1099.841,
+            1099.841
+          ],
+          "starts_ns": [
+            1533.322,
+            50133.322
+          ],
+          "stop_ns": 143733.452,
+          "stop_setup_ns": 1100.249,
+          "terminal": "pause",
+          "terminal_ns": 145513.845,
+          "wire": [
+            "90A 12A",
+            "91A 69A A3A 5CN"
+          ]
+        }
+      },
+      "image_sha256": "4f196aec8b6b6c92348ee50f466e1e6023e088260741126f755c5d99780341b7",
+      "stretched": {
+        "nom_fast_1p32V_m40C": {
+          "all_bit_high_ns": [
+            1097.0,
+            1099.95
+          ],
+          "all_low_ns": [
+            1400.05,
+            15903.0
+          ],
+          "clock_khz": [
+            400.472558,
+            400.0
+          ],
+          "elapsed_ns": 156700.069,
+          "first_data_change_ns": 320.12,
+          "last_data_change_ns": 403.0,
+          "max_ack_valid_ns": 403.0,
+          "max_data_valid_ns": 403.0,
+          "meets_period_limit": false,
+          "min_rise_period_ns": 2497.05,
+          "min_sda_setup_ns": 997.05,
+          "mutations_detected": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit",
+            "absent_stretch"
+          ],
+          "peer_only_scl_low_ns": [
+            14502.95
+          ],
+          "period_counts_ns": {
+            "2497.050": 1,
+            "2500.000": 50
+          },
+          "post_stretch_interval_ns": 2497.05,
+          "restart_setup_ns": [
+            1100.07
+          ],
+          "rise_intervals": 55,
+          "rx": [
+            105,
+            163,
+            92
+          ],
+          "scl_high_ns": [
+            1099.95,
+            1099.95
+          ],
+          "scl_low_ns": [
+            1400.05,
+            1400.05
+          ],
+          "sha256": {
+            "diagnostics.txt": "b51119f984fa340d46a88f84a60f7ea10867c10742c7e6aa164f5fa43ca6e84c",
+            "loader.csv": "9fc378ea486fa67d4dd25136809ba10bb40db50719a942b1069c388648ec0250",
+            "pins.csv": "fae3181d7b48a5fde6a8277e0e39acc52a096c130c40a1b12b8b8810bed01e09"
+          },
+          "short_intervals_ns": [
+            2497.05
+          ],
+          "short_periods": 1,
+          "start_hold_ns": [
+            1099.88,
+            1099.88
+          ],
+          "starts_ns": [
+            1532.254,
+            50132.254
+          ],
+          "stop_ns": 158232.323,
+          "stop_setup_ns": 1100.139,
+          "stretch_high_ns": 1097.0,
+          "stretch_interval_ns": 17002.95,
+          "terminal": "pause",
+          "terminal_ns": 159992.557,
+          "wire": [
+            "90A 12A",
+            "91A 69A A3A 5CN"
+          ]
+        },
+        "nom_slow_1p08V_125C": {
+          "all_bit_high_ns": [
+            1097.0,
+            1099.91
+          ],
+          "all_low_ns": [
+            1400.09,
+            15903.0
+          ],
+          "clock_khz": [
+            400.466143,
+            400.0
+          ],
+          "elapsed_ns": 156700.2,
+          "first_data_change_ns": 320.239,
+          "last_data_change_ns": 403.0,
+          "max_ack_valid_ns": 403.0,
+          "max_data_valid_ns": 403.0,
+          "meets_period_limit": false,
+          "min_rise_period_ns": 2497.09,
+          "min_sda_setup_ns": 997.09,
+          "mutations_detected": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit",
+            "absent_stretch"
+          ],
+          "peer_only_scl_low_ns": [
+            14502.91
+          ],
+          "period_counts_ns": {
+            "2497.090": 1,
+            "2500.000": 50
+          },
+          "post_stretch_interval_ns": 2497.09,
+          "restart_setup_ns": [
+            1100.149
+          ],
+          "rise_intervals": 55,
+          "rx": [
+            105,
+            163,
+            92
+          ],
+          "scl_high_ns": [
+            1099.91,
+            1099.91
+          ],
+          "scl_low_ns": [
+            1400.09,
+            1400.09
+          ],
+          "sha256": {
+            "diagnostics.txt": "b51119f984fa340d46a88f84a60f7ea10867c10742c7e6aa164f5fa43ca6e84c",
+            "loader.csv": "9fc378ea486fa67d4dd25136809ba10bb40db50719a942b1069c388648ec0250",
+            "pins.csv": "371575a4b74f87904c7f410c34b2da0c9d2ee53b0ded13d84ce8719aca7c02a7"
+          },
+          "short_intervals_ns": [
+            2497.09
+          ],
+          "short_periods": 1,
+          "start_hold_ns": [
+            1099.761,
+            1099.761
+          ],
+          "starts_ns": [
+            1535.268,
+            50135.268
+          ],
+          "stop_ns": 158235.468,
+          "stop_setup_ns": 1100.349,
+          "stretch_high_ns": 1097.0,
+          "stretch_interval_ns": 17002.91,
+          "terminal": "pause",
+          "terminal_ns": 159996.071,
+          "wire": [
+            "90A 12A",
+            "91A 69A A3A 5CN"
+          ]
+        },
+        "nom_typ_1p20V_25C": {
+          "all_bit_high_ns": [
+            1097.0,
+            1099.96
+          ],
+          "all_low_ns": [
+            1400.04,
+            15903.0
+          ],
+          "clock_khz": [
+            400.474161,
+            400.0
+          ],
+          "elapsed_ns": 156700.13,
+          "first_data_change_ns": 320.159,
+          "last_data_change_ns": 403.0,
+          "max_ack_valid_ns": 403.0,
+          "max_data_valid_ns": 403.0,
+          "meets_period_limit": false,
+          "min_rise_period_ns": 2497.04,
+          "min_sda_setup_ns": 997.04,
+          "mutations_detected": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit",
+            "absent_stretch"
+          ],
+          "peer_only_scl_low_ns": [
+            14502.96
+          ],
+          "period_counts_ns": {
+            "2497.040": 1,
+            "2500.000": 50
+          },
+          "post_stretch_interval_ns": 2497.04,
+          "restart_setup_ns": [
+            1100.119
+          ],
+          "rise_intervals": 55,
+          "rx": [
+            105,
+            163,
+            92
+          ],
+          "scl_high_ns": [
+            1099.96,
+            1099.96
+          ],
+          "scl_low_ns": [
+            1400.04,
+            1400.04
+          ],
+          "sha256": {
+            "diagnostics.txt": "b51119f984fa340d46a88f84a60f7ea10867c10742c7e6aa164f5fa43ca6e84c",
+            "loader.csv": "9fc378ea486fa67d4dd25136809ba10bb40db50719a942b1069c388648ec0250",
+            "pins.csv": "a1448994690b71a661e1e962c0eb3b346449dd21be6eddad7368a0367ebd99f5"
+          },
+          "short_intervals_ns": [
+            2497.04
+          ],
+          "short_periods": 1,
+          "start_hold_ns": [
+            1099.841,
+            1099.841
+          ],
+          "starts_ns": [
+            1533.322,
+            50133.322
+          ],
+          "stop_ns": 158233.452,
+          "stop_setup_ns": 1100.249,
+          "stretch_high_ns": 1097.0,
+          "stretch_interval_ns": 17002.96,
+          "terminal": "pause",
+          "terminal_ns": 159993.845,
+          "wire": [
+            "90A 12A",
+            "91A 69A A3A 5CN"
+          ]
+        }
+      },
+      "words": 166
+    },
+    "guard": {
+      "combined": {
+        "nom_fast_1p32V_m40C": {
+          "all_bit_high_ns": [
+            1099.95,
+            1099.95
+          ],
+          "all_low_ns": [
+            1400.05,
+            1420.05
+          ],
+          "clock_khz": [
+            396.825397
+          ],
+          "elapsed_ns": 143300.069,
+          "first_data_change_ns": 320.12,
+          "last_data_change_ns": 403.0,
+          "max_ack_valid_ns": 403.0,
+          "max_data_valid_ns": 403.0,
+          "meets_period_limit": true,
+          "min_rise_period_ns": 2500.0,
+          "min_sda_setup_ns": 1017.05,
+          "mutations_detected": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit"
+          ],
+          "peer_only_scl_low_ns": [],
+          "period_counts_ns": {
+            "2520.000": 52
+          },
+          "restart_setup_ns": [
+            1100.07
+          ],
+          "rise_intervals": 55,
+          "rx": [
+            105,
+            163,
+            92
+          ],
+          "scl_high_ns": [
+            1099.95,
+            1099.95
+          ],
+          "scl_low_ns": [
+            1420.05,
+            1420.05
+          ],
+          "sha256": {
+            "diagnostics.txt": "b51119f984fa340d46a88f84a60f7ea10867c10742c7e6aa164f5fa43ca6e84c",
+            "loader.csv": "e8ab36d126d7567614b746b980bb8073ee2d49085ca46f3dc7d0711c72ba1827",
+            "pins.csv": "430044dc3003479eb404b8530f409e988ba3250f9acace84fab54e01574163cd"
+          },
+          "short_intervals_ns": [],
+          "short_periods": 0,
+          "start_hold_ns": [
+            1099.88,
+            1099.88
+          ],
+          "starts_ns": [
+            1532.254,
+            50492.254
+          ],
+          "stop_ns": 144832.323,
+          "stop_setup_ns": 1100.139,
+          "terminal": "pause",
+          "terminal_ns": 146552.557,
+          "wire": [
+            "90A 12A",
+            "91A 69A A3A 5CN"
+          ]
+        },
+        "nom_slow_1p08V_125C": {
+          "all_bit_high_ns": [
+            1099.91,
+            1099.91
+          ],
+          "all_low_ns": [
+            1400.09,
+            1420.09
+          ],
+          "clock_khz": [
+            396.825397
+          ],
+          "elapsed_ns": 143300.2,
+          "first_data_change_ns": 320.239,
+          "last_data_change_ns": 403.0,
+          "max_ack_valid_ns": 403.0,
+          "max_data_valid_ns": 403.0,
+          "meets_period_limit": true,
+          "min_rise_period_ns": 2500.0,
+          "min_sda_setup_ns": 1017.09,
+          "mutations_detected": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit"
+          ],
+          "peer_only_scl_low_ns": [],
+          "period_counts_ns": {
+            "2520.000": 52
+          },
+          "restart_setup_ns": [
+            1100.149
+          ],
+          "rise_intervals": 55,
+          "rx": [
+            105,
+            163,
+            92
+          ],
+          "scl_high_ns": [
+            1099.91,
+            1099.91
+          ],
+          "scl_low_ns": [
+            1420.09,
+            1420.09
+          ],
+          "sha256": {
+            "diagnostics.txt": "b51119f984fa340d46a88f84a60f7ea10867c10742c7e6aa164f5fa43ca6e84c",
+            "loader.csv": "e8ab36d126d7567614b746b980bb8073ee2d49085ca46f3dc7d0711c72ba1827",
+            "pins.csv": "e5c0858b36fc94ec1a4a056975e154fcd56221b76757e47ae5cc3f6fd131d16c"
+          },
+          "short_intervals_ns": [],
+          "short_periods": 0,
+          "start_hold_ns": [
+            1099.761,
+            1099.761
+          ],
+          "starts_ns": [
+            1535.268,
+            50495.268
+          ],
+          "stop_ns": 144835.468,
+          "stop_setup_ns": 1100.349,
+          "terminal": "pause",
+          "terminal_ns": 146556.071,
+          "wire": [
+            "90A 12A",
+            "91A 69A A3A 5CN"
+          ]
+        },
+        "nom_typ_1p20V_25C": {
+          "all_bit_high_ns": [
+            1099.96,
+            1099.96
+          ],
+          "all_low_ns": [
+            1400.04,
+            1420.04
+          ],
+          "clock_khz": [
+            396.825397
+          ],
+          "elapsed_ns": 143300.13,
+          "first_data_change_ns": 320.159,
+          "last_data_change_ns": 403.0,
+          "max_ack_valid_ns": 403.0,
+          "max_data_valid_ns": 403.0,
+          "meets_period_limit": true,
+          "min_rise_period_ns": 2500.0,
+          "min_sda_setup_ns": 1017.04,
+          "mutations_detected": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit"
+          ],
+          "peer_only_scl_low_ns": [],
+          "period_counts_ns": {
+            "2520.000": 52
+          },
+          "restart_setup_ns": [
+            1100.119
+          ],
+          "rise_intervals": 55,
+          "rx": [
+            105,
+            163,
+            92
+          ],
+          "scl_high_ns": [
+            1099.96,
+            1099.96
+          ],
+          "scl_low_ns": [
+            1420.04,
+            1420.04
+          ],
+          "sha256": {
+            "diagnostics.txt": "b51119f984fa340d46a88f84a60f7ea10867c10742c7e6aa164f5fa43ca6e84c",
+            "loader.csv": "e8ab36d126d7567614b746b980bb8073ee2d49085ca46f3dc7d0711c72ba1827",
+            "pins.csv": "fd65bf3eda35d329160857a63b438fc1c220a51af4f799ca880b4fff6b26461f"
+          },
+          "short_intervals_ns": [],
+          "short_periods": 0,
+          "start_hold_ns": [
+            1099.841,
+            1099.841
+          ],
+          "starts_ns": [
+            1533.322,
+            50493.322
+          ],
+          "stop_ns": 144833.452,
+          "stop_setup_ns": 1100.249,
+          "terminal": "pause",
+          "terminal_ns": 146553.845,
+          "wire": [
+            "90A 12A",
+            "91A 69A A3A 5CN"
+          ]
+        }
+      },
+      "image_sha256": "8557fc7b0982c67f51a0a62a66b7225149fa34d0ef7a3c6181140d478648435b",
+      "stretched": {
+        "nom_fast_1p32V_m40C": {
+          "all_bit_high_ns": [
+            1097.0,
+            1099.95
+          ],
+          "all_low_ns": [
+            1400.05,
+            15903.0
+          ],
+          "clock_khz": [
+            397.290479,
+            396.825397
+          ],
+          "elapsed_ns": 157780.069,
+          "first_data_change_ns": 320.12,
+          "last_data_change_ns": 403.0,
+          "max_ack_valid_ns": 403.0,
+          "max_data_valid_ns": 403.0,
+          "meets_period_limit": true,
+          "min_rise_period_ns": 2500.0,
+          "min_sda_setup_ns": 1017.05,
+          "mutations_detected": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit",
+            "absent_stretch"
+          ],
+          "peer_only_scl_low_ns": [
+            14482.95
+          ],
+          "period_counts_ns": {
+            "2517.050": 1,
+            "2520.000": 50
+          },
+          "post_stretch_interval_ns": 2517.05,
+          "restart_setup_ns": [
+            1100.07
+          ],
+          "rise_intervals": 55,
+          "rx": [
+            105,
+            163,
+            92
+          ],
+          "scl_high_ns": [
+            1099.95,
+            1099.95
+          ],
+          "scl_low_ns": [
+            1420.05,
+            1420.05
+          ],
+          "sha256": {
+            "diagnostics.txt": "b51119f984fa340d46a88f84a60f7ea10867c10742c7e6aa164f5fa43ca6e84c",
+            "loader.csv": "d2d7a10bc8e118b546a279f529932d55e673063c45ce377c7d80a0eaae86fd90",
+            "pins.csv": "86f541c560f6c25f1c764c2254a6f35dc31435deb7d386023e7c12414311f365"
+          },
+          "short_intervals_ns": [],
+          "short_periods": 0,
+          "start_hold_ns": [
+            1099.88,
+            1099.88
+          ],
+          "starts_ns": [
+            1532.254,
+            50492.254
+          ],
+          "stop_ns": 159312.323,
+          "stop_setup_ns": 1100.139,
+          "stretch_high_ns": 1097.0,
+          "stretch_interval_ns": 17002.95,
+          "terminal": "pause",
+          "terminal_ns": 161032.557,
+          "wire": [
+            "90A 12A",
+            "91A 69A A3A 5CN"
+          ]
+        },
+        "nom_slow_1p08V_125C": {
+          "all_bit_high_ns": [
+            1097.0,
+            1099.91
+          ],
+          "all_low_ns": [
+            1400.09,
+            15903.0
+          ],
+          "clock_khz": [
+            397.284165,
+            396.825397
+          ],
+          "elapsed_ns": 157780.2,
+          "first_data_change_ns": 320.239,
+          "last_data_change_ns": 403.0,
+          "max_ack_valid_ns": 403.0,
+          "max_data_valid_ns": 403.0,
+          "meets_period_limit": true,
+          "min_rise_period_ns": 2500.0,
+          "min_sda_setup_ns": 1017.09,
+          "mutations_detected": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit",
+            "absent_stretch"
+          ],
+          "peer_only_scl_low_ns": [
+            14482.91
+          ],
+          "period_counts_ns": {
+            "2517.090": 1,
+            "2520.000": 50
+          },
+          "post_stretch_interval_ns": 2517.09,
+          "restart_setup_ns": [
+            1100.149
+          ],
+          "rise_intervals": 55,
+          "rx": [
+            105,
+            163,
+            92
+          ],
+          "scl_high_ns": [
+            1099.91,
+            1099.91
+          ],
+          "scl_low_ns": [
+            1420.09,
+            1420.09
+          ],
+          "sha256": {
+            "diagnostics.txt": "b51119f984fa340d46a88f84a60f7ea10867c10742c7e6aa164f5fa43ca6e84c",
+            "loader.csv": "d2d7a10bc8e118b546a279f529932d55e673063c45ce377c7d80a0eaae86fd90",
+            "pins.csv": "96e4f7ee1b9ef5c3b1ace898b0de4a351275e67dfd023d3c2889a32c5187b681"
+          },
+          "short_intervals_ns": [],
+          "short_periods": 0,
+          "start_hold_ns": [
+            1099.761,
+            1099.761
+          ],
+          "starts_ns": [
+            1535.268,
+            50495.268
+          ],
+          "stop_ns": 159315.468,
+          "stop_setup_ns": 1100.349,
+          "stretch_high_ns": 1097.0,
+          "stretch_interval_ns": 17002.91,
+          "terminal": "pause",
+          "terminal_ns": 161036.071,
+          "wire": [
+            "90A 12A",
+            "91A 69A A3A 5CN"
+          ]
+        },
+        "nom_typ_1p20V_25C": {
+          "all_bit_high_ns": [
+            1097.0,
+            1099.96
+          ],
+          "all_low_ns": [
+            1400.04,
+            15903.0
+          ],
+          "clock_khz": [
+            397.292057,
+            396.825397
+          ],
+          "elapsed_ns": 157780.13,
+          "first_data_change_ns": 320.159,
+          "last_data_change_ns": 403.0,
+          "max_ack_valid_ns": 403.0,
+          "max_data_valid_ns": 403.0,
+          "meets_period_limit": true,
+          "min_rise_period_ns": 2500.0,
+          "min_sda_setup_ns": 1017.04,
+          "mutations_detected": [
+            "short_low",
+            "short_high",
+            "overspeed",
+            "late_sda",
+            "address_bit",
+            "self_ack",
+            "missing_stop",
+            "readback_bit",
+            "absent_stretch"
+          ],
+          "peer_only_scl_low_ns": [
+            14482.96
+          ],
+          "period_counts_ns": {
+            "2517.040": 1,
+            "2520.000": 50
+          },
+          "post_stretch_interval_ns": 2517.04,
+          "restart_setup_ns": [
+            1100.119
+          ],
+          "rise_intervals": 55,
+          "rx": [
+            105,
+            163,
+            92
+          ],
+          "scl_high_ns": [
+            1099.96,
+            1099.96
+          ],
+          "scl_low_ns": [
+            1420.04,
+            1420.04
+          ],
+          "sha256": {
+            "diagnostics.txt": "b51119f984fa340d46a88f84a60f7ea10867c10742c7e6aa164f5fa43ca6e84c",
+            "loader.csv": "d2d7a10bc8e118b546a279f529932d55e673063c45ce377c7d80a0eaae86fd90",
+            "pins.csv": "cf8a32980a5fab84d297f700acb0033a05a62b369d2bb2cb83b1764adecd40d9"
+          },
+          "short_intervals_ns": [],
+          "short_periods": 0,
+          "start_hold_ns": [
+            1099.841,
+            1099.841
+          ],
+          "starts_ns": [
+            1533.322,
+            50493.322
+          ],
+          "stop_ns": 159313.452,
+          "stop_setup_ns": 1100.249,
+          "stretch_high_ns": 1097.0,
+          "stretch_interval_ns": 17002.96,
+          "terminal": "pause",
+          "terminal_ns": 161033.845,
+          "wire": [
+            "90A 12A",
+            "91A 69A A3A 5CN"
+          ]
+        }
+      },
+      "words": 166
+    }
+  },
+  "peer_sha256": "9a454525aacabef00749bc2b021f001282825b9d3bd08e5a9821824f5b1201aa",
+  "timing": "1 ps resolution with ideal pull-ups. The pin decoder checks protocol timing. The simulator models propagation, without cell setup or hold checks, electrical edges or board delays.",
+  "views": {
+    "nom_fast_1p32V_m40C": {
+      "adapted": "84dbe656843d13c081a8a08d0b4585b979ab651164f0543bd07f278753641580",
+      "arcs": {
+        "INTERCONNECT": 62854,
+        "IOPATH": 87969
+      },
+      "omitted_macro_checks": [
+        266,
+        266,
+        266,
+        266,
+        266
+      ],
+      "original": "b7051feb85dee8e83a0734150db856049512f6438a29e37e3a388d08bf2d4197",
+      "skipped_sections": 3044
+    },
+    "nom_slow_1p08V_125C": {
+      "adapted": "d3fbc243a56fc5dad3b27919e1625870a8b2b137a16eb11ef0c407bcdeb048d7",
+      "arcs": {
+        "INTERCONNECT": 62854,
+        "IOPATH": 87969
+      },
+      "omitted_macro_checks": [
+        266,
+        266,
+        266,
+        266,
+        266
+      ],
+      "original": "8e623712a5d5d0195eeeb3ddb32a6b1ccab7752da13a0eeae891c4d17638a9ef",
+      "skipped_sections": 3044
+    },
+    "nom_typ_1p20V_25C": {
+      "adapted": "a2c7f64ad47b29aca559370467ff1e93ec5ffeb769387dcb8a82da3ad7673730",
+      "arcs": {
+        "INTERCONNECT": 62854,
+        "IOPATH": 87969
+      },
+      "omitted_macro_checks": [
+        266,
+        266,
+        266,
+        266,
+        266
+      ],
+      "original": "6fe1744f86f85780792c8693e2fc846c3356d624a4b4fcab6761eaaf8ea9fe6d",
+      "skipped_sections": 3044
+    }
+  }
+}

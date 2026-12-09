@@ -1,0 +1,19 @@
+{
+  "status": "fail",
+  "cases": [
+    {
+      "name": "invalid_arguments_before_io",
+      "invalid_images": 6,
+      "invalid_engines": 4,
+      "invalid_register_values": 6
+    },
+    {
+      "name": "two_engine_views_share_req_and_isolate_loads",
+      "shared_request": 0
+    }
+  ],
+  "adapter_sha256": "547583e2f617cd4c208ed66b2460a2ed1627f621cedb77a9ba1a1d52000ab7f2",
+  "active_case": "selected_snapshot_low_and_high_nibbles",
+  "failure": "actual sampled RX: 90 != 165",
+  "exception_type": "AssertionError"
+}

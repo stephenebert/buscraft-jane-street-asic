@@ -1,0 +1,265 @@
+{
+  "area_increase_percent": "4.462356540694234627722724300",
+  "artifacts": {
+    "PDK-LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "baseline/abc.constr": "8d93f90a4eddf23cd2d7fb5510b6669edcdda37c0d73ace16b08223dbda38bfd",
+    "baseline/command.json": "525a2f16219213d7fe2812aec1205e4a881a60d5398c44ce15e4c38f0f185ac2",
+    "baseline/execution.json": "d2c25ffda7ab6830a340878674f84d70467baf910e9e9354ad27ebd5f96346a9",
+    "baseline/map.ys": "ff2bce8238cd73a1631cba4e65438057a67203663c9c0e7ba04980519fe3c3fd",
+    "baseline/mapped.json": "e5f34e196fba2e96546ab642d48a93fc372639171324b5f22e858a209c6fdab6",
+    "baseline/mapped.v": "108b59c2e701162bff3206b786d21075ccb9493b475b7ec8d2d6d5434f7e77d4",
+    "baseline/memory-inventory.json": "a94b3fc3b2f99909371223ce3189889cd41edfcd3fbc155a33e9dfed31bcad48",
+    "baseline/memory.json": "4494d33c5e872727967f72a59ac4a821239210332b6142c1230fafc8ea984877",
+    "baseline/result.json": "7aa30595a6cd9288ae1b2a9b13e07ee56ac46f6567bff8a016f6b2e980ae376c",
+    "baseline/stat.json": "e52bff1ed8b77ee13b6a8a837abf2fd27a75afd08fb502d3c7241c2f55b6e989",
+    "baseline/stdout.log": "2c73415444a523ecee09a0c1cc10f1b9ead1afbaa44bf44a48bb030771ff2f41",
+    "baseline/yosys.log": "2c73415444a523ecee09a0c1cc10f1b9ead1afbaa44bf44a48bb030771ff2f41",
+    "candidate/abc.constr": "8d93f90a4eddf23cd2d7fb5510b6669edcdda37c0d73ace16b08223dbda38bfd",
+    "candidate/command.json": "29b7e8664c807355642c78cf62c56f59d05a359a4ba5c0fe3496fd25bfa9e291",
+    "candidate/execution.json": "5096b4789b6b3c88fdd0063dd2fd61b98232c9627ca54e0add54c7b40cb3c6af",
+    "candidate/map.ys": "46574a596537b1147544bddb1395acb4e761efeda321920113ab4d999c4641ff",
+    "candidate/mapped.json": "070335f25ba5475c346dab51216c8d1da513ddb734cf361bfe7dbba7d3e6c92d",
+    "candidate/mapped.v": "1562daf5e83ca08d766350dfa44e97d926cff0e0044af9e230a0c3594c3779b2",
+    "candidate/memory-inventory.json": "a94b3fc3b2f99909371223ce3189889cd41edfcd3fbc155a33e9dfed31bcad48",
+    "candidate/memory.json": "eecd1024a2af063f7405e509bff1be01a57d43eeea2d837b0b88aa72cf601f35",
+    "candidate/result.json": "c4d633d877b8cd55e64406409f921d416eba3f84a078aa2633f74db2f0403c06",
+    "candidate/stat.json": "ff3e79d08ba04a370ab450b6613b49ba2937b1b5319dc514982419d90f81d672",
+    "candidate/stdout.log": "cc01fbde0c66f9b7b85dc10d9f9062489da4001edfcfe4a3b7ca0414effbb4a7",
+    "candidate/yosys.log": "cc01fbde0c66f9b7b85dc10d9f9062489da4001edfcfe4a3b7ca0414effbb4a7",
+    "library.lib": "34163f3e7de9f854afac57332ba06f1739b78e7ac35660a8a5ddd39c570124ad",
+    "provenance.json": "46882f456304092646f24b51f431d8d8cb2962f87d41e1acd8c280b2c930dae4",
+    "source/baseline/src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+    "source/baseline/src/flex_loader.v": "4556dc4d8e4946fca0c967f9bc4947cf2b5b91e08541cda28c7eb6ae585b659c",
+    "source/baseline/src/flex_top.v": "790f28557f54be22a43e61c9b57b1cc773017ed632da00a90fe52e995a6b9495",
+    "source/candidate/experiments/pin_routing/rtl/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+    "source/candidate/experiments/pin_routing/rtl/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46",
+    "source/candidate/src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+    "support/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "support/NOTICE": "40180aec459b5e7f548ca368b9406fd2cb757a7b0f798dcd08751b86c8d0c993",
+    "support/experiments/flexibility/map.py": "c0746cbb39ba291589585f1c63d80e67e48c8b37943a3c140349e9b49340fa83",
+    "support/experiments/pin_routing/map.py": "19f6d705bc5cdac664450ed35da3a03bd8d1fc2718b193f543b17d0bf740747a",
+    "support/experiments/pin_routing/plan.md": "91c2ed462c7cd6308c76205b86ca1f3a42b17b3eb4624d3ce7c208505585dc95",
+    "tools.json": "e00c18558a952b7c161b7a3d46f15959af6c16535ccad60a2ec67081e9e8c64e"
+  },
+  "baseline_commit": "b352ee58c043d0c8842faf3f10698f24f0f1e8c2",
+  "candidate_to_baseline_area_ratio": "1.044623565406942346277227243",
+  "completed_at_utc": "2026-10-10T02:35:02.752877+00:00",
+  "declared_maximum_ratio": "1.10",
+  "functional_equivalence_verified": false,
+  "limits": [
+    "Same-library whole-design standard-cell mapping only.",
+    "The 50 ns mapping target is not extracted timing qualification.",
+    "Library area sums do not establish routed geometry or electrical fit.",
+    "Candidate needs its own full physical flow and functional routed replay."
+  ],
+  "mapping_results": {
+    "baseline": {
+      "abc_delay_target_ps": 50000,
+      "artifacts": {
+        "abc.constr": "8d93f90a4eddf23cd2d7fb5510b6669edcdda37c0d73ace16b08223dbda38bfd",
+        "command.json": "525a2f16219213d7fe2812aec1205e4a881a60d5398c44ce15e4c38f0f185ac2",
+        "execution.json": "d2c25ffda7ab6830a340878674f84d70467baf910e9e9354ad27ebd5f96346a9",
+        "map.ys": "ff2bce8238cd73a1631cba4e65438057a67203663c9c0e7ba04980519fe3c3fd",
+        "mapped.json": "e5f34e196fba2e96546ab642d48a93fc372639171324b5f22e858a209c6fdab6",
+        "mapped.v": "108b59c2e701162bff3206b786d21075ccb9493b475b7ec8d2d6d5434f7e77d4",
+        "memory-inventory.json": "a94b3fc3b2f99909371223ce3189889cd41edfcd3fbc155a33e9dfed31bcad48",
+        "memory.json": "4494d33c5e872727967f72a59ac4a821239210332b6142c1230fafc8ea984877",
+        "stat.json": "e52bff1ed8b77ee13b6a8a837abf2fd27a75afd08fb502d3c7241c2f55b6e989",
+        "stdout.log": "2c73415444a523ecee09a0c1cc10f1b9ead1afbaa44bf44a48bb030771ff2f41",
+        "yosys.log": "2c73415444a523ecee09a0c1cc10f1b9ead1afbaa44bf44a48bb030771ff2f41"
+      },
+      "cell_count": 16560,
+      "cell_counts": {
+        "sg13cmos5l_a21o_1": 64,
+        "sg13cmos5l_a21oi_1": 1006,
+        "sg13cmos5l_a221oi_1": 147,
+        "sg13cmos5l_a22oi_1": 149,
+        "sg13cmos5l_and2_1": 130,
+        "sg13cmos5l_and3_1": 22,
+        "sg13cmos5l_and4_1": 8,
+        "sg13cmos5l_buf_1": 1476,
+        "sg13cmos5l_dfrbpq_1": 4617,
+        "sg13cmos5l_inv_1": 247,
+        "sg13cmos5l_mux2_1": 3809,
+        "sg13cmos5l_mux4_1": 1051,
+        "sg13cmos5l_nand2_1": 730,
+        "sg13cmos5l_nand2b_1": 190,
+        "sg13cmos5l_nand3_1": 113,
+        "sg13cmos5l_nand3b_1": 17,
+        "sg13cmos5l_nand4_1": 36,
+        "sg13cmos5l_nor2_1": 1334,
+        "sg13cmos5l_nor2b_1": 72,
+        "sg13cmos5l_nor3_1": 163,
+        "sg13cmos5l_nor4_1": 50,
+        "sg13cmos5l_o21ai_1": 894,
+        "sg13cmos5l_or2_1": 113,
+        "sg13cmos5l_or3_1": 32,
+        "sg13cmos5l_or4_1": 6,
+        "sg13cmos5l_xnor2_1": 49,
+        "sg13cmos5l_xor2_1": 35
+      },
+      "generic_cells_remaining": 0,
+      "instruction_capacity_bits": 4096,
+      "instruction_memories": [
+        {
+          "name": "engines[0].core.program_memory",
+          "rd_ports": 1,
+          "size": 128,
+          "width": 16,
+          "wr_ports": 1
+        },
+        {
+          "name": "engines[1].core.program_memory",
+          "rd_ports": 1,
+          "size": 128,
+          "width": 16,
+          "wr_ports": 1
+        }
+      ],
+      "public_ports": {
+        "clk": {
+          "direction": "input",
+          "width": 1
+        },
+        "ena": {
+          "direction": "input",
+          "width": 1
+        },
+        "rst_n": {
+          "direction": "input",
+          "width": 1
+        },
+        "ui_in": {
+          "direction": "input",
+          "width": 8
+        },
+        "uio_in": {
+          "direction": "input",
+          "width": 8
+        },
+        "uio_oe": {
+          "direction": "output",
+          "width": 8
+        },
+        "uio_out": {
+          "direction": "output",
+          "width": 8
+        },
+        "uo_out": {
+          "direction": "output",
+          "width": 8
+        }
+      },
+      "status": "mapped",
+      "summed_liberty_area_units": "394519.3182",
+      "top": "tt_um_stephen_ebert_flex",
+      "yosys_reported_area": 394519.3182
+    },
+    "candidate": {
+      "abc_delay_target_ps": 50000,
+      "artifacts": {
+        "abc.constr": "8d93f90a4eddf23cd2d7fb5510b6669edcdda37c0d73ace16b08223dbda38bfd",
+        "command.json": "29b7e8664c807355642c78cf62c56f59d05a359a4ba5c0fe3496fd25bfa9e291",
+        "execution.json": "5096b4789b6b3c88fdd0063dd2fd61b98232c9627ca54e0add54c7b40cb3c6af",
+        "map.ys": "46574a596537b1147544bddb1395acb4e761efeda321920113ab4d999c4641ff",
+        "mapped.json": "070335f25ba5475c346dab51216c8d1da513ddb734cf361bfe7dbba7d3e6c92d",
+        "mapped.v": "1562daf5e83ca08d766350dfa44e97d926cff0e0044af9e230a0c3594c3779b2",
+        "memory-inventory.json": "a94b3fc3b2f99909371223ce3189889cd41edfcd3fbc155a33e9dfed31bcad48",
+        "memory.json": "eecd1024a2af063f7405e509bff1be01a57d43eeea2d837b0b88aa72cf601f35",
+        "stat.json": "ff3e79d08ba04a370ab450b6613b49ba2937b1b5319dc514982419d90f81d672",
+        "stdout.log": "cc01fbde0c66f9b7b85dc10d9f9062489da4001edfcfe4a3b7ca0414effbb4a7",
+        "yosys.log": "cc01fbde0c66f9b7b85dc10d9f9062489da4001edfcfe4a3b7ca0414effbb4a7"
+      },
+      "cell_count": 18298,
+      "cell_counts": {
+        "sg13cmos5l_a21o_1": 82,
+        "sg13cmos5l_a21oi_1": 1517,
+        "sg13cmos5l_a221oi_1": 161,
+        "sg13cmos5l_a22oi_1": 204,
+        "sg13cmos5l_and2_1": 109,
+        "sg13cmos5l_and3_1": 17,
+        "sg13cmos5l_and4_1": 17,
+        "sg13cmos5l_buf_1": 1648,
+        "sg13cmos5l_dfrbpq_1": 4749,
+        "sg13cmos5l_inv_1": 292,
+        "sg13cmos5l_mux2_1": 3447,
+        "sg13cmos5l_mux4_1": 1061,
+        "sg13cmos5l_nand2_1": 879,
+        "sg13cmos5l_nand2b_1": 289,
+        "sg13cmos5l_nand3_1": 204,
+        "sg13cmos5l_nand3b_1": 15,
+        "sg13cmos5l_nand4_1": 89,
+        "sg13cmos5l_nor2_1": 1742,
+        "sg13cmos5l_nor2b_1": 98,
+        "sg13cmos5l_nor3_1": 232,
+        "sg13cmos5l_nor4_1": 65,
+        "sg13cmos5l_o21ai_1": 1013,
+        "sg13cmos5l_or2_1": 123,
+        "sg13cmos5l_or3_1": 36,
+        "sg13cmos5l_or4_1": 16,
+        "sg13cmos5l_xnor2_1": 146,
+        "sg13cmos5l_xor2_1": 47
+      },
+      "generic_cells_remaining": 0,
+      "instruction_capacity_bits": 4096,
+      "instruction_memories": [
+        {
+          "name": "engines[0].core.program_memory",
+          "rd_ports": 1,
+          "size": 128,
+          "width": 16,
+          "wr_ports": 1
+        },
+        {
+          "name": "engines[1].core.program_memory",
+          "rd_ports": 1,
+          "size": 128,
+          "width": 16,
+          "wr_ports": 1
+        }
+      ],
+      "public_ports": {
+        "clk": {
+          "direction": "input",
+          "width": 1
+        },
+        "ena": {
+          "direction": "input",
+          "width": 1
+        },
+        "rst_n": {
+          "direction": "input",
+          "width": 1
+        },
+        "ui_in": {
+          "direction": "input",
+          "width": 8
+        },
+        "uio_in": {
+          "direction": "input",
+          "width": 8
+        },
+        "uio_oe": {
+          "direction": "output",
+          "width": 8
+        },
+        "uio_out": {
+          "direction": "output",
+          "width": 8
+        },
+        "uo_out": {
+          "direction": "output",
+          "width": 8
+        }
+      },
+      "status": "mapped",
+      "summed_liberty_area_units": "412124.1768",
+      "top": "tt_um_stephen_ebert_flex",
+      "yosys_reported_area": 412124.1768
+    }
+  },
+  "physical_fit_verified": false,
+  "schema": "pin-routing-preliminary-mapping-v1",
+  "status": "screen_passed",
+  "timing_closure_verified": false
+}

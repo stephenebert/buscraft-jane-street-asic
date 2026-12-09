@@ -1,0 +1,151 @@
+{
+  "base_commit": "4aaa6d5a2507bb0c51026242318978bfbc706ded",
+  "checks": {
+    "core": {
+      "bytes": 9872,
+      "report_member": "core/summary.json",
+      "sha256": "799fdf4a4d606cedc4c23c0b98e25c01f65f95ee75a83849047d3b28ef51086f",
+      "status": "passed"
+    },
+    "docs": {
+      "bytes": 2887,
+      "report_member": "docs/summary.json",
+      "sha256": "ba3596170e4a17da7a8762cba43adb80743536f7cb1665c8eadee0b78251ecb0",
+      "status": "passed"
+    },
+    "service": {
+      "bytes": 7121,
+      "report_member": "service/summary.json",
+      "sha256": "63c3e49d721a69d4c39498e9a300d66522070e9fcb789d0455041cca8aa76086",
+      "status": "passed"
+    }
+  },
+  "date": "2026-11-05",
+  "evidence_packet": {
+    "bytes": 35324213,
+    "path": "results/newcomer_review_20261105_evidence.tar.gz",
+    "sha256": "43d6c93097161c3bb57cfb70c372423941c50e781d1101549cfaff9b0e3ffe77"
+  },
+  "exclusions": {
+    "files": 38,
+    "report_member": "packaging-exclusions.json"
+  },
+  "frozen_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "inventory": {
+    "bytes": 118454,
+    "path": "results/newcomer_review_20261105_manifest.json",
+    "sha256": "75a8ee0f27d9222207640bdb2a119f42ba00e74a222752e035eb2fd435040f5f"
+  },
+  "limits": [
+    "CPython and an SDK-shaped facade drive zero-delay production RTL; no board SDK or MicroPython execution is claimed.",
+    "CS samples do not lock the SPI bus. The caller must keep it idle across the handshake. The fault check does not validate frame contents.",
+    "Constructed-state core checks and one narrow binary transition proof are not arbitrary-program verification.",
+    "Existing local dependencies were reused. Saved Linux observations were restored and checked, not newly executed.",
+    "No production RTL, hosted implementation, SDF simulation or board/silicon measurement added.",
+    "Test groups overlap and are not a combined coverage total. Earlier document-check hashes do not certify subsequent editorial changes."
+  ],
+  "metrics": {
+    "core": {
+      "control_cases": 20,
+      "counterexample_executions": 1,
+      "defective_variants": 8,
+      "runner_controls": 26,
+      "runner_controls_optimized": 26,
+      "rx_transitions": 512,
+      "source_only_optimized_execution": "passed",
+      "transition_properties": 1
+    },
+    "docs": {
+      "public_port_baseline": 13,
+      "public_port_defective_variants": 9,
+      "runner_controls": 23,
+      "runner_controls_optimized": 23,
+      "saved_acquisition_cases": 5,
+      "saved_acquisition_manifest_entries": 344
+    },
+    "service": {
+      "clocks_mhz": [
+        20,
+        40
+      ],
+      "controller_tests": 111,
+      "focused_tests_included_in_controller_total": 28,
+      "focused_tests_optimized": 28,
+      "recovery_scenarios_per_clock": 10,
+      "rtl_test_functions": 2,
+      "uart_equal_core_cycles": {
+        "20": 390409,
+        "40": 755689
+      }
+    }
+  },
+  "production_rtl_sha256": {
+    "src/flex_core.v": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5",
+    "src/flex_loader.v": "6767da25c2a206116e5a3894d1fddc0edfca32e678a60ac2886901ccc2e3e117",
+    "src/flex_top.v": "5b23fa519bdc061b959e2396bd9f692ce8db9b7269a8c497ba1487e496d4192f"
+  },
+  "schema": "buscraft-newcomer-review-v1",
+  "source_bindings": {
+    "demo/asic-bringup/service.py": {
+      "bytes": 17772,
+      "packet_member": "source/demo/asic-bringup/service.py",
+      "sha256": "85b4788942b567ea6cf8d1f661dd5487a8707b34d4a6c993658707bf57f28199"
+    },
+    "experiments/current_core_followup/followup_tb.v": {
+      "bytes": 12395,
+      "packet_member": "source/experiments/current_core_followup/followup_tb.v",
+      "sha256": "8711fa33fcb728e5c85bc7ba88838627b32381b24542c8bb6416cbe15f3484f3"
+    },
+    "experiments/current_core_followup/plan.json": {
+      "bytes": 3968,
+      "packet_member": "source/experiments/current_core_followup/plan.json",
+      "sha256": "26392e9ef84a8e7eb9c3d15297c568fa023dd2403422117d150983fae4964034"
+    },
+    "experiments/current_core_followup/run.py": {
+      "bytes": 15129,
+      "packet_member": "source/experiments/current_core_followup/run.py",
+      "sha256": "41369d942a87565854c1f25519f2f4bcec90b6290dc9e1f401d30e5587e656bb"
+    },
+    "experiments/current_core_followup/watchdog_disabled.vh": {
+      "bytes": 838,
+      "packet_member": "source/experiments/current_core_followup/watchdog_disabled.vh",
+      "sha256": "62273d79a76c14e746fee38f34688d76f34ffc0cd7366d28f164e4db58ff7c17"
+    },
+    "test/sensor_service_bridge.v": {
+      "bytes": 2299,
+      "packet_member": "source/test/sensor_service_bridge.v",
+      "sha256": "3ac8bd69de0f306167c1d52640c457b4b55568843638798fff3ae56f43d4a7e0"
+    },
+    "test/service_sdk_facade.py": {
+      "bytes": 4277,
+      "packet_member": "source/test/service_sdk_facade.py",
+      "sha256": "ac4b44082e7602c6b6a82cd7663efa565dbb38e9d93ea7ba1b7f6f5ffc58ab05"
+    },
+    "test/test_continuous_service.py": {
+      "bytes": 12356,
+      "packet_member": "source/test/test_continuous_service.py",
+      "sha256": "6506a820795ab5b034fc3daf0274dd34222e0f541c4e2cb6835587554e18127f"
+    },
+    "test/test_current_core_followup.py": {
+      "bytes": 6181,
+      "packet_member": "source/test/test_current_core_followup.py",
+      "sha256": "2b0bcbb4f6a508549dcff8f9fa184788b8243d77ca092bbfea90a42ff63ebbfe"
+    },
+    "test/test_current_core_mutation_runner.py": {
+      "bytes": 4530,
+      "packet_member": "source/test/test_current_core_mutation_runner.py",
+      "sha256": "139a23644b131a5bf7f391223334c9bbb27724cce5246f3adc67d66ab8f942c1"
+    },
+    "test/test_sensor_service_rtl.py": {
+      "bytes": 18424,
+      "packet_member": "source/test/test_sensor_service_rtl.py",
+      "sha256": "353726ea6cf1172ee6d5570bcf50b9008d161c46832af9d1d2c8438578c1265f"
+    },
+    "tools/check_current_core_mutations.py": {
+      "bytes": 8278,
+      "packet_member": "source/tools/check_current_core_mutations.py",
+      "sha256": "fd40c5f96cbd7cb6aa09fd5afad43fb006e429ea50f084d96eeb897671c7bbb2"
+    }
+  },
+  "status": "passed"
+}

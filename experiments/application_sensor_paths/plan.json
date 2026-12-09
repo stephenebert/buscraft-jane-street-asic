@@ -1,0 +1,122 @@
+{
+  "schema": "application-sensor-paths-plan-v1",
+  "source_commit": "e561c8c0cffc35b8dfee58167e3c4757d46f8915",
+  "baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "sequence_rows": [
+    "MX_DISPLAY raw=01941400 status=OK faults=NONE issue=NONE thermocouple_mC=25250.0000 ambient_mC=20000.0000",
+    "MX_DISPLAY raw=01951401 status=FAULT faults=OPEN_CIRCUIT issue=NONE thermocouple_mC=INVALID ambient_mC=UNQUALIFIED",
+    "MX_DISPLAY raw=ff5c1400 status=OK faults=NONE issue=NONE thermocouple_mC=-10250.0000 ambient_mC=20000.0000",
+    "MX_DISPLAY raw=01951407 status=FAULT faults=OPEN_CIRCUIT|SHORT_TO_GND|SHORT_TO_VCC issue=NONE thermocouple_mC=INVALID ambient_mC=UNQUALIFIED",
+    "MX_DISPLAY raw=01961400 status=INVALID_FRAME faults=NONE issue=RESERVED_BITS thermocouple_mC=INVALID ambient_mC=INVALID_FRAME",
+    "MX_DISPLAY raw=4e205500 status=OK faults=NONE issue=NONE thermocouple_mC=1250000.0000 ambient_mC=85000.0000",
+    "MX_DISPLAY raw=00000000 status=OK faults=NONE issue=NONE thermocouple_mC=0.0000 ambient_mC=0.0000"
+  ],
+  "prefix_words": [
+    "01941400",
+    "01941400",
+    "01941400",
+    "01941400",
+    "01941400"
+  ],
+  "cases": [
+    {
+      "name": "stream_recovery",
+      "utility": "specialized",
+      "injection": "none",
+      "display_rows": [
+        "MX_DISPLAY raw=01941400 status=OK faults=NONE issue=NONE thermocouple_mC=25250.0000 ambient_mC=20000.0000",
+        "MX_DISPLAY raw=01951401 status=FAULT faults=OPEN_CIRCUIT issue=NONE thermocouple_mC=INVALID ambient_mC=UNQUALIFIED",
+        "MX_DISPLAY raw=ff5c1400 status=OK faults=NONE issue=NONE thermocouple_mC=-10250.0000 ambient_mC=20000.0000",
+        "MX_DISPLAY raw=01951407 status=FAULT faults=OPEN_CIRCUIT|SHORT_TO_GND|SHORT_TO_VCC issue=NONE thermocouple_mC=INVALID ambient_mC=UNQUALIFIED",
+        "MX_DISPLAY raw=01961400 status=INVALID_FRAME faults=NONE issue=RESERVED_BITS thermocouple_mC=INVALID ambient_mC=INVALID_FRAME",
+        "MX_DISPLAY raw=4e205500 status=OK faults=NONE issue=NONE thermocouple_mC=1250000.0000 ambient_mC=85000.0000",
+        "MX_DISPLAY raw=00000000 status=OK faults=NONE issue=NONE thermocouple_mC=0.0000 ambient_mC=0.0000"
+      ],
+      "exit": 1,
+      "complete": true
+    },
+    {
+      "name": "generic_control",
+      "utility": "scale_only",
+      "injection": "none",
+      "display_rows": [
+        "MX_DISPLAY raw=01941400 status=OK faults=NONE issue=NONE thermocouple_mC=25250.0000 ambient_mC=20000.0000",
+        "MX_DISPLAY raw=01951401 status=FAULT faults=OPEN_CIRCUIT issue=NONE thermocouple_mC=INVALID ambient_mC=UNQUALIFIED",
+        "MX_DISPLAY raw=ff5c1400 status=OK faults=NONE issue=NONE thermocouple_mC=-10250.0000 ambient_mC=20000.0000",
+        "MX_DISPLAY raw=01951407 status=FAULT faults=OPEN_CIRCUIT|SHORT_TO_GND|SHORT_TO_VCC issue=NONE thermocouple_mC=INVALID ambient_mC=UNQUALIFIED",
+        "MX_DISPLAY raw=01961400 status=INVALID_FRAME faults=NONE issue=RESERVED_BITS thermocouple_mC=INVALID ambient_mC=INVALID_FRAME",
+        "MX_DISPLAY raw=4e205500 status=OK faults=NONE issue=NONE thermocouple_mC=1250000.0000 ambient_mC=85000.0000",
+        "MX_DISPLAY raw=00000000 status=OK faults=NONE issue=NONE thermocouple_mC=0.0000 ambient_mC=0.0000"
+      ],
+      "exit": 1,
+      "complete": false
+    },
+    {
+      "name": "retry_eagain",
+      "utility": "wrapped",
+      "injection": "EAGAIN",
+      "display_rows": [
+        "MX_DISPLAY raw=01941400 status=OK faults=NONE issue=NONE thermocouple_mC=25250.0000 ambient_mC=20000.0000",
+        "MX_DISPLAY raw=01951401 status=FAULT faults=OPEN_CIRCUIT issue=NONE thermocouple_mC=INVALID ambient_mC=UNQUALIFIED",
+        "MX_DISPLAY raw=ff5c1400 status=OK faults=NONE issue=NONE thermocouple_mC=-10250.0000 ambient_mC=20000.0000"
+      ],
+      "exit": 1,
+      "complete": true
+    },
+    {
+      "name": "retry_eintr",
+      "utility": "wrapped",
+      "injection": "EINTR",
+      "display_rows": [
+        "MX_DISPLAY raw=01941400 status=OK faults=NONE issue=NONE thermocouple_mC=25250.0000 ambient_mC=20000.0000",
+        "MX_DISPLAY raw=01951401 status=FAULT faults=OPEN_CIRCUIT issue=NONE thermocouple_mC=INVALID ambient_mC=UNQUALIFIED",
+        "MX_DISPLAY raw=ff5c1400 status=OK faults=NONE issue=NONE thermocouple_mC=-10250.0000 ambient_mC=20000.0000"
+      ],
+      "exit": 1,
+      "complete": true
+    },
+    {
+      "name": "fatal_zero",
+      "utility": "wrapped",
+      "injection": "ZERO",
+      "display_rows": [],
+      "exit": 195,
+      "complete": true,
+      "trigger_count": 1,
+      "error": 61
+    },
+    {
+      "name": "fatal_partial",
+      "utility": "wrapped",
+      "injection": "PARTIAL",
+      "display_rows": [],
+      "exit": 182,
+      "complete": true,
+      "trigger_count": 1,
+      "error": 74
+    },
+    {
+      "name": "fatal_eio",
+      "utility": "wrapped",
+      "injection": "EIO",
+      "display_rows": [],
+      "exit": 251,
+      "complete": true,
+      "trigger_count": 1,
+      "error": 5
+    }
+  ],
+  "expectations": [
+    "Every requested SPI response is sampled from the frozen RTL public pins. Host reloads happen only between frames. UART stays enabled and decodes BC throughout.",
+    "One persistent application process consumes mixed good, fault and malformed frames in order. Raw bytes, labels and recovered numbers must exactly match literal rows.",
+    "The sensor-specific application must reject partial/zero/fatal read results and disable the kernel buffer; EAGAIN/EINTR do not consume its requested sample count.",
+    "The scale-only generic utility must fail the sensor-aware row requirement while seeing the same ordered wire frames.",
+    "The first5reads remain two direct +3raw-room acquisitions; subsequent reads feed one buffered process."
+  ],
+  "limits": [
+    "Firmware is explicitly reloaded through the public loader between frames; this is not an autonomous changing-value sensor program.",
+    "The read wrapper changes one application read result, not the kernel driver or physical SPI result.",
+    "Kernel, SPI fixture, utility and toolchain dependencies are reused; guest and wrapper are newly compiled.",
+    "No analog sensor, wall-clock timing, SDF, board or silicon measurement."
+  ]
+}

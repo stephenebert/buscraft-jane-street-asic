@@ -1,0 +1,9 @@
+configure(0,16'h3a90);
+upload(0,"engine0.hex",289);
+configure(1,16'hbc21);
+upload(1,"engine1.hex",140);
+loader_frame(0,3,4'hf);
+configure(2,16'h076d);
+upload(2,"engine2.hex",178);
+configure(3,16'he321);
+upload(3,"engine3.hex",222);

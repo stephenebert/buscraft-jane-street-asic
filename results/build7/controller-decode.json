@@ -1,0 +1,347 @@
+{
+  "aligned-base": {
+    "decoded": {
+      "miso": "62",
+      "mosi": "9F"
+    },
+    "decoder": "spi",
+    "decoder_sha256": "57d988e806614821d8aff561eca2f723f8a789e3b334755e8e97471e47bb212d",
+    "trace_sha256": "31b9ea997f88e01df3c92cd52e9a855a43dc13044822738dff4e5b5301f4437a"
+  },
+  "aligned-changed": {
+    "decoded": {
+      "miso": "BD",
+      "mosi": "9F"
+    },
+    "decoder": "spi",
+    "decoder_sha256": "57d988e806614821d8aff561eca2f723f8a789e3b334755e8e97471e47bb212d",
+    "trace_sha256": "951e90ee5ddfa8e35392f04990dd7658399d2672d95ccfc6e8c9d43b47e77ba8"
+  },
+  "aligned-late": {
+    "decoded": {
+      "miso": "62",
+      "mosi": "9F"
+    },
+    "decoder": "spi",
+    "decoder_sha256": "57d988e806614821d8aff561eca2f723f8a789e3b334755e8e97471e47bb212d",
+    "trace_sha256": "2870991d6c189b45367afe2f7698d49d01c440cfe470fcf0a013666699df0194"
+  },
+  "alternate": {
+    "decoded": {
+      "bus": [
+        "Start",
+        "Write",
+        "Address write: 48",
+        "ACK",
+        "Data write: 12",
+        "ACK",
+        "Start repeat",
+        "Read",
+        "Address read: 48",
+        "ACK",
+        "Data read: 00",
+        "ACK",
+        "Data read: FF",
+        "ACK",
+        "Data read: 87",
+        "NACK",
+        "Stop"
+      ]
+    },
+    "decoder": "i2c",
+    "decoder_sha256": "bd28a545d42d61b2c82688d8a3c056d09af3c968890312159fbc01dc807ea6ba",
+    "trace_sha256": "1321d0a20f8ef3d7dfd0d14233bf8f71fa07286b003ba123ea432bfb72de0623"
+  },
+  "burst-base": {
+    "decoded": {
+      "miso": "5C E2 81 36",
+      "mosi": "03 AC 70 4D"
+    },
+    "decoder": "spi",
+    "decoder_sha256": "57d988e806614821d8aff561eca2f723f8a789e3b334755e8e97471e47bb212d",
+    "trace_sha256": "c5dad8d6f1ef287d3ada768ee5055832d3fdab456ea76a4f4e6b195afdcea845"
+  },
+  "burst-changed": {
+    "decoded": {
+      "miso": "A3 1D 7E C9",
+      "mosi": "03 AC 70 4D"
+    },
+    "decoder": "spi",
+    "decoder_sha256": "57d988e806614821d8aff561eca2f723f8a789e3b334755e8e97471e47bb212d",
+    "trace_sha256": "19ca104015e7a6582cc73c30b0d77762ec557542738058043a29d93ee09e4946"
+  },
+  "burst-late": {
+    "decoded": {
+      "miso": "5C E2 81 36",
+      "mosi": "03 AC 70 4D"
+    },
+    "decoder": "spi",
+    "decoder_sha256": "57d988e806614821d8aff561eca2f723f8a789e3b334755e8e97471e47bb212d",
+    "trace_sha256": "e26ec54c500431ccf45ee27c2d68b7455aa7918a3577818ee72ec41515914167"
+  },
+  "combined": {
+    "decoded": {
+      "bus": [
+        "Start",
+        "Write",
+        "Address write: 48",
+        "ACK",
+        "Data write: 12",
+        "ACK",
+        "Start repeat",
+        "Read",
+        "Address read: 48",
+        "ACK",
+        "Data read: 69",
+        "ACK",
+        "Data read: A3",
+        "ACK",
+        "Data read: 5C",
+        "NACK",
+        "Stop"
+      ]
+    },
+    "decoder": "i2c",
+    "decoder_sha256": "bd28a545d42d61b2c82688d8a3c056d09af3c968890312159fbc01dc807ea6ba",
+    "trace_sha256": "ea282e9eff0085e8a9cd5eac1e0b34440d5dc40d7f1e9488fd691b4c98324b05"
+  },
+  "nack_address": {
+    "decoded": {
+      "bus": [
+        "Start",
+        "Read",
+        "Address read: 48",
+        "NACK"
+      ]
+    },
+    "decoder": "i2c",
+    "decoder_sha256": "bd28a545d42d61b2c82688d8a3c056d09af3c968890312159fbc01dc807ea6ba",
+    "trace_sha256": "c8dc42980fd19b984fe8a51ca3c074c87a0457c163769ae8d75ed9b0c928740a"
+  },
+  "nack_data": {
+    "decoded": {
+      "bus": [
+        "Start",
+        "Write",
+        "Address write: 48",
+        "ACK",
+        "Data write: 12",
+        "NACK"
+      ]
+    },
+    "decoder": "i2c",
+    "decoder_sha256": "bd28a545d42d61b2c82688d8a3c056d09af3c968890312159fbc01dc807ea6ba",
+    "trace_sha256": "6daafa1f298d3529c4ece201cc5157ab4021bf34b07975849b17ed972c206fc4"
+  },
+  "nack_restart": {
+    "decoded": {
+      "bus": [
+        "Start",
+        "Write",
+        "Address write: 48",
+        "ACK",
+        "Data write: 12",
+        "ACK",
+        "Start repeat",
+        "Read",
+        "Address read: 48",
+        "NACK",
+        "Stop"
+      ]
+    },
+    "decoder": "i2c",
+    "decoder_sha256": "bd28a545d42d61b2c82688d8a3c056d09af3c968890312159fbc01dc807ea6ba",
+    "trace_sha256": "a43ad37107b1bd4cbe0e1bd7ac584f90f784e086687612e055f9fda68e40fa3f"
+  },
+  "read": {
+    "decoded": {
+      "bus": [
+        "Start",
+        "Read",
+        "Address read: 48",
+        "ACK",
+        "Data read: 96",
+        "NACK",
+        "Stop"
+      ]
+    },
+    "decoder": "i2c",
+    "decoder_sha256": "bd28a545d42d61b2c82688d8a3c056d09af3c968890312159fbc01dc807ea6ba",
+    "trace_sha256": "0e0006ae84cd243338557bc98a52b3d88cebf9b2bd925d141feac90befa496c2"
+  },
+  "spi-base": {
+    "decoded": {
+      "miso": "62",
+      "mosi": "9F"
+    },
+    "decoder": "spi",
+    "decoder_sha256": "57d988e806614821d8aff561eca2f723f8a789e3b334755e8e97471e47bb212d",
+    "trace_sha256": "31b9ea997f88e01df3c92cd52e9a855a43dc13044822738dff4e5b5301f4437a"
+  },
+  "spi-changed": {
+    "decoded": {
+      "miso": "BD",
+      "mosi": "9F"
+    },
+    "decoder": "spi",
+    "decoder_sha256": "57d988e806614821d8aff561eca2f723f8a789e3b334755e8e97471e47bb212d",
+    "trace_sha256": "951e90ee5ddfa8e35392f04990dd7658399d2672d95ccfc6e8c9d43b47e77ba8"
+  },
+  "spi-late": {
+    "decoded": {
+      "miso": "62",
+      "mosi": "9F"
+    },
+    "decoder": "spi",
+    "decoder_sha256": "57d988e806614821d8aff561eca2f723f8a789e3b334755e8e97471e47bb212d",
+    "trace_sha256": "2870991d6c189b45367afe2f7698d49d01c440cfe470fcf0a013666699df0194"
+  },
+  "stretched": {
+    "decoded": {
+      "bus": [
+        "Start",
+        "Write",
+        "Address write: 48",
+        "ACK",
+        "Data write: 12",
+        "ACK",
+        "Start repeat",
+        "Read",
+        "Address read: 48",
+        "ACK",
+        "Data read: 69",
+        "ACK",
+        "Data read: A3",
+        "ACK",
+        "Data read: 5C",
+        "NACK",
+        "Stop"
+      ]
+    },
+    "decoder": "i2c",
+    "decoder_sha256": "bd28a545d42d61b2c82688d8a3c056d09af3c968890312159fbc01dc807ea6ba",
+    "trace_sha256": "7a39ddb54da134eba54bb2824b57eb9b3207a1401a1a3339e11a41988b19585c"
+  },
+  "uart-bad": {
+    "decoded": {
+      "rx": [
+        "Start bit",
+        "4E",
+        "Stop bit",
+        "Start bit",
+        "91",
+        "Stop bit",
+        "Start bit",
+        "C2",
+        "Stop bit",
+        "Start bit",
+        "5B",
+        "Frame error",
+        "Stop bit"
+      ],
+      "tx": [
+        "Start bit",
+        "D3",
+        "Stop bit",
+        "Start bit",
+        "28",
+        "Stop bit",
+        "Start bit",
+        "71",
+        "Stop bit",
+        "Start bit",
+        "A6",
+        "Stop bit"
+      ]
+    },
+    "decoder": "uart",
+    "decoder_sha256": "51a29d0e51f9af21a60bcee2d2fb66410c90e348010ab3ab44898bdc1e97da62",
+    "trace_sha256": "8099d6f1f92d70745a2d0442bf63fa2fb8ae39a250fc56113db0e4e6f64db991"
+  },
+  "uart-base": {
+    "decoded": {
+      "rx": [
+        "Start bit",
+        "4E",
+        "Stop bit",
+        "Start bit",
+        "91",
+        "Stop bit",
+        "Start bit",
+        "C2",
+        "Stop bit",
+        "Start bit",
+        "5B",
+        "Stop bit"
+      ],
+      "tx": [
+        "Start bit",
+        "D3",
+        "Stop bit",
+        "Start bit",
+        "28",
+        "Stop bit",
+        "Start bit",
+        "71",
+        "Stop bit",
+        "Start bit",
+        "A6",
+        "Stop bit"
+      ]
+    },
+    "decoder": "uart",
+    "decoder_sha256": "51a29d0e51f9af21a60bcee2d2fb66410c90e348010ab3ab44898bdc1e97da62",
+    "trace_sha256": "08be1cfa51b75e270d713f4eebb9d6208d266b6c57368cafe8452fedc42c60f0"
+  },
+  "uart-changed": {
+    "decoded": {
+      "rx": [
+        "Start bit",
+        "B1",
+        "Stop bit",
+        "Start bit",
+        "6E",
+        "Stop bit",
+        "Start bit",
+        "3D",
+        "Stop bit",
+        "Start bit",
+        "A4",
+        "Stop bit"
+      ],
+      "tx": [
+        "Start bit",
+        "D3",
+        "Stop bit",
+        "Start bit",
+        "28",
+        "Stop bit",
+        "Start bit",
+        "71",
+        "Stop bit",
+        "Start bit",
+        "A6",
+        "Stop bit"
+      ]
+    },
+    "decoder": "uart",
+    "decoder_sha256": "51a29d0e51f9af21a60bcee2d2fb66410c90e348010ab3ab44898bdc1e97da62",
+    "trace_sha256": "673813f4638f2f939c9860c44852f588103dfbc5beeb87985f1b4fdfb007d3d6"
+  },
+  "write": {
+    "decoded": {
+      "bus": [
+        "Start",
+        "Write",
+        "Address write: 48",
+        "ACK",
+        "Data write: 12",
+        "ACK",
+        "Stop"
+      ]
+    },
+    "decoder": "i2c",
+    "decoder_sha256": "bd28a545d42d61b2c82688d8a3c056d09af3c968890312159fbc01dc807ea6ba",
+    "trace_sha256": "713592141162e69cbe5ae12d2cea308e607f1f418b2e5b70d75d4c01627bf83a"
+  }
+}

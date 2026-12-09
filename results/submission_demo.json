@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "source_commit": "d7e03bc2d3b4a279582f4025fd2811db69e0f814",
+  "scope": "One-command SPI demo from a clean tracked checkout, followed by bundle-only replay in a second clean checkout; ideal behavioral RTL without SDF.",
+  "command": "./demo/timing/run.sh",
+  "clean_checkout_command_returncode": 0,
+  "clean_checkout_git_status": "empty before and after execution",
+  "environment": {
+    "python": "3.11.14",
+    "platform": "Linux-6.10.14-linuxkit-aarch64-with-glibc2.36",
+    "cocotb": "2.0.1",
+    "iverilog": "Icarus Verilog version 11.0 (stable) ()"
+  },
+  "container": {
+    "image_id": "sha256:cc708f2faf03e708adda29131b89c5a855d4bc0bc5996bb2bf2e4166e19c75ac",
+    "base_image": "python:3.11.14-slim-bookworm@sha256:65a93d69fa75478d554f4ad27c85c1e69fa184956261b4301ebaf6dbb0a3543d",
+    "architecture": "arm64",
+    "source_read_only": true,
+    "root_filesystem_read_only": true,
+    "runtime_network": "none",
+    "old_build_artifacts_hidden": true,
+    "dependency_build_cache_used": true,
+    "note": "Dependency image first built from the declared Dockerfile; clean-checkout invocation reused its build layers. No existing simulation outputs were used."
+  },
+  "official_source_commit": "83f1680998634a575d4104996077c355111b876d",
+  "official_record_sha256": "6fa3e6afbd07cb53dfd6b47327b517a0bdd3ac73524e14e75ffb3a494fb8def8",
+  "source_sha256": {
+    "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+    "src/project.v": "0219e0b86b9f9b606421147f8954c1590280523e5dc7bb503e81b0ba85f6d1d8",
+    "test/tb.v": "81a34c4aeff0a7c68e8d7282dc19ffd03ac11956e2cfe92b0eab86a2875e871f",
+    "test/Makefile": "f069672ed55efcb60ed85362b4f39c564c3383f83e830d399fffa166a21bb692",
+    "test/test_programmable_output.py": "ecdc61a6e0a7bcda484a41c68ac3ad11b19184766434047f989ff6fb320afd76",
+    "tools/uart_program.py": "17ea53e92102eb2ea312ca3022d5b11db229e1e68b20dde2fb0e62e954cfcb64",
+    "tools/protocol_program.py": "34f2ccd64301666c9edc547b50023127f4a7ea2cdf6b378d28c0d5195b160c56",
+    "tools/spi_timing_contract.py": "80e7bbff0ce0b2a29c7c0fe2a543c007ffb193bc98856566196f3b292683f577",
+    "tools/program_timing.py": "5cf2adc824a915d314a1ee77a76192107b0693ba77ca2a92940daf960708d5d4",
+    "tools/check_spi_timing.py": "660d6a40aa4c1359b462b2c889c2657c634f228487215df9233b8087526e8c6e",
+    "tools/spi_timing_program.py": "3f17359125d64816ba7ceb5ff3497fefe3e8c58bbca873e805337d812f48a83a",
+    "tools/check_program_timing.py": "afd8db2f3a63311850e2aee25ace21f38fbf9dd951d2a2c9fa1d1957cf2319fb",
+    "test/test_spi_timing_contract.py": "703d730992fc8ebf157bbd122e8de152b7eeadd0db481db0e37cd229067d2855",
+    "test/test_uart_timing_contract.py": "16e219a407d5aa7c97a822d08fba2a4d325ef4d48a84bf8c3a6e3f81720b85e5",
+    "tools/check_gate_timing.py": "7aa6fcb0cfaa7be903a2d2c2fb1171d1b543614fe13df907cfd0883eb28b5556",
+    "examples/timing/spi_original_hold5.json": "086e3c05c11e81296649d82a9ed1dfd1fb0af8c14334306b384f2b17707e9787",
+    "examples/timing/spi_reordered_hold5.json": "6457996ba87fad5a96d97255a3797aad71d822aa62a50774f4fe55534939a890"
+  },
+  "demo_input_sha256": {
+    "demo/timing/run.py": "a9a39a31e2557a453106f250b3069e5653cbc1168e26196c87d69834b7255492",
+    "demo/timing/Dockerfile": "1c587a993f2ed005d34042704559eeb8f31df75c0a8eef4c7d623cf4284b98a8",
+    "demo/timing/run.sh": "f1ca922a2f4d0cee4292ed60dc346c4b1f9e3db5b2428d4f4960dad5f74056c5",
+    "demo/timing/README.md": "7aa61289aeeb3426c9f79a51c0e45a922f216794c7ce332083a3ed9f01d44997",
+    "demo/timing/contracts/reordered_hold1.json": "b3ecc8ec9481aee24a062f496ecdd3beb9e3b34624ba46bfaa475f1b3ef7387b",
+    "demo/timing/contracts/original_hold5.json": "e0b63737d19544aa5a28023458e553bddf37550adafa7d0e4e83614a816c725f",
+    "demo/timing/contracts/reordered_hold5.json": "9557e79d189782cca9a2d7f5a1c77bbe0ab94c260aec8dd7c749d3d691f1aadf"
+  },
+  "scenes": [
+    {
+      "name": "original_hold5",
+      "label": "Original program",
+      "verdict": "satisfied",
+      "replay": {
+        "cases": 2,
+        "counterexamples_reproduced": 0,
+        "violations": []
+      },
+      "required_hold_ns": 250,
+      "response": 1,
+      "contract_sha256": "e0b63737d19544aa5a28023458e553bddf37550adafa7d0e4e83614a816c725f",
+      "sample_hold_ns": 400.0
+    },
+    {
+      "name": "reordered_hold1",
+      "label": "Reordered program",
+      "verdict": "satisfied",
+      "replay": {
+        "cases": 2,
+        "counterexamples_reproduced": 0,
+        "violations": []
+      },
+      "required_hold_ns": 50,
+      "response": 1,
+      "contract_sha256": "b3ecc8ec9481aee24a062f496ecdd3beb9e3b34624ba46bfaa475f1b3ef7387b",
+      "sample_hold_ns": 200.0
+    },
+    {
+      "name": "reordered_hold5",
+      "label": "Reordered program",
+      "verdict": "counterexample",
+      "replay": {
+        "cases": 1,
+        "counterexamples_reproduced": 1,
+        "violations": [
+          {
+            "id": "820bdd7042ac67c441babed2",
+            "requirements": [
+              "hold"
+            ]
+          }
+        ]
+      },
+      "required_hold_ns": 250,
+      "response": 1,
+      "contract_sha256": "9557e79d189782cca9a2d7f5a1c77bbe0ab94c260aec8dd7c749d3d691f1aadf",
+      "sample_hold_ns": 200.0
+    }
+  ],
+  "witness": {
+    "response": 1,
+    "bit_index": 6,
+    "sample_ns": 9000.0,
+    "next_transition_ns": 9200.0,
+    "observed_hold_ns": 200.0,
+    "required_hold_ns": 250
+  },
+  "within_run_detached_replay": {
+    "cases": 1,
+    "counterexamples_reproduced": 1,
+    "violations": [
+      {
+        "id": "820bdd7042ac67c441babed2",
+        "requirements": [
+          "hold"
+        ]
+      }
+    ]
+  },
+  "negative_control": {
+    "passed": true,
+    "changed_expected_hold_units": [
+      64,
+      63
+    ],
+    "recomputed_hashes": true,
+    "mismatch": {
+      "id": "820bdd7042ac67c441babed2",
+      "field": "hold_units",
+      "expected": [
+        1024,
+        864,
+        704,
+        544,
+        384,
+        224,
+        63,
+        128
+      ],
+      "actual": [
+        1024,
+        864,
+        704,
+        544,
+        384,
+        224,
+        64,
+        128
+      ]
+    }
+  },
+  "second_checkout_replay": {
+    "status": "reproduced",
+    "independent_checkout": true,
+    "only_exported_input": "bundle.json",
+    "analyzer_executed": false,
+    "bundle_sha256": "ed80c8a9619adf67782a73e982c2fbeff8b8ffa5da9ced68b021e903ac4e7d5f",
+    "metrics_byte_identical": true,
+    "strict_evidence_check": {
+      "cases": 1,
+      "counterexamples_reproduced": 1,
+      "violations": [
+        {
+          "id": "820bdd7042ac67c441babed2",
+          "requirements": [
+            "hold"
+          ]
+        }
+      ]
+    },
+    "command": "python tools/check_program_timing.py --replay-only /bundle.json --output-dir /output/replay",
+    "runtime_network": "none",
+    "note": "An initial audit-harness invocation failed before simulation because it attempted a redundant /work/build mount under a read-only checkout without that directory. The corrected invocation omits that mount; no source files were modified, and the second checkout contains no build directory."
+  },
+  "existing_output_refused": true,
+  "existing_report_preserved": true,
+  "elapsed_seconds": 16.049,
+  "local_evidence": {
+    "demo_output": "build/submission-portability/checkout-asrxz7oh/build/submission-demo-20260925T043623Z-9CBSGl/result",
+    "second_replay_output": "build/submission-portability/detached-output/replay"
+  },
+  "artifact_sha256": {
+    "build/submission-portability/checkout-asrxz7oh/build/submission-demo-20260925T043623Z-9CBSGl/result/report.json": "2ebe55d551292404a0e7c88a89b18fc038c9e6e30277b8365b3b22782d6f6f0d",
+    "build/submission-portability/checkout-asrxz7oh/build/submission-demo-20260925T043623Z-9CBSGl/result/index.html": "099dc49ede9f6646f325d0f04b67e4f1a8160b90e314e50415a930a12120b2e2",
+    "build/submission-portability/checkout-asrxz7oh/build/submission-demo-20260925T043623Z-9CBSGl/container-image.json": "43890b3c76b275bee4bbaaa3a9340e5d936d7a8155ac7595edd5ceea60e32d76",
+    "build/submission-portability/clean-run.log": "96513d965a7d1966f52a0e47d1ab38619aa5f5592717d946858ac436bfd397b6",
+    "build/submission-portability/detached-run.log": "6c983266c42cc947bfd0d3d19fa14a97fda1d5787f4fd4afdc402af2b2d0194b",
+    "build/submission-portability/detached-mount-error.log": "405e9f047b586d03773240f4aafe46bea3bfd8a66123f912e5a933b586c56872",
+    "build/submission-portability/preservation-refusal.log": "41f6a14ca2a83c5ab572db85a265b463aef3ae090dc7d46ac019370b56287620",
+    "build/submission-portability/detached-output/replay/report.json": "8f09d0fb8484681c66634b61dacb4fd9c67c64376bd2dedfab2dc63dda0b2534",
+    "build/submission-portability/detached-output/replay/replay/results.xml": "6871ccaedb56da9536b1a20928ab6fcc9356df66b71c644917ab80d3ff780278",
+    "build/submission-portability/detached-output/replay/replay/rtl-metrics.json": "ee581e614dd40c752dccb30eec25ba949adb936b2f5a73b23248da57eab92ad0"
+  },
+  "limitations": [
+    "Tested container architecture is Linux arm64; native development smoke was macOS arm64. Other architectures are untested by this record.",
+    "Three scene contracts cover byte 0x01 and high=low=5; five primary RTL cases, one in-run detached replay and one deliberately failing negative-control case. Broader historical coverage is separate.",
+    "Runtime is offline; first dependency image build needs network access. Some transitive OS/build dependencies are not fully locked.",
+    "Reproduction uses checked-in RTL and fixtures plus the exported bundle; the bundle is not a standalone executable.",
+    "No physical, silicon, SDF, human usability, originality or selection claim follows."
+  ],
+  "recorded_utc": "2026-09-25T04:42:17.504315+00:00"
+}

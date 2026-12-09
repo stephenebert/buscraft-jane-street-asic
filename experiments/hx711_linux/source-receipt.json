@@ -1,0 +1,68 @@
+{
+  "schema": "buscraft-hx711-linux-recording-v1",
+  "design_baseline": "01722a8e1a463ff4157c3dcb5552b41dd14d93f6",
+  "distributed_recording_sha256": "d0173e4cbc00e8c9993bf9fc24bd1528d76565847edf750d9177e5c7f024cfcc",
+  "linux_revision": "50bdc4d44110acb5f45670227b16b9fbbaf08527",
+  "linux_archive_sha256": "ed4d93d76fcab65e489069efb987bd0dc375d8a6b6a721a9d4c7e8039389c52c",
+  "reviewed_sources_sha256": {
+    "experiments/hx711_linux/audit.py": "4c2fc568112a4a3a5acabe6c5a03b0337701519123c728d250d96deab7a0a068",
+    "experiments/hx711_linux/build_kernel.sh": "43aa504af7c4a1d2d25621af710821cdb5bfc24b2d07c3f919c62bc4f0e46d86",
+    "experiments/hx711_linux/gpio_bridge.c": "c06cba74359f583a6e87d95af3204fb04e978bbaf1aeacb8a901ce29cc23c826",
+    "experiments/hx711_linux/guest_init.sh": "ebe326a181e7613bbe0effe70b9a44ffae85603406e195fb5e9b692a4af51b68",
+    "experiments/hx711_linux/pin_bridge.v": "04dc05739ffa582a4ee485e0f3f28b11efc8863b8dd09ef52e253a7c0aea8795",
+    "experiments/hx711_linux/reproduce.sh": "5a0ad2c4b33daeeb3be3b38e82b4f7d83b59bf37a8224ff5b0af0ac36102ee39",
+    "experiments/hx711_linux/run.py": "d06ba8ecbe58349ea458840d3b05adec00e139a11eb52cc8cb83baab27d8a0eb",
+    "experiments/hx711_timing/firmware.py": "3ad3c70d6faf892dcc0507fb31ccd6014ddb8ca50c3cbbd13ed56418b431757b",
+    "experiments/linux_integration/kernel.config": "48ad6031e8a2f8ba6174ccabce61fc03f24f1fd40e8ab30cfb32208aa84d2ceb",
+    "experiments/linux_integration/prepare_guest.py": "8dcbfbe11c381a29cf92d1f8d508aeeb91a2dd051a7ade0e6344e0558147abfe",
+    "experiments/prepared_bit/candidate.py": "747f31067eeb710818090934a401ddf7591bade7cb8a6f7a9d8613cb8e50bb9e",
+    "experiments/prepared_bit/edge_shift.patch": "3cb631eb116521ebf6380fee1f8dc60ebb974f8e1e6beb0f557e03bbc644e356",
+    "tools/protocol_program.py": "408c54623a19c8e8f65ad595f66d7f14d9eeaaa5e83766d8eca51849095829e5",
+    "tools/hardware_profile.py": "fa6df3060dad22474fe3a9cba044c366cb84d3b69b14bb64cba8c309e9945f91",
+    "src/flex_core.v": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5",
+    "src/flex_loader.v": "6767da25c2a206116e5a3894d1fddc0edfca32e678a60ac2886901ccc2e3e117",
+    "src/flex_top.v": "5b23fa519bdc061b959e2396bd9f692ce8db9b7269a8c497ba1487e496d4192f"
+  },
+  "cases": {
+    "nominal": {
+      "prepared": false,
+      "image_sha256": "f481e393c00717da35341630b58f9394a2d26aeeaab8046cbbfaeb7225335834",
+      "driver_sha256": "8fd15972462ff6104152d39f0d6b1581061e904fc3d72059f655f20ca0a083f6",
+      "fixture_sha256": "e49e0863fb7af2e7e35fc4ca756e881f042dde2ab8d844f5465f0af7e57a1054",
+      "firmware_sha256": "871e0fc219caf3fe7c7697c84a455b542f723f49666dd555018a7eee236a4ded",
+      "firmware_words": 85,
+      "effective_core_sha256": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5",
+      "channel_attribution_matches_independent_stimulus": true
+    },
+    "swapped": {
+      "prepared": false,
+      "image_sha256": "f481e393c00717da35341630b58f9394a2d26aeeaab8046cbbfaeb7225335834",
+      "driver_sha256": "8fd15972462ff6104152d39f0d6b1581061e904fc3d72059f655f20ca0a083f6",
+      "fixture_sha256": "e49e0863fb7af2e7e35fc4ca756e881f042dde2ab8d844f5465f0af7e57a1054",
+      "firmware_sha256": "1593be42e9cb67b41a86fda5b72c6ae00500c1b200c4344df06c9fe65a0542de",
+      "firmware_words": 85,
+      "effective_core_sha256": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5",
+      "channel_attribution_matches_independent_stimulus": true
+    },
+    "stale": {
+      "prepared": false,
+      "image_sha256": "f481e393c00717da35341630b58f9394a2d26aeeaab8046cbbfaeb7225335834",
+      "driver_sha256": "8fd15972462ff6104152d39f0d6b1581061e904fc3d72059f655f20ca0a083f6",
+      "fixture_sha256": "e49e0863fb7af2e7e35fc4ca756e881f042dde2ab8d844f5465f0af7e57a1054",
+      "firmware_sha256": "c6aa26396d613c4af20c0fa14e18c689e4e483c27a46689a67967f602bba937b",
+      "firmware_words": 85,
+      "effective_core_sha256": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5",
+      "channel_attribution_matches_independent_stimulus": false
+    },
+    "prepared": {
+      "prepared": true,
+      "image_sha256": "f481e393c00717da35341630b58f9394a2d26aeeaab8046cbbfaeb7225335834",
+      "driver_sha256": "8fd15972462ff6104152d39f0d6b1581061e904fc3d72059f655f20ca0a083f6",
+      "fixture_sha256": "e49e0863fb7af2e7e35fc4ca756e881f042dde2ab8d844f5465f0af7e57a1054",
+      "firmware_sha256": "30969c4786c3555b7ba50c3453a8e44a6ac283ad34b83e28847b4a9d36fd721c",
+      "firmware_words": 76,
+      "effective_core_sha256": "96dc23c7b820e167226baeadf480ddf430d054e8e45cb51a4752117d6703d9e9",
+      "channel_attribution_matches_independent_stimulus": true
+    }
+  }
+}

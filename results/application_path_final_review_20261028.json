@@ -1,0 +1,46 @@
+{
+  "schema": "buscraft-application-path-final-review-v1",
+  "created_utc": "2026-10-28T05:53:32.770670+00:00",
+  "tested_code_commit": "113665f3e076cbd372593f4021087e08a5cd7ddd",
+  "status": "passed",
+  "clean_checkout": true,
+  "source_unchanged_during_run": true,
+  "software": {
+    "tests": 1794,
+    "modules": 140,
+    "excluded_modules": 46,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "report": "results/application_path_final_regression_20261028.json.gz",
+    "sha256": "40759905b269b0f9acd3635ec93c4793685b2fa33adc8ed049b25d642e3ae100"
+  },
+  "dependency_scope": "Reused qualified Python 3.12.14 environment and documented hash-checked fixture archives; no fresh dependency rebuild.",
+  "saved_observation_replays": [
+    "application GPIO",
+    "application sensor",
+    "application recovery",
+    "application JTAG",
+    "both-edge repair",
+    "submission evidence index: 115 artifacts and 412 source files"
+  ],
+  "new_review": {
+    "boot": "results/boot_payload_review_20261028.json",
+    "controller": "results/controller_lifecycle_20261028.json",
+    "classification": "Boot-provenance acceptance gaps repaired by an additive checker; no new application or production hardware defect demonstrated."
+  },
+  "frozen_hardware_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "evidence": {
+    "path": "results/application_path_final_review_20261028_evidence.tar.gz",
+    "sha256": "9f6bcee1cdeed170d5d52010700f5db97674cb3df0eb22f9223230cae5a8d019",
+    "bytes": 376970,
+    "files": 337
+  },
+  "limits": [
+    "No new Linux boots or RTL/physical runs in this clean software follow-up.",
+    "Original 36 Linux boots and repeated JTAG executions retain their own source identities.",
+    "Actual retained boot-image audit passed; portable packets omit those boot/executable bytes.",
+    "Controller tests use CPython callback stubs, not board RAM or MicroPython exhaustion.",
+    "Functional gate evidence has no SDF; no board or silicon measurements."
+  ]
+}

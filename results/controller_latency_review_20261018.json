@@ -1,0 +1,61 @@
+{
+  "status": "passed",
+  "source_commit": "c17a6a1835e8dab18cc919ff65a5174225690d13",
+  "frozen_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "changes": [
+    "Clarify absolute requested-wait savings and the conditional percentages.",
+    "Retain original plan and threshold outcome; explain why the cold threshold cannot discriminate wait-only changes.",
+    "Expose the measured after-startup segment without claiming a reusable warm-trial lifecycle.",
+    "Add a fail-closed source guard for the isolated candidate.",
+    "Correct future-work caveats for ownership checks, startup clock cycles, peer reuse and ACK polling."
+  ],
+  "validation": {
+    "original_simulation_runs_reaudited": 14,
+    "original_cases": 30,
+    "candidate_guard_unit_tests": 9,
+    "optimized_subprocess_guard_checks": 12,
+    "new_guarded_micropython_run": "passed",
+    "new_guarded_public_pin_audit": "passed",
+    "modeled_timings_and_uart_match_original": true,
+    "production_unchanged": true,
+    "frozen_rtl_unchanged": true
+  },
+  "measurements": {
+    "requested_wait_saved_64_upload_us": 794,
+    "requested_wait_saved_arm_us": 14,
+    "requested_wait_saved_setup_to_arm_us": 1202,
+    "post_startup_setup_baseline_us": 6111.25,
+    "post_startup_setup_candidate_us": 4909.25
+  },
+  "decision": "Retain released 2 us waits and per-callback ownership checks; keep faster wait as an isolated experiment.",
+  "previous_record": "build/controller-latency-review-20261018-01/before/",
+  "current_inputs_sha256": {
+    "docs/controller-latency-plan.md": "3c9f3d261438c838b92b11d9bba20c797b4e14638afd67467164fa9bc6c56b37",
+    "docs/controller-latency-study.md": "5fac4d7e11969925a15bbb2f8b1bf0bdaaa0e23e72cec6f98b884e3f6600b78b",
+    "experiments/controller_latency/README.md": "cce6a808bc8ee2fc1e1f7b5f57c543e83aa5d4692f13dd5eb64a0f870c0e94fa",
+    "experiments/controller_latency/candidate_guard.py": "6006c93220e9ff16f80b388f21b02e86112edf8d567900831271c1f0ab5d5f69",
+    "experiments/controller_latency/run.py": "90e425cf6b407a9800eca2ea3b31293975d1e5be4ebd63293859a954fea1cbec",
+    "experiments/controller_latency/summarize.py": "5959c972941f2db5370d76b1f28c81941080cb30ec7e0f742fd0ef33eddaf52c",
+    "test/test_controller_latency_candidate_guard.py": "27120a54052481c63896992348d94c03406622b8019b0eadab26c02d6f85d686",
+    "results/controller_latency_20261018.json": "46521dfe4fd58fa1abae920df5512bff5df700f3cfb8d826bbc1bd0ecceaa469"
+  },
+  "validation_receipts_sha256": {
+    "build/controller-latency-review-20261018-01/candidate-guard-tests.log": "78cfb8ad58d997003ed4ce70446814a6154eecbb3f5c6165e9137762473f257d",
+    "build/controller-latency-review-20261018-01/guarded-candidate/execution.json": "3a19fd791ea0b1bbdf5048a6d49e7afa63ab7bfc2e71cd352542cb4b87bc414c",
+    "build/controller-latency-review-20261018-01/guarded-candidate/audit.json": "756a65107dc69287e2479c52527890f00b0d955dd0ed878f34f03e30fdeb1635",
+    "build/controller-latency-review-20261018-01/guarded-candidate/candidate-guard.json": "60aeffcae750658b5c1b83cba94e51540c254cc71c35f924620b94b454ab2b5b"
+  },
+  "repository_visibility": {
+    "stephenebert/buscraft": "private",
+    "stephenebert/protocol-emulator-asic": "private"
+  },
+  "hosted_actions_disabled": true,
+  "spending_settings_changed": false,
+  "committed_at_capture": false,
+  "pushed_at_capture": false,
+  "limits": [
+    "Functional RTL without SDF; no new board or silicon measurements.",
+    "Unix MicroPython and assumed API costs do not establish RP2 SDK/USB latency.",
+    "No new ownership-check amortisation, shortened startup or multi-trial peer-reuse behavior."
+  ]
+}

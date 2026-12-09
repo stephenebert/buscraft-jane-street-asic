@@ -1,0 +1,43 @@
+{
+  "schema": "buscraft-checksum-recovery-routed-plan-v1",
+  "scope": "Bounded functional comparison at 40 MHz; earlier 34-configuration RTL study remains separate.",
+  "frozen_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "candidate_core_sha256": "ac574a7a398fe23e1d275e266706a111628ce7dc7665e4f739ff42d31acedb39",
+  "routed_netlist_sha256": "2e12fec09a69bb6b862360162a0161382507114283537a9ed4e7d47673475243",
+  "cell_model_sha256": [
+    "b0adbc84c8f78feb01c3d8d9d55e9818ee6502347d336f3a1f846e6a5d64e0a2",
+    "5491a3edf7468792b5222e7abe057e0583a407c01b2086d4fd44a55b6cf88055"
+  ],
+  "physical_audit_sha256": "35a2d4007123454aa7491b60551ab3e234223ea2628ce958df060895268e3050",
+  "hardware_changes_allowed": false,
+  "matrix": {
+    "clock_hz": 40000000,
+    "algorithms": ["sum8", "crc8_smbus", "crc8_maxim"],
+    "full_interruption_suite": {"engine": 0, "phase_ns": 1, "length": 4, "configurations": 3},
+    "representative_interruption_suite": {"engine": 1, "phase_ns": 13, "length": 4, "configurations": 3},
+    "literal_vectors": {"engine": 0, "phase_ns": 13, "length": 9, "configurations": 3},
+    "maximum_length": {"algorithm": "crc8_maxim", "engine": 0, "phase_ns": 13, "length": 255, "configurations": 1},
+    "deliberately_incorrect_firmware": 4,
+    "positive_configurations": 10,
+    "total_configurations": 14,
+    "implementations": ["rtl", "gates"],
+    "busy_and_isolated_per_implementation": true,
+    "simulations": 56
+  },
+  "contract": "Use the unchanged checksum_recovery/plan.json wire and watchdog contracts and independent behavior observer.",
+  "acceptance": [
+    "Bind the gate compilation to the qualified final netlist and exact functional cell models; no RTL core/top may substitute for the gate circuit.",
+    "Run both implementations afresh from one captured source tree, with identical firmware, public-port fixture, external stimuli and observed 25 ns clock cadence.",
+    "Require independent behavioral acceptance for every correct program and the intended behavioral rejection for each deliberately incorrect program.",
+    "Compare full driven public states at identical timestamps, masking only disabled output-latch bits and collapsing consecutive unchanged states.",
+    "Require complete raw clock, actual host-request and selected-engine restart captures to match.",
+    "UART output and enable transitions must match isolated references throughout each complete capture.",
+    "Reject truncated inventories/captures, wrong stimuli/images, a wrong compiled circuit and changed driven pins or output enables."
+  ],
+  "coverage_limits": [
+    "The full bit-interruption suite is on engine 0 at phase 1 ns; engine 1 uses the existing representative suite at phase 13 ns, not the full cross product.",
+    "Length 255 is replayed for CRC-8/MAXIM only. This does not repeat all lengths, all 256 one-byte values, or 20 MHz on gates.",
+    "Gate simulation uses functional cells without SDF, package/pad models, analog effects, board operation or silicon measurements.",
+    "This adds application evidence to the retained routed circuit; it is not a new physical implementation, timing analysis or hardware release."
+  ]
+}

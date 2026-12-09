@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "name": "submission_demo_reordered_hold1",
+  "protocol": "spi_echo",
+  "program": [
+    4096,
+    45056,
+    57600,
+    32775,
+    32771,
+    61453,
+    24584,
+    32770,
+    32774,
+    36864,
+    28679,
+    17152,
+    24584,
+    20481,
+    32770,
+    32774,
+    28685,
+    32770,
+    61449,
+    32775,
+    53248,
+    0
+  ],
+  "commands": [
+    1
+  ],
+  "timing": {
+    "high_clocks": [
+      5
+    ],
+    "low_clocks": [
+      5
+    ],
+    "setup_clocks": 1,
+    "hold_clocks": 1
+  },
+  "model": "ideal_two_stage_common_phase"
+}

@@ -1,0 +1,185 @@
+{
+  "schema": "causal-link-completion-v1",
+  "date": "2026-10-04",
+  "status": "bounded_verification_integration_completed",
+  "question": "Can a legal cut/replay test expose the declared recipient-bypass fault missed by ordinary live checks?",
+  "decision": {
+    "bounded_detection_hypothesis": "supported for one seeded adapter fault and two native handlers",
+    "integration": "retain as a supporting verification feature",
+    "new_method": "not established; direct causal-graph metamorphic testing prior art",
+    "comparative_superiority": "not established; ordinary directed intervention comparator matches",
+    "production_defect_discovered": false
+  },
+  "counts": {
+    "cases": 20,
+    "legacy_live_cases": 12,
+    "legal_bus_cases": 20,
+    "decoded_register_reads": 93,
+    "public_pin_rows": 9263
+  },
+  "functional_detections": [
+    "cut-recipient_bypass_mutant-during_intfb-complete_fix",
+    "cut-recipient_bypass_mutant-during_intfb-old"
+  ],
+  "comparator": {
+    "same_cases_and_observations": true,
+    "detections": [
+      "cut-recipient_bypass_mutant-during_intfb-complete_fix",
+      "cut-recipient_bypass_mutant-during_intfb-old"
+    ],
+    "matched": true,
+    "kind": "separate conventional expected-effects table; shared execution infrastructure; not external-tool or developer-time benchmark"
+  },
+  "controls": {
+    "fabricated_recipient": {
+      "rejected": true,
+      "reason": "cut recipient is not clamped"
+    },
+    "native_reply": {
+      "rejected": true,
+      "reason": "decoded value did not reach native reply"
+    },
+    "illegal_scl_timing": {
+      "rejected": true,
+      "reason": "illegal or changed SCL HIGH"
+    },
+    "coupling_label_swap": {
+      "passed": true,
+      "cases": [
+        {
+          "original_label": "correct",
+          "relabeled": "recipient_bypass_mutant",
+          "decision_unchanged": true,
+          "causal_link_passed": true,
+          "ordinary_passed": true
+        },
+        {
+          "original_label": "recipient_bypass_mutant",
+          "relabeled": "correct",
+          "decision_unchanged": true,
+          "causal_link_passed": false,
+          "ordinary_passed": false
+        }
+      ]
+    },
+    "false_replay_alignment": {
+      "rejected": true,
+      "reason": "replay alignment changed"
+    }
+  },
+  "scope": {
+    "rtl": "unchanged production RTL",
+    "application": "retained autonomous MCP23017 fixture, late-event57word program plus4/5word controls",
+    "runtime": "local offline Linux ARM64 Docker CPU",
+    "core_clock_hz": 20000000,
+    "half_period_clocks": 26,
+    "phase_ns": 0,
+    "handler_variants": [
+      "old",
+      "complete_fix"
+    ],
+    "analogue_or_physical_measurement": false,
+    "full_linux_system": false,
+    "latest_61word_reviewer_release_rerun": false
+  },
+  "run": {
+    "path": "build/causal-link-01",
+    "full_simulation_attempts": 1,
+    "complete": true,
+    "observations": {
+      "path": "build/causal-link-01/observations.json",
+      "sha256": "e14ac8f775361c29293168aeb91dc132d910a376643bb53d42de23a6a394d5d6"
+    },
+    "source_manifest": {
+      "path": "build/causal-link-01/source-manifest.json",
+      "sha256": "c7c62e25923d1c17a962a7cf4ebf37e2d82be7833b776f44c985c3a326db5c86"
+    },
+    "runtime": {
+      "path": "build/causal-link-01/image.json",
+      "sha256": "0de8c3038a8ef3d8ccc6f1da2452e861a173ddbc557aab9274c2343d0631ebda"
+    },
+    "execution": {
+      "path": "build/causal-link-01/execution.json",
+      "sha256": "88e36b1b2ad1b734ebe86db0c08af1821565baee9c874fdbe5dbba66aa1f5c11"
+    }
+  },
+  "audit": {
+    "path": "build/causal-link-independent-03/audit.json",
+    "sha256": "02c22cdc417cb20087b7995ef6eb9b1aae7093e8aba51f1712a41518f4cd6948"
+  },
+  "earlier_audits": [
+    {
+      "path": "build/causal-link-independent-01/audit.json",
+      "passed": false,
+      "reason": "Auditor mistakenly required an exact finish dictionary and rejected the runner annotation. Retained; no DUT or evidence change."
+    },
+    {
+      "path": "build/causal-link-independent-02/audit.json",
+      "passed": true,
+      "reason": "Passing intermediate audit, followed by explicit seed/replay-boundary checks and a timing-sensitive evidence control."
+    }
+  ],
+  "replay_claim": "Actual recorded source waveform reproduces recipient offsets and complete timing-independent downstream vector. Bypass also passes replay; cut is discriminating.",
+  "prior_art": [
+    {
+      "title": "Metamorphic Testing with Causal Graphs",
+      "authors": "Clark, Foster, Walkinshaw, Hierons",
+      "venue": "ICST2023",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/195317/1/CITCOM_2022_ICST%20%284%29.pdf",
+      "overlap": "Mediator clamping and structural causal faults directly overlap the proposed method."
+    }
+  ],
+  "new_sources_and_docs": [
+    {
+      "path": "experiments/causal_link/plan.json",
+      "sha256": "7398530f520434239f5a7c229c053210ec66fd6a6268d37f05e50b90c4697d57"
+    },
+    {
+      "path": "experiments/causal_link/bench.py",
+      "sha256": "2746e59cc12a057df17056bbf584eafc87ad9b0d17687fb0390dd5418c1b356b"
+    },
+    {
+      "path": "experiments/causal_link/run.py",
+      "sha256": "9b8202c21533e7306d9b889c1fdaef5369a2309832c17bf77b02fded88ee245b"
+    },
+    {
+      "path": "experiments/causal_link/audit.py",
+      "sha256": "2550fc23f825232010194b3b36f518b361bc7eb65227cc02f21ea10b6631cbd5"
+    },
+    {
+      "path": "experiments/causal_link/README.md",
+      "sha256": "11cd9baeaf2cb7e8ddf72124717b5307ddf56574d96a7a7808daf76351930c94"
+    },
+    {
+      "path": "docs/causal-link-review.md",
+      "sha256": "471f48c7bf4377519459748eb1f9577200c512434e9fc8e5560a59c92a6ad2d4"
+    },
+    {
+      "path": "docs/github-verification-review.md",
+      "sha256": "9925f0107c3a5c76b2101ee105a11ec04cd9e10ea4f92656c9eb9962c9e32788"
+    }
+  ],
+  "preservation": {
+    "existing_files": 793,
+    "changed": [],
+    "git": {
+      "head": "57e7800fa83984e30e338a04f7ab76926b85974c",
+      "index": "9a1e4c364b90e1d581a3b46fd29f80f01dd060c4"
+    },
+    "release_archive": {
+      "path": "build/reviewer-robust-release-01.tar.gz",
+      "sha256": "975055530a6df792ab47774fc43ad3b74c2035ea1e7716acab445d89336b15d8"
+    },
+    "completion": "build/causal-link-preservation-01/completion.json"
+  },
+  "limits": [
+    "One bounded digital GPIO connection, cadence, phase, peer and two native handler excerpts.",
+    "The fault is seeded in a simulation coupling adapter; production RTL is unchanged.",
+    "Replay equality concerns the complete downstream outcome, not absolute global simulation timestamps.",
+    "The bypass also passes replay because the live source follows the same schedule; the cut distinguishes it.",
+    "Conventional directed fault injection achieves the same detections; no new-method or superiority claim.",
+    "No silicon, full Linux system, universal causal proof or developer-time measurement.",
+    "Local runtime/cache assumed; no clean external reviewer package built for this addition.",
+    "No field-new method, universal uniqueness or award probability established."
+  ]
+}

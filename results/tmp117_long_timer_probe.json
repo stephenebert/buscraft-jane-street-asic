@@ -1,0 +1,969 @@
+{
+  "schema": 1,
+  "passed": true,
+  "scope": "Unchanged-ISA Python model: 15.5 ms deadline plus a bounded 50 kHz serial receiver",
+  "contract": {
+    "core_hz": 20000000,
+    "deadline_clock": 310000,
+    "deadline_ms": 15.5,
+    "serial_high_clocks": 200,
+    "serial_low_clocks": 200,
+    "serial_hz": 50000,
+    "phase_units_per_core_clock": 2,
+    "phase_cases": [
+      0,
+      1,
+      350,
+      799
+    ],
+    "initial_scl": "Settled high or low; waveform data begins after initialization",
+    "pins": {
+      "sda": 0,
+      "scl": 1,
+      "active_low_alert": 2,
+      "dedicated_push_pull_timer_feedback": 3
+    },
+    "pin3": "No external driver; normal output-pad/input-synchronizer feedback",
+    "host_actions_after_start": 0,
+    "added_registers": 0,
+    "new_opcodes": 0
+  },
+  "program": {
+    "words": 57,
+    "capacity": 64,
+    "labels": {
+      "initial_high": 6,
+      "pre_low": 7,
+      "pre_rise": 12,
+      "pre_high": 16,
+      "pre_fall": 21,
+      "outer_low": 25,
+      "finish_low": 31,
+      "outer_high": 34,
+      "finish_high": 40,
+      "post_low": 43,
+      "post_rise": 47,
+      "post_high": 50,
+      "post_fall": 54
+    },
+    "hex_words": [
+      "1000",
+      "b008",
+      "4080",
+      "60fd",
+      "c146",
+      "3007",
+      "3010",
+      "c14c",
+      "2000",
+      "2095",
+      "7007",
+      "3019",
+      "9000",
+      "2095",
+      "7010",
+      "3022",
+      "c055",
+      "2000",
+      "2095",
+      "7010",
+      "3022",
+      "2000",
+      "2095",
+      "7007",
+      "3019",
+      "5003",
+      "2002",
+      "c1df",
+      "60fd",
+      "2020",
+      "3007",
+      "201c",
+      "f00e",
+      "302b",
+      "5003",
+      "2002",
+      "c1e8",
+      "60fd",
+      "2020",
+      "3010",
+      "201c",
+      "f00e",
+      "3032",
+      "c16f",
+      "2000",
+      "2095",
+      "302b",
+      "9000",
+      "2095",
+      "3032",
+      "c076",
+      "2000",
+      "2095",
+      "3032",
+      "2000",
+      "2095",
+      "302b"
+    ],
+    "resources": [
+      "COUNT253 decremented once per balanced153-clock polling cell",
+      "TX0x80 unary prescaler shifted toP3 every253 cells",
+      "RX rolling input byte",
+      "PC preserves SCL phase",
+      "P3 scratch output/input feedback",
+      "P2 open-drain ALERT"
+    ],
+    "period_clocks": 38750,
+    "periods": 8,
+    "initialization_offset_clocks": 5,
+    "last_period_trim_clocks": 5
+  },
+  "summary": {
+    "nominal_cases": 12,
+    "stalled_cases": 2,
+    "idle_cases": 2,
+    "negative_controls": 2,
+    "simulated_core_clocks": 6981986
+  },
+  "nominal_cases": [
+    {
+      "payload": 166,
+      "phase_units": 0,
+      "requirements": {
+        "deadline": true,
+        "capture": true,
+        "running_without_fault": true,
+        "ownership": true
+      },
+      "result": {
+        "alerts": [
+          {
+            "clock": 310000,
+            "level": 0
+          }
+        ],
+        "marker_changes": [
+          {
+            "clock": 1,
+            "level": 0
+          },
+          {
+            "clock": 309966,
+            "level": 1
+          }
+        ],
+        "expected_bits": 900,
+        "captured_bits": 900,
+        "data_correct": true,
+        "final_rx": 106,
+        "expected_rx": 106,
+        "rx_correct": true,
+        "one_capture_per_physical_high": true,
+        "samples_high": true,
+        "captured_before_deadline": 775,
+        "captured_after_deadline": 125,
+        "min_capture_latency_clocks": 3.0,
+        "max_capture_latency_clocks": 157.0,
+        "scl_at_deadline": 0,
+        "safe_pin_ownership": true,
+        "fault": false,
+        "running": true,
+        "paused": false,
+        "core_clocks": 359941
+      }
+    },
+    {
+      "payload": 166,
+      "phase_units": 1,
+      "requirements": {
+        "deadline": true,
+        "capture": true,
+        "running_without_fault": true,
+        "ownership": true
+      },
+      "result": {
+        "alerts": [
+          {
+            "clock": 310000,
+            "level": 0
+          }
+        ],
+        "marker_changes": [
+          {
+            "clock": 1,
+            "level": 0
+          },
+          {
+            "clock": 309966,
+            "level": 1
+          }
+        ],
+        "expected_bits": 900,
+        "captured_bits": 900,
+        "data_correct": true,
+        "final_rx": 106,
+        "expected_rx": 106,
+        "rx_correct": true,
+        "one_capture_per_physical_high": true,
+        "samples_high": true,
+        "captured_before_deadline": 775,
+        "captured_after_deadline": 125,
+        "min_capture_latency_clocks": 3.5,
+        "max_capture_latency_clocks": 156.5,
+        "scl_at_deadline": 0,
+        "safe_pin_ownership": true,
+        "fault": false,
+        "running": true,
+        "paused": false,
+        "core_clocks": 359942
+      }
+    },
+    {
+      "payload": 166,
+      "phase_units": 350,
+      "requirements": {
+        "deadline": true,
+        "capture": true,
+        "running_without_fault": true,
+        "ownership": true
+      },
+      "result": {
+        "alerts": [
+          {
+            "clock": 310000,
+            "level": 0
+          }
+        ],
+        "marker_changes": [
+          {
+            "clock": 1,
+            "level": 0
+          },
+          {
+            "clock": 309966,
+            "level": 1
+          }
+        ],
+        "expected_bits": 900,
+        "captured_bits": 900,
+        "data_correct": true,
+        "final_rx": 106,
+        "expected_rx": 106,
+        "rx_correct": true,
+        "one_capture_per_physical_high": true,
+        "samples_high": true,
+        "captured_before_deadline": 774,
+        "captured_after_deadline": 126,
+        "min_capture_latency_clocks": 3.0,
+        "max_capture_latency_clocks": 182.0,
+        "scl_at_deadline": 1,
+        "safe_pin_ownership": true,
+        "fault": false,
+        "running": true,
+        "paused": false,
+        "core_clocks": 360116
+      }
+    },
+    {
+      "payload": 166,
+      "phase_units": 799,
+      "requirements": {
+        "deadline": true,
+        "capture": true,
+        "running_without_fault": true,
+        "ownership": true
+      },
+      "result": {
+        "alerts": [
+          {
+            "clock": 310000,
+            "level": 0
+          }
+        ],
+        "marker_changes": [
+          {
+            "clock": 1,
+            "level": 0
+          },
+          {
+            "clock": 309966,
+            "level": 1
+          }
+        ],
+        "expected_bits": 900,
+        "captured_bits": 900,
+        "data_correct": true,
+        "final_rx": 106,
+        "expected_rx": 106,
+        "rx_correct": true,
+        "one_capture_per_physical_high": true,
+        "samples_high": true,
+        "captured_before_deadline": 774,
+        "captured_after_deadline": 126,
+        "min_capture_latency_clocks": 3.5,
+        "max_capture_latency_clocks": 157.5,
+        "scl_at_deadline": 0,
+        "safe_pin_ownership": true,
+        "fault": false,
+        "running": true,
+        "paused": false,
+        "core_clocks": 360341
+      }
+    },
+    {
+      "payload": 89,
+      "phase_units": 0,
+      "requirements": {
+        "deadline": true,
+        "capture": true,
+        "running_without_fault": true,
+        "ownership": true
+      },
+      "result": {
+        "alerts": [
+          {
+            "clock": 310000,
+            "level": 0
+          }
+        ],
+        "marker_changes": [
+          {
+            "clock": 1,
+            "level": 0
+          },
+          {
+            "clock": 309966,
+            "level": 1
+          }
+        ],
+        "expected_bits": 900,
+        "captured_bits": 900,
+        "data_correct": true,
+        "final_rx": 149,
+        "expected_rx": 149,
+        "rx_correct": true,
+        "one_capture_per_physical_high": true,
+        "samples_high": true,
+        "captured_before_deadline": 775,
+        "captured_after_deadline": 125,
+        "min_capture_latency_clocks": 3.0,
+        "max_capture_latency_clocks": 157.0,
+        "scl_at_deadline": 0,
+        "safe_pin_ownership": true,
+        "fault": false,
+        "running": true,
+        "paused": false,
+        "core_clocks": 359941
+      }
+    },
+    {
+      "payload": 89,
+      "phase_units": 1,
+      "requirements": {
+        "deadline": true,
+        "capture": true,
+        "running_without_fault": true,
+        "ownership": true
+      },
+      "result": {
+        "alerts": [
+          {
+            "clock": 310000,
+            "level": 0
+          }
+        ],
+        "marker_changes": [
+          {
+            "clock": 1,
+            "level": 0
+          },
+          {
+            "clock": 309966,
+            "level": 1
+          }
+        ],
+        "expected_bits": 900,
+        "captured_bits": 900,
+        "data_correct": true,
+        "final_rx": 149,
+        "expected_rx": 149,
+        "rx_correct": true,
+        "one_capture_per_physical_high": true,
+        "samples_high": true,
+        "captured_before_deadline": 775,
+        "captured_after_deadline": 125,
+        "min_capture_latency_clocks": 3.5,
+        "max_capture_latency_clocks": 156.5,
+        "scl_at_deadline": 0,
+        "safe_pin_ownership": true,
+        "fault": false,
+        "running": true,
+        "paused": false,
+        "core_clocks": 359942
+      }
+    },
+    {
+      "payload": 89,
+      "phase_units": 350,
+      "requirements": {
+        "deadline": true,
+        "capture": true,
+        "running_without_fault": true,
+        "ownership": true
+      },
+      "result": {
+        "alerts": [
+          {
+            "clock": 310000,
+            "level": 0
+          }
+        ],
+        "marker_changes": [
+          {
+            "clock": 1,
+            "level": 0
+          },
+          {
+            "clock": 309966,
+            "level": 1
+          }
+        ],
+        "expected_bits": 900,
+        "captured_bits": 900,
+        "data_correct": true,
+        "final_rx": 149,
+        "expected_rx": 149,
+        "rx_correct": true,
+        "one_capture_per_physical_high": true,
+        "samples_high": true,
+        "captured_before_deadline": 774,
+        "captured_after_deadline": 126,
+        "min_capture_latency_clocks": 3.0,
+        "max_capture_latency_clocks": 182.0,
+        "scl_at_deadline": 1,
+        "safe_pin_ownership": true,
+        "fault": false,
+        "running": true,
+        "paused": false,
+        "core_clocks": 360116
+      }
+    },
+    {
+      "payload": 89,
+      "phase_units": 799,
+      "requirements": {
+        "deadline": true,
+        "capture": true,
+        "running_without_fault": true,
+        "ownership": true
+      },
+      "result": {
+        "alerts": [
+          {
+            "clock": 310000,
+            "level": 0
+          }
+        ],
+        "marker_changes": [
+          {
+            "clock": 1,
+            "level": 0
+          },
+          {
+            "clock": 309966,
+            "level": 1
+          }
+        ],
+        "expected_bits": 900,
+        "captured_bits": 900,
+        "data_correct": true,
+        "final_rx": 149,
+        "expected_rx": 149,
+        "rx_correct": true,
+        "one_capture_per_physical_high": true,
+        "samples_high": true,
+        "captured_before_deadline": 774,
+        "captured_after_deadline": 126,
+        "min_capture_latency_clocks": 3.5,
+        "max_capture_latency_clocks": 157.5,
+        "scl_at_deadline": 0,
+        "safe_pin_ownership": true,
+        "fault": false,
+        "running": true,
+        "paused": false,
+        "core_clocks": 360341
+      }
+    },
+    {
+      "payload": 129,
+      "phase_units": 0,
+      "requirements": {
+        "deadline": true,
+        "capture": true,
+        "running_without_fault": true,
+        "ownership": true
+      },
+      "result": {
+        "alerts": [
+          {
+            "clock": 310000,
+            "level": 0
+          }
+        ],
+        "marker_changes": [
+          {
+            "clock": 1,
+            "level": 0
+          },
+          {
+            "clock": 309966,
+            "level": 1
+          }
+        ],
+        "expected_bits": 900,
+        "captured_bits": 900,
+        "data_correct": true,
+        "final_rx": 24,
+        "expected_rx": 24,
+        "rx_correct": true,
+        "one_capture_per_physical_high": true,
+        "samples_high": true,
+        "captured_before_deadline": 775,
+        "captured_after_deadline": 125,
+        "min_capture_latency_clocks": 3.0,
+        "max_capture_latency_clocks": 157.0,
+        "scl_at_deadline": 0,
+        "safe_pin_ownership": true,
+        "fault": false,
+        "running": true,
+        "paused": false,
+        "core_clocks": 359941
+      }
+    },
+    {
+      "payload": 129,
+      "phase_units": 1,
+      "requirements": {
+        "deadline": true,
+        "capture": true,
+        "running_without_fault": true,
+        "ownership": true
+      },
+      "result": {
+        "alerts": [
+          {
+            "clock": 310000,
+            "level": 0
+          }
+        ],
+        "marker_changes": [
+          {
+            "clock": 1,
+            "level": 0
+          },
+          {
+            "clock": 309966,
+            "level": 1
+          }
+        ],
+        "expected_bits": 900,
+        "captured_bits": 900,
+        "data_correct": true,
+        "final_rx": 24,
+        "expected_rx": 24,
+        "rx_correct": true,
+        "one_capture_per_physical_high": true,
+        "samples_high": true,
+        "captured_before_deadline": 775,
+        "captured_after_deadline": 125,
+        "min_capture_latency_clocks": 3.5,
+        "max_capture_latency_clocks": 156.5,
+        "scl_at_deadline": 0,
+        "safe_pin_ownership": true,
+        "fault": false,
+        "running": true,
+        "paused": false,
+        "core_clocks": 359942
+      }
+    },
+    {
+      "payload": 129,
+      "phase_units": 350,
+      "requirements": {
+        "deadline": true,
+        "capture": true,
+        "running_without_fault": true,
+        "ownership": true
+      },
+      "result": {
+        "alerts": [
+          {
+            "clock": 310000,
+            "level": 0
+          }
+        ],
+        "marker_changes": [
+          {
+            "clock": 1,
+            "level": 0
+          },
+          {
+            "clock": 309966,
+            "level": 1
+          }
+        ],
+        "expected_bits": 900,
+        "captured_bits": 900,
+        "data_correct": true,
+        "final_rx": 24,
+        "expected_rx": 24,
+        "rx_correct": true,
+        "one_capture_per_physical_high": true,
+        "samples_high": true,
+        "captured_before_deadline": 774,
+        "captured_after_deadline": 126,
+        "min_capture_latency_clocks": 3.0,
+        "max_capture_latency_clocks": 182.0,
+        "scl_at_deadline": 1,
+        "safe_pin_ownership": true,
+        "fault": false,
+        "running": true,
+        "paused": false,
+        "core_clocks": 360116
+      }
+    },
+    {
+      "payload": 129,
+      "phase_units": 799,
+      "requirements": {
+        "deadline": true,
+        "capture": true,
+        "running_without_fault": true,
+        "ownership": true
+      },
+      "result": {
+        "alerts": [
+          {
+            "clock": 310000,
+            "level": 0
+          }
+        ],
+        "marker_changes": [
+          {
+            "clock": 1,
+            "level": 0
+          },
+          {
+            "clock": 309966,
+            "level": 1
+          }
+        ],
+        "expected_bits": 900,
+        "captured_bits": 900,
+        "data_correct": true,
+        "final_rx": 24,
+        "expected_rx": 24,
+        "rx_correct": true,
+        "one_capture_per_physical_high": true,
+        "samples_high": true,
+        "captured_before_deadline": 774,
+        "captured_after_deadline": 126,
+        "min_capture_latency_clocks": 3.5,
+        "max_capture_latency_clocks": 157.5,
+        "scl_at_deadline": 0,
+        "safe_pin_ownership": true,
+        "fault": false,
+        "running": true,
+        "paused": false,
+        "core_clocks": 360341
+      }
+    }
+  ],
+  "stalled_cases": [
+    {
+      "phase_units": 0,
+      "payload": 166,
+      "added_low_clocks": 310100,
+      "requirements": {
+        "deadline": true,
+        "capture": true,
+        "running_without_fault": true,
+        "ownership": true,
+        "deadline_during_scl_low": true,
+        "data_on_both_sides_of_deadline": true
+      },
+      "result": {
+        "alerts": [
+          {
+            "clock": 310000,
+            "level": 0
+          }
+        ],
+        "marker_changes": [
+          {
+            "clock": 1,
+            "level": 0
+          },
+          {
+            "clock": 309966,
+            "level": 1
+          }
+        ],
+        "expected_bits": 900,
+        "captured_bits": 900,
+        "data_correct": true,
+        "final_rx": 106,
+        "expected_rx": 106,
+        "rx_correct": true,
+        "one_capture_per_physical_high": true,
+        "samples_high": true,
+        "captured_before_deadline": 15,
+        "captured_after_deadline": 885,
+        "min_capture_latency_clocks": 3.0,
+        "max_capture_latency_clocks": 155.0,
+        "scl_at_deadline": 0,
+        "safe_pin_ownership": true,
+        "fault": false,
+        "running": true,
+        "paused": false,
+        "core_clocks": 670041
+      }
+    },
+    {
+      "phase_units": 799,
+      "payload": 89,
+      "added_low_clocks": 310100,
+      "requirements": {
+        "deadline": true,
+        "capture": true,
+        "running_without_fault": true,
+        "ownership": true,
+        "deadline_during_scl_low": true,
+        "data_on_both_sides_of_deadline": true
+      },
+      "result": {
+        "alerts": [
+          {
+            "clock": 310000,
+            "level": 0
+          }
+        ],
+        "marker_changes": [
+          {
+            "clock": 1,
+            "level": 0
+          },
+          {
+            "clock": 309966,
+            "level": 1
+          }
+        ],
+        "expected_bits": 900,
+        "captured_bits": 900,
+        "data_correct": true,
+        "final_rx": 149,
+        "expected_rx": 149,
+        "rx_correct": true,
+        "one_capture_per_physical_high": true,
+        "samples_high": true,
+        "captured_before_deadline": 15,
+        "captured_after_deadline": 885,
+        "min_capture_latency_clocks": 3.5,
+        "max_capture_latency_clocks": 155.5,
+        "scl_at_deadline": 0,
+        "safe_pin_ownership": true,
+        "fault": false,
+        "running": true,
+        "paused": false,
+        "core_clocks": 670441
+      }
+    }
+  ],
+  "idle_cases": {
+    "0": {
+      "requirements": {
+        "deadline": true,
+        "capture": true,
+        "running_without_fault": true,
+        "ownership": true
+      },
+      "result": {
+        "alerts": [
+          {
+            "clock": 310000,
+            "level": 0
+          }
+        ],
+        "marker_changes": [
+          {
+            "clock": 1,
+            "level": 0
+          },
+          {
+            "clock": 309966,
+            "level": 1
+          }
+        ],
+        "expected_bits": 0,
+        "captured_bits": 0,
+        "data_correct": true,
+        "final_rx": 0,
+        "expected_rx": 0,
+        "rx_correct": true,
+        "one_capture_per_physical_high": true,
+        "samples_high": true,
+        "captured_before_deadline": 0,
+        "captured_after_deadline": 0,
+        "min_capture_latency_clocks": null,
+        "max_capture_latency_clocks": null,
+        "scl_at_deadline": 0,
+        "safe_pin_ownership": true,
+        "fault": false,
+        "running": true,
+        "paused": false,
+        "core_clocks": 310251
+      }
+    },
+    "1": {
+      "requirements": {
+        "deadline": true,
+        "capture": true,
+        "running_without_fault": true,
+        "ownership": true
+      },
+      "result": {
+        "alerts": [
+          {
+            "clock": 310000,
+            "level": 0
+          }
+        ],
+        "marker_changes": [
+          {
+            "clock": 1,
+            "level": 0
+          },
+          {
+            "clock": 309966,
+            "level": 1
+          }
+        ],
+        "expected_bits": 0,
+        "captured_bits": 0,
+        "data_correct": true,
+        "final_rx": 0,
+        "expected_rx": 0,
+        "rx_correct": true,
+        "one_capture_per_physical_high": true,
+        "samples_high": true,
+        "captured_before_deadline": 0,
+        "captured_after_deadline": 0,
+        "min_capture_latency_clocks": null,
+        "max_capture_latency_clocks": null,
+        "scl_at_deadline": 1,
+        "safe_pin_ownership": true,
+        "fault": false,
+        "running": true,
+        "paused": false,
+        "core_clocks": 310251
+      }
+    }
+  },
+  "timing_mutation": {
+    "change": "pre_low WAIT149 changed toWAIT148",
+    "rejected_by_deadline_check": true,
+    "result": {
+      "alerts": [
+        {
+          "clock": 309763,
+          "level": 0
+        }
+      ],
+      "marker_changes": [
+        {
+          "clock": 1,
+          "level": 0
+        },
+        {
+          "clock": 309729,
+          "level": 1
+        }
+      ],
+      "expected_bits": 900,
+      "captured_bits": 900,
+      "data_correct": true,
+      "final_rx": 106,
+      "expected_rx": 106,
+      "rx_correct": true,
+      "one_capture_per_physical_high": true,
+      "samples_high": true,
+      "captured_before_deadline": 775,
+      "captured_after_deadline": 125,
+      "min_capture_latency_clocks": 3.0,
+      "max_capture_latency_clocks": 155.0,
+      "scl_at_deadline": 0,
+      "safe_pin_ownership": true,
+      "fault": false,
+      "running": true,
+      "paused": false,
+      "core_clocks": 359941
+    }
+  },
+  "unsupported_100khz": {
+    "high_clocks": 100,
+    "low_clocks": 100,
+    "rejected_by_capture_check": true,
+    "result": {
+      "alerts": [
+        {
+          "clock": 310000,
+          "level": 0
+        }
+      ],
+      "marker_changes": [
+        {
+          "clock": 1,
+          "level": 0
+        },
+        {
+          "clock": 309966,
+          "level": 1
+        }
+      ],
+      "expected_bits": 1700,
+      "captured_bits": 521,
+      "data_correct": false,
+      "final_rx": 94,
+      "expected_rx": 106,
+      "rx_correct": false,
+      "one_capture_per_physical_high": false,
+      "samples_high": false,
+      "captured_before_deadline": 474,
+      "captured_after_deadline": 47,
+      "min_capture_latency_clocks": null,
+      "max_capture_latency_clocks": null,
+      "scl_at_deadline": 0,
+      "safe_pin_ownership": true,
+      "fault": false,
+      "running": true,
+      "paused": false,
+      "core_clocks": 340041
+    }
+  },
+  "limitations": [
+    "No I2C START/address/ACK/STOP, 16-bit sensor result, configuration or read-clear",
+    "TX is timer state and cannot simultaneously supply a reply byte",
+    "P3 is dedicated scratch feedback and is unavailable for other state or protocols",
+    "Nominal success is four phase representatives and three payloads, not an exhaustive timing proof",
+    "100 kHz data capture fails this construction; no 100 kHz capability claim",
+    "Python ISA execution only; no RTL replay, pad-timing, mapped-area or originality claim"
+  ],
+  "conclusion": "A full-duration autonomous deadline does not by itself require an added hardware timer. This bounded receiver still does not compose the complete TMP117 workload.",
+  "source_sha256": {
+    "experiments/tmp117_long_timer_probe.py": "63b952d790b1d25b8ff2a518187257182d65f916281f1de0682e1a0fb0e953b7",
+    "experiments/tmp117_core_probe.py": "b58c4771912c5c60d20075fb549135a9dcdb1e9ad888b38a6ec4bf297f9e55ac",
+    "tools/program_timing.py": "5cf2adc824a915d314a1ee77a76192107b0693ba77ca2a92940daf960708d5d4",
+    "tools/spi_timing_contract.py": "80e7bbff0ce0b2a29c7c0fe2a543c007ffb193bc98856566196f3b292683f577",
+    "tools/protocol_program.py": "34f2ccd64301666c9edc547b50023127f4a7ea2cdf6b378d28c0d5195b160c56"
+  }
+}

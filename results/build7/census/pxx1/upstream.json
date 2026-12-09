@@ -1,0 +1,91 @@
+{
+  "frames": [
+    {
+      "start_ns": 255610,
+      "last_rise_ns": 2903610,
+      "symbols": 160,
+      "low_range_ns": [
+        8000,
+        8000
+      ],
+      "max_period_error_ns": 0,
+      "payload": "00000000000000000000000000000000",
+      "crc": "0000",
+      "stuffed_bits": 0
+    },
+    {
+      "start_ns": 9255610,
+      "last_rise_ns": 12031610,
+      "symbols": 160,
+      "low_range_ns": [
+        8000,
+        8000
+      ],
+      "max_period_error_ns": 0,
+      "frame_period_ns": 9000000,
+      "payload": "03000000044000044000044000044000",
+      "crc": "21a3",
+      "stuffed_bits": 0
+    },
+    {
+      "start_ns": 18255610,
+      "last_rise_ns": 21431610,
+      "symbols": 162,
+      "low_range_ns": [
+        8000,
+        8000
+      ],
+      "max_period_error_ns": 0,
+      "frame_period_ns": 9000000,
+      "payload": "1d800001e8ff00ec8758cfa0d01ec727",
+      "crc": "0d76",
+      "stuffed_bits": 2
+    },
+    {
+      "start_ns": 27255610,
+      "last_rise_ns": 31423610,
+      "symbols": 186,
+      "low_range_ns": [
+        8000,
+        8000
+      ],
+      "max_period_error_ns": 0,
+      "frame_period_ns": 9000000,
+      "payload": "ffffffffffffffffffffffffffffffff",
+      "crc": "fc87",
+      "stuffed_bits": 26
+    },
+    {
+      "start_ns": 36255610,
+      "last_rise_ns": 38903610,
+      "symbols": 160,
+      "low_range_ns": [
+        8000,
+        8000
+      ],
+      "max_period_error_ns": 0,
+      "frame_period_ns": 9000000,
+      "payload": "00000000000000000000000000000000",
+      "crc": "0000",
+      "stuffed_bits": 0
+    }
+  ],
+  "capture_end_ns": 42000000,
+  "dsview": {
+    "sha256": "f493c5fc291e1e40d0b4075edcd0f3b0623c67fe8224701ec1085c4c31025f47",
+    "decoded_bytes": 99,
+    "complete_frames": 4,
+    "final_frame_through_crc": true
+  },
+  "rejected": {
+    "width": "low width 8500 ns at 255610",
+    "checksum": "checksum",
+    "cadence": "frame period 9000500 ns"
+  },
+  "sigrok_cli": {
+    "annotations": 113,
+    "stdout_sha256": "b4e069d3e0ae200c18730f096251beb7c2aab183d4cfe2eaa5a65df65c6c37f4",
+    "vcd_sha256": "0f405471a1ae3d622bec396f5749828bca04ad86d91176050f4b7cb8ac8d3c4e",
+    "decoder_sha256": "f493c5fc291e1e40d0b4075edcd0f3b0623c67fe8224701ec1085c4c31025f47"
+  }
+}

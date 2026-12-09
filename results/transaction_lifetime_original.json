@@ -1,0 +1,48 @@
+{
+  "schema": "transaction-lifetime-original-result-v1",
+  "date": "2026-10-04",
+  "discovery": "Source-guided hypothesis, verified with actual original firmware and RTL; no planted mutation or automatic-discovery claim.",
+  "audit": {
+    "path": "build/transaction-lifetime-audit-02/audit.json",
+    "sha256": "898085a64b645df8ad450fc46c437f242cfce6d0fb6e6ed251083d5b16894886"
+  },
+  "plan": {
+    "path": "experiments/transaction_lifetime/plan.json",
+    "sha256": "a2f14e7832154019e8e024e2370ff1f5dada506381504713cd49c6772a9dd773"
+  },
+  "runner": {
+    "path": "experiments/transaction_lifetime/run.py",
+    "sha256": "7380cdfcdb903a71dca3376dd90ebbbb194f86cf1d50f2fa9f9117fb77d150b0"
+  },
+  "auditor": {
+    "path": "experiments/transaction_lifetime/audit.py",
+    "sha256": "22f8dff77bff4a711a8bd8e058acd7a1f5836bd0c7263d1ea1d09d1365c63127"
+  },
+  "observations": {
+    "path": "build/transaction-lifetime-01/observations.json",
+    "sha256": "a0280966091fd475124ff3c53ed0c5fa7ada6da5a9940d21e7f2d92c0e985560"
+  },
+  "source_manifest": {
+    "path": "build/transaction-lifetime-01/source-manifest.json",
+    "sha256": "f5059d138cc6f0c7fc4ef1c7866125e5e22e66ec50ecea6c35ee58648d576823"
+  },
+  "execution": {
+    "path": "build/transaction-lifetime-01/execution.json",
+    "sha256": "e1326d7f98067cbf6920c454e9f30e327f38893e8ecb199de1bcf49d936736c9"
+  },
+  "audit_passed": true,
+  "requirements_passed": false,
+  "outcomes": {
+    "ours": {
+      "passed": 2,
+      "failed": 2
+    },
+    "tempo": {
+      "passed": 4,
+      "failed": 0
+    }
+  },
+  "public_pin_rows": 1217,
+  "conclusion": "The original61word firmware retains qualification across a legal shortread; latertransactionclocks causeanearlyevent. OriginalTempo passes allfourtraces. This expands theoldbounded112casescope, not acontradictionoftheoldresult.",
+  "repair": "A separately frozen newcandidate is in experiments/transaction_lifetime/repair-plan.json; this record doesnotclaimitpasses."
+}

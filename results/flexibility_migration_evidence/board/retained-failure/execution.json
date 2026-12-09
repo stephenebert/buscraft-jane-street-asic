@@ -1,0 +1,18 @@
+{
+  "hardware_profile": "flex-v2",
+  "engine": 0,
+  "status": "failed",
+  "command": [
+    "make",
+    "-C",
+    "/work/build/flex-continuous-e0-01",
+    "sim",
+    "PYTHON=/usr/local/bin/python3",
+    "SIM_BUILD=/work/build/flex-continuous-e0-01/sim_build",
+    "COCOTB_RESULTS_FILE=/work/build/flex-continuous-e0-01/results.xml",
+    "CMD=/opt/oss-cad-suite/bin/iverilog",
+    "ICARUS_BIN_DIR=/opt/reviewer/icarus-bin"
+  ],
+  "exit": 2,
+  "sources_unchanged": true
+}

@@ -1,0 +1,134 @@
+{
+  "sources": {
+    "src/flex_core.v": "789efacbf44d2e3ff11582a095cfdcbc270b65ddf800b597f26326e74430a278",
+    "src/imem.vh": "7493919d1a4bd669cb5a53b391182c907ae2679c2a95061687506549dce3a6db",
+    "test/build7_isa_proof/step.sv": "3099cc7b796367bf94f1bb7db98301f3afd1f0592bbf3c48430dd5b6c97b2809",
+    "test/build7_isa_proof/contract.vh": "5fc480b5c826db76c96029c04aeeada11ed617fd52ba1be0dbb4eb04865cca71",
+    "test/build7_isa_proof/prove.py": "7895099197cdc2a845b45d4585a524de9ea4a0cf20295a1fe46b1c7687205d6b"
+  },
+  "formula": "all pre-states and inputs, one transition, two-state",
+  "opcode_groups": {
+    "0": {
+      "decode_witness": "SAT",
+      "difference": "UNSAT"
+    },
+    "1": {
+      "decode_witness": "SAT",
+      "difference": "UNSAT"
+    },
+    "2": {
+      "decode_witness": "SAT",
+      "difference": "UNSAT"
+    },
+    "3": {
+      "decode_witness": "SAT",
+      "difference": "UNSAT"
+    },
+    "4": {
+      "decode_witness": "SAT",
+      "difference": "UNSAT"
+    },
+    "5": {
+      "decode_witness": "SAT",
+      "difference": "UNSAT"
+    },
+    "6": {
+      "decode_witness": "SAT",
+      "difference": "UNSAT"
+    },
+    "7": {
+      "decode_witness": "SAT",
+      "difference": "UNSAT"
+    },
+    "8": {
+      "decode_witness": "SAT",
+      "difference": "UNSAT"
+    },
+    "9": {
+      "decode_witness": "SAT",
+      "difference": "UNSAT"
+    },
+    "a": {
+      "decode_witness": "SAT",
+      "difference": "UNSAT"
+    },
+    "b": {
+      "decode_witness": "SAT",
+      "difference": "UNSAT"
+    },
+    "c": {
+      "decode_witness": "SAT",
+      "difference": "UNSAT"
+    },
+    "d": {
+      "decode_witness": "SAT",
+      "difference": "UNSAT"
+    },
+    "e": {
+      "decode_witness": "SAT",
+      "difference": "UNSAT"
+    },
+    "f": {
+      "decode_witness": "SAT",
+      "difference": "UNSAT"
+    }
+  },
+  "negative_controls": {
+    "word-add": {
+      "before": "word_acc + {accumulator",
+      "after": "word_acc ^ {accumulator",
+      "word": "4b04",
+      "constraints": "-set-at 1 decoding 1 -set-at 1 accumulator 0 -set-at 1 received 1 -set-at 1 word_acc 1",
+      "difference": "SAT"
+    },
+    "polynomial": {
+      "before": "16'ha001",
+      "after": "16'ha003",
+      "word": "4b05",
+      "constraints": "",
+      "difference": "SAT"
+    },
+    "stop-store": {
+      "before": "!stop && !clear_program",
+      "after": "1 && !clear_program",
+      "word": "4e00",
+      "constraints": "-set-at 1 stop 1 -set-at 1 data_slot 1",
+      "difference": "SAT"
+    },
+    "armed": {
+      "before": "else if (edge_armed)",
+      "after": "else if (!edge_armed)",
+      "word": "8100",
+      "constraints": "",
+      "difference": "SAT"
+    },
+    "pause-page": {
+      "before": "{pc_upper_page, host_data}",
+      "after": "{1'b0, host_data}",
+      "word": "d000",
+      "constraints": "",
+      "difference": "SAT"
+    },
+    "validity": {
+      "before": "program_valid[program_address] <= 1'b1",
+      "after": "program_valid[program_address] <= 1'b0",
+      "word": "0000",
+      "constraints": "",
+      "difference": "SAT"
+    },
+    "illegal": {
+      "before": "if (instruction[11:0] != 0) execution_fault;\n                            else begin",
+      "after": "if (instruction[11:0] == 1) execution_fault;\n                            else begin",
+      "word": "0002",
+      "constraints": "",
+      "difference": "SAT"
+    },
+    "host-read": {
+      "before": "program_read_valid ? instruction",
+      "after": "program_read_valid ? ~instruction",
+      "word": "dead",
+      "constraints": "",
+      "difference": "SAT"
+    }
+  }
+}

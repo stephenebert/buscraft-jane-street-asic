@@ -1,0 +1,198 @@
+{
+  "auditor_sha256": "c4f668fad96fae9f9cbb2613403346858bd4f693e54f443faf92ff1fae74ef86",
+  "baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "evidence": {
+    "bytes": 827521,
+    "filename": "max31855_linux_evidence.tar.gz",
+    "files": 531,
+    "manifest_sha256": "5ded8754a3fd9ee35364544ea365481b06f2339e34ffd3646aa5b167c3ee2197",
+    "sha256": "a14fc5b0b038243b025ab4f08483fe2d0ea8e7a362526c48a33a7e5292f63b08"
+  },
+  "execution_integrity": true,
+  "full_local_audit_sha256": "96651e36ddde3ee41531c2475952967aed81211c1cb44b6f801eece6ac569a57",
+  "limits": [
+    "RTL time freezes between SPI requests; not real-controller or wall-clock timing",
+    "Constant preloaded profiles; no analog, SDF, electrical or silicon measurement",
+    "Source-predicted acquisition behavior, not a new Linux bug or superiority claim",
+    "Archived replay checks retained observations, not fresh Linux or RTL execution",
+    "Executable bytes verified locally are omitted; archived binary hashes only check consistency",
+    "Pinned Linux 5.13-rc1 execution; recent mainline comparison is source inspection only",
+    "Scale lookup follow-up was designed after observing the discrepancy"
+  ],
+  "linux_revision": "50bdc4d44110acb5f45670227b16b9fbbaf08527",
+  "observations": {
+    "direct_results": 16,
+    "display_rows_with_unexpected_ambient_scale": 21,
+    "displayed_scans": 24,
+    "profiles": 8,
+    "profiles_with_unexpected_ambient_scale": 7,
+    "raw_scans": 24,
+    "sampled_bits": 2048,
+    "scale_lookup_followup_cases": 10,
+    "spi_reads": 64,
+    "uart_frames": 208,
+    "unit_tests": 45
+  },
+  "plan_sha256": "ece755b9d43e9e7e5ffcf79165c54be4c5d32152084f19ebffa6291439fb0008",
+  "prediction_errors": [
+    {
+      "code": "generic_values",
+      "expected": [
+        "25250",
+        "20000.0"
+      ],
+      "observed": [
+        [
+          "25250.000000",
+          "80000.000000"
+        ],
+        [
+          "25250.000000",
+          "80000.000000"
+        ],
+        [
+          "25250.000000",
+          "80000.000000"
+        ]
+      ],
+      "profile": "room"
+    },
+    {
+      "code": "generic_values",
+      "expected": [
+        "-10250",
+        "20000.0"
+      ],
+      "observed": [
+        [
+          "-10250.000000",
+          "80000.000000"
+        ],
+        [
+          "-10250.000000",
+          "80000.000000"
+        ],
+        [
+          "-10250.000000",
+          "80000.000000"
+        ]
+      ],
+      "profile": "negative"
+    },
+    {
+      "code": "generic_values",
+      "expected": [
+        "1250000",
+        "85000.0"
+      ],
+      "observed": [
+        [
+          "1250000.000000",
+          "340000.000000"
+        ],
+        [
+          "1250000.000000",
+          "340000.000000"
+        ],
+        [
+          "1250000.000000",
+          "340000.000000"
+        ]
+      ],
+      "profile": "hot"
+    },
+    {
+      "code": "generic_values",
+      "expected": [
+        "-250000",
+        "-8062.5"
+      ],
+      "observed": [
+        [
+          "-250000.000000",
+          "-32250.000000"
+        ],
+        [
+          "-250000.000000",
+          "-32250.000000"
+        ],
+        [
+          "-250000.000000",
+          "-32250.000000"
+        ]
+      ],
+      "profile": "cold"
+    },
+    {
+      "code": "generic_values",
+      "expected": [
+        "25250",
+        "20000.0"
+      ],
+      "observed": [
+        [
+          "25250.000000",
+          "80000.000000"
+        ],
+        [
+          "25250.000000",
+          "80000.000000"
+        ],
+        [
+          "25250.000000",
+          "80000.000000"
+        ]
+      ],
+      "profile": "open"
+    },
+    {
+      "code": "generic_values",
+      "expected": [
+        "25250",
+        "20000.0"
+      ],
+      "observed": [
+        [
+          "25250.000000",
+          "80000.000000"
+        ],
+        [
+          "25250.000000",
+          "80000.000000"
+        ],
+        [
+          "25250.000000",
+          "80000.000000"
+        ]
+      ],
+      "profile": "short_ground"
+    },
+    {
+      "code": "generic_values",
+      "expected": [
+        "25250",
+        "20000.0"
+      ],
+      "observed": [
+        [
+          "25250.000000",
+          "80000.000000"
+        ],
+        [
+          "25250.000000",
+          "80000.000000"
+        ],
+        [
+          "25250.000000",
+          "80000.000000"
+        ]
+      ],
+      "profile": "short_supply"
+    }
+  ],
+  "prediction_matched": false,
+  "schema": "max31855-linux-index-v1",
+  "source_manifest_sha256": "c22caa6f6c9a9b19a955cab396d20c1dd4e11f0294b5a7f434d8b7ee207bdf44",
+  "status": "execution verified; original numerical prediction partly disproved",
+  "verification": "max31855_linux_verification.json"
+}

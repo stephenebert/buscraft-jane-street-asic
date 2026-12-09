@@ -1,0 +1,78 @@
+{
+  "schema": "private-evidence-access-v1",
+  "source_parent_commit": "05335a76f2b8a1ce928e518782afbc4703371df4",
+  "status": "passed",
+  "repository": "stephenebert/protocol-emulator-submission",
+  "repositories": {
+    "protocol-emulator-submission": {
+      "private": true,
+      "visibility": "private",
+      "anonymous_http_status": 404
+    },
+    "protocol-emulator-asic": {
+      "private": true,
+      "visibility": "private",
+      "anonymous_http_status": 404
+    }
+  },
+  "release_tag": "hosted-flex-v3-38198023828-1",
+  "release_id": 410101400,
+  "release_url": "https://github.com/stephenebert/protocol-emulator-submission/releases/tag/hosted-flex-v3-38198023828-1",
+  "source_commit": "5e537ad857f2fd96554e14f0e3de3108ee21ecc8",
+  "run_id": 38198023828,
+  "change": "Hosted evidence changed from draft to published inside the private repository. No visibility or collaborator access changed.",
+  "draft_before": true,
+  "draft_after": false,
+  "asset_bytes_changed": false,
+  "assets": [
+    {
+      "id": 633007874,
+      "name": "hosted-evidence.tar.gz",
+      "size": 432454009,
+      "digest": "sha256:7996006a7a125c52e16a3b1d5a4e294614e8987707914278474609faf626a519"
+    },
+    {
+      "id": 633067228,
+      "name": "hosted-review-supplement.sha256",
+      "size": 95,
+      "digest": "sha256:fa8e58b6c1c4ded3c50df593d5bffccf7609cde6f339a8284f454a4ca769e8c9"
+    },
+    {
+      "id": 633067232,
+      "name": "hosted-review-supplement.zip",
+      "size": 3725095,
+      "digest": "sha256:a1219008e7d62b7b1b9ea6b095a42dfcb735eed8feab04532b75af3c661cf5be"
+    },
+    {
+      "id": 633007877,
+      "name": "run-receipt.json",
+      "size": 171624,
+      "digest": "sha256:a34091b2458366ce1e518770bc8db45d494ea5d4953124bda6d9ec17ce911146"
+    },
+    {
+      "id": 633007881,
+      "name": "SHA256SUMS",
+      "size": 172,
+      "digest": "sha256:a382c6b670bc9cf6c16748ca403595cce51fd79b346b7c3cba05de09fd53be5e"
+    },
+    {
+      "id": 632485231,
+      "name": "transport-probe.json",
+      "size": 460,
+      "digest": "sha256:fb14e37d846b45042826066c3e62c79db3411d6e31558c4586cd71c0d9b56645"
+    }
+  ],
+  "all_existing_release_assets_preserved": true,
+  "all_previous_tags_preserved": true,
+  "transport_only_probe_still_draft": true,
+  "frozen_engineering_release_unchanged": true,
+  "latest_submission_unchanged": "submission-2026-10-13-buscraft",
+  "submission_snapshot_commit": "05335a76f2b8a1ce928e518782afbc4703371df4",
+  "historical_draft_records_unchanged": true,
+  "access_verification": "Authenticated release metadata, unchanged asset IDs/sizes/GitHub digests, and fresh download/hash checks of run-receipt.json and SHA256SUMS. No fresh download of the unchanged large evidence archive.",
+  "actions_settings_unchanged": true,
+  "spending_limit_changed": false,
+  "new_collaborators_added": false,
+  "new_test_or_physical_build": false,
+  "verified_at": "2026-10-14T02:42:42.450605+00:00"
+}

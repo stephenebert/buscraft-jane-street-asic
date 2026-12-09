@@ -1,0 +1,251 @@
+{
+  "status": "passed",
+  "hardware_profile": "legacy-v1",
+  "engine": 0,
+  "report": [
+    {
+      "name": "timely_event_then_late_finish",
+      "loaded": {
+        "words_loaded": 64,
+        "board_identity_declared": "SIMULATED ETR SDK public-pin facade, no physical board",
+        "sdk_revision_declared": "d485c7a9986336024e35d790568fca33be1c5665",
+        "clock": "continuous_pwm",
+        "hardware_profile": "legacy-v1",
+        "engine": 0,
+        "frequency_hz": 20000000,
+        "program_word_count": 64,
+        "program_sha256": "fee215578348fae1cc5ee0c1db98191991fe86dcd283ac923ccabd2405106e04"
+      },
+      "arm": {
+        "state": "armed",
+        "frequency_hz": 20000000,
+        "active_limit_us": 50000,
+        "status": 16,
+        "event_seen": false,
+        "board_identity": "SIMULATED ETR SDK public-pin facade, no physical board",
+        "sdk_revision": "d485c7a9986336024e35d790568fca33be1c5665",
+        "hardware_profile": "legacy-v1",
+        "engine": 0,
+        "program_word_count": 64,
+        "program_sha256": "fee215578348fae1cc5ee0c1db98191991fe86dcd283ac923ccabd2405106e04"
+      },
+      "event": {
+        "state": "armed",
+        "elapsed_us": 1549,
+        "event_seen": true,
+        "p2_high": true,
+        "status": 16,
+        "frequency_hz": 20000000,
+        "event_elapsed_us": 1549,
+        "event_status": 16,
+        "p2_high_observed": true
+      },
+      "final": {
+        "state": "complete",
+        "event_seen": true,
+        "stimulus_valid": true,
+        "frequency_hz": 20000000,
+        "active_limit_us": 50000,
+        "elapsed_us": 61550,
+        "post_event_status": 64,
+        "board_identity": "SIMULATED ETR SDK public-pin facade, no physical board",
+        "sdk_revision": "d485c7a9986336024e35d790568fca33be1c5665",
+        "hardware_profile": "legacy-v1",
+        "engine": 0,
+        "event_elapsed_us": 1549,
+        "event_status": 16,
+        "p2_high_observed": true,
+        "program_word_count": 64,
+        "program_sha256": "fee215578348fae1cc5ee0c1db98191991fe86dcd283ac923ccabd2405106e04"
+      },
+      "pins": {
+        "t_ps": 92564251000,
+        "clk": 0,
+        "rst_n": 0,
+        "ena": 1,
+        "ui_in": 1,
+        "uio_in": 48,
+        "uo_out": 0,
+        "uio_out": 0,
+        "uio_oe": 0,
+        "pwm": 0,
+        "edges": 1250503,
+        "pico_oe": 0
+      }
+    },
+    {
+      "name": "slow_host_no_event_watchdog",
+      "arm": {
+        "state": "armed",
+        "frequency_hz": 20000000,
+        "active_limit_us": 50000,
+        "status": 16,
+        "event_seen": false,
+        "board_identity": "SIMULATED ETR SDK public-pin facade, no physical board",
+        "sdk_revision": "d485c7a9986336024e35d790568fca33be1c5665",
+        "hardware_profile": "legacy-v1",
+        "engine": 0,
+        "program_word_count": 64,
+        "program_sha256": "fee215578348fae1cc5ee0c1db98191991fe86dcd283ac923ccabd2405106e04"
+      },
+      "before": {
+        "t_ps": 123584751000,
+        "clk": 0,
+        "rst_n": 1,
+        "ena": 1,
+        "ui_in": 1,
+        "uio_in": 54,
+        "uo_out": 16,
+        "uio_out": 0,
+        "uio_oe": 72,
+        "pwm": 1,
+        "edges": 1270151,
+        "pico_oe": 7
+      },
+      "expired": {
+        "t_ps": 183585251000,
+        "clk": 0,
+        "rst_n": 1,
+        "ena": 1,
+        "ui_in": 1,
+        "uio_in": 54,
+        "uo_out": 64,
+        "uio_out": 0,
+        "uio_oe": 8,
+        "pwm": 1,
+        "edges": 2470161,
+        "pico_oe": 7
+      },
+      "result": {
+        "state": "invalid",
+        "event_seen": false,
+        "error": "no timely P2 observation before 50 ms deadline"
+      },
+      "pins": {
+        "t_ps": 183588501000,
+        "clk": 0,
+        "rst_n": 0,
+        "ena": 1,
+        "ui_in": 1,
+        "uio_in": 48,
+        "uo_out": 0,
+        "uio_out": 0,
+        "uio_oe": 0,
+        "pwm": 0,
+        "edges": 2470201,
+        "pico_oe": 0
+      }
+    },
+    {
+      "name": "changed_frequency_rejected",
+      "error": "continuous clock/reset ownership changed"
+    },
+    {
+      "name": "unloaded_arm_rejected_before_io"
+    },
+    {
+      "name": "continuous_ack_timeout",
+      "before": {
+        "t_ps": 244663001000,
+        "clk": 0,
+        "rst_n": 1,
+        "ena": 1,
+        "ui_in": 0,
+        "uio_in": 48,
+        "uo_out": 0,
+        "uio_out": 16,
+        "uio_oe": 8,
+        "pwm": 1,
+        "edges": 2490147,
+        "pico_oe": 7
+      },
+      "after": {
+        "t_ps": 245670501000,
+        "clk": 0,
+        "rst_n": 0,
+        "ena": 1,
+        "ui_in": 0,
+        "uio_in": 48,
+        "uo_out": 0,
+        "uio_out": 0,
+        "uio_oe": 0,
+        "pwm": 0,
+        "edges": 2510272,
+        "pico_oe": 0
+      },
+      "error": "loader failed: ACK timeout with continuous clock; cleanup errors: []"
+    },
+    {
+      "name": "json_arm_then_local_monitor_then_finish",
+      "responses": [
+        {
+          "id": 1,
+          "ok": true,
+          "result": {
+            "state": "loaded",
+            "hardware_profile": "legacy-v1",
+            "engine": 0,
+            "board_identity": "SIMULATED ETR SDK public-pin facade, no physical board",
+            "sdk_revision": "d485c7a9986336024e35d790568fca33be1c5665",
+            "frequency_hz": 20000000,
+            "program_word_count": 64,
+            "program_sha256": "fee215578348fae1cc5ee0c1db98191991fe86dcd283ac923ccabd2405106e04"
+          }
+        },
+        {
+          "id": 2,
+          "ok": true,
+          "result": {
+            "state": "armed",
+            "frequency_hz": 20000000,
+            "active_limit_us": 50000,
+            "status": 16,
+            "event_seen": false,
+            "board_identity": "SIMULATED ETR SDK public-pin facade, no physical board",
+            "sdk_revision": "d485c7a9986336024e35d790568fca33be1c5665",
+            "hardware_profile": "legacy-v1",
+            "engine": 0,
+            "program_word_count": 64,
+            "program_sha256": "fee215578348fae1cc5ee0c1db98191991fe86dcd283ac923ccabd2405106e04"
+          }
+        },
+        {
+          "id": 3,
+          "ok": true,
+          "result": {
+            "state": "complete",
+            "event_seen": true,
+            "stimulus_valid": true,
+            "frequency_hz": 20000000,
+            "active_limit_us": 50000,
+            "elapsed_us": 1550,
+            "post_event_status": 16,
+            "board_identity": "SIMULATED ETR SDK public-pin facade, no physical board",
+            "sdk_revision": "d485c7a9986336024e35d790568fca33be1c5665",
+            "hardware_profile": "legacy-v1",
+            "engine": 0,
+            "event_elapsed_us": 1549,
+            "event_status": 16,
+            "p2_high_observed": true,
+            "program_word_count": 64,
+            "program_sha256": "fee215578348fae1cc5ee0c1db98191991fe86dcd283ac923ccabd2405106e04"
+          }
+        }
+      ],
+      "pins": {
+        "t_ps": 278236501000,
+        "clk": 0,
+        "rst_n": 0,
+        "ena": 1,
+        "ui_in": 1,
+        "uio_in": 32,
+        "uo_out": 0,
+        "uio_out": 0,
+        "uio_oe": 0,
+        "pwm": 0,
+        "edges": 2560770,
+        "pico_oe": 0
+      }
+    }
+  ]
+}

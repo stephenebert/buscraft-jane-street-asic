@@ -1,0 +1,83 @@
+{
+  "schema": "recoverable-trigger-reviewer-release-v1",
+  "status": "completed",
+  "completed_at_utc": "2026-10-04T05:51:50.434699+00:00",
+  "claim": "The 61-word recoverable trigger is the lead reproducible reviewer demo; unchanged routed circuit observations match corrected RTL.",
+  "tested_revision": "a99187d64d43eeae38cd0bee14f08e91c2047690",
+  "release_revision": "fd22e909d8e1ff8bda733e8d72ebe6ae27a2c52a",
+  "runtime_inputs_unchanged_in_documentation_followup": true,
+  "reviewer": {
+    "demonstrations": 6,
+    "recognition_cases": 112,
+    "native_driver_cases": 84,
+    "decoded_register_reads": 336,
+    "report": {
+      "path": "build/reviewer-robust-release-01/evidence/reviewer/result/report.json",
+      "sha256": "61e803f8b7fb71f4bf0465e1017bcba2c779054d8db083e6a11d5f9b6cdd3d53"
+    },
+    "independent_audit": {
+      "path": "build/reviewer-robust-release-01/evidence/audits/package-audit.json",
+      "sha256": "ac2124686d80a698b22aa80d9479a87dd29bc58a0b35637e0da1d8ada31c75da"
+    },
+    "prior_trace_files_byte_identical": 59,
+    "prior_trace_inventory_includes_negative_controls": true
+  },
+  "routed": {
+    "cases": 84,
+    "observations_byte_identical_to_rtl": true,
+    "observations_sha256": "bc770f7273ba92be77dd05ee77837b98ba1302389955b43996891fedff4acb88",
+    "netlist_sha256": "54b9607839f302b6cd075b8f638a54decf3c5d0062532b8bc0339e8d1264ec30",
+    "compiled_inputs": 5,
+    "behavioral_asic_compiled": false,
+    "sdf": false,
+    "independent_audit": {
+      "path": "build/reviewer-robust-release-01/evidence/audits/mapped-audit.json",
+      "sha256": "30508c58b9f93aeb311f0d7b0c736a3a7d458577299b9dcba0b5b0e518ecf9dd"
+    }
+  },
+  "release": {
+    "directory": "build/reviewer-robust-release-01",
+    "archive": "build/reviewer-robust-release-01.tar.gz",
+    "archive_sha256": "975055530a6df792ab47774fc43ad3b74c2035ea1e7716acab445d89336b15d8",
+    "archive_bytes": 53850142,
+    "archive_members_verified": 1610,
+    "manifest": {
+      "path": "build/reviewer-robust-release-01/MANIFEST.json",
+      "sha256": "882dfe97b7d9d93d71f9631bda886ab82be80e2ce87d312d0f9b427affb42c9d"
+    },
+    "guide": {
+      "path": "build/reviewer-robust-release-01/RELEASE.md",
+      "sha256": "7cbeff85951dbc57456859b9ed95172924a7b9a9aa1851612f6a566331c9e1fd"
+    },
+    "archive_verification": {
+      "path": "build/reviewer-robust-release-check-01/archive-verification.json",
+      "sha256": "894b78c0fe8faff060e80ca95751903e3d336e2cc74a0a158c909486892925c2"
+    },
+    "source_bundle": {
+      "path": "build/reviewer-robust-release-01/source.bundle",
+      "sha256": "d9e2175aafcafbf76c8ddbff04d4f9902e0a53aacd1f5b00eb4d5e100217a8f6"
+    },
+    "relocated_export_audit": {
+      "path": "build/reviewer-robust-release-01/evidence/bundle-check/export-reaudit.json",
+      "sha256": "ac2124686d80a698b22aa80d9479a87dd29bc58a0b35637e0da1d8ada31c75da"
+    }
+  },
+  "checks": {
+    "unit_tests": 33,
+    "viewer_checks": 11,
+    "html_links": 104,
+    "mapped_corruption_controls": 11,
+    "reviewer_artifact_controls": 10,
+    "runtime_unit_controls": 3
+  },
+  "preservation": {
+    "path": "build/reviewer-robust-release-01/evidence/preservation.json",
+    "sha256": "b5652f80eddc9d0933e0f715cd9209ca76a1bf03f1de8150e7e5338a5b20eb84"
+  },
+  "limits": [
+    "Prescribed isolated-prefix/idle-handoff fixture with unchanged bounded behavioral peer and native C shims; not complete Linux kernel.",
+    "Zero-delay routedFUNCTIONAL/SIM replay, no new physical flow, analog board or manufactured-silicon validation.",
+    "Prior capable-baseline comparison remains an outcome tie; no overall superiority or award probability established."
+  ],
+  "publication": "No repository publication, push or submission performed; local private release only"
+}

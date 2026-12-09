@@ -1,0 +1,86 @@
+{
+  "schema": "identity-production-adapters-v1",
+  "status": "failed",
+  "sources": {
+    "src/flex_core.v": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5",
+    "src/flex_loader.v": "6767da25c2a206116e5a3894d1fddc0edfca32e678a60ac2886901ccc2e3e117",
+    "src/flex_top.v": "5b23fa519bdc061b959e2396bd9f692ce8db9b7269a8c497ba1487e496d4192f",
+    "demo/asic-startup/startup.py": "915bacdadbeb457017a4f452711fbe5c969a00a83d96fe44b1e2180e7c0399fe",
+    "demo/asic-bringup/loader.py": "3b82675d177879a681b7ebc407eaf8c3ad202f9a77963c4115fbdde079758a78",
+    "demo/asic-bringup/continuous.py": "0999071321d828f2de28a0c0b82e5cc6f60b5d05821790ba2a94e82083c080f9",
+    "demo/asic-bringup/clock_profiles.py": "38ce04033e4916c60755e4d5344f3f1db7f58e064854b68fc10c9913a0cb92c3",
+    "demo/asic-bringup/diagnostic_host.py": "85f45fc4b937114dbc3defea477f5cc28a3a1d59a77e55a4a2df8c8286430a17",
+    "demo/asic-bringup/flex_host.py": "6cae2b8b1718c243f259a4269f31d7a76fd6589bad7b070f5c830e50504f8a0d",
+    "demo/asic-bringup/routing_host.py": "71fa9dba2ad3a6625b4809dfbada7e466a4ee0cb0aeb8460bebb543780967f58",
+    "experiments/linux_host_bridge/host.py": "38450e1b9a1b4ac423c83ef2ba3551877989109a95384f2e788cd86fb4d955ee",
+    "experiments/identity_adapters/client.py": "d3da600752c03841e567a7b6608c8f5abd9343fc315bd43510ecbe00033b8c2c",
+    "experiments/identity_adapters/bridge.v": "296e8ba9fa0d5a8fae3b29cad54ad49636d408daca86e6237aa69d3232238d27",
+    "experiments/identity_adapters/run.py": "4ee29b757c7d1e1c1e75006349f8706c3fbcaae60219a4a0430233b4bd5ce31e",
+    "experiments/identity_adapters/PLAN.md": "8baefe38b72c52ebf8dd5850d083a79c648ac0e20313f3244c4bb22e0dc159d0",
+    "test/test_controller_diagnostic.py": "ca9ab115e3fef8893bd2c5157788d81cdfe58b48755a83859e4a74e4988a18c0",
+    "test/test_linux_host_diagnostic.py": "4ff8c400efded645a5e0297b80e07c758c083ecaadc7d6a66e59e748e97675a9"
+  },
+  "tools": {
+    "iverilog": "8de905f21f15a875807196b7bd7a29dfc6f5250aa90696e40850370da1677ffd",
+    "vvp": "0be7cf5374b78d3e8c8044338b3a2b4998f66c07cf8f6075e623b1e0001f596d"
+  },
+  "scope": "Actual production board adapter methods with SDK-shaped facade and public-pin RTL. No SDK internals, physical board, electrical, wall-clock upload latency or PWM qualification.",
+  "baseline_sources": {
+    "flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+    "flex_core.v": "ac574a7a398fe23e1d275e266706a111628ce7dc7665e4f739ff42d31acedb39",
+    "flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46"
+  },
+  "cpython": {
+    "status": "passed",
+    "cases": [
+      "manual_verified_engine0_3_words",
+      "manual_verified_engine1_128_words",
+      "paused_readback_refused",
+      "clear_invalidates_start_authorization",
+      "corrupt_upload_refused_peer_preserved_then_explicit_close",
+      "ownership_loss_releases_without_global_reset",
+      "continuous_reset_handover_verified_arm_event_finish",
+      "continuous_peer_corruption_never_starts"
+    ],
+    "initial_free": null,
+    "final_free": null,
+    "stats": {
+      "starts": 5,
+      "writes": 300,
+      "corruptions": 2
+    },
+    "command": [
+      "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+      "-u",
+      "experiments/identity_adapters/client.py"
+    ],
+    "elapsed_seconds": 8.317473334
+  },
+  "baseline": {
+    "status": "passed",
+    "cases": [
+      "old_hardware_refused_before_writes",
+      "explicit_legacy_upload_starts"
+    ],
+    "initial_free": null,
+    "final_free": null,
+    "stats": {
+      "starts": 1,
+      "writes": 7,
+      "corruptions": 0
+    },
+    "command": [
+      "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+      "-u",
+      "experiments/identity_adapters/client.py",
+      "old"
+    ],
+    "elapsed_seconds": 0.053491625000001264
+  },
+  "micropython_runtime": {
+    "image": "sha256:98961383f16613376b697650e444095510b8b00dfe95179e8ab6a314991ebe8b",
+    "binary_sha256": "289fea435e23c025598b4983ea19d2962a0cdab916d853b8ddeb1cf0c03dd9d8",
+    "heap_bytes": 131072
+  },
+  "error": "RuntimeError('adapter client exited before result: 1')"
+}

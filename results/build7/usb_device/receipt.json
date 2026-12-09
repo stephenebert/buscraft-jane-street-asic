@@ -1,0 +1,241 @@
+{
+  "clock_hz": 50000000,
+  "images": [
+    {
+      "sha256": "3e97cf8d9613805d3c04671c13188b9ac1164745bdfe4c50a275dd675bb01a2b",
+      "words": 176
+    },
+    {
+      "sha256": "dc2a294e93b009fa3d1d3964c424aa8bdbe3a44b9c3eaf889bcf96d93e294aa6",
+      "words": 252
+    },
+    {
+      "sha256": "5b29594a3910aaa275c617d9146516a2a21d0ff27d64a99bced14b0cdf0de258",
+      "words": 193
+    },
+    {
+      "sha256": "e8b87c9ca2ac82981109300fe483f540c7b9012572c178b1e9b7501ac486c3a6",
+      "words": 495
+    }
+  ],
+  "netlist": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "pairs": {
+    "aligned": {
+      "identical_csv": true,
+      "rows": 8037,
+      "shifted_rows": 0
+    },
+    "check": {
+      "identical_csv": false,
+      "rows": 10607,
+      "shifted_rows": 1020
+    },
+    "guest": {
+      "identical_csv": false,
+      "rows": 8037,
+      "shifted_rows": 880
+    },
+    "sample": {
+      "identical_csv": true,
+      "rows": 3318,
+      "shifted_rows": 0
+    }
+  },
+  "sessions": {
+    "aligned-gates": {
+      "annotations": 410,
+      "bad_checksums": [],
+      "device_replies": 23,
+      "guest_controls": [
+        "address",
+        "device length",
+        "completion status",
+        "kernel descriptor",
+        "configuration",
+        "speed",
+        "lsusb",
+        "guest timeout",
+        "local address hidden",
+        "changed reply",
+        "changed relay"
+      ],
+      "max_grid_error_ps": 20000,
+      "packets": 69,
+      "sha256": "31a4f4d854145f4f63c398a6f3e25d787af97330d93912330a991d05c1904342",
+      "turnaround_ps": [
+        1863333,
+        2616667
+      ]
+    },
+    "aligned-rtl": {
+      "annotations": 410,
+      "bad_checksums": [],
+      "device_replies": 23,
+      "guest_controls": [
+        "address",
+        "device length",
+        "completion status",
+        "kernel descriptor",
+        "configuration",
+        "speed",
+        "lsusb",
+        "guest timeout",
+        "local address hidden",
+        "changed reply",
+        "changed relay"
+      ],
+      "max_grid_error_ps": 20000,
+      "packets": 69,
+      "sha256": "31a4f4d854145f4f63c398a6f3e25d787af97330d93912330a991d05c1904342",
+      "turnaround_ps": [
+        1863333,
+        2616667
+      ]
+    },
+    "check-gates": {
+      "annotations": 536,
+      "bad_checksums": [
+        6,
+        9
+      ],
+      "device_replies": 24,
+      "max_grid_error_ps": 20000,
+      "packets": 83,
+      "sha256": "6f06b4f4f92074c49d889a430bda5f19e98e439957da924d866c2d924b977517",
+      "turnaround_ps": [
+        1886666,
+        2633334
+      ]
+    },
+    "check-rtl": {
+      "annotations": 536,
+      "bad_checksums": [
+        6,
+        9
+      ],
+      "device_replies": 24,
+      "max_grid_error_ps": 20000,
+      "packets": 83,
+      "sha256": "cb89ded7e891057a86c6fca10ad4589dc34aeed16986b81d742a89444cae5f19",
+      "turnaround_ps": [
+        1886666,
+        2633334
+      ]
+    },
+    "guest-gates": {
+      "annotations": 410,
+      "bad_checksums": [],
+      "device_replies": 23,
+      "guest_controls": [
+        "address",
+        "device length",
+        "completion status",
+        "kernel descriptor",
+        "configuration",
+        "speed",
+        "lsusb",
+        "guest timeout",
+        "local address hidden",
+        "changed reply",
+        "changed relay"
+      ],
+      "max_grid_error_ps": 20000,
+      "packets": 69,
+      "sha256": "20d7a13a197836b6384573c98e43d229aceee413bcd0d3fac8e379c1e38f92b3",
+      "turnaround_ps": [
+        1886666,
+        2633334
+      ]
+    },
+    "guest-rtl": {
+      "annotations": 410,
+      "bad_checksums": [],
+      "device_replies": 23,
+      "guest_controls": [
+        "address",
+        "device length",
+        "completion status",
+        "kernel descriptor",
+        "configuration",
+        "speed",
+        "lsusb",
+        "guest timeout",
+        "local address hidden",
+        "changed reply",
+        "changed relay"
+      ],
+      "max_grid_error_ps": 20000,
+      "packets": 69,
+      "sha256": "bf44a7389222db685b99611b81b15a1f16ec942cfedce8fc6ae534c981eab6c5",
+      "turnaround_ps": [
+        1886666,
+        2633334
+      ]
+    },
+    "guest-slow": {
+      "annotations": 410,
+      "bad_checksums": [],
+      "device_replies": 23,
+      "guest_controls": [
+        "address",
+        "device length",
+        "completion status",
+        "kernel descriptor",
+        "configuration",
+        "speed",
+        "lsusb",
+        "guest timeout",
+        "local address hidden",
+        "changed reply",
+        "changed relay"
+      ],
+      "max_grid_error_ps": 19680,
+      "packets": 69,
+      "sha256": "92f72185829b48125f7cba9385d263ae46df70878128b0ebfdc65c86faf653b7",
+      "turnaround_ps": [
+        1886566,
+        2633234
+      ]
+    },
+    "sample-gates": {
+      "annotations": 168,
+      "bad_checksums": [],
+      "packets": 16,
+      "sha256": "70469e0e4a8b9d81b36e7372ff307363a710cce2c0755b173c9b31aff201f631"
+    },
+    "sample-rtl": {
+      "annotations": 168,
+      "bad_checksums": [],
+      "packets": 16,
+      "sha256": "70469e0e4a8b9d81b36e7372ff307363a710cce2c0755b173c9b31aff201f631"
+    }
+  },
+  "slow_view": {
+    "adapted": "d3fbc243a56fc5dad3b27919e1625870a8b2b137a16eb11ef0c407bcdeb048d7",
+    "arcs": {
+      "INTERCONNECT": 62854,
+      "IOPATH": 87969
+    },
+    "omitted_macro_checks": [
+      266,
+      266,
+      266,
+      266,
+      266
+    ],
+    "original": "8e623712a5d5d0195eeeb3ddb32a6b1ccab7752da13a0eeae891c4d17638a9ef",
+    "skipped_sections": 3044
+  },
+  "sources": {
+    "audit.py": "a3358ddd72764ad115f69d9049cfbb33d528b4ffab475b000d7027e66edb61cd",
+    "bench.py": "3571774d61a18a5c98c7ee25c51d0885fe2e19d36ba42062feb91eb1bc9fe195",
+    "check.py": "bb3fe3081b9528f8c2e0b9ad09dfd9f2a0d91a61f773d6ae07f98dd5c49d6f64",
+    "endpoint.py": "0d5bf8fa1cd0f3f552e57795373ef5641d21cd59435030674b7c201bf534fc2d",
+    "host.py": "9299739b7380325d5e9c8470ad7b56aee4fac13d3da0f409e487fed140356fe1",
+    "sampler.py": "37b6df100c5567dfd0b7bc6c279cad4e5d3860bdcdd501e57d3a7baf07f7e6a0",
+    "transmit.py": "52b69d9e51d7574555d671295ccb50e0d6b229dd869b6bb2158b9be010152183",
+    "usb_tb.sv": "9c214b32241a9e55334042ec538b28973ac61c22befb14edd26426a63ec86d3c",
+    "wire.py": "b0625fd8682b7ae5caaeae2ac264c79ac48a0b55b56f6539fc99af1a51813311"
+  },
+  "zip_sha256": "baec30153c2bb87f410b0bb068df752f4a04636124aab97c1297ab00bb84789f"
+}

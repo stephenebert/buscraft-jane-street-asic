@@ -1,0 +1,645 @@
+{
+  "schema": "mcp23017-short-pulse-linux-plan-v1",
+  "status": "declared_before_new_DUT_execution",
+  "declared_utc": "2026-10-10T20:05:56Z",
+  "source_release_commit": "77a9b51b567452cd4cc8b4399906e92a78171d80",
+  "preserved_flex_v3_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "question": "Does a rising-only Linux GPIO consumer receive one finite pulse after its level has returned low, and can the existing programmable chip place that pulse while its peer engine continues UART?",
+  "kernel_base": "50bdc4d44110acb5f45670227b16b9fbbaf08527",
+  "source_variants": {
+    "old": "50bdc4d44110acb5f45670227b16b9fbbaf08527",
+    "complete_fix": "884af72c90016cfccd5717439c86b48702cbf184"
+  },
+  "driver_source_sha256": {
+    "old": "2169d84cd90e4c9278962098188886a198b220aad6e74e9ae0cd970e2124c6e3",
+    "complete_fix": "a97d31530c474c17ee28d983740322c5c357e5a58be8bd2ed3bf30574004b884"
+  },
+  "prior_information": "The old persistent-input race and its 10us/1300us positions are already characterized. The retained race-window-run-02 register schedule informed these predictions. This is source-guided extension, not blinded discovery.",
+  "fresh_guest_per_case": true,
+  "declared_boot_count": 20,
+  "case_count_per_driver": 10,
+  "core_clock_hz": 20000000,
+  "bus_half_period_core_cycles": 100,
+  "source_phase_ns": 0,
+  "hardware_profile": "flex-v3",
+  "engine": 1,
+  "pin_mapping": [
+    6,
+    4,
+    1,
+    7
+  ],
+  "writable_mask": 4,
+  "peer_uart": {
+    "engine": 0,
+    "pin_mapping": [
+      3,
+      0,
+      2,
+      5
+    ],
+    "writable_mask": 1,
+    "period_clocks": 128,
+    "payload": "IRQ READY\r\n",
+    "requirement": "Independently decode complete UART frames and compare public output/OE timing with isolated execution using the same loaded program and start anchor. Retain partial final frames as partial, not decoded successes."
+  },
+  "input": "GPA0 is driven only by selected-engine logical P2 after a common first-INTF-read prefix. A finite pulse rises once and falls once after the fixed programmed width. Persistent and no-event controls are duplicated at both declared positions; they are not four different electrical event types.",
+  "device_configuration": {
+    "i2c_address": 32,
+    "bank": 0,
+    "sequential": true,
+    "iodir": 32639,
+    "olat": 0,
+    "iocon": 8,
+    "gpinten": 1,
+    "intcon": 0,
+    "capture_seed": 0,
+    "userspace_edge_request": "GPIOEVENT_REQUEST_RISING_EDGE"
+  },
+  "measurement_fixture": {
+    "initial_service": "Separate modeled shared-line source invokes real kernel threaded dispatch; no driver selector or predicted outcome enters the peripheral.",
+    "unmask_counter": "Counter observed before ARM and compared after ARM; initial completion excludes probe-time unmasking.",
+    "idle_query_count": 1000,
+    "idle_query_core_cycles": 100,
+    "idle_query_total_us": 5000,
+    "query_start": "After first parent IRQ completion and outside broker_busy. No loader command or host GPA0 transition occurs after arming.",
+    "completion": "All 1000 queries plus existing 1500 ms guest quiet interval; ordinary GPIO-value ioctl must complete or retain its 10 s bounded block and stack.",
+    "horizon": "5000us explicit idle exceeds the latest scheduled falling edge at 3300 us plus the 2 us recognition allowance, even ignoring simulated time added by bus transactions. Subsequent real IRQ services advance further bus clocks and must settle before completion.",
+    "guest_change": "Experiment-local copy of race_window/guest.c changes only query budget 300 to 1000; compiled with existing linux_physical_profile/outputs.c wrapper. Kernel fixture and upstream driver sources remain unchanged.",
+    "timing_limit": "Linux CPU execution and IPC do not advance ASIC simulation time. Declared transfers and explicit query idles do. This is not calibrated real-time Linux scheduling."
+  },
+  "model_assumptions": [
+    "An interrupt captures the first port value; pending state survives a return to the initial input level until a relevant read clears it. Further transitions while pending do not overwrite capture.",
+    "After read-clear, a later opposite level can cause another interrupt and capture 0. Rising-only userspace registration does not prevent this hardware falling-transition interrupt.",
+    "The existing digital peer samples each entire register byte at transmission start, clears at the terminal data-bit falling edge, and resets its comparison baseline to current input then. These aperture/baseline instants are explicit model choices; exact-boundary silicon behavior is outside scope.",
+    "Only GPA0 changes. No bounce train, multiple simultaneous inputs, electrical filtering, propagation delay, asynchronous metastability or pad timing is modeled.",
+    "GPA7/GPB7 remain configured output-low by actual kernel GPIO requests."
+  ],
+  "source_grounded_prediction": [
+    "Both pinned drivers compute gpio_set from the later MCP_GPIO read. Their rising-event predicate requires gpio_set even when intcap_changed is true; a captured high followed by a low GPIO sample therefore does not dispatch a rising child IRQ.",
+    "The old driver checks initial INTF==0 only after capture and GPIO reads. At 10 us its initial zero-flag service consumes the rise and updates cached_gpio; neither a later falling-only service nor that first return should produce a rising notification.",
+    "The complete repair moves the zero-flag decision before destructive reads and uses goto unlock. Its later service can observe the pending rise; delivery still requires the level to remain high until its GPIO snapshot.",
+    "50 us and 1200 us pulses are predicted to return low before the relevant GPIO snapshot in every variant/position. They produce 0 rising notifications even with a retained high capture.",
+    "2000 us and persistent inputs are predicted to yield 1 notification except old-driver10 us cases, which remain 0. Falling edges may add parent IRQ services, but must not add rising notifications.",
+    "Every case should finish its ordinary GPIO-value read and end with pending 0. Finite/no-event inputs end low; persistent inputs end high. Capture histories remain independently observable."
+  ],
+  "cases": [
+    {
+      "id": "delay_0010us_pulse_0050us",
+      "condition": "late",
+      "position": "initial_intfa_data",
+      "delay_us": 10,
+      "delay_clocks": 200,
+      "output_mode": "pulse",
+      "pulse_width_us": 50,
+      "pulse_width_clocks": 1000,
+      "expected_rising_edges": 1,
+      "expected_falling_edges": 1,
+      "expected_first_intfa": 0,
+      "all_driver_placement_constraints": {
+        "anchor": "first service INTFA snapshot, coincident with read-address ACK falling edge",
+        "minimum_delta_ps": 10000000,
+        "maximum_delta_ps": 12000000
+      },
+      "old_placement_constraints": {
+        "strictly_after": "first_intfa_snapshot",
+        "strictly_before": "first_intfa_terminal_fall"
+      },
+      "pulse_duration_contract": "The independently decoded falling-minus-rising timestamp must equal pulse_width_clocks*50000 ps exactly.",
+      "expected": {
+        "old": {
+          "notifications": 0,
+          "event_ids": 0,
+          "post_read_done": true,
+          "mutex_blocked": false,
+          "pending": 0,
+          "final_capture": 1,
+          "final_gpio": 0,
+          "capture_sequence": [
+            1
+          ]
+        },
+        "complete_fix": {
+          "notifications": 0,
+          "event_ids": 0,
+          "post_read_done": true,
+          "mutex_blocked": false,
+          "pending": 0,
+          "final_capture": 1,
+          "final_gpio": 0,
+          "capture_sequence": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "delay_0010us_pulse_1200us",
+      "condition": "late",
+      "position": "initial_intfa_data",
+      "delay_us": 10,
+      "delay_clocks": 200,
+      "output_mode": "pulse",
+      "pulse_width_us": 1200,
+      "pulse_width_clocks": 24000,
+      "expected_rising_edges": 1,
+      "expected_falling_edges": 1,
+      "expected_first_intfa": 0,
+      "all_driver_placement_constraints": {
+        "anchor": "first service INTFA snapshot, coincident with read-address ACK falling edge",
+        "minimum_delta_ps": 10000000,
+        "maximum_delta_ps": 12000000
+      },
+      "old_placement_constraints": {
+        "strictly_after": "first_intfa_snapshot",
+        "strictly_before": "first_intfa_terminal_fall"
+      },
+      "pulse_duration_contract": "The independently decoded falling-minus-rising timestamp must equal pulse_width_clocks*50000 ps exactly.",
+      "expected": {
+        "old": {
+          "notifications": 0,
+          "event_ids": 0,
+          "post_read_done": true,
+          "mutex_blocked": false,
+          "pending": 0,
+          "final_capture": 0,
+          "final_gpio": 0,
+          "capture_sequence": [
+            1,
+            0
+          ]
+        },
+        "complete_fix": {
+          "notifications": 0,
+          "event_ids": 0,
+          "post_read_done": true,
+          "mutex_blocked": false,
+          "pending": 0,
+          "final_capture": 0,
+          "final_gpio": 0,
+          "capture_sequence": [
+            1,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "delay_0010us_pulse_2000us",
+      "condition": "late",
+      "position": "initial_intfa_data",
+      "delay_us": 10,
+      "delay_clocks": 200,
+      "output_mode": "pulse",
+      "pulse_width_us": 2000,
+      "pulse_width_clocks": 40000,
+      "expected_rising_edges": 1,
+      "expected_falling_edges": 1,
+      "expected_first_intfa": 0,
+      "all_driver_placement_constraints": {
+        "anchor": "first service INTFA snapshot, coincident with read-address ACK falling edge",
+        "minimum_delta_ps": 10000000,
+        "maximum_delta_ps": 12000000
+      },
+      "old_placement_constraints": {
+        "strictly_after": "first_intfa_snapshot",
+        "strictly_before": "first_intfa_terminal_fall"
+      },
+      "pulse_duration_contract": "The independently decoded falling-minus-rising timestamp must equal pulse_width_clocks*50000 ps exactly.",
+      "expected": {
+        "old": {
+          "notifications": 0,
+          "event_ids": 0,
+          "post_read_done": true,
+          "mutex_blocked": false,
+          "pending": 0,
+          "final_capture": 0,
+          "final_gpio": 0,
+          "capture_sequence": [
+            1,
+            0
+          ]
+        },
+        "complete_fix": {
+          "notifications": 1,
+          "event_ids": 2,
+          "post_read_done": true,
+          "mutex_blocked": false,
+          "pending": 0,
+          "final_capture": 0,
+          "final_gpio": 0,
+          "capture_sequence": [
+            1,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "delay_0010us_persistent",
+      "condition": "late",
+      "position": "initial_intfa_data",
+      "delay_us": 10,
+      "delay_clocks": 200,
+      "output_mode": "persistent",
+      "pulse_width_us": null,
+      "pulse_width_clocks": null,
+      "expected_rising_edges": 1,
+      "expected_falling_edges": 0,
+      "expected_first_intfa": 0,
+      "all_driver_placement_constraints": {
+        "anchor": "first service INTFA snapshot, coincident with read-address ACK falling edge",
+        "minimum_delta_ps": 10000000,
+        "maximum_delta_ps": 12000000
+      },
+      "old_placement_constraints": {
+        "strictly_after": "first_intfa_snapshot",
+        "strictly_before": "first_intfa_terminal_fall"
+      },
+      "pulse_duration_contract": null,
+      "expected": {
+        "old": {
+          "notifications": 0,
+          "event_ids": 0,
+          "post_read_done": true,
+          "mutex_blocked": false,
+          "pending": 0,
+          "final_capture": 1,
+          "final_gpio": 1,
+          "capture_sequence": [
+            1
+          ]
+        },
+        "complete_fix": {
+          "notifications": 1,
+          "event_ids": 2,
+          "post_read_done": true,
+          "mutex_blocked": false,
+          "pending": 0,
+          "final_capture": 1,
+          "final_gpio": 1,
+          "capture_sequence": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "delay_0010us_none",
+      "condition": "late",
+      "position": "initial_intfa_data",
+      "delay_us": 10,
+      "delay_clocks": 200,
+      "output_mode": "none",
+      "pulse_width_us": null,
+      "pulse_width_clocks": null,
+      "expected_rising_edges": 0,
+      "expected_falling_edges": 0,
+      "expected_first_intfa": 0,
+      "all_driver_placement_constraints": {
+        "anchor": "first service INTFA snapshot, coincident with read-address ACK falling edge",
+        "minimum_delta_ps": 10000000,
+        "maximum_delta_ps": 12000000
+      },
+      "old_placement_constraints": {
+        "strictly_after": "first_intfa_snapshot",
+        "strictly_before": "first_intfa_terminal_fall"
+      },
+      "pulse_duration_contract": null,
+      "expected": {
+        "old": {
+          "notifications": 0,
+          "event_ids": 0,
+          "post_read_done": true,
+          "mutex_blocked": false,
+          "pending": 0,
+          "final_capture": 0,
+          "final_gpio": 0,
+          "capture_sequence": []
+        },
+        "complete_fix": {
+          "notifications": 0,
+          "event_ids": 0,
+          "post_read_done": true,
+          "mutex_blocked": false,
+          "pending": 0,
+          "final_capture": 0,
+          "final_gpio": 0,
+          "capture_sequence": []
+        }
+      }
+    },
+    {
+      "id": "delay_1300us_pulse_0050us",
+      "condition": "late",
+      "position": "after_old_initial_gpio_transfer",
+      "delay_us": 1300,
+      "delay_clocks": 26000,
+      "output_mode": "pulse",
+      "pulse_width_us": 50,
+      "pulse_width_clocks": 1000,
+      "expected_rising_edges": 1,
+      "expected_falling_edges": 1,
+      "expected_first_intfa": 0,
+      "all_driver_placement_constraints": {
+        "anchor": "first service INTFA snapshot, coincident with read-address ACK falling edge",
+        "minimum_delta_ps": 1300000000,
+        "maximum_delta_ps": 1302000000
+      },
+      "old_placement_constraints": {
+        "strictly_after": "first_gpio_transfer_end",
+        "strictly_before": null
+      },
+      "pulse_duration_contract": "The independently decoded falling-minus-rising timestamp must equal pulse_width_clocks*50000 ps exactly.",
+      "expected": {
+        "old": {
+          "notifications": 0,
+          "event_ids": 0,
+          "post_read_done": true,
+          "mutex_blocked": false,
+          "pending": 0,
+          "final_capture": 1,
+          "final_gpio": 0,
+          "capture_sequence": [
+            1
+          ]
+        },
+        "complete_fix": {
+          "notifications": 0,
+          "event_ids": 0,
+          "post_read_done": true,
+          "mutex_blocked": false,
+          "pending": 0,
+          "final_capture": 1,
+          "final_gpio": 0,
+          "capture_sequence": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "delay_1300us_pulse_1200us",
+      "condition": "late",
+      "position": "after_old_initial_gpio_transfer",
+      "delay_us": 1300,
+      "delay_clocks": 26000,
+      "output_mode": "pulse",
+      "pulse_width_us": 1200,
+      "pulse_width_clocks": 24000,
+      "expected_rising_edges": 1,
+      "expected_falling_edges": 1,
+      "expected_first_intfa": 0,
+      "all_driver_placement_constraints": {
+        "anchor": "first service INTFA snapshot, coincident with read-address ACK falling edge",
+        "minimum_delta_ps": 1300000000,
+        "maximum_delta_ps": 1302000000
+      },
+      "old_placement_constraints": {
+        "strictly_after": "first_gpio_transfer_end",
+        "strictly_before": null
+      },
+      "pulse_duration_contract": "The independently decoded falling-minus-rising timestamp must equal pulse_width_clocks*50000 ps exactly.",
+      "expected": {
+        "old": {
+          "notifications": 0,
+          "event_ids": 0,
+          "post_read_done": true,
+          "mutex_blocked": false,
+          "pending": 0,
+          "final_capture": 0,
+          "final_gpio": 0,
+          "capture_sequence": [
+            1,
+            0
+          ]
+        },
+        "complete_fix": {
+          "notifications": 0,
+          "event_ids": 0,
+          "post_read_done": true,
+          "mutex_blocked": false,
+          "pending": 0,
+          "final_capture": 0,
+          "final_gpio": 0,
+          "capture_sequence": [
+            1,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "delay_1300us_pulse_2000us",
+      "condition": "late",
+      "position": "after_old_initial_gpio_transfer",
+      "delay_us": 1300,
+      "delay_clocks": 26000,
+      "output_mode": "pulse",
+      "pulse_width_us": 2000,
+      "pulse_width_clocks": 40000,
+      "expected_rising_edges": 1,
+      "expected_falling_edges": 1,
+      "expected_first_intfa": 0,
+      "all_driver_placement_constraints": {
+        "anchor": "first service INTFA snapshot, coincident with read-address ACK falling edge",
+        "minimum_delta_ps": 1300000000,
+        "maximum_delta_ps": 1302000000
+      },
+      "old_placement_constraints": {
+        "strictly_after": "first_gpio_transfer_end",
+        "strictly_before": null
+      },
+      "pulse_duration_contract": "The independently decoded falling-minus-rising timestamp must equal pulse_width_clocks*50000 ps exactly.",
+      "expected": {
+        "old": {
+          "notifications": 1,
+          "event_ids": 2,
+          "post_read_done": true,
+          "mutex_blocked": false,
+          "pending": 0,
+          "final_capture": 0,
+          "final_gpio": 0,
+          "capture_sequence": [
+            1,
+            0
+          ]
+        },
+        "complete_fix": {
+          "notifications": 1,
+          "event_ids": 2,
+          "post_read_done": true,
+          "mutex_blocked": false,
+          "pending": 0,
+          "final_capture": 0,
+          "final_gpio": 0,
+          "capture_sequence": [
+            1,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "delay_1300us_persistent",
+      "condition": "late",
+      "position": "after_old_initial_gpio_transfer",
+      "delay_us": 1300,
+      "delay_clocks": 26000,
+      "output_mode": "persistent",
+      "pulse_width_us": null,
+      "pulse_width_clocks": null,
+      "expected_rising_edges": 1,
+      "expected_falling_edges": 0,
+      "expected_first_intfa": 0,
+      "all_driver_placement_constraints": {
+        "anchor": "first service INTFA snapshot, coincident with read-address ACK falling edge",
+        "minimum_delta_ps": 1300000000,
+        "maximum_delta_ps": 1302000000
+      },
+      "old_placement_constraints": {
+        "strictly_after": "first_gpio_transfer_end",
+        "strictly_before": null
+      },
+      "pulse_duration_contract": null,
+      "expected": {
+        "old": {
+          "notifications": 1,
+          "event_ids": 2,
+          "post_read_done": true,
+          "mutex_blocked": false,
+          "pending": 0,
+          "final_capture": 1,
+          "final_gpio": 1,
+          "capture_sequence": [
+            1
+          ]
+        },
+        "complete_fix": {
+          "notifications": 1,
+          "event_ids": 2,
+          "post_read_done": true,
+          "mutex_blocked": false,
+          "pending": 0,
+          "final_capture": 1,
+          "final_gpio": 1,
+          "capture_sequence": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "delay_1300us_none",
+      "condition": "late",
+      "position": "after_old_initial_gpio_transfer",
+      "delay_us": 1300,
+      "delay_clocks": 26000,
+      "output_mode": "none",
+      "pulse_width_us": null,
+      "pulse_width_clocks": null,
+      "expected_rising_edges": 0,
+      "expected_falling_edges": 0,
+      "expected_first_intfa": 0,
+      "all_driver_placement_constraints": {
+        "anchor": "first service INTFA snapshot, coincident with read-address ACK falling edge",
+        "minimum_delta_ps": 1300000000,
+        "maximum_delta_ps": 1302000000
+      },
+      "old_placement_constraints": {
+        "strictly_after": "first_gpio_transfer_end",
+        "strictly_before": null
+      },
+      "pulse_duration_contract": null,
+      "expected": {
+        "old": {
+          "notifications": 0,
+          "event_ids": 0,
+          "post_read_done": true,
+          "mutex_blocked": false,
+          "pending": 0,
+          "final_capture": 0,
+          "final_gpio": 0,
+          "capture_sequence": []
+        },
+        "complete_fix": {
+          "notifications": 0,
+          "event_ids": 0,
+          "post_read_done": true,
+          "mutex_blocked": false,
+          "pending": 0,
+          "final_capture": 0,
+          "final_gpio": 0,
+          "capture_sequence": []
+        }
+      }
+    }
+  ],
+  "qualification_required": [
+    "Freeze this plan, prediction notes, exact source/firmware/binary identities and runtime before any DUT execution; run each case in a fresh Linux guest.",
+    "Decode public SDA/SCL/event/IRQ and loader records independently. Verify initial INTFA 0, actual event placement, pulse width, output ownership and complete loaded firmware.",
+    "Reconstruct capture, pending, read-clear and baseline behavior from observed pins/register bytes. Confirm the retained capture sequence rather than assuming an event count from a label.",
+    "Record all parent services and falling-induced recapture. More than one parent IRQ is legitimate; do not mislabel a falling transition as duplicated rising notification.",
+    "Require all 1000 query records and all expected falling edges before final completion. Confirm no forced outcome or post-ARM loader operation supplied the event.",
+    "Decode UART and compare its trace to isolated timing; frame truncation at capture end cannot be counted as an error-free complete frame.",
+    "Report qualification separately from comparison with frozen predictions. Keep qualified contrary behavior as a prediction discrepancy."
+  ],
+  "falsification": [
+    "A properly placed50 us or 1200 us pulse that produces a rising notification contradicts the predicted predicate/path interpretation; retain it rather than changing the plan.",
+    "Failure of a predicted 1 case to notify once, extra rising notifications, a final uncleared IRQ, or a blocked post-read contradicts the declared outcome.",
+    "Missing/incorrectly timed pulses, stale firmware or inconsistent source provenance disqualify the fixture result rather than establishing driver success or failure.",
+    "Any changed UART timing or invalid output ownership contradicts concurrent independence under this test.",
+    "If the observed behavior depends on undocumented sampling/clear semantics, narrow the practical conclusion to the explicit digital model; do not present a new physical-device bug."
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/50bdc4d44110acb5f45670227b16b9fbbaf08527/drivers/pinctrl/pinctrl-mcp23s08.c",
+      "local_path": "build/linux-integration-01/upstream/old/pinctrl-mcp23s08.c",
+      "purpose": "Full old handler, late zero-INTF check, cached_gpio and rising/falling dispatch predicates."
+    },
+    {
+      "id": "S2",
+      "url": "https://raw.githubusercontent.com/torvalds/linux/884af72c90016cfccd5717439c86b48702cbf184/drivers/pinctrl/pinctrl-mcp23s08.c",
+      "local_path": "build/linux-integration-01/upstream/complete_fix/pinctrl-mcp23s08.c",
+      "purpose": "Complete repair lines342–427; early goto unlock and unchanged gpio_set predicate at417–422."
+    },
+    {
+      "id": "S3",
+      "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23017-MCP23S17-16-Bit-IO-Expander-with-Serial-Interface-DS20001952.pdf",
+      "revision": "DS20001952E",
+      "sections": [
+        "3.5.8",
+        "3.5.9",
+        "3.5.10",
+        "3.6.1",
+        "3.6.4",
+        "3.6.5"
+      ],
+      "purpose": "Flag/capture/current-level distinction and interrupt clear behavior; current official PDF reviewed before plan."
+    },
+    {
+      "id": "S4",
+      "path": "experiments/linux_integration/peer.py",
+      "purpose": "Explicit ideal model assumptions and existing input/read-clear implementation."
+    },
+    {
+      "id": "S5",
+      "path": "build/race-window-run-02",
+      "purpose": "Previously observed persistent-event register-read schedule, acknowledged prior information rather than new pulse evidence."
+    }
+  ],
+  "not_established": [
+    "A newly discovered upstream defect",
+    "A corrected short-pulse Linux driver",
+    "Universal GPIO pulse capture or physical pulse-width limits",
+    "Silicon/pad/board/SDF qualification",
+    "Faster debugging, developer preference, a new verification algorithm or overall superiority",
+    "Selection odds"
+  ],
+  "preserve": [
+    "Flex-v3 baseline and all previous results",
+    "Every unsuccessful attempt and qualified prediction discrepancy",
+    "This plan and notes unchanged after first DUT execution; changed hypotheses require a new numbered plan/run"
+  ]
+}

@@ -1,0 +1,2487 @@
+{
+  "clock_period_ns": 50,
+  "frequency_mhz": 20,
+  "clock_transition_ns": 0.1,
+  "input_transition_ns": 0.1,
+  "output_load_pf": 0.01,
+  "input_and_output_delay_ns": 0,
+  "active_mode": {
+    "rst_n": 1,
+    "enable": 1,
+    "cfg_we": 0
+  },
+  "input_register_stages": 1,
+  "post_edge_pad_to_dut_ingestion_delay_ticks": 2,
+  "host_update_convention": "After each rising edge, before resolved-pad comparison.",
+  "output_transport_ticks": 2,
+  "powerup_policy": {
+    "time": "Before the first reset clock, with no later force or assignment.",
+    "main": "Deterministic random Boolean FF values, Icarus seed 20260920.",
+    "controls": "All-zero and all-one FF values, same reset/program load and closed-loop fixture.",
+    "reason": "Avoid X-pessimistic reconvergent gate reset muxes; all Q values must be known after configuration."
+  },
+  "limitations": [
+    "Unrouted standard-cell timing with ideal clock and no wire parasitics.",
+    "Power estimated from zero-delay gate VCD and Liberty at 20 MHz.",
+    "Configuration loading is excluded; program-register clock loads remain.",
+    "No analog pad, metastability, clock-tree or physical glitch-power model.",
+    "Q transitions count changed register bits, not writes or clock-enable activity."
+  ],
+  "library_sha256": "34163f3e7de9f854afac57332ba06f1739b78e7ac35660a8a5ddd39c570124ad",
+  "gate_bench_sha256": "6620aa1378d5f96d161b8c55771de643c88bd7f4b3a0d9c0a6a058aee2e46a9d",
+  "script_sha256": "39562cfa73aa4a5a308f5ab98a76cabb19d610d680077463034e4b21ce0f56ee",
+  "reference_sha256": "c1e2cf5cce1a56a88ddc82668c6dcd29fbcd16441246b0c5ab931593744e2191",
+  "cell_models_sha256": "b1ab3ddea41c303a5129d21ba151702ae242c4755b09f26359ab696cf572a6a9",
+  "opensta_binary_sha256": "bb94bf071d4b0df570ccc5815f321aa9c1bd80982facd2afe0297c230223ef13",
+  "yosys_binary_sha256": "c514a971ebbdd5028d4ca08a5c1b3403d4480a96fd52cbadbaede8e390c1d878",
+  "iverilog_binary_sha256": "9a03f8f4978256f7155e69a5d96a94a018a2f93084db15e8d819bd0c1f82eef9",
+  "vvp_binary_sha256": "5db693fa4ee7be86480f3dc06e4ac290c4b47309ae708bbdc0d6282ce3b7f321",
+  "opensta_version": "3.1.0",
+  "yosys_version": "Yosys 0.69+75 (git sha1 f0b945f63-dirty, Release, Clang /usr/local/osxcross/target/bin/aarch64-apple-darwin25.5-clang++ 21.1.8)",
+  "results": [
+    {
+      "kernel": "byte_indexed",
+      "n": 8,
+      "mapped_sha256": "3d25d35d65cff3dc7e651cc486ec050f3ce60d92322d8ffb0447b84e234eaf49",
+      "mapped_json_sha256": "dae6153df1ca684004afd0a80825699ebb1898c6a2286f9d4cbbff20d2f6958e",
+      "sta_netlist_sha256": "3d25d35d65cff3dc7e651cc486ec050f3ce60d92322d8ffb0447b84e234eaf49",
+      "timing": {
+        "minimum_period_ns": 4.27,
+        "maximum_frequency_mhz": 234.42,
+        "worst_slack_ns_at_20mhz": 45.73,
+        "log": "build/byte-population/analysis/byte_indexed-n8/timing.log"
+      },
+      "scenarios": [
+        {
+          "fixture": "clean_xor_00",
+          "ticks": 4956,
+          "duration_seconds": 0.0002478,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 904,
+            "observed_flip_flops": 904,
+            "q_bit_transitions": 30973,
+            "q_bit_transitions_per_tick": 6.249596448748991,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "c96aacac0e75be9b6cc0869e75f1621ca1ff697e3efde81f7b2e929959e7027e",
+            "groups": {
+              "faults": {
+                "flip_flops": 1,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 10,
+                "q_bit_transitions": 6472
+              },
+              "operational_context": {
+                "flip_flops": 208,
+                "q_bit_transitions": 8704
+              },
+              "other_registers": {
+                "flip_flops": 3,
+                "q_bit_transitions": 4424
+              },
+              "population_counts": {
+                "flip_flops": 8,
+                "q_bit_transitions": 540
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 9905
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 928
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 251100000
+          },
+          "annotation": {
+            "vcd": 16281,
+            "unannotated": 0
+          },
+          "power_watts": {
+            "Sequential": {
+              "internal": 0.0009879242862,
+              "switching": 1.146852355e-06,
+              "leakage": 4.52307944e-07,
+              "total": 0.000989523367
+            },
+            "Combinational": {
+              "internal": 2.290230623e-05,
+              "switching": 1.932124178e-05,
+              "leakage": 4.819879678e-07,
+              "total": 4.270553472e-05
+            },
+            "Clock": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Macro": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Pad": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Total": {
+              "internal": 0.001010826672,
+              "switching": 2.046808913e-05,
+              "leakage": 9.342832641e-07,
+              "total": 0.001032229047
+            }
+          },
+          "energy_joules": 2.5578635784659996e-07,
+          "vcd_sha256": "25ead1eb29c031b5d5f7eaf0e1ab32263098b091f0e0dcdea3e1e31d92173293",
+          "log": "build/byte-population/analysis/byte_indexed-n8/clean_xor_00/power.log"
+        },
+        {
+          "fixture": "clean_xor_a5",
+          "ticks": 4956,
+          "duration_seconds": 0.0002478,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 904,
+            "observed_flip_flops": 904,
+            "q_bit_transitions": 32419,
+            "q_bit_transitions_per_tick": 6.54136400322841,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "5f396477db54d612875d330bb6c50e4f20f66d4162d11b163848c63101b0b42e",
+            "groups": {
+              "faults": {
+                "flip_flops": 1,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 10,
+                "q_bit_transitions": 6714
+              },
+              "operational_context": {
+                "flip_flops": 208,
+                "q_bit_transitions": 9588
+              },
+              "other_registers": {
+                "flip_flops": 3,
+                "q_bit_transitions": 4424
+              },
+              "population_counts": {
+                "flip_flops": 8,
+                "q_bit_transitions": 780
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 9905
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 1008
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 251100000
+          },
+          "annotation": {
+            "vcd": 16281,
+            "unannotated": 0
+          },
+          "power_watts": {
+            "Sequential": {
+              "internal": 0.0009891277878,
+              "switching": 1.2040299e-06,
+              "leakage": 4.527308022e-07,
+              "total": 0.0009907846106
+            },
+            "Combinational": {
+              "internal": 2.316165046e-05,
+              "switching": 1.976815111e-05,
+              "leakage": 4.823059498e-07,
+              "total": 4.341210661e-05
+            },
+            "Clock": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Macro": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Pad": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Total": {
+              "internal": 0.001012289664,
+              "switching": 2.097218567e-05,
+              "leakage": 9.350240475e-07,
+              "total": 0.001034196932
+            }
+          },
+          "energy_joules": 2.562739997496e-07,
+          "vcd_sha256": "1d09b3348f81e928006d9066bcce254b17052ae25b12d34a9bec7d3c222227a5",
+          "log": "build/byte-population/analysis/byte_indexed-n8/clean_xor_a5/power.log"
+        },
+        {
+          "fixture": "cancel_and_recover",
+          "ticks": 628,
+          "duration_seconds": 3.14e-05,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 904,
+            "observed_flip_flops": 904,
+            "q_bit_transitions": 4253,
+            "q_bit_transitions_per_tick": 6.772292993630574,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "c96aacac0e75be9b6cc0869e75f1621ca1ff697e3efde81f7b2e929959e7027e",
+            "groups": {
+              "faults": {
+                "flip_flops": 1,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 10,
+                "q_bit_transitions": 908
+              },
+              "operational_context": {
+                "flip_flops": 208,
+                "q_bit_transitions": 1326
+              },
+              "other_registers": {
+                "flip_flops": 3,
+                "q_bit_transitions": 504
+              },
+              "population_counts": {
+                "flip_flops": 8,
+                "q_bit_transitions": 120
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 1251
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 144
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 34700000
+          },
+          "annotation": {
+            "vcd": 16281,
+            "unannotated": 0
+          },
+          "power_watts": {
+            "Sequential": {
+              "internal": 0.0009856218239,
+              "switching": 1.282465746e-06,
+              "leakage": 4.507896847e-07,
+              "total": 0.0009873550152
+            },
+            "Combinational": {
+              "internal": 2.250799298e-05,
+              "switching": 1.921237526e-05,
+              "leakage": 4.816205319e-07,
+              "total": 4.220199116e-05
+            },
+            "Clock": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Macro": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Pad": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Total": {
+              "internal": 0.001008130494,
+              "switching": 2.049482282e-05,
+              "leakage": 9.323949257e-07,
+              "total": 0.001029557665
+            }
+          },
+          "energy_joules": 3.2328110680999996e-08,
+          "vcd_sha256": "34f5437404a39b7ccebcda963c8d490ae9b8e4366642c73cd5407f90ade46806",
+          "log": "build/byte-population/analysis/byte_indexed-n8/cancel_and_recover/power.log"
+        }
+      ],
+      "powerup_controls": [
+        {
+          "powerup_pattern": 0,
+          "fixture": "cancel_and_recover",
+          "ticks": 628,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 904,
+            "observed_flip_flops": 904,
+            "q_bit_transitions": 4253,
+            "q_bit_transitions_per_tick": 6.772292993630574,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "c96aacac0e75be9b6cc0869e75f1621ca1ff697e3efde81f7b2e929959e7027e",
+            "groups": {
+              "faults": {
+                "flip_flops": 1,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 10,
+                "q_bit_transitions": 908
+              },
+              "operational_context": {
+                "flip_flops": 208,
+                "q_bit_transitions": 1326
+              },
+              "other_registers": {
+                "flip_flops": 3,
+                "q_bit_transitions": 504
+              },
+              "population_counts": {
+                "flip_flops": 8,
+                "q_bit_transitions": 120
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 1251
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 144
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 34700000
+          }
+        },
+        {
+          "powerup_pattern": 1,
+          "fixture": "cancel_and_recover",
+          "ticks": 628,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 904,
+            "observed_flip_flops": 904,
+            "q_bit_transitions": 4253,
+            "q_bit_transitions_per_tick": 6.772292993630574,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "c96aacac0e75be9b6cc0869e75f1621ca1ff697e3efde81f7b2e929959e7027e",
+            "groups": {
+              "faults": {
+                "flip_flops": 1,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 10,
+                "q_bit_transitions": 908
+              },
+              "operational_context": {
+                "flip_flops": 208,
+                "q_bit_transitions": 1326
+              },
+              "other_registers": {
+                "flip_flops": 3,
+                "q_bit_transitions": 504
+              },
+              "population_counts": {
+                "flip_flops": 8,
+                "q_bit_transitions": 120
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 1251
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 144
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 34700000
+          }
+        }
+      ]
+    },
+    {
+      "kernel": "byte_interned",
+      "n": 8,
+      "mapped_sha256": "a7d318a0db8535fca2558f638c3a8719423a76a1ae6a05980d191043aa836f90",
+      "mapped_json_sha256": "9cf2bb23ae8921957981b575673ad1b2449b9135158c45e79a43972f1a3b58f3",
+      "sta_netlist_sha256": "9c29e8e5db6f92351644408de861f34c895cbc9f57003fae2f9e9d4cb5ba65d9",
+      "timing": {
+        "minimum_period_ns": 8.74,
+        "maximum_frequency_mhz": 114.48,
+        "worst_slack_ns_at_20mhz": 41.26,
+        "log": "build/byte-population/analysis/byte_interned-n8/timing.log"
+      },
+      "scenarios": [
+        {
+          "fixture": "clean_xor_00",
+          "ticks": 4956,
+          "duration_seconds": 0.0002478,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 961,
+            "observed_flip_flops": 961,
+            "q_bit_transitions": 37624,
+            "q_bit_transitions_per_tick": 7.591606133979015,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "09ce701ab26f7f28535560aafc71de2c713b2f812c4d1d8316110c3eeef58b18",
+            "groups": {
+              "faults": {
+                "flip_flops": 2,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 10,
+                "q_bit_transitions": 6472
+              },
+              "operational_context": {
+                "flip_flops": 208,
+                "q_bit_transitions": 1713
+              },
+              "other_registers": {
+                "flip_flops": 3,
+                "q_bit_transitions": 4424
+              },
+              "population_counts": {
+                "flip_flops": 40,
+                "q_bit_transitions": 11152
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "receiver_ids": {
+                "flip_flops": 24,
+                "q_bit_transitions": 3030
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 9905
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 928
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 251100000
+          },
+          "annotation": {
+            "vcd": 27995,
+            "unannotated": 0
+          },
+          "power_watts": {
+            "Sequential": {
+              "internal": 0.001040494535,
+              "switching": 1.559457132e-06,
+              "leakage": 4.749860807e-07,
+              "total": 0.001042529009
+            },
+            "Combinational": {
+              "internal": 1.358990994e-05,
+              "switching": 1.431681721e-05,
+              "leakage": 8.75423666e-07,
+              "total": 2.878215128e-05
+            },
+            "Clock": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Macro": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Pad": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Total": {
+              "internal": 0.00105408486,
+              "switching": 1.587627958e-05,
+              "leakage": 1.350392836e-06,
+              "total": 0.001071311533
+            }
+          },
+          "energy_joules": 2.654709978774e-07,
+          "vcd_sha256": "4140a92990c2c3afa087b9afc2d526b0ca42254a48941a156a6c9824a4d8de69",
+          "log": "build/byte-population/analysis/byte_interned-n8/clean_xor_00/power.log"
+        },
+        {
+          "fixture": "clean_xor_a5",
+          "ticks": 4956,
+          "duration_seconds": 0.0002478,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 961,
+            "observed_flip_flops": 961,
+            "q_bit_transitions": 38714,
+            "q_bit_transitions_per_tick": 7.811541565778854,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "8d85e5cd8b833f3c22567d91593d46bc55c7b2b663f1e07fd77cba35322751a3",
+            "groups": {
+              "faults": {
+                "flip_flops": 2,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 10,
+                "q_bit_transitions": 6714
+              },
+              "operational_context": {
+                "flip_flops": 208,
+                "q_bit_transitions": 1969
+              },
+              "other_registers": {
+                "flip_flops": 3,
+                "q_bit_transitions": 4424
+              },
+              "population_counts": {
+                "flip_flops": 40,
+                "q_bit_transitions": 11548
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "receiver_ids": {
+                "flip_flops": 24,
+                "q_bit_transitions": 3146
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 9905
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 1008
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 251100000
+          },
+          "annotation": {
+            "vcd": 27995,
+            "unannotated": 0
+          },
+          "power_watts": {
+            "Sequential": {
+              "internal": 0.001041677897,
+              "switching": 1.617887051e-06,
+              "leakage": 4.754325005e-07,
+              "total": 0.001043771277
+            },
+            "Combinational": {
+              "internal": 1.406879528e-05,
+              "switching": 1.494562184e-05,
+              "leakage": 8.752915051e-07,
+              "total": 2.988970846e-05
+            },
+            "Clock": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Macro": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Pad": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Total": {
+              "internal": 0.001055747038,
+              "switching": 1.656350832e-05,
+              "leakage": 1.350706611e-06,
+              "total": 0.001073661144
+            }
+          },
+          "energy_joules": 2.660532314832e-07,
+          "vcd_sha256": "60ef1e9b734d3adbcef1bcb96a651083d414d4c93ddf7bf28049aae978267ee4",
+          "log": "build/byte-population/analysis/byte_interned-n8/clean_xor_a5/power.log"
+        },
+        {
+          "fixture": "cancel_and_recover",
+          "ticks": 628,
+          "duration_seconds": 3.14e-05,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 961,
+            "observed_flip_flops": 961,
+            "q_bit_transitions": 4922,
+            "q_bit_transitions_per_tick": 7.837579617834395,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "09ce701ab26f7f28535560aafc71de2c713b2f812c4d1d8316110c3eeef58b18",
+            "groups": {
+              "faults": {
+                "flip_flops": 2,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 10,
+                "q_bit_transitions": 908
+              },
+              "operational_context": {
+                "flip_flops": 208,
+                "q_bit_transitions": 283
+              },
+              "other_registers": {
+                "flip_flops": 3,
+                "q_bit_transitions": 504
+              },
+              "population_counts": {
+                "flip_flops": 40,
+                "q_bit_transitions": 1424
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "receiver_ids": {
+                "flip_flops": 24,
+                "q_bit_transitions": 408
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 1251
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 144
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 34700000
+          },
+          "annotation": {
+            "vcd": 27995,
+            "unannotated": 0
+          },
+          "power_watts": {
+            "Sequential": {
+              "internal": 0.001039242954,
+              "switching": 1.664881097e-06,
+              "leakage": 4.742047395e-07,
+              "total": 0.001041381969
+            },
+            "Combinational": {
+              "internal": 1.443058409e-05,
+              "switching": 1.563567275e-05,
+              "leakage": 8.76203444e-07,
+              "total": 3.094246131e-05
+            },
+            "Clock": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Macro": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Pad": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Total": {
+              "internal": 0.001053673914,
+              "switching": 1.730055919e-05,
+              "leakage": 1.350391699e-06,
+              "total": 0.001072324929
+            }
+          },
+          "energy_joules": 3.3671002770599994e-08,
+          "vcd_sha256": "e17458041a5180f78efe62d9864943faeeea877591f15976648ee2027dd17cb1",
+          "log": "build/byte-population/analysis/byte_interned-n8/cancel_and_recover/power.log"
+        }
+      ],
+      "powerup_controls": [
+        {
+          "powerup_pattern": 0,
+          "fixture": "cancel_and_recover",
+          "ticks": 628,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 961,
+            "observed_flip_flops": 961,
+            "q_bit_transitions": 4922,
+            "q_bit_transitions_per_tick": 7.837579617834395,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "09ce701ab26f7f28535560aafc71de2c713b2f812c4d1d8316110c3eeef58b18",
+            "groups": {
+              "faults": {
+                "flip_flops": 2,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 10,
+                "q_bit_transitions": 908
+              },
+              "operational_context": {
+                "flip_flops": 208,
+                "q_bit_transitions": 283
+              },
+              "other_registers": {
+                "flip_flops": 3,
+                "q_bit_transitions": 504
+              },
+              "population_counts": {
+                "flip_flops": 40,
+                "q_bit_transitions": 1424
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "receiver_ids": {
+                "flip_flops": 24,
+                "q_bit_transitions": 408
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 1251
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 144
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 34700000
+          }
+        },
+        {
+          "powerup_pattern": 1,
+          "fixture": "cancel_and_recover",
+          "ticks": 628,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 961,
+            "observed_flip_flops": 961,
+            "q_bit_transitions": 4922,
+            "q_bit_transitions_per_tick": 7.837579617834395,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "09ce701ab26f7f28535560aafc71de2c713b2f812c4d1d8316110c3eeef58b18",
+            "groups": {
+              "faults": {
+                "flip_flops": 2,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 10,
+                "q_bit_transitions": 908
+              },
+              "operational_context": {
+                "flip_flops": 208,
+                "q_bit_transitions": 283
+              },
+              "other_registers": {
+                "flip_flops": 3,
+                "q_bit_transitions": 504
+              },
+              "population_counts": {
+                "flip_flops": 40,
+                "q_bit_transitions": 1424
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "receiver_ids": {
+                "flip_flops": 24,
+                "q_bit_transitions": 408
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 1251
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 144
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 34700000
+          }
+        }
+      ]
+    },
+    {
+      "kernel": "byte_frontier",
+      "n": 8,
+      "mapped_sha256": "5b843f5b2fb087307fbac7eae61af715565a973079364d2b31548646cc2a9076",
+      "mapped_json_sha256": "fadec41905d77445fa933378b8efeb56686346d387ea95dada41a727e18ba315",
+      "sta_netlist_sha256": "f806dcb507831e879244388367eff9248cd20353924ae2a0ad09746f63ad8618",
+      "timing": {
+        "minimum_period_ns": 19.47,
+        "maximum_frequency_mhz": 51.37,
+        "worst_slack_ns_at_20mhz": 30.53,
+        "log": "build/byte-population/analysis/byte_frontier-n8/timing.log"
+      },
+      "scenarios": [
+        {
+          "fixture": "clean_xor_00",
+          "ticks": 4956,
+          "duration_seconds": 0.0002478,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 1040,
+            "observed_flip_flops": 1040,
+            "q_bit_transitions": 15297,
+            "q_bit_transitions_per_tick": 3.0865617433414045,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "2ee780a82e0e5abf7dabb3c7165cba912ac05f95fcf914ea4c59f8dcff7a220b",
+            "groups": {
+              "faults": {
+                "flip_flops": 3,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 32,
+                "q_bit_transitions": 1484
+              },
+              "operational_context": {
+                "flip_flops": 296,
+                "q_bit_transitions": 2583
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "region_metadata": {
+                "flip_flops": 35,
+                "q_bit_transitions": 397
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 9905
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 928
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 251100000
+          },
+          "annotation": {
+            "vcd": 51793,
+            "unannotated": 0
+          },
+          "power_watts": {
+            "Sequential": {
+              "internal": 0.001121635665,
+              "switching": 6.35037452e-07,
+              "leakage": 5.141671409e-07,
+              "total": 0.001122784917
+            },
+            "Combinational": {
+              "internal": 2.846506868e-05,
+              "switching": 4.023627116e-05,
+              "leakage": 1.599776851e-06,
+              "total": 7.030111738e-05
+            },
+            "Clock": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Macro": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Pad": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Total": {
+              "internal": 0.001150102005,
+              "switching": 4.087129128e-05,
+              "leakage": 2.113951723e-06,
+              "total": 0.001193087315
+            }
+          },
+          "energy_joules": 2.95647036657e-07,
+          "vcd_sha256": "eafcf18ab7e950dfb49b98314d99daa74e642cdb2939b6b25e64d9ddfef5e2f4",
+          "log": "build/byte-population/analysis/byte_frontier-n8/clean_xor_00/power.log"
+        },
+        {
+          "fixture": "clean_xor_a5",
+          "ticks": 4956,
+          "duration_seconds": 0.0002478,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 1040,
+            "observed_flip_flops": 1040,
+            "q_bit_transitions": 16132,
+            "q_bit_transitions_per_tick": 3.255044390637611,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "f91b2b14b0bb4aaf4181e1856ae93e1e2ab8b077eae6065968615f984435034e",
+            "groups": {
+              "faults": {
+                "flip_flops": 3,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 32,
+                "q_bit_transitions": 1536
+              },
+              "operational_context": {
+                "flip_flops": 296,
+                "q_bit_transitions": 3110
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "region_metadata": {
+                "flip_flops": 35,
+                "q_bit_transitions": 573
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 9905
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 1008
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 251100000
+          },
+          "annotation": {
+            "vcd": 51793,
+            "unannotated": 0
+          },
+          "power_watts": {
+            "Sequential": {
+              "internal": 0.001122593181,
+              "switching": 6.800964911e-07,
+              "leakage": 5.145191722e-07,
+              "total": 0.001123787835
+            },
+            "Combinational": {
+              "internal": 2.97948136e-05,
+              "switching": 4.220738629e-05,
+              "leakage": 1.60065531e-06,
+              "total": 7.360285235e-05
+            },
+            "Clock": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Macro": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Pad": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Total": {
+              "internal": 0.001152389217,
+              "switching": 4.288748096e-05,
+              "leakage": 2.115183634e-06,
+              "total": 0.001197391888
+            }
+          },
+          "energy_joules": 2.967137098464e-07,
+          "vcd_sha256": "b6f10d6136036ae54f9194ece11fc645704adea458ed4736259f00750d4d8f64",
+          "log": "build/byte-population/analysis/byte_frontier-n8/clean_xor_a5/power.log"
+        },
+        {
+          "fixture": "cancel_and_recover",
+          "ticks": 628,
+          "duration_seconds": 3.14e-05,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 1040,
+            "observed_flip_flops": 1040,
+            "q_bit_transitions": 2155,
+            "q_bit_transitions_per_tick": 3.4315286624203822,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "2ee780a82e0e5abf7dabb3c7165cba912ac05f95fcf914ea4c59f8dcff7a220b",
+            "groups": {
+              "faults": {
+                "flip_flops": 3,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 32,
+                "q_bit_transitions": 199
+              },
+              "operational_context": {
+                "flip_flops": 296,
+                "q_bit_transitions": 450
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "region_metadata": {
+                "flip_flops": 35,
+                "q_bit_transitions": 111
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 1251
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 144
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 34700000
+          },
+          "annotation": {
+            "vcd": 51793,
+            "unannotated": 0
+          },
+          "power_watts": {
+            "Sequential": {
+              "internal": 0.001118507585,
+              "switching": 7.273972642e-07,
+              "leakage": 5.122881817e-07,
+              "total": 0.001119747292
+            },
+            "Combinational": {
+              "internal": 3.033124813e-05,
+              "switching": 4.380743121e-05,
+              "leakage": 1.599641223e-06,
+              "total": 7.573831681e-05
+            },
+            "Clock": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Macro": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Pad": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Total": {
+              "internal": 0.001148840063,
+              "switching": 4.453481597e-05,
+              "leakage": 2.111943331e-06,
+              "total": 0.001195486751
+            }
+          },
+          "energy_joules": 3.7538283981399996e-08,
+          "vcd_sha256": "0bf9872f68aa2876c7381c5d3504f674e151de911a6aca89fa12a0b4595b1bb6",
+          "log": "build/byte-population/analysis/byte_frontier-n8/cancel_and_recover/power.log"
+        }
+      ],
+      "powerup_controls": [
+        {
+          "powerup_pattern": 0,
+          "fixture": "cancel_and_recover",
+          "ticks": 628,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 1040,
+            "observed_flip_flops": 1040,
+            "q_bit_transitions": 2155,
+            "q_bit_transitions_per_tick": 3.4315286624203822,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "2ee780a82e0e5abf7dabb3c7165cba912ac05f95fcf914ea4c59f8dcff7a220b",
+            "groups": {
+              "faults": {
+                "flip_flops": 3,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 32,
+                "q_bit_transitions": 199
+              },
+              "operational_context": {
+                "flip_flops": 296,
+                "q_bit_transitions": 450
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "region_metadata": {
+                "flip_flops": 35,
+                "q_bit_transitions": 111
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 1251
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 144
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 34700000
+          }
+        },
+        {
+          "powerup_pattern": 1,
+          "fixture": "cancel_and_recover",
+          "ticks": 628,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 1040,
+            "observed_flip_flops": 1040,
+            "q_bit_transitions": 2155,
+            "q_bit_transitions_per_tick": 3.4315286624203822,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "2ee780a82e0e5abf7dabb3c7165cba912ac05f95fcf914ea4c59f8dcff7a220b",
+            "groups": {
+              "faults": {
+                "flip_flops": 3,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 32,
+                "q_bit_transitions": 199
+              },
+              "operational_context": {
+                "flip_flops": 296,
+                "q_bit_transitions": 450
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "region_metadata": {
+                "flip_flops": 35,
+                "q_bit_transitions": 111
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 1251
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 144
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 34700000
+          }
+        }
+      ]
+    },
+    {
+      "kernel": "byte_indexed",
+      "n": 64,
+      "mapped_sha256": "3af88cac08e5e21376770c4851aa8cdd6254b1e55ee0d18c17f3d37f180ffad5",
+      "mapped_json_sha256": "b44c5b0035dc251f70c4c4d28081575dea742fff7cb98e2c6bb5e8cb3445917e",
+      "sta_netlist_sha256": "3af88cac08e5e21376770c4851aa8cdd6254b1e55ee0d18c17f3d37f180ffad5",
+      "timing": {
+        "minimum_period_ns": 5.61,
+        "maximum_frequency_mhz": 178.37,
+        "worst_slack_ns_at_20mhz": 44.39,
+        "log": "build/byte-population/analysis/byte_indexed-n64/timing.log"
+      },
+      "scenarios": [
+        {
+          "fixture": "clean_xor_00",
+          "ticks": 24780,
+          "duration_seconds": 0.0012389999999999999,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 2375,
+            "observed_flip_flops": 2375,
+            "q_bit_transitions": 215606,
+            "q_bit_transitions_per_tick": 8.700807102502019,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "fbf1b84b8c2af8545fb3fc3501711bcc38edcfffa0fce0ee0e932f0d5517ed63",
+            "groups": {
+              "faults": {
+                "flip_flops": 1,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 16,
+                "q_bit_transitions": 51496
+              },
+              "operational_context": {
+                "flip_flops": 1664,
+                "q_bit_transitions": 69240
+              },
+              "other_registers": {
+                "flip_flops": 6,
+                "q_bit_transitions": 39816
+              },
+              "population_counts": {
+                "flip_flops": 14,
+                "q_bit_transitions": 4572
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 49554
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 928
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 1242300000
+          },
+          "annotation": {
+            "vcd": 50395,
+            "unannotated": 0
+          },
+          "power_watts": {
+            "Sequential": {
+              "internal": 0.00264139194,
+              "switching": 1.760248779e-06,
+              "leakage": 1.224098696e-06,
+              "total": 0.002644376131
+            },
+            "Combinational": {
+              "internal": 0.0003430776705,
+              "switching": 0.0001591477194,
+              "leakage": 1.528350708e-06,
+              "total": 0.0005037537194
+            },
+            "Clock": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Macro": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Pad": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Total": {
+              "internal": 0.002984463936,
+              "switching": 0.0001609085448,
+              "leakage": 2.75243292e-06,
+              "total": 0.003148125019
+            }
+          },
+          "energy_joules": 3.900526898540999e-06,
+          "vcd_sha256": "508242b314cf189b4b735b86c71391aa17a0e5a76ea47360cd5fe93045b604db",
+          "log": "build/byte-population/analysis/byte_indexed-n64/clean_xor_00/power.log"
+        },
+        {
+          "fixture": "clean_xor_a5",
+          "ticks": 24780,
+          "duration_seconds": 0.0012389999999999999,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 2375,
+            "observed_flip_flops": 2375,
+            "q_bit_transitions": 226684,
+            "q_bit_transitions_per_tick": 9.147861178369652,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "375f7ff6350de534df4373497c3454867c8177554d526e56eeacc25af5710c48",
+            "groups": {
+              "faults": {
+                "flip_flops": 1,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 16,
+                "q_bit_transitions": 53418
+              },
+              "operational_context": {
+                "flip_flops": 1664,
+                "q_bit_transitions": 76284
+              },
+              "other_registers": {
+                "flip_flops": 6,
+                "q_bit_transitions": 39816
+              },
+              "population_counts": {
+                "flip_flops": 14,
+                "q_bit_transitions": 6604
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 49554
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 1008
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 1242300000
+          },
+          "annotation": {
+            "vcd": 50395,
+            "unannotated": 0
+          },
+          "power_watts": {
+            "Sequential": {
+              "internal": 0.002643718151,
+              "switching": 1.849644264e-06,
+              "leakage": 1.225127562e-06,
+              "total": 0.002646792913
+            },
+            "Combinational": {
+              "internal": 0.000343099091,
+              "switching": 0.0001598497765,
+              "leakage": 1.528860139e-06,
+              "total": 0.0005044777645
+            },
+            "Clock": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Macro": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Pad": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Total": {
+              "internal": 0.002986805746,
+              "switching": 0.0001616994414,
+              "leakage": 2.753968602e-06,
+              "total": 0.003151259152
+            }
+          },
+          "energy_joules": 3.904410089327999e-06,
+          "vcd_sha256": "b1cc1fba73e3361720d95336d6b44876f1a6e259653a2366a7126e85af189348",
+          "log": "build/byte-population/analysis/byte_indexed-n64/clean_xor_a5/power.log"
+        },
+        {
+          "fixture": "cancel_and_recover",
+          "ticks": 3176,
+          "duration_seconds": 0.00015879999999999998,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 2375,
+            "observed_flip_flops": 2375,
+            "q_bit_transitions": 29789,
+            "q_bit_transitions_per_tick": 9.3794080604534,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "fbf1b84b8c2af8545fb3fc3501711bcc38edcfffa0fce0ee0e932f0d5517ed63",
+            "groups": {
+              "faults": {
+                "flip_flops": 1,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 16,
+                "q_bit_transitions": 7236
+              },
+              "operational_context": {
+                "flip_flops": 1664,
+                "q_bit_transitions": 10510
+              },
+              "other_registers": {
+                "flip_flops": 6,
+                "q_bit_transitions": 4536
+              },
+              "population_counts": {
+                "flip_flops": 14,
+                "q_bit_transitions": 1016
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 6347
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 144
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 162100000
+          },
+          "annotation": {
+            "vcd": 50395,
+            "unannotated": 0
+          },
+          "power_watts": {
+            "Sequential": {
+              "internal": 0.002622986212,
+              "switching": 1.918693442e-06,
+              "leakage": 1.212996722e-06,
+              "total": 0.002626118017
+            },
+            "Combinational": {
+              "internal": 0.0003347733291,
+              "switching": 0.0001501106453,
+              "leakage": 1.520290425e-06,
+              "total": 0.0004864042567
+            },
+            "Clock": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Macro": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Pad": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Total": {
+              "internal": 0.00295775081,
+              "switching": 0.0001520299702,
+              "leakage": 2.733281462e-06,
+              "total": 0.003112514038
+            }
+          },
+          "energy_joules": 4.942672292344001e-07,
+          "vcd_sha256": "f51ace63807d1debcfc8a91823c00ca63da4e63b928c71f71f0275f7c98e2f06",
+          "log": "build/byte-population/analysis/byte_indexed-n64/cancel_and_recover/power.log"
+        }
+      ],
+      "powerup_controls": [
+        {
+          "powerup_pattern": 0,
+          "fixture": "cancel_and_recover",
+          "ticks": 3176,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 2375,
+            "observed_flip_flops": 2375,
+            "q_bit_transitions": 29789,
+            "q_bit_transitions_per_tick": 9.3794080604534,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "fbf1b84b8c2af8545fb3fc3501711bcc38edcfffa0fce0ee0e932f0d5517ed63",
+            "groups": {
+              "faults": {
+                "flip_flops": 1,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 16,
+                "q_bit_transitions": 7236
+              },
+              "operational_context": {
+                "flip_flops": 1664,
+                "q_bit_transitions": 10510
+              },
+              "other_registers": {
+                "flip_flops": 6,
+                "q_bit_transitions": 4536
+              },
+              "population_counts": {
+                "flip_flops": 14,
+                "q_bit_transitions": 1016
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 6347
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 144
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 162100000
+          }
+        },
+        {
+          "powerup_pattern": 1,
+          "fixture": "cancel_and_recover",
+          "ticks": 3176,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 2375,
+            "observed_flip_flops": 2375,
+            "q_bit_transitions": 29789,
+            "q_bit_transitions_per_tick": 9.3794080604534,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "fbf1b84b8c2af8545fb3fc3501711bcc38edcfffa0fce0ee0e932f0d5517ed63",
+            "groups": {
+              "faults": {
+                "flip_flops": 1,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 16,
+                "q_bit_transitions": 7236
+              },
+              "operational_context": {
+                "flip_flops": 1664,
+                "q_bit_transitions": 10510
+              },
+              "other_registers": {
+                "flip_flops": 6,
+                "q_bit_transitions": 4536
+              },
+              "population_counts": {
+                "flip_flops": 14,
+                "q_bit_transitions": 1016
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 6347
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 144
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 162100000
+          }
+        }
+      ]
+    },
+    {
+      "kernel": "byte_interned",
+      "n": 64,
+      "mapped_sha256": "aee605d6c31446f0e56c03f61a449a42c1a9601825b0622287e24e9eec3947ec",
+      "mapped_json_sha256": "356a8cac5749cd529c7ffbe438b30a1e7553077a6c058be68590db9ae2bb4f8c",
+      "sta_netlist_sha256": "1ff572d153b8d251e4d8f6ce0bffa207fb268c470365c2b1630086556fcb371f",
+      "timing": {
+        "minimum_period_ns": 10.31,
+        "maximum_frequency_mhz": 97.02,
+        "worst_slack_ns_at_20mhz": 39.69,
+        "log": "build/byte-population/analysis/byte_interned-n64/timing.log"
+      },
+      "scenarios": [
+        {
+          "fixture": "clean_xor_00",
+          "ticks": 24780,
+          "duration_seconds": 0.0012389999999999999,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 1168,
+            "observed_flip_flops": 1168,
+            "q_bit_transitions": 258777,
+            "q_bit_transitions_per_tick": 10.442978208232445,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "62072aa60e4b9cb63b33055b1d08b641faff555d4302e7f5f34fdb98e6f64aad",
+            "groups": {
+              "faults": {
+                "flip_flops": 2,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 16,
+                "q_bit_transitions": 51496
+              },
+              "operational_context": {
+                "flip_flops": 208,
+                "q_bit_transitions": 1713
+              },
+              "other_registers": {
+                "flip_flops": 6,
+                "q_bit_transitions": 39816
+              },
+              "population_counts": {
+                "flip_flops": 70,
+                "q_bit_transitions": 91352
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "receiver_ids": {
+                "flip_flops": 192,
+                "q_bit_transitions": 23918
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 49554
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 928
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 1242300000
+          },
+          "annotation": {
+            "vcd": 34484,
+            "unannotated": 0
+          },
+          "power_watts": {
+            "Sequential": {
+              "internal": 0.001266569016,
+              "switching": 1.614846838e-06,
+              "leakage": 5.790872137e-07,
+              "total": 0.001268762862
+            },
+            "Combinational": {
+              "internal": 5.677130684e-05,
+              "switching": 3.057116555e-05,
+              "leakage": 1.069919108e-06,
+              "total": 8.841239469e-05
+            },
+            "Clock": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Macro": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Pad": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Total": {
+              "internal": 0.001323342323,
+              "switching": 3.218602069e-05,
+              "leakage": 1.648992338e-06,
+              "total": 0.001357177389
+            }
+          },
+          "energy_joules": 1.6815427849709997e-06,
+          "vcd_sha256": "614ac27fa3eaf2666879d10eabe21bbcd175302f9c80805daa2d9d79fa490882",
+          "log": "build/byte-population/analysis/byte_interned-n64/clean_xor_00/power.log"
+        },
+        {
+          "fixture": "clean_xor_a5",
+          "ticks": 24780,
+          "duration_seconds": 0.0012389999999999999,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 1168,
+            "observed_flip_flops": 1168,
+            "q_bit_transitions": 263905,
+            "q_bit_transitions_per_tick": 10.649919289749798,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "707ae5bc21efa1fbbf150b0fa3891d2d68e04002fb24bab7c2c4583adf731a50",
+            "groups": {
+              "faults": {
+                "flip_flops": 2,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 16,
+                "q_bit_transitions": 53418
+              },
+              "operational_context": {
+                "flip_flops": 208,
+                "q_bit_transitions": 1969
+              },
+              "other_registers": {
+                "flip_flops": 6,
+                "q_bit_transitions": 39816
+              },
+              "population_counts": {
+                "flip_flops": 70,
+                "q_bit_transitions": 93322
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "receiver_ids": {
+                "flip_flops": 192,
+                "q_bit_transitions": 24818
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 49554
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 1008
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 1242300000
+          },
+          "annotation": {
+            "vcd": 34484,
+            "unannotated": 0
+          },
+          "power_watts": {
+            "Sequential": {
+              "internal": 0.001268135151,
+              "switching": 1.671211407e-06,
+              "leakage": 5.798012808e-07,
+              "total": 0.001270386158
+            },
+            "Combinational": {
+              "internal": 5.666992365e-05,
+              "switching": 3.078180453e-05,
+              "leakage": 1.070041208e-06,
+              "total": 8.852176688e-05
+            },
+            "Clock": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Macro": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Pad": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Total": {
+              "internal": 0.001324807643,
+              "switching": 3.245304106e-05,
+              "leakage": 1.64982896e-06,
+              "total": 0.001358910464
+            }
+          },
+          "energy_joules": 1.683690064896e-06,
+          "vcd_sha256": "d363f5e8cbefc86a44b274c59aba1bd2a8d238a684b7668072cf52b0f5aa61a8",
+          "log": "build/byte-population/analysis/byte_interned-n64/clean_xor_a5/power.log"
+        },
+        {
+          "fixture": "cancel_and_recover",
+          "ticks": 3176,
+          "duration_seconds": 0.00015879999999999998,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 1168,
+            "observed_flip_flops": 1168,
+            "q_bit_transitions": 33304,
+            "q_bit_transitions_per_tick": 10.486146095717885,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "62072aa60e4b9cb63b33055b1d08b641faff555d4302e7f5f34fdb98e6f64aad",
+            "groups": {
+              "faults": {
+                "flip_flops": 2,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 16,
+                "q_bit_transitions": 7236
+              },
+              "operational_context": {
+                "flip_flops": 208,
+                "q_bit_transitions": 283
+              },
+              "other_registers": {
+                "flip_flops": 6,
+                "q_bit_transitions": 4536
+              },
+              "population_counts": {
+                "flip_flops": 70,
+                "q_bit_transitions": 11494
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "receiver_ids": {
+                "flip_flops": 192,
+                "q_bit_transitions": 3264
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 6347
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 144
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 162100000
+          },
+          "annotation": {
+            "vcd": 34484,
+            "unannotated": 0
+          },
+          "power_watts": {
+            "Sequential": {
+              "internal": 0.001266035484,
+              "switching": 1.722464276e-06,
+              "leakage": 5.789579518e-07,
+              "total": 0.001268336899
+            },
+            "Combinational": {
+              "internal": 5.310495908e-05,
+              "switching": 2.918108476e-05,
+              "leakage": 1.070609528e-06,
+              "total": 8.335665188e-05
+            },
+            "Clock": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Macro": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Pad": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Total": {
+              "internal": 0.001319142641,
+              "switching": 3.090352402e-05,
+              "leakage": 1.649550313e-06,
+              "total": 0.001351695741
+            }
+          },
+          "energy_joules": 2.1464928367079999e-07,
+          "vcd_sha256": "f59bd28be938e02172986674795228ba12736ebeba65ee3dcc1246619c4a728e",
+          "log": "build/byte-population/analysis/byte_interned-n64/cancel_and_recover/power.log"
+        }
+      ],
+      "powerup_controls": [
+        {
+          "powerup_pattern": 0,
+          "fixture": "cancel_and_recover",
+          "ticks": 3176,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 1168,
+            "observed_flip_flops": 1168,
+            "q_bit_transitions": 33304,
+            "q_bit_transitions_per_tick": 10.486146095717885,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "62072aa60e4b9cb63b33055b1d08b641faff555d4302e7f5f34fdb98e6f64aad",
+            "groups": {
+              "faults": {
+                "flip_flops": 2,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 16,
+                "q_bit_transitions": 7236
+              },
+              "operational_context": {
+                "flip_flops": 208,
+                "q_bit_transitions": 283
+              },
+              "other_registers": {
+                "flip_flops": 6,
+                "q_bit_transitions": 4536
+              },
+              "population_counts": {
+                "flip_flops": 70,
+                "q_bit_transitions": 11494
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "receiver_ids": {
+                "flip_flops": 192,
+                "q_bit_transitions": 3264
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 6347
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 144
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 162100000
+          }
+        },
+        {
+          "powerup_pattern": 1,
+          "fixture": "cancel_and_recover",
+          "ticks": 3176,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 1168,
+            "observed_flip_flops": 1168,
+            "q_bit_transitions": 33304,
+            "q_bit_transitions_per_tick": 10.486146095717885,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "62072aa60e4b9cb63b33055b1d08b641faff555d4302e7f5f34fdb98e6f64aad",
+            "groups": {
+              "faults": {
+                "flip_flops": 2,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 16,
+                "q_bit_transitions": 7236
+              },
+              "operational_context": {
+                "flip_flops": 208,
+                "q_bit_transitions": 283
+              },
+              "other_registers": {
+                "flip_flops": 6,
+                "q_bit_transitions": 4536
+              },
+              "population_counts": {
+                "flip_flops": 70,
+                "q_bit_transitions": 11494
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "receiver_ids": {
+                "flip_flops": 192,
+                "q_bit_transitions": 3264
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 6347
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 144
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 162100000
+          }
+        }
+      ]
+    },
+    {
+      "kernel": "byte_frontier",
+      "n": 64,
+      "mapped_sha256": "78a81d428c10f3d4870afe7af37bad63b2630a143460887031b97350da1d00c5",
+      "mapped_json_sha256": "dcd249042cc4b28410ef168a44dc71734e7c590145694bc4ed404b98e3fc89b2",
+      "sta_netlist_sha256": "973d3fa2610330dd240d268382f23f2ce2abc0651aec0a176ec7ac185ef29ee4",
+      "timing": {
+        "minimum_period_ns": 19.52,
+        "maximum_frequency_mhz": 51.22,
+        "worst_slack_ns_at_20mhz": 30.48,
+        "log": "build/byte-population/analysis/byte_frontier-n64/timing.log"
+      },
+      "scenarios": [
+        {
+          "fixture": "clean_xor_00",
+          "ticks": 24780,
+          "duration_seconds": 0.0012389999999999999,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 1064,
+            "observed_flip_flops": 1064,
+            "q_bit_transitions": 55492,
+            "q_bit_transitions_per_tick": 2.2393866020984663,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "8a4978e83338fe81d9db476df7aa6fe5ef96f0575c126847e405126aeb97fa83",
+            "groups": {
+              "faults": {
+                "flip_flops": 3,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 32,
+                "q_bit_transitions": 2030
+              },
+              "operational_context": {
+                "flip_flops": 296,
+                "q_bit_transitions": 2583
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "region_metadata": {
+                "flip_flops": 59,
+                "q_bit_transitions": 397
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 49554
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 928
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 1242300000
+          },
+          "annotation": {
+            "vcd": 57349,
+            "unannotated": 0
+          },
+          "power_watts": {
+            "Sequential": {
+              "internal": 0.001146908384,
+              "switching": 4.734559411e-07,
+              "leakage": 5.261113074e-07,
+              "total": 0.001147907926
+            },
+            "Combinational": {
+              "internal": 1.509459526e-05,
+              "switching": 2.076370038e-05,
+              "leakage": 1.765761112e-06,
+              "total": 3.762405686e-05
+            },
+            "Clock": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Macro": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Pad": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Total": {
+              "internal": 0.001162003493,
+              "switching": 2.123716513e-05,
+              "leakage": 2.291907322e-06,
+              "total": 0.001185532543
+            }
+          },
+          "energy_joules": 1.468874820777e-06,
+          "vcd_sha256": "2607a09bcfd15dbb317a5ae1cfe7d797c1c33262ff6025445839b0e248a48438",
+          "log": "build/byte-population/analysis/byte_frontier-n64/clean_xor_00/power.log"
+        },
+        {
+          "fixture": "clean_xor_a5",
+          "ticks": 24780,
+          "duration_seconds": 0.0012389999999999999,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 1064,
+            "observed_flip_flops": 1064,
+            "q_bit_transitions": 56373,
+            "q_bit_transitions_per_tick": 2.2749394673123486,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "4009820e466bf767e86fb9e56de9cb2aac31a5e84b9d43ba4fd325bd7745f91e",
+            "groups": {
+              "faults": {
+                "flip_flops": 3,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 32,
+                "q_bit_transitions": 2128
+              },
+              "operational_context": {
+                "flip_flops": 296,
+                "q_bit_transitions": 3110
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "region_metadata": {
+                "flip_flops": 59,
+                "q_bit_transitions": 573
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 49554
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 1008
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 1242300000
+          },
+          "annotation": {
+            "vcd": 57349,
+            "unannotated": 0
+          },
+          "power_watts": {
+            "Sequential": {
+              "internal": 0.001147823757,
+              "switching": 4.834282095e-07,
+              "leakage": 5.264865877e-07,
+              "total": 0.00114883366
+            },
+            "Combinational": {
+              "internal": 1.562697071e-05,
+              "switching": 2.162749297e-05,
+              "leakage": 1.766080231e-06,
+              "total": 3.902054232e-05
+            },
+            "Clock": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Macro": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Pad": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Total": {
+              "internal": 0.00116345135,
+              "switching": 2.211093124e-05,
+              "leakage": 2.292603085e-06,
+              "total": 0.001187854796
+            }
+          },
+          "energy_joules": 1.471752092244e-06,
+          "vcd_sha256": "1a66240122d97a12eb26d2b3492a7777e09a7de3c5f12ea2e3456fcd6f29731e",
+          "log": "build/byte-population/analysis/byte_frontier-n64/clean_xor_a5/power.log"
+        },
+        {
+          "fixture": "cancel_and_recover",
+          "ticks": 3176,
+          "duration_seconds": 0.00015879999999999998,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 1064,
+            "observed_flip_flops": 1064,
+            "q_bit_transitions": 7339,
+            "q_bit_transitions_per_tick": 2.3107682619647356,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "8a4978e83338fe81d9db476df7aa6fe5ef96f0575c126847e405126aeb97fa83",
+            "groups": {
+              "faults": {
+                "flip_flops": 3,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 32,
+                "q_bit_transitions": 281
+              },
+              "operational_context": {
+                "flip_flops": 296,
+                "q_bit_transitions": 450
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "region_metadata": {
+                "flip_flops": 59,
+                "q_bit_transitions": 117
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 6347
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 144
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 162100000
+          },
+          "annotation": {
+            "vcd": 57349,
+            "unannotated": 0
+          },
+          "power_watts": {
+            "Sequential": {
+              "internal": 0.001143356785,
+              "switching": 4.943331078e-07,
+              "leakage": 5.241493568e-07,
+              "total": 0.001144375186
+            },
+            "Combinational": {
+              "internal": 1.575601709e-05,
+              "switching": 2.236742694e-05,
+              "leakage": 1.7648224e-06,
+              "total": 3.988826575e-05
+            },
+            "Clock": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Macro": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Pad": {
+              "internal": 0.0,
+              "switching": 0.0,
+              "leakage": 0.0,
+              "total": 0.0
+            },
+            "Total": {
+              "internal": 0.001159113483,
+              "switching": 2.286175368e-05,
+              "leakage": 2.289009899e-06,
+              "total": 0.001184264198
+            }
+          },
+          "energy_joules": 1.8806115464239999e-07,
+          "vcd_sha256": "6d67c742f6aa707c8f62f2a61882e3dc7af925017fb3168d4df4f592e5e91c31",
+          "log": "build/byte-population/analysis/byte_frontier-n64/cancel_and_recover/power.log"
+        }
+      ],
+      "powerup_controls": [
+        {
+          "powerup_pattern": 0,
+          "fixture": "cancel_and_recover",
+          "ticks": 3176,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 1064,
+            "observed_flip_flops": 1064,
+            "q_bit_transitions": 7339,
+            "q_bit_transitions_per_tick": 2.3107682619647356,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "8a4978e83338fe81d9db476df7aa6fe5ef96f0575c126847e405126aeb97fa83",
+            "groups": {
+              "faults": {
+                "flip_flops": 3,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 32,
+                "q_bit_transitions": 281
+              },
+              "operational_context": {
+                "flip_flops": 296,
+                "q_bit_transitions": 450
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "region_metadata": {
+                "flip_flops": 59,
+                "q_bit_transitions": 117
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 6347
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 144
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 162100000
+          }
+        },
+        {
+          "powerup_pattern": 1,
+          "fixture": "cancel_and_recover",
+          "ticks": 3176,
+          "gate_replay_passed": true,
+          "register_activity": {
+            "mapped_flip_flops": 1064,
+            "observed_flip_flops": 1064,
+            "q_bit_transitions": 7339,
+            "q_bit_transitions_per_tick": 2.3107682619647356,
+            "unknown_q_values": 0,
+            "post_configuration_q_state_sha256": "8a4978e83338fe81d9db476df7aa6fe5ef96f0575c126847e405126aeb97fa83",
+            "groups": {
+              "faults": {
+                "flip_flops": 3,
+                "q_bit_transitions": 0
+              },
+              "filter_schedule": {
+                "flip_flops": 32,
+                "q_bit_transitions": 281
+              },
+              "operational_context": {
+                "flip_flops": 296,
+                "q_bit_transitions": 450
+              },
+              "program_and_configuration": {
+                "flip_flops": 648,
+                "q_bit_transitions": 0
+              },
+              "region_metadata": {
+                "flip_flops": 59,
+                "q_bit_transitions": 117
+              },
+              "time_counter": {
+                "flip_flops": 16,
+                "q_bit_transitions": 6347
+              },
+              "transport_and_samples": {
+                "flip_flops": 10,
+                "q_bit_transitions": 144
+              }
+            },
+            "vcd_timescale": "1ps",
+            "vcd_first_timestamp": 3300000,
+            "vcd_last_timestamp": 162100000
+          }
+        }
+      ]
+    }
+  ],
+  "complete": true,
+  "elapsed_seconds": 437.365
+}

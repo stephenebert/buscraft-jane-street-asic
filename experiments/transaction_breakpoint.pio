@@ -1,0 +1,58 @@
+; One-shot I2C write breakpoint using ordinary RP2040 PIO instructions.
+; Assemble with the official pico-sdk pioasm, RP2040/PIO version 0.
+;
+; IN_BASE = SDA GPIO; SCL is the next GPIO (WAIT PIN indices are relative).
+; JMP_PIN = SCL GPIO; SET_BASE = SCL GPIO; SET_COUNT = 1.
+; Configure IN shift left, OUT shift right, both autopush/autopull disabled.
+; Before enabling: clear IRQ0/1 and FIFOs, set SCL output latch to zero,
+; release SCL direction, and enqueue exactly one TX word:
+;     ((data_byte_count - 1) << 8) | (seven_bit_address << 1)
+; data_byte_count is 1..2^24. The R/W bit must be zero.
+;
+; Contract: arm while idle, then one uninterrupted write with valid ACKs.
+; STOP/repeated START/NACK are not decoded. A controlled fixture or external
+; guardian must enforce this scope; do not attach this alone to arbitrary bus
+; traffic. Break before the selected data byte's ACK, after its eighth fall.
+; IRQ0 means held: clear it only to release. IRQ1 means address/start reject.
+; After release or reject the SM parks until explicitly reinitialized.
+
+.program transaction_breakpoint
+.pio_version 0
+.wrap_target
+    pull block
+    out y, 8                   ; Complete address byte, including write bit.
+    wait 1 pin 0               ; Observe idle SDA high before its START fall.
+    wait 1 pin 1
+    wait 0 pin 0
+    jmp pin address            ; SCL must still be high after the SDA fall.
+    jmp reject
+address:
+    set x, 7
+    mov isr, null
+address_bit:
+    wait 0 pin 1
+    wait 1 pin 1
+    in pins, 1
+    jmp x-- address_bit
+    mov x, isr
+    jmp x!=y reject
+    out y, 24                  ; Number of additional data bytes after first.
+next_byte:
+    wait 0 pin 1               ; Previous address/data byte's ninth clock.
+    wait 1 pin 1               ; Observe ACK clock; SDA ACK value is not read.
+    set x, 7
+data_bit:
+    wait 0 pin 1
+    wait 1 pin 1
+    jmp x-- data_bit
+    wait 0 pin 1               ; Eighth falling edge, before this byte's ACK.
+    jmp y-- next_byte
+    set pindirs, 1             ; Output latch is zero: assert SCL low only.
+    irq wait 0                 ; Notify CPU/peer and hold until explicit clear.
+    set pindirs, 0             ; Release, never actively drive SCL high.
+    jmp park
+reject:
+    irq 1
+park:
+    jmp park
+.wrap

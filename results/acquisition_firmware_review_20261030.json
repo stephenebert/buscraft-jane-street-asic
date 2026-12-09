@@ -1,0 +1,70 @@
+{
+  "schema": "buscraft-acquisition-formal-independent-review-v1",
+  "date": "2026-10-30",
+  "status": "accepted_with_stated_limits",
+  "review_scope": "Independent source, generated-model, raw-log, counterexample, waveform and documentation review. No solver, simulator or production program was run by this reviewer. Only this review record was added.",
+  "reviewed_source_commit": "19857b1c8c943d666b6824c01cb11e97a49be718",
+  "frozen_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "blocking_findings": [],
+  "acquisition": {
+    "status": "accepted_completed_observations",
+    "positive_boots": 3,
+    "extra_diagnostic_counts": [0, 1, 7],
+    "negative_boots_rejected": 2,
+    "copied_evidence_controls_rejected": 3,
+    "checks": [
+      "The original real-driver probe, metadata, two sysfs reads and three raw IIO scans remain in the derived guest.",
+      "Read the extra-7 raw console: all twelve diagnostic reads precede the buffer-enable barrier and explicit ARM request; the following three SPI reads yield the literal healthy, fault and recovery application rows.",
+      "The separate guest ARM channel coordinates readiness explicitly. The completed-read count validates the boundary; the host does not infer readiness automatically from it.",
+      "Captured loader transactions are exactly engine-zero STOP then START. The auditor checks actual CS and both SCLK edges, output ownership and resolution, reset and enable, no reloads and no acquisition host transitions.",
+      "The decoded UART stream has exact alternating 64050 ns and 64075 ns frame intervals across diagnostics, arm and acquisition.",
+      "The verifier checks actual initramfs guest, fixture and application bytes, the captured kernel, the qualified firmware image and the one-word no-advance mutation.",
+      "The revised verifier reads existing observer controls instead of trying to recreate them, permitting repeated checks of a retained packet."
+    ],
+    "retained_failure": "The original full-linux-01 aggregate remains failed. All five boots completed. Its missing-arm negative also failed arm_idle_bus because the omitted operation has a zero-duration interval at the next CS assertion. The separate verifier requires that exact boundary, no public arm commands, wrong wire and application rows, and no unrelated SPI, UART, transport or completion failure. Positive acceptance was not relaxed. No second successful full orchestration run is claimed.",
+    "verification_report_sha256": "0d768692fda75310a45763f2919d5955df41659254ea2dbd49706a08ea1e436e",
+    "receipt_sha256": "1ac524aa960f8201e9b061a730bf725430574450af7f577e9fa0c30b4d75b41d"
+  },
+  "formal": {
+    "status": "accepted_conditional_bounded_checks",
+    "attempt": "build/reply-sequence-formal-20261030-03",
+    "positive_jobs": 21,
+    "satisfying_covers": 62,
+    "sensitivity_counterexamples": 3,
+    "checks": [
+      "The generated diff appends fixed-ROM initialization, checkpoint assumptions, assertions and a wrapper without replacing production execution statements.",
+      "The write-site guard permits arbitrary binary execution registers, PC, received index and pin inputs, with fixed program bytes and inactive host controls. The remaining jobs have explicit internal checkpoint preconditions.",
+      "Symbolic initial-state equalities are initial assumptions, enforced by -set-assumes. -set-init-def matches the documented binary-state scope.",
+      "async2sync lowers edge-sensitive formal check cells before chformal. The source core has synchronous state updates and formal reset and enable are constants. This is not an asynchronous-reset or CDC proof.",
+      "Independently read and hash-checked every raw proof log: 21 success markers and three expected failing-model markers, all with return code zero and no timeout or recorded warning.",
+      "Independently read all 62 terminal cover VCDs. Every terminal witness is true. Per-index covers have the requested initial index, expected final RX, released output direction and wait PC six.",
+      "Read the abort-PC13/index2 witness: actual execution traverses PC13,2,3,4,5,6, releases directions and watchdog, and preserves index2.",
+      "Independently read each mutant counterexample. No-advance settles at RX0 instead of expected1. Abort-to-commit increments RX0 to1 at PC81 at age8. Extra-clock-to-commit increments RX0 to1 at PC81 at age47.",
+      "Reviewed the offline verifier: it regenerates the fixed image and appended model from captured source, checks raw outcomes and all cover identities, inspects mutation mechanisms, and re-audits the core-port pin trace.",
+      "The 84201-clock directed core-port witness uploads84 words, exercises 31/0/32/33-edge requests, valid retries, hold-last and watchdog restart. It decodes literal reply bits and records all three indices at the relevant checkpoints."
+    ],
+    "retained_setup_failures": [
+      "Attempt01: Yosys rejected nonconstant initialization assignments; no proof result claimed.",
+      "Attempt02: Yosys required lowering edge-triggered formal check cells; no proof result claimed.",
+      "Offline verifier first attempt: Yosys WaveJSON contains invalid JSON escapes in generated signal names. The corrected verifier reads the unchanged authoritative VCD, retaining the failed parser observation."
+    ],
+    "plan_sha256": "018bc68d6d86e9aa468e2806a63c4a694439b9b79e7244934d04deb276bc6de5",
+    "result_sha256": "60dbdae690408367837b0ab27960d8c20d1b32107f980d3ef5c1c056f1c61f77",
+    "verified_report_sha256": "1b260e844e340a297830b81fedd0f731e643dad09e19aec0ba49bd4c6ad3a21f",
+    "verifier_sha256_at_review": "59691032ec597df5dedfe6d99c4458f1f5ae5ae1860dff46c537f2db38d5737e"
+  },
+  "resolved_review_findings": [
+    "Replaced decoder-only UART continuity with exact frame cadence checks.",
+    "Added actual CS and falling-SCLK observation, pin resolution and reset/enable capture.",
+    "Expanded the write-site guard from selected initial registers to arbitrary binary execution state and added per-index completion covers.",
+    "Named the direct-core upload witness accurately and added actual output-word decoding.",
+    "Documented bounded event schedules and checkpoint preconditions rather than claiming arbitrary complete SPI-history correctness."
+  ],
+  "remaining_limits": [
+    "Linux executes through a synthetic SPI fixture with functional RTL. Chip time pauses during QEMU and IPC waits; wall-clock/controller latency is not measured.",
+    "Acquisition requires an explicit post-diagnostic ARM; this does not automatically infer the meaning of arbitrary Linux reads.",
+    "Formal tail schedules use selected bounded event ranges, not arbitrary stalls. There is no inductive invariant connecting every external edge history to the initialized checkpoints.",
+    "The directed core-port witness bypasses the chip serial loader and routing. The separate Linux test exercises that top-level path, but no universal proof of it is claimed.",
+    "These checks do not establish a hardware FIFO, a novel proof algorithm, superiority over alternatives, SDF timing, electrical behavior, temperature, manufactured silicon or physical board operation."
+  ]
+}

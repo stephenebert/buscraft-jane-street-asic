@@ -1,0 +1,473 @@
+{
+  "schema": "mcp23017-race-window-plan-v1",
+  "status": "declared_before_new_DUT_execution",
+  "date": "2026-10-06",
+  "source_release_commit": "0acae66dcf74b8b52aaa9fe5794f330336b07d25",
+  "question": "For one persistent GPA0 rise, which selected placements around interrupt-register reads make unchanged Linux driver revisions deliver, consume without notification, or block?",
+  "kernel_base": "50bdc4d44110acb5f45670227b16b9fbbaf08527",
+  "source_variants": {
+    "old": "50bdc4d44110acb5f45670227b16b9fbbaf08527",
+    "race_fix": "897120d41e7afd9da435cb00041a142aeeb53c07",
+    "complete_fix": "884af72c90016cfccd5717439c86b48702cbf184"
+  },
+  "driver_source_sha256": {
+    "old": "2169d84cd90e4c9278962098188886a198b220aad6e74e9ae0cd970e2124c6e3",
+    "race_fix": "d393d4293f8b560662884cf8058f6c7354568167c5476947799a2082bd881bfa",
+    "complete_fix": "a97d31530c474c17ee28d983740322c5c357e5a58be8bd2ed3bf30574004b884"
+  },
+  "fresh_guest_per_case": true,
+  "declared_boot_count": 30,
+  "core_clock_hz": 20000000,
+  "bus_half_period_core_cycles": 100,
+  "source_phase_ns": 0,
+  "input": "One persistent low-to-high GPA0 transition sourced only by actual RTL P2; no event in the negative control.",
+  "device_configuration": {
+    "i2c_address": 32,
+    "bank": 0,
+    "sequential": true,
+    "iodir": 32639,
+    "olat": 0,
+    "iocon": 8,
+    "gpinten": 1,
+    "intcon": 0,
+    "capture_seed": 0
+  },
+  "measurement_fixture": {
+    "initial_service": "Separate modeled shared-line source invokes actual kernel threaded dispatch.",
+    "unmask_counter": "Counter observed before ARM and compared after ARM; pre-arm/probe unmasking must not satisfy first completion. Counter is instrumentation only.",
+    "idle_query_count": 300,
+    "idle_query_core_cycles": 100,
+    "idle_query_total_us": 1500,
+    "query_start": "Only after first parent IRQ completion and not while broker_busy. Uses existing LI_IOC_QUERY; no loader command or host P2 operation after arming.",
+    "completion": "Observe all 300 queries and existing 1500 ms guest quiet interval; ordinary GPIO-value ioctl then tests driver lock progress with existing 10 s guest bound.",
+    "timing_limit": "Guest execution and IPC do not advance RTL time. Declared bus transfers and explicit query idles do. First old-driver service contains no added query idles; this is not calibrated real-time Linux timing."
+  },
+  "model_assumptions": [
+    "The bounded digital peer snapshots a register byte when transmission begins, after the read-address ACK fall for INTFA. Whole-byte snapshot at that point is an explicit model choice, not a datasheet-guaranteed sampling aperture.",
+    "A per-bank INTCAP/GPIO read clears at the terminal data-bit falling edge, after its LSb; zero analog propagation delay is a declared idealization.",
+    "Only GPA0 changes; it stays high. No simultaneous edges, bounce, second input, or reassertion sequence is covered.",
+    "Current MCP23017 output-only pins GPA7/GPB7 are reserved output-low by actual kernel GPIO requests.",
+    "The peer sees only resolved wires and configuration, never a driver revision, expected outcome, or selected delay."
+  ],
+  "source_grounded_prediction": [
+    "If initial INTFA reports an event, all three source variants follow the full read path and should notify once, clear IRQ, and release their lock.",
+    "If initial INTF is zero, the old source still reads INTCAP and GPIO before returning. A rise consumed before the final GPIOA read-clear produces no notification. A rise after that clear should remain pending and be notified on another service.",
+    "The intermediate source returns early when INTF is zero while retaining its mutex. A later input remains pending and a normal GPIO-value ioctl should block at that mutex.",
+    "The complete source takes its unlock path for zero INTF, leaving a later event for kernel redispatch and one userspace notification."
+  ],
+  "cases": [
+    {
+      "id": "none",
+      "condition": "none",
+      "delay_us": null,
+      "expected_rising_edges": 0,
+      "expected_first_intfa": 0,
+      "expected": {
+        "old": {
+          "notifications": 0,
+          "post_read_done": true,
+          "pending": 0,
+          "mutex_blocked": false
+        },
+        "race_fix": {
+          "notifications": 0,
+          "post_read_done": false,
+          "pending": 0,
+          "mutex_blocked": true
+        },
+        "complete_fix": {
+          "notifications": 0,
+          "post_read_done": true,
+          "pending": 0,
+          "mutex_blocked": false
+        }
+      },
+      "placement": "P2 remains low through the complete observation."
+    },
+    {
+      "id": "before",
+      "condition": "before",
+      "delay_us": null,
+      "expected_rising_edges": 1,
+      "expected_first_intfa": 1,
+      "expected": {
+        "old": {
+          "notifications": 1,
+          "post_read_done": true,
+          "pending": 0,
+          "mutex_blocked": false
+        },
+        "race_fix": {
+          "notifications": 1,
+          "post_read_done": true,
+          "pending": 0,
+          "mutex_blocked": false
+        },
+        "complete_fix": {
+          "notifications": 1,
+          "post_read_done": true,
+          "pending": 0,
+          "mutex_blocked": false
+        }
+      },
+      "placement": "P2 rises after driver configuration and before the first service INTFA snapshot."
+    },
+    {
+      "id": "delay_0010us",
+      "condition": "late",
+      "delay_us": 10,
+      "delay_clocks": 200,
+      "expected_rising_edges": 1,
+      "expected_first_intfa": 0,
+      "expected": {
+        "old": {
+          "notifications": 0,
+          "post_read_done": true,
+          "pending": 0,
+          "mutex_blocked": false
+        },
+        "race_fix": {
+          "notifications": 0,
+          "post_read_done": false,
+          "pending": 1,
+          "mutex_blocked": true
+        },
+        "complete_fix": {
+          "notifications": 1,
+          "post_read_done": true,
+          "pending": 0,
+          "mutex_blocked": false
+        }
+      },
+      "nominal_old_placement": "INTFA data byte",
+      "old_placement_constraints": {
+        "strictly_after": "first_intfa_snapshot",
+        "strictly_before": "first_intfa_terminal_fall"
+      },
+      "all_driver_placement_constraints": {
+        "anchor": "first service INTFA snapshot, coincident with read-address ACK falling edge",
+        "minimum_delta_ps": 10000000,
+        "maximum_delta_ps": 12000000
+      }
+    },
+    {
+      "id": "delay_0090us",
+      "condition": "late",
+      "delay_us": 90,
+      "delay_clocks": 1800,
+      "expected_rising_edges": 1,
+      "expected_first_intfa": 0,
+      "expected": {
+        "old": {
+          "notifications": 0,
+          "post_read_done": true,
+          "pending": 0,
+          "mutex_blocked": false
+        },
+        "race_fix": {
+          "notifications": 0,
+          "post_read_done": false,
+          "pending": 1,
+          "mutex_blocked": true
+        },
+        "complete_fix": {
+          "notifications": 1,
+          "post_read_done": true,
+          "pending": 0,
+          "mutex_blocked": false
+        }
+      },
+      "nominal_old_placement": "ACK between INTFA and INTFB",
+      "old_placement_constraints": {
+        "strictly_after": "first_intfa_terminal_fall",
+        "strictly_before": "first_intfb_snapshot"
+      },
+      "all_driver_placement_constraints": {
+        "anchor": "first service INTFA snapshot, coincident with read-address ACK falling edge",
+        "minimum_delta_ps": 90000000,
+        "maximum_delta_ps": 92000000
+      }
+    },
+    {
+      "id": "delay_0120us",
+      "condition": "late",
+      "delay_us": 120,
+      "delay_clocks": 2400,
+      "expected_rising_edges": 1,
+      "expected_first_intfa": 0,
+      "expected": {
+        "old": {
+          "notifications": 0,
+          "post_read_done": true,
+          "pending": 0,
+          "mutex_blocked": false
+        },
+        "race_fix": {
+          "notifications": 0,
+          "post_read_done": false,
+          "pending": 1,
+          "mutex_blocked": true
+        },
+        "complete_fix": {
+          "notifications": 1,
+          "post_read_done": true,
+          "pending": 0,
+          "mutex_blocked": false
+        }
+      },
+      "nominal_old_placement": "INTFB data byte",
+      "old_placement_constraints": {
+        "strictly_after": "first_intfb_snapshot",
+        "strictly_before": "first_intfb_terminal_fall"
+      },
+      "all_driver_placement_constraints": {
+        "anchor": "first service INTFA snapshot, coincident with read-address ACK falling edge",
+        "minimum_delta_ps": 120000000,
+        "maximum_delta_ps": 122000000
+      }
+    },
+    {
+      "id": "delay_0450us",
+      "condition": "late",
+      "delay_us": 450,
+      "delay_clocks": 9000,
+      "expected_rising_edges": 1,
+      "expected_first_intfa": 0,
+      "expected": {
+        "old": {
+          "notifications": 0,
+          "post_read_done": true,
+          "pending": 0,
+          "mutex_blocked": false
+        },
+        "race_fix": {
+          "notifications": 0,
+          "post_read_done": false,
+          "pending": 1,
+          "mutex_blocked": true
+        },
+        "complete_fix": {
+          "notifications": 1,
+          "post_read_done": true,
+          "pending": 0,
+          "mutex_blocked": false
+        }
+      },
+      "nominal_old_placement": "old INTCAP command phase",
+      "old_placement_constraints": {
+        "strictly_after": "first_intf_transfer_end",
+        "strictly_before": "first_intcapa_snapshot"
+      },
+      "all_driver_placement_constraints": {
+        "anchor": "first service INTFA snapshot, coincident with read-address ACK falling edge",
+        "minimum_delta_ps": 450000000,
+        "maximum_delta_ps": 452000000
+      }
+    },
+    {
+      "id": "delay_0575us",
+      "condition": "late",
+      "delay_us": 575,
+      "delay_clocks": 11500,
+      "expected_rising_edges": 1,
+      "expected_first_intfa": 0,
+      "expected": {
+        "old": {
+          "notifications": 0,
+          "post_read_done": true,
+          "pending": 0,
+          "mutex_blocked": false
+        },
+        "race_fix": {
+          "notifications": 0,
+          "post_read_done": false,
+          "pending": 1,
+          "mutex_blocked": true
+        },
+        "complete_fix": {
+          "notifications": 1,
+          "post_read_done": true,
+          "pending": 0,
+          "mutex_blocked": false
+        }
+      },
+      "nominal_old_placement": "old INTCAPA data byte",
+      "old_placement_constraints": {
+        "strictly_after": "first_intcapa_snapshot",
+        "strictly_before": "first_intcapa_clear"
+      },
+      "all_driver_placement_constraints": {
+        "anchor": "first service INTFA snapshot, coincident with read-address ACK falling edge",
+        "minimum_delta_ps": 575000000,
+        "maximum_delta_ps": 577000000
+      }
+    },
+    {
+      "id": "delay_0665us",
+      "condition": "late",
+      "delay_us": 665,
+      "delay_clocks": 13300,
+      "expected_rising_edges": 1,
+      "expected_first_intfa": 0,
+      "expected": {
+        "old": {
+          "notifications": 0,
+          "post_read_done": true,
+          "pending": 0,
+          "mutex_blocked": false
+        },
+        "race_fix": {
+          "notifications": 0,
+          "post_read_done": false,
+          "pending": 1,
+          "mutex_blocked": true
+        },
+        "complete_fix": {
+          "notifications": 1,
+          "post_read_done": true,
+          "pending": 0,
+          "mutex_blocked": false
+        }
+      },
+      "nominal_old_placement": "old INTCAPB data byte",
+      "old_placement_constraints": {
+        "strictly_after": "first_intcapa_clear",
+        "strictly_before": "first_intcapb_clear"
+      },
+      "all_driver_placement_constraints": {
+        "anchor": "first service INTFA snapshot, coincident with read-address ACK falling edge",
+        "minimum_delta_ps": 665000000,
+        "maximum_delta_ps": 667000000
+      }
+    },
+    {
+      "id": "delay_1100us",
+      "condition": "late",
+      "delay_us": 1100,
+      "delay_clocks": 22000,
+      "expected_rising_edges": 1,
+      "expected_first_intfa": 0,
+      "expected": {
+        "old": {
+          "notifications": 0,
+          "post_read_done": true,
+          "pending": 0,
+          "mutex_blocked": false
+        },
+        "race_fix": {
+          "notifications": 0,
+          "post_read_done": false,
+          "pending": 1,
+          "mutex_blocked": true
+        },
+        "complete_fix": {
+          "notifications": 1,
+          "post_read_done": true,
+          "pending": 0,
+          "mutex_blocked": false
+        }
+      },
+      "nominal_old_placement": "old GPIOA data byte",
+      "old_placement_constraints": {
+        "strictly_after": "first_gpioa_snapshot",
+        "strictly_before": "first_gpioa_clear"
+      },
+      "all_driver_placement_constraints": {
+        "anchor": "first service INTFA snapshot, coincident with read-address ACK falling edge",
+        "minimum_delta_ps": 1100000000,
+        "maximum_delta_ps": 1102000000
+      }
+    },
+    {
+      "id": "delay_1300us",
+      "condition": "late",
+      "delay_us": 1300,
+      "delay_clocks": 26000,
+      "expected_rising_edges": 1,
+      "expected_first_intfa": 0,
+      "expected": {
+        "old": {
+          "notifications": 1,
+          "post_read_done": true,
+          "pending": 0,
+          "mutex_blocked": false
+        },
+        "race_fix": {
+          "notifications": 0,
+          "post_read_done": false,
+          "pending": 1,
+          "mutex_blocked": true
+        },
+        "complete_fix": {
+          "notifications": 1,
+          "post_read_done": true,
+          "pending": 0,
+          "mutex_blocked": false
+        }
+      },
+      "nominal_old_placement": "after old initial GPIO transaction",
+      "old_placement_constraints": {
+        "strictly_after": "first_gpio_transfer_end",
+        "strictly_before": null
+      },
+      "all_driver_placement_constraints": {
+        "anchor": "first service INTFA snapshot, coincident with read-address ACK falling edge",
+        "minimum_delta_ps": 1300000000,
+        "maximum_delta_ps": 1302000000
+      }
+    }
+  ],
+  "qualification_required": [
+    "Verify kernel, driver modules, fixture, guest, RTL and loaded instruction hashes; retain exact sources and commands.",
+    "Decode resolved SDA/SCL/P2/IRQ independently, including first INTF bytes, each relevant read-clear edge, and P2 placement. Match bytes to actual kernel transfer requests.",
+    "Require expected actual P2 rise count in every driver/condition, actual delay within the frozen 0..2 us recognition allowance, and old-driver placement in its declared interval. Missing or misplaced input is an infrastructure/placement failure, never a successful driver result.",
+    "Reconstruct per-bank effects independently from wire bytes and actual P2; cross-check peer ledger and final pending state.",
+    "Verify first IRQ completion precedes added queries and exactly 300 query RPCs advance 1500 us. No guest-version selector or forced driver outcome is permitted.",
+    "Count actual userspace rising notifications and preserve ordinary post-read completion or blocked kernel stack; a ten-second block is a bounded observation, not proof of eternal deadlock.",
+    "Reconcile summary, trace, guest console and RPC ledgers; expected outcomes are comparison inputs, not simulator controls."
+  ],
+  "falsification": [
+    "A valid in-window case where complete repair loses the edge, duplicates notification, leaves pending IRQ or blocks contradicts the declared result under these modeled conditions.",
+    "A valid old-driver in-window case that delivers, or a valid after-final-clear case that loses, contradicts the frozen causal map and must remain reported.",
+    "Missing stimulus in a repaired path disproves qualification of the timing fixture rather than demonstrating repair success.",
+    "Changed or corrupted event placement, notification, query count or program identity must be rejected by the independent audit.",
+    "Any qualification failure or prediction discrepancy remains visible; do not revise plan.json after execution. New interpretations or reruns require a separately numbered plan/report."
+  ],
+  "not_established": [
+    "Measured physical MCP23017 race-window width or exact sampling aperture",
+    "Manufactured ASIC, board, analog behavior or full routed-timing simulation of this new sweep",
+    "All event schedules, all bus rates, multicore execution orders, or all input combinations",
+    "New discovery of these already-fixed Linux bugs",
+    "Faster debugging, developer preference, superiority to capable ordinary tools, or an award probability"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://github.com/torvalds/linux/commit/897120d41e7afd9da435cb00041a142aeeb53c07",
+      "purpose": "Reported lost-event race and early-return repair."
+    },
+    {
+      "id": "S2",
+      "url": "https://github.com/torvalds/linux/commit/884af72c90016cfccd5717439c86b48702cbf184",
+      "purpose": "Missing-unlock follow-up."
+    },
+    {
+      "id": "S3",
+      "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23017-MCP23S17-16-Bit-IO-Expander-with-Serial-Interface-DS20001952.pdf",
+      "revision": "DS20001952E",
+      "sections": [
+        "3.5.8",
+        "3.5.9",
+        "3.6.1",
+        "3.6.4",
+        "3.6.5"
+      ],
+      "purpose": "Flag/capture and per-bank read-clear behavior; checked against current official PDF."
+    }
+  ],
+  "preserve": [
+    "Earlier release and all prior unsuccessful comparisons",
+    "This plan and independent prediction notes before any new DUT execution",
+    "Failed builds/runs, raw wire data, source and binary provenance, actual discrepancies"
+  ]
+}

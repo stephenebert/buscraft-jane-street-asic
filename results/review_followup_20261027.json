@@ -1,0 +1,85 @@
+{
+  "schema": "buscraft-review-followup-v1",
+  "status": "passed",
+  "source_parent_commit": "6f964bb455c96a972155fa521591ae557946d591",
+  "frozen_hardware_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "source_sha256": {
+    ".github/workflows/test.yaml": "fae921e950df6cef21fd1273700c8beabbcbef82be1162c100b0a92934cb5f16",
+    "demo/asic-bringup/continuous.py": "cf7b2110c0a867dd8cfc011388ca84d0f9c93dbaf0bf4b73e176f60aa3cde000",
+    "demo/asic-bringup/loader.py": "f378b1b71999c3ad61014ab37687278bf967b1c24dd379f29f9de25508ca64cf",
+    "experiments/asic_board_loader/check_profile_evidence.py": "a0be0cde5c127c5b9e43405ad5ec520ed070e3ae222be99194b0a3fee9e34c2b",
+    "experiments/asic_board_loader/prepare_sdk.py": "6ac1baea73cf476ddf75fe0020164963de295e31cff7db0aa1673b2582e2b149",
+    "experiments/clock_envelope/restore.py": "8340f565e2f4a5e2e22bbbce7940c679f4b67823b803ae7e336bb492b624a568",
+    "experiments/clock_margin/restore.py": "cd066e29f24ff5b02a5560fa656c2944c5844c357fca26cf41f2b73a79b689a7",
+    "experiments/linux_host_bridge/tt_linux_bridge.c": "b20b8c2e694da815fa18a90a37730fd6027d1d5df0ab3508b858520d410d1c7a",
+    "experiments/race_window/kernel_fixture.c": "9657cde77f1fd352ff34d7b942420ed22d629296afb61fd3f44164f9b6947d0c",
+    "experiments/stalled_host/evidence.py": "20ef51d0acee7b95187c7cd98e4931f4c665d142f3f3b14f829af49e9b711ec6",
+    "experiments/stalled_host_linux/build_fixture.py": "626dacb76610d5d13ded965e9e2cd54899b9955e932d7b20030423acd1696876",
+    "experiments/stalled_host_linux/test_reproduce.py": "37be83d1e90bf3620e3fde4cf0408a37667d2c129adf19556b4338045556643d",
+    "test/requirements.txt": "c4a2a15043bca95120737a9fe1a634acf29f2f2f861d50d07f8a8d216da9c00f",
+    "test/test_evidence_source_policy.py": "60a1b2c9b98887b9269fff0619af445fcbd2b4eead93414faddd1b0631cfab12",
+    "test/test_flex_boundaries.py": "60ee0af332509a6f73c7ce81cab8acad0a0e1fcd030ad4412501a252303da94a",
+    "test/test_flex_submission_binding.py": "397e8a79b785ca6c597358d0b2e0b60cf49a17b6fe0952beac1e73c4d108346d",
+    "test/test_optimized_evidence_guards.py": "f855eab46280b17bd34a3da65ac4e60cd46e10c6f721a6b1dc322dfc0646c808",
+    "test/test_package_flex_release.py": "db03d6ce806bbbb69cfdb83da74007a89f4c981e35102b24e7effdd152fd0dc2",
+    "tools/audit_hosted_download.py": "7d55dd396ff974faabd29dbd96afbef73ab49d19dcc9995c249042143fc89b23",
+    "tools/evidence_source_policy.py": "8658ae3f227a629e786fd673e123b8791a70daca56d10160b91ed12da01a1c39",
+    "test/test_controller_rejection_and_clock.py": "ffed3c2eeb5c2b9006c36516992a03b2872dd3cc9ccf1bf73467de8f5293743a",
+    "test/test_fixture_reply_status.py": "6fec556875fefffe24dfc365e167b4e2d4e37f9d71846fc0173f2b8e2810eb98",
+    "test/test_matrix_wrapper_outcome.py": "8c56f9193645bc783a9b8934af75ce7f3ae9ec884ad5d00c45f69210d05ace9b",
+    "test/test_tooling_review_controls.py": "18296a53433b71da567279fe185d48c32947961c2fb7ac97dd5234bde91a7821",
+    "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+    "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+    "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46"
+  },
+  "software_regression": {
+    "cases": 1629,
+    "modules": 120,
+    "excluded_modules": 46,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "source_changes_during_run": [],
+    "dependencies": "Reused local Python 3.12.14, installed packages and previously restored hash-bound fixtures."
+  },
+  "bounded_hardware_and_host": {
+    "rtl_cases_passed": 5,
+    "engines_tested": [
+      0,
+      1
+    ],
+    "mutation_controls_detected": 3,
+    "manual_facade_engines": [
+      0,
+      1
+    ],
+    "continuous_facade_engines": [
+      1
+    ],
+    "kernel_build": "Linux 5.13.0-rc1 retained headers: module, ABI, overlay and repaired fixture build passed. Linux 6.12 API inspected, not compiled."
+  },
+  "targeted_tooling_cases": 89,
+  "final_policy_cases": 23,
+  "targeted_host_cases": 31,
+  "targeted_counts_overlap_combined_regression": true,
+  "integrity_status": "passed",
+  "archive": {
+    "path": "results/review_followup_20261027_evidence.zip",
+    "bytes": 5782625,
+    "sha256": "f180fde6cf8e8cc336ba1a17791af9c67f7b8379d73fd45c19620678b662000a",
+    "files": 1207,
+    "all_manifest_members_verified": true
+  },
+  "retained_attempts": [
+    "Initial regression invocation resolved the venv symlink and used Python without pytest; retained as an environment failure.",
+    "Second regression found 22 source-binding failures after a docstring-only helper edit. Restored the exact helper bytes; kept the watchdog explanation in documentation.",
+    "Initial mutation runner counted intentionally filtered cocotb cases; complete five-case controls replaced it without discarding the first receipt."
+  ],
+  "limits": [
+    "Production RTL and old archives unchanged.",
+    "No full Linux matrix, physical flow or fresh dependency rebuild in this follow-up.",
+    "Functional RTL/facade simulation without SDF; no board or silicon measurements.",
+    "Archive retains receipts, logs and selected host observations; it is not a complete dependency or compiled-binary archive.",
+    "Both repositories remain private; submission Actions disabled and spending configuration untouched."
+  ]
+}

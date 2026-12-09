@@ -1,0 +1,404 @@
+{
+  "schema": "buscraft-stock-tt-8x4-v1",
+  "date_utc": "2026-11-23",
+  "run": 45077534148,
+  "url": "https://github.com/stephenebert/buscraft/actions/runs/45077534148",
+  "source_commit": "cdbd81ed1e4a70253bea2eb7f720c9e85c9b08b7",
+  "comparison_release_commit": "bd29a037c93f27df2a7130fcbe540de369356ac4",
+  "stock_template": "TinyTapeout/ttihp-verilog-template@4b1204ab387b5ab94db1d57067051d8d89a2f83c",
+  "gds_action": "TinyTapeout/tt-gds-action@e7a50f8f46f9f8df4b2c9935bfeb1cbc6b6ae4f6",
+  "tools": "TinyTapeout/tt-support-tools@0922544e6c7f6126047c3fba720b0437fa32a1b8",
+  "event": "workflow_dispatch",
+  "attempt": 1,
+  "conclusion": "success",
+  "jobs": {
+    "gds": {
+      "id": 137378015731,
+      "conclusion": "success",
+      "started_at": "2026-11-22T22:24:24Z",
+      "completed_at": "2026-11-23T01:06:41Z"
+    },
+    "precheck": {
+      "id": 137425467799,
+      "conclusion": "success",
+      "started_at": "2026-11-23T01:06:43Z",
+      "completed_at": "2026-11-23T02:10:38Z"
+    },
+    "gl_test": {
+      "id": 137425467800,
+      "conclusion": "success",
+      "started_at": "2026-11-23T01:06:43Z",
+      "completed_at": "2026-11-23T01:08:18Z"
+    }
+  },
+  "artifacts": {
+    "precheck_reports": {
+      "id": 14784342472,
+      "digest": "sha256:be88c93c549c4b99c408e8ce1f3fe3991a23e9a92450c83bd7629dcd6fe67d8f",
+      "size_in_bytes": 6887
+    },
+    "tt_submission": {
+      "id": 14782245407,
+      "digest": "sha256:7acfbf2d7d01d3fdd46c002e7b4eb481699ad73242a75c09f5111267e3afe765",
+      "size_in_bytes": 21211521
+    },
+    "GDS_logs": {
+      "id": 14782091188,
+      "digest": "sha256:095d888daff4601f561438447821955cdec4e707885456e639963cde075e9246",
+      "size_in_bytes": 287214717
+    },
+    "gatelevel_test_results": {
+      "id": 14782021169,
+      "digest": "sha256:9d4dadd832ec87c087a94d6dc23e66f9917c6379510212f02f40cff3b0e56ac6",
+      "size_in_bytes": 113312
+    },
+    "gds_render": {
+      "id": 14781618192,
+      "digest": "sha256:eec29dd231f3d35996c741c5c4398ae52432d4e451fccb1cfc19000de4aebdeb",
+      "size_in_bytes": 18950870
+    }
+  },
+  "limits": [
+    "The stock Tiny Tapeout build uses the checked-in RTL and design configuration without the local output-path repair.",
+    "Functional gate simulation uses no SDF delays. No board or silicon measurements."
+  ],
+  "identical_rtl_and_project_configuration": {
+    "reference": "bd29a037c93f27df2a7130fcbe540de369356ac4",
+    "paths": [
+      "src",
+      "info.yaml"
+    ],
+    "git_diff_empty": true
+  },
+  "selected_metrics": {
+    "timing__setup__ws": 1.503890388121768,
+    "timing__hold__ws": 0.14420476332320403,
+    "design__instance__area__stdcell": 587920,
+    "design__instance__utilization": 0.486619
+  },
+  "project": {
+    "top": "tt_um_stephen_ebert_flex",
+    "tile": "8x4",
+    "clock_period_ns": 25,
+    "die_area_um": [
+      0,
+      0,
+      1724.16,
+      710.64
+    ],
+    "corners": [
+      "nom_fast_1p32V_m40C",
+      "nom_slow_1p08V_125C",
+      "nom_typ_1p20V_25C"
+    ],
+    "rtl_sha256": {
+      "flex_core.v": "96dc23c7b820e167226baeadf480ddf430d054e8e45cb51a4752117d6703d9e9",
+      "flex_loader.v": "cfaf5d3c233aa6ce1c08df80a16f878a179bcf9beb7f03c22c054bb272262b2b",
+      "flex_top.v": "5b23fa519bdc061b959e2396bd9f692ce8db9b7269a8c497ba1487e496d4192f"
+    },
+    "config": {
+      "path": "artifacts/GDS_logs/src/config.json",
+      "bytes": 1309,
+      "sha256": "7f9c9607cdd581909b2990c51de08c1e7aede6b1cd05418d15baa96f34655acb"
+    },
+    "resolved_config": {
+      "path": "artifacts/GDS_logs/runs/wokwi/resolved.json",
+      "bytes": 21459,
+      "sha256": "e8b48ce7f76c1f06cf2e6ea2413b72b2c5205a9307a5162dd0ab50a16bd21e1a"
+    },
+    "pdk": {
+      "FLOW_NAME": "LibreLane",
+      "FLOW_VERSION": "3.1.0.dev4",
+      "PDK": "ihp-sg13cmos5l",
+      "PDK_SOURCE": "IHP-Open-PDK",
+      "PDK_VERSION": "89d42ee6d2fd9b50b86a1aada6fee6673c3e6008"
+    }
+  },
+  "exports": {
+    "gds": {
+      "path": "artifacts/GDS_logs/runs/wokwi/final/gds/tt_um_stephen_ebert_flex.gds",
+      "bytes": 27100614,
+      "sha256": "01f4903dae0ef5f12dbbb18e28bdf0fcfb0c4b83b670bdb6403cbfcb2562b527",
+      "package_file": "tt_submission/tt_um_stephen_ebert_flex.gds"
+    },
+    "lef": {
+      "path": "artifacts/GDS_logs/runs/wokwi/final/lef/tt_um_stephen_ebert_flex.lef",
+      "bytes": 19411,
+      "sha256": "9712acef26902bf27e3952307c57f0656ca37f4560872d5392a808551f0953e2",
+      "package_file": "tt_submission/tt_um_stephen_ebert_flex.lef"
+    },
+    "netlist": {
+      "path": "artifacts/GDS_logs/runs/wokwi/final/nl/tt_um_stephen_ebert_flex.nl.v",
+      "bytes": 6500704,
+      "sha256": "7fe9cd1109041ebbe357ae5d159756a6553c125a378d85e559138d860ac94ba2",
+      "package_file": "tt_submission/tt_um_stephen_ebert_flex.v"
+    },
+    "sdc": {
+      "path": "artifacts/GDS_logs/runs/wokwi/final/sdc/tt_um_stephen_ebert_flex.sdc",
+      "bytes": 8404,
+      "sha256": "96106f03c7aa8ebed87a873e68db5609449d28b601fea4e2bfd1cb834be034b0"
+    },
+    "spef": {
+      "path": "artifacts/GDS_logs/runs/wokwi/final/spef/nom/tt_um_stephen_ebert_flex.nom.spef",
+      "bytes": 32725212,
+      "sha256": "f1f8035d22173a4b4e77cf3247895e5ee99b162e323c1cb2a52dc1882ae22991",
+      "package_file": "tt_submission/tt_um_stephen_ebert_flex.nom.spef"
+    },
+    "nom_fast_1p32V_m40C": {
+      "path": "artifacts/GDS_logs/runs/wokwi/final/sdf/nom_fast_1p32V_m40C/tt_um_stephen_ebert_flex__nom_fast_1p32V_m40C.sdf",
+      "bytes": 17550188,
+      "sha256": "7ed4c8de53d2c97e381f0c3139e52085eaad9a0ad7a9f6082561793eda362ff8"
+    },
+    "nom_slow_1p08V_125C": {
+      "path": "artifacts/GDS_logs/runs/wokwi/final/sdf/nom_slow_1p08V_125C/tt_um_stephen_ebert_flex__nom_slow_1p08V_125C.sdf",
+      "bytes": 17550188,
+      "sha256": "ad95ad1d0da8dbcb4f4a83317b372faa8a704ef724a99e06e22ca91c401cf942"
+    },
+    "nom_typ_1p20V_25C": {
+      "path": "artifacts/GDS_logs/runs/wokwi/final/sdf/nom_typ_1p20V_25C/tt_um_stephen_ebert_flex__nom_typ_1p20V_25C.sdf",
+      "bytes": 17550186,
+      "sha256": "b12d7436d99c58dbb44f3fc219b3bac7ad99af244609de71a83a14f1a8acd522"
+    }
+  },
+  "diagnostics": {
+    "flow_warning_log": {
+      "path": "artifacts/GDS_logs/runs/wokwi/warning.log",
+      "bytes": 117611,
+      "sha256": "57ead43d465801fba8d7500913ea18e983941e183e1fe0811b384994050f0b03"
+    },
+    "flow_error_log": {
+      "path": "artifacts/GDS_logs/runs/wokwi/error.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "warning_lines": 2019,
+    "error_lines": 0,
+    "notes": [
+      "The default flow used generic timing constraints. It reported one Verilator width warning in the pin-selection loop.",
+      "The global-routing stages reported estimated missing pin routes. Final detailed routing and the signoff reports are checked independently."
+    ]
+  },
+  "timing_coverage": {
+    "nom_fast_1p32V_m40C": {
+      "raw_unannotated_drivers": 78,
+      "partially_unannotated_drivers": 0,
+      "unannotated_filtered": 0,
+      "check_setup_messages": "",
+      "unpropagated_report_nonblank": false
+    },
+    "nom_slow_1p08V_125C": {
+      "raw_unannotated_drivers": 78,
+      "partially_unannotated_drivers": 0,
+      "unannotated_filtered": 0,
+      "check_setup_messages": "",
+      "unpropagated_report_nonblank": false
+    },
+    "nom_typ_1p20V_25C": {
+      "raw_unannotated_drivers": 78,
+      "partially_unannotated_drivers": 0,
+      "unannotated_filtered": 0,
+      "check_setup_messages": "",
+      "unpropagated_report_nonblank": false
+    }
+  },
+  "physical_metrics": {
+    "overall": {
+      "magic__drc_error__count": 0,
+      "route__drc_errors": 0,
+      "design__lvs_error__count": 0,
+      "route__antenna_violation__count": 0
+    },
+    "by_corner": {
+      "nom_fast_1p32V_m40C": {
+        "design__max_fanout_violation__count": 0,
+        "design__max_slew_violation__count": 0,
+        "design__max_cap_violation__count": 0,
+        "timing__setup_vio__count": 0,
+        "timing__hold_vio__count": 0,
+        "timing__unannotated_net_filtered__count": 0,
+        "timing__setup__ws": 3.4261803253153396,
+        "timing__hold__ws": 0.14420476332320403
+      },
+      "nom_slow_1p08V_125C": {
+        "design__max_fanout_violation__count": 0,
+        "design__max_slew_violation__count": 0,
+        "design__max_cap_violation__count": 0,
+        "timing__setup_vio__count": 0,
+        "timing__hold_vio__count": 0,
+        "timing__unannotated_net_filtered__count": 0,
+        "timing__setup__ws": 1.503890388121768,
+        "timing__hold__ws": 0.6963102513889168
+      },
+      "nom_typ_1p20V_25C": {
+        "design__max_fanout_violation__count": 0,
+        "design__max_slew_violation__count": 0,
+        "design__max_cap_violation__count": 0,
+        "timing__setup_vio__count": 0,
+        "timing__hold_vio__count": 0,
+        "timing__unannotated_net_filtered__count": 0,
+        "timing__setup__ws": 2.7220217961210804,
+        "timing__hold__ws": 0.3413738277571085
+      }
+    },
+    "count": 28,
+    "errors": [],
+    "file": {
+      "path": "artifacts/GDS_logs/runs/wokwi/final/metrics.json",
+      "bytes": 9993,
+      "sha256": "d9e0a8bf675679828d7a25515e36e6707adc8dbe2570e79ad34e3797bb0e7f70"
+    }
+  },
+  "precheck": {
+    "xml": {
+      "path": "artifacts/precheck_reports/results.xml",
+      "bytes": 629,
+      "sha256": "b099c5a1d3053bccfc4ff0fa59543bbdc911ee66bef5c72e513e71ee90ede3f2"
+    },
+    "cases": [
+      "Analog pin check",
+      "Boundary check",
+      "Cell name check",
+      "KLayout Checks",
+      "KLayout SG13CMOS5L DRC",
+      "KLayout pin label overlapping drawing",
+      "KLayout zero area",
+      "Layer check",
+      "Pin check",
+      "Verilog syntax check"
+    ],
+    "errors": 0,
+    "failures": 0,
+    "skips": 0,
+    "drc": {
+      "drc_pin_label_purposes_overlapping_drawing.xml": {
+        "sha256": "f979626d53d2f968aa0a89994d26a2fe56355d0c09146e901822ebf1e7339113",
+        "markers": 0,
+        "categories": 0
+      },
+      "drc_zero_area.xml": {
+        "sha256": "0c7192be9e8bf3afe8480761066b80d05242cfb43c9bfa3c0ff1d3e1279c691d",
+        "markers": 0,
+        "categories": 0
+      },
+      "drc_sg13cmos5l.xml": {
+        "sha256": "682a55eefa718ed7d08ee73ab1d34aabe2030c3a8d8d5e78ff6de4565fac1c16",
+        "markers": 0,
+        "categories": 332
+      }
+    }
+  },
+  "functional_gate_tests": {
+    "xml": {
+      "path": "artifacts/gatelevel_test_results/results.xml",
+      "bytes": 1786,
+      "sha256": "3e1372f38cc647bf2e132a56bfe4b694185179cfe0496c3a2a5fe2df4c6f6f85"
+    },
+    "cases": [
+      "both_engines_reach_upper_half_and_final_word",
+      "byte_operations_and_clock_contract",
+      "peer_loading_pause_and_fault_do_not_change_running_trace",
+      "routes_permissions_and_conflict_preserve_peer",
+      "stopped_clock_reset_invalidates_both_programs",
+      "stopped_clock_reset_restores_default_routes"
+    ],
+    "errors": 0,
+    "failures": 0,
+    "skips": 0
+  },
+  "extra_application_checks": {
+    "deadline_ns": 100,
+    "worst_bound_ns": 100.514306,
+    "qualified_at_100ns": false,
+    "corner_bounds_ns": {
+      "fast_1p32V_m40C": "97.534155",
+      "typ_1p20V_25C": "98.616127",
+      "slow_1p08V_125C": "100.514306"
+    },
+    "sampled_timing": {
+      "edges": 3750,
+      "missed": 0,
+      "worst_observed_ns": "98.892"
+    },
+    "annotation": {
+      "fast_1p32V_m40C": 4799,
+      "typ_1p20V_25C": 4799,
+      "slow_1p08V_125C": 4799
+    },
+    "limits": "Functional gate regressions ran without SDF. SDF pin tests check propagation at sampled phases. Icarus does not enforce SDF timing checks. Endpoint STA uses nominal extracted interconnect, three characterized cell corners and 10 ns on each external path. No board or silicon measurements.",
+    "identity": [
+      {
+        "build_profile": 4,
+        "features": 63,
+        "isa": 3,
+        "loader_abi": 256,
+        "magic": 48369,
+        "program_words": 128
+      },
+      {
+        "build_profile": 4,
+        "features": 63,
+        "isa": 3,
+        "loader_abi": 256,
+        "magic": 48369,
+        "program_words": 128
+      }
+    ],
+    "linux_request_replay": {
+      "status": "passed",
+      "run": "45077534148",
+      "source": "cdbd81ed1e4a70253bea2eb7f720c9e85c9b08b7",
+      "stock_netlist_sha256": "7fe9cd1109041ebbe357ae5d159756a6553c125a378d85e559138d860ac94ba2",
+      "fresh_gate_simulations": 10,
+      "linux_gpio_requests_per_sim": 568,
+      "application_reads_per_sim": 5,
+      "wire_transactions_per_sim": 7,
+      "alarm_wire_frames": {
+        "nominal": [],
+        "stale": [
+          4,
+          5,
+          6
+        ],
+        "lowbit-a": [
+          1,
+          2,
+          3,
+          7
+        ],
+        "middlebyte-b": [
+          4,
+          5,
+          6
+        ],
+        "highbyte-b": [
+          4,
+          5,
+          6
+        ]
+      },
+      "identical_bus_gpio_alarm_to_released_rtl": true,
+      "identical_bus_and_gpio_on_off": true,
+      "conversion_waits_shortened": true,
+      "public_sck_half_ns": 2500,
+      "fresh_linux_boot": false,
+      "sdf": false,
+      "silicon_measurement": false,
+      "elapsed_s": 132.29
+    },
+    "retained_local_harness_error": "The first local gate harness run expected a local launcher receipt absent from stock output. The next run checked upstream completion evidence and exercised the same stock netlist."
+  },
+  "reports_archive": {
+    "sha256": "178dfd28d7de1db5154d83cba4edae44565499280046c8c446293a442932f848",
+    "path": "results/tt_stock_layout_reports_20261122.zip"
+  },
+  "librelane_container": {
+    "version": "3.1.0.dev4",
+    "manifest_digest": "sha256:af2405f5d48d8fe14d406ecce913811177a95e365e3b625859677307cace2469",
+    "image_id": "sha256:0ee0c29375b52a4b4e5b567d18ce37f4e6d85207f5b27e6990fed347cd3e9b15"
+  },
+  "github_annotation_counts": {
+    "gds": 0,
+    "precheck": 0,
+    "gl_test": 0
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "name": "STM32F411RE nominal 2MHz SPI master receiver check",
+  "peer": {
+    "part": "STM32F411RE",
+    "role": "SPI1 master full duplex",
+    "vdd_mv": 3300,
+    "temperature_c": 25,
+    "cpol": 0,
+    "cpha": 0,
+    "nominal_pclk_hz": 16000000,
+    "apb2_prescaler": 1,
+    "spi_br_bits": "010",
+    "spi_prescaler": 8,
+    "nominal_sck_hz": 2000000
+  },
+  "sources": [
+    {
+      "url": "https://www.st.com/resource/en/datasheet/stm32f411re.pdf",
+      "document": "DS10314",
+      "revision": 8,
+      "pages": [
+        108,
+        109,
+        110
+      ],
+      "locator": "Table60 master tSU(MI), tH(MI); Figure36"
+    },
+    {
+      "url": "https://www.st.com/resource/en/reference_manual/rm0383-stm32f411xce-advanced-armbased-32bit-mcus-stmicroelectronics.pdf",
+      "document": "RM0383",
+      "revision": 4,
+      "pages": [
+        97,
+        599,
+        600
+      ],
+      "locator": "HSI nominal16MHz; SPI_CR1 BR=010, CPOL=0, CPHA=0"
+    }
+  ],
+  "requirements_ps": {
+    "setup": 4000,
+    "hold": 7500
+  },
+  "waveform": {
+    "core_period_ps": 50000,
+    "unit_ps": 3125,
+    "high_clocks": 5,
+    "low_clocks": 5,
+    "cs_lead_clocks": 8,
+    "transaction": "one command byte followed immediately by one echo byte, CS held throughout",
+    "assumption": "ideal nominal equal half-periods; excludes duty error, MOSI delay, clock tolerance and all physical delays"
+  },
+  "model": {
+    "commands": "all",
+    "phase_units": [
+      0,
+      8
+    ],
+    "phase_scope": "zero boundary and open common-phase interval under whole-core event offsets"
+  },
+  "rtl": {
+    "commands": [
+      0,
+      1,
+      85,
+      127,
+      128,
+      166,
+      254,
+      255
+    ],
+    "phase_units": [
+      0,
+      1,
+      8,
+      15
+    ]
+  },
+  "programs": {
+    "original": [
+      4096,
+      45056,
+      57600,
+      32775,
+      32771,
+      61453,
+      24584,
+      32770,
+      32774,
+      36864,
+      28679,
+      17152,
+      24584,
+      32770,
+      20481,
+      32774,
+      28685,
+      32770,
+      61449,
+      32775,
+      53248,
+      0
+    ],
+    "reordered": [
+      4096,
+      45056,
+      57600,
+      32775,
+      32771,
+      61453,
+      24584,
+      32770,
+      32774,
+      36864,
+      28679,
+      17152,
+      24584,
+      20481,
+      32770,
+      32774,
+      28685,
+      32770,
+      61449,
+      32775,
+      53248,
+      0
+    ]
+  },
+  "controls": [
+    {
+      "id": "setup_negative",
+      "program_name": "original",
+      "command": 166,
+      "high_clocks": 5,
+      "low_clocks": 4,
+      "phase_units": 1,
+      "required_setup_ps": 4000,
+      "required_hold_ps": 7500,
+      "expected_failures": [
+        "setup"
+      ],
+      "scope": "asymmetric stimulus outside selected nominal STM32 clock family; monitor sensitivity only"
+    },
+    {
+      "id": "setup_positive",
+      "program_name": "reordered",
+      "command": 166,
+      "high_clocks": 5,
+      "low_clocks": 4,
+      "phase_units": 1,
+      "required_setup_ps": 4000,
+      "required_hold_ps": 7500,
+      "expected_failures": [],
+      "scope": "same asymmetric monitor control with reordered program"
+    },
+    {
+      "id": "hold_negative",
+      "program_name": "reordered",
+      "command": 1,
+      "high_clocks": 5,
+      "low_clocks": 5,
+      "phase_units": 0,
+      "required_setup_ps": 4000,
+      "required_hold_ps": 250000,
+      "expected_failures": [
+        "hold"
+      ],
+      "scope": "synthetic250ns hold requirement, not STM32 specification"
+    }
+  ]
+}

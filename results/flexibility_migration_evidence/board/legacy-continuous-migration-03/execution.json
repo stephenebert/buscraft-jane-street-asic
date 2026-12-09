@@ -1,0 +1,18 @@
+{
+  "hardware_profile": "legacy-v1",
+  "engine": 0,
+  "status": "passed",
+  "command": [
+    "make",
+    "-C",
+    "/work/build/legacy-continuous-migration-03",
+    "sim",
+    "PYTHON=/usr/local/bin/python3",
+    "SIM_BUILD=/work/build/legacy-continuous-migration-03/sim_build",
+    "COCOTB_RESULTS_FILE=/work/build/legacy-continuous-migration-03/results.xml",
+    "CMD=/opt/oss-cad-suite/bin/iverilog",
+    "ICARUS_BIN_DIR=/opt/reviewer/icarus-bin"
+  ],
+  "exit": 0,
+  "sources_unchanged": true
+}

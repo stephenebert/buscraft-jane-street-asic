@@ -1,0 +1,119 @@
+{
+  "alternate": false,
+  "clock_hz": 50000000,
+  "gates": {
+    "mutation_rejected": "expected seven DIO drive pulses",
+    "observations": {
+      "ack_after_fall_8_ns": [
+        450,
+        470,
+        410,
+        470,
+        410,
+        470,
+        410
+      ],
+      "ack_count": 7,
+      "clock_hz": 100000,
+      "nack_count": 1,
+      "release_after_fall_9_ns": [
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70
+      ],
+      "segment_bytes": [
+        237,
+        198,
+        18
+      ],
+      "transactions": 5,
+      "wire_bytes": [
+        [
+          68
+        ],
+        [
+          192,
+          237
+        ],
+        [
+          66
+        ],
+        [
+          192,
+          198
+        ],
+        [
+          192,
+          18
+        ]
+      ]
+    },
+    "pins_sha256": "f443dc96848b571a6f2cd49ec2a768c166c1da7a2705b34cf0480ca8c762d805",
+    "rows": 274
+  },
+  "image_sha256": "494f9ba61e650d54173d103178da9e4b6ada4f4a6d461030e16567b6cf2772d6",
+  "netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "peer_sha256": "abe3da0761de24011155d09e81554116eb88cd9a816f4c8d3391348c0843c7d7",
+  "role": "tm1637",
+  "rtl": {
+    "mutation_rejected": "expected seven DIO drive pulses",
+    "observations": {
+      "ack_after_fall_8_ns": [
+        450,
+        470,
+        410,
+        470,
+        410,
+        470,
+        410
+      ],
+      "ack_count": 7,
+      "clock_hz": 100000,
+      "nack_count": 1,
+      "release_after_fall_9_ns": [
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70
+      ],
+      "segment_bytes": [
+        237,
+        198,
+        18
+      ],
+      "transactions": 5,
+      "wire_bytes": [
+        [
+          68
+        ],
+        [
+          192,
+          237
+        ],
+        [
+          66
+        ],
+        [
+          192,
+          198
+        ],
+        [
+          192,
+          18
+        ]
+      ]
+    },
+    "pins_sha256": "f443dc96848b571a6f2cd49ec2a768c166c1da7a2705b34cf0480ca8c762d805",
+    "rows": 274
+  },
+  "sdf": false,
+  "simulator": "Icarus Verilog version 14.0 (devel) (s20260301-474-g5591c2dde-dirty)",
+  "words": 52
+}

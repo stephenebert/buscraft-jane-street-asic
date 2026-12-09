@@ -1,0 +1,1265 @@
+{
+  "additional_retained_findings": {
+    "evaluator_gap_probes": "build/mcp23017-evaluator-gap-probes-01",
+    "fpga_first_attempt": "build/ulx3s-mcp-build-01",
+    "note": "First FPGA gate expected an incorrect arbitrary assertion count; actual assertions passed. Earlier artifacts remain local and are not relabeled as final evidence."
+  },
+  "created_at_utc": "2026-10-03T00:27:28.162196+00:00",
+  "device_accessed": false,
+  "device_programmed": false,
+  "distinct_committed_build_inputs": 56,
+  "evidence": {
+    "audit_tests": {
+      "path": "build/mcp23017-auditor-test-02/tests.json",
+      "sha256": "462858170bb2e7d2de38303b0ed189ac013fc355e822a3e8c13db8fd95fdec9e"
+    },
+    "case_package_tests": {
+      "path": "build/mcp23017-case-package-test-01/validation.json",
+      "sha256": "dbdc082cdcc795ab1653151983958c13a5a65c8bd23bfbf5712b1d74107da1c3"
+    },
+    "collector_tests": {
+      "path": "build/mcp23017-collector-test-02/tests.json",
+      "sha256": "8e79696efec39098cd3148c19c3c94329b57b7771b8e3ed88fb085405f83c438"
+    },
+    "decoder_tests": {
+      "path": "build/mcp23017-board-preparation/decoder-tests-final.log",
+      "sha256": "fa9e2127acfdda4c31a43a8155a5290ffe17d72bd3cc55113bd6fec5a6e9743f"
+    },
+    "evaluator_tests": {
+      "path": "build/mcp23017-evaluator-tests-02/report.json",
+      "sha256": "26083226e0cfdc0e74610e69d952414d05c492ab8d8323e87cb793ce78c6678a"
+    },
+    "fpga": {
+      "path": "build/ulx3s-mcp-build-02/result.json",
+      "sha256": "07335584f1545f893ff81001fa983f0b2bec07c3bfd5857e5fc899dc5f130c29"
+    },
+    "fpga_acceptance_tests": {
+      "path": "build/ulx3s-mcp-build-02-acceptance.log",
+      "sha256": "eaa9a5680a83efe88e08535d2b4d7392af6bf22db2213377e8da6d6b5d44f973"
+    },
+    "native": {
+      "path": "build/mcp23017-board-host-05/report.json",
+      "sha256": "0a5135938a21bb13a9b3739bc01badb5f810c2a4e81672d6ca378ed39b4113e2"
+    },
+    "pico": {
+      "path": "build/mcp23017-pico-build-03/report.json",
+      "sha256": "fbd2c466923862dfaa78f02ae76f4e701f62e21adc98775372bdcdf77e453450"
+    },
+    "recorder_audit": {
+      "path": "build/mcp23017-board-preparation/recorder-audit-05.json",
+      "sha256": "f7dbb7b679539fe2116e25f835bbbf786037feaedd12e2c7d7554f9eaec50042"
+    },
+    "wiring_tests": {
+      "path": "build/mcp23017-board-preparation/wiring-final.json",
+      "sha256": "6115edfa97f70c63977ee5729a87f097b1f2273599767bcc1e59feeb67a9a0dc"
+    }
+  },
+  "implementation_commit": "e8946b7dd21211550616ca5cbe06e0fc29994942",
+  "kits": {
+    "fixed_clear": {
+      "files_verified": 136,
+      "images": {
+        "calibration": {
+          "path": "CALIBRATION/HOST-PROBE-ISOLATED.uf2",
+          "sha256": "c7e6756035e06d61245b21e6cf526f5f0bd7457bbc2632e104fcb47cb7435304",
+          "target": "mcp_host_probe"
+        },
+        "controller": {
+          "path": "CONTROLLER-fixed_clear.uf2",
+          "sha256": "c59ab133f3fd45ae84d725083fbfe77ffb8d74412823b624077bda36dd425281",
+          "target": "mcp_controller_fixed"
+        },
+        "fpga": {
+          "path": "MCPFPGA.bit",
+          "sha256": "3483fa2d62f8b5b41155b2df0d36720fccc3668a9e5e872f4c5d7ec3abbb7427"
+        },
+        "host": {
+          "path": "HOST-fixed_clear.uf2",
+          "sha256": "b4ec8037f471ad8ec242dffee292c0a98e51753aa8c74665211d2f2eb7357341",
+          "target": "mcp_host_clear"
+        },
+        "recorder": {
+          "path": "RECORDER-mcp23017.uf2",
+          "sha256": "568d639940acb0d92f05d6c840e1a71437b20d6ebe8e7e6dabb7d1256ca3cd15",
+          "target": "mcp_recorder"
+        }
+      },
+      "path": "build/mcp23017-board-kits-01/fixed_clear/manifest.json",
+      "sha256": "f9a6a11110742085d58978712047f5b2abb9d4a23652740562bbf3633808aa39"
+    },
+    "fixed_fixed_clear": {
+      "files_verified": 136,
+      "images": {
+        "calibration": {
+          "path": "CALIBRATION/HOST-PROBE-ISOLATED.uf2",
+          "sha256": "c7e6756035e06d61245b21e6cf526f5f0bd7457bbc2632e104fcb47cb7435304",
+          "target": "mcp_host_probe"
+        },
+        "controller": {
+          "path": "CONTROLLER-fixed_fixed_clear.uf2",
+          "sha256": "c59ab133f3fd45ae84d725083fbfe77ffb8d74412823b624077bda36dd425281",
+          "target": "mcp_controller_fixed"
+        },
+        "fpga": {
+          "path": "MCPFPGA.bit",
+          "sha256": "3483fa2d62f8b5b41155b2df0d36720fccc3668a9e5e872f4c5d7ec3abbb7427"
+        },
+        "host": {
+          "path": "HOST-fixed_fixed_clear.uf2",
+          "sha256": "53426e7a163a470af24fd3fa980e36c3fce333331fc55679f6439853af70d5a6",
+          "target": "mcp_host_fixed_clear"
+        },
+        "recorder": {
+          "path": "RECORDER-mcp23017.uf2",
+          "sha256": "568d639940acb0d92f05d6c840e1a71437b20d6ebe8e7e6dabb7d1256ca3cd15",
+          "target": "mcp_recorder"
+        }
+      },
+      "path": "build/mcp23017-board-kits-01/fixed_fixed_clear/manifest.json",
+      "sha256": "a86972d3848b6cfdbf16a56b2e68ca271e40e39bffacde52df55c3a1e51cb077"
+    },
+    "fixed_fixed_preserve": {
+      "files_verified": 136,
+      "images": {
+        "calibration": {
+          "path": "CALIBRATION/HOST-PROBE-ISOLATED.uf2",
+          "sha256": "c7e6756035e06d61245b21e6cf526f5f0bd7457bbc2632e104fcb47cb7435304",
+          "target": "mcp_host_probe"
+        },
+        "controller": {
+          "path": "CONTROLLER-fixed_fixed_preserve.uf2",
+          "sha256": "c59ab133f3fd45ae84d725083fbfe77ffb8d74412823b624077bda36dd425281",
+          "target": "mcp_controller_fixed"
+        },
+        "fpga": {
+          "path": "MCPFPGA.bit",
+          "sha256": "3483fa2d62f8b5b41155b2df0d36720fccc3668a9e5e872f4c5d7ec3abbb7427"
+        },
+        "host": {
+          "path": "HOST-fixed_fixed_preserve.uf2",
+          "sha256": "fc9e660f7eec68e8cccb56bef4028f6c96ec27ed0d422e1c85ba8268218d669c",
+          "target": "mcp_host_fixed_preserve"
+        },
+        "recorder": {
+          "path": "RECORDER-mcp23017.uf2",
+          "sha256": "568d639940acb0d92f05d6c840e1a71437b20d6ebe8e7e6dabb7d1256ca3cd15",
+          "target": "mcp_recorder"
+        }
+      },
+      "path": "build/mcp23017-board-kits-01/fixed_fixed_preserve/manifest.json",
+      "sha256": "73fdad7e275269eff9405684e0ee0a270cf73f1d2d93aa1282b6eba1730d19ba"
+    },
+    "fixed_no_dump": {
+      "files_verified": 136,
+      "images": {
+        "calibration": {
+          "path": "CALIBRATION/HOST-PROBE-ISOLATED.uf2",
+          "sha256": "c7e6756035e06d61245b21e6cf526f5f0bd7457bbc2632e104fcb47cb7435304",
+          "target": "mcp_host_probe"
+        },
+        "controller": {
+          "path": "CONTROLLER-fixed_no_dump.uf2",
+          "sha256": "077b097c05c38ddede810c591bf890d6a2798e73161712c705ceb9c8ae3773db",
+          "target": "mcp_controller_fixed_no_dump"
+        },
+        "fpga": {
+          "path": "MCPFPGA.bit",
+          "sha256": "3483fa2d62f8b5b41155b2df0d36720fccc3668a9e5e872f4c5d7ec3abbb7427"
+        },
+        "host": {
+          "path": "HOST-fixed_no_dump.uf2",
+          "sha256": "b4ec8037f471ad8ec242dffee292c0a98e51753aa8c74665211d2f2eb7357341",
+          "target": "mcp_host_clear"
+        },
+        "recorder": {
+          "path": "RECORDER-mcp23017.uf2",
+          "sha256": "568d639940acb0d92f05d6c840e1a71437b20d6ebe8e7e6dabb7d1256ca3cd15",
+          "target": "mcp_recorder"
+        }
+      },
+      "path": "build/mcp23017-board-kits-01/fixed_no_dump/manifest.json",
+      "sha256": "42746f72338d3ed97ff055f6d781bcebb607f3814b33f3a26536804ad3e38846"
+    },
+    "fixed_no_event": {
+      "files_verified": 136,
+      "images": {
+        "calibration": {
+          "path": "CALIBRATION/HOST-PROBE-ISOLATED.uf2",
+          "sha256": "c7e6756035e06d61245b21e6cf526f5f0bd7457bbc2632e104fcb47cb7435304",
+          "target": "mcp_host_probe"
+        },
+        "controller": {
+          "path": "CONTROLLER-fixed_no_event.uf2",
+          "sha256": "e7a40a3dc7e9d3d89151ed70fef6e3032bf73e08c3366841f665d27ee54717bd",
+          "target": "mcp_controller_fixed_no_event"
+        },
+        "fpga": {
+          "path": "MCPFPGA.bit",
+          "sha256": "3483fa2d62f8b5b41155b2df0d36720fccc3668a9e5e872f4c5d7ec3abbb7427"
+        },
+        "host": {
+          "path": "HOST-fixed_no_event.uf2",
+          "sha256": "33781b42846bcf26f80b23a84eaf9f5b664b623f14b9a9d94defc24291786138",
+          "target": "mcp_host_no_event"
+        },
+        "recorder": {
+          "path": "RECORDER-mcp23017.uf2",
+          "sha256": "568d639940acb0d92f05d6c840e1a71437b20d6ebe8e7e6dabb7d1256ca3cd15",
+          "target": "mcp_recorder"
+        }
+      },
+      "path": "build/mcp23017-board-kits-01/fixed_no_event/manifest.json",
+      "sha256": "bad277318a5b2d2c27885cdb6ea6c79704732fc03f63b7d0eb4cf02b702e7519"
+    },
+    "fixed_preserve": {
+      "files_verified": 136,
+      "images": {
+        "calibration": {
+          "path": "CALIBRATION/HOST-PROBE-ISOLATED.uf2",
+          "sha256": "c7e6756035e06d61245b21e6cf526f5f0bd7457bbc2632e104fcb47cb7435304",
+          "target": "mcp_host_probe"
+        },
+        "controller": {
+          "path": "CONTROLLER-fixed_preserve.uf2",
+          "sha256": "c59ab133f3fd45ae84d725083fbfe77ffb8d74412823b624077bda36dd425281",
+          "target": "mcp_controller_fixed"
+        },
+        "fpga": {
+          "path": "MCPFPGA.bit",
+          "sha256": "3483fa2d62f8b5b41155b2df0d36720fccc3668a9e5e872f4c5d7ec3abbb7427"
+        },
+        "host": {
+          "path": "HOST-fixed_preserve.uf2",
+          "sha256": "7c483625211bd41930806c266736bf415ce453f83b66dcbf9a9d4c337630dd5b",
+          "target": "mcp_host_preserve"
+        },
+        "recorder": {
+          "path": "RECORDER-mcp23017.uf2",
+          "sha256": "568d639940acb0d92f05d6c840e1a71437b20d6ebe8e7e6dabb7d1256ca3cd15",
+          "target": "mcp_recorder"
+        }
+      },
+      "path": "build/mcp23017-board-kits-01/fixed_preserve/manifest.json",
+      "sha256": "d3b6637a72f4d7a8f78e33df31454e3345eed8483e53045d6990c5adc3a0b41a"
+    },
+    "old_clear": {
+      "files_verified": 136,
+      "images": {
+        "calibration": {
+          "path": "CALIBRATION/HOST-PROBE-ISOLATED.uf2",
+          "sha256": "c7e6756035e06d61245b21e6cf526f5f0bd7457bbc2632e104fcb47cb7435304",
+          "target": "mcp_host_probe"
+        },
+        "controller": {
+          "path": "CONTROLLER-old_clear.uf2",
+          "sha256": "b2e7c13e4e863c348ee81d7d73bb0de7604becb887e8154be2f7d79172a85f93",
+          "target": "mcp_controller_old"
+        },
+        "fpga": {
+          "path": "MCPFPGA.bit",
+          "sha256": "3483fa2d62f8b5b41155b2df0d36720fccc3668a9e5e872f4c5d7ec3abbb7427"
+        },
+        "host": {
+          "path": "HOST-old_clear.uf2",
+          "sha256": "b4ec8037f471ad8ec242dffee292c0a98e51753aa8c74665211d2f2eb7357341",
+          "target": "mcp_host_clear"
+        },
+        "recorder": {
+          "path": "RECORDER-mcp23017.uf2",
+          "sha256": "568d639940acb0d92f05d6c840e1a71437b20d6ebe8e7e6dabb7d1256ca3cd15",
+          "target": "mcp_recorder"
+        }
+      },
+      "path": "build/mcp23017-board-kits-01/old_clear/manifest.json",
+      "sha256": "4e1fa407a19cc2370987f836269dfa3e33ebf95f93f4870b923772558aef621c"
+    },
+    "old_fixed_clear": {
+      "files_verified": 136,
+      "images": {
+        "calibration": {
+          "path": "CALIBRATION/HOST-PROBE-ISOLATED.uf2",
+          "sha256": "c7e6756035e06d61245b21e6cf526f5f0bd7457bbc2632e104fcb47cb7435304",
+          "target": "mcp_host_probe"
+        },
+        "controller": {
+          "path": "CONTROLLER-old_fixed_clear.uf2",
+          "sha256": "b2e7c13e4e863c348ee81d7d73bb0de7604becb887e8154be2f7d79172a85f93",
+          "target": "mcp_controller_old"
+        },
+        "fpga": {
+          "path": "MCPFPGA.bit",
+          "sha256": "3483fa2d62f8b5b41155b2df0d36720fccc3668a9e5e872f4c5d7ec3abbb7427"
+        },
+        "host": {
+          "path": "HOST-old_fixed_clear.uf2",
+          "sha256": "53426e7a163a470af24fd3fa980e36c3fce333331fc55679f6439853af70d5a6",
+          "target": "mcp_host_fixed_clear"
+        },
+        "recorder": {
+          "path": "RECORDER-mcp23017.uf2",
+          "sha256": "568d639940acb0d92f05d6c840e1a71437b20d6ebe8e7e6dabb7d1256ca3cd15",
+          "target": "mcp_recorder"
+        }
+      },
+      "path": "build/mcp23017-board-kits-01/old_fixed_clear/manifest.json",
+      "sha256": "96b813b5490722d826197448bb13ab68e05223272dfa9886514f5ed65b41f148"
+    },
+    "old_fixed_preserve": {
+      "files_verified": 136,
+      "images": {
+        "calibration": {
+          "path": "CALIBRATION/HOST-PROBE-ISOLATED.uf2",
+          "sha256": "c7e6756035e06d61245b21e6cf526f5f0bd7457bbc2632e104fcb47cb7435304",
+          "target": "mcp_host_probe"
+        },
+        "controller": {
+          "path": "CONTROLLER-old_fixed_preserve.uf2",
+          "sha256": "b2e7c13e4e863c348ee81d7d73bb0de7604becb887e8154be2f7d79172a85f93",
+          "target": "mcp_controller_old"
+        },
+        "fpga": {
+          "path": "MCPFPGA.bit",
+          "sha256": "3483fa2d62f8b5b41155b2df0d36720fccc3668a9e5e872f4c5d7ec3abbb7427"
+        },
+        "host": {
+          "path": "HOST-old_fixed_preserve.uf2",
+          "sha256": "fc9e660f7eec68e8cccb56bef4028f6c96ec27ed0d422e1c85ba8268218d669c",
+          "target": "mcp_host_fixed_preserve"
+        },
+        "recorder": {
+          "path": "RECORDER-mcp23017.uf2",
+          "sha256": "568d639940acb0d92f05d6c840e1a71437b20d6ebe8e7e6dabb7d1256ca3cd15",
+          "target": "mcp_recorder"
+        }
+      },
+      "path": "build/mcp23017-board-kits-01/old_fixed_preserve/manifest.json",
+      "sha256": "19ad62be4106356ce112a43d0b19dd830242945afefddf3d68e1a8b064b5ebc0"
+    },
+    "old_no_dump": {
+      "files_verified": 136,
+      "images": {
+        "calibration": {
+          "path": "CALIBRATION/HOST-PROBE-ISOLATED.uf2",
+          "sha256": "c7e6756035e06d61245b21e6cf526f5f0bd7457bbc2632e104fcb47cb7435304",
+          "target": "mcp_host_probe"
+        },
+        "controller": {
+          "path": "CONTROLLER-old_no_dump.uf2",
+          "sha256": "0725598c95e259d1c98ff20ddd564291f5c3e9e448636ea5e5ba4377afd40da1",
+          "target": "mcp_controller_old_no_dump"
+        },
+        "fpga": {
+          "path": "MCPFPGA.bit",
+          "sha256": "3483fa2d62f8b5b41155b2df0d36720fccc3668a9e5e872f4c5d7ec3abbb7427"
+        },
+        "host": {
+          "path": "HOST-old_no_dump.uf2",
+          "sha256": "b4ec8037f471ad8ec242dffee292c0a98e51753aa8c74665211d2f2eb7357341",
+          "target": "mcp_host_clear"
+        },
+        "recorder": {
+          "path": "RECORDER-mcp23017.uf2",
+          "sha256": "568d639940acb0d92f05d6c840e1a71437b20d6ebe8e7e6dabb7d1256ca3cd15",
+          "target": "mcp_recorder"
+        }
+      },
+      "path": "build/mcp23017-board-kits-01/old_no_dump/manifest.json",
+      "sha256": "abed08af05a6c6b23058c00a9c50893b19edc9c7e368b8738d06ef6db5eb8bbc"
+    },
+    "old_no_event": {
+      "files_verified": 136,
+      "images": {
+        "calibration": {
+          "path": "CALIBRATION/HOST-PROBE-ISOLATED.uf2",
+          "sha256": "c7e6756035e06d61245b21e6cf526f5f0bd7457bbc2632e104fcb47cb7435304",
+          "target": "mcp_host_probe"
+        },
+        "controller": {
+          "path": "CONTROLLER-old_no_event.uf2",
+          "sha256": "49b4519b5920586fa4a5ab2e5e07565790b8249b6431bd0a9426bdde15615f28",
+          "target": "mcp_controller_old_no_event"
+        },
+        "fpga": {
+          "path": "MCPFPGA.bit",
+          "sha256": "3483fa2d62f8b5b41155b2df0d36720fccc3668a9e5e872f4c5d7ec3abbb7427"
+        },
+        "host": {
+          "path": "HOST-old_no_event.uf2",
+          "sha256": "33781b42846bcf26f80b23a84eaf9f5b664b623f14b9a9d94defc24291786138",
+          "target": "mcp_host_no_event"
+        },
+        "recorder": {
+          "path": "RECORDER-mcp23017.uf2",
+          "sha256": "568d639940acb0d92f05d6c840e1a71437b20d6ebe8e7e6dabb7d1256ca3cd15",
+          "target": "mcp_recorder"
+        }
+      },
+      "path": "build/mcp23017-board-kits-01/old_no_event/manifest.json",
+      "sha256": "0215e865c5fe4f616baa32896d660a35a615ca70058201639b8add6eaf58a9fa"
+    },
+    "old_preserve": {
+      "files_verified": 136,
+      "images": {
+        "calibration": {
+          "path": "CALIBRATION/HOST-PROBE-ISOLATED.uf2",
+          "sha256": "c7e6756035e06d61245b21e6cf526f5f0bd7457bbc2632e104fcb47cb7435304",
+          "target": "mcp_host_probe"
+        },
+        "controller": {
+          "path": "CONTROLLER-old_preserve.uf2",
+          "sha256": "b2e7c13e4e863c348ee81d7d73bb0de7604becb887e8154be2f7d79172a85f93",
+          "target": "mcp_controller_old"
+        },
+        "fpga": {
+          "path": "MCPFPGA.bit",
+          "sha256": "3483fa2d62f8b5b41155b2df0d36720fccc3668a9e5e872f4c5d7ec3abbb7427"
+        },
+        "host": {
+          "path": "HOST-old_preserve.uf2",
+          "sha256": "7c483625211bd41930806c266736bf415ce453f83b66dcbf9a9d4c337630dd5b",
+          "target": "mcp_host_preserve"
+        },
+        "recorder": {
+          "path": "RECORDER-mcp23017.uf2",
+          "sha256": "568d639940acb0d92f05d6c840e1a71437b20d6ebe8e7e6dabb7d1256ca3cd15",
+          "target": "mcp_recorder"
+        }
+      },
+      "path": "build/mcp23017-board-kits-01/old_preserve/manifest.json",
+      "sha256": "6a38e766728ff9c94d140a44bda9027df098dd42ea5be6b371af7c13bc79de8b"
+    },
+    "stale": {
+      "files_verified": 136,
+      "images": {
+        "calibration": {
+          "path": "CALIBRATION/HOST-PROBE-ISOLATED.uf2",
+          "sha256": "c7e6756035e06d61245b21e6cf526f5f0bd7457bbc2632e104fcb47cb7435304",
+          "target": "mcp_host_probe"
+        },
+        "controller": {
+          "path": "CONTROLLER-stale.uf2",
+          "sha256": "b2e7c13e4e863c348ee81d7d73bb0de7604becb887e8154be2f7d79172a85f93",
+          "target": "mcp_controller_old"
+        },
+        "fpga": {
+          "path": "MCPFPGA.bit",
+          "sha256": "3483fa2d62f8b5b41155b2df0d36720fccc3668a9e5e872f4c5d7ec3abbb7427"
+        },
+        "host": {
+          "path": "HOST-stale.uf2",
+          "sha256": "d4cac16f9612f63f522f944527411c1d1d4b33ac4ec576590e871eb2be12fcc7",
+          "target": "mcp_host_stale"
+        },
+        "recorder": {
+          "path": "RECORDER-mcp23017.uf2",
+          "sha256": "568d639940acb0d92f05d6c840e1a71437b20d6ebe8e7e6dabb7d1256ca3cd15",
+          "target": "mcp_recorder"
+        }
+      },
+      "path": "build/mcp23017-board-kits-01/stale/manifest.json",
+      "sha256": "caea94fc16ce357bcc9090b46e904a24c330e082d4d083c4122f83495100c52d"
+    },
+    "stopped": {
+      "files_verified": 136,
+      "images": {
+        "calibration": {
+          "path": "CALIBRATION/HOST-PROBE-ISOLATED.uf2",
+          "sha256": "c7e6756035e06d61245b21e6cf526f5f0bd7457bbc2632e104fcb47cb7435304",
+          "target": "mcp_host_probe"
+        },
+        "controller": {
+          "path": "CONTROLLER-stopped.uf2",
+          "sha256": "b2e7c13e4e863c348ee81d7d73bb0de7604becb887e8154be2f7d79172a85f93",
+          "target": "mcp_controller_old"
+        },
+        "fpga": {
+          "path": "MCPFPGA.bit",
+          "sha256": "3483fa2d62f8b5b41155b2df0d36720fccc3668a9e5e872f4c5d7ec3abbb7427"
+        },
+        "host": {
+          "path": "HOST-stopped.uf2",
+          "sha256": "5cb47b4d300766c0d42bd5743f8b96cb630c65f0f171b664173f126a3e2854cb",
+          "target": "mcp_host_stopped"
+        },
+        "recorder": {
+          "path": "RECORDER-mcp23017.uf2",
+          "sha256": "568d639940acb0d92f05d6c840e1a71437b20d6ebe8e7e6dabb7d1256ca3cd15",
+          "target": "mcp_recorder"
+        }
+      },
+      "path": "build/mcp23017-board-kits-01/stopped/manifest.json",
+      "sha256": "6def6b49ce944654c0f86c6f4d78638b6dec92d0d71a290e6c39263ba278c150"
+    }
+  },
+  "limits": [
+    "FPGA profile targets ULX3S v3.1.7 / LFE5U-85F-6BG381C; inspect actual revision, FPGA, headers and bank supply before ordering/wiring.",
+    "Native HAL costs do not establish RP2040 execution timing, DMA/PIO worst-case service or absolute clock accuracy.",
+    "No measured electrical rise times, voltage, IRQ propagation, power-sequencing or physical USB behavior.",
+    "Linux functions run in a bounded port with explicit shims, not a full kernel; input events are injected into the model.",
+    "Eight-channel recorder uses IRQ/policy instead of independent loader request/ACK channels.",
+    "Completed-workload evaluator refuses stale/stopped fault captures; inspect their abort/watchdog behavior separately.",
+    "Ordinary paired and fixed-model controls tie; no demonstrated diagnostic productivity superiority, universal uniqueness or award prediction."
+  ],
+  "next_physical_checks": [
+    "Inspect exact offered board revision, part and fitted headers.",
+    "Use isolated programming/calibration and verified wiring with current-limit/voltage/continuity checks.",
+    "Collect all14 cases with independent recorder and retain failures; measure analog timing and MCU service bounds."
+  ],
+  "physical_acceptance_verified": false,
+  "preservation": {
+    "before": {
+      "path": "build/mcp23017-board-preparation/preservation-before.json",
+      "sha256": "b63ec5434c28d0863f7d4ed0b0f31c2c195634ac4d2ad88babeaa3ce8cd7848e"
+    },
+    "sha256": {
+      "demo/eeprom-bringup/CMakeLists.txt": "53980545f4d77322a41da5ebea18f653d6ffe17ec60c39002c94e6bf05a7b9bc",
+      "demo/eeprom-bringup/COLLECT.md": "15cd18c7391f02302f14de69c0cf11797a558d9a11ae95eeb39db48d6932d89d",
+      "demo/eeprom-bringup/README.md": "1af2fcb5a16edf7fd42b49fec7401f857ac577a68c0db7af195aa66d8c05adeb",
+      "demo/eeprom-bringup/build.py": "58b054701cd1c3d616355af3820c14872cd9c9bb37aff11a1242247f97b68b2c",
+      "demo/eeprom-bringup/cases.json": "20b7d47101537fe82539b013a411525f3e24ef9aa8b4039777141992d014d320",
+      "demo/eeprom-bringup/collect.py": "268bb31be22651b0af4b29bb3caa14ef6a1bada8eb08aaeebd97b9b35c2f0d84",
+      "demo/eeprom-bringup/controller_bringup_main.c": "52dc41fb404536d59a7da6849dbd542dbc16d316ce7c02100710257214e67be7",
+      "demo/eeprom-bringup/evaluate_trial.py": "55971d5c6ffd272e8158c4cef3e6973c37adff7d4ddf9a84994ed76b568c2fa5",
+      "demo/eeprom-bringup/host_bringup_main.c": "e5ad264f278d65091e433ea7fc10e31e922f1c87f1ea8f040859595d5d988e8d",
+      "demo/eeprom-bringup/measurement_CAPTURE.md": "ca7ba11b71ecc98e3593468420f8be798ee11bafde859bfbc2ba7c6f75d9a25c",
+      "demo/eeprom-bringup/measurement_capture.c": "98ec2abdb412c20c8fd8da0239cdf6b828e2e9917b35b97ae7a9995ab5a05036",
+      "demo/eeprom-bringup/measurement_capture.h": "48772b362689811f1b3ba010319729ed073588d1e8e834e516ca0ab00fb9c2eb",
+      "demo/eeprom-bringup/measurement_capture.pio": "c93b642cf647a08249c911bf6617029295834339e17a4c7a4476a321fd9b7c10",
+      "demo/eeprom-bringup/measurement_decode.py": "42718c46262e95de12d6f09c5d7545c4431af352b2839c34dafaab1dfe773aaf",
+      "demo/eeprom-bringup/measurement_recorder_main.c": "308e43b0762d1c944aa37cd0b2c892104715f45a2a70deaf5769e8c2f508c461",
+      "demo/eeprom-bringup/measurement_test.py": "86fee8c25f501ba747e7f2139e31c02b14a7ab8afcca14e4ba5be4f7cf169698",
+      "demo/eeprom-bringup/package_notices.py": "6d8618cfd95b694693e671c2e7076fdf959d96e5f666c008842a2d8bbe8066f7",
+      "demo/eeprom-bringup/prepare_case.py": "53a6805a02cd191f4a32f828d11035b34a271f6bd5225fbcbc88d55c0cf739f3",
+      "demo/eeprom-bringup/probe_main.c": "0b9ef22f4e0bb3ceb694e117421e1e8ead79c676a817b9217cb4659c05386dc0",
+      "demo/eeprom-bringup/requirements-serial.txt": "6db2d98f18f96670f6cc60104511dc1c6efc8cc37da02ec2f58c10bbc6f60580",
+      "demo/eeprom-bringup/run_checks.py": "8662762582d8e82e885e0cf52ee8b099a6aaa23e392440cfe7a2ca3b6cdb741e",
+      "demo/eeprom-bringup/test_collect.py": "f44a1fa09e52e903c4871ae46cba82f59dd4710b08886da6890907a1bf2a162e",
+      "demo/eeprom-bringup/test_evaluate.py": "f8abf3d9e7ff04b0b70c5fa79e4107d5ea3caaa0a918a8e1ea7d9ecfecf87d0e",
+      "demo/eeprom-bringup/test_prepare_case.py": "495fd66e9a5102796a1d98c501d9d6b1899ee8370589525f2196add9eb89657d",
+      "demo/eeprom-bringup/test_wiring.py": "6c6185ea1985df40ea4c259a1a5ae76575ab23f56920471e022f617360b049cf",
+      "demo/eeprom-bringup/wiring.json": "865f0fb96fa643662388feba3147f3d17f75ce44b446aadf0f3677cddb7726f6",
+      "demo/eeprom-pico/CAPTURE.md": "c046dc5f5a5c1d57db6ac5593c679dd2c9e5869ed7a206f4493e7e2b975f5564",
+      "demo/eeprom-pico/CMakeLists.txt": "9ae26fe6fcf018648cb70fa812732fcf4c6334eb8187dfba9d7bf6d012563263",
+      "demo/eeprom-pico/CONTROLLER.md": "80d2e3efe0b23bb0be0c2a89834d997137baa8ab9e7e37799973ef5830151110",
+      "demo/eeprom-pico/README.md": "66c1534181dc2499a2d089fe9afc6b103dc955312860d6803d74f332ce38bcb5",
+      "demo/eeprom-pico/build.py": "cbbbf27a7ba4b365b08b8472874d49c425c0304b056f773282f6817fd9daaf98",
+      "demo/eeprom-pico/capture.c": "8092c65ea51bbaa2fff011c149f11e531cf030c7e96fcea205b453f8024733bc",
+      "demo/eeprom-pico/capture.h": "40c3582388f0a831d8e9d358514318626a5399f4e2689766038305287447ac6a",
+      "demo/eeprom-pico/capture.pio": "26741f7faca99bd35ef3451017da3e0dc3dc660f4f96c1d5ec1ef2dae0171f08",
+      "demo/eeprom-pico/controller_main.c": "96cee3f7a4a1caeca2b1eb49965c25d20834177295086ad076c32d4dbbbba222",
+      "demo/eeprom-pico/decode_capture.py": "e0b7bfb8f5af2f70a796c4b6cce238d84016971806fcf617b02b4ff05505cc95",
+      "demo/eeprom-pico/eeprom_session.c": "9c232a5153709509eb974ef3fd1eb90e8a36f5dea43501d0d093430fbe7e4245",
+      "demo/eeprom-pico/eeprom_session.h": "7ebfe8a59b3b1b8a11fa717fcfbe90a00a4e0da426d8919856e8440b1821e6eb",
+      "demo/eeprom-pico/generate_program.py": "633baf86636a23e2502f37605211158ed15d5a60d71caf11cdd94068693b259a",
+      "demo/eeprom-pico/host.c": "af0bc75c2d2db24ea8350e9bb3e2cd018a594697ec5e7f2e963d55a3ea1ca535",
+      "demo/eeprom-pico/host.h": "c3ba764f5186c36eb290de9bb947c5609243f3213e5a6c337af2902f9df7d9b6",
+      "demo/eeprom-pico/host_main.c": "730e1bf612139bded7d2c54a5cd9e211d0f05631111d8ca5e256cf78059fc957",
+      "demo/eeprom-pico/package_notices.py": "8ab2352cfb3963e8a4fbc23c22bf890ba1716237a742b71618317e0bccfb1d4d",
+      "demo/eeprom-pico/recorder_main.c": "a9805e62daaa61dcd036ad4e1a88ac0aba55aba1daf840e0194ac7895f3619c4",
+      "demo/eeprom-pico/rtl_bridge.c": "40eede96a1d5257c8ddae674c07778503bcf3ca6eb4eba21ee1ec2da77f0d6d7",
+      "demo/eeprom-pico/run_rtl.py": "a7691ba554669ecd1d989dd1017ab3ba9604d3acec8db0a80fcbb3c1e013446d",
+      "demo/eeprom-pico/session_test_bridge.c": "98e3912e0342698eb1b5caf55d25c5de3d61a811a25772b740a65aae112b3fc5",
+      "demo/eeprom-pico/test_capture.py": "79f16f036e5f282ce168891833346400a95722201c4aa6cfa96dcbbd7daf29ba",
+      "demo/eeprom-pico/test_host_rtl.py": "e1d3442945629bcf44a7c2627c4fd356b318dfa159758ebf5e0d8cdc945dc5f8",
+      "demo/eeprom-pico/test_session.py": "098c33edaae24f83599209f320971a8d8407beefc3e84e6240f03dcd1f4803a7",
+      "experiments/zephyr_i2c_source.py": "4c3d25424ed12c1050ab58b98d1fcb24cdeafab3a0365389cbf5122322712c48",
+      "fpga/ulx3s/README.md": "644cb3ce3faf5bcd0be95a1f67945269e43d3eb412f1e0be14a305cfebe353fc",
+      "fpga/ulx3s/THIRD_PARTY.md": "4e4b0717cc6fe7a771f3ca83e3b28e052147e7186408b7c643460785869337d6",
+      "fpga/ulx3s/board-sources.json": "732c7bfe802cea631fb1ac5ef1241e5480850881942172903b1cbd00ea599b2b",
+      "fpga/ulx3s/build.py": "bdc4d52621f8640f3b436c6871eaa5c92f902dd18a81d8e2810b6f44693ba4f9",
+      "fpga/ulx3s/pin-map.json": "adf00cd6d540533280a38c23da9fc2f67173e7fd721cb1e95f874dbec19fdcde",
+      "fpga/ulx3s/runtime-lock.json": "cfb23d4edcf15aac0a698590b58b07a1031b67e9e1f3fa4eb441e1d92ef0719e",
+      "fpga/ulx3s/tb_ulx3s_io.v": "cacc2fef099715ed41e2310de837385e04adac99258ba02b7be1ba15fca91540",
+      "fpga/ulx3s/test_build.py": "dfebfa31d3ed3ae2dafcfd9c29a2ca47522ee526858728df050d92057610aede",
+      "fpga/ulx3s/ulx3s.lpf": "3439b6c46928173425d399f1a0dab5832fecfcdd1f3407cb2a8dd399c453b5d6",
+      "fpga/ulx3s/ulx3s_io.v": "fa0b9c8587d2a58d5d804e35338b5cc1e146c45728ff39dab34830ccd64dacbf",
+      "fpga/ulx3s/ulx3s_pll.v": "a24ed551fb5e26e95005b97d7c03ea578b8d63c999ca6a95feab81ed637656fe",
+      "fpga/ulx3s/ulx3s_top.v": "953a62c1a1935fbb7bd879056c12153ef8d1a11893cc48e4437ac854f4d9ff66",
+      "results/i2c_target_checks.json": "4541846d803de7252b39524d2708d3a95febd1d892afbd3a8daae59b1e0b3b65",
+      "src/config.json": "e9634783359ff3dd48a2e118a394484157dd53ccaa1551fd1de5db920c2d9bf1",
+      "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+      "src/project.v": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c",
+      "test/test_i2c_target.py": "ee4a374a3d09b31ed7be733a2f85cf1b02afe78e3d79fbb7ea3a90f7954d1c28",
+      "tools/check_i2c_target.py": "cc1f0ec5d45fa06edc75b2134b002a50939f9d12c1c7701da520f796d052caf8",
+      "tools/i2c_target_program.py": "504c493086ed6f3209e9b5964a36db4abeefce0b132b7361fce231e20fe67d31"
+    },
+    "unchanged_files": 70
+  },
+  "published": false,
+  "results": {
+    "auditor_tests": 57,
+    "case_package_tests": 29,
+    "collector_tests": 44,
+    "core_clock_hz": 20000000,
+    "decoder_tests": 17,
+    "evaluator_tests": 46,
+    "fpga_acceptance_tests": 13,
+    "fpga_internal_timing": {
+      "achieved": 89.73438262939453,
+      "constraint": 20
+    },
+    "fpga_irq_clear_core_cycles": [
+      9,
+      9
+    ],
+    "fpga_routed_pads": 32,
+    "fpga_wrapper_assertions": 979,
+    "native_cases": [
+      {
+        "id": "old_clear_paired",
+        "passed": true,
+        "report": {
+          "controller": {
+            "after_dump_irq": 0,
+            "complete": 1,
+            "delivered": 0,
+            "error": 0,
+            "final_irq": 0,
+            "initial_irq": 1,
+            "read_count": 5
+          },
+          "host": {
+            "commands": 355,
+            "commits": 10,
+            "decisions": 1,
+            "elapsed_us": 3327,
+            "error": 0,
+            "generation": 1,
+            "model_error": 0,
+            "pending": 0,
+            "samples": 66048,
+            "selected": 1,
+            "transfers": 5
+          }
+        }
+      },
+      {
+        "id": "old_clear_single",
+        "passed": true,
+        "report": {
+          "controller": {
+            "after_dump_irq": 0,
+            "complete": 1,
+            "delivered": 0,
+            "error": 0,
+            "final_irq": 0,
+            "initial_irq": 1,
+            "read_count": 5
+          },
+          "host": {
+            "commands": 355,
+            "commits": 10,
+            "decisions": 0,
+            "elapsed_us": 3302,
+            "error": 0,
+            "generation": 1,
+            "model_error": 0,
+            "pending": 0,
+            "samples": 65536,
+            "selected": 0,
+            "transfers": 5
+          }
+        }
+      },
+      {
+        "id": "old_preserve_paired",
+        "passed": true,
+        "report": {
+          "controller": {
+            "after_dump_irq": 1,
+            "complete": 1,
+            "delivered": 1,
+            "error": 0,
+            "final_irq": 1,
+            "initial_irq": 1,
+            "read_count": 5
+          },
+          "host": {
+            "commands": 355,
+            "commits": 10,
+            "decisions": 1,
+            "elapsed_us": 3327,
+            "error": 0,
+            "generation": 1,
+            "model_error": 0,
+            "pending": 1,
+            "samples": 66048,
+            "selected": 2,
+            "transfers": 5
+          }
+        }
+      },
+      {
+        "id": "old_preserve_single",
+        "passed": true,
+        "report": {
+          "controller": {
+            "after_dump_irq": 1,
+            "complete": 1,
+            "delivered": 1,
+            "error": 0,
+            "final_irq": 1,
+            "initial_irq": 1,
+            "read_count": 5
+          },
+          "host": {
+            "commands": 355,
+            "commits": 10,
+            "decisions": 0,
+            "elapsed_us": 3302,
+            "error": 0,
+            "generation": 1,
+            "model_error": 0,
+            "pending": 1,
+            "samples": 65536,
+            "selected": 0,
+            "transfers": 5
+          }
+        }
+      },
+      {
+        "id": "fixed_clear_paired",
+        "passed": true,
+        "report": {
+          "controller": {
+            "after_dump_irq": 1,
+            "complete": 1,
+            "delivered": 1,
+            "error": 0,
+            "final_irq": 0,
+            "initial_irq": 1,
+            "read_count": 4
+          },
+          "host": {
+            "commands": 311,
+            "commits": 8,
+            "decisions": 1,
+            "elapsed_us": 2652,
+            "error": 0,
+            "generation": 1,
+            "model_error": 0,
+            "pending": 0,
+            "samples": 52560,
+            "selected": 1,
+            "transfers": 4
+          }
+        }
+      },
+      {
+        "id": "fixed_clear_single",
+        "passed": true,
+        "report": {
+          "controller": {
+            "after_dump_irq": 1,
+            "complete": 1,
+            "delivered": 1,
+            "error": 0,
+            "final_irq": 0,
+            "initial_irq": 1,
+            "read_count": 4
+          },
+          "host": {
+            "commands": 311,
+            "commits": 8,
+            "decisions": 0,
+            "elapsed_us": 2627,
+            "error": 0,
+            "generation": 1,
+            "model_error": 0,
+            "pending": 0,
+            "samples": 52048,
+            "selected": 0,
+            "transfers": 4
+          }
+        }
+      },
+      {
+        "id": "fixed_preserve_paired",
+        "passed": true,
+        "report": {
+          "controller": {
+            "after_dump_irq": 1,
+            "complete": 1,
+            "delivered": 1,
+            "error": 0,
+            "final_irq": 1,
+            "initial_irq": 1,
+            "read_count": 4
+          },
+          "host": {
+            "commands": 311,
+            "commits": 8,
+            "decisions": 1,
+            "elapsed_us": 2652,
+            "error": 0,
+            "generation": 1,
+            "model_error": 0,
+            "pending": 1,
+            "samples": 52560,
+            "selected": 2,
+            "transfers": 4
+          }
+        }
+      },
+      {
+        "id": "fixed_preserve_single",
+        "passed": true,
+        "report": {
+          "controller": {
+            "after_dump_irq": 1,
+            "complete": 1,
+            "delivered": 1,
+            "error": 0,
+            "final_irq": 1,
+            "initial_irq": 1,
+            "read_count": 4
+          },
+          "host": {
+            "commands": 311,
+            "commits": 8,
+            "decisions": 0,
+            "elapsed_us": 2627,
+            "error": 0,
+            "generation": 1,
+            "model_error": 0,
+            "pending": 1,
+            "samples": 52048,
+            "selected": 0,
+            "transfers": 4
+          }
+        }
+      },
+      {
+        "id": "stale_paired",
+        "passed": true,
+        "report": {
+          "controller": {
+            "after_dump_irq": 0,
+            "complete": 0,
+            "delivered": 0,
+            "error": 3,
+            "final_irq": 0,
+            "initial_irq": 1,
+            "read_count": 3
+          },
+          "host": {
+            "commands": 203,
+            "commits": 2,
+            "decisions": 1,
+            "elapsed_us": 1068,
+            "error": 9,
+            "generation": 3,
+            "model_error": 3,
+            "pending": 1,
+            "samples": 20912,
+            "selected": 0,
+            "transfers": 1
+          }
+        }
+      },
+      {
+        "id": "stale_single",
+        "passed": true,
+        "report": {
+          "controller": {
+            "after_dump_irq": 0,
+            "complete": 0,
+            "delivered": 0,
+            "error": 3,
+            "final_irq": 0,
+            "initial_irq": 1,
+            "read_count": 3
+          },
+          "host": {
+            "commands": 203,
+            "commits": 2,
+            "decisions": 1,
+            "elapsed_us": 1068,
+            "error": 9,
+            "generation": 3,
+            "model_error": 3,
+            "pending": 1,
+            "samples": 20912,
+            "selected": 0,
+            "transfers": 1
+          }
+        }
+      },
+      {
+        "id": "capture_loss",
+        "passed": true,
+        "report": {
+          "controller": {
+            "after_dump_irq": 0,
+            "complete": 0,
+            "delivered": 0,
+            "error": 3,
+            "final_irq": 0,
+            "initial_irq": 1,
+            "read_count": 3
+          },
+          "host": {
+            "commands": 203,
+            "commits": 2,
+            "decisions": 1,
+            "elapsed_us": 1042,
+            "error": 7,
+            "generation": 1,
+            "model_error": 0,
+            "pending": 1,
+            "samples": 20384,
+            "selected": 0,
+            "transfers": 1
+          }
+        }
+      },
+      {
+        "id": "ack_timeout",
+        "passed": true,
+        "report": {
+          "controller": null,
+          "host": {
+            "commands": 0,
+            "commits": 0,
+            "decisions": 0,
+            "elapsed_us": 0,
+            "error": 3,
+            "generation": 0,
+            "model_error": 0,
+            "pending": 0,
+            "samples": 0,
+            "selected": 0,
+            "transfers": 0
+          }
+        }
+      },
+      {
+        "id": "stopped_host",
+        "passed": true,
+        "report": {
+          "controller": {
+            "after_dump_irq": 1,
+            "complete": 0,
+            "delivered": 0,
+            "error": 3,
+            "final_irq": 1,
+            "initial_irq": 1,
+            "read_count": 2
+          },
+          "host": {
+            "commands": 203,
+            "commits": 2,
+            "decisions": 1,
+            "elapsed_us": 15042,
+            "error": 2,
+            "generation": 1,
+            "model_error": 0,
+            "pending": 1,
+            "samples": 20384,
+            "selected": 0,
+            "transfers": 1
+          }
+        }
+      },
+      {
+        "id": "slower_hal",
+        "passed": true,
+        "report": {
+          "controller": {
+            "after_dump_irq": 1,
+            "complete": 1,
+            "delivered": 1,
+            "error": 0,
+            "final_irq": 0,
+            "initial_irq": 1,
+            "read_count": 4
+          },
+          "host": {
+            "commands": 311,
+            "commits": 8,
+            "decisions": 1,
+            "elapsed_us": 3007,
+            "error": 0,
+            "generation": 1,
+            "model_error": 0,
+            "pending": 0,
+            "samples": 59536,
+            "selected": 1,
+            "transfers": 4
+          }
+        }
+      },
+      {
+        "id": "no_event",
+        "passed": true,
+        "report": {
+          "controller": {
+            "after_dump_irq": 0,
+            "complete": 1,
+            "delivered": 0,
+            "error": 0,
+            "final_irq": 0,
+            "initial_irq": 0,
+            "read_count": 4
+          },
+          "host": {
+            "commands": 308,
+            "commits": 8,
+            "decisions": 0,
+            "elapsed_us": 2618,
+            "error": 0,
+            "generation": 0,
+            "model_error": 0,
+            "pending": 0,
+            "samples": 52048,
+            "selected": 0,
+            "transfers": 4
+          }
+        }
+      },
+      {
+        "id": "no_dump",
+        "passed": true,
+        "report": {
+          "controller": {
+            "after_dump_irq": 1,
+            "complete": 1,
+            "delivered": 1,
+            "error": 0,
+            "final_irq": 0,
+            "initial_irq": 1,
+            "read_count": 3
+          },
+          "host": {
+            "commands": 267,
+            "commits": 6,
+            "decisions": 1,
+            "elapsed_us": 1978,
+            "error": 0,
+            "generation": 1,
+            "model_error": 0,
+            "pending": 0,
+            "samples": 39056,
+            "selected": 1,
+            "transfers": 3
+          }
+        }
+      },
+      {
+        "id": "old_no_event",
+        "passed": true,
+        "report": {
+          "controller": {
+            "after_dump_irq": 0,
+            "complete": 1,
+            "delivered": 0,
+            "error": 0,
+            "final_irq": 0,
+            "initial_irq": 0,
+            "read_count": 5
+          },
+          "host": {
+            "commands": 352,
+            "commits": 10,
+            "decisions": 0,
+            "elapsed_us": 3292,
+            "error": 0,
+            "generation": 0,
+            "model_error": 0,
+            "pending": 0,
+            "samples": 65536,
+            "selected": 0,
+            "transfers": 5
+          }
+        }
+      },
+      {
+        "id": "fixed_no_dump",
+        "passed": true,
+        "report": {
+          "controller": {
+            "after_dump_irq": 1,
+            "complete": 1,
+            "delivered": 1,
+            "error": 0,
+            "final_irq": 0,
+            "initial_irq": 1,
+            "read_count": 3
+          },
+          "host": {
+            "commands": 267,
+            "commits": 6,
+            "decisions": 1,
+            "elapsed_us": 1978,
+            "error": 0,
+            "generation": 1,
+            "model_error": 0,
+            "pending": 0,
+            "samples": 39056,
+            "selected": 1,
+            "transfers": 3
+          }
+        }
+      }
+    ],
+    "paired_fixed_comparisons": [
+      {
+        "controller_wire_and_irq_equal": true,
+        "paired": "old_clear_paired",
+        "single": "old_clear_single"
+      },
+      {
+        "controller_wire_and_irq_equal": true,
+        "paired": "old_preserve_paired",
+        "single": "old_preserve_single"
+      },
+      {
+        "controller_wire_and_irq_equal": true,
+        "paired": "fixed_clear_paired",
+        "single": "fixed_clear_single"
+      },
+      {
+        "controller_wire_and_irq_equal": true,
+        "paired": "fixed_preserve_paired",
+        "single": "fixed_preserve_single"
+      }
+    ],
+    "pico_sizes": {
+      "mcp_controller_fixed": {
+        "bss": 4848,
+        "data": 0,
+        "text": 46068
+      },
+      "mcp_controller_fixed_no_dump": {
+        "bss": 4848,
+        "data": 0,
+        "text": 46076
+      },
+      "mcp_controller_fixed_no_event": {
+        "bss": 4848,
+        "data": 0,
+        "text": 46076
+      },
+      "mcp_controller_old": {
+        "bss": 4848,
+        "data": 0,
+        "text": 46060
+      },
+      "mcp_controller_old_no_dump": {
+        "bss": 4848,
+        "data": 0,
+        "text": 46068
+      },
+      "mcp_controller_old_no_event": {
+        "bss": 4848,
+        "data": 0,
+        "text": 46068
+      },
+      "mcp_host_clear": {
+        "bss": 88352,
+        "data": 0,
+        "text": 52268
+      },
+      "mcp_host_fixed_clear": {
+        "bss": 88352,
+        "data": 0,
+        "text": 52260
+      },
+      "mcp_host_fixed_preserve": {
+        "bss": 88352,
+        "data": 0,
+        "text": 52268
+      },
+      "mcp_host_no_event": {
+        "bss": 88352,
+        "data": 0,
+        "text": 52276
+      },
+      "mcp_host_preserve": {
+        "bss": 88352,
+        "data": 0,
+        "text": 52276
+      },
+      "mcp_host_probe": {
+        "bss": 7360,
+        "data": 0,
+        "text": 42836
+      },
+      "mcp_host_stale": {
+        "bss": 88352,
+        "data": 0,
+        "text": 52268
+      },
+      "mcp_host_stopped": {
+        "bss": 88352,
+        "data": 0,
+        "text": 52284
+      },
+      "mcp_recorder": {
+        "bss": 163360,
+        "data": 0,
+        "text": 42836
+      }
+    },
+    "pico_target_count": 15,
+    "recorder_audit_cases": 18,
+    "wiring_tests": 16
+  },
+  "retained_attempts": [
+    {
+      "interpretation": "Failed compiler warning gate inside unchanged Linux excerpts; narrow excerpt-only pragmas added.",
+      "path": "build/mcp23017-pico-build-01/report.json",
+      "sha256": "73fabf334e75d293c3fc267862fe7b4e49672edc0fabf400d41bf8efc9083f42"
+    },
+    {
+      "interpretation": "Passing exploratory images; final03 uses committed sources and current complete notices.",
+      "path": "build/mcp23017-pico-build-02/report.json",
+      "sha256": "8c0084cba89b21fdf5871e6d4c290bacac8b4f9c94837e6ab6c660cd523bc6e3"
+    },
+    {
+      "interpretation": "Failed peer-drive assertion; FPGA release must resolve to current controller drive, not always high.",
+      "path": "build/mcp23017-board-host-01/report.json",
+      "sha256": "aa6d155756362af9ba450a80946d1e0254c1077ea3600df18fbfc6e48d8f46c3"
+    },
+    {
+      "interpretation": "Interrupted when independent recorder exposed simultaneous SDA/SCL harness transitions.",
+      "path": "build/mcp23017-board-host-02/report.json",
+      "sha256": "a960768d1efffe9fc75aafc277e0bd7006c36f039842cce9813e5986a45df152"
+    },
+    {
+      "interpretation": "Passing intermediate model; stale ACK-timeout summary and synthetic controller cancellation were superseded.",
+      "path": "build/mcp23017-board-host-03/report.json",
+      "sha256": "f46fadbb15522738d275b920fca775d2f1c45c056fca80cad4874a1df4217e6e"
+    },
+    {
+      "interpretation": "Passing superseded run; replaced immediate reset cancellation with actual controller bus continuation.",
+      "path": "build/mcp23017-board-host-04/report.json",
+      "sha256": "f496011599b37d49df03179b2795bcb07572228cb2148de741c7f3aaf6abb65e"
+    },
+    {
+      "interpretation": "Rejected corruption correctly, but test expected the wrong rejection wording.",
+      "path": "build/mcp23017-auditor-test-01/tests.json",
+      "sha256": "8a1e2d4cf098372a551f1f3c5c275d3002a949586cf1539e53b598c4e7daecc5"
+    },
+    {
+      "interpretation": "Initial37 passes; separate probes exposed nine additional contradictory records accepted.",
+      "path": "build/mcp23017-evaluator-tests-01/report.json",
+      "sha256": "512d93f4d0c5c483e8087a6495a3e90c7f0f540999cf7908294b28b715bb94aa"
+    },
+    {
+      "interpretation": "Earlier synthetic/PTY suite before emitter success-contract hardening.",
+      "path": "build/mcp23017-collector-test-01/tests.json",
+      "sha256": "f5bc13e813f68dd77a0b0b7309bd79557bec96db948b5c6fa16a9847a9e77dbf"
+    }
+  ],
+  "schema": "mcp23017-board-preparation-v1",
+  "scope": "Local CPU-only native C/RTL integration, FPGA synthesis/place-route, Pico cross-compilation, synthetic transcript and local PTY checks, case packaging. No board or ASIC execution.",
+  "silicon_tested": false,
+  "source_hashes_match_commit": true,
+  "source_inventory_counts": {
+    "fpga": 20,
+    "native": 23,
+    "pico": 36
+  },
+  "status": "passed_local_preparation"
+}

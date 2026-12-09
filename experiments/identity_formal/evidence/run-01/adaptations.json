@@ -1,0 +1,24 @@
+{
+  "changes": [
+    {
+      "after_sha256": "c5a02734c5f13a201f5545b37a08cae7ba041807fb71bc981ac366731fde03b9",
+      "before_sha256": "9c12ab057c07b030cb11cd625149bc3c2cf8216c054f93063826e102b9249172",
+      "diff": "--- original/experiments/formal_ownership/plan.json\n+++ adapted/experiments/formal_ownership/plan.json\n@@ -1,7 +1,13 @@\n {\n-  \"schema\": \"formal-ownership-plan-v1\",\n-  \"baseline\": \"39baefd6d366a2acd9d109141b951e8599530738\",\n-  \"scope\": \"Unchanged flex-v3 top and both real loaders; unconstrained core status/data/direction outputs replace cores. Initial reset sample, arbitrary host/enable/reset thereafter. Digital cycle model only.\",\n+  \"baseline\": \"identity-readback candidate on 9c9ca33e41893ab51810c647d0118c54be37b3cf\",\n+  \"controls\": [\n+    \"remove conflict gate in copied loader\",\n+    \"update engine 1 owners from engine 0 shadow in copied top\"\n+  ],\n+  \"limits\": {\n+    \"max_induction_steps\": 12,\n+    \"per_attempt_seconds\": 120\n+  },\n   \"planned_proof\": \"Joint unbounded temporal induction with base case; report bounded checks separately if induction fails.\",\n   \"properties\": [\n     \"one-hot-or-zero logical ownership per pad including intra-engine\",\n@@ -10,23 +16,17 @@\n     \"commit accepts only selected stopped engine without loader error or descriptor conflict\",\n     \"input-only descriptors contribute no drive and inactive public outputs are masked\"\n   ],\n+  \"schema\": \"formal-ownership-plan-v1\",\n+  \"scope\": \"Unchanged flex-v3 top and both real loaders; unconstrained core status/data/direction outputs replace cores. Initial reset sample, arbitrary host/enable/reset thereafter. Digital cycle model only.\",\n+  \"source_sha256\": {\n+    \"src/flex_core.v\": \"99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5\",\n+    \"src/flex_loader.v\": \"6767da25c2a206116e5a3894d1fddc0edfca32e678a60ac2886901ccc2e3e117\",\n+    \"src/flex_top.v\": \"5b23fa519bdc061b959e2396bd9f692ce8db9b7269a8c497ba1487e496d4192f\"\n+  },\n   \"witnesses\": [\n     \"engine 0 nondefault commit\",\n     \"engine 1 nondefault commit\",\n     \"peer and intra-engine conflicting proposal rejected\",\n     \"shared input-only aliases accepted\"\n-  ],\n-  \"controls\": [\n-    \"remove conflict gate in copied loader\",\n-    \"update engine 1 owners from engine 0 shadow in copied top\"\n-  ],\n-  \"limits\": {\n-    \"per_attempt_seconds\": 120,\n-    \"max_induction_steps\": 12\n-  },\n-  \"source_sha256\": {\n-    \"src/flex_top.v\": \"6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46\",\n-    \"src/flex_loader.v\": \"0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325\",\n-    \"src/flex_core.v\": \"8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4\"\n-  }\n+  ]\n }\n",
+      "path": "experiments/formal_ownership/plan.json"
+    },
+    {
+      "after_sha256": "a180943692fc91f10658c80fe2fafdc0a571bd19b7a24d88e88ce4f4ac0ebea0",
+      "before_sha256": "9cada3c387c82b9658b2aac2eeb7db047c9546132507a6a393f14ed0cd424932",
+      "diff": "--- original/experiments/formal_ownership/core_abstract.v\n+++ adapted/experiments/formal_ownership/core_abstract.v\n@@ -10,8 +10,10 @@\n  input wire [3:0] pin_inputs,\n  output wire [3:0] pins, directions,\n  output wire [7:0] received,\n- output wire running, paused, done, fault\n+ output wire running, paused, done, fault,\n+ output wire [15:0] program_read_data,\n+ output wire program_read_valid\n );\n- (* anyseq *) reg [19:0] formal_outputs;\n- assign {pins, directions, received, running, paused, done, fault} = formal_outputs;\n+ (* anyseq *) reg [36:0] formal_outputs;\n+ assign {program_read_data, program_read_valid, pins, directions, received, running, paused, done, fault} = formal_outputs;\n endmodule\n",
+      "path": "experiments/formal_ownership/core_abstract.v"
+    },
+    {
+      "after_sha256": "857639e34932bb6abe822d8fae2a381d719695a9bdac0c332b596791563023d7",
+      "before_sha256": "5f8cece2401bb3f2cd95864c11e72d110caef4d5f58dd6bd77b597ef3aeb8bd3",
+      "diff": "--- original/experiments/formal_ownership/plan.sha256\n+++ adapted/experiments/formal_ownership/plan.sha256\n@@ -1 +1 @@\n-9c12ab057c07b030cb11cd625149bc3c2cf8216c054f93063826e102b9249172  plan.json\n+c5a02734c5f13a201f5545b37a08cae7ba041807fb71bc981ac366731fde03b9  plan.json\n",
+      "path": "experiments/formal_ownership/plan.sha256"
+    }
+  ],
+  "core_abstract_outputs": "37 independent anyseq bits, including program_read_data and program_read_valid",
+  "properties_scripts_witnesses_mutations_changed": false
+}

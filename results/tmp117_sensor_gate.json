@@ -1,0 +1,5414 @@
+{
+  "schema": 1,
+  "date": "2026-09-23",
+  "passed": true,
+  "scope": "Transaction-level reference and ordinary countdown/register comparison",
+  "source_sha256": {
+    "experiments/tmp117_sensor_gate.py": "70f757df877809d94e024d96d86105fa7ab883a3f566641902ed526a0b5aac9b",
+    "experiments/tmp117_reference.py": "4431ba3585728c75da50bb195389cdde522cb4ad7c199032aa84038686bfd397",
+    "experiments/tmp117_conventional.py": "673ffac0d7a834ff330d8b282822f346403a68a435eafc9fd1cb6d9c1e6cef02",
+    "docs/tmp117-experiment-contract.md": "bd7acf62fd2c3a6403de085d63bd1cac3bc5eaa8da5ff7cb08322bce0c6ec5e8",
+    "docs/stateful-sensor-next-step.md": "e18f9b330c1244c2c4565be61f5630fc02e23b2e9c8db8a6266d89bd1f87ac4d"
+  },
+  "modeled_conversion_ticks": 310000,
+  "modeled_core_hz": 20000000,
+  "read_spacing_ticks": 10000,
+  "summary": {
+    "boundary_cases": 80,
+    "lifecycle_cases": 32,
+    "controller_runs": 96,
+    "corrected_completions": 48,
+    "faulty_timeouts": 28,
+    "faulty_completions": 20,
+    "model_comparisons": 1282
+  },
+  "boundary_cases": [
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "register": 0,
+      "offset": -2,
+      "first_read": 3200,
+      "expected_first_read": 3200,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 3201,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "register": 0,
+      "offset": -1,
+      "first_read": 3200,
+      "expected_first_read": 3200,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 3201,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "register": 0,
+      "offset": 0,
+      "first_read": 3201,
+      "expected_first_read": 3201,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 3201,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "register": 0,
+      "offset": 1,
+      "first_read": 3201,
+      "expected_first_read": 3201,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 3201,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "register": 0,
+      "offset": 2,
+      "first_read": 3201,
+      "expected_first_read": 3201,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 3201,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "register": 1,
+      "offset": -2,
+      "first_read": 3076,
+      "expected_first_read": 3076,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 3201,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "register": 1,
+      "offset": -1,
+      "first_read": 3076,
+      "expected_first_read": 3076,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 3201,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "register": 1,
+      "offset": 0,
+      "first_read": 9220,
+      "expected_first_read": 9220,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 3201,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "register": 1,
+      "offset": 1,
+      "first_read": 9220,
+      "expected_first_read": 9220,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 3201,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "register": 1,
+      "offset": 2,
+      "first_read": 9220,
+      "expected_first_read": 9220,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 3201,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "register": 0,
+      "offset": -2,
+      "first_read": 3200,
+      "expected_first_read": 3200,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 3201,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "register": 0,
+      "offset": -1,
+      "first_read": 3200,
+      "expected_first_read": 3200,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 3201,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "register": 0,
+      "offset": 0,
+      "first_read": 3200,
+      "expected_first_read": 3200,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 3201,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "register": 0,
+      "offset": 1,
+      "first_read": 3201,
+      "expected_first_read": 3201,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 3201,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "register": 0,
+      "offset": 2,
+      "first_read": 3201,
+      "expected_first_read": 3201,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 3201,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "register": 1,
+      "offset": -2,
+      "first_read": 3076,
+      "expected_first_read": 3076,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 3201,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "register": 1,
+      "offset": -1,
+      "first_read": 3076,
+      "expected_first_read": 3076,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 3201,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "register": 1,
+      "offset": 0,
+      "first_read": 3076,
+      "expected_first_read": 3076,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 3201,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "register": 1,
+      "offset": 1,
+      "first_read": 9220,
+      "expected_first_read": 9220,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 3201,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "register": 1,
+      "offset": 2,
+      "first_read": 9220,
+      "expected_first_read": 9220,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 3201,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "register": 0,
+      "offset": -2,
+      "first_read": 0,
+      "expected_first_read": 0,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 62336,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "register": 0,
+      "offset": -1,
+      "first_read": 0,
+      "expected_first_read": 0,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 62336,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "register": 0,
+      "offset": 0,
+      "first_read": 62336,
+      "expected_first_read": 62336,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 62336,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "register": 0,
+      "offset": 1,
+      "first_read": 62336,
+      "expected_first_read": 62336,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 62336,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "register": 0,
+      "offset": 2,
+      "first_read": 62336,
+      "expected_first_read": 62336,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 62336,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "register": 1,
+      "offset": -2,
+      "first_read": 3076,
+      "expected_first_read": 3076,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 62336,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "register": 1,
+      "offset": -1,
+      "first_read": 3076,
+      "expected_first_read": 3076,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 62336,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "register": 1,
+      "offset": 0,
+      "first_read": 9220,
+      "expected_first_read": 9220,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 62336,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "register": 1,
+      "offset": 1,
+      "first_read": 9220,
+      "expected_first_read": 9220,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 62336,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "register": 1,
+      "offset": 2,
+      "first_read": 9220,
+      "expected_first_read": 9220,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 62336,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "register": 0,
+      "offset": -2,
+      "first_read": 0,
+      "expected_first_read": 0,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 62336,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "register": 0,
+      "offset": -1,
+      "first_read": 0,
+      "expected_first_read": 0,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 62336,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "register": 0,
+      "offset": 0,
+      "first_read": 0,
+      "expected_first_read": 0,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 62336,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "register": 0,
+      "offset": 1,
+      "first_read": 62336,
+      "expected_first_read": 62336,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 62336,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "register": 0,
+      "offset": 2,
+      "first_read": 62336,
+      "expected_first_read": 62336,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 62336,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "register": 1,
+      "offset": -2,
+      "first_read": 3076,
+      "expected_first_read": 3076,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 62336,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "register": 1,
+      "offset": -1,
+      "first_read": 3076,
+      "expected_first_read": 3076,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 62336,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "register": 1,
+      "offset": 0,
+      "first_read": 3076,
+      "expected_first_read": 3076,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 62336,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "register": 1,
+      "offset": 1,
+      "first_read": 9220,
+      "expected_first_read": 9220,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 62336,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "register": 1,
+      "offset": 2,
+      "first_read": 9220,
+      "expected_first_read": 9220,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 62336,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "register": 0,
+      "offset": -2,
+      "first_read": 62336,
+      "expected_first_read": 62336,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 12800,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "register": 0,
+      "offset": -1,
+      "first_read": 62336,
+      "expected_first_read": 62336,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 12800,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "register": 0,
+      "offset": 0,
+      "first_read": 12800,
+      "expected_first_read": 12800,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 12800,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "register": 0,
+      "offset": 1,
+      "first_read": 12800,
+      "expected_first_read": 12800,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 12800,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "register": 0,
+      "offset": 2,
+      "first_read": 12800,
+      "expected_first_read": 12800,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 12800,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "register": 1,
+      "offset": -2,
+      "first_read": 3076,
+      "expected_first_read": 3076,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 12800,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "register": 1,
+      "offset": -1,
+      "first_read": 3076,
+      "expected_first_read": 3076,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 12800,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "register": 1,
+      "offset": 0,
+      "first_read": 9220,
+      "expected_first_read": 9220,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 12800,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "register": 1,
+      "offset": 1,
+      "first_read": 9220,
+      "expected_first_read": 9220,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 12800,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "register": 1,
+      "offset": 2,
+      "first_read": 9220,
+      "expected_first_read": 9220,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 12800,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "register": 0,
+      "offset": -2,
+      "first_read": 62336,
+      "expected_first_read": 62336,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 12800,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "register": 0,
+      "offset": -1,
+      "first_read": 62336,
+      "expected_first_read": 62336,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 12800,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "register": 0,
+      "offset": 0,
+      "first_read": 62336,
+      "expected_first_read": 62336,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 12800,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "register": 0,
+      "offset": 1,
+      "first_read": 12800,
+      "expected_first_read": 12800,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 12800,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "register": 0,
+      "offset": 2,
+      "first_read": 12800,
+      "expected_first_read": 12800,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 12800,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "register": 1,
+      "offset": -2,
+      "first_read": 3076,
+      "expected_first_read": 3076,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 12800,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "register": 1,
+      "offset": -1,
+      "first_read": 3076,
+      "expected_first_read": 3076,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 12800,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "register": 1,
+      "offset": 0,
+      "first_read": 3076,
+      "expected_first_read": 3076,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 12800,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "register": 1,
+      "offset": 1,
+      "first_read": 9220,
+      "expected_first_read": 9220,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 12800,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "register": 1,
+      "offset": 2,
+      "first_read": 9220,
+      "expected_first_read": 9220,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 12800,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "register": 0,
+      "offset": -2,
+      "first_read": 12800,
+      "expected_first_read": 12800,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 0,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "register": 0,
+      "offset": -1,
+      "first_read": 12800,
+      "expected_first_read": 12800,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 0,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "register": 0,
+      "offset": 0,
+      "first_read": 0,
+      "expected_first_read": 0,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 0,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "register": 0,
+      "offset": 1,
+      "first_read": 0,
+      "expected_first_read": 0,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 0,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "register": 0,
+      "offset": 2,
+      "first_read": 0,
+      "expected_first_read": 0,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 0,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "register": 1,
+      "offset": -2,
+      "first_read": 3076,
+      "expected_first_read": 3076,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 0,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "register": 1,
+      "offset": -1,
+      "first_read": 3076,
+      "expected_first_read": 3076,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 0,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "register": 1,
+      "offset": 0,
+      "first_read": 9220,
+      "expected_first_read": 9220,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 0,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "register": 1,
+      "offset": 1,
+      "first_read": 9220,
+      "expected_first_read": 9220,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 0,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "register": 1,
+      "offset": 2,
+      "first_read": 9220,
+      "expected_first_read": 9220,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 0,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "register": 0,
+      "offset": -2,
+      "first_read": 12800,
+      "expected_first_read": 12800,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 0,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "register": 0,
+      "offset": -1,
+      "first_read": 12800,
+      "expected_first_read": 12800,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 0,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "register": 0,
+      "offset": 0,
+      "first_read": 12800,
+      "expected_first_read": 12800,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 0,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "register": 0,
+      "offset": 1,
+      "first_read": 0,
+      "expected_first_read": 0,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 0,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "register": 0,
+      "offset": 2,
+      "first_read": 0,
+      "expected_first_read": 0,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 0,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "register": 1,
+      "offset": -2,
+      "first_read": 3076,
+      "expected_first_read": 3076,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 0,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "register": 1,
+      "offset": -1,
+      "first_read": 3076,
+      "expected_first_read": 3076,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 0,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "register": 1,
+      "offset": 0,
+      "first_read": 3076,
+      "expected_first_read": 3076,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 0,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "register": 1,
+      "offset": 1,
+      "first_read": 9220,
+      "expected_first_read": 9220,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 0,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "register": 1,
+      "offset": 2,
+      "first_read": 9220,
+      "expected_first_read": 9220,
+      "settled_state": {
+        "tick": 310003,
+        "temperature": 0,
+        "config": 1028,
+        "ready": false,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "comparisons": 6,
+      "passed": true
+    }
+  ],
+  "lifecycle_cases": [
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "polarity": 0,
+      "stalled": false,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 3201,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 3201
+        }
+      ],
+      "comparisons": 7,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "polarity": 0,
+      "stalled": true,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 3201,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 0,
+        "alert_level": 0
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 3201
+        }
+      ],
+      "comparisons": 8,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "polarity": 1,
+      "stalled": false,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 3201,
+        "config": 9228,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 3201
+        }
+      ],
+      "comparisons": 7,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "polarity": 1,
+      "stalled": true,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 3201,
+        "config": 9228,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 0,
+        "alert_level": 1
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 3201
+        }
+      ],
+      "comparisons": 8,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "polarity": 0,
+      "stalled": false,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 3201,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 3201
+        }
+      ],
+      "comparisons": 7,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "polarity": 0,
+      "stalled": true,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 3201,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 0,
+        "alert_level": 0
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 3201
+        }
+      ],
+      "comparisons": 8,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "polarity": 1,
+      "stalled": false,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 3201,
+        "config": 9228,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 3201
+        }
+      ],
+      "comparisons": 7,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "polarity": 1,
+      "stalled": true,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 3201,
+        "config": 9228,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 0,
+        "alert_level": 1
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 3201
+        }
+      ],
+      "comparisons": 8,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "polarity": 0,
+      "stalled": false,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 62336,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 62336
+        }
+      ],
+      "comparisons": 7,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "polarity": 0,
+      "stalled": true,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 62336,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 0,
+        "alert_level": 0
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 62336
+        }
+      ],
+      "comparisons": 8,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "polarity": 1,
+      "stalled": false,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 62336,
+        "config": 9228,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 62336
+        }
+      ],
+      "comparisons": 7,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "polarity": 1,
+      "stalled": true,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 62336,
+        "config": 9228,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 0,
+        "alert_level": 1
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 62336
+        }
+      ],
+      "comparisons": 8,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "polarity": 0,
+      "stalled": false,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 62336,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 62336
+        }
+      ],
+      "comparisons": 7,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "polarity": 0,
+      "stalled": true,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 62336,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 0,
+        "alert_level": 0
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 62336
+        }
+      ],
+      "comparisons": 8,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "polarity": 1,
+      "stalled": false,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 62336,
+        "config": 9228,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 62336
+        }
+      ],
+      "comparisons": 7,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "polarity": 1,
+      "stalled": true,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 62336,
+        "config": 9228,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 0,
+        "alert_level": 1
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 62336
+        }
+      ],
+      "comparisons": 8,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "polarity": 0,
+      "stalled": false,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 12800,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 12800
+        }
+      ],
+      "comparisons": 7,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "polarity": 0,
+      "stalled": true,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 12800,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 0,
+        "alert_level": 0
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 12800
+        }
+      ],
+      "comparisons": 8,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "polarity": 1,
+      "stalled": false,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 12800,
+        "config": 9228,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 12800
+        }
+      ],
+      "comparisons": 7,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "polarity": 1,
+      "stalled": true,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 12800,
+        "config": 9228,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 0,
+        "alert_level": 1
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 12800
+        }
+      ],
+      "comparisons": 8,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "polarity": 0,
+      "stalled": false,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 12800,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 12800
+        }
+      ],
+      "comparisons": 7,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "polarity": 0,
+      "stalled": true,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 12800,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 0,
+        "alert_level": 0
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 12800
+        }
+      ],
+      "comparisons": 8,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "polarity": 1,
+      "stalled": false,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 12800,
+        "config": 9228,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 12800
+        }
+      ],
+      "comparisons": 7,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "polarity": 1,
+      "stalled": true,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 12800,
+        "config": 9228,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 0,
+        "alert_level": 1
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 12800
+        }
+      ],
+      "comparisons": 8,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "polarity": 0,
+      "stalled": false,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 0,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 0
+        }
+      ],
+      "comparisons": 7,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "polarity": 0,
+      "stalled": true,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 0,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 0,
+        "alert_level": 0
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 0
+        }
+      ],
+      "comparisons": 8,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "polarity": 1,
+      "stalled": false,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 0,
+        "config": 9228,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 0
+        }
+      ],
+      "comparisons": 7,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "polarity": 1,
+      "stalled": true,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 0,
+        "config": 9228,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 0,
+        "alert_level": 1
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 0
+        }
+      ],
+      "comparisons": 8,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "polarity": 0,
+      "stalled": false,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 0,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 0
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 0
+        }
+      ],
+      "comparisons": 7,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "polarity": 0,
+      "stalled": true,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 0,
+        "config": 9220,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 0,
+        "alert_level": 0
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 0
+        }
+      ],
+      "comparisons": 8,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "polarity": 1,
+      "stalled": false,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 0,
+        "config": 9228,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 1,
+        "alert_level": 1
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 0
+        }
+      ],
+      "comparisons": 7,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "polarity": 1,
+      "stalled": true,
+      "at_deadline": {
+        "tick": 310000,
+        "temperature": 0,
+        "config": 9228,
+        "ready": true,
+        "busy": false,
+        "remaining": 0,
+        "scl": 0,
+        "alert_level": 1
+      },
+      "completion_events": [
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 0
+        }
+      ],
+      "comparisons": 8,
+      "passed": true
+    }
+  ],
+  "controller_cases": [
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "offset": -2,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 3201,
+      "examined_status": [
+        3076,
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 2,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "offset": -2,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 3201,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [
+        3076
+      ],
+      "iterations": 1,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "offset": -1,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 3201,
+      "examined_status": [
+        3076,
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 2,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "offset": -1,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 3201,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [
+        3076
+      ],
+      "iterations": 1,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "offset": 0,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 3201,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 3,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "offset": 0,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 9,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "offset": 1,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 3201,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 3,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "offset": 1,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 9,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "offset": 2,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 3201,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 3,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "offset": 2,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 9,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "offset": -2,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 3201,
+      "examined_status": [
+        3076,
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 2,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "offset": -2,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 3201,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [
+        3076
+      ],
+      "iterations": 1,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "offset": -1,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 3201,
+      "examined_status": [
+        3076,
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 2,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "offset": -1,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 3201,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [
+        3076
+      ],
+      "iterations": 1,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "offset": 0,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 3201,
+      "examined_status": [
+        3076,
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 2,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "offset": 0,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 3201,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [
+        3076
+      ],
+      "iterations": 1,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "offset": 1,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 3201,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 3,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "offset": 1,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 9,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "offset": 2,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 3201,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 3,
+      "passed": true
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "offset": 2,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 9,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "offset": -2,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 62336,
+      "examined_status": [
+        3076,
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 2,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "offset": -2,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 62336,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [
+        3076
+      ],
+      "iterations": 1,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "offset": -1,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 62336,
+      "examined_status": [
+        3076,
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 2,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "offset": -1,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 62336,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [
+        3076
+      ],
+      "iterations": 1,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "offset": 0,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 62336,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 3,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "offset": 0,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 9,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "offset": 1,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 62336,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 3,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "offset": 1,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 9,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "offset": 2,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 62336,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 3,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "offset": 2,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 9,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "offset": -2,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 62336,
+      "examined_status": [
+        3076,
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 2,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "offset": -2,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 62336,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [
+        3076
+      ],
+      "iterations": 1,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "offset": -1,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 62336,
+      "examined_status": [
+        3076,
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 2,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "offset": -1,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 62336,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [
+        3076
+      ],
+      "iterations": 1,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "offset": 0,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 62336,
+      "examined_status": [
+        3076,
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 2,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "offset": 0,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 62336,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [
+        3076
+      ],
+      "iterations": 1,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "offset": 1,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 62336,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 3,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "offset": 1,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 9,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "offset": 2,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 62336,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 3,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "offset": 2,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 9,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "offset": -2,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 12800,
+      "examined_status": [
+        3076,
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 2,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "offset": -2,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 12800,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [
+        3076
+      ],
+      "iterations": 1,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "offset": -1,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 12800,
+      "examined_status": [
+        3076,
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 2,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "offset": -1,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 12800,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [
+        3076
+      ],
+      "iterations": 1,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "offset": 0,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 12800,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 3,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "offset": 0,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 9,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "offset": 1,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 12800,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 3,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "offset": 1,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 9,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "offset": 2,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 12800,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 3,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "offset": 2,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 9,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "offset": -2,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 12800,
+      "examined_status": [
+        3076,
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 2,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "offset": -2,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 12800,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [
+        3076
+      ],
+      "iterations": 1,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "offset": -1,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 12800,
+      "examined_status": [
+        3076,
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 2,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "offset": -1,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 12800,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [
+        3076
+      ],
+      "iterations": 1,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "offset": 0,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 12800,
+      "examined_status": [
+        3076,
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 2,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "offset": 0,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 12800,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [
+        3076
+      ],
+      "iterations": 1,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "offset": 1,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 12800,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 3,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "offset": 1,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 9,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "offset": 2,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 12800,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 3,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "offset": 2,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 9,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "offset": -2,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 0,
+      "examined_status": [
+        3076,
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 2,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "offset": -2,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 0,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [
+        3076
+      ],
+      "iterations": 1,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "offset": -1,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 0,
+      "examined_status": [
+        3076,
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 2,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "offset": -1,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 0,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [
+        3076
+      ],
+      "iterations": 1,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "offset": 0,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 0,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 3,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "offset": 0,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 9,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "offset": 1,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 0,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 3,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "offset": 1,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 9,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "offset": 2,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 0,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 3,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "offset": 2,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 9,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "offset": -2,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 0,
+      "examined_status": [
+        3076,
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 2,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "offset": -2,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 0,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [
+        3076
+      ],
+      "iterations": 1,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "offset": -1,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 0,
+      "examined_status": [
+        3076,
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 2,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "offset": -1,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 0,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [
+        3076
+      ],
+      "iterations": 1,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "offset": 0,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 0,
+      "examined_status": [
+        3076,
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 2,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "offset": 0,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 0,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [
+        3076
+      ],
+      "iterations": 1,
+      "comparisons": 4,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "offset": 1,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 0,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 3,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "offset": 1,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 9,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "offset": 2,
+      "faulty": false,
+      "stalled": false,
+      "outcome": "completed",
+      "temperature": 0,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 3,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "offset": 2,
+      "faulty": true,
+      "stalled": false,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 9,
+      "passed": true
+    }
+  ],
+  "stalled_controller_cases": [
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "offset": 0,
+      "faulty": false,
+      "stalled": true,
+      "outcome": "completed",
+      "temperature": 3201,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 6,
+      "passed": true,
+      "operations": [
+        {
+          "tick": 0,
+          "operation": [
+            "write_config",
+            3076,
+            3201
+          ],
+          "response": null,
+          "state": {
+            "tick": 0,
+            "temperature": 3200,
+            "config": 3076,
+            "ready": false,
+            "busy": true,
+            "remaining": 310000,
+            "scl": 1,
+            "alert_level": 1
+          }
+        },
+        {
+          "tick": 309000,
+          "operation": [
+            "bus",
+            0
+          ],
+          "response": null,
+          "state": {
+            "tick": 309000,
+            "temperature": 3200,
+            "config": 3076,
+            "ready": false,
+            "busy": true,
+            "remaining": 1000,
+            "scl": 0,
+            "alert_level": 1
+          }
+        },
+        {
+          "tick": 310000,
+          "operation": null,
+          "response": null,
+          "state": {
+            "tick": 310000,
+            "temperature": 3201,
+            "config": 9220,
+            "ready": true,
+            "busy": false,
+            "remaining": 0,
+            "scl": 0,
+            "alert_level": 0
+          }
+        },
+        {
+          "tick": 316000,
+          "operation": [
+            "bus",
+            1
+          ],
+          "response": null,
+          "state": {
+            "tick": 316000,
+            "temperature": 3201,
+            "config": 9220,
+            "ready": true,
+            "busy": false,
+            "remaining": 0,
+            "scl": 1,
+            "alert_level": 0
+          }
+        },
+        {
+          "tick": 316001,
+          "operation": [
+            "read",
+            1
+          ],
+          "response": 9220,
+          "state": {
+            "tick": 316001,
+            "temperature": 3201,
+            "config": 1028,
+            "ready": false,
+            "busy": false,
+            "remaining": 0,
+            "scl": 1,
+            "alert_level": 1
+          }
+        },
+        {
+          "tick": 326001,
+          "operation": [
+            "read",
+            0
+          ],
+          "response": 3201,
+          "state": {
+            "tick": 326001,
+            "temperature": 3201,
+            "config": 1028,
+            "ready": false,
+            "busy": false,
+            "remaining": 0,
+            "scl": 1,
+            "alert_level": 1
+          }
+        }
+      ],
+      "device_events": [
+        {
+          "tick": 0,
+          "event": "write_config",
+          "config": 3076,
+          "next_temperature": 3201
+        },
+        {
+          "tick": 309000,
+          "event": "bus",
+          "scl": 0
+        },
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 3201
+        },
+        {
+          "tick": 310000,
+          "event": "ready",
+          "ready": true,
+          "alert_level": 0,
+          "reason": "completion"
+        },
+        {
+          "tick": 316000,
+          "event": "bus",
+          "scl": 1
+        },
+        {
+          "tick": 316001,
+          "event": "read",
+          "register": 1,
+          "value": 9220
+        },
+        {
+          "tick": 316001,
+          "event": "ready",
+          "ready": false,
+          "alert_level": 1,
+          "reason": "read"
+        },
+        {
+          "tick": 326001,
+          "event": "read",
+          "register": 0,
+          "value": 3201
+        }
+      ]
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "completion_first",
+      "offset": 0,
+      "faulty": true,
+      "stalled": true,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 12,
+      "passed": true,
+      "operations": [
+        {
+          "tick": 0,
+          "operation": [
+            "write_config",
+            3076,
+            3201
+          ],
+          "response": null,
+          "state": {
+            "tick": 0,
+            "temperature": 3200,
+            "config": 3076,
+            "ready": false,
+            "busy": true,
+            "remaining": 310000,
+            "scl": 1,
+            "alert_level": 1
+          }
+        },
+        {
+          "tick": 309000,
+          "operation": [
+            "bus",
+            0
+          ],
+          "response": null,
+          "state": {
+            "tick": 309000,
+            "temperature": 3200,
+            "config": 3076,
+            "ready": false,
+            "busy": true,
+            "remaining": 1000,
+            "scl": 0,
+            "alert_level": 1
+          }
+        },
+        {
+          "tick": 310000,
+          "operation": null,
+          "response": null,
+          "state": {
+            "tick": 310000,
+            "temperature": 3201,
+            "config": 9220,
+            "ready": true,
+            "busy": false,
+            "remaining": 0,
+            "scl": 0,
+            "alert_level": 0
+          }
+        },
+        {
+          "tick": 316000,
+          "operation": [
+            "bus",
+            1
+          ],
+          "response": null,
+          "state": {
+            "tick": 316000,
+            "temperature": 3201,
+            "config": 9220,
+            "ready": true,
+            "busy": false,
+            "remaining": 0,
+            "scl": 1,
+            "alert_level": 0
+          }
+        },
+        {
+          "tick": 316001,
+          "operation": [
+            "read",
+            1
+          ],
+          "response": 9220,
+          "state": {
+            "tick": 316001,
+            "temperature": 3201,
+            "config": 1028,
+            "ready": false,
+            "busy": false,
+            "remaining": 0,
+            "scl": 1,
+            "alert_level": 1
+          }
+        },
+        {
+          "tick": 326001,
+          "operation": [
+            "read",
+            1
+          ],
+          "response": 1028,
+          "state": {
+            "tick": 326001,
+            "temperature": 3201,
+            "config": 1028,
+            "ready": false,
+            "busy": false,
+            "remaining": 0,
+            "scl": 1,
+            "alert_level": 1
+          }
+        },
+        {
+          "tick": 336001,
+          "operation": [
+            "read",
+            1
+          ],
+          "response": 1028,
+          "state": {
+            "tick": 336001,
+            "temperature": 3201,
+            "config": 1028,
+            "ready": false,
+            "busy": false,
+            "remaining": 0,
+            "scl": 1,
+            "alert_level": 1
+          }
+        },
+        {
+          "tick": 346001,
+          "operation": [
+            "read",
+            1
+          ],
+          "response": 1028,
+          "state": {
+            "tick": 346001,
+            "temperature": 3201,
+            "config": 1028,
+            "ready": false,
+            "busy": false,
+            "remaining": 0,
+            "scl": 1,
+            "alert_level": 1
+          }
+        },
+        {
+          "tick": 356001,
+          "operation": [
+            "read",
+            1
+          ],
+          "response": 1028,
+          "state": {
+            "tick": 356001,
+            "temperature": 3201,
+            "config": 1028,
+            "ready": false,
+            "busy": false,
+            "remaining": 0,
+            "scl": 1,
+            "alert_level": 1
+          }
+        },
+        {
+          "tick": 366001,
+          "operation": [
+            "read",
+            1
+          ],
+          "response": 1028,
+          "state": {
+            "tick": 366001,
+            "temperature": 3201,
+            "config": 1028,
+            "ready": false,
+            "busy": false,
+            "remaining": 0,
+            "scl": 1,
+            "alert_level": 1
+          }
+        },
+        {
+          "tick": 376001,
+          "operation": [
+            "read",
+            1
+          ],
+          "response": 1028,
+          "state": {
+            "tick": 376001,
+            "temperature": 3201,
+            "config": 1028,
+            "ready": false,
+            "busy": false,
+            "remaining": 0,
+            "scl": 1,
+            "alert_level": 1
+          }
+        },
+        {
+          "tick": 386001,
+          "operation": [
+            "read",
+            1
+          ],
+          "response": 1028,
+          "state": {
+            "tick": 386001,
+            "temperature": 3201,
+            "config": 1028,
+            "ready": false,
+            "busy": false,
+            "remaining": 0,
+            "scl": 1,
+            "alert_level": 1
+          }
+        }
+      ],
+      "device_events": [
+        {
+          "tick": 0,
+          "event": "write_config",
+          "config": 3076,
+          "next_temperature": 3201
+        },
+        {
+          "tick": 309000,
+          "event": "bus",
+          "scl": 0
+        },
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 3201
+        },
+        {
+          "tick": 310000,
+          "event": "ready",
+          "ready": true,
+          "alert_level": 0,
+          "reason": "completion"
+        },
+        {
+          "tick": 316000,
+          "event": "bus",
+          "scl": 1
+        },
+        {
+          "tick": 316001,
+          "event": "read",
+          "register": 1,
+          "value": 9220
+        },
+        {
+          "tick": 316001,
+          "event": "ready",
+          "ready": false,
+          "alert_level": 1,
+          "reason": "read"
+        },
+        {
+          "tick": 326001,
+          "event": "read",
+          "register": 1,
+          "value": 1028
+        },
+        {
+          "tick": 336001,
+          "event": "read",
+          "register": 1,
+          "value": 1028
+        },
+        {
+          "tick": 346001,
+          "event": "read",
+          "register": 1,
+          "value": 1028
+        },
+        {
+          "tick": 356001,
+          "event": "read",
+          "register": 1,
+          "value": 1028
+        },
+        {
+          "tick": 366001,
+          "event": "read",
+          "register": 1,
+          "value": 1028
+        },
+        {
+          "tick": 376001,
+          "event": "read",
+          "register": 1,
+          "value": 1028
+        },
+        {
+          "tick": 386001,
+          "event": "read",
+          "register": 1,
+          "value": 1028
+        }
+      ]
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "offset": 0,
+      "faulty": false,
+      "stalled": true,
+      "outcome": "completed",
+      "temperature": 3201,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 6,
+      "passed": true,
+      "operations": [
+        {
+          "tick": 0,
+          "operation": [
+            "write_config",
+            3076,
+            3201
+          ],
+          "response": null,
+          "state": {
+            "tick": 0,
+            "temperature": 3200,
+            "config": 3076,
+            "ready": false,
+            "busy": true,
+            "remaining": 310000,
+            "scl": 1,
+            "alert_level": 1
+          }
+        },
+        {
+          "tick": 309000,
+          "operation": [
+            "bus",
+            0
+          ],
+          "response": null,
+          "state": {
+            "tick": 309000,
+            "temperature": 3200,
+            "config": 3076,
+            "ready": false,
+            "busy": true,
+            "remaining": 1000,
+            "scl": 0,
+            "alert_level": 1
+          }
+        },
+        {
+          "tick": 310000,
+          "operation": null,
+          "response": null,
+          "state": {
+            "tick": 310000,
+            "temperature": 3201,
+            "config": 9220,
+            "ready": true,
+            "busy": false,
+            "remaining": 0,
+            "scl": 0,
+            "alert_level": 0
+          }
+        },
+        {
+          "tick": 316000,
+          "operation": [
+            "bus",
+            1
+          ],
+          "response": null,
+          "state": {
+            "tick": 316000,
+            "temperature": 3201,
+            "config": 9220,
+            "ready": true,
+            "busy": false,
+            "remaining": 0,
+            "scl": 1,
+            "alert_level": 0
+          }
+        },
+        {
+          "tick": 316001,
+          "operation": [
+            "read",
+            1
+          ],
+          "response": 9220,
+          "state": {
+            "tick": 316001,
+            "temperature": 3201,
+            "config": 1028,
+            "ready": false,
+            "busy": false,
+            "remaining": 0,
+            "scl": 1,
+            "alert_level": 1
+          }
+        },
+        {
+          "tick": 326001,
+          "operation": [
+            "read",
+            0
+          ],
+          "response": 3201,
+          "state": {
+            "tick": 326001,
+            "temperature": 3201,
+            "config": 1028,
+            "ready": false,
+            "busy": false,
+            "remaining": 0,
+            "scl": 1,
+            "alert_level": 1
+          }
+        }
+      ],
+      "device_events": [
+        {
+          "tick": 0,
+          "event": "write_config",
+          "config": 3076,
+          "next_temperature": 3201
+        },
+        {
+          "tick": 309000,
+          "event": "bus",
+          "scl": 0
+        },
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 3201
+        },
+        {
+          "tick": 310000,
+          "event": "ready",
+          "ready": true,
+          "alert_level": 0,
+          "reason": "completion"
+        },
+        {
+          "tick": 316000,
+          "event": "bus",
+          "scl": 1
+        },
+        {
+          "tick": 316001,
+          "event": "read",
+          "register": 1,
+          "value": 9220
+        },
+        {
+          "tick": 316001,
+          "event": "ready",
+          "ready": false,
+          "alert_level": 1,
+          "reason": "read"
+        },
+        {
+          "tick": 326001,
+          "event": "read",
+          "register": 0,
+          "value": 3201
+        }
+      ]
+    },
+    {
+      "old": 3200,
+      "new": 3201,
+      "tie_policy": "read_first",
+      "offset": 0,
+      "faulty": true,
+      "stalled": true,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 12,
+      "passed": true,
+      "operations": [
+        {
+          "tick": 0,
+          "operation": [
+            "write_config",
+            3076,
+            3201
+          ],
+          "response": null,
+          "state": {
+            "tick": 0,
+            "temperature": 3200,
+            "config": 3076,
+            "ready": false,
+            "busy": true,
+            "remaining": 310000,
+            "scl": 1,
+            "alert_level": 1
+          }
+        },
+        {
+          "tick": 309000,
+          "operation": [
+            "bus",
+            0
+          ],
+          "response": null,
+          "state": {
+            "tick": 309000,
+            "temperature": 3200,
+            "config": 3076,
+            "ready": false,
+            "busy": true,
+            "remaining": 1000,
+            "scl": 0,
+            "alert_level": 1
+          }
+        },
+        {
+          "tick": 310000,
+          "operation": null,
+          "response": null,
+          "state": {
+            "tick": 310000,
+            "temperature": 3201,
+            "config": 9220,
+            "ready": true,
+            "busy": false,
+            "remaining": 0,
+            "scl": 0,
+            "alert_level": 0
+          }
+        },
+        {
+          "tick": 316000,
+          "operation": [
+            "bus",
+            1
+          ],
+          "response": null,
+          "state": {
+            "tick": 316000,
+            "temperature": 3201,
+            "config": 9220,
+            "ready": true,
+            "busy": false,
+            "remaining": 0,
+            "scl": 1,
+            "alert_level": 0
+          }
+        },
+        {
+          "tick": 316001,
+          "operation": [
+            "read",
+            1
+          ],
+          "response": 9220,
+          "state": {
+            "tick": 316001,
+            "temperature": 3201,
+            "config": 1028,
+            "ready": false,
+            "busy": false,
+            "remaining": 0,
+            "scl": 1,
+            "alert_level": 1
+          }
+        },
+        {
+          "tick": 326001,
+          "operation": [
+            "read",
+            1
+          ],
+          "response": 1028,
+          "state": {
+            "tick": 326001,
+            "temperature": 3201,
+            "config": 1028,
+            "ready": false,
+            "busy": false,
+            "remaining": 0,
+            "scl": 1,
+            "alert_level": 1
+          }
+        },
+        {
+          "tick": 336001,
+          "operation": [
+            "read",
+            1
+          ],
+          "response": 1028,
+          "state": {
+            "tick": 336001,
+            "temperature": 3201,
+            "config": 1028,
+            "ready": false,
+            "busy": false,
+            "remaining": 0,
+            "scl": 1,
+            "alert_level": 1
+          }
+        },
+        {
+          "tick": 346001,
+          "operation": [
+            "read",
+            1
+          ],
+          "response": 1028,
+          "state": {
+            "tick": 346001,
+            "temperature": 3201,
+            "config": 1028,
+            "ready": false,
+            "busy": false,
+            "remaining": 0,
+            "scl": 1,
+            "alert_level": 1
+          }
+        },
+        {
+          "tick": 356001,
+          "operation": [
+            "read",
+            1
+          ],
+          "response": 1028,
+          "state": {
+            "tick": 356001,
+            "temperature": 3201,
+            "config": 1028,
+            "ready": false,
+            "busy": false,
+            "remaining": 0,
+            "scl": 1,
+            "alert_level": 1
+          }
+        },
+        {
+          "tick": 366001,
+          "operation": [
+            "read",
+            1
+          ],
+          "response": 1028,
+          "state": {
+            "tick": 366001,
+            "temperature": 3201,
+            "config": 1028,
+            "ready": false,
+            "busy": false,
+            "remaining": 0,
+            "scl": 1,
+            "alert_level": 1
+          }
+        },
+        {
+          "tick": 376001,
+          "operation": [
+            "read",
+            1
+          ],
+          "response": 1028,
+          "state": {
+            "tick": 376001,
+            "temperature": 3201,
+            "config": 1028,
+            "ready": false,
+            "busy": false,
+            "remaining": 0,
+            "scl": 1,
+            "alert_level": 1
+          }
+        },
+        {
+          "tick": 386001,
+          "operation": [
+            "read",
+            1
+          ],
+          "response": 1028,
+          "state": {
+            "tick": 386001,
+            "temperature": 3201,
+            "config": 1028,
+            "ready": false,
+            "busy": false,
+            "remaining": 0,
+            "scl": 1,
+            "alert_level": 1
+          }
+        }
+      ],
+      "device_events": [
+        {
+          "tick": 0,
+          "event": "write_config",
+          "config": 3076,
+          "next_temperature": 3201
+        },
+        {
+          "tick": 309000,
+          "event": "bus",
+          "scl": 0
+        },
+        {
+          "tick": 310000,
+          "event": "complete",
+          "temperature": 3201
+        },
+        {
+          "tick": 310000,
+          "event": "ready",
+          "ready": true,
+          "alert_level": 0,
+          "reason": "completion"
+        },
+        {
+          "tick": 316000,
+          "event": "bus",
+          "scl": 1
+        },
+        {
+          "tick": 316001,
+          "event": "read",
+          "register": 1,
+          "value": 9220
+        },
+        {
+          "tick": 316001,
+          "event": "ready",
+          "ready": false,
+          "alert_level": 1,
+          "reason": "read"
+        },
+        {
+          "tick": 326001,
+          "event": "read",
+          "register": 1,
+          "value": 1028
+        },
+        {
+          "tick": 336001,
+          "event": "read",
+          "register": 1,
+          "value": 1028
+        },
+        {
+          "tick": 346001,
+          "event": "read",
+          "register": 1,
+          "value": 1028
+        },
+        {
+          "tick": 356001,
+          "event": "read",
+          "register": 1,
+          "value": 1028
+        },
+        {
+          "tick": 366001,
+          "event": "read",
+          "register": 1,
+          "value": 1028
+        },
+        {
+          "tick": 376001,
+          "event": "read",
+          "register": 1,
+          "value": 1028
+        },
+        {
+          "tick": 386001,
+          "event": "read",
+          "register": 1,
+          "value": 1028
+        }
+      ]
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "offset": 0,
+      "faulty": false,
+      "stalled": true,
+      "outcome": "completed",
+      "temperature": 62336,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "completion_first",
+      "offset": 0,
+      "faulty": true,
+      "stalled": true,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 12,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "offset": 0,
+      "faulty": false,
+      "stalled": true,
+      "outcome": "completed",
+      "temperature": 62336,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 0,
+      "new": 62336,
+      "tie_policy": "read_first",
+      "offset": 0,
+      "faulty": true,
+      "stalled": true,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 12,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "offset": 0,
+      "faulty": false,
+      "stalled": true,
+      "outcome": "completed",
+      "temperature": 12800,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "completion_first",
+      "offset": 0,
+      "faulty": true,
+      "stalled": true,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 12,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "offset": 0,
+      "faulty": false,
+      "stalled": true,
+      "outcome": "completed",
+      "temperature": 12800,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 62336,
+      "new": 12800,
+      "tie_policy": "read_first",
+      "offset": 0,
+      "faulty": true,
+      "stalled": true,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 12,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "offset": 0,
+      "faulty": false,
+      "stalled": true,
+      "outcome": "completed",
+      "temperature": 0,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "completion_first",
+      "offset": 0,
+      "faulty": true,
+      "stalled": true,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 12,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "offset": 0,
+      "faulty": false,
+      "stalled": true,
+      "outcome": "completed",
+      "temperature": 0,
+      "examined_status": [
+        9220
+      ],
+      "discarded_status": [],
+      "iterations": 1,
+      "comparisons": 6,
+      "passed": true
+    },
+    {
+      "old": 12800,
+      "new": 0,
+      "tie_policy": "read_first",
+      "offset": 0,
+      "faulty": true,
+      "stalled": true,
+      "outcome": "timeout",
+      "temperature": null,
+      "examined_status": [
+        1028,
+        1028,
+        1028,
+        1028
+      ],
+      "discarded_status": [
+        9220,
+        1028,
+        1028,
+        1028
+      ],
+      "iterations": 4,
+      "comparisons": 12,
+      "passed": true
+    }
+  ],
+  "controls": {
+    "passed": true,
+    "groups": [
+      "completion_first:shutdown_cancels_and_early_retrigger_rejects_atomically",
+      "completion_first:exact_deadline_rearm_and_write_preserves_ready",
+      "completion_first:DR_disabled_has_no_thermal_alert_model",
+      "completion_first:ten_invalid_calls_leave_time_state_and_trace_unchanged",
+      "read_first:shutdown_cancels_and_early_retrigger_rejects_atomically",
+      "read_first:exact_deadline_rearm_and_write_preserves_ready",
+      "read_first:DR_disabled_has_no_thermal_alert_model",
+      "read_first:ten_invalid_calls_leave_time_state_and_trace_unchanged"
+    ],
+    "comparisons": 18,
+    "scope": "Declared subset lifecycle and validation, not full TMP117 compliance"
+  },
+  "conventional_state_payload": {
+    "fields": {
+      "temperature": 16,
+      "pending_temperature": 16,
+      "remaining": 19,
+      "active": 1,
+      "ready": 1,
+      "dr_select": 1,
+      "polarity": 1
+    },
+    "total": 55
+  },
+  "decision": "Ordinary timer/register logic meets this transaction contract. Retain the workload; no new hardware mechanism or originality advantage is established.",
+  "limitations": [
+    "Word-atomic operations and SCL stall marker, not an I2C frontend or pin-level test",
+    "Chosen read/clear ordering is an emulator policy, not physical-silicon characterization",
+    "Initial configured state and supplied digital measurements; limited registers/modes",
+    "No EEPROM, continuous conversion, averaging, thermal flags, bus timeout or electrical behavior",
+    "Constructed controller error, not third-party firmware or a discovered field bug",
+    "55-bit logical state inventory excludes I2C frontend/control/readout and does not establish mapped area",
+    "Current-core probes are separate and partial; no all-program impossibility claim"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schema": "clock-stretch-race-completion-v1",
+  "date": "2026-10-03",
+  "decision": "do_not_promote_this_example_to_main_application",
+  "evidence_audit_passed": true,
+  "declared_conformance_failure_gate_passed": false,
+  "source_revisions": {
+    "old": "48d70f0d7bff743b258832ec728bec203c431bd6",
+    "fixed": "8d3edbcfeec0689b4cd354c9987c1e48bd5dfb6e"
+  },
+  "case_count": 328,
+  "public_observations": 2608,
+  "summary": {
+    "old": {
+      "minimum_high_ps": 613500,
+      "violating_cases": 0,
+      "no_stretch_high_ps": [
+        1000000,
+        1000000,
+        1000000,
+        1000000
+      ]
+    },
+    "fixed": {
+      "minimum_high_ps": 963500,
+      "violating_cases": 0,
+      "no_stretch_high_ps": [
+        1000000,
+        1000000,
+        1000000,
+        1000000
+      ]
+    }
+  },
+  "matched_cases_with_shorter_old_high": 137,
+  "receipt_corruptions_rejected": {
+    "host_change": "host command/data changed",
+    "drive_high": "target drove high",
+    "width_change": "downloaded assertion width mismatch",
+    "missing_pulse": "SCL resolution mismatch"
+  },
+  "repeat_observations_byte_identical": {
+    "old": true,
+    "fixed": true
+  },
+  "existing_output_refused": true,
+  "sources": {
+    "experiments/clock_stretch_race/README.md": "7d7a4916ed1cadfc365a66c430d37489e844291e2edceb6fcee57564a0f99f8e",
+    "experiments/clock_stretch_race/REVIEW.md": "027e473340a3e0bc6960f1786e540bc63c8a521edb6c5db5b16c9765716ba1b7",
+    "experiments/clock_stretch_race/program.py": "26af9248c699b1d32635b4013d107e8dc826d6072ba20a4e289fc8bd4a182b0a",
+    "experiments/clock_stretch_race/run.py": "1dd76dfac8ac29427880e5ea925c4024b86d5d94b1615bd92a35f003bdfa8791",
+    "experiments/clock_stretch_race/tb.v": "83b86c784d23510c0923292d187088d2c44cc4a236f41b4859d606bffc50cf62",
+    "experiments/clock_stretch_race/bench.py": "50afe457066e2ff08d24fecf2509eb54d489b828cbbc4c3118aca23a70a05b78",
+    "experiments/clock_stretch_race/audit.py": "eec54fe106703f356113074e9b81180fb74165d3cfb0eaa253bd211a6c5cf508",
+    "src/project.v": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c",
+    "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a"
+  },
+  "evidence": {
+    "build/clock-stretch-race-preflight-01/source-manifest.json": "b8b96fc8a3950f7441e720a0f6ab13ca325f43dd00945a138c48c5db551817e5",
+    "build/clock-stretch-race-preflight-01/source-preservation.json": "255dde0880fc1f13563670974cf4a1e4e3f049062ddc4833263e68c356f2654b",
+    "build/clock-stretch-race-preflight-01/old/observations.json": "1b3e5db2b4d7bf4a4a39043ac6c6164d88b0f3594f28401d1cd3b59a76c25c3a",
+    "build/clock-stretch-race-preflight-01/fixed/observations.json": "e61a002c9555963f0ea174a5a69cae04f21e6e175569b33eab04cf74e31d9c74",
+    "build/clock-stretch-race-preflight-01/audit.json": "332e3584835485853fa62d7726627e116891ffcf574f0f5b1987b66571061d63",
+    "build/clock-stretch-race-preflight-02/source-manifest.json": "9358f4bb9525c3d2a7c57ed21fad70e18fbc1befa3155b2f76c278f184c2771e",
+    "build/clock-stretch-race-preflight-02/execution.json": "3c588eae9fb35fb6368e2cbe385475e7eca37fc9bc835b8e8655bf95fe498770",
+    "build/clock-stretch-race-preflight-02/finish.json": "1f5323fbe042d2edd681fc25809a2ac2b5aeac912f4e764be04f8198f6df1916",
+    "build/clock-stretch-race-preflight-02/old/observations.json": "1b3e5db2b4d7bf4a4a39043ac6c6164d88b0f3594f28401d1cd3b59a76c25c3a",
+    "build/clock-stretch-race-preflight-02/fixed/observations.json": "e61a002c9555963f0ea174a5a69cae04f21e6e175569b33eab04cf74e31d9c74",
+    "build/clock-stretch-race-preflight-02/audit.json": "e9f7c34bb8620508ff8163b9eb9ae8a422bc12fb4372fd3beff41502e81c5e67",
+    "build/clock-stretch-race-review-01/review.json": "6ab107287779c31a6bb2519e9db48fd7f611ff5ca2614f7bc6b2d207c05a2721",
+    "build/clock-stretch-race-audit-01/check.py": "a40fa059ec54b173e217324b5899b183a4b314f4cccfc69175fa7f0afd86a354",
+    "build/clock-stretch-race-audit-01/report-completed.json": "84ce1f72a9ae3d047a03f634fec2bb7605586c7bffad87d1e74946b6cd2b7c3f",
+    "build/clock-stretch-race-audit-01/check-initial.py": "ed8b4a45e264049fe310748799466236a1d96afeb5a8aa21a119ab4777a22a7b",
+    "build/clock-stretch-race-audit-01/report.json": "eb1608f806db5955e8038502183d7d746231c690e70a591818cbc908e3fdd286",
+    "build/strategy-freecores-20261003-01/manifest.json": "dae9403d678681a686a6f2dacb43bac02e1c280598c761b416589146b9598da2",
+    "build/strategy-scheduler-20261003-01/program-binding.json": "04b1f6f6a832e5983f1f7c8e86fc182d41ca45a63ee3640b5ab2c441fb0fa7ab",
+    "build/strategy-scheduler-20261003-01/report.json": "d0bc0b072f327304a7e392b61535d3d321c2e53484037bf3559b7d1580baba3c"
+  },
+  "scope": [
+    "Actual unchanged ASIC RTL and exact upstream old/repaired controller bit-module RTL on ideal resolved open-drain nets.",
+    "Independent stimulus after arming; 10-11-word downloaded program. No host decision in the measured command.",
+    "One WRITE-bit command; not complete addressed transactions, data loss, full bus compliance, analogue behavior or physical operation.",
+    "No retuned matrix or threshold. The source-portability rerun is not an independent hardware experiment.",
+    "Historical pulse shortening reproduced, but neither revision violates the predetermined 600 ns threshold.",
+    "No measured competitive advantage, new bug discovery or universal uniqueness.",
+    "Original proposal may change; this failed application gate does not justify replacing the existing lead application.",
+    "Production RTL and previous physical evidence are unchanged; no synthesis or physical-design rerun was needed."
+  ]
+}

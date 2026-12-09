@@ -1,0 +1,153 @@
+{
+  "acceptance": {
+    "control": "Retained setup and hold reproduced within 0.0001 ns. Exact effective SDC and coverage; baseline table-bound exceptions retained, not hidden.",
+    "coverage": "No new false or multicycle paths; 18 non-clock inputs, 24 outputs, one propagated clock; the same 128 unannotated clock loads retained. Compare exact annotation identities and existing unconstrained coverage.",
+    "effective_constraints": "Only 24 set_load values and, for slew cases, 18 non-clock driving-cell constraints are replaced by explicit 0.5 ns transitions; clk driving cell and clock transition remain unchanged.",
+    "failure_handling": "Retain all measured failures, prediction discrepancies and runner errors; do not alter points or acceptance after results.",
+    "main": "All three corners: setup and hold slack >= 0; zero setup, hold, slew, capacitance and fanout violations; complete warnings-free execution; matching annotation and constraint coverage; fully propagated clock. Changed input stimulus and actual total output load are inside endpoint table axes. Record actual endpoint slews/caps and any out-of-table observations separately; no whole-design zero-extrapolation claim.",
+    "negative": "At least 18 maximum-capacitance violations at each corner; diagnostic data cannot qualify an operating point."
+  },
+  "baseline_commit": "39baefd6d366a2acd9d109141b951e8599530738",
+  "cases": [
+    {
+      "diagnostic_only": false,
+      "input_transition_ns": null,
+      "load_pf": 0.006,
+      "name": "control",
+      "prediction": "Original 50 ns setup and hold reproduced within 0.0001 ns; unchanged annotation and constraint coverage; no electrical violations."
+    },
+    {
+      "diagnostic_only": false,
+      "input_transition_ns": null,
+      "load_pf": 0.02,
+      "name": "load",
+      "prediction": "Timing and electrical checks pass; output paths may slow as load rises"
+    },
+    {
+      "diagnostic_only": false,
+      "input_transition_ns": 0.5,
+      "load_pf": 0.006,
+      "name": "slew",
+      "prediction": "Timing and electrical checks pass. Fixed 20\u201380% input transition replaces modeled driving cells on 18 non-clock inputs. No numerical slack delta predicted."
+    },
+    {
+      "diagnostic_only": false,
+      "input_transition_ns": 0.5,
+      "load_pf": 0.02,
+      "name": "combined",
+      "prediction": "Timing and electrical checks pass under both perturbations; no numerical slack delta predicted"
+    },
+    {
+      "diagnostic_only": true,
+      "input_transition_ns": null,
+      "load_pf": 0.5,
+      "name": "cap-control",
+      "prediction": "At least 18 output drivers fail maximum capacitance: and2_1/nor2_1 limits are 0.3 pF. This diagnostic is outside their 0.001\u20130.3 pF tables. No extrapolated timing or board margin is claimed."
+    }
+  ],
+  "clock_period_ns": 50,
+  "clock_transition_ns": 0.15,
+  "clock_uncertainty_ns": 0.25,
+  "corners": [
+    "nom_fast_1p32V_m40C",
+    "nom_slow_1p08V_125C",
+    "nom_typ_1p20V_25C"
+  ],
+  "derate_percent": 5,
+  "frozen_at_utc": "2026-10-13T04:13:08.642770+00:00",
+  "image": "sha256:d109140b8f17fc54f4fca998beb8124f4949404ec52e339eebd2250854a18b5a",
+  "input_delay_ns": 10,
+  "input_hashes": {
+    "design.nl.v": "a2e9e592a68e114d3f5daf34e1c95585e80f6bb964d04e5b526b6b6575c2d061",
+    "design.nom.spef": "8cbf007ff7b15852225316572c47bc306b597cdcd4bd85dfde5daa318ab98cdc",
+    "nom_fast_1p32V_m40C/original-checks.rpt": "604286f81675a38f708bb0e584eeb7594bc47a30515483661219f754aed0cd2b",
+    "nom_fast_1p32V_m40C/original-env.tcl": "ad80303bfe79631f45dabb912bb5fe16c96d7c69f0d5dde933f61f28765f9ecf",
+    "nom_fast_1p32V_m40C/original-max.rpt": "1840ccafe4d90be0133cfd4e61f130dab55754c75150d4e084c2c6b450dd1385",
+    "nom_fast_1p32V_m40C/original-violator_list.rpt": "ad509148993d884e4fbf3729f30640d97ff8d99713fef0ad5813096f1f83b9d7",
+    "nom_fast_1p32V_m40C/original-ws.max.rpt": "9c4308a3ec8171c093e2605856916f4305161efd77121161d3e61759582cb728",
+    "nom_fast_1p32V_m40C/original-ws.min.rpt": "bdc964db89c7965b5b701658660ab2830dd1bd75dd26d42c0d3128b879bcdc3d",
+    "nom_slow_1p08V_125C/original-checks.rpt": "a801da4231b25151af63a6c30a51dd0eebed07861f9c64f4f8a58db6e712d3c1",
+    "nom_slow_1p08V_125C/original-env.tcl": "ad80303bfe79631f45dabb912bb5fe16c96d7c69f0d5dde933f61f28765f9ecf",
+    "nom_slow_1p08V_125C/original-max.rpt": "a03496c74054255bd81ae5ed7a279596b3df7c8e39d3d18e4468af266ed411a0",
+    "nom_slow_1p08V_125C/original-violator_list.rpt": "ad509148993d884e4fbf3729f30640d97ff8d99713fef0ad5813096f1f83b9d7",
+    "nom_slow_1p08V_125C/original-ws.max.rpt": "d7f66df8836d8ea2fc3f54aae0a73b85bf19f5adc4a359ed37d07172ad1316e5",
+    "nom_slow_1p08V_125C/original-ws.min.rpt": "6e4b920bd673cddd7287af14d8ad19316717d58417214097e9fb6f4b1d0ce2f9",
+    "nom_typ_1p20V_25C/original-checks.rpt": "95911ccd07876b987c78e9d1a4869a85b0abfcb48382a582c260ee372c237053",
+    "nom_typ_1p20V_25C/original-env.tcl": "ad80303bfe79631f45dabb912bb5fe16c96d7c69f0d5dde933f61f28765f9ecf",
+    "nom_typ_1p20V_25C/original-max.rpt": "26afde20545fd7ed676de21d8b8b77025109eb0dee9be13523c10584508c3e9f",
+    "nom_typ_1p20V_25C/original-violator_list.rpt": "ad509148993d884e4fbf3729f30640d97ff8d99713fef0ad5813096f1f83b9d7",
+    "nom_typ_1p20V_25C/original-ws.max.rpt": "9bb26cfeb99a918009b8b618ef27a00119f26ac0f31a6f164bbef1ea2324deb7",
+    "nom_typ_1p20V_25C/original-ws.min.rpt": "4e22d56db056443cadb74e1191ea2fb8945f71f3670ab33a554eaaced93a9cf1",
+    "pdk/libs.ref/sg13cmos5l_io/lib/sg13cmos5l_io_fast_1p32V_3p6V_m40C.lib": "f25da27e4cc0c94ffbce99e0654814a3af48d00c4ec571c9db5915208a7bbe07",
+    "pdk/libs.ref/sg13cmos5l_io/lib/sg13cmos5l_io_slow_1p08V_3p0V_125C.lib": "0dbb628168f9855eb88aee0d557da25c4cefb8c6b727a496fa2a02fd40da5cdb",
+    "pdk/libs.ref/sg13cmos5l_io/lib/sg13cmos5l_io_typ_1p2V_3p3V_25C.lib": "e6b5adf1ce31db3a0c15e5ca069c62e7d9efb604a710b8f6582700f1721d2d98",
+    "pdk/libs.ref/sg13cmos5l_stdcell/lib/sg13cmos5l_stdcell_fast_1p32V_m40C.lib": "af12d75a72d19648fa690027d29843fbae550aa91f4e40dd3339c7116d6e425d",
+    "pdk/libs.ref/sg13cmos5l_stdcell/lib/sg13cmos5l_stdcell_slow_1p08V_125C.lib": "3ee222c580ba33acb2131ac2bf224ff8ee9700751835b73aaec72b670bb31d3c",
+    "pdk/libs.ref/sg13cmos5l_stdcell/lib/sg13cmos5l_stdcell_typ_1p20V_25C.lib": "34163f3e7de9f854afac57332ba06f1739b78e7ac35660a8a5ddd39c570124ad",
+    "resolved.json": "5a6df2571df6cd4e0b5478989d1b2d19821c63b4127220eae5908e7a0ecc1f81",
+    "run.py": "ae9c6f75f96f929fbdcf5bfc9e0149db723b808a75308f7daff987d269301d7f"
+  },
+  "library_bounds_sha256": "b909f3b96c7f09c21f806996b045510aab9c09d536c101f8215c8ef2c388e277",
+  "limits": [
+    "Block-level timing sensitivity, not external pad or PCB capacitance ratings.",
+    "A fixed input slew uses a different source model from the control; a slack delta is not attributed solely to slower drive.",
+    "No new physical flow, SDF simulation, board or silicon measurement, or increased supported clock.",
+    "Local cached runtime; no image pull, network, install or spending.",
+    "Retained driving-cell baseline may produce input slews below the 0.0186 ns table minimum; baseline out-of-table observations are reported, not repaired or hidden."
+  ],
+  "original_control": [
+    {
+      "corner": "nom_fast_1p32V_m40C",
+      "explicit_register_setup_slack_ns": 44.153824,
+      "flow_register_setup_summary_ns": 49.046783,
+      "hold_violating_endpoints": 0,
+      "hold_worst_slack_ns": 0.1434171155761075,
+      "listed_setup_paths_starting_at_input": 1002,
+      "listed_worst_setup_paths": 1002,
+      "period_ns": 50,
+      "setup_violating_endpoints": 0,
+      "setup_worst_slack_ns": 28.50212058154816,
+      "timing_closed_under_recorded_constraints": true
+    },
+    {
+      "corner": "nom_slow_1p08V_125C",
+      "explicit_register_setup_slack_ns": 35.951687,
+      "flow_register_setup_summary_ns": 48.053226,
+      "hold_violating_endpoints": 0,
+      "hold_worst_slack_ns": 0.6909463197160405,
+      "listed_setup_paths_starting_at_input": 1002,
+      "listed_worst_setup_paths": 1002,
+      "period_ns": 50,
+      "setup_violating_endpoints": 0,
+      "setup_worst_slack_ns": 26.681607012346458,
+      "timing_closed_under_recorded_constraints": true
+    },
+    {
+      "corner": "nom_typ_1p20V_25C",
+      "explicit_register_setup_slack_ns": 41.142315,
+      "flow_register_setup_summary_ns": 48.691208,
+      "hold_violating_endpoints": 0,
+      "hold_worst_slack_ns": 0.34333648007554846,
+      "listed_setup_paths_starting_at_input": 1002,
+      "listed_worst_setup_paths": 1002,
+      "period_ns": 50,
+      "setup_violating_endpoints": 0,
+      "setup_worst_slack_ns": 27.83828002467804,
+      "timing_closed_under_recorded_constraints": true
+    }
+  ],
+  "output_delay_ns": 10,
+  "parasitics": "Retained nominal extracted RC only",
+  "pre_execution_draft_sha256": "7e33f91ff924c98bbe0970b69c7b8c326ce9b0b80c97db29781737150ea86e5b",
+  "reference_archive_sha256": "43f9a0b8dcf5e4aff69a927067722d5959ead75a4b38542cd2250db0a2c547d1",
+  "resource_bound": {
+    "cpus": 4,
+    "image_pull": "never",
+    "jobs": 15,
+    "memory_gb": 6,
+    "network": "none",
+    "timeout_seconds_per_job": 300
+  },
+  "schema": "io-timing-envelope-plan-v1",
+  "source_commit": "588a591ed6155367d7d59fcfb9aa0bbacf685cdc"
+}

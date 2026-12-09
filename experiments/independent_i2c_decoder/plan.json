@@ -1,0 +1,31 @@
+{
+  "schema": "independent-i2c-decoder-plan-v1",
+  "scope": "Re-decode retained resolved public I2C pins with the packaged sigrok decoder and official C runtime. No new simulation or hardware claims.",
+  "corpora": [
+    {
+      "archive": "results/short_pulse_linux_evidence.tar.gz",
+      "selection": "all twenty matrix/*/wire/observations.json"
+    },
+    {
+      "archive": "results/first_use_evidence.tar.gz",
+      "selection": "all 120 raw CSVs in runs/original-good and all 120 in runs/one-word-bad"
+    }
+  ],
+  "pilot": "One complete Linux pulse case, one original-good recipe case, and the corresponding one-word-bad case before the full corpus.",
+  "prediction": "Both decoders agree on all START/repeated START/STOP boundaries, each seven-bit address and read/write bit, all complete data bytes, and every ACK/NACK. Firmware rejection does not imply malformed bus traffic.",
+  "conversion": "Extract SDA/SCL from uio_in and the retained physical pin map, verify aliases, encode every logic transition losslessly as VCD with picosecond timestamps. Feed VCD to sigrok-cli's own VCD input and I2C decoder. Convert returned sample spans using the declared input sample rate; compare rising-edge endpoints, not annotation display widths.",
+  "success": "All 260 selected raw traces agree, three deliberate controls are detected, and no unexplained disagreement is dropped. Report partial coverage or disagreement as such.",
+  "controls": [
+    "Change one transmitted data bit only in external input; compare against unchanged project observation and require mismatch.",
+    "Truncate external input within a transaction; require missing bytes/boundary against unchanged project observation.",
+    "Change one ACK bit only in external input; require ACK/NACK mismatch."
+  ],
+  "limits": [
+    "Checks digital I2C framing and bytes only",
+    "Does not validate MCP23017 interrupt/latch semantics or UART",
+    "Does not establish SDF timing, electrical behavior, silicon correctness, user preference or novelty",
+    "The pin converter and comparison adapter remain project-authored"
+  ],
+  "stop_rule": "Stop after one working day if the official runtime cannot consume the retained signal data reliably; retain attempts and limitations.",
+  "timestamp_policy": "The VCD preserves original picosecond transitions; official importer downsample=1000 yields a 1 ns grid. Require no transition collisions, compare all observed SCL sampling edges on that grid, record maximum rounding (<1 ns). Annotation display end widths are not treated as physical edge timestamps."
+}

@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "netlist_stage": "routed",
+  "rtl_commit": "af2d67ffb857e53c73c56ed2052b64555225c15e",
+  "netlist_sha256": "9176ace2fe91cd1d73ce9142c52b5f1c22fcd08b3d3acf95a4e49a14b2c2f4cb",
+  "exact_rtl_sources_sha256": {
+    "flex_core.v": "4fec77b348395881d10485e0cf1b630f66233226780690d521231040c4871291",
+    "flex_loader.v": "3b66fd5e9946dc8672b7ccf52f2e3cb40b07d9d96fdfabeea781717924310783",
+    "shared_sram.v": "8478f0a44459649f2ff43475cbd59e1ecfd88d50a2f84fcd205802d5b9e967ac",
+    "flex_top_6.v": "ef986bbdffb83db548296ccff8300a39db36b57558ce4cda3adecaa6bec80fee"
+  },
+  "library_sha256": "34163f3e7de9f854afac57332ba06f1739b78e7ac35660a8a5ddd39c570124ad",
+  "sram_macro": "five IHP RM_IHPSG13_1P_512x16_c2_bm_bist",
+  "sram_model_sha256": "fc8a03068bc692d3db8e836446b0376a7bbf97ef1cbfda8fd1f29d77255eba01",
+  "die_inputs": 19,
+  "independent_symbolic_sram_returns": 80,
+  "die_outputs": 24,
+  "sram_input_bits_checked": 460,
+  "state_bits": 3072,
+  "eqy_proved_observations": 3556,
+  "eqy_partitions_passed": 676,
+  "eqy_uncovered_assumptions": [],
+  "eqy_log_sha256": "a2829e4ecdde1b5eb5e3d761693a53ea93dd5f59230d18a7fc91e689c5158ed1",
+  "abc_one_step_comparands": 9700,
+  "abc_independent_rtl_x_operands": 6055,
+  "abc_log_sha256": "bed74001a7a4e2e4c045b8307549c4df0b588fd1eab740cf8d05446239b29c10",
+  "proof_tools": {
+    "yosys": "0.69+75 (git sha1 f0b945f63-dirty, Release, Clang /usr/local/osxcross/target/bin/aarch64-apple-darwin25.5-clang++ 21.1.8)",
+    "abc": "======== ABC command line \"version\"\nUC Berkeley, ABC 1.01 (compiled Sep 19 2026 06:21:55)"
+  },
+  "negative_control": {
+    "description": "Swap address bit 0 and bit 1 of shared SRAM in a private copy of the gate netlist. Re-run the full pair of proofs against the unchanged RTL.",
+    "gate_sha256": "5cc816dfc3956dd61b8c33e2cb481b8e0e9bce56127c407e930a2d4f3d9d447d",
+    "abc": "unequal on both address outputs",
+    "eqy_failed_partitions": [
+      "tt_um_stephen_ebert_flex6.sram4_A_ADDR.1",
+      "tt_um_stephen_ebert_flex6.sram4_A_ADDR.0"
+    ],
+    "eqy_log_sha256": "62ae912d0bbad4be0d43d8ef8616d983f6bf513e53897668496477adbd699ee4"
+  },
+  "scope": "Zero-delay digital functional equivalence, with common arbitrary present register state and five identical SRAMs in corresponding states. Arbitrary returning data is shared independently per bit and per macro. SRAM array internals, analog behavior, power, and timing are outside this proof."
+}

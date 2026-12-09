@@ -1,0 +1,392 @@
+{
+  "base_commit": "bc88751469304947aaccbc159db1128218c8a124",
+  "candidate_promoted": false,
+  "candidate_top_sha256": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c",
+  "final_export_identity": {
+    "gds": {
+      "final_path": "build/reset-physical-02/runs/candidate/final/gds/tt_um_stephen_ebert_protocol.gds",
+      "sha256": "fda3baa3b3aefa58613bf53b11f86f45bf7256e08dd54b1aad66b393d97c5f94",
+      "stage_path": "build/reset-physical-02/runs/candidate/59-klayout-streamout/tt_um_stephen_ebert_protocol.gds"
+    },
+    "lef": {
+      "final_path": "build/reset-physical-02/runs/candidate/final/lef/tt_um_stephen_ebert_protocol.lef",
+      "sha256": "d555e4a3b9cbd4e53fba4446ab3bd67f73640e7c0736ad082599bcd6d41428b0",
+      "stage_path": "build/reset-physical-02/runs/candidate/61-magic-writelef/tt_um_stephen_ebert_protocol.lef"
+    },
+    "nl": {
+      "final_path": "build/reset-physical-02/runs/candidate/final/nl/tt_um_stephen_ebert_protocol.nl.v",
+      "sha256": "54b9607839f302b6cd075b8f638a54decf3c5d0062532b8bc0339e8d1264ec30",
+      "stage_path": "build/reset-physical-02/runs/candidate/53-openroad-fillinsertion/tt_um_stephen_ebert_protocol.nl.v"
+    },
+    "sdc": {
+      "final_path": "build/reset-physical-02/runs/candidate/final/sdc/tt_um_stephen_ebert_protocol.sdc",
+      "sha256": "3fe3e591bc85489e96284d687bb37f508c859a21924aa0fc6cb7cce51797628e",
+      "stage_path": "build/reset-physical-02/runs/candidate/53-openroad-fillinsertion/tt_um_stephen_ebert_protocol.sdc"
+    },
+    "spef": {
+      "final_path": "build/reset-physical-02/runs/candidate/final/spef/nom/tt_um_stephen_ebert_protocol.nom.spef",
+      "sha256": "33e3dfd267aefca69d73d476122c2431247d515de451e94ae3261469957cb7c1",
+      "stage_path": "build/reset-physical-02/runs/candidate/55-openroad-rcx/nom/tt_um_stephen_ebert_protocol.nom.spef"
+    }
+  },
+  "fpga": {
+    "bitstream_sha256": "5b9a7c0b214b76488caf51b83e3eed25ac502a87d63c6cea92a672256bb163f4",
+    "extended_ulx3s_checks": 877,
+    "generic_checks": 342,
+    "report_acceptance_tests": 10,
+    "ulx3s_checks": 358
+  },
+  "gates": {
+    "groups": 15,
+    "host_boundary_cases": 12,
+    "reset_cases": 24,
+    "reset_checks": 898,
+    "sdf": false,
+    "sdk_cases": 2,
+    "sdk_checks": 42
+  },
+  "hardware_accessed": false,
+  "limitations": [
+    "Local ARM64 digital and layout evidence; no physical board or manufactured silicon measurement.",
+    "No phase-unrestricted metastability or final shuttle integration guarantee.",
+    "Default-reset capture does not establish host pin ownership or reset-on-every-selection behavior.",
+    "No novelty or competition selection claim follows from reset qualification."
+  ],
+  "next_step": "Integrate this exact candidate's active pin contract, tests, startup docs and reviewer/release evidence together before replacing production.",
+  "physical": {
+    "checks": 28,
+    "configuration": {
+      "CLOCK_PERIOD": 50,
+      "CTS_SINK_CLUSTERING_SIZE": 8,
+      "DIE_AREA": [
+        0,
+        0,
+        1289.28,
+        710.64
+      ],
+      "GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH": 250,
+      "STA_CORNERS": [
+        "nom_fast_1p32V_m40C",
+        "nom_slow_1p08V_125C",
+        "nom_typ_1p20V_25C"
+      ]
+    },
+    "routed_reset_chain": {
+      "cell_origin_manhattan_distance_um": 12.960000000000008,
+      "cells": [
+        {
+          "name": "_10023_",
+          "pins": {
+            "CLK": "clknet_leaf_40_clk",
+            "D": "net1228",
+            "Q": "reset_release[0]",
+            "RESET_B": "net2"
+          },
+          "type": "sg13cmos5l_dfrbpq_1"
+        },
+        {
+          "name": "_10024_",
+          "pins": {
+            "CLK": "clknet_leaf_40_clk",
+            "D": "net2058",
+            "Q": "reset_release[1]",
+            "RESET_B": "net2"
+          },
+          "type": "sg13cmos5l_dfrbpq_1"
+        }
+      ],
+      "clock_paths": [
+        {
+          "buffers": [
+            {
+              "name": "clkbuf_leaf_40_clk",
+              "pins": {
+                "A": "clknet_5_11__leaf_clk",
+                "X": "clknet_leaf_40_clk"
+              },
+              "type": "sg13cmos5l_buf_8"
+            },
+            {
+              "name": "clkbuf_5_11__f_clk",
+              "pins": {
+                "A": "clknet_3_2_0_clk",
+                "X": "clknet_5_11__leaf_clk"
+              },
+              "type": "sg13cmos5l_buf_8"
+            },
+            {
+              "name": "clkbuf_3_2_0_clk",
+              "pins": {
+                "A": "clknet_0_clk",
+                "X": "clknet_3_2_0_clk"
+              },
+              "type": "sg13cmos5l_buf_8"
+            },
+            {
+              "name": "clkbuf_0_clk",
+              "pins": {
+                "A": "clk",
+                "X": "clknet_0_clk"
+              },
+              "type": "sg13cmos5l_buf_8"
+            }
+          ],
+          "cell": "_10023_",
+          "origin": "clk"
+        },
+        {
+          "buffers": [
+            {
+              "name": "clkbuf_leaf_40_clk",
+              "pins": {
+                "A": "clknet_5_11__leaf_clk",
+                "X": "clknet_leaf_40_clk"
+              },
+              "type": "sg13cmos5l_buf_8"
+            },
+            {
+              "name": "clkbuf_5_11__f_clk",
+              "pins": {
+                "A": "clknet_3_2_0_clk",
+                "X": "clknet_5_11__leaf_clk"
+              },
+              "type": "sg13cmos5l_buf_8"
+            },
+            {
+              "name": "clkbuf_3_2_0_clk",
+              "pins": {
+                "A": "clknet_0_clk",
+                "X": "clknet_3_2_0_clk"
+              },
+              "type": "sg13cmos5l_buf_8"
+            },
+            {
+              "name": "clkbuf_0_clk",
+              "pins": {
+                "A": "clk",
+                "X": "clknet_0_clk"
+              },
+              "type": "sg13cmos5l_buf_8"
+            }
+          ],
+          "cell": "_10024_",
+          "origin": "clk"
+        }
+      ],
+      "connectivity_passed": true,
+      "def_sha256": "0c9642c64749fd10752de8a234e0df3c7bc9579fcac7e51644b2d5f0a037d096",
+      "interstage_buffer_path": [
+        {
+          "name": "hold2058",
+          "pins": {
+            "A": "reset_release[0]",
+            "X": "net2058"
+          },
+          "type": "sg13cmos5l_dlygate4sd3_1"
+        }
+      ],
+      "netlist_sha256": "54b9607839f302b6cd075b8f638a54decf3c5d0062532b8bc0339e8d1264ec30",
+      "placement": [
+        {
+          "name": "_10023_",
+          "orientation": "N",
+          "type": "sg13cmos5l_dfrbpq_1",
+          "x_um": 181.92,
+          "y_um": 699.3
+        },
+        {
+          "name": "_10024_",
+          "orientation": "N",
+          "type": "sg13cmos5l_dfrbpq_1",
+          "x_um": 194.88,
+          "y_um": 699.3
+        }
+      ],
+      "placement_scope": "Actual routed cell origins only; no claim that an async placement directive was honored.",
+      "reset_paths": [
+        {
+          "buffers": [
+            {
+              "name": "input2",
+              "pins": {
+                "A": "rst_n",
+                "X": "net2"
+              },
+              "type": "sg13cmos5l_buf_1"
+            }
+          ],
+          "cell": "_10023_",
+          "origin": "rst_n"
+        },
+        {
+          "buffers": [
+            {
+              "name": "input2",
+              "pins": {
+                "A": "rst_n",
+                "X": "net2"
+              },
+              "type": "sg13cmos5l_buf_1"
+            }
+          ],
+          "cell": "_10024_",
+          "origin": "rst_n"
+        }
+      ]
+    },
+    "worst_hold_slack_ns": 0.10721368540874916,
+    "worst_setup_slack_ns": 26.05711631329562
+  },
+  "physical_input_sha256": {
+    "info.yaml": "0e69e88168efad00f47f2e6e749cea9c8aea3dac2440b91b63474e4e60cdb3a4",
+    "src/config.json": "e9634783359ff3dd48a2e118a394484157dd53ccaa1551fd1de5db920c2d9bf1",
+    "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+    "src/project.v": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c",
+    "tools/check_physical_reports.py": "567e2b31d7c4af9064cb89e3512d223e6fa0c357fe0f78402d90c9d2bbbfa8f4"
+  },
+  "precheck": {
+    "checker_or_pdk_patched": false,
+    "checks": [
+      {
+        "name": "KLayout pin label overlapping drawing",
+        "seconds": "0.91"
+      },
+      {
+        "name": "KLayout SG13CMOS5L DRC",
+        "seconds": "1125.4"
+      },
+      {
+        "name": "KLayout zero area",
+        "seconds": "0.97"
+      },
+      {
+        "name": "KLayout Checks",
+        "seconds": "0.04"
+      },
+      {
+        "name": "Pin check",
+        "seconds": "0.05"
+      },
+      {
+        "name": "Boundary check",
+        "seconds": "0.07"
+      },
+      {
+        "name": "Layer check",
+        "seconds": "0.04"
+      },
+      {
+        "name": "Cell name check",
+        "seconds": "0.03"
+      },
+      {
+        "name": "Analog pin check",
+        "seconds": "0.0"
+      }
+    ]
+  },
+  "preservation": {
+    "baseline_files": 527,
+    "baseline_record_sha256": "44722d537ce78290829245969db0b5fa3881230645b983fd3ab4b1499f3e5128",
+    "intentional_documentation_changes": {
+      "docs/organizer-reset-clarification.md": {
+        "after": "104a9f5eabcc7c96b673e1f067f0dbbdbc447aec868426392a2ea391c8134aec",
+        "before": "f77bf46641bd78503eb8b6f23235065fe5f95510893444067d5ea472e9a694d6"
+      }
+    },
+    "unchanged_files": 526,
+    "unrelated_work_unchanged": true
+  },
+  "production_rtl_changed": false,
+  "protocol": {
+    "eeprom_baseline_matches": 8,
+    "eeprom_cases": 18,
+    "groups": 15,
+    "host_boundary_cases": 12
+  },
+  "qualification_sources_sha256": {
+    "experiments/reset_fpga_qualification/README.md": "55130c3e6081d7a934cadb69cae3776abd855b4e7483d4ff4cdbb36bf3ca36b3",
+    "experiments/reset_fpga_qualification/run.py": "a3dc886908356d3839e78e1fae05feda3643e4d177f35414e5aadb07603b8b50",
+    "experiments/reset_fpga_qualification/startup_tasks.vh": "5abc5dfd9e22ef73c6286dadc2b1726b1529d3949ed79c904dd78817afc3ecdf",
+    "experiments/reset_physical_qualification/README.md": "5b869a91ce34c7634c9308d6eccf4286dfbfd1e2506b270d8966b6d7ad66dcf3",
+    "experiments/reset_physical_qualification/collect.py": "2f5ea50a84d3706b536d114485ef64f34cce1c3a119a3b5b0cbc9c47923f6a96",
+    "experiments/reset_physical_qualification/preflight.py": "3f05e2e334eeb9bcb26bc7c07631b86427858a5599ade5550dd074f6d55b4437",
+    "experiments/reset_physical_qualification/prepare.py": "b9729d1c8b970246677cadceff56c69a8e75c00c298eeb1c825ff1ca6ce8a1d7",
+    "experiments/reset_physical_qualification/run_flow.py": "0caf6a6a926136591e85904b8a729a9a880ecd0e9241790b1d40cdc19f7eb949",
+    "experiments/reset_physical_qualification/scalar_attribute_probe.py": "e2437abfdeb8ab4ed9e2e5905b9c0a08f4fca431080f78c87978fdea5525102d",
+    "experiments/reset_precheck_qualification/README.md": "868515dd2b967d7eb135e449838db7f50738f695c04a1d10101d0f5ea4a7ab6a",
+    "experiments/reset_precheck_qualification/bootstrap.sh": "292863dd92caf76e46e69e4f999dc48932892060e9d6da46d87f5d27eeb3a5ad",
+    "experiments/reset_precheck_qualification/build-shell.nix": "64bf348863e630955b687c6c9fe5d8573b5a49769a6d459475f0a440628dc2d6",
+    "experiments/reset_precheck_qualification/prepare.py": "a0239240b9d5448f5884dba727158452329b25886a594ed30e508fb71998c6b0",
+    "experiments/reset_precheck_qualification/run-in-container.sh": "0e2a87df07e01c2250ad094b341a72d7e85bea2547d996732a2dd6b249348a7f",
+    "experiments/reset_precheck_qualification/run.py": "e803d8aa9be1833c44af71a070e88f46fb3b47628389081d3b0ed546947bebf6",
+    "experiments/reset_precheck_qualification/verify_environment.py": "40437399b05de77d2a0b88082ff254278c3dc08f3f42c03c0870d25605e3947d",
+    "experiments/reset_qualification/README.md": "4278e6f139e7eb5d88cee709fe343985015e12103f18fe0aaa2f670e94c5eb4c",
+    "experiments/reset_qualification/run.py": "255a4223854ffbe866ab14989f4169ead1047120267022a670251fbce856e6f7",
+    "experiments/reset_qualification/run_gates.py": "eb360ddf953b3d108cd78154ffb9052212990ff3899d4952f878e793963ec96c",
+    "experiments/reset_qualification/test_startup_boundary.py": "b941c27d3e7c4b8285889922767222fe621dc39e3ba47a1ce340ff030d3017ab",
+    "experiments/reset_timing_qualification/README.md": "0435da45945ab38c89239bbf090b788c8e7236bf0c38160f0bfa85b645da2de1",
+    "experiments/reset_timing_qualification/run.py": "c2fbca70f29ad5abf7d0f79a3c075322363b3057c3f1b8c06f2697e28e9204da"
+  },
+  "recorded_date": "2026-09-28",
+  "reports": {
+    "fpga": {
+      "path": "build/reset-fpga-qualification-02/report.json",
+      "sha256": "fd3b61d75274e3aee107c74b18c0d862ac2b248832e8e7ab8667b5867e58e35c",
+      "verified_entries": 36
+    },
+    "gates": {
+      "path": "build/reset-protocol-gates-01/report.json",
+      "sha256": "672f5d02ceb1c28736ea54cfc6a744c47b544f61260ef4dd957c68a40984a4bf",
+      "verified_entries": 83
+    },
+    "physical": {
+      "path": "build/reset-physical-02/physical-report.json",
+      "sha256": "9c159466be6c4a1534593277b1fddaff8ef24929b759aec2f01fb19ef56ef71b",
+      "verified_entries": 23
+    },
+    "precheck": {
+      "path": "build/reset-precheck-candidate-01/report.json",
+      "sha256": "25ae086f78ee28b54cc3d466d0af901dfb368db2258da8c1a430147a4e118ff1",
+      "verified_entries": 195
+    },
+    "protocol": {
+      "path": "build/reset-protocol-03/report.json",
+      "sha256": "545297870a2c2c18560a9ac384b098944b29a399d6e7e154cadd04786321b163",
+      "verified_entries": 105
+    },
+    "timing": {
+      "path": "build/reset-timing-03/report.json",
+      "sha256": "50c2adc1e288cd9e24a9da488a2b1a239c874f83bf00b7c0cc93683319352da8",
+      "verified_entries": 72
+    }
+  },
+  "schema": "isolated-reset-qualification-review-v1",
+  "status": "qualification_passed_production_integration_pending",
+  "supplementary_records": {
+    "build/reset-physical-02/attribute-consumption-review.json": "4f08b3d9704fcfbe7a455e72cbc2a46ed9c5b22dfd18b2c5fbf5b7d2dc9f1a32",
+    "build/reset-physical-02/container-completion.json": "a78f74a2cfb3f5b5598395dc5581145b8a1fb5af77f4a703fb7c3c3b809fcfc7",
+    "build/reset-physical-02/final-export-identity.json": "e131409ed7a896e60ddd8a8a2c56bf6c86d75f4f045789abcf984cd1ae28a398",
+    "build/reset-physical-02/process.json": "8ff039abc9cc023d27407b740819228dd24e0d549fce3e61e69c220528ae321b",
+    "build/reset-physical-02/sta-summary-review.json": "0cff82d429ecac755c38c4c9e6dba82818aefccba4da6a9446d65e9a27c8a740",
+    "build/reset-physical-scalar-probe-01/probe.json": "17ca5f8530649212f0a89354f5a660bdf1c327b8fffd0269d7e925bcdbe66f85",
+    "build/reset-precheck-environment-01/environment-build.json": "0c2760a8af0fb59d1ee488ef4b6f3e2069b70d9046518d5e5defb88cb0f6abdd",
+    "build/reset-precheck-final-binding-01/completed.json": "7ac09507885df661a46a422b3735661ba4330b1965a184a14908a6f2cbba4f76",
+    "build/reset-protocol-gates-01/final-netlist-binding.json": "59de66668a6771c5bd95376e4201f71a80906ea24893423f204282a85ca25495",
+    "build/reset-protocol-gates-01/timing-review.json": "23d9aa770f9bf36041f7dc5c0ad251e046ed49d9cbd3bf79b05693dbfd041ca6"
+  },
+  "timing": {
+    "limitations": [
+      "Existing block SDC models rst_n with a 10 ns clock-related input delay.",
+      "Passing recovery/removal under that assumption does not bound arbitrary asynchronous release phase.",
+      "Raw reset is nonperiodic; no pulse waveform or reset clock is added for a passing width report.",
+      "Liberty table extrema are characterized cell constraints, not measured board pulse widths or pad specifications.",
+      "STA does not calculate synchronizer metastability probability or prove silicon power-up behavior."
+    ],
+    "max_inventoried_cell_reset_low_width_ns": 4.13818,
+    "raw_nonperiodic_reset_width_timed": false,
+    "scope": "Three corners under unchanged SDC; rst_n has 10 ns clock-related input delay.",
+    "worst_interstage_hold_slack_ns": 0.107214,
+    "worst_interstage_setup_slack_ns": 48.676346
+  }
+}

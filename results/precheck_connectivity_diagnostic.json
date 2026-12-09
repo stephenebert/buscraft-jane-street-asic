@@ -1,0 +1,344 @@
+{
+  "scope": "Candidate connectivity diagnostic; not the unmodified official precheck",
+  "pdk_commit": "2bbec755dc67ca3db0261c3d6163e15735d66710",
+  "klayout_version": "0.30.4",
+  "original_deck_sha256": "12b03e309986ed7f079ca9283eb29d6635918f53ddd09c3c82ea232cca739567",
+  "attempts": [
+    {
+      "workflow_run_id": 35488480906,
+      "source_commit": "e95f52787c5da92891c9f6afa381a581d9f9c81e",
+      "geometric_run_mode": "default",
+      "candidate_sha256": "788f150eba478a0b3734d8529c1efdc1a876297afd8bdd5ecd2080abd1570d44",
+      "artifact_run_id": 35483295620,
+      "gds_source_commit": "1d5128c1a3e3956cf3435735aa82ed116818a8b0",
+      "gds_sha256": "5af99f7324dc1426a4a6bb9c751b0042d86012d182cec27409ba1d9ac4d216b3",
+      "fixture_cases": [
+        {
+          "case": "joined_gatecut_deep_netlist_flat",
+          "result": "PASS variant=joined mode=gatecut run_mode=deep net_flatten=true NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "f7bd51cc90617d87b1229228dd605f0630a1cd8cd3618206b79ef8cf55dc3c59"
+        },
+        {
+          "case": "joined_gatecut_flat",
+          "result": "PASS variant=joined mode=gatecut run_mode=flat net_flatten=false NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "3406d1b4c96efe7594bbcfbbce6a1af4b6cb070e9cea6f29f5f4b3e040828a53"
+        },
+        {
+          "case": "joined_uncut_deep",
+          "result": "PASS variant=joined mode=uncut run_mode=deep net_flatten=false NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "4fb1be061936b7fcd000358b7a70bb069edcaa5b488628e0cd9d3b73f0b634ae"
+        },
+        {
+          "case": "joined_uncut_deep_netlist_flat",
+          "result": "PASS variant=joined mode=uncut run_mode=deep net_flatten=true NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "1d770d9d8891670ba90736b623d51ccc16afda1c373d67398e31629bc9a1af77"
+        },
+        {
+          "case": "joined_uncut_flat",
+          "result": "PASS variant=joined mode=uncut run_mode=flat net_flatten=false NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "6fc068bd4618d81995d685cba6371883982f3008d2253710ae2cc869f2953b96"
+        },
+        {
+          "case": "separate_gatecut_deep_netlist_flat",
+          "result": "PASS variant=separate mode=gatecut run_mode=deep net_flatten=true NW.b=0 NW.b1=1 same_probe=0",
+          "log_sha256": "4b158054bc053bf697099e51996a2f1d0d9c60e49f5348a5878918cec1ef3f37"
+        },
+        {
+          "case": "separate_gatecut_flat",
+          "result": "PASS variant=separate mode=gatecut run_mode=flat net_flatten=false NW.b=0 NW.b1=1 same_probe=0",
+          "log_sha256": "0cdcb62923a03b002004d54c7db150adfd4ff97e0c973611af5fd5d5da97aa3b"
+        },
+        {
+          "case": "separate_uncut_deep",
+          "result": "PASS variant=separate mode=uncut run_mode=deep net_flatten=false NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "42d50f64b97c7689a623e24fd4f5cf421a1b59fa51e1120aeef3e3ee2ab21925"
+        },
+        {
+          "case": "separate_uncut_deep_netlist_flat",
+          "result": "PASS variant=separate mode=uncut run_mode=deep net_flatten=true NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "2e192b884bc3df568f8be0f88dd590ddf85f32592217e3f5913312766ca4a72c"
+        },
+        {
+          "case": "separate_uncut_flat",
+          "result": "PASS variant=separate mode=uncut run_mode=flat net_flatten=false NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "b6d0140f334d0f7444ce9e964c00f184a993cd4e8143f81fb1e2b4b1c29756dc"
+        }
+      ],
+      "full_precheck_status": "timeout",
+      "exit_code": 124,
+      "step_started_at": "2026-09-20T04:12:15Z",
+      "step_completed_at": "2026-09-20T04:36:16Z",
+      "last_stage": "connectivity setup",
+      "last_stage_at": "2026-09-20T04:12:56Z",
+      "termination_expression": "netlist.flatten",
+      "termination_expression_scope": "Does not distinguish evaluating the extracted netlist from flattening it",
+      "configured_process_limit_seconds": 1200,
+      "full_log_sha256": "5602b7240a3e05209c945b3a4cee5ee8f959e720f76322fb13d2e714bdcd433d",
+      "official_pass": false
+    },
+    {
+      "workflow_run_id": 35489615229,
+      "source_commit": "a4f49a3d62156c0e57e0060ea3cbf2151ff48f42",
+      "geometric_run_mode": "flat",
+      "candidate_sha256": "0cf88f00363201d571ee7a2e0e64e37f12466c8a33a6afea969e54926b673890",
+      "artifact_run_id": 35486149345,
+      "gds_source_commit": "8c1a00dbe62fc247afe105e46f6591b82d4f8e7e",
+      "gds_sha256": "b760b648a2babbc1906377c0d4891a1dfa283f3969d200044cf688a083ba8549",
+      "fixture_cases": [
+        {
+          "case": "joined_gatecut_deep_netlist_flat",
+          "result": "PASS variant=joined mode=gatecut run_mode=deep net_flatten=true NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "f7bd51cc90617d87b1229228dd605f0630a1cd8cd3618206b79ef8cf55dc3c59"
+        },
+        {
+          "case": "joined_gatecut_flat",
+          "result": "PASS variant=joined mode=gatecut run_mode=flat net_flatten=false NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "3406d1b4c96efe7594bbcfbbce6a1af4b6cb070e9cea6f29f5f4b3e040828a53"
+        },
+        {
+          "case": "joined_gatecut_flat_netlist_flat",
+          "result": "PASS variant=joined mode=gatecut run_mode=flat net_flatten=true NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "f4fbda75ab099670c9da0f66b5f11d77ca5feb64737c500dd901ef6afc2d0951"
+        },
+        {
+          "case": "joined_uncut_deep",
+          "result": "PASS variant=joined mode=uncut run_mode=deep net_flatten=false NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "4fb1be061936b7fcd000358b7a70bb069edcaa5b488628e0cd9d3b73f0b634ae"
+        },
+        {
+          "case": "joined_uncut_deep_netlist_flat",
+          "result": "PASS variant=joined mode=uncut run_mode=deep net_flatten=true NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "1d770d9d8891670ba90736b623d51ccc16afda1c373d67398e31629bc9a1af77"
+        },
+        {
+          "case": "joined_uncut_flat",
+          "result": "PASS variant=joined mode=uncut run_mode=flat net_flatten=false NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "6fc068bd4618d81995d685cba6371883982f3008d2253710ae2cc869f2953b96"
+        },
+        {
+          "case": "joined_uncut_flat_netlist_flat",
+          "result": "PASS variant=joined mode=uncut run_mode=flat net_flatten=true NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "8de40fb87b525f272ba5b76d24e0836707c868df90d542e14592f2a187b1417d"
+        },
+        {
+          "case": "separate_gatecut_deep_netlist_flat",
+          "result": "PASS variant=separate mode=gatecut run_mode=deep net_flatten=true NW.b=0 NW.b1=1 same_probe=0",
+          "log_sha256": "4b158054bc053bf697099e51996a2f1d0d9c60e49f5348a5878918cec1ef3f37"
+        },
+        {
+          "case": "separate_gatecut_flat",
+          "result": "PASS variant=separate mode=gatecut run_mode=flat net_flatten=false NW.b=0 NW.b1=1 same_probe=0",
+          "log_sha256": "0cdcb62923a03b002004d54c7db150adfd4ff97e0c973611af5fd5d5da97aa3b"
+        },
+        {
+          "case": "separate_gatecut_flat_netlist_flat",
+          "result": "PASS variant=separate mode=gatecut run_mode=flat net_flatten=true NW.b=0 NW.b1=1 same_probe=0",
+          "log_sha256": "840315f5988629e842541c9ea4c734cda4cd6e8ea49fceac55af0a55c6b08645"
+        },
+        {
+          "case": "separate_uncut_deep",
+          "result": "PASS variant=separate mode=uncut run_mode=deep net_flatten=false NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "42d50f64b97c7689a623e24fd4f5cf421a1b59fa51e1120aeef3e3ee2ab21925"
+        },
+        {
+          "case": "separate_uncut_deep_netlist_flat",
+          "result": "PASS variant=separate mode=uncut run_mode=deep net_flatten=true NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "2e192b884bc3df568f8be0f88dd590ddf85f32592217e3f5913312766ca4a72c"
+        },
+        {
+          "case": "separate_uncut_flat",
+          "result": "PASS variant=separate mode=uncut run_mode=flat net_flatten=false NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "b6d0140f334d0f7444ce9e964c00f184a993cd4e8143f81fb1e2b4b1c29756dc"
+        },
+        {
+          "case": "separate_uncut_flat_netlist_flat",
+          "result": "PASS variant=separate mode=uncut run_mode=flat net_flatten=true NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "2e21350f6944499f55f66fa4b09d55fe63f400b32c4b497624918ad5d1ce494f"
+        }
+      ],
+      "full_precheck_status": "step_timeout",
+      "exit_code": null,
+      "step_started_at": "2026-09-20T04:39:20Z",
+      "step_completed_at": "2026-09-20T05:04:32Z",
+      "last_stage": "Executing rule M1.b",
+      "last_stage_at": "2026-09-20T04:47:08Z",
+      "configured_process_limit_seconds": 1200,
+      "configured_step_limit_seconds": 1500,
+      "stage_timestamps": {
+        "connectivity": "2026-09-20 04:39:49 UTC",
+        "rules": "2026-09-20 04:40:31 UTC"
+      },
+      "full_log_sha256": "ab6073a070ef2d3a2a8dc923c187fe37cf0909559fcd89ae2d9abc20eaabf5a7",
+      "failed_job_log_sha256": "821e18e043d02bcf443cbabafcf7f224955e072296c6d363ea09ca440cf02430",
+      "official_pass": false
+    },
+    {
+      "workflow_run_id": 35490265792,
+      "source_commit": "e578a88a3fd2eba262fea72bff558dbf1e0213d2",
+      "geometric_run_mode": "deep",
+      "candidate_sha256": "7d4489456473468716b65f49099aec75e547b949a32bcdcf01b9ab82f067f87f",
+      "artifact_run_id": 35486149345,
+      "gds_source_commit": "8c1a00dbe62fc247afe105e46f6591b82d4f8e7e",
+      "gds_sha256": "b760b648a2babbc1906377c0d4891a1dfa283f3969d200044cf688a083ba8549",
+      "fixture_cases": [
+        {
+          "case": "joined_gatecut_deep_netlist_flat",
+          "result": "PASS variant=joined mode=gatecut run_mode=deep net_flatten=true NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "f7bd51cc90617d87b1229228dd605f0630a1cd8cd3618206b79ef8cf55dc3c59"
+        },
+        {
+          "case": "joined_gatecut_flat",
+          "result": "PASS variant=joined mode=gatecut run_mode=flat net_flatten=false NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "3406d1b4c96efe7594bbcfbbce6a1af4b6cb070e9cea6f29f5f4b3e040828a53"
+        },
+        {
+          "case": "joined_gatecut_flat_netlist_flat",
+          "result": "PASS variant=joined mode=gatecut run_mode=flat net_flatten=true NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "f4fbda75ab099670c9da0f66b5f11d77ca5feb64737c500dd901ef6afc2d0951"
+        },
+        {
+          "case": "joined_uncut_deep",
+          "result": "PASS variant=joined mode=uncut run_mode=deep net_flatten=false NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "4fb1be061936b7fcd000358b7a70bb069edcaa5b488628e0cd9d3b73f0b634ae"
+        },
+        {
+          "case": "joined_uncut_deep_netlist_flat",
+          "result": "PASS variant=joined mode=uncut run_mode=deep net_flatten=true NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "1d770d9d8891670ba90736b623d51ccc16afda1c373d67398e31629bc9a1af77"
+        },
+        {
+          "case": "joined_uncut_flat",
+          "result": "PASS variant=joined mode=uncut run_mode=flat net_flatten=false NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "6fc068bd4618d81995d685cba6371883982f3008d2253710ae2cc869f2953b96"
+        },
+        {
+          "case": "joined_uncut_flat_netlist_flat",
+          "result": "PASS variant=joined mode=uncut run_mode=flat net_flatten=true NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "8de40fb87b525f272ba5b76d24e0836707c868df90d542e14592f2a187b1417d"
+        },
+        {
+          "case": "separate_gatecut_deep_netlist_flat",
+          "result": "PASS variant=separate mode=gatecut run_mode=deep net_flatten=true NW.b=0 NW.b1=1 same_probe=0",
+          "log_sha256": "4b158054bc053bf697099e51996a2f1d0d9c60e49f5348a5878918cec1ef3f37"
+        },
+        {
+          "case": "separate_gatecut_flat",
+          "result": "PASS variant=separate mode=gatecut run_mode=flat net_flatten=false NW.b=0 NW.b1=1 same_probe=0",
+          "log_sha256": "0cdcb62923a03b002004d54c7db150adfd4ff97e0c973611af5fd5d5da97aa3b"
+        },
+        {
+          "case": "separate_gatecut_flat_netlist_flat",
+          "result": "PASS variant=separate mode=gatecut run_mode=flat net_flatten=true NW.b=0 NW.b1=1 same_probe=0",
+          "log_sha256": "840315f5988629e842541c9ea4c734cda4cd6e8ea49fceac55af0a55c6b08645"
+        },
+        {
+          "case": "separate_uncut_deep",
+          "result": "PASS variant=separate mode=uncut run_mode=deep net_flatten=false NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "42d50f64b97c7689a623e24fd4f5cf421a1b59fa51e1120aeef3e3ee2ab21925"
+        },
+        {
+          "case": "separate_uncut_deep_netlist_flat",
+          "result": "PASS variant=separate mode=uncut run_mode=deep net_flatten=true NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "2e192b884bc3df568f8be0f88dd590ddf85f32592217e3f5913312766ca4a72c"
+        },
+        {
+          "case": "separate_uncut_flat",
+          "result": "PASS variant=separate mode=uncut run_mode=flat net_flatten=false NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "b6d0140f334d0f7444ce9e964c00f184a993cd4e8143f81fb1e2b4b1c29756dc"
+        },
+        {
+          "case": "separate_uncut_flat_netlist_flat",
+          "result": "PASS variant=separate mode=uncut run_mode=flat net_flatten=true NW.b=0 NW.b1=0 same_probe=1",
+          "log_sha256": "2e21350f6944499f55f66fa4b09d55fe63f400b32c4b497624918ad5d1ce494f"
+        }
+      ],
+      "full_precheck_status": "success",
+      "exit_code": 0,
+      "step_started_at": "2026-09-20T04:54:55Z",
+      "step_completed_at": "2026-09-20T05:00:56Z",
+      "configured_process_limit_seconds": 1200,
+      "stage_timestamps": {
+        "connectivity": "2026-09-20 04:55:16 UTC",
+        "rules": "2026-09-20 04:55:23 UTC"
+      },
+      "main_drc_seconds": 340.83,
+      "report_checks": [
+        "KLayout pin label overlapping drawing",
+        "KLayout SG13CMOS5L DRC",
+        "KLayout zero area",
+        "KLayout Checks",
+        "Pin check",
+        "Boundary check",
+        "Layer check",
+        "Cell name check",
+        "Analog pin check"
+      ],
+      "drc_reports": [
+        {
+          "file": "drc_pin_label_purposes_overlapping_drawing.xml",
+          "item_count": 0,
+          "sha256": "db4a9274189b6ec8b9d6dd7e04c19fec05f56146c9a807f8d47a4d3705433732"
+        },
+        {
+          "file": "drc_sg13cmos5l.xml",
+          "item_count": 0,
+          "sha256": "5f84d8e02eb654a2f0b6b085608ebd525cc623cf3696ed3867d9296f457dc1c8"
+        },
+        {
+          "file": "drc_zero_area.xml",
+          "item_count": 0,
+          "sha256": "defe790f89703283e7255870ceb8cc3fe6909e17d992b2a381fef37e8207fe1e"
+        }
+      ],
+      "result_table_sha256": "110b9623329adb5831d80d501e191948194d39a4b640f24f43d3dd70857efedf",
+      "full_log_sha256": "1b933be4cd03093ad147a5513df0c583514b3b326ec33e51a7d4447cdbb442b0",
+      "official_pass": false,
+      "junit_results_sha256": "cae6e6f1febfdd0ba77c7fecc39fb151541817010a9a8d4576e4b182ac916eab",
+      "junit_cases": [
+        {
+          "name": "KLayout pin label overlapping drawing",
+          "time": "1.38"
+        },
+        {
+          "name": "KLayout SG13CMOS5L DRC",
+          "time": "342.44"
+        },
+        {
+          "name": "KLayout zero area",
+          "time": "1.68"
+        },
+        {
+          "name": "KLayout Checks",
+          "time": "0.05"
+        },
+        {
+          "name": "Pin check",
+          "time": "0.1"
+        },
+        {
+          "name": "Boundary check",
+          "time": "0.14"
+        },
+        {
+          "name": "Layer check",
+          "time": "0.07"
+        },
+        {
+          "name": "Cell name check",
+          "time": "0.04"
+        },
+        {
+          "name": "Analog pin check",
+          "time": "0.0"
+        }
+      ]
+    }
+  ],
+  "recorded_at": "2026-09-20T05:05:21.714135+00:00",
+  "limitations": [
+    "The successful deep run uses a recorded candidate repair, not the unmodified official deck.",
+    "A diagnostic timeout is a resource limit, not a demonstrated geometry violation or deadlock.",
+    "Full-chip evidence covers this standard-cell layout, not every special device or layout style.",
+    "Runtime values are single-run observations, not repeated controlled benchmarks."
+  ]
+}

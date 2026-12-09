@@ -1,0 +1,591 @@
+{
+  "checks": {
+    "acquisition_archive_reaudits": [
+      {
+        "archive_sha256": "29a2c0539e374f4beffb7fabea3bd905b66c1b2df418167f55b43316df50b957",
+        "manifest_files": 344,
+        "new_linux_boot": false,
+        "optimized_python": true,
+        "original_aggregate_preserved_failed": false,
+        "packet": "fresh-runtime",
+        "result": {
+          "bytes": 16612,
+          "packet_member": "evidence/acquisition-final-fresh-runtime/verification.json",
+          "sha256": "ec8b49e4559dfe5a77690f641e3a0d71a7720384678962c0903344ae6df99ed4"
+        },
+        "status": "passed"
+      },
+      {
+        "archive_sha256": "8f02380540be87df289a582c0ee3d01e08b329e8e97de4a89077f52b1306948c",
+        "manifest_files": 323,
+        "new_linux_boot": false,
+        "optimized_python": true,
+        "original_aggregate_preserved_failed": false,
+        "packet": "clean",
+        "result": {
+          "bytes": 16034,
+          "packet_member": "evidence/acquisition-final-clean/verification.json",
+          "sha256": "14cd1e650b3af2350fc2cfb3c1c2a47d9a805190d91ad555ee59366b411677f5"
+        },
+        "status": "passed"
+      },
+      {
+        "archive_sha256": "b764bc64154f8de3c6c2857e02e0c153bc71f01ed34377d722576ddcd27146ca",
+        "manifest_files": 426,
+        "new_linux_boot": false,
+        "optimized_python": true,
+        "original_aggregate_preserved_failed": true,
+        "packet": "retained-attempt",
+        "result": {
+          "bytes": 16965,
+          "packet_member": "evidence/acquisition-final-retained-attempt/verification.json",
+          "sha256": "790648af22cd88629f18d8a28e79157e3fdfb5244cb6ff4ffa8378b468ffcebf"
+        },
+        "status": "passed"
+      }
+    ],
+    "acquisition_wrapper_units": {
+      "normal": {
+        "errors": 0,
+        "failures": 0,
+        "skipped": 0,
+        "tests": 10
+      },
+      "normal_result": {
+        "bytes": 1399,
+        "packet_member": "evidence/acquisition-wrapper-tests.xml",
+        "sha256": "1c3b06d23a5805b41080773e1e5a5c6116e788d31faa6972c370c860516ae03d"
+      },
+      "optimized": {
+        "errors": 0,
+        "failures": 0,
+        "skipped": 0,
+        "tests": 10
+      },
+      "optimized_result": {
+        "bytes": 1399,
+        "packet_member": "evidence/acquisition-wrapper-optimized-tests.xml",
+        "sha256": "ede3c4baf8e526360d4c7080c5e43b35f50eea27daef4aac71ffe6d818df9214"
+      }
+    },
+    "adapter_units": {
+      "errors": 0,
+      "failures": 0,
+      "receipt": {
+        "bytes": 18875,
+        "packet_member": "evidence/adapters/unit-reviewed-tests.xml",
+        "sha256": "db0c9035f7fa623556c916816fc67a2177aff03a2fb30816602162f8027cb940"
+      },
+      "skipped": 0,
+      "tests": 121
+    },
+    "firmware": {
+      "baseline_cases": 13,
+      "focused_normal_cases": 158,
+      "focused_optimized_cases": 158,
+      "initial_bootstrap_failure": {
+        "bytes": 1013,
+        "packet_member": "evidence/firmware/mutations-01/report.json",
+        "sha256": "0158f4f80b7635cee2e0b8f00f7c08dbed8a5e42c9d56814b9dfc927a3fc7720"
+      },
+      "later_error_wording_cases": 8,
+      "mutant_test_executions": 81,
+      "mutation_report": {
+        "bytes": 4841,
+        "packet_member": "evidence/firmware/mutations-final/report.json",
+        "sha256": "1c8b50e09f88bec9e9482ec06a371789814d17b590b7558e0d8a3fbc3b9053e6"
+      },
+      "named_defects_killed": 9,
+      "optimized_python": {
+        "bytes": 2379,
+        "packet_member": "evidence/firmware/unit-optimized.json",
+        "sha256": "3468737c796e9163a983fab080aafc5cff2cb4e45bbd7c89980318af0f6cb7e1"
+      },
+      "status": "passed",
+      "summary": {
+        "bytes": 905,
+        "packet_member": "evidence/firmware/summary.json",
+        "sha256": "05b10f871af790d3da1ef0c4a45556d05835abb4408113db49c50a57bcbd9a6a"
+      }
+    },
+    "full_regression": {
+      "cases": 2254,
+      "errors": 0,
+      "excluded_modules": 54,
+      "execution_scope": "Tracked software plus one standalone Icarus public-pin adapter test (20/40 MHz, restart/no-restart); excludes cocotb, Linux/QEMU and physical flows. No physical board test.",
+      "failures": 0,
+      "fixture_scope": "Reused and rehashed the three documented fixture ZIPs and their complete extracted inventories; copied disposable fixture products, no fixture rebuild.",
+      "initial_failed_report": {
+        "bytes": 1012102,
+        "packet_member": "evidence/clean-checkout/build/review-release-regression-01/report.json",
+        "sha256": "17b61fb8fced6b93646f40e00d6d63665f6c9515198f403994033b53e6627f3a"
+      },
+      "passed": 2254,
+      "raw_report": {
+        "bytes": 1007170,
+        "packet_member": "evidence/clean-checkout/build/review-release-regression-02/report.json",
+        "sha256": "47ea0d154d197815bc9e35b781394a4a95577d89ab055ff30d3b43d0b39785a6"
+      },
+      "raw_scope_label_corrected_by_summary": true,
+      "selected_modules": 187,
+      "skips": 0,
+      "snapshot_commit": "b5277ba1a26ad2245599d5fe373622e0bc7d548c",
+      "status": "passed",
+      "summary": {
+        "bytes": 2525,
+        "packet_member": "evidence/clean-checkout-validation/summary.json",
+        "sha256": "5f3a2fe6219187aa212c68741e5c32d06a003969b43229bb4d626a3ca3757386"
+      }
+    },
+    "historical_index": {
+      "artifacts": 115,
+      "result": {
+        "bytes": 14813,
+        "packet_member": "evidence/index-check.json",
+        "sha256": "3dbef830e8fb68a7b7238e4107d061cc679a3b5ae9d0d595f4ee3e105f1f1bf1"
+      },
+      "retained_source_files": 412,
+      "scope": "Historical 20 MHz index integrity; no simulation rerun or current hardware qualification.",
+      "status": "passed"
+    },
+    "offline_startup": {
+      "cases": 15,
+      "result": {
+        "bytes": 3441,
+        "packet_member": "evidence/adapters/startup-current/report.json",
+        "sha256": "098d94397d815126ace48ba1b945aba0f1dcfb4560ae609fbc73ef53dd1e315a"
+      },
+      "status": "passed"
+    },
+    "portability_subset": {
+      "errors": 0,
+      "failures": 0,
+      "receipt": {
+        "bytes": 43623,
+        "packet_member": "evidence/portability/all-final.xml",
+        "sha256": "5151afa5e689ed9b543b06f65872116733a0e5b554cc28fe5acad6c8779a3df1"
+      },
+      "skipped": 0,
+      "tests": 280
+    },
+    "sensor_service_rtl": {
+      "clock_mhz": [
+        20,
+        40
+      ],
+      "controls": [
+        "no restart repeats final frame",
+        "watchdog fault rejected after read",
+        "explicit restart recovers",
+        "EOF stops sensor and preserves UART",
+        "paired UART traces equal each common core cycle"
+      ],
+      "result": {
+        "bytes": 3870,
+        "packet_member": "evidence/adapters/service-rtl-reviewed/result.json",
+        "sha256": "95a0e822969ecc6c4805d69d3af2e39349ddc2c6f45aff2d3ab2e04266dbd897"
+      },
+      "scenarios": 4,
+      "status": "passed"
+    }
+  },
+  "document_label_followup": {
+    "bytes": 661,
+    "packet_member": "evidence/firmware/layout-label-followup.json",
+    "sha256": "e52cdeef34437785f3c252a43fed046be48c813af402e51ad7806c718bb8114d"
+  },
+  "evidence_packet": {
+    "bytes": 7264724,
+    "path": "results/review_fixes_20261104_evidence.tar.gz",
+    "root": "review-fixes-20261104",
+    "sha256": "8a6ea783ac4730392cfe9a34f075a96fcd28b6643e0f143918ea6573ac43a62e"
+  },
+  "inventory": {
+    "bytes": 208584,
+    "path": "results/review_fixes_20261104_manifest.json",
+    "payload_files": 987,
+    "sha256": "99ecec79dea1f6c6c713b077b35fa17f8b431abfc168392816c6c38db2490128"
+  },
+  "limits": [
+    "No physical board, installed SDK, on-device MicroPython, real-time controller latency or silicon measurements.",
+    "No new SDF, CAD or hosted GDS qualification in these observations.",
+    "Nine finite defect controls are not exhaustive verification.",
+    "Pull-up alone cannot identify every partial SPI frame; post-read engine status and timing contract remain required.",
+    "Existing fixture dependencies and historical acquisition archives were reused, not rebuilt.",
+    "Private repository access and publication/hosted shuttle qualification are separate owner decisions.",
+    "PDF export and visual QA have a separate receipt and are not included in this packet."
+  ],
+  "post_regression_code_change": "Within the regression runner, only the report scope string changed; exact diff and plan-only check retained. A separately reviewed workflow-only strict gate XML check was appended afterward, outside the full regression snapshot.",
+  "prior_failures_preserved": {
+    "full_regression": {
+      "failed": 17,
+      "passed": 2237,
+      "reasons": [
+        "one stale error-message assertion",
+        "sixteen tests blocked by a stale live-tool artifact hash"
+      ]
+    },
+    "mutation_bootstrap": {
+      "reason": "simulator wrapper replaced PYTHONHOME",
+      "tests_executed": 0
+    },
+    "old_acquisition": "Original failed aggregate unchanged; pinned re-audit does not relabel its original status.",
+    "portability": "Initial failed logs and JUnit files retained separately from the 280-pass result."
+  },
+  "production_rtl": {
+    "sha256": {
+      "src/flex_core.v": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5",
+      "src/flex_loader.v": "6767da25c2a206116e5a3894d1fddc0edfca32e678a60ac2886901ccc2e3e117",
+      "src/flex_top.v": "5b23fa519bdc061b959e2396bd9f692ce8db9b7269a8c497ba1487e496d4192f"
+    },
+    "unchanged_from_parent": true
+  },
+  "report": {
+    "path": "docs/review-fixes-20261104.md",
+    "sha256": "13f43ab412194861db441d0a6b2f2acc98e31dc716e95b1a26eeabdac707e24f"
+  },
+  "review_date": "2026-11-04",
+  "schema": "buscraft-review-fixes-v1",
+  "scope": "Local software tests, public-pin digital simulation and re-audit of saved evidence. Test groups overlap; counts are not additive.",
+  "separate_workflow_review": {
+    "change": "Append strict gate-level JUnit XML result checking after the official gl_test action.",
+    "hosted_execution_claimed": false,
+    "included_in_regression_snapshot": false,
+    "included_in_this_evidence_packet": false,
+    "path": ".github/workflows/gds.yaml",
+    "sha256": "1f0d234c5c33a9f69018ed11e958c82522c921fce471b60ecd297fa344d82016"
+  },
+  "source_bindings": {
+    "demo/asic-bringup/clock_profiles.py": {
+      "packet_member": "sources/current/demo/asic-bringup/clock_profiles.py",
+      "sha256": "38ce04033e4916c60755e4d5344f3f1db7f58e064854b68fc10c9913a0cb92c3"
+    },
+    "demo/asic-bringup/continuous.py": {
+      "packet_member": "sources/current/demo/asic-bringup/continuous.py",
+      "sha256": "df5a4d5c61622f39edd8856d360b42398817788d01936689080c7b7042cd467f"
+    },
+    "demo/asic-bringup/diagnostic_host.py": {
+      "packet_member": "sources/current/demo/asic-bringup/diagnostic_host.py",
+      "sha256": "d8b1856f25652af310cdd7c976a5e7c1ea400ec6cbf1739345cc280ffd657714"
+    },
+    "demo/asic-bringup/flex_host.py": {
+      "packet_member": "sources/current/demo/asic-bringup/flex_host.py",
+      "sha256": "d1c025c2030c61e15b17bed86e32b8d473299804d97cf39fbe20224d8da6d770"
+    },
+    "demo/asic-bringup/loader.py": {
+      "packet_member": "sources/current/demo/asic-bringup/loader.py",
+      "sha256": "e6e215c4c21cb168f54366d8983fa0959da4b906cc7c8b4514936185910983e1"
+    },
+    "demo/asic-bringup/routing_host.py": {
+      "packet_member": "sources/current/demo/asic-bringup/routing_host.py",
+      "sha256": "71fa9dba2ad3a6625b4809dfbada7e466a4ee0cb0aeb8460bebb543780967f58"
+    },
+    "demo/asic-bringup/service.py": {
+      "packet_member": "sources/current/demo/asic-bringup/service.py",
+      "sha256": "53ed36c6109e0c02036da5fcdcb556e06db2a737d118cf251f5bdde00a14d5eb"
+    },
+    "demo/asic-startup/startup.py": {
+      "packet_member": "sources/current/demo/asic-startup/startup.py",
+      "sha256": "915bacdadbeb457017a4f452711fbe5c969a00a83d96fe44b1e2180e7c0399fe"
+    },
+    "demo/asic-startup/test_startup.py": {
+      "packet_member": "sources/current/demo/asic-startup/test_startup.py",
+      "sha256": "6f73f3de59e814f04a5eaefedb3a70fbd0a6031949862cdaef1ba6cb5a1526f3"
+    },
+    "experiments/asic_board_loader/test_source_contract.py": {
+      "packet_member": "sources/current/experiments/asic_board_loader/test_source_contract.py",
+      "sha256": "99a03bb304fa3929ef666b70bc0f550c187094715138850b690f20bad4d700c4"
+    },
+    "experiments/checksum_recovery/test_audit.py": {
+      "packet_member": "sources/current/experiments/checksum_recovery/test_audit.py",
+      "sha256": "00de67aee19f2e3dc3dc8f0b973bde6d7ddf40ca6636546d22f22ed023bd7461"
+    },
+    "experiments/clock40_recovery/test_migration.py": {
+      "packet_member": "sources/current/experiments/clock40_recovery/test_migration.py",
+      "sha256": "4b674725a81541faede7c44abdfa6d307853532071ed8672263f498e77b99ea0"
+    },
+    "experiments/controller_latency/candidate_guard.py": {
+      "packet_member": "sources/current/experiments/controller_latency/candidate_guard.py",
+      "sha256": "5bd61c251c06d376d44c07362ba02963678f29df36a1b515527e4cee7c61ff73"
+    },
+    "experiments/flexibility/host.py": {
+      "packet_member": "sources/current/experiments/flexibility/host.py",
+      "sha256": "0aae240e130427894d33263d1cf1bade0b36ac31fdb4e36f030e7e1422dd5f13"
+    },
+    "experiments/formal_current40/test_run.py": {
+      "packet_member": "sources/current/experiments/formal_current40/test_run.py",
+      "sha256": "d763266a0920d264949707666e5732ad22c3de56495a03b9c81244c12d0b60b2"
+    },
+    "experiments/hardware_physical/test_recover_precheck.py": {
+      "packet_member": "sources/current/experiments/hardware_physical/test_recover_precheck.py",
+      "sha256": "e66496b7ece6ba89003aac629991cf9e426f2fd7c1a986b201e8e29808545662"
+    },
+    "experiments/identity_adapters/client.py": {
+      "packet_member": "sources/current/experiments/identity_adapters/client.py",
+      "sha256": "6c1146a9d7bb65ac08c2d6c5073471541bb7afbcbc75a526759000f522559102"
+    },
+    "experiments/identity_adapters/run.py": {
+      "packet_member": "sources/current/experiments/identity_adapters/run.py",
+      "sha256": "3a34ec356758eb8066fb0bc10160171def482d8e9eeba3cb24c05395b7ed8c2d"
+    },
+    "experiments/identity_formal/run.py": {
+      "packet_member": "sources/current/experiments/identity_formal/run.py",
+      "sha256": "6d1c01c76830ed067a94d7834f399d72a7cac97335940821dd503b889ac34039"
+    },
+    "experiments/identity_host/run.py": {
+      "packet_member": "sources/current/experiments/identity_host/run.py",
+      "sha256": "b1d72ef205e1ec5f75000c861927f5ed565c7c1008c90bccf0388baa0e37fdcc"
+    },
+    "experiments/identity_micropython/run.py": {
+      "packet_member": "sources/current/experiments/identity_micropython/run.py",
+      "sha256": "072294dee5daf937e21addf0a77df763dbef23dfc5f69f796c7d9cb255749fff"
+    },
+    "experiments/identity_readback/run.py": {
+      "packet_member": "sources/current/experiments/identity_readback/run.py",
+      "sha256": "c15c4630b9578df1e8bd6d813a8446dd34494686fd7f079aa2ae49fff1dbde24"
+    },
+    "experiments/identity_regression/replay_controls.py": {
+      "packet_member": "sources/current/experiments/identity_regression/replay_controls.py",
+      "sha256": "9eae747dde75c1c6e6b5fc581ba1f9103b5decd11045eebeb94bd2e161941b0a"
+    },
+    "experiments/identity_regression/run.py": {
+      "packet_member": "sources/current/experiments/identity_regression/run.py",
+      "sha256": "e76397d5d4001c181a68b30ed01ce61aae69b298d9ceb105ae5ffa4f1f0b15e9"
+    },
+    "experiments/linux_host_bridge/verify.py": {
+      "packet_member": "sources/current/experiments/linux_host_bridge/verify.py",
+      "sha256": "cd39a3b3d2012f1a623a417a2669082b3c87804f3040660325de50ce0b47e9d7"
+    },
+    "experiments/max31855_clock40/test_clock40.py": {
+      "packet_member": "sources/current/experiments/max31855_clock40/test_clock40.py",
+      "sha256": "061fa4f67db11f7eefbf1da7d1821c162a2b525187c807cf3d58f3c489e156cf"
+    },
+    "experiments/reply_sequence/check_timing.py": {
+      "packet_member": "sources/current/experiments/reply_sequence/check_timing.py",
+      "sha256": "074898d1c449cec860a0e16010ae5a8cceac834a6de75d218dbb16217a0cd26c"
+    },
+    "experiments/reply_sequence/linux/audit.py": {
+      "packet_member": "sources/current/experiments/reply_sequence/linux/audit.py",
+      "sha256": "69b23cd7ddbc3382374b6c3dc801904af447932d1d6d0d607d9a2b8739594709"
+    },
+    "experiments/reply_sequence/run.py": {
+      "packet_member": "sources/current/experiments/reply_sequence/run.py",
+      "sha256": "cb21db75ee7c638eedbd5ccef927608e5ffab9dda426d97c6755d6075a025b6b"
+    },
+    "experiments/reply_sequence/test_production_entry.py": {
+      "packet_member": "sources/current/experiments/reply_sequence/test_production_entry.py",
+      "sha256": "f7a766728b3bffcbc83f69a26cc500c6bed2271c6879d09398e486f0e4316684"
+    },
+    "experiments/reply_sequence_acquisition/verify.py": {
+      "packet_member": "sources/current/experiments/reply_sequence_acquisition/verify.py",
+      "sha256": "796be7911eb76d99ddc6699bd1de03483b9775f3cac4f79a7407539d5d36a3e3"
+    },
+    "experiments/reset_qualification/run_gates.py": {
+      "packet_member": "sources/current/experiments/reset_qualification/run_gates.py",
+      "sha256": "418c62ffffc3e4eb2db0dc74e68784110653e218b1fc5849e1b1674c3a0a4bc0"
+    },
+    "src/flex_core.v": {
+      "packet_member": "sources/current/src/flex_core.v",
+      "sha256": "99caff2bcd0daf19fc7cf9e64e27409d9a60257445b2ef505e833f1cc7c514e5"
+    },
+    "src/flex_loader.v": {
+      "packet_member": "sources/current/src/flex_loader.v",
+      "sha256": "6767da25c2a206116e5a3894d1fddc0edfca32e678a60ac2886901ccc2e3e117"
+    },
+    "src/flex_top.v": {
+      "packet_member": "sources/current/src/flex_top.v",
+      "sha256": "5b23fa519bdc061b959e2396bd9f692ce8db9b7269a8c497ba1487e496d4192f"
+    },
+    "test/build_clock.py": {
+      "packet_member": "sources/current/test/build_clock.py",
+      "sha256": "cd8a1782ee27e85efa467c3e68c0d112a3c67429fa64deb17a3eca9efbf31a91"
+    },
+    "test/current_core_mutations.json": {
+      "packet_member": "sources/current/test/current_core_mutations.json",
+      "sha256": "f77ac6711f47afcee9be502d8d6541e464918b457b01bf0d07ecdf1108ccd148"
+    },
+    "test/flex_submission_tb.v": {
+      "packet_member": "sources/current/test/flex_submission_tb.v",
+      "sha256": "4c2c42ab96e7001490cdffee6aa8539044f483bcd030463e6bd19ba04caa316b"
+    },
+    "test/historical_recovery_fixture.py": {
+      "packet_member": "sources/current/test/historical_recovery_fixture.py",
+      "sha256": "697a8db8a413fc5ef3989d10b70e5e096815c454dcb96163f8f1ec13c0d476a0"
+    },
+    "test/sensor_service_bridge.v": {
+      "packet_member": "sources/current/test/sensor_service_bridge.v",
+      "sha256": "ba4643fe89cd24417d52e51dc6b757c98bc0af140080b4326dcc770865409824"
+    },
+    "test/service_sdk_facade.py": {
+      "packet_member": "sources/current/test/service_sdk_facade.py",
+      "sha256": "5d36359a5c765a71014ce7118a3f87ee3e64cbd7cb9755dd595552243f5520a8"
+    },
+    "test/test_acquisition_packet.py": {
+      "packet_member": "sources/current/test/test_acquisition_packet.py",
+      "sha256": "1a60f261c66bbae47ac09b6224a45317c33c1ea0d8936054cac10583ec716941"
+    },
+    "test/test_acquisition_runtime.py": {
+      "packet_member": "sources/current/test/test_acquisition_runtime.py",
+      "sha256": "ccb989f41f6f619257c6e1568b0c75b3c424f86e4afc992358b1cc6490c90ce7"
+    },
+    "test/test_adapter_review.py": {
+      "packet_member": "sources/current/test/test_adapter_review.py",
+      "sha256": "e0adfb7c0afb3ede070e4a77268ebbd8487cdbf8d476c45fa3dd34a11b65e6ce"
+    },
+    "test/test_build_clock.py": {
+      "packet_member": "sources/current/test/test_build_clock.py",
+      "sha256": "93b61d616f26ce0351311fda68de2b6515cfcb6b27eb89e30347de8c4f86a664"
+    },
+    "test/test_buscraft40_packet_pins.py": {
+      "packet_member": "sources/current/test/test_buscraft40_packet_pins.py",
+      "sha256": "20bb09ab74e940541029a273524241f424f538f8f0260377c25c52bd4ec5bdf4"
+    },
+    "test/test_buscraft40_recovery.py": {
+      "packet_member": "sources/current/test/test_buscraft40_recovery.py",
+      "sha256": "fb42e0cc1d3eb6a794bb78cd5976d421fcb4ca589a6025995c358eba0dad8164"
+    },
+    "test/test_byte_assembler.py": {
+      "packet_member": "sources/current/test/test_byte_assembler.py",
+      "sha256": "372ecf66f23166be18104cbc4bc1cac0747fd4f25330ddcf68e8d9c0780ab6c0"
+    },
+    "test/test_continuous_service.py": {
+      "packet_member": "sources/current/test/test_continuous_service.py",
+      "sha256": "f5c3158ccbe676071918cb5eb16edac532405b36f24ecde2fb49a1b7d4f92860"
+    },
+    "test/test_controller_latency_candidate_guard.py": {
+      "packet_member": "sources/current/test/test_controller_latency_candidate_guard.py",
+      "sha256": "6b37ac74cf9e1ab8ef4b210a814f3bbc2441c16a3075b771eff7946573e0405a"
+    },
+    "test/test_controller_lifecycle.py": {
+      "packet_member": "sources/current/test/test_controller_lifecycle.py",
+      "sha256": "0f140f0343fa17972fceb4eb681c0002f6ab4dd8b9b804422aac816b1b7f228f"
+    },
+    "test/test_current_core_review.py": {
+      "packet_member": "sources/current/test/test_current_core_review.py",
+      "sha256": "96df79905c5dcc89b35d6fceb37ba57234d76156b7f13a79168c7272677c8f10"
+    },
+    "test/test_firmware_boundaries.py": {
+      "packet_member": "sources/current/test/test_firmware_boundaries.py",
+      "sha256": "50811dd36479276ccf3e2596c5316f5e4bf058709cfc4029d9000e567b918379"
+    },
+    "test/test_flex_submission.py": {
+      "packet_member": "sources/current/test/test_flex_submission.py",
+      "sha256": "f5a113920ef4bdb025a8264d023c4cb082008aa27ef3af080bdf9522400ea3e8"
+    },
+    "test/test_hosted_workspace.py": {
+      "packet_member": "sources/current/test/test_hosted_workspace.py",
+      "sha256": "b0138d5130e3dae82d18ab2afa8b7fb035c9503d865b2a1ad1594c9281e84652"
+    },
+    "test/test_identity_submission.py": {
+      "packet_member": "sources/current/test/test_identity_submission.py",
+      "sha256": "addca1f67f18e98857ac64f3ca5c79f90b46e6a9cd7e345fffec58c5f2d56131"
+    },
+    "test/test_max31855_cleanup.py": {
+      "packet_member": "sources/current/test/test_max31855_cleanup.py",
+      "sha256": "b5931eb4122b825001f5237399ea2e646ad2987bdda438cf857b42b60d24c1ea"
+    },
+    "test/test_max31855_fault_display.py": {
+      "packet_member": "sources/current/test/test_max31855_fault_display.py",
+      "sha256": "f5db5bca4f051cdb1a8b9b63113c992eaf2ac502c9a3881aef446ed68afa9a46"
+    },
+    "test/test_max31855_repair.py": {
+      "packet_member": "sources/current/test/test_max31855_repair.py",
+      "sha256": "b033b4a71c34597b95973028ca8e30f5fafde7df1bfca619f1e5ee0b998c4998"
+    },
+    "test/test_package_routing_release.py": {
+      "packet_member": "sources/current/test/test_package_routing_release.py",
+      "sha256": "c5947bf7e106d3e5fd2188517b98854cebbb7879924d02f1d76e39882b182d3e"
+    },
+    "test/test_prepare_identity_physical.py": {
+      "packet_member": "sources/current/test/test_prepare_identity_physical.py",
+      "sha256": "2ea38546bfb3e45b4c13059c5c9bc014fb9e62a7f9c809029959b1889c173127"
+    },
+    "test/test_protocol_program.py": {
+      "packet_member": "sources/current/test/test_protocol_program.py",
+      "sha256": "e27f517d86dc8a808f9d3920ffab886163a81e8e46c65b760f39768978d5340b"
+    },
+    "test/test_release_regression.py": {
+      "packet_member": "sources/current/test/test_release_regression.py",
+      "sha256": "6473bf75fda4f18f36434293e46e6f939c0900dc3c00f680b8d85c6b221f6901"
+    },
+    "test/test_reproduction_portability.py": {
+      "packet_member": "sources/current/test/test_reproduction_portability.py",
+      "sha256": "b1166dd31480bbcb907723d96d97f7cc4f48610dc93e75a375bdd6b5c16e8a6e"
+    },
+    "test/test_routing_submission.py": {
+      "packet_member": "sources/current/test/test_routing_submission.py",
+      "sha256": "4eb133413017d4287b11ec9bf183aa94b63bb94a9f216abf057e4b2d898ddf50"
+    },
+    "test/test_routing_submission_binding.py": {
+      "packet_member": "sources/current/test/test_routing_submission_binding.py",
+      "sha256": "1d055b66286f7869080e935952209ff25ba98e7e12a54680f7c14606808b4ce4"
+    },
+    "test/test_sensor_service_rtl.py": {
+      "packet_member": "sources/current/test/test_sensor_service_rtl.py",
+      "sha256": "be0cfbfc09debc47133c46dfd17c62caf648e04a254db317b3de48a182b900d3"
+    },
+    "test/test_submission_index_checker_followup.py": {
+      "packet_member": "sources/current/test/test_submission_index_checker_followup.py",
+      "sha256": "3c3ba887b78e96a84350ed55d8e6fede5b900df22514be39d78ffda475860d6c"
+    },
+    "test/test_tooling_review_controls.py": {
+      "packet_member": "sources/current/test/test_tooling_review_controls.py",
+      "sha256": "69b7828f7e18ab96fd94562d1790eeb4a3a53aec98a6aab8deabfe34d9686468"
+    },
+    "tools/check_acquisition_packet.py": {
+      "packet_member": "sources/current/tools/check_acquisition_packet.py",
+      "sha256": "3521d35159a63c5c4a98ccc4d2669f33d4ed4f1aa77d40d2e49d8ff6044b5049"
+    },
+    "tools/check_buscraft40_packet.py": {
+      "packet_member": "sources/current/tools/check_buscraft40_packet.py",
+      "sha256": "2ad929360b770161f3db75c121cfd174e1db841e6d86e90976527c4d4b7ec296"
+    },
+    "tools/check_checker_followup_index.py": {
+      "packet_member": "sources/current/tools/check_checker_followup_index.py",
+      "sha256": "7796e308af72a28b261fecbf7bc5654d577e96e022c4276e54b01918880aa9db"
+    },
+    "tools/check_current_core_mutations.py": {
+      "packet_member": "sources/current/tools/check_current_core_mutations.py",
+      "sha256": "86c6195f6d3d38663af34eafd4b6e4e6c7638732619891652f7bc93e52c80757"
+    },
+    "tools/hardware_profile.py": {
+      "packet_member": "sources/current/tools/hardware_profile.py",
+      "sha256": "fa6df3060dad22474fe3a9cba044c366cb84d3b69b14bb64cba8c309e9945f91"
+    },
+    "tools/prepare_identity_physical.py": {
+      "packet_member": "sources/current/tools/prepare_identity_physical.py",
+      "sha256": "96317a12338f806db4d12c96608288c01f3466bf47f0da67506509bb3d57c24c"
+    },
+    "tools/program_upload.py": {
+      "packet_member": "sources/current/tools/program_upload.py",
+      "sha256": "1f462a6abbfc660da041d892a4c8faeb9d9056a9bba570c4fb4ee8f7be734aba"
+    },
+    "tools/protocol_program.py": {
+      "packet_member": "sources/current/tools/protocol_program.py",
+      "sha256": "408c54623a19c8e8f65ad595f66d7f14d9eeaaa5e83766d8eca51849095829e5"
+    },
+    "tools/reply_sequence.py": {
+      "packet_member": "sources/current/tools/reply_sequence.py",
+      "sha256": "8539338e05f5a7c65296c59fcabf12531f7cbe77607d2a6891302bfadc49098b"
+    },
+    "tools/reproduction_inputs.py": {
+      "packet_member": "sources/current/tools/reproduction_inputs.py",
+      "sha256": "e53a751e423ced9f40d74dc8edfa5bd891a7de84e72528fc912697fe13c749dc"
+    },
+    "tools/retained_source_versions.py": {
+      "packet_member": "sources/current/tools/retained_source_versions.py",
+      "sha256": "8522964c28d6e51e00c4bd5cea8cfb248cc857a63f8b6a8a3b93dcbc2fdf9afb"
+    },
+    "tools/run_release_regression.py": {
+      "packet_member": "sources/current/tools/run_release_regression.py",
+      "sha256": "00ee553dde123368e91bbeccaa02e49ab043f7ed275db5202c4963df2647b3f2"
+    },
+    "tools/uart_program.py": {
+      "packet_member": "sources/current/tools/uart_program.py",
+      "sha256": "c69c6ed1b686aad4c6c12f29a5a1eb6e2c5b76c2238b8e16c8d4fec88a0b7c32"
+    }
+  },
+  "source_parent_commit": "a20ffeb94088d6f43561d6b3db449501a3752e76",
+  "status": "passed",
+  "verification_snapshot_commit": "b5277ba1a26ad2245599d5fe373622e0bc7d548c"
+}

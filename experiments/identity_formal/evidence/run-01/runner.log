@@ -1,0 +1,25 @@
+engine0_remap reached
+engine1_remap reached
+peer_conflict_rejection reached
+duplicate_conflict_rejection reached
+shared_input_alias reached
+ownership_handoff reached
+missing_conflict_gate {'baseline': 'passed', 'missing_conflict_gate': 'passed'}
+wrong_owner_bank {'baseline': 'passed', 'wrong_owner_bank': 'passed'}
+{
+  "status": "passed",
+  "proof": {
+    "exit_code": 0,
+    "wall_seconds": 0.838,
+    "timeout": false,
+    "script_sha256": "beafeceb983924e3ed2f62c1a61d2c1ff8effc8e299956f12196fca65a4cb39e",
+    "log_sha256": "0dc0035fb5ee96f60a84df74e3a09214a4f5db25069b7d1c76bfc5de4282a669",
+    "warnings": [],
+    "kind": "unbounded_temporal_induction_with_base_case",
+    "status": "passed",
+    "base_cases_proven": [
+      1,
+      2
+    ]
+  }
+}

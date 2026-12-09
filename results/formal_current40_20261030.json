@@ -1,0 +1,77 @@
+{
+  "attempt": "attempt-02",
+  "attempt_result_sha256": "b05f77c28e3bd36a60aa8a3828ecb49d658e19b83d8fcc512480f8b6fae4f9d4",
+  "evidence_archive": {
+    "all_members_verified": true,
+    "bytes": 1914605,
+    "files": 886,
+    "path": "results/formal_current40_20261030_evidence.tar.gz",
+    "restored_saved_result_check": "passed",
+    "sha256": "75a8e1d8502f642ebed56b08e1a1b36e6e36f4f3b9e5842560427ead12c8c8db"
+  },
+  "frozen_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "hardware_source_commit": "70a83593471526f08ad9c439b912162fde2e211c",
+  "independent_review": {
+    "evidence_files_checked": 433,
+    "member": "independent-review.json",
+    "scope": "Independent source/script/raw-log/counterexample and edge review; no new solver execution.",
+    "sha256": "edc189d1d1d0e1b881e7a29fd8255e2acbccbcd85a09385a1695d6da6db53e2e",
+    "status": "passed"
+  },
+  "limits": [
+    "Ownership uses actual top and loaders with unconstrained core outputs; it is not an integrated top/core proof.",
+    "Core properties cover sampled binary state transitions; no complete ISA arithmetic or eventual termination claim.",
+    "The inherited 50 ns witness remains at 20 MHz simulation cadence on the new core; it does not validate 40 MHz timing.",
+    "The additive 25 ns witness observes digital operation and expiry but is not SDF or timing signoff.",
+    "No CDC/metastability, analog pad, package, temperature, board or silicon validation.",
+    "The source commit identifies current hardware and inherited inputs. Newly added wrapper and byte checks are bound by their captured file hashes."
+  ],
+  "mutation_control_executions": 12,
+  "mutation_scope": "Includes ownership defects repeated through bounded and induction checkers, not twelve distinct defects.",
+  "new_byte_operation_check": {
+    "classes": 7,
+    "countdown_edges": 256,
+    "countdown_elapsed_ps": 6400000,
+    "counterexample_monitor_enabled": true,
+    "counterexample_watchdog_after": 0,
+    "counterexample_watchdog_before": 2049,
+    "expiry_instruction": "ADD received (0x4600)",
+    "expiry_preempts_instruction": true,
+    "mutation": "ACC immediate improperly disarms watchdog",
+    "witness_clock_period_ps": 25000
+  },
+  "plan_sha256": "94784efe123ac894deca5a6e67f763c4e2e3c994c9b917003dc31f92c9c85187",
+  "preparation_tests": {
+    "log_member": "preparation-tests-final.log",
+    "log_sha256": "c8ae829105f2de03c9f5159c108cce04fce3015f866ad75e39f8185de21e3af4",
+    "passed": 6
+  },
+  "proof_jobs": {
+    "induction": 3,
+    "universal_binary_transition": 7
+  },
+  "protected_inputs_unchanged": true,
+  "recorded_at_utc": "2026-10-30T19:42:57.021799+00:00",
+  "release_scope": "Additive check after the private 40 MHz review release at 70a8359; original release and write-up exports are unchanged.",
+  "retained_failure": {
+    "all_original_attempt_files_retained": true,
+    "attempt": "attempt-01",
+    "byte_rtl_witness": "passed",
+    "error": "Yosys optimized away byte_previous_instruction, causing both new SAT show commands to fail before a proof result.",
+    "inherited_groups": "passed",
+    "kind": "harness observation selection",
+    "repair": "Retain that observational register with keep; no assertion, assumption, time limit, solver command or production change."
+  },
+  "rtl_sha256": {
+    "src/flex_core.v": "ac574a7a398fe23e1d275e266706a111628ce7dc7665e4f739ff42d31acedb39",
+    "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+    "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46"
+  },
+  "schema": "buscraft-current-core-formal-safety-v1",
+  "solver_toolchain": "Reused local Yosys 0.69+75 and Icarus 14.0 development builds; tool hashes and versions retained.",
+  "status": "passed",
+  "witnesses": {
+    "actual_core_rtl": 7,
+    "bounded_routing": 6
+  }
+}

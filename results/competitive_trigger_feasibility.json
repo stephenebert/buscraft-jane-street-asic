@@ -1,0 +1,37 @@
+{
+  "schema": "competitive-trigger-feasibility-v1",
+  "status": "bounded_feasibility_passed",
+  "date_local": "2026-10-03",
+  "comparison_scope": "Actual unchanged public Tempo RTL + assembler, public host loading, four recorded first-read input traces. Not a full coupled driver benchmark.",
+  "conclusion": "No exclusive trigger capability or speed advantage established. Smaller candidate instruction encoding is not a general engineering superiority result.",
+  "report": {
+    "path": "build/competitor-feasibility-01/report.json",
+    "sha256": "0326c564664aa270f7a45ef59848ee70e30c912d3ecb8a4b2499c1832eaf89d3"
+  },
+  "review": {
+    "path": "docs/competitive-trigger-comparison.md",
+    "sha256": "d4314bd94b98250aacb19bdf79cefeda553b3d280938532e4ed9e59bf59ce262"
+  },
+  "competitors": {
+    "tempo": "satyaammu93/jane-street-asic-2026@65e0a742c1f91ac730c137afea5e154287267d67",
+    "loom": "thomasgilbert481/tt_um_loom@fdaa854700d72615ca91ea426a8fd3ba22a669df"
+  },
+  "measured": {
+    "tempo_cases": 4,
+    "tempo_passed": 4,
+    "tempo_clock_hz": 50000000,
+    "tempo_event_latency_ns": [
+      90,
+      95
+    ],
+    "ours_previously_measured_clock_hz": 20000000,
+    "ours_previously_measured_event_latency_ns": [
+      200.001,
+      225.001
+    ],
+    "ours_candidate_instruction_bits": 912,
+    "tempo_candidate_instruction_bits": 1416
+  },
+  "proposed_next_gate_status": "Not implemented or executed. New robust-traffic qualification and equally capable competitor firmware required.",
+  "source_and_evidence_bindings": 31
+}

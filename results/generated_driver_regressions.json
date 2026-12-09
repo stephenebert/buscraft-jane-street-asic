@@ -1,0 +1,1079 @@
+{
+  "scope": "Ordinary product BFS on hand-written finite models with isolated Linux C decisions; no full kernel or physical test generation",
+  "python": "3.9.6",
+  "sources": {
+    "ad7124": {
+      "before": {
+        "commit": "fa6068fb7828b5778cf7d5905c4d8c05e6f231ac",
+        "url": "https://raw.githubusercontent.com/torvalds/linux/fa6068fb7828b5778cf7d5905c4d8c05e6f231ac/drivers/iio/adc/ad_sigma_delta.c",
+        "sha256": "5e65e100d2aa17e4ac1d28986a31a8509aa8772426b7ef59c6c6320d8f5b5190"
+      },
+      "after": {
+        "commit": "a87ef09b1fdf75fdc2d6b386ff23a35589173055",
+        "url": "https://raw.githubusercontent.com/torvalds/linux/a87ef09b1fdf75fdc2d6b386ff23a35589173055/drivers/iio/adc/ad_sigma_delta.c",
+        "sha256": "b4efc10bf7216593c59e41912a9c9fa04e38ac33df2fd36f8f9db5111ddf57f5"
+      }
+    },
+    "mcp23x17": {
+      "fix_commit": "b9b7fb29433b906635231d0a111224efa009198c",
+      "parent_commit": "b445f6237744df5e8d4f56f8733b2108c611220a",
+      "fix_url": "https://github.com/torvalds/linux/commit/b9b7fb29433b906635231d0a111224efa009198c",
+      "sources": {
+        "before_driver": {
+          "commit": "b445f6237744df5e8d4f56f8733b2108c611220a",
+          "source_path": "drivers/pinctrl/pinctrl-mcp23s08.c",
+          "url": "https://raw.githubusercontent.com/torvalds/linux/b445f6237744df5e8d4f56f8733b2108c611220a/drivers/pinctrl/pinctrl-mcp23s08.c",
+          "sha256": "1b5b35140592a43abafd5e2fae164f81049b69ce0cfaf685b579a618354fdd6b",
+          "bytes": 17320
+        },
+        "after_driver": {
+          "commit": "b9b7fb29433b906635231d0a111224efa009198c",
+          "source_path": "drivers/pinctrl/pinctrl-mcp23s08.c",
+          "url": "https://raw.githubusercontent.com/torvalds/linux/b9b7fb29433b906635231d0a111224efa009198c/drivers/pinctrl/pinctrl-mcp23s08.c",
+          "sha256": "2169d84cd90e4c9278962098188886a198b220aad6e74e9ae0cd970e2124c6e3",
+          "bytes": 17322
+        },
+        "regmap": {
+          "commit": "b9b7fb29433b906635231d0a111224efa009198c",
+          "source_path": "drivers/base/regmap/regmap.c",
+          "url": "https://raw.githubusercontent.com/torvalds/linux/b9b7fb29433b906635231d0a111224efa009198c/drivers/base/regmap/regmap.c",
+          "sha256": "6252e7a08cf68ab14601de37aeeb42d01008d13efd12bc6575a6c7647eeb777b",
+          "bytes": 76792
+        },
+        "debugfs": {
+          "commit": "b9b7fb29433b906635231d0a111224efa009198c",
+          "source_path": "drivers/base/regmap/regmap-debugfs.c",
+          "url": "https://raw.githubusercontent.com/torvalds/linux/b9b7fb29433b906635231d0a111224efa009198c/drivers/base/regmap/regmap-debugfs.c",
+          "sha256": "a579c532fc8f453f28b333d9495d5415e0d0463676eed80885a14821a5233251",
+          "bytes": 16980
+        },
+        "header": {
+          "commit": "b9b7fb29433b906635231d0a111224efa009198c",
+          "source_path": "include/linux/regmap.h",
+          "url": "https://raw.githubusercontent.com/torvalds/linux/b9b7fb29433b906635231d0a111224efa009198c/include/linux/regmap.h",
+          "sha256": "2d9471d49798a7b524927f5d0cb878b76cba2b781a09ed7bfd1f783d5b199174",
+          "bytes": 58692
+        }
+      },
+      "extracted_functions": [
+        "regmap_reg_in_range",
+        "regmap_reg_in_ranges",
+        "regmap_check_range_table",
+        "regmap_readable",
+        "regmap_precious",
+        "regmap_printable"
+      ],
+      "register_stride": 2,
+      "value_bits": 16,
+      "max_register": 20,
+      "generated_c_sha256": "484933f6c365ee54b1b381766ddb941e92e30f9f5e7684ce7f5f5e74270c7d75",
+      "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+      "control_registers": [
+        {
+          "register": 0,
+          "before": 1,
+          "after": 1,
+          "debugfs_stride_address": true
+        },
+        {
+          "register": 1,
+          "before": 1,
+          "after": 1,
+          "debugfs_stride_address": false
+        },
+        {
+          "register": 2,
+          "before": 1,
+          "after": 1,
+          "debugfs_stride_address": true
+        },
+        {
+          "register": 3,
+          "before": 1,
+          "after": 1,
+          "debugfs_stride_address": false
+        },
+        {
+          "register": 4,
+          "before": 1,
+          "after": 1,
+          "debugfs_stride_address": true
+        },
+        {
+          "register": 5,
+          "before": 1,
+          "after": 1,
+          "debugfs_stride_address": false
+        },
+        {
+          "register": 6,
+          "before": 1,
+          "after": 1,
+          "debugfs_stride_address": true
+        },
+        {
+          "register": 7,
+          "before": 1,
+          "after": 1,
+          "debugfs_stride_address": false
+        },
+        {
+          "register": 8,
+          "before": 1,
+          "after": 1,
+          "debugfs_stride_address": true
+        },
+        {
+          "register": 9,
+          "before": 1,
+          "after": 1,
+          "debugfs_stride_address": false
+        },
+        {
+          "register": 10,
+          "before": 1,
+          "after": 1,
+          "debugfs_stride_address": true
+        },
+        {
+          "register": 11,
+          "before": 1,
+          "after": 1,
+          "debugfs_stride_address": false
+        },
+        {
+          "register": 12,
+          "before": 1,
+          "after": 1,
+          "debugfs_stride_address": true
+        },
+        {
+          "register": 13,
+          "before": 1,
+          "after": 1,
+          "debugfs_stride_address": false
+        },
+        {
+          "register": 14,
+          "before": 1,
+          "after": 1,
+          "debugfs_stride_address": true
+        },
+        {
+          "register": 15,
+          "before": 1,
+          "after": 1,
+          "debugfs_stride_address": false
+        },
+        {
+          "register": 16,
+          "before": 1,
+          "after": 0,
+          "debugfs_stride_address": true
+        },
+        {
+          "register": 17,
+          "before": 1,
+          "after": 0,
+          "debugfs_stride_address": false
+        },
+        {
+          "register": 18,
+          "before": 0,
+          "after": 0,
+          "debugfs_stride_address": true
+        },
+        {
+          "register": 19,
+          "before": 1,
+          "after": 1,
+          "debugfs_stride_address": false
+        },
+        {
+          "register": 20,
+          "before": 1,
+          "after": 1,
+          "debugfs_stride_address": true
+        },
+        {
+          "register": 21,
+          "before": 0,
+          "after": 0,
+          "debugfs_stride_address": false
+        }
+      ],
+      "limits": [
+        "Executes access predicates and changed declarations, not a debugfs read or Linux kernel.",
+        "Minimal type layouts; bus-read presence stub is never invoked.",
+        "No alternate callbacks, write-only format, or out-of-range cached values.",
+        "No register-read side effects are implemented here; caller models device state.",
+        "Odd-address predicate controls are not stride-two debugfs transactions."
+      ]
+    }
+  },
+  "small_adc_oracle_cases": 1020,
+  "models": {
+    "ad7124": {
+      "search": {
+        "actions": [
+          "bit_0",
+          "bit_0",
+          "bit_0",
+          "bit_0",
+          "bit_0",
+          "bit_0",
+          "bit_0",
+          "bit_0",
+          "bit_0",
+          "bit_0",
+          "bit_0",
+          "bit_0",
+          "bit_0",
+          "bit_0",
+          "bit_0",
+          "bit_0",
+          "bit_0",
+          "bit_0",
+          "bit_0",
+          "bit_0",
+          "bit_0",
+          "bit_0",
+          "bit_1",
+          "bit_0",
+          "finish_read",
+          "enable_irq",
+          "conversion_ready"
+        ],
+        "states": 101,
+        "edges": 191,
+        "exhausted": false,
+        "generated_payload_hex": "000002"
+      },
+      "replay": {
+        "old_fails": true,
+        "fixed_succeeds": true,
+        "trace": [
+          {
+            "action": "bit_0",
+            "before_fix": {
+              "bits": 1,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 1,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "bit_0",
+            "before_fix": {
+              "bits": 2,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 2,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "bit_0",
+            "before_fix": {
+              "bits": 3,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 3,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "bit_0",
+            "before_fix": {
+              "bits": 4,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 4,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "bit_0",
+            "before_fix": {
+              "bits": 5,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 5,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "bit_0",
+            "before_fix": {
+              "bits": 6,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 6,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "bit_0",
+            "before_fix": {
+              "bits": 7,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 7,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "bit_0",
+            "before_fix": {
+              "bits": 8,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 8,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "bit_0",
+            "before_fix": {
+              "bits": 9,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 9,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "bit_0",
+            "before_fix": {
+              "bits": 10,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 10,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "bit_0",
+            "before_fix": {
+              "bits": 11,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 11,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "bit_0",
+            "before_fix": {
+              "bits": 12,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 12,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "bit_0",
+            "before_fix": {
+              "bits": 13,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 13,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "bit_0",
+            "before_fix": {
+              "bits": 14,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 14,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "bit_0",
+            "before_fix": {
+              "bits": 15,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 15,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "bit_0",
+            "before_fix": {
+              "bits": 16,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 16,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "bit_0",
+            "before_fix": {
+              "bits": 17,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 17,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "bit_0",
+            "before_fix": {
+              "bits": 18,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 18,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "bit_0",
+            "before_fix": {
+              "bits": 19,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 19,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "bit_0",
+            "before_fix": {
+              "bits": 20,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 20,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "bit_0",
+            "before_fix": {
+              "bits": 21,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 21,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "bit_0",
+            "before_fix": {
+              "bits": 22,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 22,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "bit_1",
+            "before_fix": {
+              "bits": 23,
+              "line": 1,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 23,
+              "line": 1,
+              "pending": false,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "bit_0",
+            "before_fix": {
+              "bits": 24,
+              "line": 0,
+              "pending": true,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 24,
+              "line": 0,
+              "pending": true,
+              "enabled": false,
+              "finished": false,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "finish_read",
+            "before_fix": {
+              "bits": 24,
+              "line": 1,
+              "pending": true,
+              "enabled": false,
+              "finished": true,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 24,
+              "line": 1,
+              "pending": true,
+              "enabled": false,
+              "finished": true,
+              "unmasked": false,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "enable_irq",
+            "before_fix": {
+              "bits": 24,
+              "line": 1,
+              "pending": false,
+              "enabled": false,
+              "finished": true,
+              "unmasked": true,
+              "ready": false,
+              "bad": true,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 24,
+              "line": 1,
+              "pending": false,
+              "enabled": true,
+              "finished": true,
+              "unmasked": true,
+              "ready": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "conversion_ready",
+            "before_fix": {
+              "bits": 24,
+              "line": 0,
+              "pending": true,
+              "enabled": false,
+              "finished": true,
+              "unmasked": true,
+              "ready": true,
+              "bad": true,
+              "delivered": false
+            },
+            "after_fix": {
+              "bits": 24,
+              "line": 0,
+              "pending": false,
+              "enabled": false,
+              "finished": true,
+              "unmasked": true,
+              "ready": true,
+              "bad": false,
+              "delivered": true
+            }
+          }
+        ]
+      },
+      "action_roles": {
+        "bit_0/bit_1": "Peripheral supplies data when the host clocks the read.",
+        "finish_read": "Assumed completed host read and settled data-to-ready transition.",
+        "enable_irq": "Internal host action; peripheral cannot command or directly observe it.",
+        "conversion_ready": "Peripheral-controlled event with an assumed order relative to enable_irq."
+      },
+      "peripheral_only_physical_replay_established": false,
+      "controls": {
+        "original_vs_itself": {
+          "actions": null,
+          "states": 101,
+          "edges": 191,
+          "exhausted": true
+        },
+        "fixed_vs_itself": {
+          "actions": null,
+          "states": 99,
+          "edges": 190,
+          "exhausted": true
+        },
+        "separate_ready": {
+          "actions": null,
+          "states": 29,
+          "edges": 53,
+          "exhausted": true
+        },
+        "drop_masked_edges": {
+          "actions": null,
+          "states": 54,
+          "edges": 100,
+          "exhausted": true
+        }
+      },
+      "random_baseline": {
+        "seed_count": 100,
+        "successful_seeds": 100,
+        "attempt_limit": 100,
+        "action_limit_per_attempt": 40,
+        "median_attempts_when_found": 1.0,
+        "maximum_attempts_when_found": 8
+      }
+    },
+    "mcp23x17": {
+      "search": {
+        "actions": [
+          "input_event",
+          "debug_dump",
+          "service_irq"
+        ],
+        "states": 6,
+        "edges": 7,
+        "exhausted": false
+      },
+      "replay": {
+        "old_fails": true,
+        "fixed_succeeds": true,
+        "trace": [
+          {
+            "action": "input_event",
+            "before_fix": {
+              "injected": true,
+              "pending": true,
+              "serviced": false,
+              "bad": false,
+              "delivered": false
+            },
+            "after_fix": {
+              "injected": true,
+              "pending": true,
+              "serviced": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "debug_dump",
+            "before_fix": {
+              "injected": true,
+              "pending": false,
+              "serviced": false,
+              "bad": true,
+              "delivered": false
+            },
+            "after_fix": {
+              "injected": true,
+              "pending": true,
+              "serviced": false,
+              "bad": false,
+              "delivered": false
+            }
+          },
+          {
+            "action": "service_irq",
+            "before_fix": {
+              "injected": true,
+              "pending": false,
+              "serviced": true,
+              "bad": true,
+              "delivered": false
+            },
+            "after_fix": {
+              "injected": true,
+              "pending": false,
+              "serviced": true,
+              "bad": false,
+              "delivered": true
+            }
+          }
+        ]
+      },
+      "action_roles": {
+        "input_event": "Configured peripheral input change, controllable by a test fixture.",
+        "debug_dump": "Host harness must request a debugfs register dump.",
+        "service_irq": "Abstract host service opportunity, requiring a scheduling assumption."
+      },
+      "peripheral_only_physical_replay_established": false,
+      "controls": {
+        "original_vs_itself": {
+          "actions": null,
+          "states": 6,
+          "edges": 7,
+          "exhausted": true
+        },
+        "fixed_vs_itself": {
+          "actions": null,
+          "states": 4,
+          "edges": 5,
+          "exhausted": true
+        },
+        "omit_read_clear": {
+          "actions": null,
+          "states": 4,
+          "edges": 5,
+          "exhausted": true
+        }
+      },
+      "random_baseline": {
+        "seed_count": 100,
+        "successful_seeds": 100,
+        "attempt_limit": 100,
+        "action_limit_per_attempt": 40,
+        "median_attempts_when_found": 3.0,
+        "maximum_attempts_when_found": 17
+      }
+    }
+  }
+}

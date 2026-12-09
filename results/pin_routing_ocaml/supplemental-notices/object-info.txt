@@ -1,0 +1,656 @@
+File build/routing-ocaml-agent-e0-01/client/qualify-trigger
+Imported units:
+	c4cde91b0b64caab1365f4e56b7cdfa6	UnixLabels
+	d81af7730241956ddaf1c2d19ed2cb1c	Unix
+	ce0a82b3a958148a104b0dd12a28a609	Trigger
+	--------------------------------	Stdlib__Weak
+	--------------------------------	Stdlib__Unit
+	c0dde02a556a6d79e363ad365d165d57	Stdlib__Uchar
+	7726a14ce36f5c6c3abb04975cec748b	Stdlib__Sys
+	--------------------------------	Stdlib__StringLabels
+	4933e1d855f54bfed0231b038f0dbb87	Stdlib__String
+	--------------------------------	Stdlib__Stream
+	--------------------------------	Stdlib__StdLabels
+	--------------------------------	Stdlib__Stack
+	--------------------------------	Stdlib__Set
+	b63511032211eae4b567ba313cd72962	Stdlib__Seq
+	--------------------------------	Stdlib__Scanf
+	--------------------------------	Stdlib__Result
+	81e43bab9bd47bab804eb6e582306de1	Stdlib__Random
+	--------------------------------	Stdlib__Queue
+	bc8af6214197dc8f40eaa738a4cd6a28	Stdlib__Printf
+	ae914d0568e8b6e482a66bbd62a4432f	Stdlib__Printexc
+	--------------------------------	Stdlib__Pervasives
+	--------------------------------	Stdlib__Parsing
+	--------------------------------	Stdlib__Out_channel
+	121a6090f31f70c9d5bfa04e995b96ba	Stdlib__Option
+	--------------------------------	Stdlib__Oo
+	25794d29f7f4018768ea900e331a2bf3	Stdlib__Obj
+	989149bf8f2ce1a89fecbc3f5f40f52c	Stdlib__Nativeint
+	--------------------------------	Stdlib__MoreLabels
+	--------------------------------	Stdlib__Marshal
+	--------------------------------	Stdlib__Map
+	--------------------------------	Stdlib__ListLabels
+	ee222542f6f8195441543b8b399b64b9	Stdlib__List
+	--------------------------------	Stdlib__Lexing
+	01430d340c028322c7247031a874e355	Stdlib__Lazy
+	0fa5587c47baf16a06837c7dedfc2518	Stdlib__Int64
+	a71ea5238030770647165f659f80b1ab	Stdlib__Int32
+	9ce5bca90faa4722bb0d4655ac2e9836	Stdlib__Int
+	--------------------------------	Stdlib__In_channel
+	34c0fdd524bf2a75e4d5af64a6d34401	Stdlib__Hashtbl
+	--------------------------------	Stdlib__Genlex
+	--------------------------------	Stdlib__Gc
+	115c0563d80d54e1e845b108f10caa33	Stdlib__Fun
+	--------------------------------	Stdlib__Format
+	--------------------------------	Stdlib__Float
+	3bcff250dd30a0e620fa7546882aaadf	Stdlib__Filename
+	--------------------------------	Stdlib__Ephemeron
+	26845df28d19584687a38a1ab814c3f9	Stdlib__Either
+	61f6495d3274a42a78a63425ef892290	Stdlib__Digest
+	4555217c759e89d65daa8f682eb09b35	Stdlib__Complex
+	62afe57b49defcc078960a68b9efbbee	Stdlib__Char
+	fe29a598e1902f0b901e88a9865c26ef	Stdlib__Callback
+	--------------------------------	Stdlib__BytesLabels
+	3d02c33317c0108c61e7a5eefa37519a	Stdlib__Bytes
+	4b09c9a6d0622bbf5a3829234b481822	Stdlib__Buffer
+	--------------------------------	Stdlib__Bool
+	994a14f10d5ae081663b52b790ee11d3	Stdlib__Bigarray
+	c0d7592b8a5f01f280cb58b20a0316d2	Stdlib__Atomic
+	--------------------------------	Stdlib__ArrayLabels
+	622d88fad859d0d0f019e691fc4fa865	Stdlib__Array
+	04b768df3893b886dc494cea56b4aa5f	Stdlib__Arg
+	79b0e9d3b6f7fed07eb3cc2abb961b91	Stdlib
+	f2258b20d01bb253d1fc3fbb997fdac8	Std_exit
+	3689b2aaf674b2154d38c186faa5b2c0	Example
+	5365fec4a58da3e2d8fa2186f77d9be4	CamlinternalLazy
+	8f8f634558798ee408df3c50a5539b15	CamlinternalFormatBasics
+	c76629fe4a4e158eabd491fddb9e1fc3	CamlinternalFormat
+	2127400fd7211dedaa77f2f8e59a6b0a	CamlinternalAtomic
+Used DLLs:
+	dllunix
+Primitives used:
+	unix_read
+	unix_write
+	unix_single_write
+	caml_unix_map_file_bytecode
+	unix_recv
+	unix_recvfrom
+	unix_send
+	unix_sendto
+	unix_setsockopt
+	unix_getsockopt
+	unix_getaddrinfo
+	unix_getnameinfo
+	unix_spawn
+	unix_setsid
+	unix_tcflow
+	unix_tcflush
+	unix_tcdrain
+	unix_tcsendbreak
+	unix_tcsetattr
+	unix_tcgetattr
+	unix_getservbyport
+	unix_getservbyname
+	unix_getprotobynumber
+	unix_getprotobyname
+	unix_gethostbyaddr
+	unix_gethostbyname
+	unix_gethostname
+	unix_getpeername
+	unix_getsockname
+	unix_shutdown
+	unix_listen
+	unix_connect
+	unix_bind
+	unix_socketpair
+	unix_socket
+	unix_string_of_inet_addr
+	unix_inet_addr_of_string
+	unix_getgrgid
+	unix_getpwuid
+	unix_getgrnam
+	unix_getpwnam
+	unix_getlogin
+	unix_initgroups
+	unix_setgroups
+	unix_getgroups
+	unix_setgid
+	unix_getegid
+	unix_getgid
+	unix_setuid
+	unix_geteuid
+	unix_getuid
+	unix_setitimer
+	unix_getitimer
+	unix_utimes
+	unix_times
+	unix_sleep
+	unix_alarm
+	unix_mktime
+	unix_localtime
+	unix_gmtime
+	unix_gettimeofday
+	unix_time
+	unix_sigsuspend
+	unix_sigpending
+	unix_sigprocmask
+	unix_kill
+	unix_lockf
+	unix_select
+	unix_readlink
+	unix_has_symlink
+	unix_symlink
+	unix_mkfifo
+	unix_pipe
+	unix_closedir
+	unix_rewinddir
+	unix_readdir
+	unix_opendir
+	unix_chroot
+	unix_getcwd
+	unix_chdir
+	unix_rmdir
+	unix_mkdir
+	unix_clear_close_on_exec
+	unix_set_close_on_exec
+	unix_clear_nonblock
+	unix_set_nonblock
+	unix_dup2
+	unix_dup
+	unix_access
+	unix_umask
+	unix_fchown
+	unix_chown
+	unix_fchmod
+	unix_chmod
+	unix_realpath
+	unix_link
+	unix_rename
+	unix_unlink
+	unix_fstat_64
+	unix_lstat_64
+	unix_stat_64
+	unix_ftruncate_64
+	unix_truncate_64
+	unix_lseek_64
+	unix_isatty
+	unix_fstat
+	unix_lstat
+	unix_stat
+	unix_ftruncate
+	unix_truncate
+	unix_lseek
+	unix_outchannel_of_filedescr
+	unix_inchannel_of_filedescr
+	unix_fsync
+	unix_close
+	unix_open
+	unix_nice
+	unix_getppid
+	unix_getpid
+	unix_exit
+	unix_wait
+	unix_fork
+	unix_execvpe
+	unix_execvp
+	unix_execve
+	unix_execv
+	unix_putenv
+	unix_environment_unsafe
+	unix_environment
+	unix_error_message
+	unix_accept
+	unix_waitpid
+	caml_weak_set
+	caml_weak_get_copy
+	caml_weak_get
+	caml_weak_create
+	caml_weak_check
+	caml_weak_blit
+	caml_update_dummy
+	caml_trunc_float
+	caml_terminfo_rows
+	caml_tanh_float
+	caml_tan_float
+	caml_sys_unsafe_getenv
+	caml_sys_time_include_children
+	caml_sys_time
+	caml_sys_system_command
+	caml_sys_rmdir
+	caml_sys_rename
+	caml_sys_remove
+	caml_sys_read_directory
+	caml_sys_random_seed
+	caml_sys_open
+	caml_sys_modify_argv
+	caml_sys_mkdir
+	caml_sys_isatty
+	caml_sys_is_directory
+	caml_sys_getenv
+	caml_sys_getcwd
+	caml_sys_get_config
+	caml_sys_get_argv
+	caml_sys_file_exists
+	caml_sys_exit
+	caml_sys_executable_name
+	caml_sys_const_word_size
+	caml_sys_const_ostype_win32
+	caml_sys_const_ostype_unix
+	caml_sys_const_ostype_cygwin
+	caml_sys_const_naked_pointers_checked
+	caml_sys_const_max_wosize
+	caml_sys_const_int_size
+	caml_sys_const_big_endian
+	caml_sys_const_backend_type
+	caml_sys_close
+	caml_sys_chdir
+	caml_sys_argv
+	caml_sub_float
+	caml_string_set
+	caml_string_of_bytes
+	caml_string_notequal
+	caml_string_lessthan
+	caml_string_lessequal
+	caml_string_greaterthan
+	caml_string_greaterequal
+	caml_string_get64
+	caml_string_get32
+	caml_string_get16
+	caml_string_get
+	caml_string_equal
+	caml_string_compare
+	caml_static_release_bytecode
+	caml_sqrt_float
+	caml_sinh_float
+	caml_sin_float
+	caml_signbit_float
+	caml_signbit
+	caml_set_parser_trace
+	caml_set_oo_id
+	caml_runtime_variant
+	caml_runtime_parameters
+	caml_round_float
+	caml_restore_raw_backtrace
+	caml_reset_afl_instrumentation
+	caml_reify_bytecode
+	caml_register_named_value
+	caml_record_backtrace
+	caml_realloc_global
+	caml_raw_backtrace_slot
+	caml_raw_backtrace_next_slot
+	caml_raw_backtrace_length
+	caml_power_float
+	caml_parse_engine
+	caml_output_value_to_string
+	caml_output_value_to_bytes
+	caml_output_value_to_buffer
+	caml_output_value
+	caml_obj_with_tag
+	caml_obj_truncate
+	caml_obj_tag
+	caml_obj_set_tag
+	caml_obj_set_raw_field
+	caml_obj_reachable_words
+	caml_obj_raw_field
+	caml_obj_make_forward
+	caml_obj_dup
+	caml_obj_block
+	caml_obj_add_offset
+	caml_notequal
+	caml_nextafter_float
+	caml_new_lex_engine
+	caml_neq_float
+	caml_neg_float
+	caml_nativeint_xor
+	caml_nativeint_to_int32
+	caml_nativeint_to_int
+	caml_nativeint_to_float
+	caml_nativeint_sub
+	caml_nativeint_shift_right_unsigned
+	caml_nativeint_shift_right
+	caml_nativeint_shift_left
+	caml_nativeint_or
+	caml_nativeint_of_string
+	caml_nativeint_of_int32
+	caml_nativeint_of_int
+	caml_nativeint_of_float
+	caml_nativeint_neg
+	caml_nativeint_mul
+	caml_nativeint_mod
+	caml_nativeint_format
+	caml_nativeint_div
+	caml_nativeint_compare
+	caml_nativeint_bswap
+	caml_nativeint_and
+	caml_nativeint_add
+	caml_mul_float
+	caml_modf_float
+	caml_ml_string_length
+	caml_ml_set_channel_name
+	caml_ml_set_buffered
+	caml_ml_set_binary_mode
+	caml_ml_seek_out_64
+	caml_ml_seek_out
+	caml_ml_seek_in_64
+	caml_ml_seek_in
+	caml_ml_runtime_warnings_enabled
+	caml_ml_pos_out_64
+	caml_ml_pos_out
+	caml_ml_pos_in_64
+	caml_ml_pos_in
+	caml_ml_output_int
+	caml_ml_output_char
+	caml_ml_output_bytes
+	caml_ml_output
+	caml_ml_out_channels_list
+	caml_ml_open_descriptor_out
+	caml_ml_open_descriptor_in
+	caml_ml_is_buffered
+	caml_ml_input_scan_line
+	caml_ml_input_int
+	caml_ml_input_char
+	caml_ml_input
+	caml_ml_flush
+	caml_ml_enable_runtime_warnings
+	caml_ml_debug_info_status
+	caml_ml_close_channel
+	caml_ml_channel_size_64
+	caml_ml_channel_size
+	caml_ml_bytes_length
+	caml_memprof_stop
+	caml_memprof_start
+	caml_md5_string
+	caml_md5_chan
+	caml_marshal_data_size
+	caml_make_vect
+	caml_make_float_vect
+	caml_make_array
+	caml_lt_float
+	caml_log_float
+	caml_log2_float
+	caml_log1p_float
+	caml_log10_float
+	caml_lex_engine
+	caml_lessthan
+	caml_lessequal
+	caml_le_float
+	caml_ldexp_float
+	caml_lazy_make_forward
+	caml_invoke_traced_function
+	caml_int_of_string
+	caml_int_of_float
+	caml_int_compare
+	caml_int_as_pointer
+	caml_int64_xor_native
+	caml_int64_xor
+	caml_int64_to_nativeint
+	caml_int64_to_int32
+	caml_int64_to_int
+	caml_int64_to_float
+	caml_int64_sub_native
+	caml_int64_sub
+	caml_int64_shift_right_unsigned
+	caml_int64_shift_right
+	caml_int64_shift_left
+	caml_int64_or_native
+	caml_int64_or
+	caml_int64_of_string
+	caml_int64_of_nativeint
+	caml_int64_of_int32
+	caml_int64_of_int
+	caml_int64_of_float
+	caml_int64_neg_native
+	caml_int64_neg
+	caml_int64_mul_native
+	caml_int64_mul
+	caml_int64_mod_native
+	caml_int64_mod
+	caml_int64_format
+	caml_int64_float_of_bits
+	caml_int64_div_native
+	caml_int64_div
+	caml_int64_compare
+	caml_int64_bswap
+	caml_int64_bits_of_float
+	caml_int64_and_native
+	caml_int64_and
+	caml_int64_add_native
+	caml_int64_add
+	caml_int32_xor
+	caml_int32_to_int
+	caml_int32_to_float
+	caml_int32_sub
+	caml_int32_shift_right_unsigned
+	caml_int32_shift_right
+	caml_int32_shift_left
+	caml_int32_or
+	caml_int32_of_string
+	caml_int32_of_int
+	caml_int32_of_float
+	caml_int32_neg
+	caml_int32_mul
+	caml_int32_mod
+	caml_int32_format
+	caml_int32_float_of_bits
+	caml_int32_div
+	caml_int32_compare
+	caml_int32_bswap
+	caml_int32_bits_of_float
+	caml_int32_and
+	caml_int32_add
+	caml_install_signal_handler
+	caml_input_value_from_bytes
+	caml_input_value
+	caml_hypot_float
+	caml_hexstring_of_float
+	caml_hash
+	caml_gt_float
+	caml_greaterthan
+	caml_greaterequal
+	caml_get_section_table
+	caml_get_public_method
+	caml_get_minor_free
+	caml_get_major_credit
+	caml_get_major_bucket
+	caml_get_global_data
+	caml_get_exception_raw_backtrace
+	caml_get_exception_backtrace
+	caml_get_current_environment
+	caml_get_current_callstack
+	caml_ge_float
+	caml_gc_stat
+	caml_gc_set
+	caml_gc_quick_stat
+	caml_gc_minor_words
+	caml_gc_minor
+	caml_gc_major_slice
+	caml_gc_major
+	caml_gc_huge_fallback_count
+	caml_gc_get
+	caml_gc_full_major
+	caml_gc_counters
+	caml_gc_compaction
+	caml_frexp_float
+	caml_fresh_oo_id
+	caml_format_int
+	caml_format_float
+	caml_fmod_float
+	caml_fma_float
+	caml_floor_float
+	caml_floatarray_unsafe_set
+	caml_floatarray_unsafe_get
+	caml_floatarray_set
+	caml_floatarray_get
+	caml_floatarray_create
+	caml_floatarray_blit
+	caml_float_of_string
+	caml_float_of_int
+	caml_float_compare
+	caml_final_release
+	caml_final_register_called_without_value
+	caml_final_register
+	caml_fill_string
+	caml_fill_bytes
+	caml_expm1_float
+	caml_exp_float
+	caml_exp2_float
+	caml_eventlog_resume
+	caml_eventlog_pause
+	caml_erfc_float
+	caml_erf_float
+	caml_equal
+	caml_eq_float
+	caml_ephe_unset_key
+	caml_ephe_unset_data
+	caml_ephe_set_key
+	caml_ephe_set_data
+	caml_ephe_get_key_copy
+	caml_ephe_get_key
+	caml_ephe_get_data_copy
+	caml_ephe_get_data
+	caml_ephe_create
+	caml_ephe_check_key
+	caml_ephe_check_data
+	caml_ephe_blit_key
+	caml_ephe_blit_data
+	caml_ensure_stack_capacity
+	caml_dynlink_open_lib
+	caml_dynlink_lookup_symbol
+	caml_dynlink_get_current_libs
+	caml_dynlink_close_lib
+	caml_dynlink_add_primitive
+	caml_div_float
+	caml_create_string
+	caml_create_bytes
+	caml_cosh_float
+	caml_cos_float
+	caml_copysign_float
+	caml_convert_raw_backtrace_slot
+	caml_convert_raw_backtrace
+	caml_compare
+	caml_classify_float
+	caml_channel_descriptor
+	caml_ceil_float
+	caml_cbrt_float
+	caml_bytes_set64
+	caml_bytes_set32
+	caml_bytes_set16
+	caml_bytes_set
+	caml_bytes_of_string
+	caml_bytes_notequal
+	caml_bytes_lessthan
+	caml_bytes_lessequal
+	caml_bytes_greaterthan
+	caml_bytes_greaterequal
+	caml_bytes_get64
+	caml_bytes_get32
+	caml_bytes_get16
+	caml_bytes_get
+	caml_bytes_equal
+	caml_bytes_compare
+	caml_bswap16
+	caml_blit_string
+	caml_blit_bytes
+	caml_backtrace_status
+	caml_ba_uint8_set64
+	caml_ba_uint8_set32
+	caml_ba_uint8_set16
+	caml_ba_uint8_get64
+	caml_ba_uint8_get32
+	caml_ba_uint8_get16
+	caml_ba_sub
+	caml_ba_slice
+	caml_ba_set_generic
+	caml_ba_set_3
+	caml_ba_set_2
+	caml_ba_set_1
+	caml_ba_reshape
+	caml_ba_num_dims
+	caml_ba_layout
+	caml_ba_kind
+	caml_ba_get_generic
+	caml_ba_get_3
+	caml_ba_get_2
+	caml_ba_get_1
+	caml_ba_fill
+	caml_ba_dim_3
+	caml_ba_dim_2
+	caml_ba_dim_1
+	caml_ba_dim
+	caml_ba_create
+	caml_ba_change_layout
+	caml_ba_blit
+	caml_atanh_float
+	caml_atan_float
+	caml_atan2_float
+	caml_asinh_float
+	caml_asin_float
+	caml_array_unsafe_set
+	caml_array_unsafe_get
+	caml_array_sub
+	caml_array_set_addr
+	caml_array_set
+	caml_array_get_addr
+	caml_array_get
+	caml_array_fill
+	caml_array_concat
+	caml_array_blit
+	caml_array_append
+	caml_alloc_dummy_infix
+	caml_alloc_dummy_function
+	caml_alloc_dummy_float
+	caml_alloc_dummy
+	caml_add_float
+	caml_acosh_float
+	caml_acos_float
+	caml_abs_float
+Globals defined:
+	Match_failure
+	Out_of_memory
+	Invalid_argument
+	Failure
+	Not_found
+	Sys_error
+	End_of_file
+	Division_by_zero
+	Stack_overflow
+	Sys_blocked_io
+	Assert_failure
+	Undefined_recursive_module
+	CamlinternalAtomic
+	CamlinternalFormat
+	CamlinternalFormatBasics
+	CamlinternalLazy
+	Example
+	Std_exit
+	Stdlib
+	Stdlib__Arg
+	Stdlib__Array
+	Stdlib__Atomic
+	Stdlib__Buffer
+	Stdlib__Bytes
+	Stdlib__Callback
+	Stdlib__Char
+	Stdlib__Digest
+	Stdlib__Filename
+	Stdlib__Fun
+	Stdlib__Hashtbl
+	Stdlib__Int
+	Stdlib__Int32
+	Stdlib__Int64
+	Stdlib__Lazy
+	Stdlib__List
+	Stdlib__Nativeint
+	Stdlib__Obj
+	Stdlib__Option
+	Stdlib__Printexc
+	Stdlib__Printf
+	Stdlib__Random
+	Stdlib__Seq
+	Stdlib__String
+	Stdlib__Sys
+	Stdlib__Uchar
+	Trigger
+	Unix
+	UnixLabels

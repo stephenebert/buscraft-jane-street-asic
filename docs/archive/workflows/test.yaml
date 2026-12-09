@@ -1,0 +1,100 @@
+# Adapted from the official Tiny Tapeout template; runs only repository tests.
+name: test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  frozen_128_word_regression:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout frozen 128-word reviewer sources
+        uses: actions/checkout@v6
+        with:
+          ref: 5a4f91812a8709fe7eb7ea2cf94e21f6b89cf942
+      - name: Install Icarus Verilog
+        run: sudo apt-get update && sudo apt-get install -y iverilog
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Install test dependencies
+        run: pip install -r test/requirements.txt
+      - name: Test firmware and validation tools
+        run: python -m pytest -q test/test_uart_program.py test/test_protocol_program.py test/test_physical_reports.py test/test_pin_values.py test/test_gate_timing.py
+      - name: Test reviewer acceptance gates
+        run: python -m pytest -q test/test_capability_runner.py test/test_uart_ft232r_runner.py test/test_reviewer_runner.py test/test_at24_driver_source.py test/test_eeprom_viewer_identity.py
+      - name: Check submission and release evidence rejection controls
+        run: python -B -m pytest -q test/test_build4_binding.py test/test_buscraft_build_binding.py test/test_routing_submission_binding.py test/test_package_routing_release.py
+      - name: Check HX711 alarm capture completeness
+        run: python -B -m pytest -q test/test_hx711_capture_end.py
+      - name: Check full-suite XML gates and Linux fixture error replies
+        run: python -m pytest -q test/test_build_clock.py test/test_rtl_test_results.py test/test_linux_fixture_reply.py
+      - name: Check recipe source preflight
+        run: python -m pytest -q test/test_recipe_source_preflight.py test/test_recipe_portable.py
+      - name: Check assembler and retained-evidence acceptance boundaries
+        run: python -m pytest -q test/test_assembler_guards.py test/test_firmware_validation.py test/test_flex_timing_profile.py test/test_recipe_reviewer.py test/test_supplement_evidence_guards.py test/test_spi_routed_source_binding.py test/test_optimized_evidence_guards.py test/test_tooling_review_controls.py test/test_submission_index_hardware_limits.py test/test_submission_index_checker_followup.py test/test_evidence_source_policy.py
+      - name: Check STOP and CLEAR loader staging through public pins
+        run: python -B experiments/loader_contract/run.py --output build/loader-contract
+      - name: Run frozen 128-word RTL tests
+        working-directory: test
+        run: |
+          make clean
+          make HARDWARE_PROFILE=flex-v3
+          python ../tools/check_rtl_test_results.py results.xml --profile flex-v3
+          mkdir -p output
+          cp results.xml output/flex-v3-results.xml
+          cp tb.vcd output/flex-v3.vcd
+      - name: Run retained legacy RTL tests
+        working-directory: test
+        run: |
+          make HARDWARE_PROFILE=legacy-v1 SIM_BUILD=sim_build/legacy COCOTB_RESULTS_FILE=output/legacy-v1-results.xml
+          python ../tools/check_rtl_test_results.py output/legacy-v1-results.xml --profile legacy-v1
+          cp tb.vcd output/legacy-v1.vcd
+      - name: Check retained legacy stopped-clock reset contract
+        run: python tools/check_reset_interface.py --output build/reset-interface
+      - name: Upload waveforms and results
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: test-results
+          path: |
+            test/tb.fst
+            test/tb.vcd
+            test/results.xml
+            test/output/*
+            build/reset-interface/**
+
+  submission:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Install simulation tools
+        run: |
+          sudo apt-get update && sudo apt-get install -y iverilog
+          pip install -r test/requirements.txt
+      - name: Test the 50 MHz submission through its public pins
+        run: |
+          make -C test
+          python3 -B tools/check_rtl_test_results.py test/results.xml --profile flex-quad-wide-v1
+          bash experiments/build7/test.sh
+          bash experiments/build7/readback.sh
+          bash experiments/build7/boundaries.sh
+          python3 -B experiments/build7/mutations.py
+          python3 -B -m experiments.build7.words build/word-check
+          PYTHONPATH=test:. python3 -B -m unittest test_program_upload test_protocol_program test_edge_identity test_build_clock test_quad_firmware test_clock_profiles
+          python3 -B -m pytest -q test/test_rtl_test_results.py
+      - name: Check concurrent buses, Modbus recovery and PS/2 parity
+        run: |
+          python3 -B -m examples.build7.bridge.run --out build/bridge
+          python3 -B -m examples.build7.buses.run --schedule all --out build/buses
+          python3 -B -m examples.build7.run --mhz 50 --counter-only --out build/modbus
+          python3 -B demo/ps2-quickstart/run.py --byte 0xA5
+          python3 -B demo/ps2-quickstart/run.py --byte 0xA5 --bad-parity

@@ -1,0 +1,958 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "scope": "Executable shared-ACK trigger receipt plus rejected symbolic startup/read integration",
+  "executable": {
+    "words": 57,
+    "capacity_words": 64,
+    "labels": {
+      "start": 1,
+      "address": 6,
+      "address_bit": 7,
+      "address_valid": 14,
+      "pointer": 15,
+      "pointer_bit": 16,
+      "pointer_valid": 23,
+      "high": 24,
+      "high_bit": 25,
+      "high_valid": 32,
+      "low": 33,
+      "low_bit": 34,
+      "low_valid": 41,
+      "ack": 41
+    },
+    "hex_words": [
+      "1000",
+      "8004",
+      "8005",
+      "8000",
+      "c146",
+      "3001",
+      "6008",
+      "8001",
+      "8005",
+      "9000",
+      "7007",
+      "a090",
+      "300e",
+      "0001",
+      "3029",
+      "6008",
+      "8001",
+      "8005",
+      "9000",
+      "7010",
+      "a001",
+      "3017",
+      "0001",
+      "3029",
+      "6008",
+      "8001",
+      "8005",
+      "9000",
+      "7019",
+      "a00c",
+      "3020",
+      "0001",
+      "3029",
+      "6008",
+      "8001",
+      "8005",
+      "9000",
+      "7022",
+      "a004",
+      "3029",
+      "0001",
+      "8001",
+      "f00c",
+      "8005",
+      "8001",
+      "f008",
+      "a090",
+      "300f",
+      "a001",
+      "3018",
+      "a00c",
+      "3021",
+      "8001",
+      "8000",
+      "8005",
+      "8004",
+      "0000"
+    ],
+    "behavior": "Checks address48/write, pointer1, configuration0c04 in order; ACKs; observes STOP; halts released.",
+    "omissions": "No register mutation, READY update, timer, or subsequent reads; no early-STOP recovery."
+  },
+  "positive_cases": {
+    "cases": 8,
+    "results": [
+      {
+        "phase_units": 0,
+        "half_clocks": 26,
+        "stall_clocks": 0,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 57,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 4,
+          "sample_failures": [],
+          "read_word": null,
+          "read_bits": 0,
+          "final_rx": 4,
+          "visited_words": 52,
+          "examined_core_clocks": 2083,
+          "stalls": []
+        }
+      },
+      {
+        "phase_units": 0,
+        "half_clocks": 26,
+        "stall_clocks": 311000,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 57,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 4,
+          "sample_failures": [],
+          "read_word": null,
+          "read_bits": 0,
+          "final_rx": 4,
+          "visited_words": 52,
+          "examined_core_clocks": 313083,
+          "stalls": [
+            {
+              "start_units": 2300,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "phase_units": 0,
+        "half_clocks": 100,
+        "stall_clocks": 0,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 57,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 4,
+          "sample_failures": [],
+          "read_word": null,
+          "read_bits": 0,
+          "final_rx": 4,
+          "visited_words": 52,
+          "examined_core_clocks": 7633,
+          "stalls": []
+        }
+      },
+      {
+        "phase_units": 0,
+        "half_clocks": 100,
+        "stall_clocks": 311000,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 57,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 4,
+          "sample_failures": [],
+          "read_word": null,
+          "read_bits": 0,
+          "final_rx": 4,
+          "visited_words": 52,
+          "examined_core_clocks": 318633,
+          "stalls": [
+            {
+              "start_units": 8664,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "phase_units": 1,
+        "half_clocks": 26,
+        "stall_clocks": 0,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 57,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 4,
+          "sample_failures": [],
+          "read_word": null,
+          "read_bits": 0,
+          "final_rx": 4,
+          "visited_words": 52,
+          "examined_core_clocks": 2083,
+          "stalls": []
+        }
+      },
+      {
+        "phase_units": 1,
+        "half_clocks": 26,
+        "stall_clocks": 311000,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 57,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 4,
+          "sample_failures": [],
+          "read_word": null,
+          "read_bits": 0,
+          "final_rx": 4,
+          "visited_words": 52,
+          "examined_core_clocks": 313083,
+          "stalls": [
+            {
+              "start_units": 2301,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      },
+      {
+        "phase_units": 1,
+        "half_clocks": 100,
+        "stall_clocks": 0,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 57,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 4,
+          "sample_failures": [],
+          "read_word": null,
+          "read_bits": 0,
+          "final_rx": 4,
+          "visited_words": 52,
+          "examined_core_clocks": 7633,
+          "stalls": []
+        }
+      },
+      {
+        "phase_units": 1,
+        "half_clocks": 100,
+        "stall_clocks": 311000,
+        "result": {
+          "passed": true,
+          "fault": false,
+          "running": false,
+          "pc": 57,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 4,
+          "sample_failures": [],
+          "read_word": null,
+          "read_bits": 0,
+          "final_rx": 4,
+          "visited_words": 52,
+          "examined_core_clocks": 318633,
+          "stalls": [
+            {
+              "start_units": 8665,
+              "duration_clocks": 311000
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "rejection_controls": {
+    "cases": 7,
+    "results": [
+      {
+        "bytes": [
+          146,
+          1,
+          12,
+          4
+        ],
+        "result": {
+          "passed": false,
+          "fault": true,
+          "running": false,
+          "pc": 14,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 4,
+          "sample_failures": [
+            {
+              "time_units": 3764,
+              "kind": "target_ack",
+              "name": "byte0",
+              "expected": 0,
+              "observed": 1
+            },
+            {
+              "time_units": 7364,
+              "kind": "target_ack",
+              "name": "byte1",
+              "expected": 0,
+              "observed": 1
+            },
+            {
+              "time_units": 10964,
+              "kind": "target_ack",
+              "name": "byte2",
+              "expected": 0,
+              "observed": 1
+            },
+            {
+              "time_units": 14564,
+              "kind": "target_ack",
+              "name": "byte3",
+              "expected": 0,
+              "observed": 1
+            }
+          ],
+          "read_word": null,
+          "read_bits": 0,
+          "final_rx": 146,
+          "visited_words": 12,
+          "examined_core_clocks": 7633,
+          "stalls": []
+        },
+        "rejected": true
+      },
+      {
+        "bytes": [
+          0,
+          1,
+          12,
+          4
+        ],
+        "result": {
+          "passed": false,
+          "fault": true,
+          "running": false,
+          "pc": 14,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 4,
+          "sample_failures": [
+            {
+              "time_units": 3764,
+              "kind": "target_ack",
+              "name": "byte0",
+              "expected": 0,
+              "observed": 1
+            },
+            {
+              "time_units": 7364,
+              "kind": "target_ack",
+              "name": "byte1",
+              "expected": 0,
+              "observed": 1
+            },
+            {
+              "time_units": 10964,
+              "kind": "target_ack",
+              "name": "byte2",
+              "expected": 0,
+              "observed": 1
+            },
+            {
+              "time_units": 14564,
+              "kind": "target_ack",
+              "name": "byte3",
+              "expected": 0,
+              "observed": 1
+            }
+          ],
+          "read_word": null,
+          "read_bits": 0,
+          "final_rx": 0,
+          "visited_words": 12,
+          "examined_core_clocks": 7633,
+          "stalls": []
+        },
+        "rejected": true
+      },
+      {
+        "bytes": [
+          144,
+          0,
+          12,
+          4
+        ],
+        "result": {
+          "passed": false,
+          "fault": true,
+          "running": false,
+          "pc": 23,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 4,
+          "sample_failures": [
+            {
+              "time_units": 7364,
+              "kind": "target_ack",
+              "name": "byte1",
+              "expected": 0,
+              "observed": 1
+            },
+            {
+              "time_units": 10964,
+              "kind": "target_ack",
+              "name": "byte2",
+              "expected": 0,
+              "observed": 1
+            },
+            {
+              "time_units": 14564,
+              "kind": "target_ack",
+              "name": "byte3",
+              "expected": 0,
+              "observed": 1
+            }
+          ],
+          "read_word": null,
+          "read_bits": 0,
+          "final_rx": 0,
+          "visited_words": 27,
+          "examined_core_clocks": 7633,
+          "stalls": []
+        },
+        "rejected": true
+      },
+      {
+        "bytes": [
+          144,
+          2,
+          12,
+          4
+        ],
+        "result": {
+          "passed": false,
+          "fault": true,
+          "running": false,
+          "pc": 23,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 4,
+          "sample_failures": [
+            {
+              "time_units": 7364,
+              "kind": "target_ack",
+              "name": "byte1",
+              "expected": 0,
+              "observed": 1
+            },
+            {
+              "time_units": 10964,
+              "kind": "target_ack",
+              "name": "byte2",
+              "expected": 0,
+              "observed": 1
+            },
+            {
+              "time_units": 14564,
+              "kind": "target_ack",
+              "name": "byte3",
+              "expected": 0,
+              "observed": 1
+            }
+          ],
+          "read_word": null,
+          "read_bits": 0,
+          "final_rx": 2,
+          "visited_words": 27,
+          "examined_core_clocks": 7633,
+          "stalls": []
+        },
+        "rejected": true
+      },
+      {
+        "bytes": [
+          144,
+          1,
+          4,
+          12
+        ],
+        "result": {
+          "passed": false,
+          "fault": true,
+          "running": false,
+          "pc": 32,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 4,
+          "sample_failures": [
+            {
+              "time_units": 10964,
+              "kind": "target_ack",
+              "name": "byte2",
+              "expected": 0,
+              "observed": 1
+            },
+            {
+              "time_units": 14564,
+              "kind": "target_ack",
+              "name": "byte3",
+              "expected": 0,
+              "observed": 1
+            }
+          ],
+          "read_word": null,
+          "read_bits": 0,
+          "final_rx": 4,
+          "visited_words": 37,
+          "examined_core_clocks": 7633,
+          "stalls": []
+        },
+        "rejected": true
+      },
+      {
+        "bytes": [
+          144,
+          1,
+          12,
+          12
+        ],
+        "result": {
+          "passed": false,
+          "fault": true,
+          "running": false,
+          "pc": 41,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 4,
+          "sample_failures": [
+            {
+              "time_units": 14564,
+              "kind": "target_ack",
+              "name": "byte3",
+              "expected": 0,
+              "observed": 1
+            }
+          ],
+          "read_word": null,
+          "read_bits": 0,
+          "final_rx": 12,
+          "visited_words": 47,
+          "examined_core_clocks": 7633,
+          "stalls": []
+        },
+        "rejected": true
+      },
+      {
+        "bytes": [
+          144,
+          1,
+          12,
+          5
+        ],
+        "result": {
+          "passed": false,
+          "fault": true,
+          "running": false,
+          "pc": 41,
+          "released": true,
+          "safe_open_drain": true,
+          "sample_count": 4,
+          "sample_failures": [
+            {
+              "time_units": 14564,
+              "kind": "target_ack",
+              "name": "byte3",
+              "expected": 0,
+              "observed": 1
+            }
+          ],
+          "read_word": null,
+          "read_bits": 0,
+          "final_rx": 5,
+          "visited_words": 47,
+          "examined_core_clocks": 7633,
+          "stalls": []
+        },
+        "rejected": true
+      }
+    ]
+  },
+  "symbolic_integration": {
+    "words": 90,
+    "capacity_words": 64,
+    "labels": {
+      "old_0": 0,
+      "old_1": 1,
+      "old_2": 2,
+      "old_3": 3,
+      "old_4": 4,
+      "old_5": 5,
+      "old_6": 6,
+      "old_7": 7,
+      "old_8": 8,
+      "old_9": 9,
+      "old_10": 10,
+      "old_11": 11,
+      "old_12": 12,
+      "old_13": 13,
+      "old_14": 14,
+      "old_15": 15,
+      "old_16": 16,
+      "old_17": 17,
+      "old_18": 18,
+      "old_19": 19,
+      "old_20": 20,
+      "old_21": 21,
+      "old_22": 22,
+      "old_23": 23,
+      "old_24": 24,
+      "old_25": 25,
+      "old_26": 26,
+      "old_27": 27,
+      "old_28": 28,
+      "old_29": 29,
+      "old_30": 30,
+      "old_31": 31,
+      "old_32": 32,
+      "old_33": 33,
+      "old_34": 34,
+      "old_35": 35,
+      "old_36": 36,
+      "old_37": 37,
+      "old_38": 38,
+      "trigger_pointer_valid": 42,
+      "configuration_receive": 42,
+      "configuration_bit": 43,
+      "configuration_high_valid": 51,
+      "configuration_low_check": 53,
+      "configuration_low_valid": 56,
+      "configuration_ack": 56,
+      "old_39": 66,
+      "old_40": 67,
+      "old_41": 68,
+      "old_42": 69,
+      "old_43": 70,
+      "old_44": 71,
+      "old_45": 72,
+      "old_46": 73,
+      "old_47": 74,
+      "old_48": 75,
+      "old_49": 76,
+      "old_50": 77,
+      "old_51": 78,
+      "old_52": 79,
+      "old_53": 80,
+      "old_54": 81,
+      "old_55": 82,
+      "old_56": 83,
+      "old_57": 84,
+      "old_58": 85,
+      "old_59": 86,
+      "old_60": 87,
+      "old_61": 88,
+      "old_62": 89
+    },
+    "non_branch_hex_words": {
+      "0": "1000",
+      "1": "b008",
+      "2": "8004",
+      "3": "8005",
+      "4": "8000",
+      "7": "6007",
+      "8": "8001",
+      "9": "8005",
+      "10": "9000",
+      "12": "a048",
+      "14": "a0c8",
+      "16": "0001",
+      "17": "8001",
+      "18": "8005",
+      "20": "8001",
+      "21": "f00c",
+      "22": "8005",
+      "23": "8001",
+      "24": "f008",
+      "25": "6007",
+      "26": "8001",
+      "27": "8005",
+      "30": "8001",
+      "31": "8005",
+      "32": "9000",
+      "33": "8001",
+      "34": "f00c",
+      "35": "8005",
+      "36": "8001",
+      "37": "f008",
+      "39": "a091",
+      "41": "0001",
+      "42": "6008",
+      "43": "8001",
+      "44": "8005",
+      "45": "9000",
+      "48": "a00c",
+      "50": "0001",
+      "51": "f00b",
+      "53": "a004",
+      "55": "0001",
+      "56": "8001",
+      "57": "f00c",
+      "58": "8005",
+      "59": "a004",
+      "60": "f00e",
+      "61": "8001",
+      "62": "f008",
+      "63": "a00c",
+      "66": "8001",
+      "67": "f00c",
+      "68": "8005",
+      "69": "4020",
+      "71": "4024",
+      "72": "f00a",
+      "73": "a048",
+      "74": "4030",
+      "75": "6008",
+      "76": "8001",
+      "77": "500c",
+      "78": "8005",
+      "80": "8001",
+      "81": "f008",
+      "82": "8005",
+      "84": "9001",
+      "85": "a091",
+      "88": "4020"
+    },
+    "branches": [
+      {
+        "index": 5,
+        "opcode": "jpin",
+        "target": "old_7",
+        "target_address": 7,
+        "pin": 1,
+        "level": 1
+      },
+      {
+        "index": 6,
+        "opcode": "jmp",
+        "target": "old_2",
+        "target_address": 2,
+        "pin": 0,
+        "level": 0
+      },
+      {
+        "index": 11,
+        "opcode": "loop",
+        "target": "old_8",
+        "target_address": 8,
+        "pin": 0,
+        "level": 0
+      },
+      {
+        "index": 13,
+        "opcode": "jmp",
+        "target": "old_17",
+        "target_address": 17,
+        "pin": 0,
+        "level": 0
+      },
+      {
+        "index": 15,
+        "opcode": "jmp",
+        "target": "old_17",
+        "target_address": 17,
+        "pin": 0,
+        "level": 0
+      },
+      {
+        "index": 19,
+        "opcode": "jpin",
+        "target": "old_39",
+        "target_address": 66,
+        "pin": 0,
+        "level": 1
+      },
+      {
+        "index": 28,
+        "opcode": "jpin",
+        "target": "old_16",
+        "target_address": 16,
+        "pin": 0,
+        "level": 1
+      },
+      {
+        "index": 29,
+        "opcode": "loop",
+        "target": "old_26",
+        "target_address": 26,
+        "pin": 0,
+        "level": 0
+      },
+      {
+        "index": 38,
+        "opcode": "jpin",
+        "target": "old_2",
+        "target_address": 2,
+        "pin": 3,
+        "level": 1
+      },
+      {
+        "index": 40,
+        "opcode": "jmp",
+        "target": "trigger_pointer_valid",
+        "target_address": 42,
+        "pin": 0,
+        "level": 0
+      },
+      {
+        "index": 46,
+        "opcode": "loop",
+        "target": "configuration_bit",
+        "target_address": 43,
+        "pin": 0,
+        "level": 0
+      },
+      {
+        "index": 47,
+        "opcode": "jpin",
+        "target": "configuration_low_check",
+        "target_address": 53,
+        "pin": 3,
+        "level": 1
+      },
+      {
+        "index": 49,
+        "opcode": "jmp",
+        "target": "configuration_high_valid",
+        "target_address": 51,
+        "pin": 0,
+        "level": 0
+      },
+      {
+        "index": 52,
+        "opcode": "jmp",
+        "target": "configuration_ack",
+        "target_address": 56,
+        "pin": 0,
+        "level": 0
+      },
+      {
+        "index": 54,
+        "opcode": "jmp",
+        "target": "configuration_low_valid",
+        "target_address": 56,
+        "pin": 0,
+        "level": 0
+      },
+      {
+        "index": 64,
+        "opcode": "jmp",
+        "target": "configuration_receive",
+        "target_address": 42,
+        "pin": 0,
+        "level": 0
+      },
+      {
+        "index": 65,
+        "opcode": "jmp",
+        "target": "old_2",
+        "target_address": 2,
+        "pin": 0,
+        "level": 0
+      },
+      {
+        "index": 70,
+        "opcode": "jpin",
+        "target": "old_45",
+        "target_address": 72,
+        "pin": 2,
+        "level": 1
+      },
+      {
+        "index": 79,
+        "opcode": "loop",
+        "target": "old_49",
+        "target_address": 76,
+        "pin": 0,
+        "level": 0
+      },
+      {
+        "index": 83,
+        "opcode": "jpin",
+        "target": "old_2",
+        "target_address": 2,
+        "pin": 0,
+        "level": 1
+      },
+      {
+        "index": 86,
+        "opcode": "jmp",
+        "target": "old_61",
+        "target_address": 88,
+        "pin": 0,
+        "level": 0
+      },
+      {
+        "index": 87,
+        "opcode": "jmp",
+        "target": "old_16",
+        "target_address": 16,
+        "pin": 0,
+        "level": 0
+      },
+      {
+        "index": 89,
+        "opcode": "jmp",
+        "target": "old_48",
+        "target_address": 75,
+        "pin": 0,
+        "level": 0
+      }
+    ],
+    "assembler_rejection": "program must contain one through 64 words",
+    "executed": false
+  },
+  "integration_accounting": {
+    "unchanged_base_read_clear_words": 63,
+    "integrated_words": 90,
+    "net_added_words": 27,
+    "sharing": [
+      "Existing address and pointer decoder and all read-clear/transmit code are retained",
+      "The two trigger data bytes share one8-bit receive loop and oneACK routine",
+      "Validated RX data selects shared ACK return paths; byte ordering remains checked"
+    ],
+    "explicit_relaxations": [
+      "The first write is the complete trigger; after it, only pointer/read transactions are supported",
+      "P3 is a declared external state pin with pull-up; full sensor contract leavesP3 unused",
+      "READY asserts immediately as a final-ACK integration marker; the310000-clock deadline is absent",
+      "Temperature remains fixed0x0c04; old/new result transition is absent",
+      "No partial-write STOP recovery or retrigger handling"
+    ],
+    "remaining_work": [
+      "Fit even this relaxed construction into64words",
+      "Remove theP3 phase dependency for the3-pin subset",
+      "Implement trigger/pointer-termination discrimination for general transaction order",
+      "Add autonomous conversion timing and result update while serving bus traffic"
+    ],
+    "limitation": "90words is the size of this explicit construction, not a lower bound on all programs. No oversized instruction or relocated branch was executed."
+  },
+  "conclusion": "Sharing ACK dispatch improves a real trigger-receipt routine to57words. The attempted startup-trigger/read-clear integration is90words before realistic timing and does not meet the selected sensor contract. The complete64-word sensor remains unimplemented; this does not justify new hardware by itself.",
+  "sources_sha256": {
+    "experiments/tmp117_lifecycle_attempt.py": "efa479213b82b84094c5a5df902b895e07d3ec7bb5efa700939578c7515ca9cf",
+    "experiments/tmp117_read_clear.py": "138fc77b26a3c0ea9469014a469f5ac3a1b151e9f320025a598833cc5555c466",
+    "experiments/tmp117_isa_attempt.py": "e0e40fb0cc6529aec0f522de9fb8c84a9ce957ac437f3c926f3cadf2b38c393a",
+    "tools/protocol_program.py": "34f2ccd64301666c9edc547b50023127f4a7ea2cdf6b378d28c0d5195b160c56",
+    "tools/program_timing.py": "5cf2adc824a915d314a1ee77a76192107b0693ba77ca2a92940daf960708d5d4",
+    "tools/spi_timing_contract.py": "80e7bbff0ce0b2a29c7c0fe2a543c007ffb193bc98856566196f3b292683f577"
+  }
+}

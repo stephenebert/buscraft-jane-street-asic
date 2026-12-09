@@ -1,0 +1,26 @@
+test_absent_and_reserved_snapshot_flags_rejected (experiments.identity_host.test_host.HostTests) ... ok
+test_all_identity_fields_rejected_before_program_changes (experiments.identity_host.test_host.HostTests) ... ok
+test_bad_verification_receipt_is_rejected (experiments.identity_host.test_host.HostTests) ... ok
+test_generator_consumption_is_bounded (experiments.identity_host.test_host.HostTests) ... ok
+test_identity_is_not_cached (experiments.identity_host.test_host.HostTests) ... ok
+test_invalid_words_and_address_do_no_io (experiments.identity_host.test_host.HostTests) ... ok
+test_legacy_profile_claim_is_rejected_before_io (experiments.identity_host.test_host.HostTests) ... ok
+test_running_and_paused_refused_without_commands (experiments.identity_host.test_host.HostTests) ... ok
+test_snapshot_invalidation_mid_read_is_detected (experiments.identity_host.test_host.HostTests) ... ok
+test_typed_program_checks_precede_identity_and_upload (experiments.identity_host.test_host.HostTests) ... ok
+test_upload_checks_all_slots_and_never_starts (experiments.identity_host.test_host.HostTests) ... ok
+test_valid_zero_differs_from_invalid_slot (experiments.identity_host.test_host.HostTests) ... ok
+test_wrong_word_missing_word_and_stale_tail_rejected (experiments.identity_host.test_host.HostTests) ... ok
+test_bad_transport_receipt_is_not_reported_as_confirmed_upload (test.test_program_upload.ProgramUploadTests) ... ok
+test_base_images_work_on_either_declared_target (test.test_program_upload.ProgramUploadTests) ... ok
+test_candidate_requires_selection_before_any_commands (test.test_program_upload.ProgramUploadTests) ... ok
+test_candidate_upload_runs_real_engine_replace_and_tags_receipt (test.test_program_upload.ProgramUploadTests) ... ok
+test_invalid_target_declarations_fail_before_io (test.test_program_upload.ProgramUploadTests) ... ok
+test_mutated_images_labels_and_metadata_are_checked_before_io (test.test_program_upload.ProgramUploadTests) ... ok
+test_terminal_pause_requires_explicit_exception_at_upload (test.test_program_upload.ProgramUploadTests) ... ok
+test_upload_uses_checked_copy_and_receipt_matches_that_copy (test.test_program_upload.ProgramUploadTests) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.005s
+
+OK

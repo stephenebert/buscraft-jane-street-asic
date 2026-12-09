@@ -1,0 +1,131 @@
+{
+  "schema": "held-response-refresh-completion-v1",
+  "date": "2026-10-03",
+  "status": "passed",
+  "cases": [
+    {
+      "case": "legacy_stale",
+      "status": "passed",
+      "held_clocks": 40000,
+      "refreshes": 0,
+      "driver_final": null,
+      "abort_reason": "timer or selected state changed the proposed response"
+    },
+    {
+      "case": "expired_refresh",
+      "status": "passed",
+      "held_clocks": 40000,
+      "refreshes": 1,
+      "driver_final": {
+        "op": "final",
+        "variant": "fixed",
+        "write_ret": 1,
+        "read_called": true,
+        "read_ret": 0,
+        "read_byte": 202,
+        "write_attempts": 1,
+        "read_attempts": 1,
+        "sleep_calls": 0,
+        "requests": 6,
+        "virtual_ms": 2
+      },
+      "abort_reason": null
+    },
+    {
+      "case": "still_busy_refresh",
+      "status": "passed",
+      "held_clocks": 1000,
+      "refreshes": 1,
+      "driver_final": {
+        "op": "final",
+        "variant": "fixed",
+        "write_ret": 1,
+        "read_called": true,
+        "read_ret": 0,
+        "read_byte": 202,
+        "write_attempts": 1,
+        "read_attempts": 2,
+        "sleep_calls": 1,
+        "requests": 9,
+        "virtual_ms": 5
+      },
+      "abort_reason": null
+    },
+    {
+      "case": "permanent_refresh",
+      "status": "passed",
+      "held_clocks": 40000,
+      "refreshes": 1,
+      "driver_final": {
+        "op": "final",
+        "variant": "fixed",
+        "write_ret": 1,
+        "read_called": true,
+        "read_ret": -5,
+        "read_byte": 53,
+        "write_attempts": 1,
+        "read_attempts": 2,
+        "sleep_calls": 1,
+        "requests": 9,
+        "virtual_ms": 7
+      },
+      "abort_reason": null
+    },
+    {
+      "case": "near_expiry_refresh",
+      "status": "passed",
+      "held_clocks": 37844,
+      "refreshes": 1,
+      "driver_final": null,
+      "abort_reason": "response may expire before its wire launch completes"
+    }
+  ],
+  "corruptions_rejected": [
+    {
+      "control": "reused_id",
+      "error": "fresh proposal evidence mismatch"
+    },
+    {
+      "control": "rewritten_initial",
+      "error": "initial observation rewritten"
+    },
+    {
+      "control": "retired_model",
+      "error": "refresh retired a model"
+    },
+    {
+      "control": "inserted_scl",
+      "error": "wire violations"
+    }
+  ],
+  "sources": {
+    "tools/live_eeprom_session.py": "2bb9d06ef321660b02d0bac03df9d77dc2ab2feac8a74f3b6675e87caaa20f65",
+    "test/test_live_eeprom_session.py": "4ca4e881233c21b21379d3dff169d8ba360b817cbcd8d15545c40fa3c9144ad7",
+    "test/test_eeprom_breakpoint.py": "687c60a83d871fa8489ef5e1db0874b429bba03e9a56f33682e202e22e2789c8",
+    "experiments/eeprom_breakpoint.py": "b3e786b8df36efbb1b5d49f4614369cce2cc2a8e571ae20082d39069569545d3",
+    "experiments/at24_driver_source.py": "f5636eb984239d45334ba4579b906fda3e1f633ee97d69f80703a97aeba17c91",
+    "experiments/at24_driver_shim.c": "e5b2220fec8b7dff225c7396bd3a119c34774926f4ac944f7e911f1d7a09379b",
+    "tools/protocol_program.py": "34f2ccd64301666c9edc547b50023127f4a7ea2cdf6b378d28c0d5195b160c56",
+    "tools/uart_program.py": "17ea53e92102eb2ea312ca3022d5b11db229e1e68b20dde2fb0e62e954cfcb64",
+    "test/test_programmable_output.py": "8cbcb2ce30e0adc11169c13f26fe96317df033ac67530716dfc3e5308b0346b6",
+    "test/tb.v": "81a34c4aeff0a7c68e8d7282dc19ffd03ac11956e2cfe92b0eab86a2875e871f",
+    "src/project.v": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c",
+    "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+    "demo/reviewer/vvp-base-python.sh": "6d3ec1a26104df28e9d01d85a82d4867f549c9d789e78b053e4642d1bb77c129",
+    "tools/check_eeprom_refresh.py": "2773b0bc5d2488e75e191a9d1d75adb99b713dbf988224c7f5b348489ef8288b",
+    "tools/audit_eeprom_breakpoint_traces.py": "c8d71d7d8c012591db96522d4e80afbfb52e29bacc57454c9aae96ca04b4e254",
+    "docs/held-response-refresh-plan.md": "440bd7a87e3f155f915d2118ce30aa11fe58de580bd5be9ff85fabcc352f83c1"
+  },
+  "evidence": {
+    "build/eeprom-refresh-02/report.json": "b0bdd811b8ae6e59e72afe6e6b971c22a993ff056827211d0d84ad25e0e1308c",
+    "build/eeprom-refresh-01/report.json": "aca57938fdeef57ae9d09c23f90029dfe0f662e875c36b65ed25818b64e849c5",
+    "build/live-refresh-unit-01/report.json": "4db02d78a2418fcd4e84f12643057a6be2ef779a23819737dc75b6f7129a543d",
+    "docs/held-response-refresh-review.md": "a38e1f082f7cb5337096c1c2509057bf41b33e7ca183332b177cca91351a47a8"
+  },
+  "limits": [
+    "Improvement over prior abort-only interface; not comparative productivity or novelty evidence.",
+    "Native extracted helpers and digital RTL; no physical operation.",
+    "Explicit waiting changes the peripheral timing scenario; success is not a driver repair.",
+    "No production RTL/model/firmware/watchdog/physical design changes."
+  ]
+}

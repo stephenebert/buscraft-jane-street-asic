@@ -1,0 +1,77 @@
+{
+  "acceptance": "Every job complete with no new warnings; setup/hold worst slack nonnegative and violating endpoint counts zero; slew/capacitance/fanout violations zero; same unannotated-driver set and constraint coverage as reference. Effective SDC differs only in clock period. Preserve all observations and any prediction discrepancy.",
+  "corners": [
+    "nom_fast_1p32V_m40C",
+    "nom_slow_1p08V_125C",
+    "nom_typ_1p20V_25C"
+  ],
+  "expectation": "Both candidate periods meet static setup/hold and electrical constraints in all three retained library corners. The complete I/O path, not the inherited r2r summary, decides.",
+  "fixed_constraints": {
+    "clock_uncertainty_ns": 0.25,
+    "input_delay_ns": 10,
+    "output_delay_ns": 10,
+    "output_load_pf": 0.006,
+    "parasitics": "same nominal extracted SPEF at every corner",
+    "propagated_clock": true,
+    "timing_derate_percent": 5
+  },
+  "image": "sha256:d109140b8f17fc54f4fca998beb8124f4949404ec52e339eebd2250854a18b5a",
+  "limits": [
+    "Re-analysis of existing routed block, not new place/routing",
+    "No SDF simulation or silicon measurements",
+    "No ratedFmax or higher-frequency release qualification",
+    "Firmware/adapters/demos remain at supported20MHz"
+  ],
+  "periods_ns": [
+    30,
+    25
+  ],
+  "prediction_tolerance_ns": 0.0001,
+  "predictions": [
+    {
+      "corner": "nom_fast_1p32V_m40C",
+      "explicit_register_setup_slack_ns": 24.153824,
+      "hold_worst_slack_ns": 0.1434171155761075,
+      "period_ns": 30,
+      "setup_worst_slack_ns": 8.502120581548155
+    },
+    {
+      "corner": "nom_slow_1p08V_125C",
+      "explicit_register_setup_slack_ns": 15.951686999999993,
+      "hold_worst_slack_ns": 0.6909463197160405,
+      "period_ns": 30,
+      "setup_worst_slack_ns": 6.681607012346461
+    },
+    {
+      "corner": "nom_typ_1p20V_25C",
+      "explicit_register_setup_slack_ns": 21.142314999999996,
+      "hold_worst_slack_ns": 0.34333648007554846,
+      "period_ns": 30,
+      "setup_worst_slack_ns": 7.838280024678042
+    },
+    {
+      "corner": "nom_fast_1p32V_m40C",
+      "explicit_register_setup_slack_ns": 19.153824,
+      "hold_worst_slack_ns": 0.1434171155761075,
+      "period_ns": 25,
+      "setup_worst_slack_ns": 3.502120581548155
+    },
+    {
+      "corner": "nom_slow_1p08V_125C",
+      "explicit_register_setup_slack_ns": 10.951687,
+      "hold_worst_slack_ns": 0.6909463197160405,
+      "period_ns": 25,
+      "setup_worst_slack_ns": 1.6816070123464613
+    },
+    {
+      "corner": "nom_typ_1p20V_25C",
+      "explicit_register_setup_slack_ns": 16.142314999999996,
+      "hold_worst_slack_ns": 0.34333648007554846,
+      "period_ns": 25,
+      "setup_worst_slack_ns": 2.838280024678042
+    }
+  ],
+  "reference_archive_sha256": "43f9a0b8dcf5e4aff69a927067722d5959ead75a4b38542cd2250db0a2c547d1",
+  "schema": "clock-margin-plan-v1",
+  "stop_rule": "Exactly six new STA jobs; no period sweep, design optimization or retesting to chase a pass."
+}

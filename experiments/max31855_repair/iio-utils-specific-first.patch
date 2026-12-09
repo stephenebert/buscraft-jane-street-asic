@@ -1,0 +1,143 @@
+--- a/iio_utils.c
++++ b/iio_utils.c
+@@ -10,6 +10,7 @@
+ #include <dirent.h>
+ #include <errno.h>
+ #include <ctype.h>
++#include <math.h>
+ #include "iio_utils.h"
+ 
+ const char *iio_dir = "/sys/bus/iio/devices/";
+@@ -216,69 +217,70 @@
+  * Returns a value >= 0 on success, otherwise a negative error code.
+  **/
+ int iioutils_get_param_float(float *output, const char *param_name,
+-			     const char *device_dir, const char *name,
+-			     const char *generic_name)
+-{
+-	FILE *sysfsfp;
+-	int ret;
+-	DIR *dp;
+-	char *builtname, *builtname_generic;
+-	char *filename = NULL;
+-	const struct dirent *ent;
+-
+-	ret = asprintf(&builtname, "%s_%s", name, param_name);
+-	if (ret < 0)
+-		return -ENOMEM;
+-
+-	ret = asprintf(&builtname_generic,
+-		       "%s_%s", generic_name, param_name);
+-	if (ret < 0) {
+-		ret = -ENOMEM;
+-		goto error_free_builtname;
+-	}
+-
+-	dp = opendir(device_dir);
+-	if (!dp) {
+-		ret = -errno;
+-		goto error_free_builtname_generic;
+-	}
+-
+-	ret = -ENOENT;
+-	while (ent = readdir(dp), ent)
+-		if ((strcmp(builtname, ent->d_name) == 0) ||
+-		    (strcmp(builtname_generic, ent->d_name) == 0)) {
+-			ret = asprintf(&filename,
+-				       "%s/%s", device_dir, ent->d_name);
+-			if (ret < 0) {
+-				ret = -ENOMEM;
+-				goto error_closedir;
+-			}
+-
+-			sysfsfp = fopen(filename, "r");
+-			if (!sysfsfp) {
+-				ret = -errno;
+-				goto error_free_filename;
+-			}
+-
+-			errno = 0;
+-			if (fscanf(sysfsfp, "%f", output) != 1)
+-				ret = errno ? -errno : -ENODATA;
+-
++                             const char *device_dir, const char *name,
++                             const char *generic_name)
++{
++	const char *names[] = { name, generic_name };
++	FILE *sysfsfp = NULL;
++	char *filename, *end, line[128];
++	size_t length;
++	float value;
++	int ret = -ENOENT;
++	unsigned int i;
++
++	/* Exact channel attributes take precedence, regardless of readdir order.
++	 * Only an absent path permits fallback; malformed or unreadable specific
++	 * attributes are errors, not permission to silently change the scale. */
++	for (i = 0; i < 2; i++) {
++		if (asprintf(&filename, "%s/%s_%s", device_dir,
++			     names[i], param_name) < 0)
++			return -ENOMEM;
++		sysfsfp = fopen(filename, "r");
++		ret = sysfsfp ? 0 : -errno;
++		free(filename);
++		if (sysfsfp || ret != -ENOENT)
+ 			break;
+-		}
+-error_free_filename:
+-	if (filename)
+-		free(filename);
+-
+-error_closedir:
+-	if (closedir(dp) == -1)
+-		perror("iioutils_get_param_float(): Failed to close directory");
+-
+-error_free_builtname_generic:
+-	free(builtname_generic);
+-error_free_builtname:
+-	free(builtname);
+-
++	}
++	if (!sysfsfp)
++		return ret;
++
++	/* Sysfs float attributes are short. Bound input and reject embedded NULs. */
++	errno = 0;
++	length = fread(line, 1, sizeof(line), sysfsfp);
++	if (ferror(sysfsfp)) {
++		ret = errno ? -errno : -EIO;
++		goto close_file;
++	}
++	if (length == sizeof(line)) {
++		ret = -EOVERFLOW;
++		goto close_file;
++	}
++	if (memchr(line, 0, length)) {
++		ret = -EINVAL;
++		goto close_file;
++	}
++	line[length] = 0;
++	errno = 0;
++	value = strtof(line, &end);
++	if (end == line) {
++		ret = -ENODATA;
++		goto close_file;
++	}
++	if (errno || !isfinite(value)) {
++		ret = errno ? -errno : -ERANGE;
++		goto close_file;
++	}
++	while (isspace((unsigned char)*end))
++		end++;
++	if (*end) {
++		ret = -EINVAL;
++		goto close_file;
++	}
++close_file:
++	if (fclose(sysfsfp) && !ret)
++		ret = errno ? -errno : -EIO;
++	if (!ret)
++		*output = value;
+ 	return ret;
+ }
+ 

@@ -1,0 +1,48 @@
+{
+  "evidence_zip": {
+    "bytes": 68698,
+    "file": "tt_standard_8x4_45102735164.zip",
+    "sha256": "5e0622849babab22e3ce3935277e8034cc8478239355587051597c0040a807ab"
+  },
+  "flow": "Standard Tiny Tapeout source-to-GDS, 8x4, 40 MHz",
+  "gds_sha256": "be986642f18678fbc8dfcd142d95a6ba7f3d17417e1e39198c0502f7cc6c4630",
+  "hx711": {
+    "bound_ns": "99.638884",
+    "clock_ns": 25,
+    "deadline_ns": 100,
+    "external_input_ns": 10,
+    "external_output_ns": 10,
+    "margin_ns": "0.361116",
+    "missed_deadlines": 0,
+    "sampled_transitions": 3750,
+    "worst_sampled_transition_ns": "98.194"
+  },
+  "limits": [
+    "The sampled sensor replay used SDF propagation delays and a finite set of clock phases. The simulator does not implement SDF TIMINGCHECK sections.",
+    "The official gate tests used functional cells without SDF. Timing bounds assume the modeled clock, loads and I/O allowances. No board or silicon measurements."
+  ],
+  "local_hosted_comparison": {
+    "byte_identical": [
+      "netlist",
+      "LEF",
+      "routing SDC",
+      "six sampled pin traces"
+    ],
+    "endpoint_bounds_match_at_all_three_corners": true,
+    "identical_after_export_timestamps_removed": [
+      "GDS",
+      "nominal SPEF",
+      "three SDFs"
+    ]
+  },
+  "official_passed": {
+    "functional_gate_tests": 6,
+    "physical_metrics": 28,
+    "prechecks": 10
+  },
+  "result": "passed",
+  "routed_netlist_sha256": "c317725c4ce3e4a1f6edc17c7be701c05ed2a07f5564078b03c6fd2144cc5680",
+  "run": 45102735164,
+  "source_commit": "7618e9259abf21a20e74d1504e342b2a3f5e75df",
+  "url": "https://github.com/stephenebert/buscraft/actions/runs/45102735164"
+}

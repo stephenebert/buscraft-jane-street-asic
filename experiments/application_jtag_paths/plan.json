@@ -1,0 +1,39 @@
+{
+  "schema": "buscraft-jtag-application-plan-v1",
+  "baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+  "initial_states": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "engines": [
+    0,
+    1
+  ],
+  "idcode": "1ba00477",
+  "bypass": "a63c",
+  "positive_reset_clocks": 5,
+  "negative_reset_clocks": 4,
+  "negative_initial_state": 11,
+  "expected_positive": "All 32 public-loader sessions return the expected IDCODE, IR capture and BYPASS result; UART decodes and STOP releases outputs.",
+  "expected_negative": "Starting in SHIFTIR, four reset clocks must not produce correct IDCODE host readback. Rejecting only the clock count is insufficient.",
+  "limits": [
+    "One synthetic TAP with all 16 initial states and fixed seeded register contents.",
+    "No Linux or commercial target.",
+    "No SDF, electrical or physical validation.",
+    "Target initialization is fixture configuration; DUT access uses only public ports."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "max31855-fault-display-read-controls-v1",
+  "purpose": "Additive followup after initial passing run: shared read-result gate called by specialized main. The original display acceptance plan remains unchanged.",
+  "error_abi": "linux",
+  "scope": "Compiled application controls, not additional Linux executions or end-to-end syscall/cleanup injection",
+  "cases": [
+    {"name": "read_zero", "argument": "0:0", "stdout": "read_result=-61\n"},
+    {"name": "read_three", "argument": "3:0", "stdout": "read_result=-74\n"},
+    {"name": "read_five", "argument": "5:0", "stdout": "read_result=-74\n"},
+    {"name": "read_one_scan", "argument": "4:0", "stdout": "read_result=1\n"},
+    {"name": "read_two_scans", "argument": "8:0", "stdout": "read_result=1\n"},
+    {"name": "read_eio", "argument": "-1:5", "stdout": "read_result=-5\n"},
+    {"name": "read_eagain", "argument": "-1:11", "stdout": "read_result=0\n"},
+    {"name": "read_eintr", "argument": "-1:4", "stdout": "read_result=0\n"},
+    {"name": "read_missing_errno", "argument": "-1:0", "stdout": "read_result=-5\n"},
+    {"name": "read_epipe", "argument": "-1:32", "stdout": "read_result=-32\n"}
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "simulation_sha256": "716022a4ca846c3406199bb86b8d439721822d8fe205f2cbd907b51c641df490",
+  "timing_sha256": "8871d695b31e58a1a5fdb869445ac19dbdcecef1a179b0beb5558d75bff5fb2e",
+  "scope": "FPGA RTL simulation and routed internal timing",
+  "inputs": {
+    "src/flex_core.v": "789efacbf44d2e3ff11582a095cfdcbc270b65ddf800b597f26326e74430a278",
+    "src/flex_loader.v": "4db95f75833c462c280409747d881110bb2a7518555b1e417c86e4116a1bd96e",
+    "src/shared_sram.v": "8478f0a44459649f2ff43475cbd59e1ecfd88d50a2f84fcd205802d5b9e967ac",
+    "src/flex_top_6.v": "bfdd36eb58c992504663a2f395fcd244fae6c97b61cb651d732779e4cfaf9a04",
+    "fpga/build7/ulx3s.v": "1c4f4e9a78ba30c68c9eb7b9294b609e302b5eac363bd6dd495c7f14660f1910",
+    "fpga/build7/bench.sv": "e8f29407f08010ce88fe2dcfab0a7e633f73679eab17de777024b2b321d139a1",
+    "fpga/build7/word_checks.vh": "379cbb3631e170607837389d93fb0e88572413e5f3ecc891bf456dbfa3effae4",
+    "fpga/ulx3s-mcp/pin-map.json": "07f429b64a29bd98e061de9d0b01714dc35ae097931954ab127ad2f86765df51",
+    "experiments/hx711_timing/loader_tasks.vh": "de1a95e2a278dd7e83bce3975d0e4d045861162ab314e10803c958eb11b26e12",
+    "fpga/build7/build.py": "698323a0e8d6f884ced9cb312364a732370e743a570fe7457256d08ea20f7125",
+    "examples/build6/decode.py": "4c4faa36ff343688cf7427226995496dcefad4f40e7b60c374370964ff68db50",
+    "examples/build6/run.py": "979a9e9b86504c72e85dafb3a13cceffa32af35a6ad9b6bf700a922419b4e4aa",
+    "examples/build6/firmware.py": "2ed41fab6a05af86bd3fa74ad2f41a943f87c4bc877e3c162f4028447bcaba1c",
+    "experiments/hx711_monitor/firmware.py": "14a4cfba42c69b30c3dfe2396253ec8d13093c6801aecef01d1eef73d09296f7",
+    "experiments/hx711_timing/firmware.py": "8a07b4b36a6b5ff5f4b38e99a377b7ad6e523d1c9076049700232269c8d119ef",
+    "tools/protocol_program.py": "e790f9ab70f3280b08c620cc882767dd438db432696fe7fb0372c6db8fd097be"
+  },
+  "fmax_mhz": {
+    "achieved": 55.997314453125,
+    "constraint": 50
+  },
+  "resources": {
+    "DCCA": 1,
+    "DP16KD": 5,
+    "EHXPLLL": 1,
+    "TRELLIS_COMB": 10390,
+    "TRELLIS_FF": 3052,
+    "TRELLIS_IO": 32
+  },
+  "mapped_pins": 32,
+  "tool_sha256": {
+    "iverilog": "8de905f21f15a875807196b7bd7a29dfc6f5250aa90696e40850370da1677ffd",
+    "vvp": "0be7cf5374b78d3e8c8044338b3a2b4998f66c07cf8f6075e623b1e0001f596d",
+    "ecppll": "2c6d2e4b7f606277585756a23228dfe22718b3f8489f8578512eec8266067d97",
+    "yosys": "8a6175ee88d6412c3d792c47d0750b8707a8e12cc2222c1322546d47cd85edb9",
+    "nextpnr-ecp5": "7d670a6326c7016c61f8bd1b497b9b26df32a7d7c0edac69df734df0ee5f0c37",
+    "ecppack": "c2d2f2f755b404ce3f44d91204f9611080ea50d92f4c390fb0db41d53828b6bb"
+  },
+  "bitstream_sha256": "720762326984078f74ff0fc83d5100890841cfda42cf965231ff6be23a9cfdc5"
+}

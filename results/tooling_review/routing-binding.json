@@ -1,0 +1,19 @@
+{
+  "hardware_profile": "flex-v3",
+  "metadata_sha256": "b8a9fbe09b38dd143811f13dcf09e6df77e6556ecda1076e61212ceb5a8b7cb3",
+  "physical_flow_rerun": false,
+  "physical_manifest_sha256": "ed89d7ca0032fe587449e8ec323b625f9c9c1b3fbc03b88fcde8e49ead893ce4",
+  "qualification_sha256": "2e71a7d75eaaf3d043d230d85daac361359e1462788c604deec864e072260e67",
+  "rtl_sha256": {
+    "experiments/pin_routing/rtl/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+    "experiments/pin_routing/rtl/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46",
+    "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+    "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+    "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46"
+  },
+  "schema": "routing-submission-binding-v1",
+  "scope": "Exact qualified RTL, prechecked configurable pins and unchanged physical constraints; no new physical flow.",
+  "source_config_sha256": "74e13f66d823374ab215dead3f1938a61696695219fea27e53ebc771dd1250d7",
+  "status": "passed",
+  "top_module": "tt_um_stephen_ebert_flex"
+}

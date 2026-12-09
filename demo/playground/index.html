@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Buscraft · Firmware lab</title>
+<link rel="stylesheet" href="lab.css">
+</head>
+<body>
+<header><div class="row wrap">
+  <div class="identity"><svg width="38" height="30" viewBox="0 0 38 30" aria-hidden="true"><path d="M1 23H9V6H19V23H29V6H37" fill="none" stroke="#62dbc0" stroke-width="3"/><circle cx="29" cy="23" r="4" fill="#ffbc73"/></svg>
+    <b>Buscraft</b><span>Firmware lab</span></div>
+  <div class="badge">50 MHz &nbsp; / &nbsp; Offline model</div>
+</div></header>
+<main class="wrap">
+<section class="row intro">
+  <div><h1>Write a program. Watch the pins.</h1><p id="description"></p></div>
+  <div class="selectbox"><label for="example">Example</label>
+    <select id="example"></select></div>
+</section>
+<div class="bench">
+  <section class="panel code">
+    <div class="row paneltop"><h2>Assembly</h2><button id="reset" class="plain">Restore example</button></div>
+    <div class="editor">
+      <pre id="lines" aria-hidden="true"></pre>
+      <textarea id="source" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" aria-label="Assembly program" wrap="off"></textarea>
+    </div>
+    <div class="row editfoot"><span id="size"></span><button id="run">Run program <kbd title="Control or Command + Enter">Ctrl/⌘ ↵</kbd></button></div>
+    <div id="error" role="alert" hidden></div>
+  </section>
+  <div class="right">
+    <section class="panel scope">
+      <div class="row paneltop"><h2>Pin trace</h2><div class="stim">
+        <label for="byte">Peer byte</label><span class="bytebox">0x<input id="byte" maxlength="2" spellcheck="false" value="62" aria-label="Hexadecimal input byte"></span>
+        <button id="flip">Flip bit 7</button>
+      </div></div>
+      <div class="chart" id="wave"></div>
+      <div class="row scrub">
+        <button id="first" aria-label="First cycle">⇤</button><button id="prev" aria-label="Previous cycle">−</button>
+        <input type="range" id="cursor" min="0" step="1" max="95" value="95" aria-label="Inspect cycle">
+        <button id="next" aria-label="Next cycle">+</button><button id="last" aria-label="Last cycle">⇥</button>
+        <output id="time" for="cursor"></output>
+      </div>
+    </section>
+    <section class="panel state">
+      <div class="row paneltop"><h2>After the selected edge</h2><label>Cycles <select id="cycles"><option>32</option><option selected>96</option><option>256</option><option>1024</option><option>4096</option></select></label></div>
+      <div class="tablewrap"><table><thead><tr><th>Engine</th><th>Next PC</th><th>TX</th><th>RX</th><th>ACC</th><th>W</th><th>Status</th></tr></thead>
+      <tbody id="registers"></tbody></table></div>
+      <div class="row note"><span id="summary"></span><span id="mail"></span></div>
+    </section>
+  </div>
+</div>
+<div class="bottom">
+  <details><summary>Instruction reference</summary><p>Use decimal, 0x hex or 0b binary. Start a block with <code>.engine 0</code> through <code>.engine 3</code>. Labels end in a colon. Flags are 0 or 1. Pin numbers are logical 0–3.</p><div id="isa"></div></details>
+  <details><summary>Assembled words</summary><p>One hexadecimal word per instruction. The lab accepts raw words so that you can try invalid encodings. Use the production assembler to validate hardware programs.</p><pre id="words"></pre></details>
+  <details><summary>How the model works</summary><p>This local JavaScript model starts all selected engines together, after memory initialization. Each cycle lasts 20 ns. Engine 0 owns the first memory slot. The grant rotates every cycle. Initially all 512 shared words are zero.</p>
+  <p>Inputs 0 and 1 are a synthetic clock and byte, most significant bit first. Inputs 2 and 3 are high. Each engine sees the same inputs after two sampling stages. A dash hides the speculative program counter after a fault. Outputs are shown separately with Z for a released line. This lab omits physical routing, output feedback, the host loader and propagation delays. PAUSE waits for a host command indefinitely unless the watchdog expires.</p><p>For verified hardware results, open the <a href="../../docs/controllers.md">controller study</a> and <a href="../../docs/isa.md">instruction reference</a> in the repository.</p></details>
+</div>
+</main>
+<script src="machine.js"></script><script src="examples.js"></script><script src="lab.js"></script>
+</body></html>

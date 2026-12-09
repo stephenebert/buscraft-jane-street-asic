@@ -1,0 +1,51 @@
+# Buscraft
+
+**A four-engine ASIC for emulating peripherals and testing device drivers**
+
+Stephen Ebert · Jane Street Protocol Emulator ASIC Competition
+
+[Try it](#try-it) · [Judging criteria](docs/judges-brief.md#judging-criteria) · [One-minute replay](docs/reviewer-start.md#one-minute-hx711-replay) · [Source map](docs/repository-guide.md)
+
+**Two Linux drivers reported 0 °C when the sensor sent no temperature bytes.** I ran Linux in QEMU against a simulation of the routed chip. One engine emulated an I²C sensor and withheld its acknowledgement. A second watched the pins and flagged the missing reply. The DS1621 and LM77 drivers treated the adapter’s error as a measurement. With two local patches, Linux reported the error and retried on the bus. [See both readings and the retry](docs/reviewer-start.md#two-drivers-reported-a-temperature-the-sensor-never-sent).
+
+## One layout, different programs
+
+Buscraft fits in 8 × 4 Tiny Tapeout tiles. Its [four engines](docs/current-hardware.md#follow-one-sensor-bit) run at 50 MHz. Each holds 512 instructions. They share eight protocol pins and 1 KiB of data SRAM. The results come from simulation, proofs and layout checks. I have no board or silicon measurements.
+
+| Question | What I tested |
+|---|---|
+| Can three buses run at once? | [CAN, LIN and SMBus](docs/three-buses.md) ran together. Each rejected a bad request and answered the next valid one. All 18 unaffected waveforms matched their controls edge for edge. |
+| Can a sensor fault disturb a serial transfer? | [Two engines emulated and checked a scale](experiments/build7/under_load/). The other two relayed SPI to UART. A stale reading raised one alarm without shifting a serial edge. |
+| Can firmware answer an unseen request? | [I²C, native SD and MDIO](experiments/build7/reactive/) answered data drawn after the programs were locked. Three fresh AI coding sessions wrote one responder each. |
+| How far did USB and Ethernet get? | [Linux enumerated a low-speed USB device](experiments/build7/usb_device/) with prepared replies. The [10 Mbit/s receiver](experiments/build7/ethernet_rx/) checked spaced 64-byte Ethernet frames. |
+| What carried over from the 6×4 design? | I reran selected sensor, interrupt and serial tests from the earlier layout, six Tiny Tapeout tiles wide and four high. The [migration records](results/build7/README.md#migration-records) and [results by origin](docs/results.md) show where timing changed. |
+
+## Try it
+
+Extract `Buscraft-quick-review.zip` from the [review package](docs/current-release.md#get-the-review-package) and open `Buscraft-playground.html` in a browser. Click **Flip bit 7**. One engine raises an alarm while the other saves `E2` instead of `62`. If you have a checkout, open `demo/playground/index.html` with its [folder](demo/playground/) intact.
+
+To run [Modbus in RTL](examples/build7/README.md), use Python 3.11 or later and Icarus Verilog from the root of a fresh checkout.
+
+~~~sh
+python3 -B -m examples.build7.run --mhz 50 --counter-only --out build/short
+python3 -B examples/build7/decode.py --counter-only build/short
+~~~
+
+Read the three `tx` fields in order. `"11030200ff39c7"` carries `00FF`, `""` means silence after a bad checksum, and `"11030201007817"` carries `0100` on retry. The bad request didn’t advance the counter.
+
+## Check the design
+
+`build7` identifies the 50 MHz submission. The top module in the [four RTL files](src/README.md) keeps its `flex6` suffix for compatibility. Use the `flex-quad-wide-v1` profile and [instruction reference](docs/isa.md).
+
+| How I checked it | What the check covers |
+|---|---|
+| [Python model against RTL](test/build7_reference/) | The model and RTL agreed on 66,408 states across 256 generated programs. |
+| [Engine and loader proof](test/build7_isa_proof/) | I checked one clock edge for all 65,536 instruction words and four loader reset routes. Simulation caught 224 of 298 planted edits, then 56 more in follow-up tests. |
+| [Whole-chip proof](test/build7_whole/) | I checked the wiring and all 3,044 register bits outside SRAM for one clock edge, assuming matching memory responses. |
+| [RTL-to-gate equivalence](results/build7/equivalence.json) | EQY and ABC matched the RTL to the routed logic with identical SRAM responses. Both caught a deliberate swap of two address bits. |
+| [HX711 timing](experiments/build7/timing_audit/) | An 86.237 ns bound if the input is captured on the expected cycle. One more clock exceeds 100 ns. |
+| [GDS and prechecks](docs/current-release.md#physical-implementation) | All ten official Tiny Tapeout prechecks passed on the earlier submission build. Inspect its [test results](docs/fabrication/precheck/results.xml) and [run record](docs/fabrication/README.md). This repository has its own [layout workflow runs](https://github.com/stephenebert/buscraft-asic/actions/workflows/gds.yaml). |
+
+I used AI for design, programming, testing, analysis, editing and review. Three fresh AI coding sessions wrote firmware for [30 transmit roles](experiments/build7/census/TASKS.md), including FlexRay, DMX512 and USB Power Delivery. Three new sessions extended the prepared-message tests to [one live byte per role](experiments/build7/live_data/). Ten roles used scaled time.
+
+[Reviewer guide](docs/reviewer-start.md) · [Build and test](docs/build-and-bringup.md) · [All documentation](docs/README.md) · [License](LICENSE) · [Third-party material](docs/third-party-materials.md)

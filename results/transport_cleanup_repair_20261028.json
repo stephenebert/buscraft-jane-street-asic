@@ -1,0 +1,112 @@
+{
+  "schema": "buscraft-transport-cleanup-repair-v1",
+  "created_utc": "2026-10-29T01:56:50.540840+00:00",
+  "status": "passed",
+  "base_commit": "fa71cfadab6a3a5dba34e90e7f3b05cb2217bb5b",
+  "clean_checkout": false,
+  "source_identity": "Stable modified working tree; exact tested file hashes below. New tests were explicitly included.",
+  "source_sha256": {
+    "demo/asic-bringup/continuous.py": "ac58be856cd82d6a43915a99241f55b252a0b2177c944ba1633917852368b3b9",
+    "demo/asic-bringup/CONTINUOUS.md": "fc3aa789550209f99cd085cc44a62a72aabcc68db446e83a572df759f4903d03",
+    "experiments/max31855_fault_display/build.py": "48a88b528ebbadeee7078256ae70017691cc8591cf60670d884e24bcb1e40b46",
+    "experiments/max31855_fault_display/README.md": "6a53f827a246d99695e8bbd042bc4422983c2083eff1e2fcba3cc358432739a5",
+    "test/test_controller_reply_write.py": "03c82db17014a47a479e9d78a4107efb89918be9451b762730583aef47482a3f",
+    "test/test_controller_serial_integration.py": "a516d2e9c4c6fa9807252da9aa44ed1656f2ca1db56b343d52410cdc8deba423",
+    "test/test_max31855_cleanup.py": "143d387e5d9f304d026c99e062d8237c6d1ad68a857536c126ae98c969b419f3",
+    "test/test_max31855_cli_validation.py": "4d28b7bf75260e301f93db7e1801d081ae16e1b0dc106d5804b144972b802444"
+  },
+  "fixes": [
+    "Standalone specialized MAX31855 utility cleans up its buffer before its trigger, refuses occupied resources, and handles signals through normal cleanup.",
+    "Controller completes counted short writes before monitoring, rejects nonprogress or invalid counts, and uses ASCII JSON escapes to preserve Unicode across MicroPython byte counts."
+  ],
+  "software": {
+    "cases": 1833,
+    "passed": 1833,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "modules": 146,
+    "excluded_modules": 46,
+    "sources_unchanged_during_run": true,
+    "report": "results/transport_cleanup_regression_20261028.json.gz",
+    "sha256": "7414f5c1a8a875a0d8820c4b752cd1299400871dcfcaadd7af5f4c56a738befe"
+  },
+  "new_regression_methods": 23,
+  "transport": {
+    "paired_cases": 8,
+    "methods": 4,
+    "implementation": "Actual BoardSerial, host.run, run_server and ContinuousLoader over macOS PTY; board/kernel callbacks and trial time are simulated.",
+    "healthy": [
+      "normal",
+      "byte-fragmented",
+      "counted-short-write"
+    ],
+    "rejected": [
+      "dropped ARM",
+      "truncated ARM",
+      "stale ARM id",
+      "duplicate ARM",
+      "zero-progress write"
+    ],
+    "cleanup": "Hidden losses invalidate trial and preserve peer clock until explicit CLOSE; visible output failure uses existing global shutdown."
+  },
+  "sensor_lifecycle": {
+    "methods": 10,
+    "complete_generated_utility_runs": 38,
+    "device": "Persistent simulated IIO state inspected before restart, without fixture cleanup."
+  },
+  "fresh_sensor_linux": {
+    "profiles": 8,
+    "audit_checks": 308,
+    "compiled_controls": 65,
+    "utility_sha256": "b2fae4577e1b9cb22ddf824d7c8a88ba690b2b4c6dab3bba984d2ddeb4478898",
+    "scope": "Fresh Linux/QEMU runs and RTL using rebuilt utility, cached qualified kernel/fixture/guest and runtime. Existing guest retains its separate cleanup."
+  },
+  "fresh_controller": {
+    "heap": "128 KiB",
+    "runtime": "Unix MicroPython",
+    "matching_rtl_cases": 13,
+    "matching_source_files": 27,
+    "matching_public_trace_hashes": {
+      "pins": "db7d4d85520edd4eb918f5d89250e330ae5ce2836d01d19869d0a5cc1034b9f5",
+      "bus": "1161d5825b30dffd962982dc7f31c6b211c729c3f01e0a234b77dc5168cb5005",
+      "events": "f19120b22448931308433a50ba99cfe9258203b33d27bb8df1408eb03f45da7b",
+      "outputs": "90cb14e52dfc890c6aa419fb2bd642c00f3e71414f28779ec13b951e2bebaaff"
+    },
+    "unicode_controls": 9
+  },
+  "development_observations": [
+    "Initial paired-test assertion expected OSError; production returns LoaderError. The test expectation was corrected and failure log retained.",
+    "Review exposed UTF-8 byte/character count mismatch in the first short-write implementation. ASCII JSON conversion repairs it; actual MicroPython Unicode controls pass.",
+    "Earlier 13-case runs predate Unicode fix and remain distinct. Final qualified runs are micropython-final and cpython-final."
+  ],
+  "negative_controls": [
+    "Restoring the one-shot controller write makes the reply regression fail.",
+    "Removing the trigger-ownership flag makes the cleanup regression fail."
+  ],
+  "preservation": {
+    "frozen_hardware_baseline": "39baefd6d366a2acd9d109141b951e8599530738",
+    "hardware_sha256": {
+      "src/flex_core.v": "8ffedc8c030ec2a359e9e01a57338cd41f1ef5a5303fe4ae8c0c301b32d704e4",
+      "src/flex_loader.v": "0b34b801d3210a68643392accc79639e2faf9344462176c67f2308faefbd8325",
+      "src/flex_top.v": "6906ac6fb0fbe0c8b65195696c17b34e1466e9298a302970d2ad0766a8258c46",
+      "src/programmable_output.v": "c8301dd599873c0a52191b9777cffdf721e52d1c5760f30e5cb931a39f891f7a",
+      "src/project.v": "d761b29cf37bff2ba279a21dd6c356adc9a19d249278ea2dc0afb794e704904c"
+    },
+    "preexisting_author_files_unchanged": 77,
+    "historical_evidence_unchanged": true
+  },
+  "evidence": {
+    "path": "results/transport_cleanup_repair_20261028_evidence.tar.gz",
+    "sha256": "11a855a9a6aac622829fbef3e13d80e636ae612840c3523b7bc4e7dc13c26d3c",
+    "bytes": 694855,
+    "files": 585,
+    "scope": "Compact source, commands, audits, raw logs and test results. Large traces and kernel/boot binaries remain local with hashes; not a self-contained Linux replay."
+  },
+  "limits": [
+    "No physical board, USB delivery, SDF or silicon measurements.",
+    "Software tests and simulated IIO faults do not guarantee cleanup after SIGKILL, power loss or concurrent device reconfiguration.",
+    "128 KiB Unix MicroPython does not establish actual board RAM or firmware behavior.",
+    "Qualified dependencies were reused; no dependency rebuild or hosted GitHub execution."
+  ]
+}

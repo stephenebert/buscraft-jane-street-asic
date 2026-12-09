@@ -1,0 +1,36 @@
+id	channels	scale	task
+ac97	sync,clk,out	1	Send a TAG and at least one valid PCM slot carrying x in its upper byte, repeat. Report the chosen bit clock.
+am230x	sda	4	Show one host start and one AM230x response with x in humidity low byte, correct sum. Composite single-wire trace.
+avr_pdi	reset,data	1	Send a legal PDI STCS data value x or equivalent decoded data byte, with framing and parity.
+cec	cec	40	Broadcast a CEC header, opcode and operand x. Include EOM and broadcast ACK slots.
+dali	dali	10	Send a forward frame with x in its second byte, including a stop interval.
+dmx512	dmx	1	Send a break, mark, null start code, slot x and a following slot.
+dsi	dsi	10	Send a biphase lighting value x with start and idle.
+em4100	data	20	Send a complete ID containing x with header, row/column parity and stop, repeat for synchronization.
+em4305	data	10	Emit an EM4305 command and data or address field containing x or its low nibble, including required parity.
+flexray	channel	1	Send one base frame containing x, including valid header and frame checksums, at a decoder-supported rate.
+i2s	sck,ws,sd	1	Emit stereo samples with x as one byte of the left channel, plus enough clocks for decoding.
+iec	data,clk,atn	2	Send a serial IEC byte x including the listener transitions. This is a composite trace.
+ir_nec	ir	40	Send a demodulated NEC command x with inverse bytes and lead-in.
+ir_rc5	ir	25	Send demodulated RC5, command x modulo 64, with start, toggle and address.
+ir_rc6	ir	20	Send demodulated RC6 mode 0 with command x and a double-width trailer bit.
+maple_bus	sdcka,sdckb	1	Send a Maple packet including x as a data byte and a correct checksum.
+microwire	cs,sk,si,so	1	Send a complete command/data transaction with x in the data. A composite exchange is permitted.
+miller	data	1	Send x as eight Miller-encoded bits, with explicit leading and trailing symbols to delimit it.
+morse	data	1	Send one decimal Morse numeral x modulo 10 including termination. Choose a short unit and declare it.
+ook	data	1	Send x in a delimited OOK transmission with a preamble and declare the symbol convention.
+pwm	data	1	Show three or more periods with high duty (20 + x modulo 61) percent.
+qi	data	20	Send a Qi packet containing x, with parity, checksum and preamble.
+rc_encode	data	20	Send a complete 12-symbol encoded remote message containing the eight bits of x as binary trits.
+rgb_led_ws281x	din	1	Send a GRB pixel with green x and a latch gap. Include extra synchronization as needed.
+sda2506	clk,d,ce	1	Send an SDA2506 operation with x as a data byte or address field.
+sdcard_sd	cmd,clk	1	Emit a native SD command carrying x in its argument, correct CRC7 and end bit. No response required.
+spdif	data	1	Send a biphase-mark audio subframe containing x as a sample byte with preamble and parity. Provide synchronization.
+st7735	cs,clk,mosi,dc	1	Emit a display command and a data byte x such as pixel data after RAMWR.
+stepper_motor	step,dir	1	Generate 3 + x modulo 8 rising steps in one direction and a direction change with two trailing steps.
+swim	swim	1	Emit a SWIM sequence containing x as data, with synchronization, parity and ACK as applicable.
+t55xx	data	10	Send one standard write command carrying x within the data field. No tag needed.
+tdm_audio	clock,frame,data	1	Send a multichannel audio frame containing x in a sample. Repeat to delimit slots.
+tlc5620	clk,data,load,ldac	1	Send a DAC-address and range bit plus an eight-bit code x and a load pulse.
+usb_power_delivery	cc1	1	Emit a BMC-coded USB PD message with x in a data object, including framing and CRC32.
+usb_signalling	dp,dm	1	Send a low-speed USB data packet containing x with SYNC, PID, bit stuffing, CRC16 and EOP.

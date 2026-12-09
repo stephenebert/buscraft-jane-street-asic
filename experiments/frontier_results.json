@@ -1,0 +1,467 @@
+{
+  "scope": "Discrete model operation counts, not runtime or hardware measurements",
+  "source_sha256": {
+    "causal_population.py": "d02fcd5acf2c64a2aded0250d6c1b8a421073560ac5f18f8af53aaaeb67aa3c7",
+    "causal_frontier.py": "9fb19ba94f776c07f0c95681452fc62a3caab8ea5f18bc862e922e3abdc4496f",
+    "test_causal_frontier.py": "f64cd11ca6b5492ccf67806c5c0dc3cdb776fdb17ac899326e52781e7f774f8d",
+    "measure_frontier.py": "4ade510855d336f5fc8058db99cf4edcf1b3c26cd2ecceb96be4353fc3fd756d"
+  },
+  "clean_i2c": [
+    {
+      "payload": [
+        10
+      ],
+      "maximum": 1,
+      "output_latency": 3,
+      "frontier": {
+        "decoder_calls": 52,
+        "region_visits": 157,
+        "regions_created": 54,
+        "peak_regions": 1,
+        "scheduled_endpoints": 8,
+        "peak_calendar_ticks": 1,
+        "raw_edges": 52,
+        "input_ticks": 4880,
+        "command_endpoint_batches": 6,
+        "command_batches": 4,
+        "applied_output_batches": 4,
+        "peak_output_queue": 1,
+        "final_regions": 1
+      },
+      "indexed": {
+        "age_checks": 9760,
+        "candidate_visits": 52,
+        "decoder_calls": 52,
+        "command_commits": 4,
+        "raw_edges": 52,
+        "peak_context_visits": 1
+      }
+    },
+    {
+      "payload": [
+        10
+      ],
+      "maximum": 8,
+      "output_latency": 3,
+      "frontier": {
+        "decoder_calls": 52,
+        "region_visits": 157,
+        "regions_created": 54,
+        "peak_regions": 1,
+        "scheduled_endpoints": 8,
+        "peak_calendar_ticks": 2,
+        "raw_edges": 52,
+        "input_ticks": 4880,
+        "command_endpoint_batches": 8,
+        "command_batches": 4,
+        "applied_output_batches": 4,
+        "peak_output_queue": 1,
+        "final_regions": 1
+      },
+      "indexed": {
+        "age_checks": 9760,
+        "candidate_visits": 416,
+        "decoder_calls": 416,
+        "command_commits": 32,
+        "raw_edges": 52,
+        "peak_context_visits": 1
+      }
+    },
+    {
+      "payload": [
+        10
+      ],
+      "maximum": 32,
+      "output_latency": 3,
+      "frontier": {
+        "decoder_calls": 52,
+        "region_visits": 157,
+        "regions_created": 54,
+        "peak_regions": 1,
+        "scheduled_endpoints": 8,
+        "peak_calendar_ticks": 2,
+        "raw_edges": 52,
+        "input_ticks": 4880,
+        "command_endpoint_batches": 8,
+        "command_batches": 4,
+        "applied_output_batches": 4,
+        "peak_output_queue": 1,
+        "final_regions": 1
+      },
+      "indexed": {
+        "age_checks": 9760,
+        "candidate_visits": 1664,
+        "decoder_calls": 1664,
+        "command_commits": 128,
+        "raw_edges": 52,
+        "peak_context_visits": 1
+      }
+    },
+    {
+      "payload": [
+        10
+      ],
+      "maximum": 64,
+      "output_latency": 3,
+      "frontier": {
+        "decoder_calls": 52,
+        "region_visits": 163,
+        "regions_created": 56,
+        "peak_regions": 2,
+        "scheduled_endpoints": 8,
+        "peak_calendar_ticks": 2,
+        "raw_edges": 52,
+        "input_ticks": 4880,
+        "command_endpoint_batches": 8,
+        "command_batches": 4,
+        "applied_output_batches": 4,
+        "peak_output_queue": 1,
+        "final_regions": 1
+      },
+      "indexed": {
+        "age_checks": 9760,
+        "candidate_visits": 3226,
+        "decoder_calls": 3124,
+        "command_commits": 256,
+        "raw_edges": 52,
+        "peak_context_visits": 1
+      }
+    },
+    {
+      "payload": [
+        171,
+        255
+      ],
+      "maximum": 1,
+      "output_latency": 3,
+      "frontier": {
+        "decoder_calls": 74,
+        "region_visits": 223,
+        "regions_created": 76,
+        "peak_regions": 1,
+        "scheduled_endpoints": 16,
+        "peak_calendar_ticks": 1,
+        "raw_edges": 74,
+        "input_ticks": 7040,
+        "command_endpoint_batches": 11,
+        "command_batches": 6,
+        "applied_output_batches": 6,
+        "peak_output_queue": 1,
+        "final_regions": 1
+      },
+      "indexed": {
+        "age_checks": 14080,
+        "candidate_visits": 74,
+        "decoder_calls": 74,
+        "command_commits": 6,
+        "raw_edges": 74,
+        "peak_context_visits": 1
+      }
+    },
+    {
+      "payload": [
+        171,
+        255
+      ],
+      "maximum": 8,
+      "output_latency": 3,
+      "frontier": {
+        "decoder_calls": 78,
+        "region_visits": 229,
+        "regions_created": 78,
+        "peak_regions": 2,
+        "scheduled_endpoints": 22,
+        "peak_calendar_ticks": 4,
+        "raw_edges": 74,
+        "input_ticks": 7040,
+        "command_endpoint_batches": 20,
+        "command_batches": 6,
+        "applied_output_batches": 6,
+        "peak_output_queue": 1,
+        "final_regions": 1
+      },
+      "indexed": {
+        "age_checks": 14080,
+        "candidate_visits": 592,
+        "decoder_calls": 592,
+        "command_commits": 48,
+        "raw_edges": 74,
+        "peak_context_visits": 2
+      }
+    },
+    {
+      "payload": [
+        171,
+        255
+      ],
+      "maximum": 32,
+      "output_latency": 3,
+      "frontier": {
+        "decoder_calls": 78,
+        "region_visits": 229,
+        "regions_created": 78,
+        "peak_regions": 2,
+        "scheduled_endpoints": 22,
+        "peak_calendar_ticks": 4,
+        "raw_edges": 74,
+        "input_ticks": 7040,
+        "command_endpoint_batches": 20,
+        "command_batches": 6,
+        "applied_output_batches": 6,
+        "peak_output_queue": 1,
+        "final_regions": 1
+      },
+      "indexed": {
+        "age_checks": 14080,
+        "candidate_visits": 2368,
+        "decoder_calls": 2368,
+        "command_commits": 192,
+        "raw_edges": 74,
+        "peak_context_visits": 2
+      }
+    },
+    {
+      "payload": [
+        171,
+        255
+      ],
+      "maximum": 64,
+      "output_latency": 3,
+      "frontier": {
+        "decoder_calls": 78,
+        "region_visits": 232,
+        "regions_created": 79,
+        "peak_regions": 2,
+        "scheduled_endpoints": 22,
+        "peak_calendar_ticks": 4,
+        "raw_edges": 74,
+        "input_ticks": 7040,
+        "command_endpoint_batches": 20,
+        "command_batches": 6,
+        "applied_output_batches": 6,
+        "peak_output_queue": 1,
+        "final_regions": 1
+      },
+      "indexed": {
+        "age_checks": 14080,
+        "candidate_visits": 4685,
+        "decoder_calls": 4634,
+        "command_commits": 384,
+        "raw_edges": 74,
+        "peak_context_visits": 2
+      }
+    }
+  ],
+  "interior_witnesses": [
+    {
+      "maximum": 64,
+      "output_latency": 0,
+      "glitches": [
+        [
+          2963,
+          2965
+        ],
+        [
+          3443,
+          3448
+        ]
+      ],
+      "cases": [
+        {
+          "name": "endpoints",
+          "first_difference": null,
+          "different_ticks": 0,
+          "raw_at_first_difference": null,
+          "sda_low_drivers_at_first_difference": [],
+          "slowest_received": [
+            [
+              "address",
+              160
+            ],
+            [
+              "data",
+              85
+            ]
+          ]
+        },
+        {
+          "name": "plus_interior_3",
+          "first_difference": 4080,
+          "different_ticks": 163,
+          "raw_at_first_difference": [
+            0,
+            0
+          ],
+          "sda_low_drivers_at_first_difference": [
+            3
+          ],
+          "slowest_received": [
+            [
+              "address",
+              160
+            ],
+            [
+              "data",
+              84
+            ]
+          ]
+        },
+        {
+          "name": "full_population",
+          "first_difference": 4080,
+          "different_ticks": 223,
+          "raw_at_first_difference": [
+            0,
+            0
+          ],
+          "sda_low_drivers_at_first_difference": [
+            3
+          ],
+          "slowest_received": [
+            [
+              "address",
+              160
+            ],
+            [
+              "data",
+              84
+            ]
+          ]
+        }
+      ],
+      "frontier_stats": {
+        "decoder_calls": 108,
+        "region_visits": 337,
+        "regions_created": 116,
+        "peak_regions": 5,
+        "scheduled_endpoints": 25,
+        "peak_calendar_ticks": 3,
+        "raw_edges": 60,
+        "input_ticks": 4880,
+        "command_endpoint_batches": 18,
+        "command_batches": 8,
+        "applied_output_batches": 8,
+        "peak_output_queue": 1,
+        "final_regions": 3
+      }
+    },
+    {
+      "maximum": 64,
+      "output_latency": 3,
+      "glitches": [
+        [
+          2963,
+          2965
+        ],
+        [
+          3443,
+          3448
+        ]
+      ],
+      "cases": [
+        {
+          "name": "endpoints",
+          "first_difference": null,
+          "different_ticks": 0,
+          "raw_at_first_difference": null,
+          "sda_low_drivers_at_first_difference": [],
+          "slowest_received": [
+            [
+              "address",
+              160
+            ],
+            [
+              "data",
+              85
+            ]
+          ]
+        },
+        {
+          "name": "plus_interior_3",
+          "first_difference": 4080,
+          "different_ticks": 166,
+          "raw_at_first_difference": [
+            0,
+            0
+          ],
+          "sda_low_drivers_at_first_difference": [
+            3
+          ],
+          "slowest_received": [
+            [
+              "address",
+              160
+            ],
+            [
+              "data",
+              84
+            ]
+          ]
+        },
+        {
+          "name": "full_population",
+          "first_difference": 4080,
+          "different_ticks": 226,
+          "raw_at_first_difference": [
+            0,
+            0
+          ],
+          "sda_low_drivers_at_first_difference": [
+            3
+          ],
+          "slowest_received": [
+            [
+              "address",
+              160
+            ],
+            [
+              "data",
+              84
+            ]
+          ]
+        }
+      ],
+      "frontier_stats": {
+        "decoder_calls": 107,
+        "region_visits": 340,
+        "regions_created": 117,
+        "peak_regions": 5,
+        "scheduled_endpoints": 24,
+        "peak_calendar_ticks": 5,
+        "raw_edges": 60,
+        "input_ticks": 4880,
+        "command_endpoint_batches": 19,
+        "command_batches": 8,
+        "applied_output_batches": 8,
+        "peak_output_queue": 2,
+        "final_regions": 3
+      }
+    }
+  ],
+  "adversarial": {
+    "maximum": 64,
+    "frontier": {
+      "decoder_calls": 4160,
+      "region_visits": 12670,
+      "regions_created": 4288,
+      "peak_regions": 64,
+      "scheduled_endpoints": 0,
+      "peak_calendar_ticks": 0,
+      "raw_edges": 128,
+      "input_ticks": 6240,
+      "command_endpoint_batches": 0,
+      "command_batches": 0,
+      "applied_output_batches": 0,
+      "peak_output_queue": 0,
+      "final_regions": 64
+    },
+    "indexed": {
+      "age_checks": 12480,
+      "candidate_visits": 6176,
+      "decoder_calls": 4160,
+      "command_commits": 0,
+      "raw_edges": 128,
+      "peak_context_visits": 1
+    }
+  }
+}
