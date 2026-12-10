@@ -17,7 +17,7 @@ The [input manifest](../../../results/build7/census/delay-inputs.json) matches t
 
 ## Rebuild the delay views
 
-From the checkout root, set B7_PHYSICAL to the verified physical ZIP and prepare the [external decoder image](external/README.md). The first command checks the hosted files, restores the local DATE header on temporary copies, and requires the original and adapted hashes to match. It never rewrites the release. Use Icarus with interconnect support and fresh directories.
+From the root of [`buscraft-review-50mhz-r2`](../../../docs/current-release.md#check-the-tagged-checkout), set B7_PHYSICAL to the verified physical ZIP and prepare the [external decoder image](external/README.md). The first command checks the hosted files, restores the local DATE header on temporary copies, and requires the original and adapted hashes to match. It never rewrites the release. Use Icarus with interconnect support and fresh directories.
 
 ~~~sh
 python3 -B -m experiments.build7.census.views build/census-views

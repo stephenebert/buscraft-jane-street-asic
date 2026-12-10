@@ -91,7 +91,7 @@ a stuck bus and full Fast-mode compliance remain untested.
 
 ## Replay
 
-Run from the tagged checkout with Python 3.11 or later. The two commands
+Run from the root of [`buscraft-review-50mhz-r2`](../../../docs/current-release.md#check-the-tagged-checkout) with Python 3.11 or later. The two commands
 reanalyze the saved captures. The first explicitly skips a fresh external
 decode unless you add `--decode` and have the [pinned local sigrok image](../census/external/README.md#reproduce-from-the-repository-root).
 

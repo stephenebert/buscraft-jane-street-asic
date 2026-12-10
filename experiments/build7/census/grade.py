@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Check decoded fields without importing transmitter code. Fail closed on unknown roles."""
 
+from itertools import groupby
 import re
 from zlib import crc32
 
@@ -54,7 +55,15 @@ def check(role, annotations, x, rows):
             and v.count("Stop bit") == 6
         )
     if role == "am230x":
-        return ordered("Start", "Response", "Byte: 0x01", "Byte: 0x" + lower, "Checksum: OK", "End")
+        data = [t for t in v if t.startswith("Byte:")]
+        if len(data) != 5 or not all(re.fullmatch(r"Byte: 0x[0-9a-f]{2}", t) for t in data):
+            return False
+        values = [int(t[-2:], 16) for t in data]
+        return (
+            ordered("Start", "Response", *data, "Checksum: OK", "End")
+            and values[:2] == [1, x]
+            and values[4] == sum(values[:4]) % 256
+        )
     if role == "dali":
         return ordered("Startbit: 1", "Raw data: FE", "Raw data: " + upper, "BROADCAST")
     if role == "rgb_led_ws281x":
@@ -209,8 +218,27 @@ def check(role, annotations, x, rows):
             and v.count("ack") == v.count("parity") == 6
         )
     if role == "ac97":
-        frame = ["9000", "READY: 1", "VALID: 200", "CODEC: 0", "00000", "00000", lower + "000"]
-        return ordered(*frame, *frame)
+        fields = [r for r in annotations if r["text"] not in ("0", "1")]
+        tags = [i for i, r in enumerate(fields) if re.fullmatch(r"[0-9a-f]{4}", r["text"])]
+        if len(tags) != 2 or tags[0] != 0:
+            return False
+        for start, stop in zip(tags, [tags[1], len(fields)]):
+            frame = fields[start:stop]
+            if [r["text"] for r in frame[:4]] != ["9000", "READY: 1", "VALID: 200", "CODEC: 0"]:
+                return False
+            # sigrok labels a valid PCM slot twice over the same bit interval.
+            # Count physical slots once. The tag above enables only slot 3.
+            slots = [
+                [r["text"] for r in group]
+                for _, group in groupby(frame[4:], key=lambda r: (r["start_ns"], r["end_ns"]))
+            ]
+            if len(slots) != 12 or not all(
+                re.fullmatch(r"[0-9a-f]{5}", word) for slot in slots for word in slot
+            ):
+                return False
+            if any(int(word, 16) >> 12 != x for word in slots[2]):
+                return False
+        return True
     if role == "spdif":
         return ordered("Preamble B", f"Audio {x << 16:#x}", f"P: {x.bit_count() % 2}", "Preamble W")
     if role == "iec":

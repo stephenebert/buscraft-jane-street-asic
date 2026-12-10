@@ -111,6 +111,8 @@ by external decoders on the paired chip simulations.
 
 ## Recheck
 
+For the later check of the AM230x humidity byte and AC'97 PCM slot, start on `main` and follow [Check the payload fields](../census/README.md#check-the-payload-fields). It uses the same live-byte recordings.
+
 Run these checks from the root of the [tagged checkout](../../../docs/current-release.md#check-the-tagged-checkout) with Python 3.11 or newer.
 
 ```sh

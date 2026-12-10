@@ -36,7 +36,7 @@ on altered copies of the captures. No such faults appeared in the original
 traces. All times describe functional simulation without SDF. They do not
 establish physical timing margins or full protocol compliance.
 
-From the repository root, check all saved traces with
+From the root of [`buscraft-review-50mhz-r2`](../../../docs/current-release.md#check-the-tagged-checkout), check all saved traces with
 `python3 -B -m experiments.build7.reactive.supplement`.
 With the same physical archive and simulation dependencies as the registered
 run, add `--simulate /path/to/fresh-directory --physical /path/to/Buscraft-physical.zip`

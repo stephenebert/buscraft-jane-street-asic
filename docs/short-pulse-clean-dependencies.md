@@ -1,5 +1,7 @@
 # Reproduce a pulse requirement from clean checkouts
 
+This procedure uses the history and evidence archives of the private engineering repository. To check the pulse cases rerun on the submitted 50 MHz design, use the [historical replay download](historical-replays.md#check-the-recordings).
+
 Use two checkouts: a pinned historical release builds and qualifies the Linux
 dependencies; the current committed source executes the Buscraft recipe.
 The dependency builder's historical circuit results are not Buscraft results.
@@ -227,6 +229,8 @@ Two tracked packets retain the evidence:
   155 files, including 99 frozen source files and the raw three-case Linux/UART
   observations. Restoration independently re-audited those observations and
   preserved the mismatch.
+
+Run these three checks from the engineering checkout that contains both evidence packets and the historical submission index.
 
 ```sh
 python3 -B tools/short_pulse_clean_setup_evidence.py verify

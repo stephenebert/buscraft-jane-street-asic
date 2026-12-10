@@ -38,7 +38,7 @@ capture hashes. These are functional simulations without SDF.
 
 ## Reproduce from the repository root
 
-With the [pinned decoder image](../external/README.md) installed, the first
+Use the root of [`buscraft-review-50mhz-r2`](../../../../docs/current-release.md#check-the-tagged-checkout). With the [pinned decoder image](../external/README.md) installed, the first
 command rechecks all saved traces and annotations offline. The second runs
 Icarus Verilog in a fresh output directory with `B7_PHYSICAL` set to the
 [frozen](../../blind/freeze.json) `Buscraft-physical.zip`.

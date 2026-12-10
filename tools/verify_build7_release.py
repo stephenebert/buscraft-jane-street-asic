@@ -78,7 +78,11 @@ def main():
     record = json.loads((ROOT / "results/build7/submission.json").read_text())
     require("paper" not in record, "paper metadata in submission")
     head = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True, cwd=ROOT).strip()
-    require(release["commit"] == head, "checkout revision")
+    require(
+        release["commit"] == head,
+        f"checkout revision {head}. Run this verifier from tag {record['tag']} "
+        f"({release['commit']}). See docs/current-release.md#check-the-tagged-checkout.",
+    )
     paper = subprocess.check_output(
         ["git", "ls-tree", "--name-only", head, "--", "docs/submission-writeup.pdf"], cwd=ROOT,
     )

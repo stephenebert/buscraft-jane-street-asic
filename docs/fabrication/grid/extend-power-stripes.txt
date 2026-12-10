@@ -1,0 +1,97 @@
+[WARNING ORD-0039] .openroad ignored with -python
+[INFO] rail via stack: via1_2_2100_440_1_5_410_410 + via2_3_2100_440_1_5_410_410 + via3_4_2100_440_1_5_410_410
+[INFO] 0 macro signal pin shapes on Metal4: SRAM column stripes keep clear of them
+[INFO] engines\[0\].core.sram_store.imem: VPWR stripe at x=233.83 moved -0.69 um onto a column
+[INFO] engines\[0\].core.sram_store.imem: VPWR stripe at x=278.79 moved -0.69 um onto a column
+[INFO] engines\[0\].core.sram_store.imem: VPWR stripe at x=323.75 moved +2.23 um onto a column
+[INFO] engines\[0\].core.sram_store.imem: VGND stripe at x=239.45 moved -0.69 um onto a column
+[INFO] engines\[0\].core.sram_store.imem: VGND stripe at x=284.41 moved -0.69 um onto a column
+[INFO] engines\[0\].core.sram_store.imem: VGND stripe at x=329.37 moved +1.75 um onto a column
+[INFO] engines\[0\].core.sram_store.imem: VPWR stripe added at x=310.52 um (band) so the band has two pairs
+[INFO] engines\[0\].core.sram_store.imem: VGND stripe added at x=305.38 um (band) to pair with the VPWR stripe at x=310.52 um (band)
+[INFO] engines\[0\].core.sram_store.imem: array-every-other: array L: 8 pair positions, 2 held by the grid, +2 pairs (0 positions blocked by pins / rails)
+[INFO] engines\[0\].core.sram_store.imem: array-every-other: array R: 7 pair positions, 2 held by the grid, +1 pairs (0 positions blocked by pins / rails)
+[INFO] engines\[0\].core.sram_store.imem: array L: 4 pairs, band: 2 pairs, array R: 3 pairs; VPWR 9 / VGND 9 stripes for the 5 / 5 tile stripes crossing the macro
+[INFO] engines\[1\].core.sram_store.imem: VPWR stripe at x=503.59 moved +2.08 um onto a column
+[INFO] engines\[1\].core.sram_store.imem: VPWR stripe at x=548.55 moved +2.08 um onto a column
+[INFO] engines\[1\].core.sram_store.imem: VPWR stripe at x=593.51 moved -9.16 um onto a column
+[INFO] engines\[1\].core.sram_store.imem: VPWR stripe at x=638.47 moved -7.20 um onto a column
+[INFO] engines\[1\].core.sram_store.imem: VPWR stripe at x=683.43 moved +2.75 um onto a column
+[INFO] engines\[1\].core.sram_store.imem: VPWR stripe at x=728.39 moved +2.75 um onto a column
+[INFO] engines\[1\].core.sram_store.imem: VGND stripe at x=509.21 moved +2.08 um onto a column
+[INFO] engines\[1\].core.sram_store.imem: VGND stripe at x=554.17 moved +2.08 um onto a column
+[INFO] engines\[1\].core.sram_store.imem: VGND stripe at x=599.13 moved +1.25 um onto a column
+[INFO] engines\[1\].core.sram_store.imem: VGND stripe at x=644.09 moved +2.75 um onto a column
+[INFO] engines\[1\].core.sram_store.imem: VGND stripe at x=689.05 moved +2.75 um onto a column
+[INFO] engines\[1\].core.sram_store.imem: VGND stripe at x=734.01 moved -8.49 um onto a column
+[INFO] engines\[1\].core.sram_store.imem: VGND stripe added at x=589.97 um (array L) to pair with the VPWR stripe at x=584.35 um (array L)
+[INFO] engines\[1\].core.sram_store.imem: VGND stripe added at x=636.42 um (band) to pair with the VPWR stripe at x=631.27 um (band)
+[INFO] engines\[1\].core.sram_store.imem: VPWR stripe added at x=605.52 um (band) to pair with the VGND stripe at x=600.38 um (band)
+[INFO] engines\[1\].core.sram_store.imem: VPWR stripe added at x=652.46 um (array R) to pair with the VGND stripe at x=646.84 um (array R)
+[INFO] engines\[1\].core.sram_store.imem: array-every-other: array L: 8 pair positions, 3 held by the grid, +2 pairs (0 positions blocked by pins / rails)
+[INFO] engines\[1\].core.sram_store.imem: array-every-other: array R: 7 pair positions, 3 held by the grid, +2 pairs (0 positions blocked by pins / rails)
+[INFO] engines\[1\].core.sram_store.imem: array L: 5 pairs, band: 2 pairs, array R: 5 pairs; VPWR 12 / VGND 12 stripes for the 6 / 6 tile stripes crossing the macro
+[INFO] engines\[2\].core.sram_store.imem: VPWR stripe at x=1133.03 moved +1.35 um onto a column
+[INFO] engines\[2\].core.sram_store.imem: VPWR stripe at x=1177.99 moved +1.35 um onto a column
+[INFO] engines\[2\].core.sram_store.imem: VPWR stripe at x=1222.95 moved +3.33 um onto a column
+[INFO] engines\[2\].core.sram_store.imem: VPWR stripe at x=1267.91 moved +2.02 um onto a column
+[INFO] engines\[2\].core.sram_store.imem: VPWR stripe at x=1312.87 moved +2.02 um onto a column
+[INFO] engines\[2\].core.sram_store.imem: VGND stripe at x=1138.65 moved +1.35 um onto a column
+[INFO] engines\[2\].core.sram_store.imem: VGND stripe at x=1183.61 moved +1.35 um onto a column
+[INFO] engines\[2\].core.sram_store.imem: VGND stripe at x=1228.57 moved +2.85 um onto a column
+[INFO] engines\[2\].core.sram_store.imem: VGND stripe at x=1273.53 moved +2.02 um onto a column
+[INFO] engines\[2\].core.sram_store.imem: VGND stripe at x=1318.49 moved +2.02 um onto a column
+[INFO] engines\[2\].core.sram_store.imem: VPWR stripe added at x=1200.53 um (band) so the band has two pairs
+[INFO] engines\[2\].core.sram_store.imem: VGND stripe added at x=1195.38 um (band) to pair with the VPWR stripe at x=1200.53 um (band)
+[INFO] engines\[2\].core.sram_store.imem: array-every-other: array L: 8 pair positions, 2 held by the grid, +2 pairs (0 positions blocked by pins / rails)
+[INFO] engines\[2\].core.sram_store.imem: array-every-other: array R: 7 pair positions, 2 held by the grid, +2 pairs (0 positions blocked by pins / rails)
+[INFO] engines\[2\].core.sram_store.imem: array L: 4 pairs, band: 2 pairs, array R: 4 pairs; VPWR 10 / VGND 10 stripes for the 5 / 5 tile stripes crossing the macro
+[INFO] engines\[3\].core.sram_store.imem: VPWR stripe at x=1402.79 moved +4.12 um onto a column
+[INFO] engines\[3\].core.sram_store.imem: VPWR stripe at x=1447.75 moved +4.12 um onto a column
+[INFO] engines\[3\].core.sram_store.imem: VPWR stripe at x=1492.71 moved +2.81 um onto a column
+[INFO] engines\[3\].core.sram_store.imem: VPWR stripe at x=1537.67 moved +4.79 um onto a column
+[INFO] engines\[3\].core.sram_store.imem: VPWR stripe at x=1582.63 moved +4.79 um onto a column
+[INFO] engines\[3\].core.sram_store.imem: VPWR stripe at x=1627.59 moved -6.46 um onto a column
+[INFO] engines\[3\].core.sram_store.imem: VGND stripe at x=1408.41 moved +4.12 um onto a column
+[INFO] engines\[3\].core.sram_store.imem: VGND stripe at x=1453.37 moved +4.12 um onto a column
+[INFO] engines\[3\].core.sram_store.imem: VGND stripe at x=1498.33 moved +2.35 um onto a column
+[INFO] engines\[3\].core.sram_store.imem: VGND stripe at x=1543.29 moved +4.79 um onto a column
+[INFO] engines\[3\].core.sram_store.imem: VGND stripe at x=1588.25 moved +4.79 um onto a column
+[INFO] engines\[3\].core.sram_store.imem: VGND stripe added at x=1615.52 um (array R) to pair with the VPWR stripe at x=1621.13 um (array R)
+[INFO] engines\[3\].core.sram_store.imem: VPWR stripe added at x=1521.28 um (band) so the band has two pairs
+[INFO] engines\[3\].core.sram_store.imem: VGND stripe added at x=1526.42 um (band) to pair with the VPWR stripe at x=1521.28 um (band)
+[INFO] engines\[3\].core.sram_store.imem: array-every-other: array L: 8 pair positions, 2 held by the grid, +2 pairs (0 positions blocked by pins / rails)
+[INFO] engines\[3\].core.sram_store.imem: array-every-other: array R: 7 pair positions, 3 held by the grid, +1 pairs (0 positions blocked by pins / rails)
+[INFO] engines\[3\].core.sram_store.imem: array L: 4 pairs, band: 2 pairs, array R: 4 pairs; VPWR 10 / VGND 10 stripes for the 6 / 5 tile stripes crossing the macro
+[INFO] shared_memory.dmem: VPWR stripe at x=818.31 moved +4.83 um onto a column
+[INFO] shared_memory.dmem: VPWR stripe at x=863.27 moved +4.83 um onto a column
+[INFO] shared_memory.dmem: VPWR stripe at x=908.23 moved +2.60 um onto a column
+[INFO] shared_memory.dmem: VPWR stripe at x=953.19 moved +5.50 um onto a column
+[INFO] shared_memory.dmem: VPWR stripe at x=998.15 moved +5.50 um onto a column
+[INFO] shared_memory.dmem: VGND stripe at x=823.93 moved +4.83 um onto a column
+[INFO] shared_memory.dmem: VGND stripe at x=868.89 moved +4.83 um onto a column
+[INFO] shared_memory.dmem: VGND stripe at x=913.85 moved +7.28 um onto a column
+[INFO] shared_memory.dmem: VGND stripe at x=958.81 moved +5.50 um onto a column
+[INFO] shared_memory.dmem: VGND stripe at x=1003.77 moved +5.50 um onto a column
+[INFO] shared_memory.dmem: VGND stripe added at x=905.67 um (band) to pair with the VPWR stripe at x=910.83 um (band)
+[INFO] shared_memory.dmem: VPWR stripe added at x=926.27 um (band) to pair with the VGND stripe at x=921.12 um (band)
+[INFO] shared_memory.dmem: array-every-other: array L: 8 pair positions, 2 held by the grid, +2 pairs (0 positions blocked by pins / rails)
+[INFO] shared_memory.dmem: array-every-other: array R: 7 pair positions, 2 held by the grid, +1 pairs (0 positions blocked by pins / rails)
+[INFO] shared_memory.dmem: array L: 4 pairs, band: 2 pairs, array R: 3 pairs; VPWR 9 / VGND 9 stripes for the 5 / 5 tile stripes crossing the macro
+[INFO] engines\[0\].core.sram_store.imem: VPWR: 10 tile stripes replaced by 9 on the macro's tracks (3 via masters per rail crossing)
+[INFO] engines\[1\].core.sram_store.imem: VPWR: 12 tile stripes replaced by 12 on the macro's tracks (3 via masters per rail crossing)
+[INFO] engines\[2\].core.sram_store.imem: VPWR: 10 tile stripes replaced by 10 on the macro's tracks (3 via masters per rail crossing)
+[INFO] engines\[3\].core.sram_store.imem: VPWR: 12 tile stripes replaced by 10 on the macro's tracks (3 via masters per rail crossing)
+[INFO] shared_memory.dmem: VPWR: 10 tile stripes replaced by 9 on the macro's tracks (3 via masters per rail crossing)
+[INFO] VPWR: 62 tile stripes kept, 50 full-height stripes added over macro pin columns
+[INFO] VPWR: 0 via / patch shapes removed from the 3.0 um bands beside 5 macro pin faces
+[INFO] VPWR: tidy: 0 redundant stripe segments dropped, 0 partial-height stripes extended to full height, 0 duplicate and 0 orphan pin boxes dropped, 62 stripes remain
+[INFO] engines\[0\].core.sram_store.imem: VGND: 10 tile stripes replaced by 9 on the macro's tracks (3 via masters per rail crossing)
+[INFO] engines\[1\].core.sram_store.imem: VGND: 12 tile stripes replaced by 12 on the macro's tracks (3 via masters per rail crossing)
+[INFO] engines\[2\].core.sram_store.imem: VGND: 10 tile stripes replaced by 10 on the macro's tracks (3 via masters per rail crossing)
+[INFO] engines\[3\].core.sram_store.imem: VGND: 10 tile stripes replaced by 10 on the macro's tracks (3 via masters per rail crossing)
+[INFO] shared_memory.dmem: VGND: 10 tile stripes replaced by 9 on the macro's tracks (3 via masters per rail crossing)
+[INFO] VGND: 63 tile stripes kept, 50 full-height stripes added over macro pin columns
+[INFO] VGND: 0 via / patch shapes removed from the 3.0 um bands beside 5 macro pin faces
+[INFO] VGND: 2 partial-height segments at x=1093.69 um replaced by one full-height stripe (+0 rail via stacks)
+[INFO] VGND: tidy: 0 redundant stripe segments dropped, 1 partial-height stripes extended to full height, 1 duplicate and 0 orphan pin boxes dropped, 62 stripes remain

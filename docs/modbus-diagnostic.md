@@ -45,7 +45,7 @@ The 3,081 rows above come from the original 40 MHz run. For the 50 MHz
 rerun of the same nine requests, open `fc03-rtl/verified.json` and
 `fc03-gates/verified.json` under `receipts/history/modbus/` in the
 [historical replay download](historical-replays.md#check-the-recordings).
-Both records show five replies and four silent requests.
+Both records show five replies and four silent requests. The [50 MHz Modbus evidence](historical-replays.md#modbus-at-50-mhz) also covers the gap before the CRC and the later client test that drained a delayed reply.
 
 ## Sender timing sweep
 

@@ -73,6 +73,8 @@ For a fault on the simulated chip, see [what reached Linux over SocketCAN](../ex
 
 The [three-role draw](../experiments/build7/blind/beacon.json) and [30-role draw](../experiments/build7/census/beacon.json) each include a private GitHub branch event and two copies of the public beacon response. The archived event gives the registration time. The signed public rounds supply the random values needed to reproduce both selections offline. Checking that the bundled plans match the files in those two registered commits requires access to the earlier private repository.
 
+For the transmitter draw, 49 catalogue entries passed the initial screen and 35 met the [registered selection rules](../experiments/build7/census/PLAN.md#eligible-roles-and-selection). The beacon selected 30, and all 30 sent the assigned messages. A [later check on the same recordings](../experiments/build7/census/README.md#check-the-payload-fields) verifies which byte carries the humidity value and which audio slot carries the sample.
+
 For the [live-request trial](../experiments/build7/reactive/README.md#what-was-fixed-when), a second draw supplied the inputs after firmware hand-in. From the root of the [tagged checkout](current-release.md#check-the-tagged-checkout), run `python3 -B -m experiments.build7.reactive.commits` to verify the registered source files and confirm the firmware commit directly followed the plan.
 
 ## How did I check the hardware?

@@ -131,7 +131,7 @@ row records sequence, sample, command, requested length and returned bytes.
 A null reply means the transfer failed.
 
 ```sh
-python -B -m experiments.build7.driver_matrix.standalone
+python3 -B -m experiments.build7.driver_matrix.standalone
 ```
 
 For **fresh QEMU boots** in a checkout, use a Linux ARM64 Docker environment.
@@ -148,7 +148,7 @@ to run this control.
 study=experiments/build7/driver_matrix
 sh "$study/build_guest.sh" /tmp/stock-guest /path/to/kernel-archives
 sh "$study/build_repair.sh" /tmp/patched-guest /path/to/kernel-archives /tmp/stock-guest
-python -B -m experiments.build7.driver_matrix.standalone --run /tmp/stock-guest /tmp/patched-guest /tmp/new-control
+python3 -B -m experiments.build7.driver_matrix.standalone --run /tmp/stock-guest /tmp/patched-guest /tmp/new-control
 ```
 
 ## Scope and controls
@@ -183,11 +183,11 @@ python -B -m experiments.build7.driver_matrix.standalone --run /tmp/stock-guest 
 
 ## Recheck
 
-Run from the repository root with Python 3.11 or newer.
+Run from the root of [`buscraft-review-50mhz-r2`](../../../docs/current-release.md#check-the-tagged-checkout) with Python 3.11 or newer.
 
 ```sh
-python -B -m experiments.build7.driver_matrix.verify
-python -B -m experiments.build7.driver_matrix.repair
+python3 -B -m experiments.build7.driver_matrix.verify
+python3 -B -m experiments.build7.driver_matrix.repair
 ```
 
 This rebuilds the two firmware images per driver, checks boot arguments,
@@ -204,8 +204,8 @@ can override the image ID for local toolchains. The scripts use offline containe
 
 ```sh
 sh experiments/build7/driver_matrix/build_guest.sh /tmp/sensor-study /path/to/kernel-archives
-python -B experiments/build7/driver_matrix/run.py /tmp/sensor-study verified --jobs 5
-python -B -c 'from pathlib import Path; from experiments.build7.driver_matrix.verify import evaluate; print(evaluate(Path("/tmp/sensor-study/verified"))["primary"])'
+python3 -B experiments/build7/driver_matrix/run.py /tmp/sensor-study verified --jobs 5
+python3 -B -c 'from pathlib import Path; from experiments.build7.driver_matrix.verify import evaluate; print(evaluate(Path("/tmp/sensor-study/verified"))["primary"])'
 ```
 
 To repeat the follow-up, keep the stock workspace from the commands above.
@@ -213,8 +213,8 @@ Use the same archive, tool image and physical ZIP.
 
 ```sh
 sh experiments/build7/driver_matrix/build_repair.sh /tmp/sensor-fix /path/to/kernel-archives /tmp/sensor-study
-python -B experiments/build7/driver_matrix/run.py /tmp/sensor-fix verified --jobs 5
-python -B - <<'PYTHON'
+python3 -B experiments/build7/driver_matrix/run.py /tmp/sensor-fix verified --jobs 5
+python3 -B - <<'PYTHON'
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from experiments.build7.driver_matrix import repair

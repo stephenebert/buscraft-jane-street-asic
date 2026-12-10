@@ -95,7 +95,7 @@ The [kernel recipe](kernel.sh) extends the
 [existing guest configuration](../../../linux_integration/kernel.config).
 The [initramfs recipe](rootfs.sh) installs the relay, BusyBox, the original
 `lsusb` executable and its runtime libraries. A separate rebuild reproduced
-the kernel and initramfs byte for byte. With Icarus on PATH and
+the kernel and initramfs byte for byte. To run the chip simulation, start at the root of [`buscraft-review-50mhz-r2`](../../../../docs/current-release.md#check-the-tagged-checkout). With Icarus on PATH and
 `B7_PHYSICAL` set to the local physical archive, choose fresh output paths.
 
 ~~~sh

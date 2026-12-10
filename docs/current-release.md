@@ -51,6 +51,8 @@ git clone --branch buscraft-review-50mhz-r2 https://github.com/stephenebert/busc
 cd buscraft-review
 ~~~
 
+If a replay on `main` stops with `ValueError: protocol_program.py`, the registered assembler hash differs. Run that command in the tagged clone above. To confirm you are there, `git rev-parse HEAD` should print `6aab3762c7d17232af6811847586acd8e22bee58`.
+
 From that directory, use Python 3.11 or later to check the [live-request draw](../experiments/build7/reactive/), [controllers and duplex UART](controllers.md), [CAN arbitration](../experiments/build7/can_arbitration/) and [separate CAN pins](../experiments/build7/can_transceiver/).
 
 ~~~sh
@@ -87,7 +89,9 @@ The [additional checks in the checkout](build-and-bringup.md#check-the-design-in
 
 <a id="layout-and-timing"></a>
 
-**All ten official Tiny Tapeout prechecks passed on the prior submission build.** The [official test results](fabrication/precheck/results.xml) and [run record](fabrication/run.json) identify run `48214307554` of `stephenebert/buscraft-submission` at `995a49b6159b3bf4e08e0a40cc288a2d7401a6eb`. The [fabrication guide](fabrication/README.md) traces this evidence.
+**All ten official Tiny Tapeout prechecks passed in this repository.** [Run `48229653967`](https://github.com/stephenebert/buscraft-asic/actions/runs/48229653967) used hardware revision `0412b55`. The [run record](fabrication/submission-run-48229653967.json) identifies the ten tests and the raw GDS. To compare it with the original engineering layout, follow the [offline hosted-layout check](submission-provenance.md#verify-the-hosted-layout).
+
+An earlier rebuild in the submission repository also passed all ten. Its [test results](fabrication/precheck/results.xml) belong to [run `48214307554`](fabrication/run.json).
 
 The [physical ZIP](#get-the-review-package) contains the original engineering layout from run `47674780883` of `stephenebert/buscraft`. Extract it to inspect the files below.
 
@@ -101,6 +105,7 @@ The hosted netlist and DEF are byte-identical to the ones used locally. The GDS 
 
 | View | SHA-256 |
 |---|---|
+| This repository’s run 48229653967 GDS | `245976bd6cd2401f7b58a225c2773a114f78ef51b3515f56862942c33a2f9d32` |
 | Engineering run 47674780883 GDS | `e78b4d526c188e595c1aa1e722666aac03565aac6b23e15ba6bee7288bf782f4` |
 | Local GDS | `50cc018bb295015f4d587a4e8b7ff3c941eaaea6b0fdc688ab0e8a0f4382301b` |
 | Logical gate netlist | `40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a` |
@@ -111,9 +116,11 @@ The hosted netlist and DEF are byte-identical to the ones used locally. The GDS 
 | Typical | +5.807 ns | +3.807 ns | +0.349 ns | 84.087 ns |
 | Slow | +2.387 ns | +0.387 ns | +0.706 ns | 86.237 ns |
 
+For the preceding four-engine layout, the [earlier 50 MHz screen](fabrication/timing-and-grid.md#the-earlier-50-mhz-screen) records why the instruction fetch changed.
+
 The 20 ns clock leaves 8 ns each way in the default flow. The additional screen holds both external delays at 10 ns. The fast logic library is at −40 °C and fast SRAM at −55 °C. All views use nominal extracted RC. The latest HX711 response at the simulated reader was 84.944 ns across 3,750 fixed-clock observations. A [separate study](../experiments/build7/under_load/#where-does-the-clock-start) with clock offsets, jitter and variable input delay reached 84.962 ns within the wire budget. Propagation runs skip timing-check sections. Static checks cover setup and hold separately. At 60 MHz with 10 ns each way, setup missed by 2.946 ns. The selected design runs at 50 MHz.
 
-The [repair](../experiments/build7/physical/README.md) is part of the build. The SRAM settings disable Magic DRC. KLayout checks geometry. The 118 abstract obstruction markers had no SRAM Metal4 drawing in their boxes. The 27 populated mask layers matched the foundry master. After stripe extension, the connectivity checks found both supply grids connected. These checks do not measure power consumption. Netgen reported a unique match with array internals black-boxed. The RTL-to-gate equivalence checks used 675 EQY partitions and 9,616 ABC comparisons with matching SRAM responses. Both checks rejected a deliberate two-bit address swap.
+The [repair](../experiments/build7/physical/README.md) is part of the build. The SRAM settings disable Magic DRC. KLayout checks geometry. The 118 abstract obstruction markers had no SRAM Metal4 drawing in their boxes. The 27 populated mask layers matched the foundry master. The [hosted power-grid reports](fabrication/timing-and-grid.md#the-submission-power-grid) show the intermediate markers, the SRAM stripe extension and the final connectivity check on both supply nets. These checks do not measure power consumption. Netgen reported a unique match with array internals black-boxed. The RTL-to-gate equivalence checks used 675 EQY partitions and 9,616 ABC comparisons with matching SRAM responses. Both checks rejected a deliberate two-bit address swap.
 
 ## Recreate the layout figure
 

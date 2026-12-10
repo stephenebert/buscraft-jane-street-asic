@@ -27,7 +27,7 @@ I copied and hashed the 30 [first submissions](handins.json) in seven batches be
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Submissions | 9 | 3 | 9 | 4 | 1 | 2 | 2 |
 
-**Grading.** Each generator saw two withheld bytes at assembly time. The loader read back every word. A passive pull on pin 3 selected which message to send. The harness made no further changes during capture. I compared all public pin records from RTL and the hosted functional netlist. The [external decoder](external/README.md) received the resolved levels and timestamps. I wrote some format-specific checks in the [grader](grade.py) after seeing the decoder annotations. To test those checks, I swapped the expected answers for each pair of recordings. The grader rejected all 60 mismatches. No firmware repairs or replacements entered the score.
+**Grading.** Each generator saw two withheld bytes at assembly time. The loader read back every word. A passive pull on pin 3 selected which message to send. The harness made no further changes during capture. I compared all public pin records from RTL and the hosted functional netlist. The [external decoder](external/README.md) received the resolved levels and timestamps. I wrote some format-specific checks in the [original grader](https://github.com/stephenebert/buscraft-asic/blob/buscraft-review-50mhz-r2/experiments/build7/census/grade.py) after seeing the decoder annotations. To test those checks, I swapped the expected answers for each pair of recordings. The grader rejected all 60 mismatches. No firmware repairs or replacements entered the score.
 
 ## What counts as one entry?
 
@@ -42,6 +42,16 @@ The [inventory](external/inventory.md) starts with 60 direct-input decoders. It 
 | [DCF77](dcf77.py) | 1 | A 100,000× expansion placed the recorded pulses on a minute scale. Both preset times decoded with all three even-parity checks. No real-time stability test. |
 
 The hidden low-speed USB packets required no stuffing. Two [additional packets](../../../results/build7/census/stuff/) with FF and 7F required two and one inserted bits respectively. Their independent decodes included the expected stuffing and CRC. For EM4305 the checker verifies both the LSB-first byte and a mirrored copy used by the decoder. For the stepper role it checks the final direction on the pins because the decoder reports each step at the next edge. Unknown device names in infrared lookups do not indicate framing errors.
+
+## Check the payload fields
+
+The original grader could accept the requested byte from the AM230x temperature field or from an inactive AC'97 slot. I rechecked all eight recordings from the prepared-message and [live-byte studies](../live_data/README.md). Each requested byte was in the AM230x humidity-low field or in AC'97 PCM slot 3 of both frames. The stricter grader rejected all 255 other byte values for each recording.
+
+Run this later check from the root of the `main` checkout with Python 3.11 or newer. It uses the saved sigrok annotations and checks that the RTL and gate pin histories match. Add `--decode` with the [registered sigrok image](external/README.md#reproduce-from-the-repository-root) installed to decode all eight recordings again and try two altered waveforms. One moves the AM230x byte into the temperature field while preserving its checksum. The other moves the AC'97 sample into inactive slot 4 for just the first frame.
+
+~~~sh
+python3 -B -m experiments.build7.census.field_replay
+~~~
 
 ## Reproduce
 

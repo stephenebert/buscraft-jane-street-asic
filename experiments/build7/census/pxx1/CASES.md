@@ -42,7 +42,7 @@ docker build -t protocol-independent-i2c:4dccfc19c9eb16be experiments/independen
 python3 -B -m experiments.build7.census.pxx1.judge "$TRACE" --sigrok-dir "$D"
 ~~~
 
-The full verifier checks the pin traces, the three mutations and agreement between the archived reports on every run. It prints `SKIP` for each PXX1 runtime omitted. With the environment and files above, run both runtimes and compare their outputs with the archived reports, including the sigrok-cli waveform and output hashes. The separate `--decode` option reruns the catalogue decoders.
+The full verifier checks the pin traces, the three mutations and agreement between the archived reports on every run. It prints `SKIP` for each PXX1 runtime omitted. From the root of [`buscraft-review-50mhz-r2`](../../../../docs/current-release.md#check-the-tagged-checkout), use the environment and files above to run both runtimes and compare their outputs with the archived reports, including the sigrok-cli waveform and output hashes. The separate `--decode` option reruns the catalogue decoders.
 
 ~~~sh
 python3 -B -m experiments.build7.census.verify --sigrok-dir "$D"

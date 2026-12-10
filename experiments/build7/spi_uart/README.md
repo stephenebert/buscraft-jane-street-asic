@@ -73,11 +73,11 @@ It does not test indefinite streaming, baud recovery or fault recovery.
 
 ## Replay and regeneration
 
-Run from the repository root with Python 3.11 or newer. Offline replay needs
+Run from the root of [`buscraft-review-50mhz-r2`](../../../docs/current-release.md#check-the-tagged-checkout) with Python 3.11 or newer. Offline replay needs
 only the standard library and the repository files.
 
 ~~~sh
-python -B -m experiments.build7.spi_uart.check
+python3 -B -m experiments.build7.spi_uart.check
 ~~~
 
 To regenerate, provide Icarus Verilog and `Buscraft-physical.zip`.
@@ -86,8 +86,8 @@ checks the qualification ZIP, models, netlist and frozen RTL against the
 [freeze record](../blind/freeze.json).
 
 ~~~sh
-python -B -m experiments.build7.spi_uart.run --physical /path/to/Buscraft-physical.zip --out build/new-spi-uart
-python -B -m experiments.build7.spi_uart.check --records build/new-spi-uart
+python3 -B -m experiments.build7.spi_uart.run --physical /path/to/Buscraft-physical.zip --out build/new-spi-uart
+python3 -B -m experiments.build7.spi_uart.check --records build/new-spi-uart
 ~~~
 
 The [fixture](pins_tb.sv) checks hardware profile 0701, configures and reads

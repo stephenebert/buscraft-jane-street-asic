@@ -54,7 +54,7 @@ use behavioral SRAM with no propagation delays.
 
 ## Check the recordings offline
 
-From the repository root with Python 3.11 or later, run
+From the root of [`buscraft-review-50mhz-r2`](../../../docs/current-release.md#check-the-tagged-checkout), use Python 3.11 or later to check the four recordings.
 
 ~~~sh
 python3 -B -m experiments.build7.rp_host.check

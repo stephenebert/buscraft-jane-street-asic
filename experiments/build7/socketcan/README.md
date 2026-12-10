@@ -76,7 +76,7 @@ and the full slow pin log let the offline checker verify the actual ID.
 
 ## Replay and regenerate
 
-From the repository root, recheck the saved data using just Python 3.11+.
+From the root of [`buscraft-review-50mhz-r2`](../../../docs/current-release.md#check-the-tagged-checkout), recheck the saved data with Python 3.11 or later.
 
 ~~~sh
 python3 -B -m experiments.build7.socketcan.check

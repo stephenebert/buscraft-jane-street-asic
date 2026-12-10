@@ -73,15 +73,15 @@ no physical setup or hold guarantee.
 
 ## Replay
 
-Run from the repository root. The first command needs only Python 3.11+
+Run from the root of [`buscraft-review-50mhz-r2`](../../../docs/current-release.md#check-the-tagged-checkout). The first command needs only Python 3.11+
 and the saved [captures and record](../../../results/build7/i2c_controller/).
 The next commands regenerate both models in a new directory with Icarus
 Verilog and the original physical package provided locally.
 
 ```sh
-python -B -m experiments.build7.i2c_controller.check
-python -B -m experiments.build7.i2c_controller.run --physical Buscraft-physical.zip --out build/i2c-replay
-python -B -m experiments.build7.i2c_controller.check --results build/i2c-replay
+python3 -B -m experiments.build7.i2c_controller.check
+python3 -B -m experiments.build7.i2c_controller.run --physical Buscraft-physical.zip --out build/i2c-replay
+python3 -B -m experiments.build7.i2c_controller.check --results build/i2c-replay
 ```
 
 The runner verifies the frozen input hashes through the blind-test

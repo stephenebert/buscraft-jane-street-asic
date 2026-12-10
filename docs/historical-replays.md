@@ -9,6 +9,14 @@ The submitted chip is the four-engine 8×4. I reran earlier workloads on its RTL
 | Earlier interrupt and trigger tests | The 39 MCP23017 and 53 GPIO boots include 11 blocked expander reads and two missed active-low events. In the separate trigger replay, all 1,920 decisions carried over, including 180 controls or misses. Of those histories, 960 retained the earlier timestamps. |
 | Two-engine 8×4 at 40 MHz | The five [MAX31855 acquisition boots](final-8x4-acquisition.md) tested extra diagnostic reads, a missing rearm and a frozen frame. PS/2 and Wiegand were added in firmware after this hardware froze. At 50 MHz the two models agreed on all 56 transmit traces. PS/2 passed 32 of 34, with two unsupported mid-frame inhibits. Wiegand passed all 22. |
 
+## Modbus at 50 MHz
+
+I retimed the two-engine register reader for 19,200 baud and reran the nine-request test. Five reads got replies and four invalid requests kept TX idle on both RTL and functional gates. In the [historical replay download](#check-the-recordings), the two records are `receipts/history/modbus/fc03-rtl/verified.json` and `receipts/history/modbus/fc03-gates/verified.json`. The [original diagnostic](modbus-diagnostic.md) gives the 40 MHz results.
+
+**Gap before the first CRC byte.** At 50 MHz one clock is 20 ns. A 200-clock gap (4.00 µs) still got a reply. At 237 clocks (4.74 µs) the checksum engine accepted the request, but the reply pin stayed idle. The next ordinary request got a reply. Both RTL and gates reproduced those cases. RTL also showed silence and then recovery at 238 clocks (4.76 µs). Open `modbus/rtl-grid/result.json` and `modbus/gates-boundaries/result.json` in the [quick-review download](current-release.md#get-the-review-package). Each folder also contains `pins.csv`. The cases are named `gap-200`, `gap-237` and, on RTL, `gap-238`.
+
+**Late reply.** In a separate functional gate run, the bridge held back a valid reply until after the client's 100 s wall-clock timeout. Seven late bytes were waiting. The client called `modbus_flush`, the queue dropped to zero, and its next read returned `96E1` on the same open descriptor. The [historical replay download](#check-the-recordings) includes `receipts/history/modbus/late/verified.json`. It records the pin hash, both queue depths and all three client results.
+
 ## What changed with the clock?
 
 I kept the elapsed bus intervals where the 20 ns clock allowed them. For the stalled-I²C test, a UART bit took 128 clocks at 20 MHz and 320 clocks at 50 MHz. Both give 6.4 µs. The watchdog setting changed from 1,250 to 3,125 to keep the 16 ms deadline. For JTAG, the old 650 ns TMS clock period needed 32½ new clocks. I rounded it to 33 clocks, or 660 ns. The 700 ns data clock took exactly 35 clocks. The old and new gate traces for engine 0, pattern 0 contain 14 intervals at 650 and 660 ns respectively, and 42 at 700 ns in each trace.

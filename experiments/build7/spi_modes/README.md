@@ -80,7 +80,7 @@ Each adjacent `captures.zip` contains the original pin records and loader report
 
 ## Replay
 
-Run from the checkout or replay kit root with Python 3.11 or newer. The
+Run from the root of [`buscraft-review-50mhz-r2`](../../../docs/current-release.md#check-the-tagged-checkout) or the extracted quick kit with Python 3.11 or newer. The
 offline checks reassemble the images, decode the pin records, check readbacks
 and test seven deliberately altered versions of each trace. The first check
 compares saved sigrok annotations and prints a skip for fresh external decoding.

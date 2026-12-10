@@ -50,7 +50,7 @@ The [result record](../../../results/flex_board_envelope.json) binds the source
 snapshot, physical inputs and evidence archive (`results/flex_board_envelope_evidence.tar.gz`, not included).
 The [restoration receipt](../../../results/flex_board_envelope_verification.json)
 records a fresh-directory re-audit of the saved traces, controls and deployment
-check. Repeat that audit using only Python's standard library:
+check. To repeat it, run the command below in the original engineering checkout with that archive present. To check the submitted chip, use the [50 MHz replay instructions](../../current-release.md#check-the-tagged-checkout).
 
 ```sh
 python3 -B tools/flex_board_envelope_evidence.py

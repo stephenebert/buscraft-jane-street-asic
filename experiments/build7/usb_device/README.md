@@ -96,7 +96,7 @@ sections. No USB electrical or full protocol compliance is claimed.
 
 ## Replay
 
-From the checkout root with Python 3.11 or newer, the first command
+Run these commands from the root of [`buscraft-review-50mhz-r2`](../../../docs/current-release.md#check-the-tagged-checkout) with Python 3.11 or newer. The first
 reassembles all images, decodes the [pin records](../../../results/build7/usb_device/captures.zip),
 checks the Linux logs and compares [measurements](../../../results/build7/usb_device/receipt.json).
 The second repeats external decoding with the existing local

@@ -35,8 +35,7 @@ sample. These are digital functional simulations at 50 MHz without SDF.
 
 ## Reproduce from the repository root
 
-Recheck the saved pin histories, firmware images, peer stimuli and receipt
-with Python 3. To resimulate, also install Icarus Verilog, set `B7_PHYSICAL`
+From the root of [`buscraft-review-50mhz-r2`](../../../../docs/current-release.md#check-the-tagged-checkout), use Python 3.11 or later to recheck the saved pin histories, firmware images, peer stimuli and receipt. To resimulate, also install Icarus Verilog, set `B7_PHYSICAL`
 to the [frozen](../../blind/freeze.json) `Buscraft-physical.zip` and choose
 an unused output directory. The runner verifies the archive and source hashes.
 

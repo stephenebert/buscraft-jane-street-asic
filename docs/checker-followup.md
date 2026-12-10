@@ -1,5 +1,7 @@
 # Checker and firmware validation follow-up
 
+This is the 20 MHz engineering review. Its maintenance commands use the original two-engine checkout and its evidence archives. For the submitted 50 MHz design, use the [tagged replay instructions](current-release.md#check-the-tagged-checkout).
+
 The code review found gaps in the supporting checks and one loader behavior
 that needed clearer documentation. These changes leave the qualified Buscraft
 RTL, physical settings and original evidence archives unchanged.
@@ -84,7 +86,7 @@ The standalone I/O auditor derives coverage from the supplied plan. The review
 index separately requires the frozen five cases and three corners. This preserves
 the distinction between auditing a new study and accepting this study's evidence.
 
-Run the maintenance controls without a simulator:
+Run these maintenance controls in the original engineering checkout with its retained evidence archives.
 
 ```sh
 python3 -B -m unittest discover -s test -p test_submission_index_hardware_limits.py

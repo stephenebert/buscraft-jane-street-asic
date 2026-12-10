@@ -137,8 +137,8 @@ Use a separate checkout of the frozen engineering revision
 `39baefd6d366a2acd9d109141b951e8599530738` for the migration commands below.
 They require the adapter and fixture hashes captured at that checkpoint.
 Later API and error-handling repairs do not replace these historical inputs.
-For the newer board-profile evidence, use the restoration command in the
-[review index](submission-index.md).
+For the workloads rerun on the submitted 50 MHz design, follow the
+[historical replay instructions](historical-replays.md#check-the-recordings).
 
 ```sh
 python3 -B tools/check_routing_board_migration.py
