@@ -44,6 +44,8 @@ The [driver calculations](../experiments/build7/driver_matrix/#why-two-readings-
 
 **What if the application retries immediately?** On [Linux 7.3.8](receive-retry.md#retrying-a-temperature-read), all eight retries against simulated pins repeated the false reading from cache. The watcher saw no second I²C transfer. With the same local patches, both drivers reported the error and fetched fresh data on retry. The [retry records](receive-retry.md#retrying-a-temperature-read) show all four cases on both chip models.
 
+In a [separate controller test](linux-pin-evidence.md), Linux 7.3.8 drove the simulated pins through its own I²C controller. A diagnostic to an unused address returned `ENXIO` after four unanswered attempts. The earlier stock-driver experiment above used a test adapter to return the error.
+
 ## Try a fault yourself
 
 Extract [Buscraft-quick-review.zip](current-release.md#get-the-review-package), open `Buscraft-playground.html` in your browser and click **Flip bit 7**. Engine 0 raises an alarm and engine 1 saves `E2` instead of `62`. The [offline lab](../demo/playground/) lets you edit five examples and step through a software model one clock at a time.

@@ -1,13 +1,20 @@
 # Tiny Tapeout manual-clock bring-up loader
 
-> This manual-clock walkthrough covers earlier hardware. For the final design, use [WideLink and the 50 MHz tests](../../experiments/build7/README.md). The simulated board service pairs `flex-quad-wide-v1` with `simulated-50mhz-v1`. The [service regression](../../test/test_quad_firmware.py) uses an RTL-backed board model. No physical 50 MHz board has been tested.
+## Start with the 50 MHz submission
 
-**Current selected hardware: Buscraft, with hardware identity, stopped instruction readback, explicit pin routing and output permissions.**
-See the [current migration guide](../../docs/pin-routing-migration.md) and the current-profile instructions below
-before wiring or loading. Earlier `legacy-v1` and fixed-bank `flex-v2` examples
-are retained compatibility workflows; their pin assumptions do not declare a
-Buscraft route. Always select the actual hardware profile explicitly.
+For new firmware, select `flex-quad-wide-v1` and the `word16-v1` instruction set. The chip has four engines with 512 program words each. The [instruction reference](../../docs/isa.md) shows how to assemble a first program. The [Modbus example](../../examples/build7/README.md) shows how to load and run one at 50 MHz.
 
+The board-service model uses `hardware_profile="flex-quad-wide-v1"`, `design_profile="flex-quad-wide-v1"` and `clock_profile="simulated-50mhz-v1"`. To try the [loader and board service](../../test/test_quad_firmware.py), run this from the repository root with Python 3.11 or later and Icarus Verilog installed.
+
+~~~sh
+python3 -B -m unittest discover -s test -p test_quad_firmware.py -v
+~~~
+
+The test identifies all four engines over the simulated pins, reads back 512 instruction slots and passes a word between engines in different banks. It also exercises the board service against the RTL. The 50 MHz result is a simulation.
+
+## Earlier manual-clock hardware
+
+The rest of this walkthrough covers the 64-word and 128-word hardware, including the configurable `flex-v3` design. See the [routing migration guide](../../docs/pin-routing-migration.md) for those revisions.
 
 This adds the missing program-loading controller to the existing explicit
 [startup helper](../asic-startup/README.md). It is ordinary MicroPython-compatible
@@ -23,7 +30,7 @@ project, STOP, CLEAR, set address zero, load each low/high byte with a toggled
 REQ/ACK handshake, START, observe a program, STOP and replace it. An image must
 contain 1–64 unsigned 16-bit words for `legacy-v1`, or 1–128 for each
 `flex-v2` / `flex-v3` engine. Short images invalidate previous trailing
-instructions. The current diagnostic revision supports full instruction readback.
+instructions. The diagnostic revision of `flex-v3` supports full instruction readback.
 `flex-v3` defaults to `program_verification="identity-readback-v1"` to identify the circuit before
 program writes and verify all 128 data/validity slots after every replacement.
 Earlier hardware remains supported by explicit `program_verification="ack-only"`
@@ -33,7 +40,7 @@ instruction. There is no automatic fallback from failed diagnostic verification.
 ## Select the hardware profile before wiring
 
 The pin interfaces are incompatible. There is no default hardware profile.
-For the submitted chip, declare both `hardware_profile="flex-v3"` and
+For the 128-word configurable design, declare both `hardware_profile="flex-v3"` and
 `design_profile="flex-v3"`, plus its pin mapping and writable mask. Historical
 callers must likewise name both matching profiles. Missing, unknown or mismatched
 profiles and invalid engine indices are rejected before pin I/O. These are
@@ -89,7 +96,9 @@ This is a reviewed API revision, not automatic recognition of the installed
 SDK. `compatible_board=True`, `exclusive_controls=True` and `board_identity`
 are explicit operator declarations. They do not detect wiring or voltage.
 
-## First isolated smoke test (Buscraft)
+<a id="first-isolated-smoke-test-buscraft"></a>
+
+## First isolated smoke test for the 128-word design
 
 Copy these six files together onto the board's MicroPython import path:
 
@@ -234,7 +243,7 @@ exact SDK submodule revision, used under its LGPL-2.1 license in the simulator
 
 ## Configurable routing (Buscraft)
 
-The current routed design requires an explicit physical declaration before any
+The 128-word routed design requires an explicit physical declaration before any
 board I/O. Copy `routing_host.py`, `hardware_identity.py` and `diagnostic_host.py` as well as
 `flex_host.py`, `loader.py` and `startup.py`. Their routing implementation is checked against the preserved
 qualified experiment; only its portable import and module description differ.
