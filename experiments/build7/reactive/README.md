@@ -14,10 +14,10 @@ A sample is one scheduled rising edge, including incoming bits and turnaround. A
 
 Both registrations use the archived UTC branch-creation time on December 7, 2026. Each round is the first quicknet round scheduled at least 60 seconds later.
 
-| Historical GitHub registration | Signed public round | Use |
+| Archived GitHub registration | Signed public round | Use |
 |---|---|---|
-| [03:09:59, rules and grader](https://github.com/stephenebert/buscraft-submission/commit/83f7d21f62fbcefe4dc4e0928e8d58f1cff62057) | [34603232 at 03:11:00](https://api.drand.sh/v2/beacons/quicknet/rounds/34603232) | Draw three of four roles. SWD was left out. |
-| [03:13:03, first submissions](https://github.com/stephenebert/buscraft-submission/commit/287ac16dabebbed930870987df2dea055d1c0bf8) | [34603293 at 03:14:03](https://api.drand.sh/v2/beacons/quicknet/rounds/34603293) | Generate two sessions per role using the same image. |
+| [03:09:59, rules and grader](draw.json) (`83f7d21`) | [34603232 at 03:11:00](https://api.drand.sh/v2/beacons/quicknet/rounds/34603232) | Draw three of four roles. SWD was left out. |
+| [03:13:03, first submissions](inputs.json) (`287ac16`) | [34603293 at 03:14:03](https://api.drand.sh/v2/beacons/quicknet/rounds/34603293) | Generate two sessions per role using the same image. |
 
 I prepared all four tasks, the examples and the grading rules before the first draw. The 123 seconds from role selection to registration cover all three submissions. Each session could retry its assigned example with [the local test script](TASK.md) before handing in its program. I did not measure individual coding times.
 
@@ -27,7 +27,7 @@ Only the input bytes and start phase came from the second beacon. The frame form
 
 The authors saw the [original instruction manual](isa-at-draw.md.txt). The [current manual](../../../docs/isa.md#loading-a-program) clarifies that STOP copies the active route into the shadow register and discards pending edits. The replay checks the original manual against its registered SHA-256. The commit check verifies that copy at the historical path `docs/isa.md` in both registrations. For `run.py`, it reverses the one edit that redirects the manual lookup and checks the resulting bytes against the hand-in.
 
-The submission repository `stephenebert/buscraft-asic` has a new root. Both registrations belong to the earlier repository linked above. The [offline proof](registration-proof.json) stores the two original commit records and the directory entries along the registered files’ paths. The verifier recomputes Git SHA-1 object IDs for each commit, tree and checked file, and confirms that the hand-in commit names the plan commit as its direct parent. The second beacon record was collected after hand-in. Its signature authenticates the round, while its registration time comes from the archived GitHub event.
+The submission repository `stephenebert/buscraft-asic` has a new root. I registered the plan and the firmware in the earlier private repository. The [offline proof](registration-proof.json) stores the two original commit records and the directory entries along the registered files’ paths. The verifier recomputes Git SHA-1 object IDs for each commit, tree and checked file, and confirms that the hand-in commit names the plan commit as its direct parent. The second beacon record was collected after hand-in. Its signature authenticates the round, while its registration time comes from the archived GitHub event.
 
 ## Replay from the repository root
 

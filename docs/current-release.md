@@ -2,7 +2,7 @@
 
 ## Get the review package
 
-**Start with `Buscraft-quick-review.zip`.** Download it from [this repository’s releases](https://github.com/stephenebert/buscraft-asic/releases) while signed in to an account with access to the private draft. To try the playground, extract the ZIP, open `Buscraft-playground.html` in a browser and click **Flip bit 7** to see the alarm.
+**Start with `Buscraft-quick-review.zip`.** Download it from [this repository’s releases](https://github.com/stephenebert/buscraft-asic/releases) under **Assets**. To try the playground, extract the ZIP, open `Buscraft-playground.html` in a browser and click **Flip bit 7** to see the alarm.
 
 To [check the saved recordings](#check-the-application-recordings), download `SHA256SUMS.txt` alongside the ZIP. For the tagged release, [check all seven downloads](#check-all-seven-downloads) against the [review tag](https://github.com/stephenebert/buscraft-asic/tree/buscraft-review-50mhz-r2).
 

@@ -12,9 +12,9 @@
 
 ## How the draw worked
 
-I fixed the [candidate pairs and pass criteria](PLAN.md) on [commit 5427ab2](https://github.com/stephenebert/buscraft-submission/commit/5427ab2e5a15b7e0b22b00f1c8ed6d374c7e2815). GitHub recorded the private branch creation at 21:06:39 UTC on December 6, 2026. The scheduled [quicknet round 34595969](https://api.drand.sh/v2/beacons/quicknet/rounds/34595969) followed 72 seconds later. The [two responses and registration record](beacon.json) preserve the draw. The first digest byte was BF in hex. Bits 0, 1 and 2 were all one, selecting the second candidate in each pair. I made no substitutions. The unselected DS1302, Microwire and I²S roles were not tested.
+I fixed the [candidate pairs and pass criteria](PLAN.md) in commit `5427ab2`. The [archived branch event and two beacon responses](beacon.json) show the sequence. GitHub recorded the private branch at 21:06:39 UTC on December 6, 2026. The scheduled [quicknet round 34595969](https://api.drand.sh/v2/beacons/quicknet/rounds/34595969) followed 72 seconds later. The first digest byte was BF in hex. Bits 0, 1 and 2 were all one, selecting the second candidate in each pair. I made no substitutions. The unselected DS1302, Microwire and I²S roles were not tested.
 
-The selection used a future independent beacon. The author chose the six candidates and knew them in advance. The registration was private, so its timing relies on the archived GitHub activity record. The signature authenticates the beacon output. It cannot establish when a private repository was created. The programs and their decoders were developed in the same project.
+The selection used a future independent beacon. The author chose the six candidates and knew them in advance. The registration time comes from the archived private GitHub event. The signature authenticates the public beacon output. The programs and their decoders were developed in the same project.
 
 ## What was checked
 

@@ -69,6 +69,12 @@ For a fault on the simulated chip, see [what reached Linux over SocketCAN](../ex
 | [Check the MDIO, TM1637 and SENT draw](#what-could-i-add-after-the-layout-was-fixed) | One engine ran MDIO, TM1637 and SENT in separate tests. Each program produced different outputs when its inputs changed. |
 | [Trace the 6×4 workloads](../results/build7/README.md#migration-records) | Earlier SPI, JTAG, Linux and interrupt experiments replayed at 50 MHz, including the known misses. |
 
+## How to check the protocol draws
+
+The [three-role draw](../experiments/build7/blind/beacon.json) and [30-role draw](../experiments/build7/census/beacon.json) each include a private GitHub branch event and two copies of the public beacon response. The archived event gives the registration time. The signed public round gives the random value that selected the roles.
+
+For the [live-request trial](../experiments/build7/reactive/README.md#what-was-fixed-when), a second draw supplied the inputs after firmware hand-in. From the checkout root, run `python3 -B -m experiments.build7.reactive.commits` to verify the registered source files and confirm the firmware commit directly followed the plan.
+
 ## How did I check the hardware?
 
 The [source map](repository-guide.md) identifies the four active modules. The [hosted layout comparison](submission-provenance.md#verify-the-hosted-layout) shows how to check this repository’s ten Tiny Tapeout prechecks and compare its GDS with the released layout. I have no board or silicon measurements.
