@@ -51,16 +51,19 @@ def check_wrong_field(role, pins, annotations, expected, protocol):
         word = f"{expected:02x}000"
         sample = next(r for r in annotations if r["text"] == word)
         start, end = sample["start_ns"], sample["end_ns"]
-        moved = swap_intervals(pins, (start, end), (end, end + end - start))
+        slot_width = end - start
+        moved = swap_intervals(pins, (start, end), (end, end + slot_width))
         decoded = run.outside(role, moved, protocol)
         first_slot = [r["text"] for r in decoded if (r["start_ns"], r["end_ns"]) == (start, end)]
         occurrences = {r["start_ns"] for r in decoded if r["text"] == word}
         original = {r["start_ns"] for r in annotations if r["text"] == word}
         base.require(
-            first_slot == ["00000", "00000"]
-            and occurrences == (original - {start}) | {end}
-            and not grade.check(role, decoded, 0, moved),
+            first_slot == ["00000", "00000"] and occurrences == (original - {start}) | {end},
             "AC'97 control did not move only the first frame's sample to slot 4",
+        )
+        base.require(
+            not grade.check(role, decoded, 0, moved),
+            "AC'97 accepted zero although the second frame's active sample is nonzero",
         )
     base.require(not grade.check(role, decoded, expected, moved), f"{role} accepted the moved byte")
     print(f"PASS {role}: sigrok decoded the moved byte, and the grader rejected its wrong field.")
