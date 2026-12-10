@@ -71,7 +71,7 @@ For a fault on the simulated chip, see [what reached Linux over SocketCAN](../ex
 
 ## How to check the protocol draws
 
-The [three-role draw](../experiments/build7/blind/beacon.json) and [30-role draw](../experiments/build7/census/beacon.json) each include a private GitHub branch event and two copies of the public beacon response. The archived event gives the registration time. The signed public round gives the random value that selected the roles.
+The [three-role draw](../experiments/build7/blind/beacon.json) and [30-role draw](../experiments/build7/census/beacon.json) each include a private GitHub branch event and two copies of the public beacon response. The archived event gives the registration time. The signed public rounds supply the random values needed to reproduce both selections offline. Checking that the bundled plans match the files in those two registered commits requires access to the earlier private repository.
 
 For the [live-request trial](../experiments/build7/reactive/README.md#what-was-fixed-when), a second draw supplied the inputs after firmware hand-in. From the checkout root, run `python3 -B -m experiments.build7.reactive.commits` to verify the registered source files and confirm the firmware commit directly followed the plan.
 
