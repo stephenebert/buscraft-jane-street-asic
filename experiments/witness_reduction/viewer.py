@@ -75,8 +75,12 @@ Shading: the frozen fault window. Green: the repaired firmware stays quiet on th
 <details><summary>Accepted reductions and certification</summary><ol>{steps}</ol>
 <table><thead><tr><th>Smaller neighbor</th><th>Bits</th><th>Classification</th><th>Request</th></tr></thead><tbody>{certificates}</tbody></table>
 <p>Every final action alone is quiet. Corruption controls are in-memory copies of recorded evidence.</p><ul>{controls}</ul></details>
-<p><a href="{name}/result.json">Reduction result</a> / <a href="{name}/requests.jsonl">Complete request ledger</a> /
-<a href="{name}/witness.json">Final actions</a> / <a href="{name}/source-manifest.json">Source manifest</a></p></section>''')
+<ul>
+  <li><a href="{name}/result.json">Reduction result</a></li>
+  <li><a href="{name}/requests.jsonl">Complete request ledger</a></li>
+  <li><a href="{name}/witness.json">Final actions</a></li>
+  <li><a href="{name}/source-manifest.json">Source manifest</a></li>
+</ul></section>''')
     limitations = ''.join('<li>' + esc(value) + '</li>' for value in report['limitations'])
     payload = json.dumps(dict(algorithms=algorithms, runtime=report['runtime']), sort_keys=True,
                          separators=(',', ':'), ensure_ascii=True).replace('<', '\\u003c')
@@ -104,8 +108,11 @@ Certification and repair costs are included in totals. This single seed does not
 {''.join(panels)}<section><h2>What this evidence covers</h2><ul>{limitations}</ul>
 <p>Recorded image: <code>{esc(report['runtime']['Id'])}</code>. Both algorithms execute inside the attested offline,
 read-only reviewer container with isolated source snapshots and direct Icarus subprocesses.</p>
-<p><a href="report.json">Complete independently checked report</a> / <a href="runtime.json">Runtime binding</a> /
-<a href="container-config.json">Container configuration</a></p></section></main>
+<ul>
+  <li><a href="report.json">Complete independently checked report</a></li>
+  <li><a href="runtime.json">Runtime binding</a></li>
+  <li><a href="container-config.json">Container configuration</a></li>
+</ul></section></main>
 <script type="application/json" id="evidence-data">{payload}</script></html>\n'''
 
 

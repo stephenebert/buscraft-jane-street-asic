@@ -122,7 +122,7 @@ def presentation(output, report, bundles, observations):
         rows.append(f'<tr><td>{escape(scene["label"])}</td><td>{scene["required_hold_ns"]:g} ns</td>'
                     f'<td>0x{scene["response"]:02x}</td><td>{scene["sample_hold_ns"]:g} ns</td>'
                     f'<td>{"Reject: hold violation" if scene["verdict"] == "counterexample" else "Compatible"}</td>'
-                    f'<td><a href="{name}/bundle.json">Bundle</a> / '
+                    f'<td><a href="{name}/bundle.json">Bundle</a>, '
                     f'<a href="{name}/replay/rtl-metrics.json">Pin observations</a></td></tr>')
     words = "\n".join(name + ": " + " ".join(f"{word:04x}" for word in bundles[name]["contract"]["program"])
                        for name in ("original_hold5", "reordered_hold5"))
@@ -156,8 +156,12 @@ nominal 2 MHz waveform. This example is not a demonstrated real-device failure.<
 {witness['required_hold_ns']-witness['observed_hold_ns']:g} ns too early. Bytes, drive ownership, setup and completion checks still pass.</p>
 <h2>Replay without rerunning analysis</h2>
 <p>A separate process replays the exported failing bundle and reproduces the measured observations.
-A deliberately altered expected hold value, with recomputed bundle hashes, is rejected by the pin replay.
-<a href="detached/report.json">Detached result</a> / <a href="negative/report.json">Negative control</a> / <a href="report.json">Complete run record</a></p>
+A deliberately altered expected hold value, with recomputed bundle hashes, is rejected by the pin replay.</p>
+<ul>
+  <li><a href="detached/report.json">Detached result</a></li>
+  <li><a href="negative/report.json">Negative control</a></li>
+  <li><a href="report.json">Complete run record</a></li>
+</ul>
 <details><summary>Exact instruction words (hexadecimal)</summary><pre>{escape(words)}</pre></details>
 <h2>What this establishes</h2>
 <p>This is a compact demonstration of explicit program timing limits and portable evidence.

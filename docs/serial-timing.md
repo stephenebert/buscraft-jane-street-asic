@@ -24,4 +24,5 @@ The programs alternate two- and three-clock bit intervals to average 20 Mbaud. A
 
 The earlier two-engine firmware times later bytes from the first edge. At 19,200 baud a 4.00 µs gap before the CRC passed and 4.74 µs produced silence. The next normal request succeeded. Both 4.74 and 4.76 µs were silent on RTL. The separate [199-word receiver](../examples/build7/README.md) resynchronizes on each character and handled its 4.75 µs trial. Both request sweeps are functional simulations.
 
-[Check the recordings](current-release.md) / [Results by origin](results.md)
+- [Check the recordings](current-release.md)
+- [Results by origin](results.md)

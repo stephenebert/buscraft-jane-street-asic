@@ -127,7 +127,10 @@ def generate(directory, source_root=ROOT, historical_preview=False, raw_build_ro
 <p>The complete ARM64 Linux kernel runs the authentic MCP driver, regmap, interrupt threads and GPIO application. The physical pin profile sets the MCP's output-only GPIO7 and GPIO15 to output-low: <code>IODIR=0x7f7f</code>, <code>OLAT=0</code>, <code>IOCON=0x08</code>.</p>
 <div class="table-wrap"><table><thead><tr><th>Driver</th><th>Rising notifications</th><th>Subsequent input read</th><th>Parent IRQs</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div>
 <p>The original driver loses the late event. The intermediate fix also leaves a mutex locked. The complete fix delivers the event and permits the later read. The historical faulty versions run only in disposable guests.</p>
-<p><a href="physical-profile/audit.json">Independent pin-profile audit</a> / <a href="linux/audit.json">Nine-case original Linux matrix</a></p>
+<ul>
+  <li><a href="physical-profile/audit.json">Independent pin-profile audit</a></li>
+  <li><a href="linux/audit.json">Nine-case original Linux matrix</a></li>
+</ul>
 <p class="small">Linux/socket waiting does not advance the RTL clock in these fixtures. These results establish driver behavior and pin configuration, not real-time scheduling on a Pi.</p></section>
 <section><h2>The proposed physical path</h2><div class="lane">
 <article class="card"><span class="chip">Raspberry Pi 4</span><h3>Linux driver + host adapter</h3><p>Native I2C on GPIO2/3. Shared parent IRQ on GPIO17. GPIO27 supplies the second source through its own AND-gate input.</p><p class="arrow">USB ARM / result receipts →</p></article>

@@ -19,7 +19,10 @@ def html(report):
         repair='repaired-routed/raw/'+case['id']+'.csv'
         example=f'''<section><h2>Known defect retained as a control</h2>
         <p><code>{escape(case['id'])}</code>: {escape(', '.join(case['requirement_failures']))}.</p>
-        <p><a href="{raw}">Original-program raw pins</a> / <a href="{repair}">Repaired-program raw pins</a></p>
+        <ul>
+  <li><a href="{raw}">Original-program raw pins</a></li>
+  <li><a href="{repair}">Repaired-program raw pins</a></li>
+</ul>
         <p>This is the previously found short-read defect, not a new discovery.</p></section>'''
     limits=''.join('<li>'+escape(x)+'</li>' for x in report['limits'])
     return f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -38,7 +41,14 @@ code{{overflow-wrap:anywhere;font-size:.86em}}.metric{{font-size:30px;font-weigh
 <p>The original control is expected to fail. Its rejection verifies that a known firmware error remains observable through the mapped circuit.</p></section>
 {example}<section><h2>What was actually compiled</h2><p>For routed runs: three pinned IHP cell models, the exact routed netlist, and the public-pin wrapper. Behavioral RTL is compiled only for separate reference runs.</p>
 <p>Netlist SHA-256: <code>{report['physical_binding']['netlist_sha256']}</code></p>
-<p><a href="report.json">Complete audit and case results</a> / <a href="physical-binding.json">Physical/source binding</a> / <a href="source-manifest.json">Source hashes</a> / <a href="repaired-routed/commands.json">Routed compile commands</a> / <a href="physical/physical-audit.json">Existing physical audit</a> / <a href="physical/LICENSE-IHP">IHP model license</a></p></section>
+<ul>
+  <li><a href="report.json">Complete audit and case results</a></li>
+  <li><a href="physical-binding.json">Physical/source binding</a></li>
+  <li><a href="source-manifest.json">Source hashes</a></li>
+  <li><a href="repaired-routed/commands.json">Routed compile commands</a></li>
+  <li><a href="physical/physical-audit.json">Existing physical audit</a></li>
+  <li><a href="physical/LICENSE-IHP">IHP model license</a></li>
+</ul></section>
 <section><h2>Evidence limits</h2><ul>{limits}</ul></section></main></html>'''
 
 

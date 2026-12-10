@@ -1,6 +1,6 @@
 # Which circuit is under review?
 
-The [review tag](https://github.com/stephenebert/buscraft-asic/tree/buscraft-review-50mhz) selects the 50 MHz, 8×4 design in this standalone repository. Its Git history starts with a new root commit. The layout was built and verified in two earlier repositories. The [passing Tiny Tapeout run in this repository](https://github.com/stephenebert/buscraft-asic/actions/runs/48229653967) used [the tested hardware revision](https://github.com/stephenebert/buscraft-asic/tree/0412b554cc6623ad2832fab81d58c5fe47fa11fe). The review tag updates the presentation and download checksums. Its 18 hardware inputs match that revision byte for byte.
+The [review tag](https://github.com/stephenebert/buscraft-asic/tree/buscraft-review-50mhz-r2) selects the 50 MHz, 8×4 design in this standalone repository. Its Git history starts with a new root commit. The layout was built and verified in two earlier repositories. The [passing Tiny Tapeout run in this repository](https://github.com/stephenebert/buscraft-asic/actions/runs/48229653967) used [the tested hardware revision](https://github.com/stephenebert/buscraft-asic/tree/0412b554cc6623ad2832fab81d58c5fe47fa11fe). The review tag updates the presentation and download checksums. Its 18 hardware inputs match that revision byte for byte.
 
 | Build | Source revision and evidence |
 |---|---|

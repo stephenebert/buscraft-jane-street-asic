@@ -1,6 +1,8 @@
 # Evidence for the 50 MHz design
 
-[How to check the files](../../docs/current-release.md) / [Results by origin](../../docs/results.md) / [Selected hardware](../../docs/current-hardware.md)
+- [How to check the files](../../docs/current-release.md)
+- [Results by origin](../../docs/results.md)
+- [Selected hardware](../../docs/current-hardware.md)
 
 The 50 MHz circuit has four engines with profile `0701`. The top name ends in `flex6` for compatibility. Match the gate netlist by SHA-256, `40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a`.
 

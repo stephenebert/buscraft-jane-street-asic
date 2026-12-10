@@ -2,7 +2,10 @@
 
 **Three fresh AI coding sessions wrote the firmware. All 30 first submissions passed the stored-message test.** The same 50 MHz circuit also processed new PXX1 inputs after startup and recovered from two I²S framing errors. Start with those two tests to see which work the chip did itself.
 
-[Task-by-task results](TASKS.md) / [Registration](PLAN.md) / [Recorded pins](../../../results/build7/census/) / [Delay tests](TIMING.md)
+- [Task-by-task results](TASKS.md)
+- [Registration](PLAN.md)
+- [Recorded pins](../../../results/build7/census/)
+- [Delay tests](TIMING.md)
 
 | Question | Observation | Scope |
 |---|---|---|

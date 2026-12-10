@@ -16,7 +16,10 @@ Run this from the repository root with Python, Git, Icarus Verilog and VVP on th
 python3 -B experiments/prepared_bit/verify_upload.py build/edge-shift-upload
 ```
 
-On build 4 the test reads back all 128 program slots, starts the HX711 program and checks four conversions without reloading. On build 3 it checks every command sent during a refused upload and confirms that the old program keeps driving its pin. [Recorded result](identified-upload.json) / [Firmware and upload example](../hx711_linux/README.md)
+On build 4 the test reads back all 128 program slots, starts the HX711 program and checks four conversions without reloading. On build 3 it checks every command sent during a refused upload and confirms that the old program keeps driving its pin.
+
+- [Recorded result](identified-upload.json)
+- [Firmware and upload example](../hx711_linux/README.md)
 
 ## Run the functional comparison
 

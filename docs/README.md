@@ -1,6 +1,8 @@
 # Buscraft documentation
 
-[Try a fault offline](current-release.md#get-the-review-package) / [Watch the replay](reviewer-start.md#one-minute-hx711-replay) / [Judging criteria](judges-brief.md#judging-criteria)
+- [Try a fault offline](current-release.md#get-the-review-package)
+- [Watch the replay](reviewer-start.md#one-minute-hx711-replay)
+- [Judging criteria](judges-brief.md#judging-criteria)
 
 | Question | Where to look |
 |---|---|

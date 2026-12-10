@@ -281,4 +281,8 @@ Linux archive. The local GPIO transport module carries GPL-2.0-only. The
 firmware and its generator carry the project's Apache-2.0 license. The
 published recordings contain project firmware words, configuration, logs
 and observations. The reproduction steps build the kernel and module locally
-and copy BusyBox from the runtime image into the local guest filesystem. [Upstream driver and notice](https://github.com/torvalds/linux/blob/50bdc4d44110acb5f45670227b16b9fbbaf08527/drivers/iio/adc/hx711.c) / [GPL v2](../robust_trigger/LICENSE.GPL-2.0) / [Project license](../../LICENSE)
+and copy BusyBox from the runtime image into the local guest filesystem.
+
+- [Upstream driver and notice](https://github.com/torvalds/linux/blob/50bdc4d44110acb5f45670227b16b9fbbaf08527/drivers/iio/adc/hx711.c)
+- [GPL v2](../robust_trigger/LICENSE.GPL-2.0)
+- [Project license](../../LICENSE)

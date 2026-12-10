@@ -762,8 +762,19 @@ def render(report, output):
 <div class="role"><strong>Application evidence</strong><p>The 63-word effect program applies the clear within {delay} ns at the declared 20 MHz. Native Linux excerpts use explicit transport and scheduling shims; this is not a complete kernel.</p></div></div></section>
 <section><h2>A practical workflow, with inspectable evidence</h2><p>Configure a recipe, qualify its downloaded program against legal traffic and interrupted reads, then keep a failing history as a regression. The release connects that workflow to the exact routed circuit.</p><div class="grid">{''.join(cards)}</div></section>
 <section><h2>Reproduce this release</h2><p>From its complete committed checkout, run <code>./demo/reviewer/run.sh --fresh-runtime</code>. The wrapper rebuilds pinned dependencies, then runs offline with read-only source. Each chapter links its raw observations and independent audit.</p>
-<p><a href="report.json">Combined report</a> / <a href="source-manifest.json">Source hashes</a> / <a href="runtime-manifest.json">Pinned runtime</a> / <a href="current-physical-binding.json">October physical-input binding</a> / <a href="mcp23017-audit/audit.json">Interrupt-effect audit</a></p>
-<p class="small">Original control evidence: <a href="mcp23017-autonomous/audit.json">audit</a> / <a href="mcp23017-autonomous/plan.json">frozen plan</a> / <a href="mcp23017-autonomous/observations.json">pin observations</a>.</p></section>
+<ul>
+  <li><a href="report.json">Combined report</a></li>
+  <li><a href="source-manifest.json">Source hashes</a></li>
+  <li><a href="runtime-manifest.json">Pinned runtime</a></li>
+  <li><a href="current-physical-binding.json">October physical-input binding</a></li>
+  <li><a href="mcp23017-audit/audit.json">Interrupt-effect audit</a></li>
+</ul>
+<p class="small">Original control evidence:</p>
+<ul class="small">
+  <li><a href="mcp23017-autonomous/audit.json">audit</a></li>
+  <li><a href="mcp23017-autonomous/plan.json">frozen plan</a></li>
+  <li><a href="mcp23017-autonomous/observations.json">pin observations</a></li>
+</ul></section>
 <section class="limits"><h2>What the evidence supports</h2><p>A distinctive application and a reproducible programmable implementation. Existing physical-design checks remain bound to unchanged inputs; this run replays the repaired program on the routed netlist without delay annotation. No board or manufactured silicon has been measured.</p>
 <p>Capable ordinary tools matched our demonstrated outcomes. The recipe checker improves our input-to-regression workflow; faster debugging, universal uniqueness and superiority over other projects have not been established.</p></section></main></html>'''
     (output/'index.html').write_text(page)

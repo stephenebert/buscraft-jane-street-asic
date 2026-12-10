@@ -134,7 +134,7 @@ def document(payload, links):
     encoded = json.dumps(payload, separators=(",", ":"), ensure_ascii=True).replace("<", "\\u003c")
     static = "\n".join(f"<li><strong>{html.escape(c['title'])}</strong><p>{html.escape(c['caption'])}</p></li>"
                         for c in payload["chapters"])
-    evidence_links = " / ".join(f'<a href="{html.escape(url, quote=True)}">{html.escape(label)}</a>'
+    evidence_links = "\n".join(f'  <li><a href="{html.escape(url, quote=True)}">{html.escape(label)}</a></li>'
                                 for label, url in links)
     return (template.replace("__STYLE__", (HERE / "style.css").read_text())
             .replace("__SCRIPT__", (HERE / "player.js").read_text())

@@ -47,4 +47,4 @@ done
 python3 -B -m experiments.build7.blind.verify --root build/trial
 ~~~
 
-The [pre-draw record](beacon.json) identifies the earlier private registration. This repository’s [review tag](https://github.com/stephenebert/buscraft-asic/tree/buscraft-review-50mhz) includes the hardware, firmware and recordings. This trial adds no RTL, assembler changes or replacement layout.
+The [pre-draw record](beacon.json) identifies the earlier private registration. This repository’s [review tag](https://github.com/stephenebert/buscraft-asic/tree/buscraft-review-50mhz-r2) includes the hardware, firmware and recordings. This trial adds no RTL, assembler changes or replacement layout.

@@ -380,7 +380,10 @@ def render(report, views, cases, trace_paths, report_hash, manifest, report_path
 <footer><p><strong>Why this matters.</strong> The <a href="%s">published Zephyr fix</a> addresses a sleep overshooting the retry deadline. Here, a simplistic mock bypasses the affected path. The breakpoint identifies the first device response where that assumption matters and preserves the selected continuation.</p>
 <p>The <a href="%s">Microchip EEPROM specification</a> defines programming after STOP and NACK while busy. The 2 ms programming interval and 5 ms scheduled sleep are explicit modeled conditions. We execute three unchanged extracted C functions with platform shims and the actual RTL; this is not full Zephyr, a target-CPU simulation or a physical board measurement.</p>
 <p>Ordinary fixed-model runs reproduce the same defect. This demonstrates a debugging interaction, not extra detection power, measured productivity, first invention or competition selection.</p>
-<p><a href="%s">All 18 cases and artifact hashes ↗</a> / <a href="%s">Native source and attribution manifest ↗</a></p>
+<ul>
+  <li><a href="%s">All 18 cases and artifact hashes ↗</a></li>
+  <li><a href="%s">Native source and attribution manifest ↗</a></li>
+</ul>
 <p class="provenance">Frozen experiment source: <code>%s</code><br>Top RTL SHA-256: <code>%s</code><br>Core RTL SHA-256: <code>%s</code><br>Report SHA-256: <code>%s</code></p></footer></main></body></html>''' % (
         "\n".join(visibility), len(report["firmware"]["words"]), esc(rtl_identity(report)["label"]), "".join(table_rows), controls,
         "".join(case_card(view, output) for view in views), "".join(control_rows), FIX_URL, DATASHEET_URL,

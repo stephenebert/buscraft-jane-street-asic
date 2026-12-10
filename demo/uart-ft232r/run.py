@@ -159,11 +159,21 @@ def render(report, output):
 <p class="scope">Primary matrix: all 256 byte values × three source-derived rates × 16 phases × two arming offsets. Framing controls use eight declared bytes. The stop-check mutation has 16 valid sanity cases and deliberately accepts malformed stop bits.</p></section>
 <section><h2>Requirements chosen before testing</h2><p>The FT232R v2.15 datasheet specifies 3-Mbaud UART operation and an internal oscillator range of 11.98–12.02 MHz. The resulting constant-rate digital model uses 2.995, 3.000 and 3.005 Mbaud. The contract, baseline, repair and mutation were committed before simulation.</p>
 <p>A frame must produce the correct public readback, finish paused without fault, and keep every protocol output disabled. Malformed frames must fault. The host loads and reads the program through public pins and does not assist during reception.</p>
-<p><a href="https://www.ftdichip.cn/Support/Documents/DataSheets/ICs/DS_FT232R.pdf">Manufacturer datasheet</a> / <a href="contract.json">Exact frozen contract</a> / <a href="programs.json">Exact instruction words</a></p></section>
+<ul>
+  <li><a href="https://www.ftdichip.cn/Support/Documents/DataSheets/ICs/DS_FT232R.pdf">Manufacturer datasheet</a></li>
+  <li><a href="contract.json">Exact frozen contract</a></li>
+  <li><a href="programs.json">Exact instruction words</a></li>
+</ul></section>
 <section><h2>Evidence and limits</h2><p>Independent RTL and model observations agree across the declared matrix. A deliberately shifted input boundary is rejected by the stimulus audit. A separate schedule calculation evaluates ideal constant-rate sampling margins over the published oscillator interval; inspect its assumptions in the analytical report.</p>
 <p>This is single-frame command capture. The program pauses for host readback, so this is not sustained-stream reception. Constant per-bit spacing is a modeling assumption: the datasheet does not supply an edge-jitter bound. Picosecond rounding is checked for preserving the core's capture order.</p>
 <p>No measured adapter interoperability, analog-pad, voltage-level, jitter, metastability or variable-synchronizer-latency claim follows. This result demonstrates a firmware witness; it supplies no all-program impossibility result or new verification theory.</p>
-<details><summary>Reproduce and inspect</summary><pre>.venv/bin/python demo/uart-ft232r/run.py --output build/uart-ft232r-new</pre><p><a href="report.json">Aggregate evidence</a> / <a href="rtl/report.json">Independent RTL</a> / <a href="model/report.json">Instruction model</a> / <a href="margins/report.json">Analytical margins</a> / <a href="shifted/report.json">Mistimed-input control</a></p><p>Local CPU tools only. Choose a fresh output directory; previous results are preserved.</p></details></section>
+<details><summary>Reproduce and inspect</summary><pre>.venv/bin/python demo/uart-ft232r/run.py --output build/uart-ft232r-new</pre><ul>
+  <li><a href="report.json">Aggregate evidence</a></li>
+  <li><a href="rtl/report.json">Independent RTL</a></li>
+  <li><a href="model/report.json">Instruction model</a></li>
+  <li><a href="margins/report.json">Analytical margins</a></li>
+  <li><a href="shifted/report.json">Mistimed-input control</a></li>
+</ul><p>Local CPU tools only. Choose a fresh output directory; previous results are preserved.</p></details></section>
 <footer>Source hashes, raw observations, exact programs, tool versions and controls accompany this completed run.</footer></main></html>'''
     (output/'index.html').write_text(page)
 

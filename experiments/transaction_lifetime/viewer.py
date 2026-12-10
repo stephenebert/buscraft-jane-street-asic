@@ -80,9 +80,30 @@ PAGE = r'''<!doctype html>
 <details><summary>All 220 independently passed cases</summary><div class="scroll"><table><thead><tr><th>Gate</th><th>Case</th><th>Result</th><th>Inspect</th></tr></thead><tbody id="case-rows"></tbody></table></div></details></section>
 <section><h2>Evidence and source</h2><p class="links"><a href="report.json">Release repair report</a><a href="qualification/firmware.json">Exact loaded words</a><a href="qualification/repair-plan.json">Frozen repair plan</a><a href="native/source-manifest.json">Source manifest</a><a href="native/container-config.json">Actual container configuration</a><a href="viewer.json">Viewer receipt</a></p>
 <p>Native corresponding source, unchanged excerpts, harness and notices are retained for each historical revision:</p><ul>
-<li><a href="native/native/old/source.c">Original source</a> / <a href="native/native/old/handler.inc">Executed excerpt</a> / <a href="native/native/old/shim.c">Harness</a> / <a href="native/native/old/NOTICE.txt">Notice</a> / <a href="native/native/old/LICENSE.GPL-2.0">GPL-2.0</a></li>
-<li><a href="native/native/race_fix/source.c">Intermediate source</a> / <a href="native/native/race_fix/handler.inc">Executed excerpt</a> / <a href="native/native/race_fix/shim.c">Harness</a> / <a href="native/native/race_fix/NOTICE.txt">Notice</a> / <a href="native/native/race_fix/LICENSE.GPL-2.0">GPL-2.0</a></li>
-<li><a href="native/native/complete_fix/source.c">Complete repair source</a> / <a href="native/native/complete_fix/handler.inc">Executed excerpt</a> / <a href="native/native/complete_fix/shim.c">Harness</a> / <a href="native/native/complete_fix/NOTICE.txt">Notice</a> / <a href="native/native/complete_fix/LICENSE.GPL-2.0">GPL-2.0</a></li></ul>
+<li><a href="native/native/old/source.c">Original source</a>
+  <ul>
+    <li><a href="native/native/old/handler.inc">Executed excerpt</a></li>
+    <li><a href="native/native/old/shim.c">Harness</a></li>
+    <li><a href="native/native/old/NOTICE.txt">Notice</a></li>
+    <li><a href="native/native/old/LICENSE.GPL-2.0">GPL-2.0</a></li>
+  </ul>
+</li>
+<li><a href="native/native/race_fix/source.c">Intermediate source</a>
+  <ul>
+    <li><a href="native/native/race_fix/handler.inc">Executed excerpt</a></li>
+    <li><a href="native/native/race_fix/shim.c">Harness</a></li>
+    <li><a href="native/native/race_fix/NOTICE.txt">Notice</a></li>
+    <li><a href="native/native/race_fix/LICENSE.GPL-2.0">GPL-2.0</a></li>
+  </ul>
+</li>
+<li><a href="native/native/complete_fix/source.c">Complete repair source</a>
+  <ul>
+    <li><a href="native/native/complete_fix/handler.inc">Executed excerpt</a></li>
+    <li><a href="native/native/complete_fix/shim.c">Harness</a></li>
+    <li><a href="native/native/complete_fix/NOTICE.txt">Notice</a></li>
+    <li><a href="native/native/complete_fix/LICENSE.GPL-2.0">GPL-2.0</a></li>
+  </ul>
+</li></ul>
 <p class="small">These are bounded digital RTL results. No physical silicon, analog timing, full-kernel execution, automatic bug discovery or comparative debugging advantage is claimed. Earlier failed lifetime evidence and original reviewer results remain separate and unchanged.</p><p class="small">MCP program SHA-256: <code>@@PROGRAM@@</code></p></section>
 </main><script type="application/json" id="evidence-data">@@DATA@@</script><script>
 'use strict';const evidence=JSON.parse(document.getElementById('evidence-data').textContent),$=id=>document.getElementById(id),NS='http://www.w3.org/2000/svg';let selected;

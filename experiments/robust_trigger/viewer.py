@@ -178,8 +178,20 @@ PAGE = r'''<!doctype html>
 <div class="callout"><strong>What the new program adds</strong><p>The original demonstration needed the target transfer first. This program stays armed across the seven tested prefix conditions, then produces the same source-grounded driver failure and repair outcomes. No debugger-added clock stretch or host decision selects the edge.</p></div>
 <details><summary>All 84 cases and their actual outcomes</summary><p class="limits">Seven prefixes × three authentic handler revisions × two bus cadences × two phases. “Reproduced” means the predefined result occurred; it includes the original lost event and the intermediate repair's retained mutex. All 84 waveforms are selectable above or through this table.</p><div class="tablewrap"><table><thead><tr><th>Traffic prefix</th><th>Handler</th><th>Clock</th><th>Phase</th><th>Notifications</th><th>IRQ pending</th><th>Mutex held</th><th>Result</th><th>Record</th></tr></thead><tbody id="case-rows"></tbody></table></div></details>
 <details><summary>Scope and limitations</summary><p class="limits">This is one prefix followed by a native driver session, not arbitrary-stream recovery or indefinite arming. The 52.416 ms watchdog bounds the wait. The peripheral model uses the documented fixture state, one rising Port A input, sequential register reads and ideal digital IRQ propagation. It is not a complete MCP23017 or a full Linux kernel. The native harness controls shared-IRQ service opportunities and scheduling.</p><p class="limits">The independent audit checks actual clock phase, decoded register reads, unchanged model state at handoff, the observed trigger edge, host inactivity and output ownership. This page binds to that corrected 84-case audit and preserves each recording. It does not establish physical operation, analog margins, a new Linux bug, faster human debugging or superiority over other programmable stimulus tools.</p></details>
-<details><summary>Authentic driver source, attribution and licenses</summary><p class="limits">The executed native handlers are unchanged excerpts of Linux driver history. The transport, mutex and IRQ-service environment is a harness. Complete corresponding source, the excerpt, harness and GPL notice are retained for every revision. Linux code is not synthesized into the ASIC.</p><div class="sources">@@SOURCES@@</div><p class="limits"><a href="source/LICENSE">ASIC / tooling license</a> / <a href="source/experiments/mcp23017_autonomous/peer.py">Bounded peripheral model used</a> / <a href="native/manifest.json">Native build manifest</a> / <a href="source-manifest.json">Executed source manifest</a></p></details>
-<footer class="provenance"><strong>Recorded evidence provenance</strong><p>Every plotted signal comes directly from a recorded public-pin sample; step lines hold the last sample until its next transition. No waveform is invented by this page. Markers come from recorded pin edges, the explicit model handoff, or native-handler messages.</p><p>Observation SHA-256: <code>@@OBS_SHA@@</code><br>Independent audit SHA-256: <code>@@AUDIT_SHA@@</code><br>Embedded evidence SHA-256: <code>@@DATA_SHA@@</code><br>Loaded MCP program SHA-256: <code>@@PROGRAM_SHA@@</code></p><p><a href="observations.json">Full observations</a> / <a href="audit.json">Independent audit</a> / <a href="plan.json">Frozen qualification plan</a> / <a href="gate-plan.json">Native fixture declaration</a> / <a href="qualification-firmware.json">Loaded instruction words</a> / <a href="viewer.json">Viewer receipt</a></p></footer>
+<details><summary>Authentic driver source, attribution and licenses</summary><p class="limits">The executed native handlers are unchanged excerpts of Linux driver history. The transport, mutex and IRQ-service environment is a harness. Complete corresponding source, the excerpt, harness and GPL notice are retained for every revision. Linux code is not synthesized into the ASIC.</p><div class="sources">@@SOURCES@@</div><ul class="limits">
+  <li><a href="source/LICENSE">ASIC / tooling license</a></li>
+  <li><a href="source/experiments/mcp23017_autonomous/peer.py">Bounded peripheral model used</a></li>
+  <li><a href="native/manifest.json">Native build manifest</a></li>
+  <li><a href="source-manifest.json">Executed source manifest</a></li>
+</ul></details>
+<footer class="provenance"><strong>Recorded evidence provenance</strong><p>Every plotted signal comes directly from a recorded public-pin sample; step lines hold the last sample until its next transition. No waveform is invented by this page. Markers come from recorded pin edges, the explicit model handoff, or native-handler messages.</p><p>Observation SHA-256: <code>@@OBS_SHA@@</code><br>Independent audit SHA-256: <code>@@AUDIT_SHA@@</code><br>Embedded evidence SHA-256: <code>@@DATA_SHA@@</code><br>Loaded MCP program SHA-256: <code>@@PROGRAM_SHA@@</code></p><ul>
+  <li><a href="observations.json">Full observations</a></li>
+  <li><a href="audit.json">Independent audit</a></li>
+  <li><a href="plan.json">Frozen qualification plan</a></li>
+  <li><a href="gate-plan.json">Native fixture declaration</a></li>
+  <li><a href="qualification-firmware.json">Loaded instruction words</a></li>
+  <li><a href="viewer.json">Viewer receipt</a></li>
+</ul></footer>
 </main><script type="application/json" id="evidence-data">@@DATA@@</script><script>
 'use strict';
 const data=JSON.parse(document.getElementById('evidence-data').textContent);
@@ -228,11 +240,11 @@ def generate(output):
     sources = []
     for variant, label in VARIANTS.items():
         sources.append('<div><h3>' + html.escape(label) + '</h3><p>Linux revision <code>'
-                       + html.escape(payload["native_revisions"][variant]) + '</code></p><p>'
-                       + ' / '.join('<a href="native/' + variant + '/' + filename + '">' + title + '</a>'
+                       + html.escape(payload["native_revisions"][variant]) + '</code></p><ul>'
+                       + ''.join('<li><a href="native/' + variant + '/' + filename + '">' + title + '</a></li>'
                                     for filename, title in (("source.c", "Complete source"), ("handler.inc", "Executed excerpt"),
                                                             ("shim.c", "Harness"), ("LICENSE.GPL-2.0", "GPL-2.0"), ("NOTICE.txt", "Notice")))
-                       + '</p></div>')
+                       + '</ul></div>')
     replacements = {"DATA": encoded, "SOURCES": "".join(sources),
                     "OBS_SHA": payload["observations_sha256"], "AUDIT_SHA": payload["audit_sha256"],
                     "DATA_SHA": sha(encoded.encode()), "PROGRAM_SHA": payload["program_sha256"]}

@@ -51,7 +51,9 @@ The original replay suite comprised 200 QEMU Linux boots, with 158 functional ga
 
 **Retries and timing.** Eight initial GPIO attempts hit a host timeout. Reruns used the same guests under lower load. Six older expander images needed a profile able to hold 67 or 69 words. Of the successful boots, 48/53 GPIO and 35/39 MCP request sequences matched exactly. In the others, polling interleaved differently. Replaying the original schedules reproduced the replies.
 
-[Verification records](../results/build7/README.md) / [Physical evidence](current-release.md) / [Origin of the layout](submission-provenance.md)
+- [Verification records](../results/build7/README.md)
+- [Physical evidence](current-release.md)
+- [Origin of the layout](submission-provenance.md)
 
 ### Checks on the design
 

@@ -2,7 +2,9 @@
 
 The [Linux retry test](../experiments/build7/linux_retry/) and [Ethernet receiver](../experiments/build7/ethernet_rx/) both used a simulation of the same 50 MHz [hosted netlist](../results/build7/submission.json).
 
-[Ethernet firmware and testbench](../experiments/build7/ethernet_rx/) / [Linux 7.3.8 harness and checks](../experiments/build7/linux_retry/) / [Driver patches](../experiments/build7/driver_matrix/patches/)
+- [Ethernet firmware and testbench](../experiments/build7/ethernet_rx/)
+- [Linux 7.3.8 harness and checks](../experiments/build7/linux_retry/)
+- [Driver patches](../experiments/build7/driver_matrix/patches/)
 
 ## Check the recordings
 

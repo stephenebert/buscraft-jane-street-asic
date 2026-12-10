@@ -26,4 +26,8 @@ Engines 0–3 have one slot each in a four-clock schedule. An unused slot stays 
 
 The dedicated inputs and outputs carry loader and status traffic. Select a pair of engines with transport 3 and nibble E or F. UI3 selects one member of that pair. Keep a single request toggle across the bank changes. Check ABI 0101, ISA 0007, features 03FF, capacity 0200 and profile 0701 in hexadecimal. Read back each upload and assign routes before arming the engines.
 
-[Instruction set and loader](isa.md) / [Memory and host tests](../experiments/build7/README.md) / [Shared controller](../src/shared_sram.v) / [Example pin map](../examples/build7/bridge/README.md) / [Timing limits](serial-timing.md)
+- [Instruction set and loader](isa.md)
+- [Memory and host tests](../experiments/build7/README.md)
+- [Shared controller](../src/shared_sram.v)
+- [Example pin map](../examples/build7/bridge/README.md)
+- [Timing limits](serial-timing.md)

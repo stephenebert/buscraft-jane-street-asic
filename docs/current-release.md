@@ -4,7 +4,7 @@
 
 **For the playground**, extract `Buscraft-quick-review.zip` and open `Buscraft-playground.html`. Click **Flip bit 7** to see the alarm. It runs offline in a browser with no setup.
 
-Open the Build 7 review package in [this repository’s releases](https://github.com/stephenebert/buscraft-asic/releases) and download its seven assets. Sign in with an account authorized to view the private draft. The [review tag](https://github.com/stephenebert/buscraft-asic/tree/buscraft-review-50mhz) selects the matching checkout.
+Open the Build 7 review package in [this repository’s releases](https://github.com/stephenebert/buscraft-asic/releases) and download its seven assets. Sign in with an account authorized to view the private draft. The [review tag](https://github.com/stephenebert/buscraft-asic/tree/buscraft-review-50mhz-r2) selects the matching checkout.
 
 | Release asset | What to do |
 |---|---|
@@ -112,4 +112,6 @@ python3 tools/render_build7_layout.py Buscraft-physical.zip build7-layout.png
 
 The script checks the hosted GDS hash, dimensions and instance counts. Blue marks standard cells and selected routing layers. Gold marks the four instruction memories and the shared data memory.
 
-[Verification records](../results/build7/README.md) / [Provenance](submission-provenance.md) / [Timing limits](serial-timing.md)
+- [Verification records](../results/build7/README.md)
+- [Provenance](submission-provenance.md)
+- [Timing limits](serial-timing.md)
