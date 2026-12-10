@@ -29,7 +29,9 @@ Buscraft fits in 8 × 4 Tiny Tapeout tiles. Its [four engines](docs/current-hard
 
 Extract `Buscraft-quick-review.zip` from the [review package](docs/current-release.md#get-the-review-package) and open `Buscraft-playground.html` in a browser. Click **Flip bit 7**. One engine raises an alarm while the other saves `E2` instead of `62`. If you have a checkout, open `demo/playground/index.html` with its [folder](demo/playground/) intact.
 
-To run [Modbus in RTL](examples/build7/README.md), use Python 3.11 or later and Icarus Verilog from the root of a fresh checkout.
+To check the saved recordings, run `python3 -B verify.py` in the extracted folder with Python 3.11 or later. On my machine this took about 12 seconds. Look for `Archived digital evidence checked` on the final `PASS` line.
+
+To rerun the [Modbus simulation](examples/build7/README.md), use Python 3.11 or later and Icarus Verilog. Run these commands from the root of a fresh checkout.
 
 ~~~sh
 python3 -B -m examples.build7.run --mhz 50 --counter-only --out build/short

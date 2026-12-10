@@ -2,9 +2,9 @@
 
 ## Get the review package
 
-**For the playground**, extract `Buscraft-quick-review.zip` and open `Buscraft-playground.html`. Click **Flip bit 7** to see the alarm. It runs offline in a browser with no setup.
+**Start with `Buscraft-quick-review.zip`.** Download it from [this repository’s releases](https://github.com/stephenebert/buscraft-asic/releases) while signed in to an account with access to the private draft. To try the playground, extract the ZIP, open `Buscraft-playground.html` in a browser and click **Flip bit 7** to see the alarm.
 
-Open the Build 7 review package in [this repository’s releases](https://github.com/stephenebert/buscraft-asic/releases) and download its seven assets. Sign in with an account authorized to view the private draft. The [review tag](https://github.com/stephenebert/buscraft-asic/tree/buscraft-review-50mhz-r2) selects the matching checkout.
+To [check the saved recordings](#check-the-application-recordings), download `SHA256SUMS.txt` alongside the ZIP. For the full release, [check all seven downloads](#check-all-seven-downloads) against the [review tag](https://github.com/stephenebert/buscraft-asic/tree/buscraft-review-50mhz-r2).
 
 | Release asset | What to do |
 |---|---|
@@ -66,7 +66,9 @@ To run fresh external decodes, add `--decode` to the SPI modes or USB device `.c
 
 With all seven files in a fresh directory, run `shasum -a 256 -c SHA256SUMS.txt` there to check the six files listed in the checksum file.
 
-From a Git checkout at the standalone review tag, run `python3 -B tools/verify_build7_release.py PATH-TO-DOWNLOADS`. The verifier matches the release manifest to the checked-out commit and checks both registrations against the preserved records. It replays the live-request draw and supplemental probes, compares the Ethernet sources and generated Linux guests with the receive-and-retry archive, then checks the registered inputs and layout. To generate new pin recordings see [Build and test](build-and-bringup.md).
+To get the matching source in a fresh checkout, run `git clone --branch buscraft-review-50mhz-r2 https://github.com/stephenebert/buscraft-asic.git`, then `cd buscraft-asic`.
+
+From that checkout, run `python3 -B tools/verify_build7_release.py PATH-TO-DOWNLOADS` with the path to the directory containing the seven files. The verifier matches the release manifest to the checked-out commit and checks both registrations against the preserved records. It replays the live-request draw and supplemental probes, compares the Ethernet sources and generated Linux guests with the receive-and-retry archive, then checks the registered inputs and layout. To generate new pin recordings see [Build and test](build-and-bringup.md).
 
 The [additional checks in the checkout](build-and-bringup.md#check-the-design-independently) compare execution with a Python model, prove two control properties, exercise mailbox timing and retrace the routed HX711 path.
 
