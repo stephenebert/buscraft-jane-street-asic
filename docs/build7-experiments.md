@@ -43,8 +43,9 @@ of a good reply. Buscraft sent the same byte again and Linux saw it once.
 ## Check it offline
 
 In the extracted [quick kit](current-release.md), run `python3 -B verify.py`
-and open `Buscraft-playground.html` in your browser. From the repository
-root with Python 3.11+ and Node.js, the first command checks SocketCAN,
+and open `Buscraft-playground.html` in your browser. Run the commands below
+from the root of the [tagged checkout](current-release.md#check-the-tagged-checkout) with Python 3.11+ and Node.js.
+The first checks SocketCAN,
 the engine and loader proof, the emulated Pico, the lab and the power estimates.
 The next two check the USB captures and the saved whole-chip proof.
 The remaining commands check the live inputs, sensor readings and timing

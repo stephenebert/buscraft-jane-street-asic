@@ -42,7 +42,7 @@ Read the three `tx` fields in order. `"11030200ff39c7"` carries `00FF`, `""` mea
 
 ## Check the design
 
-`build7` identifies the 50 MHz submission. The top module in the [four RTL files](src/README.md) keeps its `flex6` suffix for compatibility. Use the `flex-quad-wide-v1` profile and [instruction reference](docs/isa.md).
+`build7` identifies the 50 MHz submission. The top module in the [four RTL files](src/README.md) keeps its `flex6` suffix for compatibility. For new firmware, use the assembler on `main` with the `flex-quad-wide-v1` profile and [instruction reference](docs/isa.md). To reproduce the registered experiments, use the [tested checkout](docs/current-release.md#check-the-tagged-checkout).
 
 | How I checked it | What the check covers |
 |---|---|

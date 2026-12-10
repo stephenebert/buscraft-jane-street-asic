@@ -31,7 +31,7 @@ jobs:
           bash experiments/build7/boundaries.sh
           python3 -B experiments/build7/mutations.py
           python3 -B -m experiments.build7.words build/word-check
-          PYTHONPATH=test:. python3 -B -m unittest test_program_upload test_protocol_program test_edge_identity test_build_clock test_quad_firmware test_clock_profiles
+          PYTHONPATH=test:. python3 -B -m unittest test_program_upload test_protocol_program test_assembler_guards test_edge_identity test_build_clock test_quad_firmware test_clock_profiles
           python3 -B -m pytest -q test/test_rtl_test_results.py
       - name: Check concurrent buses, Modbus recovery and PS/2 parity
         run: |
@@ -44,13 +44,23 @@ jobs:
       - name: Check Ethernet CRC across all four memory grant phases
         run: PYTHONPATH=.:experiments/build7/ethernet_rx python3 -B experiments/build7/ethernet_rx/crctest/check.py
 
-      - name: Replay the firmware studies from the selected revision
+      - name: Check controller decoding and CAN from the selected revision
+        run: |
+          python3 -B -m experiments.build7.controller_decode
+          python3 -B -m experiments.build7.can_arbitration.check
+          python3 -B -m experiments.build7.can_transceiver.check
+
+      - name: Check out the assembler registered for the firmware studies
+        uses: actions/checkout@v6
+        with:
+          ref: 6aab3762c7d17232af6811847586acd8e22bee58 # buscraft-review-50mhz-r2
+          path: review-source
+          persist-credentials: false
+      - name: Replay the registered firmware studies
+        working-directory: review-source
         run: |
           python3 -B -m experiments.build7.reactive.run
           python3 -B -m experiments.build7.reactive.supplement
           python3 -B -m experiments.build7.reactive.commits
           python3 -B -m experiments.build7.spi_uart.check
           python3 -B -m experiments.build7.i2c_controller.check
-          python3 -B -m experiments.build7.controller_decode
-          python3 -B -m experiments.build7.can_arbitration.check
-          python3 -B -m experiments.build7.can_transceiver.check

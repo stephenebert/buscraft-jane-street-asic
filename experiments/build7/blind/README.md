@@ -26,7 +26,7 @@ The [saved evidence](../../../results/build7/blind) includes both captures for e
 
 ## Reproduce
 
-Run these commands from the repository root with Python 3.11 or later. The offline check uses the standard library. It regenerates the firmware and stimuli, checks the frozen inputs, decodes both sets of captures and repeats the negative controls.
+Run these commands from the root of the [tagged checkout](../../../docs/current-release.md#check-the-tagged-checkout) with Python 3.11 or later. The offline check uses the standard library. It regenerates the firmware and stimuli, checks the frozen inputs, decodes both sets of captures and repeats the negative controls.
 
 ~~~sh
 python3 -B -m experiments.build7.blind.draw

@@ -55,6 +55,8 @@ Instruction encodings, command bytes, selectors and identity words are hexadecim
 | E000 + n | `limit(n)` | Set remaining time to 256 × n clocks, n = 0–4095. Zero disables the watchdog. |
 | F000 + (e << 3) + (v << 2) + p | `set_pin(p, v, enable)` | Set data for e = 0 or direction for e = 1 on one logical pin. |
 
+For a conditional jump on pin 0 low, targets 0, 128 and 256 encode as `C000`, `C400` and `C800`. Bit 10 contributes 128 to the target address. Bit 11 selects the upper half of the 512-word store.
+
 ### Byte, word and memory operations
 
 | Encoding | Assembler | Effect |

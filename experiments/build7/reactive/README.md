@@ -31,7 +31,7 @@ The submission repository `stephenebert/buscraft-asic` has a new root. I registe
 
 ## Replay from the repository root
 
-Use Python 3.11 or newer. The first two commands use saved traces. The third checks the original registrations offline and works from a source archive or shallow clone.
+Run these commands from the [tagged checkout](../../../docs/current-release.md#check-the-tagged-checkout) with Python 3.11 or newer. The first two commands use saved traces. The third checks the original registrations offline and works from a source archive or shallow clone.
 
 ~~~sh
 python3 -B -m experiments.build7.reactive.run

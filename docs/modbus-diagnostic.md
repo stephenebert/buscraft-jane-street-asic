@@ -40,7 +40,12 @@ responses and calculates their wire checksums. The gate fixture uses the
 exact final netlist, the qualified simulator reset adapter and functional
 cells without SDF. Physical RS-485 operation and general Modbus conformance
 remain unmeasured. The passing layout came from hardware commit `7618e92`.
-[Verify the saved captures](https://github.com/stephenebert/buscraft-submission/blob/buscraft-review-8x4-2026-11-22-standard/docs/current-release.md#verify-two-engine-modbus-rtu)
+
+The 3,081 rows above come from the original 40 MHz run. For the 50 MHz
+rerun of the same nine requests, open `fc03-rtl/verified.json` and
+`fc03-gates/verified.json` under `receipts/history/modbus/` in the
+[historical replay download](historical-replays.md#check-the-recordings).
+Both records show five replies and four silent requests.
 
 ## Sender timing sweep
 
@@ -75,4 +80,8 @@ The profile still uses two fixed registers and precomputed replies.
 The harness set wall-clock response timeouts of 6 s on RTL and 65 s on
 final gates for the corrupted request. It allowed 120 s for valid requests
 on either model. The experiment uses digital UART pins and no SDF.
-[Verify the Linux client recovery recordings](https://github.com/stephenebert/buscraft-submission/blob/buscraft-review-8x4-2026-11-22-standard/docs/current-release.md#verify-linux-modbus-client-recovery)
+
+To check the client test on the submitted 50 MHz chip, run the
+[quick-review verifier](current-release.md#check-the-application-recordings).
+It decodes `client/pins.csv` and compares the result with the client log in
+`client/session/`. The two retimed programs use 85 and 134 words.

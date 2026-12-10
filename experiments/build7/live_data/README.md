@@ -111,7 +111,7 @@ by external decoders on the paired chip simulations.
 
 ## Recheck
 
-From the repository root, run the following with Python 3.11 or newer.
+Run these checks from the root of the [tagged checkout](../../../docs/current-release.md#check-the-tagged-checkout) with Python 3.11 or newer.
 
 ```sh
 python -B -m experiments.build7.live_data.verify

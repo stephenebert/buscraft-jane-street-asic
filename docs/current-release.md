@@ -44,7 +44,14 @@ The [30-role study](../experiments/build7/census/README.md) reassembles the imag
 
 ## Check the tagged checkout
 
-The [live-request draw](../experiments/build7/reactive/), [controllers and duplex UART](controllers.md), [CAN arbitration](../experiments/build7/can_arbitration/) and [separate CAN pins](../experiments/build7/can_transceiver/) checks use the tagged checkout. From its root, run the following with Python 3.11 or later.
+The registered studies check the exact assembler source used in the original runs. On `main`, the assembler also lets you correct a rejected batch and retry it safely. For the original experiments, open a terminal outside your working copy and get the tested version once.
+
+~~~sh
+git clone --branch buscraft-review-50mhz-r2 https://github.com/stephenebert/buscraft-asic.git buscraft-review
+cd buscraft-review
+~~~
+
+From that directory, use Python 3.11 or later to check the [live-request draw](../experiments/build7/reactive/), [controllers and duplex UART](controllers.md), [CAN arbitration](../experiments/build7/can_arbitration/) and [separate CAN pins](../experiments/build7/can_transceiver/).
 
 ~~~sh
 python3 -B -m experiments.build7.reactive.run
@@ -70,7 +77,7 @@ To run fresh external decodes, add `--decode` to the SPI modes or USB device `.c
 
 With all seven files in a fresh directory, run `shasum -a 256 -c SHA256SUMS.txt` there to check the six files listed in the checksum file.
 
-To get the matching source in a fresh checkout, run `git clone --branch buscraft-review-50mhz-r2 https://github.com/stephenebert/buscraft-asic.git`, then `cd buscraft-asic`.
+Use the [tagged checkout](#check-the-tagged-checkout) above for the seven-file verifier.
 
 From that checkout, run `python3 -B tools/verify_build7_release.py PATH-TO-DOWNLOADS` with the path to the directory containing the seven files. The verifier matches the release manifest to the checked-out commit and checks both registrations against the preserved records. It replays the live-request draw and supplemental probes, compares the Ethernet sources and generated Linux guests with the receive-and-retry archive, then checks the registered inputs and layout. To generate new pin recordings see [Build and test](build-and-bringup.md).
 

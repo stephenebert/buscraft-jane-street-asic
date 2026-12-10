@@ -3,6 +3,7 @@
 import unittest
 
 from tools import protocol_program as p
+from tools.hardware_profile import PROFILES as HARDWARE_PROFILES
 
 
 PROFILES = {"legacy-v1": 64, "flex-v2": 128, "flex-v3": 128, "flex-sram-512": 512,
@@ -14,6 +15,30 @@ class AssemblerGuardTests(unittest.TestCase):
         code = p.Assembler(profile)
         code.emit(*words)
         return code.finish(**options).words
+
+    def test_rejected_emit_can_be_retried_without_duplicating_instructions(self):
+        code = p.Assembler(p.WIDE, instruction_set=p.WORD_INSTRUCTION_SET)
+        code.emit(p.word_clear())
+        with self.assertRaisesRegex(ValueError, "instruction must be an integer"):
+            code.emit(p.word_add(), 65536)
+        self.assertEqual(code.words, [p.word_clear()])
+        code.emit(p.word_add(), p.halt())
+        self.assertEqual(code.finish().words, [p.word_clear(), p.word_add(), p.halt()])
+
+    def test_missing_profile_identifies_hardware_for_the_selected_isa(self):
+        for instruction_set, compatible in (
+            (p.BYTE_INSTRUCTION_SET, ("flex-v3", "flex-sram-512", p.QUAD, p.WIDE)),
+            (p.EDGE_INSTRUCTION_SET, ("flex-v3", "flex-sram-512", p.QUAD, p.WIDE)),
+            (p.SHARED_INSTRUCTION_SET, (p.QUAD, p.WIDE)),
+            (p.WORD_INSTRUCTION_SET, (p.WIDE,)),
+        ):
+            with self.subTest(instruction_set=instruction_set):
+                with self.assertRaises(ValueError) as error:
+                    p.Assembler(instruction_set=instruction_set)
+                for profile in HARDWARE_PROFILES:
+                    self.assertEqual(profile in str(error.exception), profile in compatible)
+                for profile in compatible:
+                    p.Assembler(profile, instruction_set=instruction_set)
 
     def test_labeled_branch_one_past_image_is_rejected_below_capacity(self):
         for profile in PROFILES:

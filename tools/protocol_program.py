@@ -42,12 +42,13 @@ def supports_instruction_set(target, required):
 def validate_instruction_set(name=BASE_INSTRUCTION_SET, profile="legacy-v1"):
     """Check the requested ISA against the selected routing profile."""
     capabilities = get_profile(profile)
-    if _isa_level(name) > 0 and not capabilities["configurable_pins"]:
-        raise ValueError(f"{name} requires the flex-v3 hardware profile, flex-sram-512 or flex-quad-512")
+    level = _isa_level(name)
     if name == WORD_INSTRUCTION_SET and profile != WIDE:
         raise ValueError(f"{name} requires the {WIDE} hardware profile")
     if name == SHARED_INSTRUCTION_SET and profile not in (QUAD, WIDE):
-        raise ValueError(f"{name} requires the {QUAD} hardware profile")
+        raise ValueError(f"{name} requires the {QUAD} hardware profile or {WIDE}")
+    if level > 0 and not capabilities["configurable_pins"]:
+        raise ValueError(f"{name} requires the flex-v3 hardware profile, flex-sram-512, {QUAD} or {WIDE}")
     return name
 
 
@@ -232,7 +233,9 @@ class Assembler:
         self.fixups = []
 
     def emit(self, *words):
-        self.words.extend(_integer(word, 0, 65535, "instruction") for word in words)
+        for word in words:
+            _integer(word, 0, 65535, "instruction")
+        self.words.extend(words)
 
     def label(self, name):
         if name in self.labels:

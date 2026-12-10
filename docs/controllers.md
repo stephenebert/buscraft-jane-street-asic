@@ -36,7 +36,7 @@ In a [separate phase test](../experiments/build7/i2c_controller/#sampling-edge-d
 
 ## Replay from the checkout
 
-For all four SPI modes and the faster I²C read, check the saved pins, loader reports and delayed runs. Add `--decode` to either `.check` command to run sigrok locally using the image below.
+From the root of the [tagged checkout](current-release.md#check-the-tagged-checkout), run these checks for all four SPI modes and the faster I²C read. They check saved pins, loader reports and delayed runs. Add `--decode` to either `.check` command to run sigrok locally using the image below.
 
 ~~~sh
 python3 -B -m experiments.build7.spi_modes.check
@@ -47,7 +47,7 @@ python3 -B -m experiments.build7.i2c_fast.delays
 
 ### Original 20 trials
 
-Use Python 3.11 or later from the repository root. These checks decode the saved pins, compare loader results, reject 76 altered records and check the [saved sigrok annotations](../results/build7/controller-decode.json) against the exact capture hashes. The last command reports a fresh external decode as skipped.
+Use Python 3.11 or later in the same checkout. These checks decode the saved pins, compare loader results, reject 76 altered records and check the [saved sigrok annotations](../results/build7/controller-decode.json) against the exact capture hashes. The last command reports a fresh external decode as skipped.
 
 ~~~sh
 python3 -B -m experiments.build7.spi_uart.check
