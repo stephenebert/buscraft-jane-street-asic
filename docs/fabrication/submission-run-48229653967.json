@@ -1,0 +1,55 @@
+{
+  "commit": {
+    "app": "Tiny Tapeout (detached) 53ac72e4",
+    "repo": "https://github.com/stephenebert/buscraft-asic",
+    "commit": "0412b554cc6623ad2832fab81d58c5fe47fa11fe",
+    "workflow_url": "https://github.com/stephenebert/buscraft-asic/actions/runs/48229653967"
+  },
+  "prechecks": [
+    "Analog pin check",
+    "Boundary check",
+    "Cell name check",
+    "KLayout Checks",
+    "KLayout SG13CMOS5L DRC",
+    "KLayout pin label overlapping drawing",
+    "KLayout zero area",
+    "Layer check",
+    "Pin check",
+    "Verilog syntax check"
+  ],
+  "inputs": 18,
+  "qualification_files": 45,
+  "netlist": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "gds_sha256": "245976bd6cd2401f7b58a225c2773a114f78ef51b3515f56862942c33a2f9d32",
+  "original_sha256": "e78b4d526c188e595c1aa1e722666aac03565aac6b23e15ba6bee7288bf782f4",
+  "gds_equal_excluding_timestamp_records": 193,
+  "normalized_gds": "52e1b0ef5486fa14beec01d013d35c29e979a42d87fd964e2d12cce6e68369da",
+  "lef_and_def_identical": true,
+  "identical_sdf_except_date": [
+    "final/sdf/nom_fast_1p32V_m40C/tt_um_stephen_ebert_flex6__nom_fast_1p32V_m40C.sdf",
+    "final/sdf/nom_slow_1p08V_125C/tt_um_stephen_ebert_flex6__nom_slow_1p08V_125C.sdf",
+    "final/sdf/nom_typ_1p20V_25C/tt_um_stephen_ebert_flex6__nom_typ_1p20V_25C.sdf"
+  ],
+  "run_id": 48229653967,
+  "run_attempt": 1,
+  "workflow": ".github/workflows/gds.yaml",
+  "conclusion": "success",
+  "artifacts": {
+    "tt_submission.zip": {
+      "id": 16256852517,
+      "digest": "sha256:71cecb2a382aae5afe4bd6020aa83e972ffc83bcb061d335a210481f73cf7081",
+      "size_in_bytes": 14623998
+    },
+    "build7-qualification.zip": {
+      "id": 16257549095,
+      "digest": "sha256:0b9cf78f87095aef354a5e7a887993ac020302995c66bc10a4b78304b3ec8df7",
+      "size_in_bytes": 23743432
+    },
+    "precheck_reports.zip": {
+      "id": 16259201198,
+      "digest": "sha256:6a210c2ed7df92f3848cc0be359f483c5fce35e66cf1f5e653f21581a18b6989",
+      "size_in_bytes": 6900
+    }
+  },
+  "supplement_sha256": "d97f2323c09a95a75e6147289094e4b1fd17fd928405268646aa02ca465184b7"
+}

@@ -9,6 +9,18 @@ The [review tag](https://github.com/stephenebert/buscraft-asic/tree/buscraft-rev
 
 Both builds produced the same netlist (SHA-256 `40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a`). The LEF and DEF matched byte for byte. The GDS geometry matched after excluding timestamp records and all three SDF files matched after excluding their date headers.
 
+## Verify the hosted layout
+
+The standalone submission workflow rebuilt the circuit from commit `0412b55`. I saved its three original GitHub Actions archives in `Buscraft-hosted-layout.zip`. The [comparison record](fabrication/submission-run-48229653967.json) gives their GitHub artifact IDs, sizes and SHA-256 hashes, the two raw GDS hashes, and the ten precheck names. They come from [run 48229653967](https://github.com/stephenebert/buscraft-asic/actions/runs/48229653967).
+
+From [the releases page](https://github.com/stephenebert/buscraft-asic/releases), download `Buscraft-hosted-layout.zip` and `Buscraft-physical.zip` into the same directory. From the root of this repository's `main` checkout, run the [offline comparison](../tools/verify_hosted_layout.py) with Python 3.8 or later. Leave both ZIPs intact and replace the last argument with your download directory.
+
+```sh
+python3 -B tools/verify_hosted_layout.py PATH-TO-DOWNLOADS
+```
+
+The first `PASS` checks the three hosted archive hashes, ten prechecks, 18 source inputs and 45 qualification files. The second `PASS` compares the two GDS files byte for byte after clearing the date and time fields in 193 GDS records. The normalized SHA-256 is `52e1b0ef5486fa14beec01d013d35c29e979a42d87fd964e2d12cce6e68369da`. The netlist, LEF and DEF match byte for byte. The three SDF files match after clearing each date header. With only the hosted ZIP present, the checker explicitly skips the two-package comparison. The archived files keep this check available after the workflow downloads expire.
+
 The physical package preserves the 18 inputs from engineering run `47674780883` and their original checksums. I later rewrote the project description in `info.yaml` and updated its [checkout checksum](../experiments/build7/qualification-inputs.sha256). Both the release verifier and the physical-kit verifier check the exact wording change and require every other byte of those inputs to match.
 
 The [workflow runs in this repository](https://github.com/stephenebert/buscraft-asic/actions/workflows/gds.yaml) have their own run IDs and source revisions. The [design history](archive/README.md) identifies the earlier 40 MHz layouts. The [results by origin](results.md) distinguish their original experiments from the 50 MHz reruns.

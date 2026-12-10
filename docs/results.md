@@ -1,6 +1,6 @@
 # What ran on the final 50 MHz design?
 
-Every row reports a result on the [final 50 MHz layout](current-release.md#physical-implementation). **Origin** identifies the design or firmware trial that introduced each workload. “After the final freeze” means I fixed the 50 MHz layout before adding the test. The counts overlap across rows. [Earlier designs and tags](submission-provenance.md) document the original runs.
+Every row reports a result on the [final 50 MHz layout](current-release.md#physical-implementation). **Origin** identifies the design or firmware trial that introduced each workload. “After the final freeze” means I fixed the 50 MHz layout before adding the test. The counts overlap across rows. For the 6×4 to 8×4 results, the [historical replay guide](historical-replays.md) identifies the original workloads, the timing changes and the recordings you can check.
 
 | Workload | Origin | What happened at 50 MHz |
 |---|---|---|
@@ -26,9 +26,10 @@ Every row reports a result on the [final 50 MHz layout](current-release.md#physi
 | [Ethernet receiver](receive-retry.md#receiving-ethernet), [Firmware and testbench](../experiments/build7/ethernet_rx/) | After the final freeze, outside the draw | All 18 outcomes matched at three timing corners. Four engines received fixed 64-byte frames at 10 Mbit/s, then took about 671 µs to check the CRC. |
 | [Prepared Ethernet frame](../experiments/build7/packets/ethernet/) | After the final freeze, outside the draw | A 64-byte frame plus preamble and delimiter took 57.6 µs. Both timing choices passed and both corrupt checksums failed. No physical link. |
 | [PXX1 pulse output](../experiments/build7/census/pxx1/CASES.md) and [I²S reception](../experiments/build7/census/isolation/README.md) | After the final freeze | One 445-word image processed four new bodies and a repeat. A separate 43-word receiver rejected two bad word lengths and recovered twice without disturbing a concurrent DAC program. |
-| SPI recovery, checksums, JTAG, computed replies and prearmed pulses | 6×4 and early firmware | 286 paired RTL and gate runs matched across 894 files. Of the older outcomes, 278 stayed the same and eight SPI stress cases improved. The original recovery grid went from 28/36 to 36/36. |
+| SPI recovery, checksums, JTAG, computed replies and prearmed pulses | 6×4 and early firmware | After retiming the firmware, all 286 [RTL and gate pairs](historical-replays.md) matched across 894 file comparisons. Of the older outcomes, 278 stayed the same and eight SPI stress cases improved. The original recovery grid went from 28/36 to 36/36. |
 | Stalled I²C with UART | 6×4 | Ten Linux boots covered recovery and deliberately stale data. Each busy recording contained 781 complete UART frames. |
-| MAX31855 | Earlier Linux work | Five acquisition boots plus 42 paired delay settings. RTL and gate traces matched across 672 frames. The earlier display predictions still differed from 78 software readings. |
+| MAX31855 link timing | 6×4 delay-and-phase sweep | Across 42 settings, the matching RTL and gate boots produced identical traces. The 84 boots contained 672 frames. The earlier display predictions still differed from 78 software readings. |
+| [MAX31855 acquisition](final-8x4-acquisition.md) | Two-engine 8×4 at 40 MHz | Five gate boots repeated the acquisition test, including extra diagnostic reads and both the missing-rearm and frozen-frame controls. |
 | MCP23017 and GPIO | Earlier interrupt work | 39 expander and 53 GPIO boots retained the known outcomes, including 11 blocked reads and two missed active-low events. |
 | Trigger histories | Early trigger work | All 1,920 dispositions agreed, including 180 controls or misses. Of those histories, 960 retained the old timestamps as well. |
 | [HX711](reviewer-start.md#one-minute-hx711-replay) | First 8×4 | Five Linux boots, each with seven wire frames and five application readings. Correct, persistently stale and one-shot runs raised zero, three and one alarms respectively. |

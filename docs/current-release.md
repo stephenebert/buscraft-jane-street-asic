@@ -17,6 +17,8 @@ To [check the saved recordings](#check-the-application-recordings), download `SH
 
 For the separate Linux controller experiment on page 2, download `Buscraft-linux-pin-evidence.zip` from the same release. Its [offline check](linux-pin-evidence.md) decodes the pins and compares them with the result Linux reported. The seven-file verifier above covers the original tagged release.
 
+Two more downloads let you inspect the design history. Use the [historical replay guide](historical-replays.md) with `Buscraft-historical-replays.zip`, or [compare the hosted layout](submission-provenance.md#verify-the-hosted-layout) with `Buscraft-hosted-layout.zip` and `Buscraft-physical.zip`.
+
 ## Check the application recordings
 
 Download `Buscraft-quick-review.zip` and `SHA256SUMS.txt` into the same directory. From there, check the ZIP and replay the recordings with Python 3.11 or later. The verifier uses only the standard library.

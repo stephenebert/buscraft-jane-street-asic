@@ -23,7 +23,7 @@ Buscraft fits in 8 × 4 Tiny Tapeout tiles. Its [four engines](docs/current-hard
 | Can a sensor fault disturb a serial transfer? | [Two engines emulated and checked a scale](experiments/build7/under_load/). The other two relayed SPI to UART. A stale reading raised one alarm without shifting a serial edge. |
 | Can firmware answer an unseen request? | [I²C, native SD and MDIO](experiments/build7/reactive/) answered data drawn after the programs were locked. Three fresh AI coding sessions wrote one responder each. |
 | How far did USB and Ethernet get? | [Linux enumerated a low-speed USB device](experiments/build7/usb_device/) with prepared replies. The [10 Mbit/s receiver](experiments/build7/ethernet_rx/) checked spaced 64-byte Ethernet frames. |
-| What carried over from the 6×4 design? | I reran selected sensor, interrupt and serial tests from the earlier layout, six Tiny Tapeout tiles wide and four high. The [migration records](results/build7/README.md#migration-records) and [results by origin](docs/results.md) show where timing changed. |
+| What carried over from the 6×4 design? | I reran selected sensor, interrupt and serial tests from the earlier layout, six Tiny Tapeout tiles wide and four high. The [historical replay guide](docs/historical-replays.md) links the original run records and explains which timing changed. |
 
 ## Try it
 
@@ -51,7 +51,7 @@ Read the three `tx` fields in order. `"11030200ff39c7"` carries `00FF`, `""` mea
 | [Whole-chip proof](test/build7_whole/) | I checked the wiring and all 3,044 register bits outside SRAM for one clock edge, assuming matching memory responses. |
 | [RTL-to-gate equivalence](results/build7/equivalence.json) | EQY and ABC matched the RTL to the routed logic with identical SRAM responses. Both caught a deliberate swap of two address bits. |
 | [HX711 timing](experiments/build7/timing_audit/) | An 86.237 ns bound if the input is captured on the expected cycle. One more clock exceeds 100 ns. |
-| [GDS and prechecks](docs/current-release.md#physical-implementation) | All ten official Tiny Tapeout prechecks passed on the earlier submission build. Inspect its [test results](docs/fabrication/precheck/results.xml) and [run record](docs/fabrication/README.md). This repository has its own [layout workflow runs](https://github.com/stephenebert/buscraft-asic/actions/workflows/gds.yaml). |
+| [GDS and prechecks](docs/current-release.md#physical-implementation) | All ten official prechecks passed in [this repository’s Tiny Tapeout run](https://github.com/stephenebert/buscraft-asic/actions/runs/48229653967). [Compare its layout with the released GDS](docs/submission-provenance.md#verify-the-hosted-layout). |
 
 I used AI for design, programming, testing, analysis, editing and review. Three fresh AI coding sessions wrote firmware for [30 transmit roles](experiments/build7/census/TASKS.md), including FlexRay, DMX512 and USB Power Delivery. Three new sessions extended the prepared-message tests to [one live byte per role](experiments/build7/live_data/). Ten roles used scaled time.
 

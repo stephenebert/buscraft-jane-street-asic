@@ -4,7 +4,7 @@
 - [Linux driver test](#two-drivers-reported-a-temperature-the-sensor-never-sent)
 - [Judging criteria](judges-brief.md#judging-criteria)
 - [Verification](#how-did-i-check-the-hardware)
-- [Results by origin](results.md)
+- [Results by origin](results.md) and [records from earlier designs](historical-replays.md)
 
 ## One-minute HX711 replay
 
@@ -71,7 +71,7 @@ For a fault on the simulated chip, see [what reached Linux over SocketCAN](../ex
 
 ## How did I check the hardware?
 
-The [source map](repository-guide.md) identifies the four active modules. The [official precheck results](fabrication/precheck/results.xml) list all ten checks from the earlier submission build. The [fabrication guide](fabrication/README.md) identifies the exact run and [physical package](current-release.md#physical-implementation). I have no board or silicon measurements.
+The [source map](repository-guide.md) identifies the four active modules. The [hosted layout comparison](submission-provenance.md#verify-the-hosted-layout) shows how to check this repository’s ten Tiny Tapeout prechecks and compare its GDS with the released layout. I have no board or silicon measurements.
 
 The [independent model](../test/build7_reference/README.md) matched 66,408 engine states across 256 programs. Two [formal checks](../test/build7_properties/README.md) cover pad ownership and memory grants. The [routed timing audit](../experiments/build7/timing_audit/README.md) checks the HX711 registers used in the 86.237 ns calculation.
 

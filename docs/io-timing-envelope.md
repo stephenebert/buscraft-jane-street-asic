@@ -1,5 +1,7 @@
 # I/O loading and input-speed margin at 20 MHz
 
+**Historical 20 MHz study.** The margins below belong to the earlier layout. For the submitted four-engine chip, see the [50 MHz timing results and layout checks](current-release.md#physical-implementation).
+
 **The retained routed block passes all twelve main load/transition checks.**
 The most demanding sampled combination (20 fF specified block output load and 0.5 ns
 non-clock input transition) has at least **+26.492413 ns setup** and
@@ -115,5 +117,4 @@ The study gives additional evidence of margin for specified **internal block
 interfaces**. It cannot establish pad/package drive capability, board signal
 integrity, power integrity, metastability behavior or manufactured-chip
 operation. Those still require appropriate models or eventual measurements.
-The supported release stays at 20 MHz; production RTL, physical constraints
-and the frozen baseline are unchanged.
+The clock constraint for this historical run was 50 ns (20 MHz).
