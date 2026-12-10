@@ -114,4 +114,4 @@ layout unless a separate replay identifies Build 6.
 | Hosted GDS | `9bf5cdd869de6a142a79c35ace514aa373b9bd96078a4813f22e1b5b0cd43ffe` |
 | Local GDS | `a6a386e17f6cfc468ad674c1f52cb4df29e7c3b1e09ebf96c18f70bc82866f64` |
 
-[Run locally](README.md) · [Original criteria](PLAN.md)
+[Run locally](README.md) / [Original criteria](PLAN.md)

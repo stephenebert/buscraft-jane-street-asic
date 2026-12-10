@@ -2,9 +2,11 @@
 
 **A four-engine ASIC for emulating peripherals and testing device drivers**
 
-Stephen Ebert · Jane Street Protocol Emulator ASIC Competition
+Stephen Ebert
 
-[Try it](#try-it) · [Judging criteria](docs/judges-brief.md#judging-criteria) · [One-minute replay](docs/reviewer-start.md#one-minute-hx711-replay) · [Source map](docs/repository-guide.md)
+Jane Street Protocol Emulator ASIC Competition
+
+[Try it](#try-it) / [Judging criteria](docs/judges-brief.md#judging-criteria) / [One-minute replay](docs/reviewer-start.md#one-minute-hx711-replay) / [Source map](docs/repository-guide.md)
 
 **Two Linux drivers reported 0 °C when the sensor sent no temperature bytes.** I ran Linux in QEMU against a simulation of the routed chip. One engine emulated an I²C sensor and withheld its acknowledgement. A second watched the pins and flagged the missing reply. The DS1621 and LM77 drivers treated the adapter’s error as a measurement. With two local patches, Linux reported the error and retried on the bus. [See both readings and the retry](docs/reviewer-start.md#two-drivers-reported-a-temperature-the-sensor-never-sent).
 
@@ -48,4 +50,4 @@ Read the three `tx` fields in order. `"11030200ff39c7"` carries `00FF`, `""` mea
 
 I used AI for design, programming, testing, analysis, editing and review. Three fresh AI coding sessions wrote firmware for [30 transmit roles](experiments/build7/census/TASKS.md), including FlexRay, DMX512 and USB Power Delivery. Three new sessions extended the prepared-message tests to [one live byte per role](experiments/build7/live_data/). Ten roles used scaled time.
 
-[Reviewer guide](docs/reviewer-start.md) · [Build and test](docs/build-and-bringup.md) · [All documentation](docs/README.md) · [License](LICENSE) · [Third-party material](docs/third-party-materials.md)
+[Reviewer guide](docs/reviewer-start.md) / [Build and test](docs/build-and-bringup.md) / [All documentation](docs/README.md) / [License](LICENSE) / [Third-party material](docs/third-party-materials.md)

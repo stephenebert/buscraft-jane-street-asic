@@ -1,6 +1,6 @@
 # Modbus RTU diagnostic
 
-> **Earlier design · November 8×4 at 40 MHz.** The [final program](../examples/build7/README.md) handles the register read on one engine at 50 MHz.
+> **Earlier design, November 8×4 at 40 MHz.** The [final program](../examples/build7/README.md) handles the register read on one engine at 50 MHz.
 
 We tested whether one engine could handle a small Modbus RTU register-read
 workload using the 40 MHz design and its 128-word instruction store.

@@ -5,7 +5,7 @@ Every row reports a result on the [final 50 MHz layout](current-release.md#physi
 | Workload | Origin | What happened at 50 MHz |
 |---|---|---|
 | [11 Linux sensor drivers](../experiments/build7/driver_matrix/) | After the final freeze | A checker with a known expected value flagged 56 injected cases. Stock Linux returned 46 numbers and 10 errors. [Two local fixes](../experiments/build7/driver_matrix/#testing-the-two-fixes) changed that to 44 and 12. All 56 scheduled reads after cache expiry recovered in each run. |
-| [Immediate Linux retries](receive-retry.md#retrying-a-temperature-read) · [Test harness](../experiments/build7/linux_retry/) | After the final freeze, Linux 7.3.8 | All eight stock retries repeated a false reading without a transfer. After local fixes, all eight fetched fresh data. |
+| [Immediate Linux retries](receive-retry.md#retrying-a-temperature-read), [Test harness](../experiments/build7/linux_retry/) | After the final freeze, Linux 7.3.8 | All eight stock retries repeated a false reading without a transfer. After local fixes, all eight fetched fresh data. |
 | [Live-request draw](../experiments/build7/reactive/) | After the final freeze | Three fresh AI sessions wrote I²C, native SD CMD8 and MDIO responders. All three first submissions passed two sessions apiece on RTL and functional gates. The data came from a second beacon after assembly. |
 | [SPI controller modes 0–3](controllers.md#all-four-spi-modes) | Mode 0 repeated, modes 1–3 added after the final freeze | Per-wire timing matched in all 24 RTL and functional gate pairs. All 12 normal bursts passed with delays. Supplying each bit 40 ns late silently shifted the reply in every mode. |
 | [400 kHz I²C controller](controllers.md#a-400-khz-register-read) | After the final freeze | One engine read three bytes with and without clock stretching at three delay corners. A conditional wait eliminated short periods at all 21 RTL release times. |
@@ -23,7 +23,7 @@ Every row reports a result on the [final 50 MHz layout](current-release.md#physi
 | [30-role draw](../experiments/build7/census/TASKS.md) | After the final freeze | Three fresh AI coding sessions supplied the first programs. First submissions passed 30/30 stored-message tasks. The 60 selector tests matched on 14,298 pin records per model. Ten roles used time expansion. See the [separate extensions](../experiments/build7/census/README.md). |
 | [Linux USB enumeration](../experiments/build7/usb_device/) | After the final freeze, outside the draw | Linux selected configuration 1 on RTL, functional gates and gates with slow delays. Five transfers crossed USB/IP. The adapter mirrored the address change on the pins. Only control endpoint zero was tested. |
 | [Live USB DATA0](../experiments/build7/packets/usb/) | After the final freeze, outside the draw | One start, 257 packets and 15,706 matching pin records. Nine packets decoded at each of three delay corners. This program only transmits. |
-| [Ethernet receiver](receive-retry.md#receiving-ethernet) · [Firmware and testbench](../experiments/build7/ethernet_rx/) | After the final freeze, outside the draw | All 18 outcomes matched at three timing corners. Four engines received fixed 64-byte frames at 10 Mbit/s, then took about 671 µs to check the CRC. |
+| [Ethernet receiver](receive-retry.md#receiving-ethernet), [Firmware and testbench](../experiments/build7/ethernet_rx/) | After the final freeze, outside the draw | All 18 outcomes matched at three timing corners. Four engines received fixed 64-byte frames at 10 Mbit/s, then took about 671 µs to check the CRC. |
 | [Prepared Ethernet frame](../experiments/build7/packets/ethernet/) | After the final freeze, outside the draw | A 64-byte frame plus preamble and delimiter took 57.6 µs. Both timing choices passed and both corrupt checksums failed. No physical link. |
 | [PXX1 pulse output](../experiments/build7/census/pxx1/CASES.md) and [I²S reception](../experiments/build7/census/isolation/README.md) | After the final freeze | One 445-word image processed four new bodies and a repeat. A separate 43-word receiver rejected two bad word lengths and recovered twice without disturbing a concurrent DAC program. |
 | SPI recovery, checksums, JTAG, computed replies and prearmed pulses | 6×4 and early firmware | 286 paired RTL and gate runs matched across 894 files. Of the older outcomes, 278 stayed the same and eight SPI stress cases improved. The original recovery grid went from 28/36 to 36/36. |
@@ -51,7 +51,7 @@ The original replay suite comprised 200 QEMU Linux boots, with 158 functional ga
 
 **Retries and timing.** Eight initial GPIO attempts hit a host timeout. Reruns used the same guests under lower load. Six older expander images needed a profile able to hold 67 or 69 words. Of the successful boots, 48/53 GPIO and 35/39 MCP request sequences matched exactly. In the others, polling interleaved differently. Replaying the original schedules reproduced the replies.
 
-[Verification records](../results/build7/README.md) · [Physical evidence](current-release.md) · [Origin of the layout](submission-provenance.md)
+[Verification records](../results/build7/README.md) / [Physical evidence](current-release.md) / [Origin of the layout](submission-provenance.md)
 
 ### Checks on the design
 

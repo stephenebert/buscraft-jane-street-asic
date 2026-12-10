@@ -4,9 +4,9 @@ The [submission](../current-hardware.md) is one 50 MHz four-engine chip. Use the
 
 | Historical records | Starting points |
 |---|---|
-| [Peripheral experiments](peripherals/) | [EEPROM trial](peripherals/eeprom-breakpoint-plan.md) · [Wiring guide](peripherals/eeprom-wiring-guide.md) · [TMP117 sensor](peripherals/tmp117-sensor-review.md) · [Read and clear](peripherals/tmp117-read-clear-contract.md) |
-| [Trial plans](plans/) | [Serial timing](plans/serial-origin-experiment-plan.md) · [Stalled host](plans/stalled-host-plan.md) · [Workflow comparison](plans/workflow-comparison-plan.md) |
-| [Engineering reviews](reviews/) | [Implementation audit](reviews/implementation-bug-review.md) · [Follow-up](reviews/implementation-review-followup.md) · [Routing](reviews/pin-routing-physical-review.md) |
+| [Peripheral experiments](peripherals/) | [EEPROM trial](peripherals/eeprom-breakpoint-plan.md), [Wiring guide](peripherals/eeprom-wiring-guide.md), [TMP117 sensor](peripherals/tmp117-sensor-review.md), [Read and clear](peripherals/tmp117-read-clear-contract.md) |
+| [Trial plans](plans/) | [Serial timing](plans/serial-origin-experiment-plan.md), [Stalled host](plans/stalled-host-plan.md), [Workflow comparison](plans/workflow-comparison-plan.md) |
+| [Engineering reviews](reviews/) | [Implementation audit](reviews/implementation-bug-review.md), [Follow-up](reviews/implementation-review-followup.md), [Routing](reviews/pin-routing-physical-review.md) |
 
 The [one-shot HX711 study](evidence/evidence-hx711-one-shot.json) and [separate fault-injector prototype](evidence/evidence-fault-injector.json) document earlier 8×4 experiments. The [50 MHz results](../results.md) identify which workloads ran again.
 
@@ -18,11 +18,11 @@ For other files in `notes/`, use the [earlier snapshot](https://github.com/steph
 
 | Era | What to read | What changed |
 |---|---|---|
-| Single engine | [Legacy contract](notes/programmable-io.md) · [recorded MCP23017 walkthrough](../../demo/judge_walkthrough/README.md) | 64 instruction words, 20 MHz. The original interpreter and `test/rtl_mutations.json` belong here. |
-| Two engines | [6×4 review](reviews/competition-readiness.md) · [interface](../flex-migration.md) · [8×4 tag](https://github.com/stephenebert/buscraft-submission/tree/buscraft-review-8x4-2026-11-22-standard) | The 128-word family includes the old `test/current_core_mutations.json` catalogue. The November 8×4 ran at 40 MHz. |
+| Single engine | [Legacy contract](notes/programmable-io.md), [recorded MCP23017 walkthrough](../../demo/judge_walkthrough/README.md) | 64 instruction words, 20 MHz. The original interpreter and `test/rtl_mutations.json` belong here. |
+| Two engines | [6×4 review](reviews/competition-readiness.md), [interface](../flex-migration.md), [8×4 tag](https://github.com/stephenebert/buscraft-submission/tree/buscraft-review-8x4-2026-11-22-standard) | The 128-word family includes the old `test/current_core_mutations.json` catalogue. The November 8×4 ran at 40 MHz. |
 | Two engines, 512 words each | [Two-engine SRAM layout](https://github.com/stephenebert/buscraft-submission/tree/buscraft-review-build5-sram512) | 512 instruction words per engine. |
 | Four engines, 40 MHz | [Four-engine fallback](https://github.com/stephenebert/buscraft-submission/tree/buscraft-review-build6-quad) | Shared data memory and four engines at 40 MHz. |
-| Final design, 50 MHz | [Selected instruction set](../isa.md) · [test map](../../test/README.md) | Full-cycle fetch and private 16-bit arithmetic. The top name retains the suffix `flex6`. |
+| Final design, 50 MHz | [Selected instruction set](../isa.md), [test map](../../test/README.md) | Full-cycle fetch and private 16-bit arithmetic. The top name retains the suffix `flex6`. |
 
 The historical commit and tag links above refer to the earlier private submission repository. Its release drafts and older tags belong to that repository. The standalone review tag selects the 50 MHz design. Use the [submission downloads](../current-release.md) to check the submitted chip.
 

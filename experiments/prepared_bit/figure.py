@@ -231,7 +231,7 @@ def render(mode, pairs, output, *, fanout_repair=False):
     fig.text(
         0.105,
         0.86,
-        f"{mode}   ·   40 MHz core   ·   10 ns input and 10 ns output delay",
+        f"{mode}, 40 MHz core, 10 ns input and 10 ns output delay",
         fontsize=10.3,
         color="#394b54",
     )

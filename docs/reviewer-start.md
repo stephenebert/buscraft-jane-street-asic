@@ -1,6 +1,6 @@
 # Review Buscraft
 
-[Try a fault](#try-a-fault-yourself) · [Linux driver test](#two-drivers-reported-a-temperature-the-sensor-never-sent) · [Judging criteria](judges-brief.md#judging-criteria) · [Verification](#how-did-i-check-the-hardware) · [Results by origin](results.md)
+[Try a fault](#try-a-fault-yourself) / [Linux driver test](#two-drivers-reported-a-temperature-the-sensor-never-sent) / [Judging criteria](judges-brief.md#judging-criteria) / [Verification](#how-did-i-check-the-hardware) / [Results by origin](results.md)
 
 ## One-minute HX711 replay
 
@@ -95,7 +95,7 @@ In the [four-engine USB device](../experiments/build7/usb_device/), the firmware
 
 For [10 Mbit/s Ethernet reception](receive-retry.md#receiving-ethernet), the four engines recovered bits from one digital input, stored 64 bytes and checked CRC-32. [All 18 outcomes](../experiments/build7/ethernet_rx/) matched across three delay corners, including rejection and recovery. The sampler alone passed **180/180** trials at 5 ns bounded jitter and **56/60** at 6 ns. The CRC took about 671 µs after capture. I tested spaced frames without a physical link. The [Ethernet transmitter](../experiments/build7/packets/ethernet/) used a prepared frame.
 
-[Ethernet firmware and testbench](../experiments/build7/ethernet_rx/) · [Linux retry harness](../experiments/build7/linux_retry/) · [Check both recordings offline](receive-retry.md#check-the-recordings)
+[Ethernet firmware and testbench](../experiments/build7/ethernet_rx/) / [Linux retry harness](../experiments/build7/linux_retry/) / [Check both recordings offline](receive-retry.md#check-the-recordings)
 
 In the [original draw](../experiments/build7/census/TASKS.md), three fresh AI sessions wrote ten prepared-message programs each. All 30 passed. I wrote some field checks after seeing the decoder output. The [trial timeline](../experiments/build7/census/README.md#how-blind-was-the-trial) explains the grading. The roles include line codes and device commands.
 
@@ -129,4 +129,4 @@ These are functional simulations without propagation delays. The [quick kit](cur
 
 The libmodbus experiment uses the earlier **two-engine** firmware. The new **one-engine** test uses a pin-level requester. These experiments characterize the programs and host behavior. The two local Linux fixes have no upstream confirmation.
 
-[Check the experiments and proofs](build7-experiments.md) · [Reproduce a run](build-and-bringup.md) · [Source map](repository-guide.md) · [Which files came from the hosted run?](submission-provenance.md)
+[Check the experiments and proofs](build7-experiments.md) / [Reproduce a run](build-and-bringup.md) / [Source map](repository-guide.md) / [Which files came from the hosted run?](submission-provenance.md)

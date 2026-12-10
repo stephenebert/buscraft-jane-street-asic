@@ -53,7 +53,7 @@ function cursor(t){
   const f=frames[t], mark=$('marker');
   mark.setAttribute('transform','translate('+(+mark.dataset.left+(t+0.5)*mark.dataset.step)+',0)');
   $('cursor').value=t;
-  $('time').value='#'+t+' · '+(t*20).toLocaleString('en-US')+' ns';
+  $('time').value='#'+t+', '+(t*20).toLocaleString('en-US')+' ns';
   $('first').disabled=$('prev').disabled=t===0;
   $('next').disabled=$('last').disabled=t===frames.length-1;
   $('registers').replaceChildren();
@@ -68,7 +68,7 @@ function cursor(t){
     });
     $('registers').appendChild(tr);
   });
-  $('summary').textContent=signals.slice(2).map(s=>s.name+' = '+(s.value(f)??'Z')).join('   ·   ')||'Inputs only';
+  $('summary').textContent=signals.slice(2).map(s=>s.name+' = '+(s.value(f)??'Z')).join(', ')||'Inputs only';
   $('mail').textContent='SRAM[0]  '+hex(f.mailbox,4);
 }
 function run(){
@@ -78,20 +78,20 @@ function run(){
     const cycles=Number($('cycles').value);
     program=Lab.assemble(box.value);
     frames=Lab.trace(program,peerInputs(value,cycles));
-    signals=[{name:'Clock · 0',color:'#4778b4',value:f=>f.sample&1},
-      {name:'Data · 1',color:'#4778b4',value:f=>f.sample>>1&1}];
+    signals=[{name:'Clock (pin 0)',color:'#4778b4',value:f=>f.sample&1},
+      {name:'Data (pin 1)',color:'#4778b4',value:f=>f.sample>>1&1}];
     const original=preset.code===box.value;
     program.forEach((p,i)=>{
       if(!p.length)return;
       for(let pin=0;pin<4;pin++){
         if(!frames.some(f=>f.states[i].oe&(1<<pin)))continue;
         const label=original && pin===2 && preset.pins?.[i];
-        signals.push({name:label||'E'+i+' · '+pin,color:label==='Alarm'?'#c55225':'#047c6c',
+        signals.push({name:label||'E'+i+' pin '+pin,color:label==='Alarm'?'#c55225':'#047c6c',
           value:f=>(f.states[i].oe>>pin)&1?(f.states[i].pins>>pin)&1:null});
       }
     });
     $('words').textContent=program.map((p,i)=>p.length?'Engine '+i+'  /  '+p.length+' of 512 words\n'+p.map(v=>hex(v.word,4)).join(' '):'').filter(Boolean).join('\n\n');
-    $('size').textContent=program.flat().length+' words · '+program.filter(p=>p.length).length+' active';
+    $('size').textContent=program.flat().length+' words, '+program.filter(p=>p.length).length+' active';
     $('cursor').max=cycles-1;
     $('error').hidden=true;
     renderScope();
@@ -127,7 +127,7 @@ $('flip').onclick=()=>{
 $('first').onclick=()=>cursor(0);$('last').onclick=()=>cursor(frames.length-1);
 $('prev').onclick=()=>cursor(+$('cursor').value-1);$('next').onclick=()=>cursor(+$('cursor').value+1);
 $('cursor').oninput=()=>cursor(+$('cursor').value);
-box.oninput=()=>{numbers();$('size').textContent='Edited · run to update'};
+box.oninput=()=>{numbers();$('size').textContent='Edited. Run to update'};
 box.onscroll=numbers;
 box.onkeydown=e=>{if(e.key==='Enter'&&(e.ctrlKey||e.metaKey)){e.preventDefault();run()}};
 window.addEventListener('resize',()=>{if(frames.length){renderScope();cursor(+$('cursor').value)}});

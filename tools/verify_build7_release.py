@@ -83,7 +83,7 @@ def main():
         ["git", "ls-tree", "--name-only", head, "--", "docs/submission-writeup.pdf"], cwd=ROOT,
     )
     require(not paper, "paper in release commit")
-    require(release["tag"] == record["tag"] == "buscraft-review-build7-quad", "review tag")
+    require(release["tag"] == record["tag"] == "buscraft-review-50mhz", "review tag")
     require(release["hardware"] == record["hardware"], "hardware identity")
     require(release == dict(record, commit=head), "release metadata")
     assets = release["files"]

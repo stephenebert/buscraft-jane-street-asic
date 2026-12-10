@@ -1,6 +1,6 @@
 # Evidence for the 50 MHz design
 
-[How to check the files](../../docs/current-release.md) · [Results by origin](../../docs/results.md) · [Selected hardware](../../docs/current-hardware.md)
+[How to check the files](../../docs/current-release.md) / [Results by origin](../../docs/results.md) / [Selected hardware](../../docs/current-hardware.md)
 
 The 50 MHz circuit has four engines with profile `0701`. The top name ends in `flex6` for compatibility. Match the gate netlist by SHA-256, `40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a`.
 
@@ -10,8 +10,8 @@ The 50 MHz circuit has four engines with profile `0701`. The top name ends in `f
 |---|---|
 | How do I check Ethernet reception and Linux retries? | [Ethernet receiver](../../experiments/build7/ethernet_rx/), [Linux retry harness](../../experiments/build7/linux_retry/), [driver patches](../../experiments/build7/driver_matrix/patches/) and [recordings](../../docs/receive-retry.md) |
 | Did the chip drive the buses? | [All four SPI modes](spi_modes/), [delayed bursts](spi_modes_delay/), [SPI and UART](spi_uart/), [I²C](i2c_controller/), [sigrok output](controller-decode.json) and [CAN with separate pins](can_transceiver/) |
-| What did the 30 prepared programs transmit? | [Task table](../../experiments/build7/census/TASKS.md) · [PXX1 and catalogue recordings](census/) · [I²S recovery](../../experiments/build7/census/isolation/README.md) |
-| Which tasks did the first draw select? | [Draw and decoders](../../experiments/build7/blind/README.md) · [Original and supplemental pin captures](blind/) |
+| What did the 30 prepared programs transmit? | [Task table](../../experiments/build7/census/TASKS.md), [PXX1 and catalogue recordings](census/), [I²S recovery](../../experiments/build7/census/isolation/README.md) |
+| Which tasks did the first draw select? | [Draw and decoders](../../experiments/build7/blind/README.md), [Original and supplemental pin captures](blind/) |
 | Could the programs handle inputs chosen later? | [Three live responders](reactive/) and [30 transmit roles with a live byte](live_data/) |
 | Can I reproduce the examples? | [Fresh functional-gate comparison](examples.json) for the three-request counter, bridge and six start schedules |
 | Did the word test match at the gates? | [516,933 host exchanges and 260,918 pin samples](words/) with an offline checker |

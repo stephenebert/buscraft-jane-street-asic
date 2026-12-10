@@ -113,7 +113,7 @@ def generate(directory, source_root=ROOT, historical_preview=False, raw_build_ro
         raw_links.append('<li><a href="' + href(raw, directory) + '">' + html.escape(name.replace('_', ' ')) + '</a></li>')
     preview = '<p class="notice"><strong>Layout preview using historical evidence.</strong> This page is not a fresh release result.</p>' if historical_preview else ''
     timing_ns = ', '.join(f'{v / 1000:.3f}' for v in continuous['event_latency_ps'])
-    body = f'''<header class="hero"><p class="eyebrow">LINUX &amp; CHIP BRING-UP · SEPARATE DIGITAL TESTS</p>
+    body = f'''<header class="hero"><p class="eyebrow">LINUX &amp; CHIP BRING-UP, SEPARATE DIGITAL TESTS</p>
 <h1>From a driver bug<br>to a concrete bench plan.</h1>
 {preview}<p class="lead">A complete Linux driver sees the ASIC-generated event through a modeled MCP23017. Separate checks exercise the host adapter, board loader and a continuously running chip clock.</p>
 <p class="notice"><strong>No physical bench has run.</strong> These fixtures address different integration risks. They do not form one end-to-end simulation of a Raspberry Pi, USB, RP2350 and manufactured ASIC.</p>
@@ -127,7 +127,7 @@ def generate(directory, source_root=ROOT, historical_preview=False, raw_build_ro
 <p>The complete ARM64 Linux kernel runs the authentic MCP driver, regmap, interrupt threads and GPIO application. The physical pin profile sets the MCP's output-only GPIO7 and GPIO15 to output-low: <code>IODIR=0x7f7f</code>, <code>OLAT=0</code>, <code>IOCON=0x08</code>.</p>
 <div class="table-wrap"><table><thead><tr><th>Driver</th><th>Rising notifications</th><th>Subsequent input read</th><th>Parent IRQs</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div>
 <p>The original driver loses the late event. The intermediate fix also leaves a mutex locked. The complete fix delivers the event and permits the later read. The historical faulty versions run only in disposable guests.</p>
-<p><a href="physical-profile/audit.json">Independent pin-profile audit</a> · <a href="linux/audit.json">Nine-case original Linux matrix</a></p>
+<p><a href="physical-profile/audit.json">Independent pin-profile audit</a> / <a href="linux/audit.json">Nine-case original Linux matrix</a></p>
 <p class="small">Linux/socket waiting does not advance the RTL clock in these fixtures. These results establish driver behavior and pin configuration, not real-time scheduling on a Pi.</p></section>
 <section><h2>The proposed physical path</h2><div class="lane">
 <article class="card"><span class="chip">Raspberry Pi 4</span><h3>Linux driver + host adapter</h3><p>Native I2C on GPIO2/3. Shared parent IRQ on GPIO17. GPIO27 supplies the second source through its own AND-gate input.</p><p class="arrow">USB ARM / result receipts →</p></article>
@@ -150,7 +150,7 @@ def generate(directory, source_root=ROOT, historical_preview=False, raw_build_ro
 <details><summary>Original reports beside raw evidence</summary><ul>{''.join(raw_links)}</ul></details>
 <p class="footer">Source and observations retain their exact identities. The earlier nine-chapter reviewer demonstration remains intact. This page summarizes separate executions without extending their claims.</p></section>'''
     target = directory / 'index.html'
-    target.write_text(shell('Linux and chip bring-up · Protocol emulator ASIC', body))
+    target.write_text(shell('Linux and chip bring-up, Protocol emulator ASIC', body))
     return {'path': str(target), 'sha256': sha(target), 'report_sha256': sha(report_path),
             'renderer_sha256': sha(Path(__file__)), 'historical_layout_preview': historical_preview}
 
@@ -165,7 +165,7 @@ def reprogrammability_section(report, chapter_root, directory):
             and repair['physical_binding']['sdf_annotated'] is False,
             'Routed repair evidence differs')
     rows = []
-    for variant, label in (('original_control', 'Original · 61 words'), ('repaired', 'Repair · 64 words')):
+    for variant, label in (('original_control', 'Original, 61 words'), ('repaired', 'Repair, 64 words')):
         values = []
         for implementation in ('rtl', 'routed'):
             cases = repair['cases'][variant + '-' + implementation]
@@ -179,11 +179,11 @@ def reprogrammability_section(report, chapter_root, directory):
     return f'''<section id="reprogramming"><h2>Change the program. Keep the circuit.</h2>
 <p>One writable 64 × 16 instruction store and four protocol pins serve different jobs. Stop execution, keep the core clock running for loader handshakes, download a program through the public host interface, then start it. No RTL edit or new layout is needed.</p>
 <div class="table-wrap"><table><thead><tr><th>Downloaded program</th><th>Job</th><th>Evidence and scope</th></tr></thead><tbody>
-<tr><td><a href="{paths['uart']}">UART · 16 words</a></td><td>Receive one 3-Mbaud 8N1 command, reject malformed frames and read the byte back.</td><td>RTL and separate model; isolated frames, not buffered streaming.</td></tr>
-<tr><td><a href="{paths['spi']}">SPI · 28 words</a></td><td>Capture a mode-0 command and reply under the declared peer timing contract.</td><td>RTL, independent pins and bounded timing analysis. Other SPI modes are not demonstrated.</td></tr>
-<tr><td><a href="{paths['eeprom']}">Bounded I2C · 58 words</a></td><td>Hold before ACK/NACK and continue with the selected EEPROM interpretation.</td><td>RTL and historical Zephyr helpers. The host supplies framing and device models.</td></tr>
-<tr><td><a href="{paths['mcp23017']}">Interrupt breakpoint · 63 words</a></td><td>Inspect a read whose identical reply can have different interrupt effects.</td><td>RTL and historical Linux excerpts; models and comparison run on the host.</td></tr>
-<tr><td><a href="{paths['repair-routed']}">Autonomous trigger · 61 → 64 words</a></td><td>Generate an input at a selected I2C edge; repair a false trigger after a short read.</td><td>Both firmware images on RTL and the exact same routed netlist; functional cells without SDF.</td></tr>
+<tr><td><a href="{paths['uart']}">UART, 16 words</a></td><td>Receive one 3-Mbaud 8N1 command, reject malformed frames and read the byte back.</td><td>RTL and separate model; isolated frames, not buffered streaming.</td></tr>
+<tr><td><a href="{paths['spi']}">SPI, 28 words</a></td><td>Capture a mode-0 command and reply under the declared peer timing contract.</td><td>RTL, independent pins and bounded timing analysis. Other SPI modes are not demonstrated.</td></tr>
+<tr><td><a href="{paths['eeprom']}">Bounded I2C, 58 words</a></td><td>Hold before ACK/NACK and continue with the selected EEPROM interpretation.</td><td>RTL and historical Zephyr helpers. The host supplies framing and device models.</td></tr>
+<tr><td><a href="{paths['mcp23017']}">Interrupt breakpoint, 63 words</a></td><td>Inspect a read whose identical reply can have different interrupt effects.</td><td>RTL and historical Linux excerpts; models and comparison run on the host.</td></tr>
+<tr><td><a href="{paths['repair-routed']}">Autonomous trigger, 61 → 64 words</a></td><td>Generate an input at a selected I2C edge; repair a false trigger after a short read.</td><td>Both firmware images on RTL and the exact same routed netlist; functional cells without SDF.</td></tr>
 </tbody></table></div>
 <p class="small">These are separately loaded programs on the same production RTL, not concurrent protocol engines or a physical demonstration of switching between them. The routed replay below concerns the two trigger images; it does not establish routed coverage for every protocol above.</p>
 <h3>Our own failure makes the value of writable firmware visible</h3>
@@ -207,7 +207,7 @@ def generate_landing(directory, legacy_report, linux_report, revision):
     require(not linux.get('historical_preview', False), 'Historical preview is not a completed release')
     require(len(legacy['demos']) == 9, 'Original reviewer chapters missing')
     reprogramming = reprogrammability_section(legacy, legacy_report.parent, directory)
-    body = f'''<header class="hero"><p class="eyebrow">PROGRAMMABLE PROTOCOL ASIC · PRIVATE REVIEWER RELEASE · {html.escape(revision[:12])}</p>
+    body = f'''<header class="hero"><p class="eyebrow">PROGRAMMABLE PROTOCOL ASIC, PRIVATE REVIEWER RELEASE, {html.escape(revision[:12])}</p>
 <h1>One circuit.<br>Different protocols.<br>New behavior from firmware.</h1>
 <p class="lead">Download UART, SPI, bounded I2C or a debugging program into the same 64-word timing core. Then inspect a practical repair: new instructions fix our trigger on the unchanged routed circuit.</p>
 <a class="button" href="#reprogramming">See the downloaded programs ↓</a>
@@ -215,14 +215,14 @@ def generate_landing(directory, legacy_report, linux_report, revision):
 <a class="button secondary" href="{href(linux_report.with_name('index.html'), directory)}">Inspect Linux and bring-up evidence →</a>
 <p class="small">Local digital evidence. No board or manufactured silicon has been measured.</p></header>
 {reprogramming}
-<div class="grid"><article class="card"><span class="label">1 · Application and chip</span><h2>Why this tool exists</h2><p>A register read can return an ordinary byte while consuming an interrupt. Inspect that behavior, then qualify a downloaded trigger and replay its repaired program on the exact mapped circuit.</p><p>The original nine chapters and 108-second recorded walkthrough are preserved.</p><a href="{href(legacy_report, directory)}">Nine-chapter report</a></article>
-<article class="card"><span class="label">2 · Linux and integration</span><h2>What the complete driver does</h2><p>Authentic drivers execute in Linux with real IRQ threads and a userspace GPIO application. Separate tests exercise the host adapter, board controller, free-running clock and modeled wire delays.</p><p>Their boundaries remain explicit; no single physical Pi/USB/RP2350/ASIC system is claimed.</p><a href="{href(linux_report, directory)}">Linux reproduction report</a></article></div>
+<div class="grid"><article class="card"><span class="label">1. Application and chip</span><h2>Why this tool exists</h2><p>A register read can return an ordinary byte while consuming an interrupt. Inspect that behavior, then qualify a downloaded trigger and replay its repaired program on the exact mapped circuit.</p><p>The original nine chapters and 108-second recorded walkthrough are preserved.</p><a href="{href(legacy_report, directory)}">Nine-chapter report</a></article>
+<article class="card"><span class="label">2. Linux and integration</span><h2>What the complete driver does</h2><p>Authentic drivers execute in Linux with real IRQ threads and a userspace GPIO application. Separate tests exercise the host adapter, board controller, free-running clock and modeled wire delays.</p><p>Their boundaries remain explicit; no single physical Pi/USB/RP2350/ASIC system is claimed.</p><a href="{href(linux_report, directory)}">Linux reproduction report</a></article></div>
 <section><h2>What makes fabrication worth considering</h2><p>The contribution is a programmable timing instrument with concrete driver examples and inspectable implementation evidence. The release includes a corrected 64-word trigger, independently decoded pin records, deliberately failing controls and a proposed bench setup with explicit ownership and deadline handling.</p><p>Capable ordinary tools matched the demonstrated outcomes. This evidence supports the implementation and its practical scope; it does not establish universal uniqueness, faster debugging or superiority over competing projects.</p></section>
 <section><h2>Reproduce the exact release</h2><p>Start from the full-history source bundle and commit named in the release receipt. On the supported Apple-silicon macOS host with local Docker, run:</p><pre>./demo/submission/run.sh --fresh-runtime</pre><p>The wrapper rebuilds the pinned dependencies, starts clean source checkouts and reruns both evidence groups. Consult the accompanying release instructions for network requirements, output identities and retained upstream licenses.</p></section>
 <section class="limits"><h2>Ready for review; physical confirmation remains open</h2><p>The October 9 organizer FAQ confirms the ETR board family and 3.3 V board I/O. Before attaching hardware, qualify the exact delivered board and breakout, shuttle mapping and CMOS5L pad limits; build for the installed Pi kernel and measure the assembled interface. Deselection powers the project down: reset and reload after reselection. Digital simulation cannot guarantee a manufactured part.</p></section>
 <p class="footer">Source commit <code>{html.escape(revision)}</code>. Public release and competition submission require separate authorization.</p>'''
     path = directory / 'index.html'
-    path.write_text(shell('Consolidated reviewer release · Protocol emulator ASIC', body))
+    path.write_text(shell('Consolidated reviewer release, Protocol emulator ASIC', body))
     return {'path': str(path), 'sha256': sha(path), 'renderer_sha256': sha(Path(__file__))}
 
 

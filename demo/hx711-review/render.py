@@ -85,7 +85,7 @@ def draw_panel(draw, label, rows, x, w, active, window, color, selected_fill, wr
     draw.rounded_rectangle((x + 18, 157, x + 25, 191), radius=3, fill=color)
     write(x + 37, 155, label, 32, bold=True)
     count = sum(len(row["alarm_us"]) for row in rows)
-    write(x + 20, 204, f"5 Linux reads  ·  {count} alarm pulses", 19, muted=True)
+    write(x + 20, 204, f"5 Linux reads, {count} alarm pulses", 19, muted=True)
 
     columns = (20, 103, 205, 411)
     for offset, title in zip(columns, ("Frame", "Channel", "Linux raw code", "Alarm")):
@@ -107,7 +107,7 @@ def draw_panel(draw, label, rows, x, w, active, window, color, selected_fill, wr
             channel += f" → {row['next_channel']}"
             code = "Discarded"
         else:
-            code = f"Read {row['linux_read']}  ·  {row['linux_value']:,}"
+            code = f"Read {row['linux_read']}: {row['linux_value']:,}"
         write(x + columns[0], y + 5, str(frame), 19, bold=selected)
         write(x + columns[1], y + 5, channel, 19)
         write(x + columns[2], y + 5, code, 19, bold=alarm, color=FAULT if alarm else INK)
@@ -116,7 +116,7 @@ def draw_panel(draw, label, rows, x, w, active, window, color, selected_fill, wr
 
     row = rows[active - 1]
     draw.line((x + 20, 522, x + w - 20, 522), fill=BORDER, width=2)
-    write(x + 20, 535, f"Frame {active} · captured pins", 22, bold=True)
+    write(x + 20, 535, f"Captured pins for frame {active}", 22, bold=True)
     write(x + w - 20, 536, f"0x{row['wire_hex'].upper()}", 19, muted=True, anchor="ra")
     left, right = x + 113, x + w - 22
     start, stop = window
@@ -157,7 +157,7 @@ def render(evidence, output, font_path, bold_path):
 
         write(32, 20, "BUSCRAFT  /  HX711 REPLAY", 20, bold=True, color=GOOD)
         write(32, 45, "Same driver, different data", 47, bold=True)
-        write(32, 101, "Two Linux boots on Build 7  ·  50 MHz  ·  8×4 Tiny Tapeout tiles", 22, muted=True)
+        write(32, 101, "Two Linux boots on the 50 MHz design (8×4 Tiny Tapeout tiles)", 22, muted=True)
         stage = f"0:{elapsed:02d} / 1:00" if index < len(SCENES) - 1 else "Replay summary"
         write(1088, 104, stage, 20, muted=True, anchor="ra")
         draw_panel(draw, "Correct firmware", evidence["runs"]["nominal"], 32, 519, active,
@@ -165,7 +165,7 @@ def render(evidence, output, font_path, bold_path):
         draw_panel(draw, "Stale firmware", evidence["runs"]["stale"], 569, 519, active,
                    evidence["window_us"], FAULT, FAULT_FILL, write)
         write(32, 746, note, 23, bold=True)
-        write(32, 784, "Matched by conversion number  ·  Functional gate simulation  ·  Alarm on UIO4", 17, muted=True)
+        write(32, 784, "Matched by conversion number. Functional gate simulation with the alarm on UIO4.", 17, muted=True)
         frames.append(image)
         elapsed += duration
 

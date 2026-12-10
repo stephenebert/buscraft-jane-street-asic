@@ -110,7 +110,7 @@ def waveform(original, reordered, bit, requirement_ns):
     parts += [f'<line x1="{x(0)}" x2="{x(0)}" y1="20" y2="195" stroke="#172c42" stroke-width="2"/>',
               f'<text x="{x(0)}" y="17" text-anchor="middle">Sample</text>',
               f'<text x="{x(requirement_ns)}" y="17" text-anchor="middle">Hold deadline</text>',
-              '<text x="520" y="247" text-anchor="middle">Nanoseconds after sample · shaded region must remain stable</text></svg>']
+              '<text x="520" y="247" text-anchor="middle">Nanoseconds after sample, shaded region must remain stable</text></svg>']
     return "".join(parts)
 
 
@@ -122,7 +122,7 @@ def presentation(output, report, bundles, observations):
         rows.append(f'<tr><td>{escape(scene["label"])}</td><td>{scene["required_hold_ns"]:g} ns</td>'
                     f'<td>0x{scene["response"]:02x}</td><td>{scene["sample_hold_ns"]:g} ns</td>'
                     f'<td>{"Reject: hold violation" if scene["verdict"] == "counterexample" else "Compatible"}</td>'
-                    f'<td><a href="{name}/bundle.json">Bundle</a> · '
+                    f'<td><a href="{name}/bundle.json">Bundle</a> / '
                     f'<a href="{name}/replay/rtl-metrics.json">Pin observations</a></td></tr>')
     words = "\n".join(name + ": " + " ".join(f"{word:04x}" for word in bundles[name]["contract"]["program"])
                        for name in ("original_hold5", "reordered_hold5"))
@@ -136,7 +136,7 @@ h1{{font-size:42px;line-height:1.15;margin:12px 0}}h2{{font-size:23px;margin-top
 table{{width:100%;border-collapse:collapse;font-size:15px}}th,td{{text-align:left;padding:12px 9px;border-bottom:1px solid #e3e8ed}}th{{color:#526578}}
 a{{color:#165c9c}}svg{{width:100%;min-width:640px;font:14px system-ui}}.wave{{overflow-x:auto}}pre{{overflow:auto;background:#eef2f6;padding:15px;font-size:13px}}.note{{color:#526578;font-size:15px}}
 @media(max-width:700px){{h1{{font-size:32px}}.table{{overflow:auto}}body{{margin:24px auto}}}}</style>
-<p class="kicker">Programmable protocol ASIC · reproducible digital demonstration</p>
+<p class="kicker">Programmable protocol ASIC, reproducible digital demonstration</p>
 <h1>Correct byte.<br>Incompatible timing.</h1>
 <p class="lead">The reordered SPI program returns <strong>0x{witness['response']:02x}</strong>, yet changes MISO
 after <strong>{witness['observed_hold_ns']:g} ns</strong>. This synthetic receiver contract requires <strong>{witness['required_hold_ns']:g} ns</strong> of hold.</p>
@@ -157,7 +157,7 @@ nominal 2 MHz waveform. This example is not a demonstrated real-device failure.<
 <h2>Replay without rerunning analysis</h2>
 <p>A separate process replays the exported failing bundle and reproduces the measured observations.
 A deliberately altered expected hold value, with recomputed bundle hashes, is rejected by the pin replay.
-<a href="detached/report.json">Detached result</a> · <a href="negative/report.json">Negative control</a> · <a href="report.json">Complete run record</a></p>
+<a href="detached/report.json">Detached result</a> / <a href="negative/report.json">Negative control</a> / <a href="report.json">Complete run record</a></p>
 <details><summary>Exact instruction words (hexadecimal)</summary><pre>{escape(words)}</pre></details>
 <h2>What this establishes</h2>
 <p>This is a compact demonstration of explicit program timing limits and portable evidence.

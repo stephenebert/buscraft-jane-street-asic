@@ -73,7 +73,7 @@ def architecture():
     text(ax, 245, 275, "Userspace GPIO events", 17, ha="center")
     text(ax, 245, 320, "↕", 23, MUTED, ha="center")
     text(ax, 245, 360, "MCP23017 driver", 18, weight="bold", ha="center")
-    text(ax, 245, 395, "Regmap · mutex · IRQ handling", 14.5, MUTED, ha="center")
+    text(ax, 245, 395, "Regmap, mutex, IRQ handling", 14.5, MUTED, ha="center")
     text(ax, 245, 438, "↕", 23, MUTED, ha="center")
     text(ax, 245, 482, "Virtual I2C adapter", 17, ha="center")
     text(ax, 245, 520, "Actual kernel and module execution", 14, MUTED, ha="center")
@@ -99,7 +99,7 @@ def architecture():
     text(ax, 480, 719, "Production ASIC RTL", 20, TEAL, "bold")
     text(ax, 480, 762, "64 × 16-bit writable instructions", 17)
     text(ax, 480, 805, "Pin engine at a 20 MHz core clock", 16)
-    text(ax, 480, 854, "Digital simulation · public pins only", 15, MUTED)
+    text(ax, 480, 854, "Digital simulation of public pins", 15, MUTED)
     arrow(ax, [(806, 482), (806, 682)], color=TEAL)
     ax.plot(806, 482, marker="o", color=TEAL, markersize=3.5)
     text(ax, 790, 581, "Observe SDA / SCL", 15, TEAL, ha="right")
@@ -112,7 +112,7 @@ def architecture():
 
     box(ax, 35, 696, 330, 179, GREY)
     text(ax, 58, 731, "Host software", 18, TEAL, "bold")
-    text(ax, 58, 773, "Compile · qualify · load", 15)
+    text(ax, 58, 773, "Compile, qualify, load", 15)
     text(ax, 58, 824, "No loader command", 14.5, MUTED)
     text(ax, 58, 851, "after arming", 14.5, MUTED)
     arrow(ax, [(365, 786), (455, 786)], dashed=True)
@@ -126,7 +126,7 @@ def architecture():
 def short_read():
     fig, ax = canvas(630)
     text(ax, 35, 40, "The legal short read that exposed our firmware defect", 22, TEAL, "bold")
-    text(ax, 35, 82, "Causal schematic from retained traces · horizontal distance is not elapsed time", 15, MUTED)
+    text(ax, 35, 82, "Retained traces, shown without a time scale", 15, MUTED)
 
     xs = [35, 380, 720, 1015]
     widths = [300, 295, 250, 250]

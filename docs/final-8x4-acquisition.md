@@ -1,6 +1,6 @@
 # Run the MAX31855 acquisition on the final 8×4
 
-> **Earlier design · November 8×4 at 40 MHz.** The [final results](results.md) include the five acquisition boots and the separate delay sweep at 50 MHz.
+> **Earlier design, November 8×4 at 40 MHz.** The [final results](results.md) include the five acquisition boots and the separate delay sweep at 50 MHz.
 
 Linux reads the sensor during diagnostics, before the buffered application
 starts. Can Buscraft still deliver the healthy, fault and recovery samples in

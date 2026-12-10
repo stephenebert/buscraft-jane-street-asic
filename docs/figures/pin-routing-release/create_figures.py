@@ -84,10 +84,10 @@ def architecture():
     text(ax, 6.38, .17, "Buscraft", 10, GRAY, ha="right")
     box(ax, .12, .45, 6.26, .46, GRAY)
     text(ax, .25, .68, "External host", 11, bold=True)
-    text(ax, 1.45, .68, "One request owner · serialized load / control / readback", 9.8, GRAY)
+    text(ax, 1.45, .68, "One request owner for load, control and readback", 9.8, GRAY)
     ax.add_patch(Rectangle((.12, 1.15), 6.26, 2.40, fill=False,
                            edgecolor=RULE, lw=.7, zorder=0))
-    text(ax, 6.20, 1.15, "ASIC · shared 20 MHz clock / reset", 9.5, GRAY, ha="right",
+    text(ax, 6.20, 1.15, "ASIC with shared 20 MHz clock / reset", 9.5, GRAY, ha="right",
          bbox=dict(facecolor="white", edgecolor="none", pad=2))
     box(ax, .30, 1.80, 1.48, .94)
     text(ax, .41, 1.98, "Host transport", 10.5, bold=True)
@@ -100,7 +100,7 @@ def architecture():
         box(ax, 2.10, y, 2.03, .76, BLUE, 1.0)
         text(ax, 2.23, y+.18, f"Engine {engine}", 10.8, BLUE, True)
         text(ax, 2.23, y+.41, "128 × 16-bit writable words", 9.3)
-        text(ax, 2.23, y+.62, "4 logical pins · P0–P3", 9.4)
+        text(ax, 2.23, y+.62, "4 logical pins (P0–P3)", 9.4)
         arrow(ax, [(1.78, 2.02 if engine == 0 else 2.52),
                    (1.94, 2.02 if engine == 0 else 2.52),
                    (1.94, y+.37), (2.10, y+.37)], BLUE)
@@ -127,7 +127,7 @@ def linux_fixture():
     box(ax, .12, .68, 2.28, 1.09)
     text(ax, .24, .87, "Linux / QEMU", 11.5, bold=True)
     text(ax, .24, 1.12, "Userspace GPIO events")
-    text(ax, .24, 1.37, "MCP driver · regmap · mutex", 9.6)
+    text(ax, .24, 1.37, "MCP driver, regmap, mutex", 9.6)
     text(ax, .24, 1.62, "Virtual I2C adapter")
     box(ax, 2.84, 1.26, 1.10, .51, GRAY)
     text(ax, 3.39, 1.40, "Pin-level", 10, ha="center")
@@ -142,12 +142,12 @@ def linux_fixture():
     text(ax, 5.75, 1.62, "GPA0", 10, BLUE, ha="center")
     box(ax, .12, 2.23, 2.04, .60, GRAY)
     text(ax, .24, 2.40, "Host tools", 11, bold=True)
-    text(ax, .24, 2.65, "Configure · qualify · load", 9.5)
+    text(ax, .24, 2.65, "Configure, qualify, load", 9.5)
     arrow(ax, [(2.16, 2.54), (2.86, 2.54)], GRAY, dash=True)
     text(ax, 2.51, 2.29, "Loader", 9.5, GRAY, ha="center")
     box(ax, 2.86, 2.23, 3.52, .60, BLUE, 1.1)
     text(ax, 3.00, 2.40, "Selected Buscraft engine", 11.3, BLUE, True)
-    text(ax, 3.00, 2.65, "128 words · explicit routes · 20 MHz core", 9.6)
+    text(ax, 3.00, 2.65, "128 words, explicit routes, 20 MHz core", 9.6)
     dot(ax, 4.15, 1.61)
     arrow(ax, [(4.15, 1.61), (4.15, 2.23)], BLUE)
     text(ax, 4.00, 1.98, "P0/P1: SDA/SCL", 9.8, BLUE, ha="right")
@@ -172,7 +172,7 @@ def physical_setup():
     arrow(ax, [(3.23, .73), (3.23, 1.10)], BLUE)
     text(ax, 3.23, 1.26, "ASIC P0/P1 observe on UIO2/UIO0", 10, BLUE, ha="center")
     line(ax, [(.12, 1.47), (6.38, 1.47)], RULE, lw=.6)
-    text(ax, .22, 1.76, "ASIC P2 · UIO5", 10.6, bold=True)
+    text(ax, .22, 1.76, "ASIC P2 (UIO5)", 10.6, bold=True)
     arrow(ax, [(1.79, 1.76), (4.66, 1.76)], BLUE)
     text(ax, 3.23, 1.59, "Programmed input edge", 10, BLUE, ha="center")
     text(ax, 4.80, 1.76, "MCP GPA0", 11, bold=True)
@@ -198,8 +198,8 @@ def physical_setup():
 def startup():
     fig, ax = canvas(4.22)
     text(ax, .12, .16, "Startup and first output test", 12, bold=True)
-    text(ax, 6.38, .16, "Buscraft · UNBUILT", 9.8, GRAY, ha="right")
-    text(ax, .12, .44, "Manual clock · sequence schematic, not measured timing", 10, GRAY)
+    text(ax, 6.38, .16, "Buscraft (unbuilt)", 9.8, GRAY, ha="right")
+    text(ax, .12, .44, "Manual clock sequence with schematic timing", 10, GRAY)
     release, edges = 2.62, [3.55, 4.50, 5.45]
     text(ax, 1.79, .72, "Reset held", 10, bold=True, ha="center")
     text(ax, release, .72, "Release", 10, bold=True, ha="center")

@@ -38,4 +38,4 @@ The tested CAN exchanges have one data byte and a standard identifier. Arbitrati
 
 Icarus uses the maximum tuple for routed propagation. It skips 3,044 standard-cell timing-check sections and the adapter omits the five memories’ conditional checks. Setup and hold come from separate static analysis. The tests cover the listed starts, rates and errors. They do not establish arbitrary phase or electrical fault tolerance.
 
-[Verify both sets of recordings](current-release.md) · [Run the six schedules](../examples/build7/buses/README.md) · [Results by origin](results.md)
+[Verify both sets of recordings](current-release.md) / [Run the six schedules](../examples/build7/buses/README.md) / [Results by origin](results.md)

@@ -1,6 +1,6 @@
 # Buscraft under load
 
-[Download the recordings and verifier](../../../results/build7/under_load/Buscraft-build7-under-load.zip) · [Results by origin](../../../docs/results.md)
+[Download the recordings and verifier](../../../results/build7/under_load/Buscraft-build7-under-load.zip) / [Results by origin](../../../docs/results.md)
 
 ## Can a sensor fault interrupt the other engines?
 

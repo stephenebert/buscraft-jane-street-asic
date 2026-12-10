@@ -100,7 +100,7 @@ def main():
     plt.rcParams.update({"font.family": "DejaVu Sans", "svg.fonttype": "none", "font.size": 18})
     fig = plt.figure(figsize=(13, 8.8), dpi=200, facecolor="white")
     fig.text(.022, .955, "Where the same input reaches Linux or disappears", fontsize=22, color="#134d52", weight="bold")
-    fig.text(.022, .909, "Observed points from 30 separate guest boots · ideal digital peripheral model", fontsize=18, color="#53676e")
+    fig.text(.022, .909, "Observed points from 30 separate guest boots with an ideal digital peripheral model", fontsize=18, color="#53676e")
     ax = fig.add_axes([.235, .423, .735, .365])
     ax.set_xlim(-28, 1390)
     ax.set_ylim(-.45, 2.75)

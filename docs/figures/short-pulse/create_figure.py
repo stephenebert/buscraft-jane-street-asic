@@ -167,7 +167,7 @@ def plot(data, out):
     ink, muted, blue, orange, green = "#182b3a", "#586674", "#245e88", "#9b4a22", "#32645b"
     fig = plt.figure(figsize=(6.5, 5.25), dpi=240, facecolor="white")
     fig.text(.025, .957, "Captured high, read low, no rising event", weight="bold", fontsize=14, color=ink)
-    fig.text(.025, .911, "Historical driver with both repairs · 1200 µs pulse · concurrent UART", fontsize=9.5, color=muted)
+    fig.text(.025, .911, "Historical driver with both repairs, 1200 µs pulse, concurrent UART", fontsize=9.5, color=muted)
     ax = fig.add_axes([.17, .28, .80, .56])
     ax.set_xlim(*WINDOW_US)
     ax.set_ylim(-.05, 4.6)
@@ -206,7 +206,7 @@ def plot(data, out):
         ax.add_patch(Rectangle((left, .28), right - left, .38, facecolor="#e7f0ed", edgecolor=green, lw=.55, clip_on=True))
         if left >= WINDOW_US[0] and right <= WINDOW_US[1]:
             value = f["value"]
-            label = {32: "·", 13: "r", 10: "n"}.get(value, chr(value))
+            label = {32: "_", 13: "r", 10: "n"}.get(value, chr(value))
             ax.text((left + right) / 2, .47, label, ha="center", va="center", fontsize=7.7, family="DejaVu Sans Mono", color=green)
     ax.set_xticks([0, 500, 1000, 1500, 1850])
     ax.set_xticklabels(["0", "500", "1000", "1500", "1850"], fontsize=8.5, color=muted)
@@ -219,7 +219,7 @@ def plot(data, out):
     count = data["outcome"]["uart_complete_frames"]
     fig.text(.025, .119, f"UART: {count} complete frames in this run; full trace matches its isolated reference.", fontsize=9, color=green)
     fig.text(.025, .077, "Read boxes span modeled snapshot → clear. UART boxes are decoded frame intervals;", fontsize=8.5, color=muted)
-    fig.text(.025, .045, "· = space, r/n = CR/LF. One linear simulation-time axis; RTL + digital model, no silicon.", fontsize=8.5, color=muted)
+    fig.text(.025, .045, "_ = space, r/n = CR/LF. One linear simulation-time axis; RTL + digital model, no silicon.", fontsize=8.5, color=muted)
     fig.savefig(out.with_suffix(".png"), dpi=240, facecolor="white", metadata={"Software": "Matplotlib; retained simulation evidence"})
     fig.savefig(out.with_suffix(".svg"), facecolor="white", metadata={"Date": None, "Creator": "create_figure.py; retained simulation evidence"})
     plt.close(fig)

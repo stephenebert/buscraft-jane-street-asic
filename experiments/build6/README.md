@@ -8,7 +8,7 @@ IHP memories into the existing 8×4 tile allocation. Each engine has its own
 words. All four engines share eight physical protocol pins and one loader.
 The arithmetic path remains eight bits wide.
 
-[Read the simulation results](RESULTS.md) · [See the placed memories](physical/placement.svg) · [Replay the physical repair](physical/README.md)
+[Read the simulation results](RESULTS.md) / [See the placed memories](physical/placement.svg) / [Replay the physical repair](physical/README.md)
 
 ## What the extra engines do
 

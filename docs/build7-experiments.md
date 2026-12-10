@@ -1,6 +1,6 @@
 # Checking the final 50 MHz design
 
-[Reviewer guide](reviewer-start.md) · [Ethernet and Linux retries](receive-retry.md) · [Quick kit](current-release.md) · [All results by origin](results.md)
+[Reviewer guide](reviewer-start.md) / [Ethernet and Linux retries](receive-retry.md) / [Quick kit](current-release.md) / [All results by origin](results.md)
 
 ## Sensor faults, live inputs and timing bounds
 

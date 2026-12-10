@@ -57,7 +57,7 @@ reach structural checks. Five archive controls reject traversal, absolute names,
 links and duplicate members. Allow a few minutes for the repeated real-file
 checks.
 
-[Corrected result index](../../../results/sdf_inventory_followup.json) ·
+[Corrected result index](../../../results/sdf_inventory_followup.json) /
 [Audit and restore instructions](../../../experiments/sdf_inventory/README.md)
 
 ## Checker correction

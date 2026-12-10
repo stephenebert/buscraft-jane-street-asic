@@ -1,6 +1,6 @@
 # Independent instruction and release checks on the 6×4 core
 
-> **Earlier design · 6×4 at 40 MHz.** For the final design, see the [four-engine reference model](../../../test/build7_reference/README.md) and [layout and equivalence checks](../../current-release.md#physical-implementation).
+> **Earlier design, 6×4 at 40 MHz.** For the final design, see the [four-engine reference model](../../../test/build7_reference/README.md) and [layout and equivalence checks](../../current-release.md#physical-implementation).
 
 <a id="independent-instruction-and-release-checks-on-the-current-core"></a>
 

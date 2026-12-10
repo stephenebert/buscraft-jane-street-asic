@@ -175,9 +175,9 @@ def card(view, output):
     explanation = ("The intervening bus STOP applied the pending write. Both interpretations now agree."
                    if is_stop else "The write changed the models’ state. Their first conflicting output is this read reply.")
     chosen_name = "Immediate write" if case["selected"] == "immediate" else "Commit on STOP"
-    chips = [("START", "edge"), ("0xA4 · write address", "byte"), ("ACK", "ack"),
+    chips = [("START", "edge"), ("0xA4, write address", "byte"), ("ACK", "ack"),
              (byte(case["wire"][0]["bytes"][1]), "byte"), ("ACK", "ack"),
-             (boundary_text, "edge"), ("0xA5 · read address", "byte"), ("ACK", "ack"),
+             (boundary_text, "edge"), ("0xA5, read address", "byte"), ("ACK", "ack"),
              (byte(case["wire"][1]["bytes"][1]), "reply"), ("NACK", "ack"), ("STOP", "edge")]
     flow = "".join('<span class="wire-chip %s">%s</span>' % (kind, esc(label)) for label, kind in chips)
     return '''<article class="record" id="record-%s" aria-label="Recorded case %s">
@@ -200,7 +200,7 @@ def card(view, output):
         <div><span>First bit sampled</span><strong>cycle %s</strong></div>
       </div>
       <p class="timing-note">Selection preceded that bit by <b>%s clocks (%s µs)</b>. Extra scripted decision delay: <b>%s clocks (%s µs)</b>. One core clock is 50 ns.</p>
-      <h3>Observed transaction · address 0x52</h3>
+      <h3>Observed transaction, address 0x52</h3>
       <div class="wire-flow">%s</div>
       <p class="baseline"><span aria-hidden="true">✓</span> Same decoded bytes and ACKs as the ordinary fixed-personality run. The controller completed without reset.</p>
       <div class="evidence"><a href="%s">Raw pin and host trace ↗</a><span>Baseline: <code>%s</code></span></div>
@@ -255,11 +255,11 @@ def render(report, views, report_hash, report_path, output):
 @media(max-width:760px){.shell{padding:24px 16px}.viewer{grid-template-columns:1fr}.controls{padding:18px;display:grid;grid-template-columns:1fr 1fr;gap:0 18px}.controls h2{grid-column:1/-1;margin-bottom:12px}fieldset{margin-bottom:12px}.record{padding:21px 18px}.record h2{font-size:24px}.stop-note{grid-column:1/-1}.timeline strong{font-size:12px}}
 %s
 </style></head><body><main class="shell">
-<header><span class="eyebrow">Programmable protocol emulator · Recorded experiment</span>
+<header><span class="eyebrow">Programmable protocol emulator, Recorded experiment</span>
 <h1>Two interpretations.<br>One live transaction.</h1>
 <p>The host compares two byte-register models, chooses a reply before its first bit reaches the controller, and lets that same transaction finish.</p>
 <div class="notice"><strong>Recorded RTL simulation. Controls select separate recorded runs, not a live chip or human-speed demo.</strong>Change the controls to inspect preserved observations. No simulation runs in this page.</div>
-<div class="summary">22 completed primary sessions · 6 controls behaved as expected · %s firmware words · 28 trace hashes verified</div></header>
+<div class="summary">22 completed primary sessions, 6 controls behaved as expected, %s firmware words, 28 trace hashes verified</div></header>
 <section class="viewer" aria-label="Explore recorded cases"><aside class="controls"><h2>Explore a recorded run</h2>%s</aside>
 <div class="records"><p class="no-has">This browser shows all recorded cases because it does not support the CSS selection controls.</p>%s</div></section>
 <footer><p>The fixed-personality baseline receives the same decoded bytes and ACKs. Different legal clock-stretch durations are expected. The models and peripheral behavior are deliberately constructed; this is a bounded digital workflow demonstration.</p>

@@ -29,7 +29,7 @@ const Lab = (() => {
     const programs = Array.from({length:4},()=>[]);
     const labels = programs.map(()=>new Map());
     let id = 0;
-    const fail = (line,message) => { throw new Error('Line '+line+' · '+message); };
+    const fail = (line,message) => { throw new Error('Line '+line+': '+message); };
     source.split('\n').forEach((raw,i)=>{
       let line=i+1, text=raw.split(/[;#]/)[0].trim().toUpperCase();
       const engine=/^\.ENGINE\s+([0-3])$/.exec(text);

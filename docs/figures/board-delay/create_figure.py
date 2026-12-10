@@ -47,9 +47,9 @@ def create(run, output):
         ('Controller SCL', lambda r: r['drive'] >> 1 & 1, '#737b85'),
         ('SCL seen by chip', lambda r: r['scl_asic'], '#007c83'),
         ('SCL seen by MCP', lambda r: r['scl_mcp'], '#263e60'),
-        ('Chip event · UIO5', lambda r: r['event'], '#aa5124'),
+        ('Chip event (UIO5)', lambda r: r['event'], '#aa5124'),
         ('Projected GPIO recognition', lambda r: r['gpio_recognized'], '#aa5124'),
-        ('Peer UART · UIO1', lambda r: r['uio_out'] >> 1 & 1, '#263e60'),
+        ('Peer UART (UIO1)', lambda r: r['uio_out'] >> 1 & 1, '#263e60'),
     ]
     plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 10,
                          'axes.labelcolor': '#263240', 'text.color': '#263240'})
@@ -74,7 +74,7 @@ def create(run, output):
     axes[-1].set_xlabel('Time relative to the observed chip event (µs)', labelpad=9)
     fig.text(.04, .945, 'The event still lands inside the selected byte',
              fontsize=17, weight='bold')
-    fig.text(.04, .9, 'Routed Buscraft simulation · 100 pF, 4.7 kΩ · short read followed by a complete read',
+    fig.text(.04, .9, 'Routed Buscraft simulation, 100 pF and 4.7 kΩ. Short read followed by a complete read.',
              fontsize=10.5)
     fig.text(.04, .11,
              'Shading: the selected MCP clock-bit window. GPIO recognition is projected 0.5 µs after the event.\n'

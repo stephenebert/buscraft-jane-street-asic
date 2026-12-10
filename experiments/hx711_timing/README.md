@@ -1,6 +1,6 @@
 # HX711 peripheral timing at 40 MHz
 
-An HX711 puts each conversion bit on DOUT within 100 ns of the corresponding PD_SCK rising edge. A driver can sample that bit after the falling edge. The release program waits for the synchronized rising clock and then shifts its next bit onto DOUT. The experimental instruction combines the edge observation and shift on the same core clock. The two targets answer the same external controller. [Avia Semiconductor HX711 v2, pages 4–5](https://cdn.sparkfun.com/assets/b/f/5/a/e/hx711F_EN.pdf) · [Linux HX711 driver](https://github.com/torvalds/linux/blob/50bdc4d44110acb5f45670227b16b9fbbaf08527/drivers/iio/adc/hx711.c)
+An HX711 puts each conversion bit on DOUT within 100 ns of the corresponding PD_SCK rising edge. A driver can sample that bit after the falling edge. The release program waits for the synchronized rising clock and then shifts its next bit onto DOUT. The experimental instruction combines the edge observation and shift on the same core clock. The two targets answer the same external controller. [Avia Semiconductor HX711 v2, pages 4–5](https://cdn.sparkfun.com/assets/b/f/5/a/e/hx711F_EN.pdf) / [Linux HX711 driver](https://github.com/torvalds/linux/blob/50bdc4d44110acb5f45670227b16b9fbbaf08527/drivers/iio/adc/hx711.c)
 
 ## Public-pin timing
 
@@ -14,7 +14,7 @@ The external controller drives 200 ns clock highs and at least 200 ns lows. It s
 
 The 25-frame run covers 25 different clock phases at every bit position. Each external rising edge occurs 0.001 ns after one of the 25 integer-nanosecond phase offsets. Every pulse changes DOUT, including the 25th pulse that marks the next conversion busy. Those 25 busy transitions alone cover the same latency ranges. The late low-phase sample was correct throughout both design-budget sweeps. The full channel-selection logic, programmed with the alternating A/128 value, independently reproduced both design-budget outcomes. A separate three-frame run retains the full approximately 12.5 ms conversion intervals and exercises repeated adjacent bits. The short images only accelerate the time between conversions.
 
-On the release core, an asynchronous input passes through two registers. WAIT and conditional branches inspect the second register. A separate instruction changes the output. Removing loop overhead cannot combine those last two operations. A firmware control preloads the following bit during the clock's low phase. It delivered the right value at every 100 ns check but corrupted 23 of 25 late reads. Another control inserts a wait after the rising edge and misses 24 of 25 deadlines. [Release core](../../src/flex_core.v) · [Experimental instruction](../prepared_bit/edge_shift.patch)
+On the release core, an asynchronous input passes through two registers. WAIT and conditional branches inspect the second register. A separate instruction changes the output. Removing loop overhead cannot combine those last two operations. A firmware control preloads the following bit during the clock's low phase. It delivered the right value at every 100 ns check but corrupted 23 of 25 late reads. Another control inserts a wait after the rising edge and misses 24 of 25 deadlines. [Release core](../../src/flex_core.v) / [Experimental instruction](../prepared_bit/edge_shift.patch)
 
 ## Firmware roles
 

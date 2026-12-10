@@ -1,6 +1,6 @@
 # Does the current circuit fit the proposed bench?
 
-> **Earlier design · 6×4 at 40 MHz.** This study checked a proposed bench on paper. For the final design, see the [hardware description](../../current-hardware.md) and [bring-up guide](../../build-and-bringup.md).
+> **Earlier design, 6×4 at 40 MHz.** This study checked a proposed bench on paper. For the final design, see the [hardware description](../../current-hardware.md) and [bring-up guide](../../build-and-bringup.md).
 
 The design is consistent with the proposed Tiny Tapeout carrier, ASIC breakout
 and external Linux fixture at the schematic and digital-interface level. We

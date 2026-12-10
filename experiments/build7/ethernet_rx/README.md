@@ -1,6 +1,6 @@
 # Receive a 10 Mbit/s Ethernet frame
 
-[Recorded outcomes and limits](../../../docs/receive-retry.md#receiving-ethernet) · [Original test plan](PLAN.md)
+[Recorded outcomes and limits](../../../docs/receive-retry.md#receiving-ethernet) / [Original test plan](PLAN.md)
 
 At 50 MHz the sampler has five clocks per bit. It follows the transitions of one digital Manchester input without a separate bit clock. The sender changes the data between frames without reloading the engines.
 

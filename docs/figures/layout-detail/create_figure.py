@@ -135,7 +135,7 @@ def render(data):
     overview.set(xlim=(-8, outline[2]+8), ylim=(-8, outline[3]+8), aspect='equal')
     overview.axis('off')
     fig.text(0.035, 0.885, 'The full block', fontsize=21, color=dark, weight='bold')
-    fig.text(0.035, 0.82, 'Metal4 · outline to scale', fontsize=17, color='#566771')
+    fig.text(0.035, 0.82, 'Metal4, outline to scale', fontsize=17, color='#566771')
     fig.text(0.035, 0.28, '1,289.28 × 710.64 µm', fontsize=18, color=dark)
     fig.text(0.035, 0.22, '6 × 4 Tiny Tapeout tiles', fontsize=17, color='#566771')
 
@@ -148,7 +148,7 @@ def render(data):
     ax.set_xticks([]); ax.set_yticks([])
     for spine in ax.spines.values(): spine.set_color('#809098')
     fig.text(0.39, 0.94, 'Actual cell placement and lower-metal wiring', fontsize=20, color=dark, weight='bold')
-    fig.text(0.39, 0.89, 'x 610–670 µm  ·  y 330–366 µm', fontsize=17, color='#566771')
+    fig.text(0.39, 0.89, 'x 610–670 µm, y 330–366 µm', fontsize=17, color='#566771')
     # The scale bar length is in physical data coordinates, below the clipped image.
     ax.plot([x0, x0+10], [y0-2.0, y0-2.0], color=dark, lw=3, clip_on=False)
     ax.text(x0+5, y0-3.0, '10 µm', ha='center', va='top', fontsize=17, color=dark, clip_on=False)

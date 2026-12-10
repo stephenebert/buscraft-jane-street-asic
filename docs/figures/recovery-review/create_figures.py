@@ -142,8 +142,8 @@ def recovery_integration():
 
     # Separate program stores make the scope of the recovery explicit.
     for x, title, words, detail in [
-        (.14, "ENGINE 0 · UART", "11 / 128 words", "Unchanged program\nUninterrupted output/enable trace"),
-        (3.40, "ENGINE 1 · ACK TARGET", "50 / 128 words", "Existing watchdog\nOne RESUME command per approval"),
+        (.14, "ENGINE 0 (UART)", "11 / 128 words", "Unchanged program\nUninterrupted output/enable trace"),
+        (3.40, "ENGINE 1 (ACK TARGET)", "50 / 128 words", "Existing watchdog\nOne RESUME command per approval"),
     ]:
         text(ax, x, .92, title, 10.3, BLUE, True)
         text(ax, x, 1.25, words, 17, BLUE, True)

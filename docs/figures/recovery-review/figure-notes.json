@@ -18,7 +18,7 @@
     "results/stalled_host_linux_clean.json": "72cc92efdc2d1d96c89f2ec082a944a2cb0c35fd74b3fd8c8b954b602b738971",
     "results/stalled_host.json": "55a9805947a7c9494269e1f91d99b146c38ccfb2c8be2408cdbfc2f796a3b79d"
   },
-  "generator_sha256": "4ed6486118f3e21824a7666b07b5718c5e4f124c5276980a97e9af3b9d6658c1",
+  "generator_sha256": "c409b163deb8036ee3524a9c79aa5e1bc3a31f99caf4a00be6d3828f891ebe75",
   "figures": {
     "recovery-sequence": {
       "caption": "Recovery after the approval client disconnects. One 16 ms budget begins at the first SCL hold and persists across progress. The final held ACK is released at +16.000050 ms; the controller samples NACK and Linux receives EIO. A stale approval cannot revive the operation. After explicit rearm, the retry succeeds while the peer UART trace remains identical to its isolated reference. This is a conceptual sequence from a Linux/RTL simulation, not a physical waveform or calibrated Linux wall time.",
@@ -30,8 +30,8 @@
     "recovery-integration": {
       "caption": "Recovery within unchanged Buscraft hardware. Engine 0 runs the unchanged 11-word UART program while engine 1 runs a 50-word controlled ACK target. The existing watchdog enforces one 16 ms operation budget across progress. All eight planned RTL contract cases pass; expiry releases the bus, stale approval cannot revive the operation, and explicit rearm permits a successful retry. The complete peer UART trace matches its isolated reference. These are bounded digital cases, not physical measurements.",
       "sha256": {
-        "png": "0322aa8a40d6d962781fc2e811b1020a5e66ba517dbd22099d6775580cbc06c9",
-        "svg": "8589c09ffb14c9b9d2f65ed5f69534f4cd8bc7c22adc357260308d07525d12c2"
+        "png": "91c5e6677a11a04442821d3035e9be87aef148acda70e223ed0fb47d7295eb9b",
+        "svg": "0c3783951c21c37e942b9d911a8c0bf1ef757a805388e470b0ab374c4055696f"
       }
     }
   },
