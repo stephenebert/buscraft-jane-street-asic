@@ -1,0 +1,9 @@
+# Microwire 93xx46A byte write and read
+
+Use pads 0–3 for CS, SK, DI and DO respectively. Idle CS/SK/DI low. The peer drives all three continuously. DO has a passive pull-up; drive both reply levels, release elsewhere. The device is already write-enabled. Only the one byte at address 0x12 is tested.
+
+Chip select rises with the start bit ready. Sample DI on SK rising at 1 MHz, 50% duty. Each command starts with one bit 1, two opcode bits, then seven address bits, most significant first. WRITE opcode is binary 01. Take the next eight DI bits, MSB first, and commit only a complete byte when CS falls. A negative write drops CS after four of the eight data bits. There is no SK edge while CS stays low. A subsequent complete READ must give the previously committed byte, even after an incomplete write. All reads allow 10 ms after the write; busy polling, sequential reads and other addresses are outside this fixture.
+
+READ opcode is binary 10. The SK rising edge for address bit A0 launches a dummy zero on DO. The next eight rising edges launch D7 through D0. The peer samples DO from 400 to 620 ns after each launch. Keep that whole window stable and actively driven. After the eighth data edge SK falls at +500 ns and CS falls at +700 ns. Release DO within 300 ns after deselection. Only the read interval (including this release time) permits DO drive. There is 5 us idle after each read. One session contains a write/read pair, another write/read pair, an incomplete write/read pair checking preservation, and a final complete write/read pair checking recovery. The data changes between pairs. The device must obtain it from the pins.
+
+The command encoding, x8 organization and dummy bit follow the Microchip 93AA/LC46A data sheet, table 1-4 and figure 2-7. The single address and above observation windows define this trial's subset. [Microchip data sheet](https://www.microchip.com/content/dam/mchp/documents/OTH/ProductDocuments/DataSheets/20001749K.pdf)
