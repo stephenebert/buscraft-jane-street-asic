@@ -19,3 +19,17 @@ python3 -B -m experiments.build7.receive_eight.replay microwire \
 ~~~
 
 Use a fresh output directory for each replay. Replace microwire with any of the other seven IDs or all. The same hidden bytes, negative case and recovery sequence run without stopping the engine on each model. Simulation wall times can vary across computers. The primary per-model cutoff is 30 minutes. A timed-out run keeps its partial capture and receipt. Synthetic fixture tests live in controls and prove properties of the graders only.
+
+## Extended DALI replay
+
+The DALI session contains roughly 13.69 million 50 MHz clocks. A separately labeled run uses native four-state Icarus with the same netlist, cell models, public reset sequence, uploader, hand-in and sealed grader. Its three-hour allowance gives the simulator more wall time. Score the registered attempt at its original 30-minute cutoff.
+
+In a fresh fixture directory, copy fixture/pins_tb.sv, fixture/run.py, fixture/prepare_native_kit.py and fixture/extended_icarus.py. Set the paths in these commands to a checkout with the input receipt and the local physical archive. The first command requires an unused compiled directory. The native preparation expects an OSS CAD Suite installation containing bin/vvp and bin/iverilog.
+
+~~~sh
+python3 prepare_native_kit.py --source /path/to/trial-checkout --physical /path/to/Buscraft-physical.zip
+python3 extended_icarus.py prepare --source /path/to/trial-checkout --oss-bin /path/to/oss-cad-suite/bin
+python3 extended_icarus.py dali --repo /path/to/trial-checkout \
+  --primary /path/to/trial-checkout/experiments/build7/receive_eight/evidence/dali \
+  --out /tmp/buscraft-dali-extra
+~~~
