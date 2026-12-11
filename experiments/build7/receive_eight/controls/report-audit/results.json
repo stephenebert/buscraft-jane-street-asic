@@ -1,0 +1,329 @@
+{
+  "synthetic_controls": true,
+  "hardware_runs": 0,
+  "fixture_seal": "7bddca48de1665d79f5253be5f449dd731087ddd",
+  "external_decoder": "sha256:f9a63ea706ae7e3993d733a1b2642e48b3371cbe80f1da82596a267955a5f496",
+  "roles": [
+    {
+      "role": "am230x",
+      "historical_captures": [
+        {
+          "model": "rtl",
+          "value": 65,
+          "edges": 86,
+          "file": "results/build7/census/tasks/am230x/0/rtl/pins.csv",
+          "sha256": "f26e7f8ee39f1447ce9960ee5bae6d8cd8ff986241afb1099669e1150384cbf8"
+        },
+        {
+          "model": "gates",
+          "value": 65,
+          "edges": 86,
+          "file": "results/build7/census/tasks/am230x/0/gates/pins.csv",
+          "sha256": "f26e7f8ee39f1447ce9960ee5bae6d8cd8ff986241afb1099669e1150384cbf8"
+        },
+        {
+          "model": "rtl",
+          "value": 112,
+          "edges": 86,
+          "file": "results/build7/census/tasks/am230x/1/rtl/pins.csv",
+          "sha256": "2cb1d227d75e1af2ca7dcae26a4e4dcf7c7207a0dfabb1d1766ae027b6657ac4"
+        },
+        {
+          "model": "gates",
+          "value": 112,
+          "edges": 86,
+          "file": "results/build7/census/tasks/am230x/1/gates/pins.csv",
+          "sha256": "2cb1d227d75e1af2ca7dcae26a4e4dcf7c7207a0dfabb1d1766ae027b6657ac4"
+        }
+      ],
+      "public_waveforms": [
+        {
+          "raw": 15,
+          "invalid": false,
+          "edges": 86
+        },
+        {
+          "raw": 213,
+          "invalid": false,
+          "edges": 86
+        },
+        {
+          "raw": 59,
+          "invalid": true,
+          "edges": 2
+        },
+        {
+          "raw": 97,
+          "invalid": false,
+          "edges": 86
+        }
+      ],
+      "external_decodes": [
+        {
+          "input_field": 15,
+          "negative": false,
+          "decoded_fields": [
+            15
+          ],
+          "annotation_count": 51
+        },
+        {
+          "input_field": 213,
+          "negative": false,
+          "decoded_fields": [
+            213
+          ],
+          "annotation_count": 51
+        },
+        {
+          "input_field": 59,
+          "negative": true,
+          "decoded_fields": [],
+          "annotation_count": 0
+        },
+        {
+          "input_field": 97,
+          "negative": false,
+          "decoded_fields": [
+            97
+          ],
+          "annotation_count": 51
+        }
+      ],
+      "synthetic_reports": [
+        {
+          "ns": 1286160,
+          "value": 15
+        },
+        {
+          "ns": 2817160,
+          "value": 213
+        },
+        {
+          "ns": 5784660,
+          "value": 97
+        }
+      ],
+      "rejected_controls": {
+        "changed_expected_report": "reported {'ns': 1286160, 'value': 15}, expected {'value': 14, 'first_ns': 1285760, 'last_ns': 1504180}",
+        "dropped_reports": "expected 3 reports, observed []",
+        "changed_valid_incoming_value": "payload/checksum",
+        "valid_input_in_negative_slot": "unexpected AM230x sensor response"
+      }
+    },
+    {
+      "role": "dcf77",
+      "historical_captures": [
+        {
+          "model": "rtl",
+          "value": 34,
+          "edges": 120,
+          "file": "results/build7/census/clock/0/rtl/pins.csv",
+          "sha256": "54afcb8433c08ce6c3425fc8fe9c75c7f82816cc8f04f9d976e211a481ee62d4"
+        },
+        {
+          "model": "gates",
+          "value": 34,
+          "edges": 120,
+          "file": "results/build7/census/clock/0/gates/pins.csv",
+          "sha256": "54afcb8433c08ce6c3425fc8fe9c75c7f82816cc8f04f9d976e211a481ee62d4"
+        },
+        {
+          "model": "rtl",
+          "value": 59,
+          "edges": 120,
+          "file": "results/build7/census/clock/1/rtl/pins.csv",
+          "sha256": "08f5fcfdfba959a376abea9032b7a76caa2cde9007ffc7a5a88a50dd52c9c8fc"
+        },
+        {
+          "model": "gates",
+          "value": 59,
+          "edges": 120,
+          "file": "results/build7/census/clock/1/gates/pins.csv",
+          "sha256": "08f5fcfdfba959a376abea9032b7a76caa2cde9007ffc7a5a88a50dd52c9c8fc"
+        }
+      ],
+      "public_waveforms": [
+        {
+          "raw": 166,
+          "invalid": false,
+          "edges": 122
+        },
+        {
+          "raw": 95,
+          "invalid": false,
+          "edges": 122
+        },
+        {
+          "raw": 42,
+          "invalid": true,
+          "edges": 122
+        },
+        {
+          "raw": 177,
+          "invalid": false,
+          "edges": 122
+        }
+      ],
+      "external_decodes": [
+        {
+          "input_field": 46,
+          "negative": false,
+          "decoded_fields": [
+            46
+          ],
+          "annotation_count": 79
+        },
+        {
+          "input_field": 35,
+          "negative": false,
+          "decoded_fields": [
+            35
+          ],
+          "annotation_count": 79
+        },
+        {
+          "input_field": 42,
+          "negative": true,
+          "decoded_fields": [],
+          "annotation_count": 79
+        },
+        {
+          "input_field": 57,
+          "negative": false,
+          "decoded_fields": [
+            57
+          ],
+          "annotation_count": 79
+        }
+      ],
+      "synthetic_reports": [
+        {
+          "ns": 637240,
+          "value": 46
+        },
+        {
+          "ns": 1317240,
+          "value": 35
+        },
+        {
+          "ns": 2677240,
+          "value": 57
+        }
+      ],
+      "rejected_controls": {
+        "changed_expected_report": "reported {'ns': 637240, 'value': 46}, expected {'value': 47, 'first_ns': 636840, 'last_ns': 673760}",
+        "dropped_reports": "expected 3 reports, observed []",
+        "changed_valid_incoming_value": "minute/hour/date data",
+        "valid_input_in_negative_slot": "wrong calendar parity"
+      }
+    },
+    {
+      "role": "ir_rc6",
+      "historical_captures": [
+        {
+          "model": "rtl",
+          "value": 54,
+          "edges": 36,
+          "file": "results/build7/census/tasks/ir_rc6/0/rtl/pins.csv",
+          "sha256": "86bd9b9a265b5871b41be35269efe769044cedd475a835c49f786efd16fc6471"
+        },
+        {
+          "model": "gates",
+          "value": 54,
+          "edges": 36,
+          "file": "results/build7/census/tasks/ir_rc6/0/gates/pins.csv",
+          "sha256": "86bd9b9a265b5871b41be35269efe769044cedd475a835c49f786efd16fc6471"
+        },
+        {
+          "model": "rtl",
+          "value": 143,
+          "edges": 36,
+          "file": "results/build7/census/tasks/ir_rc6/1/rtl/pins.csv",
+          "sha256": "57ba8067b08d6caf61a25bf4fcca9036bc5fb9585c88f53445b3a46c7329c46f"
+        },
+        {
+          "model": "gates",
+          "value": 143,
+          "edges": 36,
+          "file": "results/build7/census/tasks/ir_rc6/1/gates/pins.csv",
+          "sha256": "57ba8067b08d6caf61a25bf4fcca9036bc5fb9585c88f53445b3a46c7329c46f"
+        }
+      ],
+      "public_waveforms": [
+        {
+          "raw": 153,
+          "invalid": false,
+          "edges": 34
+        },
+        {
+          "raw": 176,
+          "invalid": false,
+          "edges": 36
+        },
+        {
+          "raw": 155,
+          "invalid": true,
+          "edges": 2
+        },
+        {
+          "raw": 249,
+          "invalid": false,
+          "edges": 36
+        }
+      ],
+      "external_decodes": [
+        {
+          "input_field": 153,
+          "negative": false,
+          "decoded_fields": [
+            153
+          ],
+          "annotation_count": 32
+        },
+        {
+          "input_field": 176,
+          "negative": false,
+          "decoded_fields": [
+            176
+          ],
+          "annotation_count": 32
+        },
+        {
+          "input_field": 155,
+          "negative": true,
+          "decoded_fields": [],
+          "annotation_count": 0
+        },
+        {
+          "input_field": 249,
+          "negative": false,
+          "decoded_fields": [
+            249
+          ],
+          "annotation_count": 32
+        }
+      ],
+      "synthetic_reports": [
+        {
+          "ns": 1164720,
+          "value": 153
+        },
+        {
+          "ns": 2704720,
+          "value": 176
+        },
+        {
+          "ns": 5784720,
+          "value": 249
+        }
+      ],
+      "rejected_controls": {
+        "changed_expected_report": "reported {'ns': 1164720, 'value': 153}, expected {'value': 152, 'first_ns': 1164320, 'last_ns': 1531800}",
+        "dropped_reports": "expected 3 reports, observed []",
+        "changed_valid_incoming_value": "RC6 start, mode, toggle, address or data",
+        "valid_input_in_negative_slot": "extra data following truncated RC6 leader"
+      }
+    }
+  ]
+}
