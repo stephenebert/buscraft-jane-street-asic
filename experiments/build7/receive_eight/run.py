@@ -56,6 +56,13 @@ def verify_one(role, folder, meta):
         return entry
     rec = json.loads((folder/"receipt.json").read_text())
     entry["simulation"] = rec
+    if rec.get("status") != "capture-complete":
+        entry["outcome"] = rec.get("status", "simulation incomplete")
+        return entry
+    if not (folder/"pins.csv").is_file() or digest(folder/"pins.csv") != rec["pins_sha256"]:
+        raise ValueError("capture differs from simulator receipt")
+    if rec["peer_sha256"] != digest(folder.parent/"host.txt") or rec["image_sha256"] != digest(HERE/"handins"/role/"image.hex"):
+        raise ValueError("wrong peer or hand-in in simulator receipt")
     mod = profile(role)
     rows = read_trace(folder/"pins.csv")
     try:
