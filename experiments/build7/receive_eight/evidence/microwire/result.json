@@ -1,0 +1,101 @@
+{
+  "kind": "native",
+  "models": {
+    "gates": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "DO released or unstable at read 1, 10038140..10038360 ns",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "read 2 gave dummy=0 data=6a, expected 0 and 6b",
+          "rejected": true
+        }
+      },
+      "execution_log": [
+        "verified_words=69 arms=1 engine=0",
+        "capture_complete cycles=2008582 status=20",
+        "/harness/pins_tb.sv:80: $finish called at 40295160002 (1ps)"
+      ],
+      "observed": {
+        "invalid_write_data_bits": 4,
+        "readback": [
+          233,
+          106,
+          106,
+          255
+        ],
+        "recovered": true,
+        "source": "pin-only 93xx46A transaction parser",
+        "transactions": 8
+      },
+      "outcome": "pass",
+      "simulation": {
+        "compile_receipt_sha256": "606b5bc0a72d40e2c141ff47b4065ac619d7652f4d71738496a768f9cd632e59",
+        "elapsed_wall_seconds": 732.154,
+        "end_cycle": 2008582,
+        "frequency_hz": 50000000,
+        "image_sha256": "9f5876c7b73c399fb2ba4724d67017ae231678d03f928692875bf70d92a2e6cc",
+        "model": "gates",
+        "peer_events": 298,
+        "peer_sha256": "bf3829d7df05034fb933a39dbb8abc2d666cd3b8dac50fa264a784c680fa1da0",
+        "pins_sha256": "c62569eea4fdc32ebe21b6be6f7a0b40c017c1f440cd2db28bb09d4640ba1eb4",
+        "sdf": false,
+        "status": "capture-complete",
+        "trace_rows": 325,
+        "wall_limit_seconds": 1800,
+        "words": 69
+      }
+    },
+    "rtl": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "DO released or unstable at read 1, 10038140..10038360 ns",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "read 2 gave dummy=0 data=6a, expected 0 and 6b",
+          "rejected": true
+        }
+      },
+      "execution_log": [
+        "verified_words=69 arms=1 engine=0",
+        "capture_complete cycles=2008582 status=20",
+        "/harness/pins_tb.sv:80: $finish called at 40295160002 (1ps)"
+      ],
+      "observed": {
+        "invalid_write_data_bits": 4,
+        "readback": [
+          233,
+          106,
+          106,
+          255
+        ],
+        "recovered": true,
+        "source": "pin-only 93xx46A transaction parser",
+        "transactions": 8
+      },
+      "outcome": "pass",
+      "simulation": {
+        "compile_receipt_sha256": "606b5bc0a72d40e2c141ff47b4065ac619d7652f4d71738496a768f9cd632e59",
+        "elapsed_wall_seconds": 19.516,
+        "end_cycle": 2008582,
+        "frequency_hz": 50000000,
+        "image_sha256": "9f5876c7b73c399fb2ba4724d67017ae231678d03f928692875bf70d92a2e6cc",
+        "model": "rtl",
+        "peer_events": 298,
+        "peer_sha256": "bf3829d7df05034fb933a39dbb8abc2d666cd3b8dac50fa264a784c680fa1da0",
+        "pins_sha256": "c62569eea4fdc32ebe21b6be6f7a0b40c017c1f440cd2db28bb09d4640ba1eb4",
+        "sdf": false,
+        "status": "capture-complete",
+        "trace_rows": 325,
+        "wall_limit_seconds": 1800,
+        "words": 69
+      }
+    }
+  },
+  "outcome": "pass",
+  "pin_traces_identical": true,
+  "role": "microwire",
+  "words": 69
+}

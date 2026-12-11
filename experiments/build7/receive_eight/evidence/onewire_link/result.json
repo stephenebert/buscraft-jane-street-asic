@@ -1,0 +1,97 @@
+{
+  "kind": "native",
+  "models": {
+    "gates": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "expected one presence pulse after reset at 489340 ns, got []",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "scratchpad 1 yielded 5005bb007fff0c101b",
+          "rejected": true
+        }
+      },
+      "execution_log": [
+        "verified_words=348 arms=1 engine=0",
+        "capture_complete cycles=2125467 status=21",
+        "/harness/pins_tb.sv:80: $finish called at 43134760002 (1ps)"
+      ],
+      "observed": {
+        "invalid_write_kept_previous": true,
+        "presence_pulses": 8,
+        "scratchpads": [
+          "5005bb007fff0c101b",
+          "50051c007fff0c10c2",
+          "50051c007fff0c10c2",
+          "5005db007fff0c10d8"
+        ]
+      },
+      "outcome": "pass",
+      "simulation": {
+        "compile_receipt_sha256": "606b5bc0a72d40e2c141ff47b4065ac619d7652f4d71738496a768f9cd632e59",
+        "elapsed_wall_seconds": 776.214,
+        "end_cycle": 2125467,
+        "frequency_hz": 50000000,
+        "image_sha256": "8c571bf015b527142367422f4386d6226bba82e9579f7d6c4f451c6431c9a534",
+        "model": "gates",
+        "peer_events": 994,
+        "peer_sha256": "0d62b50d1851ce82da1cd5e8ac20ee5534ae869715b038d55e1fbb1a85e1e5d7",
+        "pins_sha256": "437ba31e6d21fa340c8858f5f03492b4fbcca3ccbf087e39432d18681e6b793d",
+        "sdf": false,
+        "status": "capture-complete",
+        "trace_rows": 1346,
+        "wall_limit_seconds": 1800,
+        "words": 348
+      }
+    },
+    "rtl": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "expected one presence pulse after reset at 489340 ns, got []",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "scratchpad 1 yielded 5005bb007fff0c101b",
+          "rejected": true
+        }
+      },
+      "execution_log": [
+        "verified_words=348 arms=1 engine=0",
+        "capture_complete cycles=2125467 status=21",
+        "/harness/pins_tb.sv:80: $finish called at 43134760002 (1ps)"
+      ],
+      "observed": {
+        "invalid_write_kept_previous": true,
+        "presence_pulses": 8,
+        "scratchpads": [
+          "5005bb007fff0c101b",
+          "50051c007fff0c10c2",
+          "50051c007fff0c10c2",
+          "5005db007fff0c10d8"
+        ]
+      },
+      "outcome": "pass",
+      "simulation": {
+        "compile_receipt_sha256": "606b5bc0a72d40e2c141ff47b4065ac619d7652f4d71738496a768f9cd632e59",
+        "elapsed_wall_seconds": 20.621,
+        "end_cycle": 2125467,
+        "frequency_hz": 50000000,
+        "image_sha256": "8c571bf015b527142367422f4386d6226bba82e9579f7d6c4f451c6431c9a534",
+        "model": "rtl",
+        "peer_events": 994,
+        "peer_sha256": "0d62b50d1851ce82da1cd5e8ac20ee5534ae869715b038d55e1fbb1a85e1e5d7",
+        "pins_sha256": "437ba31e6d21fa340c8858f5f03492b4fbcca3ccbf087e39432d18681e6b793d",
+        "sdf": false,
+        "status": "capture-complete",
+        "trace_rows": 1346,
+        "wall_limit_seconds": 1800,
+        "words": 348
+      }
+    }
+  },
+  "outcome": "pass",
+  "pin_traces_identical": true,
+  "role": "onewire_link",
+  "words": 348
+}
