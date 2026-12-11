@@ -1,0 +1,4169 @@
+{
+  "kind": "report",
+  "models": {
+    "gates": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "expected 3 reports, observed []",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "reported {'ns': 640090, 'value': 19}, expected {'first_ns': 637500, 'last_ns': 674420, 'value': 18}",
+          "rejected": true
+        }
+      },
+      "execution_log": [
+        "verified_words=254 arms=1 engine=0",
+        "capture_complete cycles=136471 status=21",
+        "/harness/pins_tb.sv:80: $finish called at 3167440002 (1ps)"
+      ],
+      "observed": {
+        "reports": [
+          {
+            "ns": 640090,
+            "value": 19
+          },
+          {
+            "ns": 1320090,
+            "value": 30
+          },
+          {
+            "ns": 2680090,
+            "value": 44
+          }
+        ],
+        "request_checks": [
+          {
+            "annotation_count": 79,
+            "annotations": [
+              {
+                "decoder": "dcf77",
+                "end_ns": 908000000,
+                "start_ns": 808000000,
+                "text": "Unknown bit 0: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 2908000000,
+                "start_ns": 2808000000,
+                "text": "Bit 0: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 2908000000,
+                "start_ns": 2808000000,
+                "text": "Start of minute (always 0)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 3908000000,
+                "start_ns": 3808000000,
+                "text": "Bit 1: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 4908000000,
+                "start_ns": 4808000000,
+                "text": "Bit 2: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 5908000000,
+                "start_ns": 5808000000,
+                "text": "Bit 3: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 6908000000,
+                "start_ns": 6808000000,
+                "text": "Bit 4: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 7908000000,
+                "start_ns": 7808000000,
+                "text": "Bit 5: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 8908000000,
+                "start_ns": 8808000000,
+                "text": "Bit 6: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 9908000000,
+                "start_ns": 9808000000,
+                "text": "Bit 7: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 10908000000,
+                "start_ns": 10808000000,
+                "text": "Bit 8: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 11908000000,
+                "start_ns": 11808000000,
+                "text": "Bit 9: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 12908000000,
+                "start_ns": 12808000000,
+                "text": "Bit 10: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 13908000000,
+                "start_ns": 13808000000,
+                "text": "Bit 11: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 14908000000,
+                "start_ns": 14808000000,
+                "text": "Bit 12: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 15908000000,
+                "start_ns": 15808000000,
+                "text": "Bit 13: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 16908000000,
+                "start_ns": 16808000000,
+                "text": "Bit 14: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 16908000000,
+                "start_ns": 3808000000,
+                "text": "Special bits: 00000000000000"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 17908000000,
+                "start_ns": 17808000000,
+                "text": "Bit 15: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 17908000000,
+                "start_ns": 17808000000,
+                "text": "Call bit: not set"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 18908000000,
+                "start_ns": 18808000000,
+                "text": "Bit 16: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 18908000000,
+                "start_ns": 18808000000,
+                "text": "Summer time announcement: not active"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 19908000000,
+                "start_ns": 19808000000,
+                "text": "Bit 17: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 19908000000,
+                "start_ns": 19808000000,
+                "text": "CEST: not in effect"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21008000000,
+                "start_ns": 20808000000,
+                "text": "Bit 18: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21008000000,
+                "start_ns": 20808000000,
+                "text": "CET: in effect"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21908000000,
+                "start_ns": 21808000000,
+                "text": "Bit 19: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21908000000,
+                "start_ns": 21808000000,
+                "text": "Leap second announcement: not active"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 23008000000,
+                "start_ns": 22808000000,
+                "text": "Bit 20: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 23008000000,
+                "start_ns": 22808000000,
+                "text": "Start of encoded time (always 1)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 24008000000,
+                "start_ns": 23808000000,
+                "text": "Bit 21: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 24908000000,
+                "start_ns": 24808000000,
+                "text": "Bit 22: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 25908000000,
+                "start_ns": 25808000000,
+                "text": "Bit 23: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 27008000000,
+                "start_ns": 26808000000,
+                "text": "Bit 24: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 28008000000,
+                "start_ns": 27808000000,
+                "text": "Bit 25: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 28908000000,
+                "start_ns": 28808000000,
+                "text": "Bit 26: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 29908000000,
+                "start_ns": 29808000000,
+                "text": "Bit 27: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 29908000000,
+                "start_ns": 23808000000,
+                "text": "Minutes: 19"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 31008000000,
+                "start_ns": 30808000000,
+                "text": "Bit 28: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 31008000000,
+                "start_ns": 30808000000,
+                "text": "Minute parity: OK"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 31908000000,
+                "start_ns": 31808000000,
+                "text": "Bit 29: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 32908000000,
+                "start_ns": 32808000000,
+                "text": "Bit 30: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 34008000000,
+                "start_ns": 33808000000,
+                "text": "Bit 31: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 34908000000,
+                "start_ns": 34808000000,
+                "text": "Bit 32: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 36008000000,
+                "start_ns": 35808000000,
+                "text": "Bit 33: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 36908000000,
+                "start_ns": 36808000000,
+                "text": "Bit 34: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 36908000000,
+                "start_ns": 31808000000,
+                "text": "Hours: 14"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 37908000000,
+                "start_ns": 37808000000,
+                "text": "Bit 35: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 37908000000,
+                "start_ns": 37808000000,
+                "text": "Hour parity: OK"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 38908000000,
+                "start_ns": 38808000000,
+                "text": "Bit 36: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 40008000000,
+                "start_ns": 39808000000,
+                "text": "Bit 37: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 41008000000,
+                "start_ns": 40808000000,
+                "text": "Bit 38: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 41908000000,
+                "start_ns": 41808000000,
+                "text": "Bit 39: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 42908000000,
+                "start_ns": 42808000000,
+                "text": "Bit 40: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 43908000000,
+                "start_ns": 43808000000,
+                "text": "Bit 41: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 43908000000,
+                "start_ns": 38808000000,
+                "text": "Day: 6"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 45008000000,
+                "start_ns": 44808000000,
+                "text": "Bit 42: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 46008000000,
+                "start_ns": 45808000000,
+                "text": "Bit 43: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 47008000000,
+                "start_ns": 46808000000,
+                "text": "Bit 44: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 47008000000,
+                "start_ns": 44808000000,
+                "text": "Day of week: 7 (Sunday)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 47908000000,
+                "start_ns": 47808000000,
+                "text": "Bit 45: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 49008000000,
+                "start_ns": 48808000000,
+                "text": "Bit 46: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 49908000000,
+                "start_ns": 49808000000,
+                "text": "Bit 47: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 50908000000,
+                "start_ns": 50808000000,
+                "text": "Bit 48: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 52008000000,
+                "start_ns": 51808000000,
+                "text": "Bit 49: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 52008000000,
+                "start_ns": 47808000000,
+                "text": "Month: 12 (December)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 52908000000,
+                "start_ns": 52808000000,
+                "text": "Bit 50: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 54008000000,
+                "start_ns": 53808000000,
+                "text": "Bit 51: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 55008000000,
+                "start_ns": 54808000000,
+                "text": "Bit 52: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 55908000000,
+                "start_ns": 55808000000,
+                "text": "Bit 53: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 56908000000,
+                "start_ns": 56808000000,
+                "text": "Bit 54: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 58008000000,
+                "start_ns": 57808000000,
+                "text": "Bit 55: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 58908000000,
+                "start_ns": 58808000000,
+                "text": "Bit 56: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 59908000000,
+                "start_ns": 59808000000,
+                "text": "Bit 57: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 59908000000,
+                "start_ns": 52808000000,
+                "text": "Year: 26"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 60908000000,
+                "start_ns": 60808000000,
+                "text": "Bit 58: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 60908000000,
+                "start_ns": 60808000000,
+                "text": "Date parity: OK"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 62908000000,
+                "start_ns": 62808000000,
+                "text": "Bit 0: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 62908000000,
+                "start_ns": 62808000000,
+                "text": "Start of minute (always 0)"
+              }
+            ],
+            "changed_field": 0,
+            "changed_field_decoded": false,
+            "changed_raw": 0,
+            "decoded_fields": [
+              19
+            ],
+            "decoder_image": "sha256:f9a63ea706ae7e3993d733a1b2642e48b3371cbe80f1da82596a267955a5f496",
+            "input_field": 19,
+            "input_raw": 139,
+            "negative": false,
+            "passed": true,
+            "requested_field_decoded": true
+          },
+          {
+            "annotation_count": 79,
+            "annotations": [
+              {
+                "decoder": "dcf77",
+                "end_ns": 908000000,
+                "start_ns": 808000000,
+                "text": "Unknown bit 0: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 2908000000,
+                "start_ns": 2808000000,
+                "text": "Bit 0: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 2908000000,
+                "start_ns": 2808000000,
+                "text": "Start of minute (always 0)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 3908000000,
+                "start_ns": 3808000000,
+                "text": "Bit 1: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 4908000000,
+                "start_ns": 4808000000,
+                "text": "Bit 2: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 5908000000,
+                "start_ns": 5808000000,
+                "text": "Bit 3: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 6908000000,
+                "start_ns": 6808000000,
+                "text": "Bit 4: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 7908000000,
+                "start_ns": 7808000000,
+                "text": "Bit 5: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 8908000000,
+                "start_ns": 8808000000,
+                "text": "Bit 6: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 9908000000,
+                "start_ns": 9808000000,
+                "text": "Bit 7: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 10908000000,
+                "start_ns": 10808000000,
+                "text": "Bit 8: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 11908000000,
+                "start_ns": 11808000000,
+                "text": "Bit 9: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 12908000000,
+                "start_ns": 12808000000,
+                "text": "Bit 10: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 13908000000,
+                "start_ns": 13808000000,
+                "text": "Bit 11: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 14908000000,
+                "start_ns": 14808000000,
+                "text": "Bit 12: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 15908000000,
+                "start_ns": 15808000000,
+                "text": "Bit 13: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 16908000000,
+                "start_ns": 16808000000,
+                "text": "Bit 14: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 16908000000,
+                "start_ns": 3808000000,
+                "text": "Special bits: 00000000000000"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 17908000000,
+                "start_ns": 17808000000,
+                "text": "Bit 15: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 17908000000,
+                "start_ns": 17808000000,
+                "text": "Call bit: not set"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 18908000000,
+                "start_ns": 18808000000,
+                "text": "Bit 16: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 18908000000,
+                "start_ns": 18808000000,
+                "text": "Summer time announcement: not active"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 19908000000,
+                "start_ns": 19808000000,
+                "text": "Bit 17: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 19908000000,
+                "start_ns": 19808000000,
+                "text": "CEST: not in effect"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21008000000,
+                "start_ns": 20808000000,
+                "text": "Bit 18: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21008000000,
+                "start_ns": 20808000000,
+                "text": "CET: in effect"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21908000000,
+                "start_ns": 21808000000,
+                "text": "Bit 19: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21908000000,
+                "start_ns": 21808000000,
+                "text": "Leap second announcement: not active"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 23008000000,
+                "start_ns": 22808000000,
+                "text": "Bit 20: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 23008000000,
+                "start_ns": 22808000000,
+                "text": "Start of encoded time (always 1)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 23908000000,
+                "start_ns": 23808000000,
+                "text": "Bit 21: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 24908000000,
+                "start_ns": 24808000000,
+                "text": "Bit 22: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 25908000000,
+                "start_ns": 25808000000,
+                "text": "Bit 23: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 26908000000,
+                "start_ns": 26808000000,
+                "text": "Bit 24: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 28008000000,
+                "start_ns": 27808000000,
+                "text": "Bit 25: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 29008000000,
+                "start_ns": 28808000000,
+                "text": "Bit 26: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 29908000000,
+                "start_ns": 29808000000,
+                "text": "Bit 27: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 29908000000,
+                "start_ns": 23808000000,
+                "text": "Minutes: 30"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 30908000000,
+                "start_ns": 30808000000,
+                "text": "Bit 28: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 30908000000,
+                "start_ns": 30808000000,
+                "text": "Minute parity: OK"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 31908000000,
+                "start_ns": 31808000000,
+                "text": "Bit 29: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 32908000000,
+                "start_ns": 32808000000,
+                "text": "Bit 30: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 34008000000,
+                "start_ns": 33808000000,
+                "text": "Bit 31: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 34908000000,
+                "start_ns": 34808000000,
+                "text": "Bit 32: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 36008000000,
+                "start_ns": 35808000000,
+                "text": "Bit 33: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 36908000000,
+                "start_ns": 36808000000,
+                "text": "Bit 34: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 36908000000,
+                "start_ns": 31808000000,
+                "text": "Hours: 14"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 37908000000,
+                "start_ns": 37808000000,
+                "text": "Bit 35: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 37908000000,
+                "start_ns": 37808000000,
+                "text": "Hour parity: OK"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 38908000000,
+                "start_ns": 38808000000,
+                "text": "Bit 36: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 40008000000,
+                "start_ns": 39808000000,
+                "text": "Bit 37: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 41008000000,
+                "start_ns": 40808000000,
+                "text": "Bit 38: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 41908000000,
+                "start_ns": 41808000000,
+                "text": "Bit 39: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 42908000000,
+                "start_ns": 42808000000,
+                "text": "Bit 40: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 43908000000,
+                "start_ns": 43808000000,
+                "text": "Bit 41: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 43908000000,
+                "start_ns": 38808000000,
+                "text": "Day: 6"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 45008000000,
+                "start_ns": 44808000000,
+                "text": "Bit 42: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 46008000000,
+                "start_ns": 45808000000,
+                "text": "Bit 43: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 47008000000,
+                "start_ns": 46808000000,
+                "text": "Bit 44: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 47008000000,
+                "start_ns": 44808000000,
+                "text": "Day of week: 7 (Sunday)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 47908000000,
+                "start_ns": 47808000000,
+                "text": "Bit 45: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 49008000000,
+                "start_ns": 48808000000,
+                "text": "Bit 46: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 49908000000,
+                "start_ns": 49808000000,
+                "text": "Bit 47: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 50908000000,
+                "start_ns": 50808000000,
+                "text": "Bit 48: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 52008000000,
+                "start_ns": 51808000000,
+                "text": "Bit 49: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 52008000000,
+                "start_ns": 47808000000,
+                "text": "Month: 12 (December)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 52908000000,
+                "start_ns": 52808000000,
+                "text": "Bit 50: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 54008000000,
+                "start_ns": 53808000000,
+                "text": "Bit 51: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 55008000000,
+                "start_ns": 54808000000,
+                "text": "Bit 52: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 55908000000,
+                "start_ns": 55808000000,
+                "text": "Bit 53: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 56908000000,
+                "start_ns": 56808000000,
+                "text": "Bit 54: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 58008000000,
+                "start_ns": 57808000000,
+                "text": "Bit 55: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 58908000000,
+                "start_ns": 58808000000,
+                "text": "Bit 56: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 59908000000,
+                "start_ns": 59808000000,
+                "text": "Bit 57: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 59908000000,
+                "start_ns": 52808000000,
+                "text": "Year: 26"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 60908000000,
+                "start_ns": 60808000000,
+                "text": "Bit 58: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 60908000000,
+                "start_ns": 60808000000,
+                "text": "Date parity: OK"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 62908000000,
+                "start_ns": 62808000000,
+                "text": "Bit 0: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 62908000000,
+                "start_ns": 62808000000,
+                "text": "Start of minute (always 0)"
+              }
+            ],
+            "changed_field": 0,
+            "changed_field_decoded": false,
+            "changed_raw": 0,
+            "decoded_fields": [
+              30
+            ],
+            "decoder_image": "sha256:f9a63ea706ae7e3993d733a1b2642e48b3371cbe80f1da82596a267955a5f496",
+            "input_field": 30,
+            "input_raw": 30,
+            "negative": false,
+            "passed": true,
+            "requested_field_decoded": true
+          },
+          {
+            "annotation_count": 79,
+            "annotations": [
+              {
+                "decoder": "dcf77",
+                "end_ns": 908000000,
+                "start_ns": 808000000,
+                "text": "Unknown bit 0: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 2908000000,
+                "start_ns": 2808000000,
+                "text": "Bit 0: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 2908000000,
+                "start_ns": 2808000000,
+                "text": "Start of minute (always 0)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 3908000000,
+                "start_ns": 3808000000,
+                "text": "Bit 1: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 4908000000,
+                "start_ns": 4808000000,
+                "text": "Bit 2: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 5908000000,
+                "start_ns": 5808000000,
+                "text": "Bit 3: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 6908000000,
+                "start_ns": 6808000000,
+                "text": "Bit 4: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 7908000000,
+                "start_ns": 7808000000,
+                "text": "Bit 5: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 8908000000,
+                "start_ns": 8808000000,
+                "text": "Bit 6: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 9908000000,
+                "start_ns": 9808000000,
+                "text": "Bit 7: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 10908000000,
+                "start_ns": 10808000000,
+                "text": "Bit 8: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 11908000000,
+                "start_ns": 11808000000,
+                "text": "Bit 9: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 12908000000,
+                "start_ns": 12808000000,
+                "text": "Bit 10: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 13908000000,
+                "start_ns": 13808000000,
+                "text": "Bit 11: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 14908000000,
+                "start_ns": 14808000000,
+                "text": "Bit 12: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 15908000000,
+                "start_ns": 15808000000,
+                "text": "Bit 13: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 16908000000,
+                "start_ns": 16808000000,
+                "text": "Bit 14: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 16908000000,
+                "start_ns": 3808000000,
+                "text": "Special bits: 00000000000000"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 17908000000,
+                "start_ns": 17808000000,
+                "text": "Bit 15: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 17908000000,
+                "start_ns": 17808000000,
+                "text": "Call bit: not set"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 18908000000,
+                "start_ns": 18808000000,
+                "text": "Bit 16: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 18908000000,
+                "start_ns": 18808000000,
+                "text": "Summer time announcement: not active"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 19908000000,
+                "start_ns": 19808000000,
+                "text": "Bit 17: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 19908000000,
+                "start_ns": 19808000000,
+                "text": "CEST: not in effect"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21008000000,
+                "start_ns": 20808000000,
+                "text": "Bit 18: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21008000000,
+                "start_ns": 20808000000,
+                "text": "CET: in effect"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21908000000,
+                "start_ns": 21808000000,
+                "text": "Bit 19: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21908000000,
+                "start_ns": 21808000000,
+                "text": "Leap second announcement: not active"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 23008000000,
+                "start_ns": 22808000000,
+                "text": "Bit 20: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 23008000000,
+                "start_ns": 22808000000,
+                "text": "Start of encoded time (always 1)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 24008000000,
+                "start_ns": 23808000000,
+                "text": "Bit 21: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 24908000000,
+                "start_ns": 24808000000,
+                "text": "Bit 22: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 26008000000,
+                "start_ns": 25808000000,
+                "text": "Bit 23: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 26908000000,
+                "start_ns": 26808000000,
+                "text": "Bit 24: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 28008000000,
+                "start_ns": 27808000000,
+                "text": "Bit 25: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 29008000000,
+                "start_ns": 28808000000,
+                "text": "Bit 26: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 29908000000,
+                "start_ns": 29808000000,
+                "text": "Bit 27: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 29908000000,
+                "start_ns": 23808000000,
+                "text": "Minutes: 35"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 31008000000,
+                "start_ns": 30808000000,
+                "text": "Bit 28: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 31008000000,
+                "start_ns": 30808000000,
+                "text": "Minute parity: INVALID!"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 31908000000,
+                "start_ns": 31808000000,
+                "text": "Bit 29: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 32908000000,
+                "start_ns": 32808000000,
+                "text": "Bit 30: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 34008000000,
+                "start_ns": 33808000000,
+                "text": "Bit 31: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 34908000000,
+                "start_ns": 34808000000,
+                "text": "Bit 32: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 36008000000,
+                "start_ns": 35808000000,
+                "text": "Bit 33: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 36908000000,
+                "start_ns": 36808000000,
+                "text": "Bit 34: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 36908000000,
+                "start_ns": 31808000000,
+                "text": "Hours: 14"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 37908000000,
+                "start_ns": 37808000000,
+                "text": "Bit 35: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 37908000000,
+                "start_ns": 37808000000,
+                "text": "Hour parity: OK"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 38908000000,
+                "start_ns": 38808000000,
+                "text": "Bit 36: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 40008000000,
+                "start_ns": 39808000000,
+                "text": "Bit 37: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 41008000000,
+                "start_ns": 40808000000,
+                "text": "Bit 38: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 41908000000,
+                "start_ns": 41808000000,
+                "text": "Bit 39: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 42908000000,
+                "start_ns": 42808000000,
+                "text": "Bit 40: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 43908000000,
+                "start_ns": 43808000000,
+                "text": "Bit 41: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 43908000000,
+                "start_ns": 38808000000,
+                "text": "Day: 6"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 45008000000,
+                "start_ns": 44808000000,
+                "text": "Bit 42: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 46008000000,
+                "start_ns": 45808000000,
+                "text": "Bit 43: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 47008000000,
+                "start_ns": 46808000000,
+                "text": "Bit 44: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 47008000000,
+                "start_ns": 44808000000,
+                "text": "Day of week: 7 (Sunday)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 47908000000,
+                "start_ns": 47808000000,
+                "text": "Bit 45: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 49008000000,
+                "start_ns": 48808000000,
+                "text": "Bit 46: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 49908000000,
+                "start_ns": 49808000000,
+                "text": "Bit 47: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 50908000000,
+                "start_ns": 50808000000,
+                "text": "Bit 48: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 52008000000,
+                "start_ns": 51808000000,
+                "text": "Bit 49: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 52008000000,
+                "start_ns": 47808000000,
+                "text": "Month: 12 (December)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 52908000000,
+                "start_ns": 52808000000,
+                "text": "Bit 50: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 54008000000,
+                "start_ns": 53808000000,
+                "text": "Bit 51: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 55008000000,
+                "start_ns": 54808000000,
+                "text": "Bit 52: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 55908000000,
+                "start_ns": 55808000000,
+                "text": "Bit 53: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 56908000000,
+                "start_ns": 56808000000,
+                "text": "Bit 54: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 58008000000,
+                "start_ns": 57808000000,
+                "text": "Bit 55: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 58908000000,
+                "start_ns": 58808000000,
+                "text": "Bit 56: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 59908000000,
+                "start_ns": 59808000000,
+                "text": "Bit 57: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 59908000000,
+                "start_ns": 52808000000,
+                "text": "Year: 26"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 60908000000,
+                "start_ns": 60808000000,
+                "text": "Bit 58: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 60908000000,
+                "start_ns": 60808000000,
+                "text": "Date parity: OK"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 62908000000,
+                "start_ns": 62808000000,
+                "text": "Bit 0: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 62908000000,
+                "start_ns": 62808000000,
+                "text": "Start of minute (always 0)"
+              }
+            ],
+            "changed_field": 0,
+            "changed_field_decoded": false,
+            "changed_raw": 0,
+            "decoded_fields": [],
+            "decoder_image": "sha256:f9a63ea706ae7e3993d733a1b2642e48b3371cbe80f1da82596a267955a5f496",
+            "input_field": 35,
+            "input_raw": 95,
+            "negative": true,
+            "passed": true,
+            "requested_field_decoded": false
+          },
+          {
+            "annotation_count": 79,
+            "annotations": [
+              {
+                "decoder": "dcf77",
+                "end_ns": 908000000,
+                "start_ns": 808000000,
+                "text": "Unknown bit 0: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 2908000000,
+                "start_ns": 2808000000,
+                "text": "Bit 0: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 2908000000,
+                "start_ns": 2808000000,
+                "text": "Start of minute (always 0)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 3908000000,
+                "start_ns": 3808000000,
+                "text": "Bit 1: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 4908000000,
+                "start_ns": 4808000000,
+                "text": "Bit 2: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 5908000000,
+                "start_ns": 5808000000,
+                "text": "Bit 3: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 6908000000,
+                "start_ns": 6808000000,
+                "text": "Bit 4: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 7908000000,
+                "start_ns": 7808000000,
+                "text": "Bit 5: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 8908000000,
+                "start_ns": 8808000000,
+                "text": "Bit 6: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 9908000000,
+                "start_ns": 9808000000,
+                "text": "Bit 7: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 10908000000,
+                "start_ns": 10808000000,
+                "text": "Bit 8: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 11908000000,
+                "start_ns": 11808000000,
+                "text": "Bit 9: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 12908000000,
+                "start_ns": 12808000000,
+                "text": "Bit 10: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 13908000000,
+                "start_ns": 13808000000,
+                "text": "Bit 11: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 14908000000,
+                "start_ns": 14808000000,
+                "text": "Bit 12: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 15908000000,
+                "start_ns": 15808000000,
+                "text": "Bit 13: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 16908000000,
+                "start_ns": 16808000000,
+                "text": "Bit 14: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 16908000000,
+                "start_ns": 3808000000,
+                "text": "Special bits: 00000000000000"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 17908000000,
+                "start_ns": 17808000000,
+                "text": "Bit 15: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 17908000000,
+                "start_ns": 17808000000,
+                "text": "Call bit: not set"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 18908000000,
+                "start_ns": 18808000000,
+                "text": "Bit 16: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 18908000000,
+                "start_ns": 18808000000,
+                "text": "Summer time announcement: not active"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 19908000000,
+                "start_ns": 19808000000,
+                "text": "Bit 17: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 19908000000,
+                "start_ns": 19808000000,
+                "text": "CEST: not in effect"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21008000000,
+                "start_ns": 20808000000,
+                "text": "Bit 18: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21008000000,
+                "start_ns": 20808000000,
+                "text": "CET: in effect"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21908000000,
+                "start_ns": 21808000000,
+                "text": "Bit 19: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21908000000,
+                "start_ns": 21808000000,
+                "text": "Leap second announcement: not active"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 23008000000,
+                "start_ns": 22808000000,
+                "text": "Bit 20: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 23008000000,
+                "start_ns": 22808000000,
+                "text": "Start of encoded time (always 1)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 23908000000,
+                "start_ns": 23808000000,
+                "text": "Bit 21: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 24908000000,
+                "start_ns": 24808000000,
+                "text": "Bit 22: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 26008000000,
+                "start_ns": 25808000000,
+                "text": "Bit 23: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 26908000000,
+                "start_ns": 26808000000,
+                "text": "Bit 24: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 27908000000,
+                "start_ns": 27808000000,
+                "text": "Bit 25: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 28908000000,
+                "start_ns": 28808000000,
+                "text": "Bit 26: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 30008000000,
+                "start_ns": 29808000000,
+                "text": "Bit 27: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 30008000000,
+                "start_ns": 23808000000,
+                "text": "Minutes: 44"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 30908000000,
+                "start_ns": 30808000000,
+                "text": "Bit 28: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 30908000000,
+                "start_ns": 30808000000,
+                "text": "Minute parity: OK"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 31908000000,
+                "start_ns": 31808000000,
+                "text": "Bit 29: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 32908000000,
+                "start_ns": 32808000000,
+                "text": "Bit 30: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 34008000000,
+                "start_ns": 33808000000,
+                "text": "Bit 31: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 34908000000,
+                "start_ns": 34808000000,
+                "text": "Bit 32: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 36008000000,
+                "start_ns": 35808000000,
+                "text": "Bit 33: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 36908000000,
+                "start_ns": 36808000000,
+                "text": "Bit 34: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 36908000000,
+                "start_ns": 31808000000,
+                "text": "Hours: 14"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 37908000000,
+                "start_ns": 37808000000,
+                "text": "Bit 35: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 37908000000,
+                "start_ns": 37808000000,
+                "text": "Hour parity: OK"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 38908000000,
+                "start_ns": 38808000000,
+                "text": "Bit 36: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 40008000000,
+                "start_ns": 39808000000,
+                "text": "Bit 37: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 41008000000,
+                "start_ns": 40808000000,
+                "text": "Bit 38: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 41908000000,
+                "start_ns": 41808000000,
+                "text": "Bit 39: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 42908000000,
+                "start_ns": 42808000000,
+                "text": "Bit 40: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 43908000000,
+                "start_ns": 43808000000,
+                "text": "Bit 41: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 43908000000,
+                "start_ns": 38808000000,
+                "text": "Day: 6"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 45008000000,
+                "start_ns": 44808000000,
+                "text": "Bit 42: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 46008000000,
+                "start_ns": 45808000000,
+                "text": "Bit 43: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 47008000000,
+                "start_ns": 46808000000,
+                "text": "Bit 44: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 47008000000,
+                "start_ns": 44808000000,
+                "text": "Day of week: 7 (Sunday)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 47908000000,
+                "start_ns": 47808000000,
+                "text": "Bit 45: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 49008000000,
+                "start_ns": 48808000000,
+                "text": "Bit 46: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 49908000000,
+                "start_ns": 49808000000,
+                "text": "Bit 47: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 50908000000,
+                "start_ns": 50808000000,
+                "text": "Bit 48: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 52008000000,
+                "start_ns": 51808000000,
+                "text": "Bit 49: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 52008000000,
+                "start_ns": 47808000000,
+                "text": "Month: 12 (December)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 52908000000,
+                "start_ns": 52808000000,
+                "text": "Bit 50: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 54008000000,
+                "start_ns": 53808000000,
+                "text": "Bit 51: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 55008000000,
+                "start_ns": 54808000000,
+                "text": "Bit 52: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 55908000000,
+                "start_ns": 55808000000,
+                "text": "Bit 53: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 56908000000,
+                "start_ns": 56808000000,
+                "text": "Bit 54: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 58008000000,
+                "start_ns": 57808000000,
+                "text": "Bit 55: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 58908000000,
+                "start_ns": 58808000000,
+                "text": "Bit 56: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 59908000000,
+                "start_ns": 59808000000,
+                "text": "Bit 57: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 59908000000,
+                "start_ns": 52808000000,
+                "text": "Year: 26"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 60908000000,
+                "start_ns": 60808000000,
+                "text": "Bit 58: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 60908000000,
+                "start_ns": 60808000000,
+                "text": "Date parity: OK"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 62908000000,
+                "start_ns": 62808000000,
+                "text": "Bit 0: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 62908000000,
+                "start_ns": 62808000000,
+                "text": "Start of minute (always 0)"
+              }
+            ],
+            "changed_field": 0,
+            "changed_field_decoded": false,
+            "changed_raw": 0,
+            "decoded_fields": [
+              44
+            ],
+            "decoder_image": "sha256:f9a63ea706ae7e3993d733a1b2642e48b3371cbe80f1da82596a267955a5f496",
+            "input_field": 44,
+            "input_raw": 164,
+            "negative": false,
+            "passed": true,
+            "requested_field_decoded": true
+          }
+        ],
+        "wire_fields": [
+          {
+            "closing_marker": true,
+            "even_parity_ok": [
+              true,
+              true,
+              true
+            ],
+            "fields": [
+              19,
+              14,
+              6,
+              7,
+              12,
+              26
+            ]
+          },
+          {
+            "closing_marker": true,
+            "even_parity_ok": [
+              true,
+              true,
+              true
+            ],
+            "fields": [
+              30,
+              14,
+              6,
+              7,
+              12,
+              26
+            ]
+          },
+          {
+            "closing_marker": true,
+            "even_parity_ok": [
+              false,
+              true,
+              true
+            ],
+            "fields": [
+              35,
+              14,
+              6,
+              7,
+              12,
+              26
+            ]
+          },
+          {
+            "closing_marker": true,
+            "even_parity_ok": [
+              true,
+              true,
+              true
+            ],
+            "fields": [
+              44,
+              14,
+              6,
+              7,
+              12,
+              26
+            ]
+          }
+        ]
+      },
+      "outcome": "pass",
+      "simulation": {
+        "compile_receipt_sha256": "606b5bc0a72d40e2c141ff47b4065ac619d7652f4d71738496a768f9cd632e59",
+        "elapsed_wall_seconds": 90.847,
+        "end_cycle": 136471,
+        "frequency_hz": 50000000,
+        "image_sha256": "a962e77d0302de88e2f7789508fc0ff97036577cd9487f614aa42b20dee41373",
+        "model": "gates",
+        "peer_events": 490,
+        "peer_sha256": "901b18cafa76b7cc2958ff7d867347e84abd49fb3fbebe1e3c6f81e61bdfa468",
+        "pins_sha256": "7669f7d876ac6d8ba20a7beed120daa8a7c8a9210961ccd21bcb27b412cc47ef",
+        "sdf": false,
+        "status": "capture-complete",
+        "trace_rows": 506,
+        "wall_limit_seconds": 1800,
+        "words": 254
+      }
+    },
+    "rtl": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "expected 3 reports, observed []",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "reported {'ns': 640090, 'value': 19}, expected {'first_ns': 637500, 'last_ns': 674420, 'value': 18}",
+          "rejected": true
+        }
+      },
+      "execution_log": [
+        "verified_words=254 arms=1 engine=0",
+        "capture_complete cycles=136471 status=21",
+        "/harness/pins_tb.sv:80: $finish called at 3167440002 (1ps)"
+      ],
+      "observed": {
+        "reports": [
+          {
+            "ns": 640090,
+            "value": 19
+          },
+          {
+            "ns": 1320090,
+            "value": 30
+          },
+          {
+            "ns": 2680090,
+            "value": 44
+          }
+        ],
+        "request_checks": [
+          {
+            "annotation_count": 79,
+            "annotations": [
+              {
+                "decoder": "dcf77",
+                "end_ns": 908000000,
+                "start_ns": 808000000,
+                "text": "Unknown bit 0: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 2908000000,
+                "start_ns": 2808000000,
+                "text": "Bit 0: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 2908000000,
+                "start_ns": 2808000000,
+                "text": "Start of minute (always 0)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 3908000000,
+                "start_ns": 3808000000,
+                "text": "Bit 1: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 4908000000,
+                "start_ns": 4808000000,
+                "text": "Bit 2: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 5908000000,
+                "start_ns": 5808000000,
+                "text": "Bit 3: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 6908000000,
+                "start_ns": 6808000000,
+                "text": "Bit 4: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 7908000000,
+                "start_ns": 7808000000,
+                "text": "Bit 5: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 8908000000,
+                "start_ns": 8808000000,
+                "text": "Bit 6: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 9908000000,
+                "start_ns": 9808000000,
+                "text": "Bit 7: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 10908000000,
+                "start_ns": 10808000000,
+                "text": "Bit 8: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 11908000000,
+                "start_ns": 11808000000,
+                "text": "Bit 9: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 12908000000,
+                "start_ns": 12808000000,
+                "text": "Bit 10: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 13908000000,
+                "start_ns": 13808000000,
+                "text": "Bit 11: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 14908000000,
+                "start_ns": 14808000000,
+                "text": "Bit 12: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 15908000000,
+                "start_ns": 15808000000,
+                "text": "Bit 13: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 16908000000,
+                "start_ns": 16808000000,
+                "text": "Bit 14: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 16908000000,
+                "start_ns": 3808000000,
+                "text": "Special bits: 00000000000000"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 17908000000,
+                "start_ns": 17808000000,
+                "text": "Bit 15: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 17908000000,
+                "start_ns": 17808000000,
+                "text": "Call bit: not set"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 18908000000,
+                "start_ns": 18808000000,
+                "text": "Bit 16: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 18908000000,
+                "start_ns": 18808000000,
+                "text": "Summer time announcement: not active"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 19908000000,
+                "start_ns": 19808000000,
+                "text": "Bit 17: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 19908000000,
+                "start_ns": 19808000000,
+                "text": "CEST: not in effect"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21008000000,
+                "start_ns": 20808000000,
+                "text": "Bit 18: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21008000000,
+                "start_ns": 20808000000,
+                "text": "CET: in effect"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21908000000,
+                "start_ns": 21808000000,
+                "text": "Bit 19: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21908000000,
+                "start_ns": 21808000000,
+                "text": "Leap second announcement: not active"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 23008000000,
+                "start_ns": 22808000000,
+                "text": "Bit 20: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 23008000000,
+                "start_ns": 22808000000,
+                "text": "Start of encoded time (always 1)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 24008000000,
+                "start_ns": 23808000000,
+                "text": "Bit 21: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 24908000000,
+                "start_ns": 24808000000,
+                "text": "Bit 22: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 25908000000,
+                "start_ns": 25808000000,
+                "text": "Bit 23: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 27008000000,
+                "start_ns": 26808000000,
+                "text": "Bit 24: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 28008000000,
+                "start_ns": 27808000000,
+                "text": "Bit 25: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 28908000000,
+                "start_ns": 28808000000,
+                "text": "Bit 26: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 29908000000,
+                "start_ns": 29808000000,
+                "text": "Bit 27: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 29908000000,
+                "start_ns": 23808000000,
+                "text": "Minutes: 19"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 31008000000,
+                "start_ns": 30808000000,
+                "text": "Bit 28: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 31008000000,
+                "start_ns": 30808000000,
+                "text": "Minute parity: OK"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 31908000000,
+                "start_ns": 31808000000,
+                "text": "Bit 29: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 32908000000,
+                "start_ns": 32808000000,
+                "text": "Bit 30: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 34008000000,
+                "start_ns": 33808000000,
+                "text": "Bit 31: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 34908000000,
+                "start_ns": 34808000000,
+                "text": "Bit 32: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 36008000000,
+                "start_ns": 35808000000,
+                "text": "Bit 33: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 36908000000,
+                "start_ns": 36808000000,
+                "text": "Bit 34: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 36908000000,
+                "start_ns": 31808000000,
+                "text": "Hours: 14"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 37908000000,
+                "start_ns": 37808000000,
+                "text": "Bit 35: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 37908000000,
+                "start_ns": 37808000000,
+                "text": "Hour parity: OK"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 38908000000,
+                "start_ns": 38808000000,
+                "text": "Bit 36: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 40008000000,
+                "start_ns": 39808000000,
+                "text": "Bit 37: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 41008000000,
+                "start_ns": 40808000000,
+                "text": "Bit 38: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 41908000000,
+                "start_ns": 41808000000,
+                "text": "Bit 39: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 42908000000,
+                "start_ns": 42808000000,
+                "text": "Bit 40: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 43908000000,
+                "start_ns": 43808000000,
+                "text": "Bit 41: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 43908000000,
+                "start_ns": 38808000000,
+                "text": "Day: 6"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 45008000000,
+                "start_ns": 44808000000,
+                "text": "Bit 42: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 46008000000,
+                "start_ns": 45808000000,
+                "text": "Bit 43: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 47008000000,
+                "start_ns": 46808000000,
+                "text": "Bit 44: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 47008000000,
+                "start_ns": 44808000000,
+                "text": "Day of week: 7 (Sunday)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 47908000000,
+                "start_ns": 47808000000,
+                "text": "Bit 45: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 49008000000,
+                "start_ns": 48808000000,
+                "text": "Bit 46: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 49908000000,
+                "start_ns": 49808000000,
+                "text": "Bit 47: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 50908000000,
+                "start_ns": 50808000000,
+                "text": "Bit 48: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 52008000000,
+                "start_ns": 51808000000,
+                "text": "Bit 49: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 52008000000,
+                "start_ns": 47808000000,
+                "text": "Month: 12 (December)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 52908000000,
+                "start_ns": 52808000000,
+                "text": "Bit 50: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 54008000000,
+                "start_ns": 53808000000,
+                "text": "Bit 51: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 55008000000,
+                "start_ns": 54808000000,
+                "text": "Bit 52: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 55908000000,
+                "start_ns": 55808000000,
+                "text": "Bit 53: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 56908000000,
+                "start_ns": 56808000000,
+                "text": "Bit 54: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 58008000000,
+                "start_ns": 57808000000,
+                "text": "Bit 55: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 58908000000,
+                "start_ns": 58808000000,
+                "text": "Bit 56: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 59908000000,
+                "start_ns": 59808000000,
+                "text": "Bit 57: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 59908000000,
+                "start_ns": 52808000000,
+                "text": "Year: 26"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 60908000000,
+                "start_ns": 60808000000,
+                "text": "Bit 58: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 60908000000,
+                "start_ns": 60808000000,
+                "text": "Date parity: OK"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 62908000000,
+                "start_ns": 62808000000,
+                "text": "Bit 0: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 62908000000,
+                "start_ns": 62808000000,
+                "text": "Start of minute (always 0)"
+              }
+            ],
+            "changed_field": 0,
+            "changed_field_decoded": false,
+            "changed_raw": 0,
+            "decoded_fields": [
+              19
+            ],
+            "decoder_image": "sha256:f9a63ea706ae7e3993d733a1b2642e48b3371cbe80f1da82596a267955a5f496",
+            "input_field": 19,
+            "input_raw": 139,
+            "negative": false,
+            "passed": true,
+            "requested_field_decoded": true
+          },
+          {
+            "annotation_count": 79,
+            "annotations": [
+              {
+                "decoder": "dcf77",
+                "end_ns": 908000000,
+                "start_ns": 808000000,
+                "text": "Unknown bit 0: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 2908000000,
+                "start_ns": 2808000000,
+                "text": "Bit 0: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 2908000000,
+                "start_ns": 2808000000,
+                "text": "Start of minute (always 0)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 3908000000,
+                "start_ns": 3808000000,
+                "text": "Bit 1: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 4908000000,
+                "start_ns": 4808000000,
+                "text": "Bit 2: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 5908000000,
+                "start_ns": 5808000000,
+                "text": "Bit 3: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 6908000000,
+                "start_ns": 6808000000,
+                "text": "Bit 4: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 7908000000,
+                "start_ns": 7808000000,
+                "text": "Bit 5: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 8908000000,
+                "start_ns": 8808000000,
+                "text": "Bit 6: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 9908000000,
+                "start_ns": 9808000000,
+                "text": "Bit 7: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 10908000000,
+                "start_ns": 10808000000,
+                "text": "Bit 8: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 11908000000,
+                "start_ns": 11808000000,
+                "text": "Bit 9: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 12908000000,
+                "start_ns": 12808000000,
+                "text": "Bit 10: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 13908000000,
+                "start_ns": 13808000000,
+                "text": "Bit 11: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 14908000000,
+                "start_ns": 14808000000,
+                "text": "Bit 12: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 15908000000,
+                "start_ns": 15808000000,
+                "text": "Bit 13: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 16908000000,
+                "start_ns": 16808000000,
+                "text": "Bit 14: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 16908000000,
+                "start_ns": 3808000000,
+                "text": "Special bits: 00000000000000"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 17908000000,
+                "start_ns": 17808000000,
+                "text": "Bit 15: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 17908000000,
+                "start_ns": 17808000000,
+                "text": "Call bit: not set"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 18908000000,
+                "start_ns": 18808000000,
+                "text": "Bit 16: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 18908000000,
+                "start_ns": 18808000000,
+                "text": "Summer time announcement: not active"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 19908000000,
+                "start_ns": 19808000000,
+                "text": "Bit 17: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 19908000000,
+                "start_ns": 19808000000,
+                "text": "CEST: not in effect"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21008000000,
+                "start_ns": 20808000000,
+                "text": "Bit 18: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21008000000,
+                "start_ns": 20808000000,
+                "text": "CET: in effect"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21908000000,
+                "start_ns": 21808000000,
+                "text": "Bit 19: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21908000000,
+                "start_ns": 21808000000,
+                "text": "Leap second announcement: not active"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 23008000000,
+                "start_ns": 22808000000,
+                "text": "Bit 20: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 23008000000,
+                "start_ns": 22808000000,
+                "text": "Start of encoded time (always 1)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 23908000000,
+                "start_ns": 23808000000,
+                "text": "Bit 21: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 24908000000,
+                "start_ns": 24808000000,
+                "text": "Bit 22: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 25908000000,
+                "start_ns": 25808000000,
+                "text": "Bit 23: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 26908000000,
+                "start_ns": 26808000000,
+                "text": "Bit 24: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 28008000000,
+                "start_ns": 27808000000,
+                "text": "Bit 25: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 29008000000,
+                "start_ns": 28808000000,
+                "text": "Bit 26: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 29908000000,
+                "start_ns": 29808000000,
+                "text": "Bit 27: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 29908000000,
+                "start_ns": 23808000000,
+                "text": "Minutes: 30"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 30908000000,
+                "start_ns": 30808000000,
+                "text": "Bit 28: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 30908000000,
+                "start_ns": 30808000000,
+                "text": "Minute parity: OK"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 31908000000,
+                "start_ns": 31808000000,
+                "text": "Bit 29: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 32908000000,
+                "start_ns": 32808000000,
+                "text": "Bit 30: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 34008000000,
+                "start_ns": 33808000000,
+                "text": "Bit 31: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 34908000000,
+                "start_ns": 34808000000,
+                "text": "Bit 32: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 36008000000,
+                "start_ns": 35808000000,
+                "text": "Bit 33: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 36908000000,
+                "start_ns": 36808000000,
+                "text": "Bit 34: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 36908000000,
+                "start_ns": 31808000000,
+                "text": "Hours: 14"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 37908000000,
+                "start_ns": 37808000000,
+                "text": "Bit 35: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 37908000000,
+                "start_ns": 37808000000,
+                "text": "Hour parity: OK"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 38908000000,
+                "start_ns": 38808000000,
+                "text": "Bit 36: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 40008000000,
+                "start_ns": 39808000000,
+                "text": "Bit 37: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 41008000000,
+                "start_ns": 40808000000,
+                "text": "Bit 38: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 41908000000,
+                "start_ns": 41808000000,
+                "text": "Bit 39: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 42908000000,
+                "start_ns": 42808000000,
+                "text": "Bit 40: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 43908000000,
+                "start_ns": 43808000000,
+                "text": "Bit 41: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 43908000000,
+                "start_ns": 38808000000,
+                "text": "Day: 6"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 45008000000,
+                "start_ns": 44808000000,
+                "text": "Bit 42: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 46008000000,
+                "start_ns": 45808000000,
+                "text": "Bit 43: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 47008000000,
+                "start_ns": 46808000000,
+                "text": "Bit 44: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 47008000000,
+                "start_ns": 44808000000,
+                "text": "Day of week: 7 (Sunday)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 47908000000,
+                "start_ns": 47808000000,
+                "text": "Bit 45: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 49008000000,
+                "start_ns": 48808000000,
+                "text": "Bit 46: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 49908000000,
+                "start_ns": 49808000000,
+                "text": "Bit 47: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 50908000000,
+                "start_ns": 50808000000,
+                "text": "Bit 48: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 52008000000,
+                "start_ns": 51808000000,
+                "text": "Bit 49: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 52008000000,
+                "start_ns": 47808000000,
+                "text": "Month: 12 (December)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 52908000000,
+                "start_ns": 52808000000,
+                "text": "Bit 50: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 54008000000,
+                "start_ns": 53808000000,
+                "text": "Bit 51: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 55008000000,
+                "start_ns": 54808000000,
+                "text": "Bit 52: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 55908000000,
+                "start_ns": 55808000000,
+                "text": "Bit 53: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 56908000000,
+                "start_ns": 56808000000,
+                "text": "Bit 54: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 58008000000,
+                "start_ns": 57808000000,
+                "text": "Bit 55: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 58908000000,
+                "start_ns": 58808000000,
+                "text": "Bit 56: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 59908000000,
+                "start_ns": 59808000000,
+                "text": "Bit 57: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 59908000000,
+                "start_ns": 52808000000,
+                "text": "Year: 26"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 60908000000,
+                "start_ns": 60808000000,
+                "text": "Bit 58: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 60908000000,
+                "start_ns": 60808000000,
+                "text": "Date parity: OK"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 62908000000,
+                "start_ns": 62808000000,
+                "text": "Bit 0: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 62908000000,
+                "start_ns": 62808000000,
+                "text": "Start of minute (always 0)"
+              }
+            ],
+            "changed_field": 0,
+            "changed_field_decoded": false,
+            "changed_raw": 0,
+            "decoded_fields": [
+              30
+            ],
+            "decoder_image": "sha256:f9a63ea706ae7e3993d733a1b2642e48b3371cbe80f1da82596a267955a5f496",
+            "input_field": 30,
+            "input_raw": 30,
+            "negative": false,
+            "passed": true,
+            "requested_field_decoded": true
+          },
+          {
+            "annotation_count": 79,
+            "annotations": [
+              {
+                "decoder": "dcf77",
+                "end_ns": 908000000,
+                "start_ns": 808000000,
+                "text": "Unknown bit 0: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 2908000000,
+                "start_ns": 2808000000,
+                "text": "Bit 0: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 2908000000,
+                "start_ns": 2808000000,
+                "text": "Start of minute (always 0)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 3908000000,
+                "start_ns": 3808000000,
+                "text": "Bit 1: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 4908000000,
+                "start_ns": 4808000000,
+                "text": "Bit 2: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 5908000000,
+                "start_ns": 5808000000,
+                "text": "Bit 3: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 6908000000,
+                "start_ns": 6808000000,
+                "text": "Bit 4: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 7908000000,
+                "start_ns": 7808000000,
+                "text": "Bit 5: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 8908000000,
+                "start_ns": 8808000000,
+                "text": "Bit 6: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 9908000000,
+                "start_ns": 9808000000,
+                "text": "Bit 7: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 10908000000,
+                "start_ns": 10808000000,
+                "text": "Bit 8: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 11908000000,
+                "start_ns": 11808000000,
+                "text": "Bit 9: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 12908000000,
+                "start_ns": 12808000000,
+                "text": "Bit 10: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 13908000000,
+                "start_ns": 13808000000,
+                "text": "Bit 11: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 14908000000,
+                "start_ns": 14808000000,
+                "text": "Bit 12: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 15908000000,
+                "start_ns": 15808000000,
+                "text": "Bit 13: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 16908000000,
+                "start_ns": 16808000000,
+                "text": "Bit 14: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 16908000000,
+                "start_ns": 3808000000,
+                "text": "Special bits: 00000000000000"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 17908000000,
+                "start_ns": 17808000000,
+                "text": "Bit 15: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 17908000000,
+                "start_ns": 17808000000,
+                "text": "Call bit: not set"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 18908000000,
+                "start_ns": 18808000000,
+                "text": "Bit 16: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 18908000000,
+                "start_ns": 18808000000,
+                "text": "Summer time announcement: not active"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 19908000000,
+                "start_ns": 19808000000,
+                "text": "Bit 17: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 19908000000,
+                "start_ns": 19808000000,
+                "text": "CEST: not in effect"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21008000000,
+                "start_ns": 20808000000,
+                "text": "Bit 18: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21008000000,
+                "start_ns": 20808000000,
+                "text": "CET: in effect"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21908000000,
+                "start_ns": 21808000000,
+                "text": "Bit 19: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21908000000,
+                "start_ns": 21808000000,
+                "text": "Leap second announcement: not active"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 23008000000,
+                "start_ns": 22808000000,
+                "text": "Bit 20: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 23008000000,
+                "start_ns": 22808000000,
+                "text": "Start of encoded time (always 1)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 24008000000,
+                "start_ns": 23808000000,
+                "text": "Bit 21: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 24908000000,
+                "start_ns": 24808000000,
+                "text": "Bit 22: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 26008000000,
+                "start_ns": 25808000000,
+                "text": "Bit 23: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 26908000000,
+                "start_ns": 26808000000,
+                "text": "Bit 24: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 28008000000,
+                "start_ns": 27808000000,
+                "text": "Bit 25: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 29008000000,
+                "start_ns": 28808000000,
+                "text": "Bit 26: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 29908000000,
+                "start_ns": 29808000000,
+                "text": "Bit 27: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 29908000000,
+                "start_ns": 23808000000,
+                "text": "Minutes: 35"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 31008000000,
+                "start_ns": 30808000000,
+                "text": "Bit 28: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 31008000000,
+                "start_ns": 30808000000,
+                "text": "Minute parity: INVALID!"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 31908000000,
+                "start_ns": 31808000000,
+                "text": "Bit 29: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 32908000000,
+                "start_ns": 32808000000,
+                "text": "Bit 30: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 34008000000,
+                "start_ns": 33808000000,
+                "text": "Bit 31: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 34908000000,
+                "start_ns": 34808000000,
+                "text": "Bit 32: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 36008000000,
+                "start_ns": 35808000000,
+                "text": "Bit 33: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 36908000000,
+                "start_ns": 36808000000,
+                "text": "Bit 34: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 36908000000,
+                "start_ns": 31808000000,
+                "text": "Hours: 14"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 37908000000,
+                "start_ns": 37808000000,
+                "text": "Bit 35: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 37908000000,
+                "start_ns": 37808000000,
+                "text": "Hour parity: OK"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 38908000000,
+                "start_ns": 38808000000,
+                "text": "Bit 36: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 40008000000,
+                "start_ns": 39808000000,
+                "text": "Bit 37: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 41008000000,
+                "start_ns": 40808000000,
+                "text": "Bit 38: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 41908000000,
+                "start_ns": 41808000000,
+                "text": "Bit 39: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 42908000000,
+                "start_ns": 42808000000,
+                "text": "Bit 40: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 43908000000,
+                "start_ns": 43808000000,
+                "text": "Bit 41: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 43908000000,
+                "start_ns": 38808000000,
+                "text": "Day: 6"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 45008000000,
+                "start_ns": 44808000000,
+                "text": "Bit 42: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 46008000000,
+                "start_ns": 45808000000,
+                "text": "Bit 43: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 47008000000,
+                "start_ns": 46808000000,
+                "text": "Bit 44: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 47008000000,
+                "start_ns": 44808000000,
+                "text": "Day of week: 7 (Sunday)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 47908000000,
+                "start_ns": 47808000000,
+                "text": "Bit 45: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 49008000000,
+                "start_ns": 48808000000,
+                "text": "Bit 46: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 49908000000,
+                "start_ns": 49808000000,
+                "text": "Bit 47: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 50908000000,
+                "start_ns": 50808000000,
+                "text": "Bit 48: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 52008000000,
+                "start_ns": 51808000000,
+                "text": "Bit 49: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 52008000000,
+                "start_ns": 47808000000,
+                "text": "Month: 12 (December)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 52908000000,
+                "start_ns": 52808000000,
+                "text": "Bit 50: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 54008000000,
+                "start_ns": 53808000000,
+                "text": "Bit 51: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 55008000000,
+                "start_ns": 54808000000,
+                "text": "Bit 52: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 55908000000,
+                "start_ns": 55808000000,
+                "text": "Bit 53: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 56908000000,
+                "start_ns": 56808000000,
+                "text": "Bit 54: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 58008000000,
+                "start_ns": 57808000000,
+                "text": "Bit 55: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 58908000000,
+                "start_ns": 58808000000,
+                "text": "Bit 56: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 59908000000,
+                "start_ns": 59808000000,
+                "text": "Bit 57: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 59908000000,
+                "start_ns": 52808000000,
+                "text": "Year: 26"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 60908000000,
+                "start_ns": 60808000000,
+                "text": "Bit 58: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 60908000000,
+                "start_ns": 60808000000,
+                "text": "Date parity: OK"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 62908000000,
+                "start_ns": 62808000000,
+                "text": "Bit 0: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 62908000000,
+                "start_ns": 62808000000,
+                "text": "Start of minute (always 0)"
+              }
+            ],
+            "changed_field": 0,
+            "changed_field_decoded": false,
+            "changed_raw": 0,
+            "decoded_fields": [],
+            "decoder_image": "sha256:f9a63ea706ae7e3993d733a1b2642e48b3371cbe80f1da82596a267955a5f496",
+            "input_field": 35,
+            "input_raw": 95,
+            "negative": true,
+            "passed": true,
+            "requested_field_decoded": false
+          },
+          {
+            "annotation_count": 79,
+            "annotations": [
+              {
+                "decoder": "dcf77",
+                "end_ns": 908000000,
+                "start_ns": 808000000,
+                "text": "Unknown bit 0: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 2908000000,
+                "start_ns": 2808000000,
+                "text": "Bit 0: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 2908000000,
+                "start_ns": 2808000000,
+                "text": "Start of minute (always 0)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 3908000000,
+                "start_ns": 3808000000,
+                "text": "Bit 1: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 4908000000,
+                "start_ns": 4808000000,
+                "text": "Bit 2: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 5908000000,
+                "start_ns": 5808000000,
+                "text": "Bit 3: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 6908000000,
+                "start_ns": 6808000000,
+                "text": "Bit 4: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 7908000000,
+                "start_ns": 7808000000,
+                "text": "Bit 5: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 8908000000,
+                "start_ns": 8808000000,
+                "text": "Bit 6: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 9908000000,
+                "start_ns": 9808000000,
+                "text": "Bit 7: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 10908000000,
+                "start_ns": 10808000000,
+                "text": "Bit 8: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 11908000000,
+                "start_ns": 11808000000,
+                "text": "Bit 9: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 12908000000,
+                "start_ns": 12808000000,
+                "text": "Bit 10: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 13908000000,
+                "start_ns": 13808000000,
+                "text": "Bit 11: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 14908000000,
+                "start_ns": 14808000000,
+                "text": "Bit 12: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 15908000000,
+                "start_ns": 15808000000,
+                "text": "Bit 13: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 16908000000,
+                "start_ns": 16808000000,
+                "text": "Bit 14: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 16908000000,
+                "start_ns": 3808000000,
+                "text": "Special bits: 00000000000000"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 17908000000,
+                "start_ns": 17808000000,
+                "text": "Bit 15: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 17908000000,
+                "start_ns": 17808000000,
+                "text": "Call bit: not set"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 18908000000,
+                "start_ns": 18808000000,
+                "text": "Bit 16: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 18908000000,
+                "start_ns": 18808000000,
+                "text": "Summer time announcement: not active"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 19908000000,
+                "start_ns": 19808000000,
+                "text": "Bit 17: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 19908000000,
+                "start_ns": 19808000000,
+                "text": "CEST: not in effect"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21008000000,
+                "start_ns": 20808000000,
+                "text": "Bit 18: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21008000000,
+                "start_ns": 20808000000,
+                "text": "CET: in effect"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21908000000,
+                "start_ns": 21808000000,
+                "text": "Bit 19: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 21908000000,
+                "start_ns": 21808000000,
+                "text": "Leap second announcement: not active"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 23008000000,
+                "start_ns": 22808000000,
+                "text": "Bit 20: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 23008000000,
+                "start_ns": 22808000000,
+                "text": "Start of encoded time (always 1)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 23908000000,
+                "start_ns": 23808000000,
+                "text": "Bit 21: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 24908000000,
+                "start_ns": 24808000000,
+                "text": "Bit 22: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 26008000000,
+                "start_ns": 25808000000,
+                "text": "Bit 23: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 26908000000,
+                "start_ns": 26808000000,
+                "text": "Bit 24: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 27908000000,
+                "start_ns": 27808000000,
+                "text": "Bit 25: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 28908000000,
+                "start_ns": 28808000000,
+                "text": "Bit 26: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 30008000000,
+                "start_ns": 29808000000,
+                "text": "Bit 27: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 30008000000,
+                "start_ns": 23808000000,
+                "text": "Minutes: 44"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 30908000000,
+                "start_ns": 30808000000,
+                "text": "Bit 28: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 30908000000,
+                "start_ns": 30808000000,
+                "text": "Minute parity: OK"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 31908000000,
+                "start_ns": 31808000000,
+                "text": "Bit 29: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 32908000000,
+                "start_ns": 32808000000,
+                "text": "Bit 30: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 34008000000,
+                "start_ns": 33808000000,
+                "text": "Bit 31: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 34908000000,
+                "start_ns": 34808000000,
+                "text": "Bit 32: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 36008000000,
+                "start_ns": 35808000000,
+                "text": "Bit 33: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 36908000000,
+                "start_ns": 36808000000,
+                "text": "Bit 34: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 36908000000,
+                "start_ns": 31808000000,
+                "text": "Hours: 14"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 37908000000,
+                "start_ns": 37808000000,
+                "text": "Bit 35: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 37908000000,
+                "start_ns": 37808000000,
+                "text": "Hour parity: OK"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 38908000000,
+                "start_ns": 38808000000,
+                "text": "Bit 36: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 40008000000,
+                "start_ns": 39808000000,
+                "text": "Bit 37: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 41008000000,
+                "start_ns": 40808000000,
+                "text": "Bit 38: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 41908000000,
+                "start_ns": 41808000000,
+                "text": "Bit 39: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 42908000000,
+                "start_ns": 42808000000,
+                "text": "Bit 40: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 43908000000,
+                "start_ns": 43808000000,
+                "text": "Bit 41: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 43908000000,
+                "start_ns": 38808000000,
+                "text": "Day: 6"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 45008000000,
+                "start_ns": 44808000000,
+                "text": "Bit 42: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 46008000000,
+                "start_ns": 45808000000,
+                "text": "Bit 43: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 47008000000,
+                "start_ns": 46808000000,
+                "text": "Bit 44: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 47008000000,
+                "start_ns": 44808000000,
+                "text": "Day of week: 7 (Sunday)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 47908000000,
+                "start_ns": 47808000000,
+                "text": "Bit 45: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 49008000000,
+                "start_ns": 48808000000,
+                "text": "Bit 46: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 49908000000,
+                "start_ns": 49808000000,
+                "text": "Bit 47: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 50908000000,
+                "start_ns": 50808000000,
+                "text": "Bit 48: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 52008000000,
+                "start_ns": 51808000000,
+                "text": "Bit 49: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 52008000000,
+                "start_ns": 47808000000,
+                "text": "Month: 12 (December)"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 52908000000,
+                "start_ns": 52808000000,
+                "text": "Bit 50: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 54008000000,
+                "start_ns": 53808000000,
+                "text": "Bit 51: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 55008000000,
+                "start_ns": 54808000000,
+                "text": "Bit 52: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 55908000000,
+                "start_ns": 55808000000,
+                "text": "Bit 53: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 56908000000,
+                "start_ns": 56808000000,
+                "text": "Bit 54: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 58008000000,
+                "start_ns": 57808000000,
+                "text": "Bit 55: 1"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 58908000000,
+                "start_ns": 58808000000,
+                "text": "Bit 56: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 59908000000,
+                "start_ns": 59808000000,
+                "text": "Bit 57: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 59908000000,
+                "start_ns": 52808000000,
+                "text": "Year: 26"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 60908000000,
+                "start_ns": 60808000000,
+                "text": "Bit 58: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 60908000000,
+                "start_ns": 60808000000,
+                "text": "Date parity: OK"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 62908000000,
+                "start_ns": 62808000000,
+                "text": "Bit 0: 0"
+              },
+              {
+                "decoder": "dcf77",
+                "end_ns": 62908000000,
+                "start_ns": 62808000000,
+                "text": "Start of minute (always 0)"
+              }
+            ],
+            "changed_field": 0,
+            "changed_field_decoded": false,
+            "changed_raw": 0,
+            "decoded_fields": [
+              44
+            ],
+            "decoder_image": "sha256:f9a63ea706ae7e3993d733a1b2642e48b3371cbe80f1da82596a267955a5f496",
+            "input_field": 44,
+            "input_raw": 164,
+            "negative": false,
+            "passed": true,
+            "requested_field_decoded": true
+          }
+        ],
+        "wire_fields": [
+          {
+            "closing_marker": true,
+            "even_parity_ok": [
+              true,
+              true,
+              true
+            ],
+            "fields": [
+              19,
+              14,
+              6,
+              7,
+              12,
+              26
+            ]
+          },
+          {
+            "closing_marker": true,
+            "even_parity_ok": [
+              true,
+              true,
+              true
+            ],
+            "fields": [
+              30,
+              14,
+              6,
+              7,
+              12,
+              26
+            ]
+          },
+          {
+            "closing_marker": true,
+            "even_parity_ok": [
+              false,
+              true,
+              true
+            ],
+            "fields": [
+              35,
+              14,
+              6,
+              7,
+              12,
+              26
+            ]
+          },
+          {
+            "closing_marker": true,
+            "even_parity_ok": [
+              true,
+              true,
+              true
+            ],
+            "fields": [
+              44,
+              14,
+              6,
+              7,
+              12,
+              26
+            ]
+          }
+        ]
+      },
+      "outcome": "pass",
+      "simulation": {
+        "compile_receipt_sha256": "606b5bc0a72d40e2c141ff47b4065ac619d7652f4d71738496a768f9cd632e59",
+        "elapsed_wall_seconds": 2.297,
+        "end_cycle": 136471,
+        "frequency_hz": 50000000,
+        "image_sha256": "a962e77d0302de88e2f7789508fc0ff97036577cd9487f614aa42b20dee41373",
+        "model": "rtl",
+        "peer_events": 490,
+        "peer_sha256": "901b18cafa76b7cc2958ff7d867347e84abd49fb3fbebe1e3c6f81e61bdfa468",
+        "pins_sha256": "7669f7d876ac6d8ba20a7beed120daa8a7c8a9210961ccd21bcb27b412cc47ef",
+        "sdf": false,
+        "status": "capture-complete",
+        "trace_rows": 506,
+        "wall_limit_seconds": 1800,
+        "words": 254
+      }
+    }
+  },
+  "outcome": "pass",
+  "pin_traces_identical": true,
+  "role": "dcf77",
+  "words": 254
+}

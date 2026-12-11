@@ -1,0 +1,2149 @@
+{
+  "kind": "report",
+  "models": {
+    "gates": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "expected 3 reports, observed []",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "reported {'ns': 1284690, 'value': 171}, expected {'first_ns': 1284400, 'last_ns': 1502820, 'value': 170}",
+          "rejected": true
+        }
+      },
+      "execution_log": [
+        "verified_words=375 arms=1 engine=0",
+        "capture_complete cycles=302391 status=21",
+        "/harness/pins_tb.sv:80: $finish called at 6727240002 (1ps)"
+      ],
+      "observed": {
+        "reports": [
+          {
+            "ns": 1284690,
+            "value": 171
+          },
+          {
+            "ns": 2815650,
+            "value": 243
+          },
+          {
+            "ns": 5835650,
+            "value": 213
+          }
+        ],
+        "request_checks": [
+          {
+            "annotation_count": 51,
+            "annotations": [
+              {
+                "decoder": "am230x",
+                "end_ns": 1238320,
+                "start_ns": 8320,
+                "text": "Start"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1398320,
+                "start_ns": 1238320,
+                "text": "Response"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1476320,
+                "start_ns": 1398320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1554320,
+                "start_ns": 1476320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1632320,
+                "start_ns": 1554320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1710320,
+                "start_ns": 1632320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1788320,
+                "start_ns": 1710320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1866320,
+                "start_ns": 1788320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1944320,
+                "start_ns": 1866320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2064320,
+                "start_ns": 1944320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2064320,
+                "start_ns": 1398320,
+                "text": "Byte: 0x01"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2184320,
+                "start_ns": 2064320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2262320,
+                "start_ns": 2184320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2382320,
+                "start_ns": 2262320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2460320,
+                "start_ns": 2382320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2580320,
+                "start_ns": 2460320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2658320,
+                "start_ns": 2580320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2778320,
+                "start_ns": 2658320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2898320,
+                "start_ns": 2778320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2898320,
+                "start_ns": 2064320,
+                "text": "Byte: 0xab"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2898320,
+                "start_ns": 1398320,
+                "text": "Humidity: 42.7 %"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2976320,
+                "start_ns": 2898320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3054320,
+                "start_ns": 2976320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3132320,
+                "start_ns": 3054320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3210320,
+                "start_ns": 3132320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3288320,
+                "start_ns": 3210320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3366320,
+                "start_ns": 3288320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3444320,
+                "start_ns": 3366320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3522320,
+                "start_ns": 3444320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3522320,
+                "start_ns": 2898320,
+                "text": "Byte: 0x00"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3642320,
+                "start_ns": 3522320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3762320,
+                "start_ns": 3642320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3882320,
+                "start_ns": 3762320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3960320,
+                "start_ns": 3882320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4038320,
+                "start_ns": 3960320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4116320,
+                "start_ns": 4038320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4194320,
+                "start_ns": 4116320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4314320,
+                "start_ns": 4194320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4314320,
+                "start_ns": 3522320,
+                "text": "Byte: 0xe1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4314320,
+                "start_ns": 2898320,
+                "text": "Temperature: 22.5 \u00b0C"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4434320,
+                "start_ns": 4314320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4512320,
+                "start_ns": 4434320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4590320,
+                "start_ns": 4512320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4668320,
+                "start_ns": 4590320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4788320,
+                "start_ns": 4668320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4908320,
+                "start_ns": 4788320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4986320,
+                "start_ns": 4908320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5106320,
+                "start_ns": 4986320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5106320,
+                "start_ns": 4314320,
+                "text": "Byte: 0x8d"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5106320,
+                "start_ns": 4314320,
+                "text": "Checksum: OK"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5156320,
+                "start_ns": 5106320,
+                "text": "End"
+              }
+            ],
+            "changed_field": 0,
+            "changed_field_decoded": false,
+            "changed_raw": 0,
+            "decoded_fields": [
+              171
+            ],
+            "decoder_image": "sha256:f9a63ea706ae7e3993d733a1b2642e48b3371cbe80f1da82596a267955a5f496",
+            "input_field": 171,
+            "input_raw": 171,
+            "negative": false,
+            "passed": true,
+            "requested_field_decoded": true
+          },
+          {
+            "annotation_count": 51,
+            "annotations": [
+              {
+                "decoder": "am230x",
+                "end_ns": 1238320,
+                "start_ns": 8320,
+                "text": "Start"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1398320,
+                "start_ns": 1238320,
+                "text": "Response"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1476320,
+                "start_ns": 1398320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1554320,
+                "start_ns": 1476320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1632320,
+                "start_ns": 1554320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1710320,
+                "start_ns": 1632320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1788320,
+                "start_ns": 1710320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1866320,
+                "start_ns": 1788320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1944320,
+                "start_ns": 1866320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2064320,
+                "start_ns": 1944320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2064320,
+                "start_ns": 1398320,
+                "text": "Byte: 0x01"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2184320,
+                "start_ns": 2064320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2304320,
+                "start_ns": 2184320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2424320,
+                "start_ns": 2304320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2544320,
+                "start_ns": 2424320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2622320,
+                "start_ns": 2544320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2700320,
+                "start_ns": 2622320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2820320,
+                "start_ns": 2700320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2940320,
+                "start_ns": 2820320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2940320,
+                "start_ns": 2064320,
+                "text": "Byte: 0xf3"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2940320,
+                "start_ns": 1398320,
+                "text": "Humidity: 49.9 %"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3018320,
+                "start_ns": 2940320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3096320,
+                "start_ns": 3018320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3174320,
+                "start_ns": 3096320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3252320,
+                "start_ns": 3174320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3330320,
+                "start_ns": 3252320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3408320,
+                "start_ns": 3330320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3486320,
+                "start_ns": 3408320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3564320,
+                "start_ns": 3486320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3564320,
+                "start_ns": 2940320,
+                "text": "Byte: 0x00"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3684320,
+                "start_ns": 3564320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3804320,
+                "start_ns": 3684320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3924320,
+                "start_ns": 3804320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4002320,
+                "start_ns": 3924320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4080320,
+                "start_ns": 4002320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4158320,
+                "start_ns": 4080320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4236320,
+                "start_ns": 4158320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4356320,
+                "start_ns": 4236320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4356320,
+                "start_ns": 3564320,
+                "text": "Byte: 0xe1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4356320,
+                "start_ns": 2940320,
+                "text": "Temperature: 22.5 \u00b0C"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4476320,
+                "start_ns": 4356320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4596320,
+                "start_ns": 4476320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4674320,
+                "start_ns": 4596320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4794320,
+                "start_ns": 4674320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4872320,
+                "start_ns": 4794320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4992320,
+                "start_ns": 4872320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5070320,
+                "start_ns": 4992320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5190320,
+                "start_ns": 5070320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5190320,
+                "start_ns": 4356320,
+                "text": "Byte: 0xd5"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5190320,
+                "start_ns": 4356320,
+                "text": "Checksum: OK"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5240320,
+                "start_ns": 5190320,
+                "text": "End"
+              }
+            ],
+            "changed_field": 0,
+            "changed_field_decoded": false,
+            "changed_raw": 0,
+            "decoded_fields": [
+              243
+            ],
+            "decoder_image": "sha256:f9a63ea706ae7e3993d733a1b2642e48b3371cbe80f1da82596a267955a5f496",
+            "input_field": 243,
+            "input_raw": 243,
+            "negative": false,
+            "passed": true,
+            "requested_field_decoded": true
+          },
+          {
+            "annotation_count": 0,
+            "annotations": [],
+            "changed_field": 0,
+            "changed_field_decoded": false,
+            "changed_raw": 0,
+            "decoded_fields": [],
+            "decoder_image": "sha256:f9a63ea706ae7e3993d733a1b2642e48b3371cbe80f1da82596a267955a5f496",
+            "input_field": 69,
+            "input_raw": 69,
+            "negative": true,
+            "passed": true,
+            "requested_field_decoded": false
+          },
+          {
+            "annotation_count": 51,
+            "annotations": [
+              {
+                "decoder": "am230x",
+                "end_ns": 1238320,
+                "start_ns": 8320,
+                "text": "Start"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1398320,
+                "start_ns": 1238320,
+                "text": "Response"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1476320,
+                "start_ns": 1398320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1554320,
+                "start_ns": 1476320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1632320,
+                "start_ns": 1554320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1710320,
+                "start_ns": 1632320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1788320,
+                "start_ns": 1710320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1866320,
+                "start_ns": 1788320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1944320,
+                "start_ns": 1866320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2064320,
+                "start_ns": 1944320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2064320,
+                "start_ns": 1398320,
+                "text": "Byte: 0x01"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2184320,
+                "start_ns": 2064320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2304320,
+                "start_ns": 2184320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2382320,
+                "start_ns": 2304320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2502320,
+                "start_ns": 2382320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2580320,
+                "start_ns": 2502320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2700320,
+                "start_ns": 2580320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2778320,
+                "start_ns": 2700320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2898320,
+                "start_ns": 2778320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2898320,
+                "start_ns": 2064320,
+                "text": "Byte: 0xd5"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2898320,
+                "start_ns": 1398320,
+                "text": "Humidity: 46.9 %"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2976320,
+                "start_ns": 2898320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3054320,
+                "start_ns": 2976320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3132320,
+                "start_ns": 3054320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3210320,
+                "start_ns": 3132320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3288320,
+                "start_ns": 3210320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3366320,
+                "start_ns": 3288320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3444320,
+                "start_ns": 3366320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3522320,
+                "start_ns": 3444320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3522320,
+                "start_ns": 2898320,
+                "text": "Byte: 0x00"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3642320,
+                "start_ns": 3522320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3762320,
+                "start_ns": 3642320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3882320,
+                "start_ns": 3762320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3960320,
+                "start_ns": 3882320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4038320,
+                "start_ns": 3960320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4116320,
+                "start_ns": 4038320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4194320,
+                "start_ns": 4116320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4314320,
+                "start_ns": 4194320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4314320,
+                "start_ns": 3522320,
+                "text": "Byte: 0xe1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4314320,
+                "start_ns": 2898320,
+                "text": "Temperature: 22.5 \u00b0C"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4434320,
+                "start_ns": 4314320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4512320,
+                "start_ns": 4434320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4632320,
+                "start_ns": 4512320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4752320,
+                "start_ns": 4632320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4830320,
+                "start_ns": 4752320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4950320,
+                "start_ns": 4830320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5070320,
+                "start_ns": 4950320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5190320,
+                "start_ns": 5070320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5190320,
+                "start_ns": 4314320,
+                "text": "Byte: 0xb7"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5190320,
+                "start_ns": 4314320,
+                "text": "Checksum: OK"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5240320,
+                "start_ns": 5190320,
+                "text": "End"
+              }
+            ],
+            "changed_field": 0,
+            "changed_field_decoded": false,
+            "changed_raw": 0,
+            "decoded_fields": [
+              213
+            ],
+            "decoder_image": "sha256:f9a63ea706ae7e3993d733a1b2642e48b3371cbe80f1da82596a267955a5f496",
+            "input_field": 213,
+            "input_raw": 213,
+            "negative": false,
+            "passed": true,
+            "requested_field_decoded": true
+          }
+        ],
+        "wire_fields": [
+          {
+            "bytes": [
+              1,
+              171,
+              0,
+              225,
+              141
+            ],
+            "checksum_ok": true
+          },
+          {
+            "bytes": [
+              1,
+              243,
+              0,
+              225,
+              213
+            ],
+            "checksum_ok": true
+          },
+          {
+            "host_only": true
+          },
+          {
+            "bytes": [
+              1,
+              213,
+              0,
+              225,
+              183
+            ],
+            "checksum_ok": true
+          }
+        ]
+      },
+      "outcome": "pass",
+      "simulation": {
+        "compile_receipt_sha256": "606b5bc0a72d40e2c141ff47b4065ac619d7652f4d71738496a768f9cd632e59",
+        "elapsed_wall_seconds": 143.303,
+        "end_cycle": 302391,
+        "frequency_hz": 50000000,
+        "image_sha256": "7cfd220a203cc98974ba6af31da9bf28f7f919e776ac779e5c2318bddfffb054",
+        "model": "gates",
+        "peer_events": 262,
+        "peer_sha256": "71241bf2c73b01754f60ca4d0eb8a30476812649784c49a22441f6a80af1864e",
+        "pins_sha256": "ae631d395cb2cc22e005f10c7c62633b12fd7017ae485f9bc17ddda76979425b",
+        "sdf": false,
+        "status": "capture-complete",
+        "trace_rows": 282,
+        "wall_limit_seconds": 1800,
+        "words": 375
+      }
+    },
+    "rtl": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "expected 3 reports, observed []",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "reported {'ns': 1284690, 'value': 171}, expected {'first_ns': 1284400, 'last_ns': 1502820, 'value': 170}",
+          "rejected": true
+        }
+      },
+      "execution_log": [
+        "verified_words=375 arms=1 engine=0",
+        "capture_complete cycles=302391 status=21",
+        "/harness/pins_tb.sv:80: $finish called at 6727240002 (1ps)"
+      ],
+      "observed": {
+        "reports": [
+          {
+            "ns": 1284690,
+            "value": 171
+          },
+          {
+            "ns": 2815650,
+            "value": 243
+          },
+          {
+            "ns": 5835650,
+            "value": 213
+          }
+        ],
+        "request_checks": [
+          {
+            "annotation_count": 51,
+            "annotations": [
+              {
+                "decoder": "am230x",
+                "end_ns": 1238320,
+                "start_ns": 8320,
+                "text": "Start"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1398320,
+                "start_ns": 1238320,
+                "text": "Response"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1476320,
+                "start_ns": 1398320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1554320,
+                "start_ns": 1476320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1632320,
+                "start_ns": 1554320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1710320,
+                "start_ns": 1632320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1788320,
+                "start_ns": 1710320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1866320,
+                "start_ns": 1788320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1944320,
+                "start_ns": 1866320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2064320,
+                "start_ns": 1944320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2064320,
+                "start_ns": 1398320,
+                "text": "Byte: 0x01"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2184320,
+                "start_ns": 2064320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2262320,
+                "start_ns": 2184320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2382320,
+                "start_ns": 2262320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2460320,
+                "start_ns": 2382320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2580320,
+                "start_ns": 2460320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2658320,
+                "start_ns": 2580320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2778320,
+                "start_ns": 2658320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2898320,
+                "start_ns": 2778320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2898320,
+                "start_ns": 2064320,
+                "text": "Byte: 0xab"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2898320,
+                "start_ns": 1398320,
+                "text": "Humidity: 42.7 %"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2976320,
+                "start_ns": 2898320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3054320,
+                "start_ns": 2976320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3132320,
+                "start_ns": 3054320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3210320,
+                "start_ns": 3132320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3288320,
+                "start_ns": 3210320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3366320,
+                "start_ns": 3288320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3444320,
+                "start_ns": 3366320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3522320,
+                "start_ns": 3444320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3522320,
+                "start_ns": 2898320,
+                "text": "Byte: 0x00"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3642320,
+                "start_ns": 3522320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3762320,
+                "start_ns": 3642320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3882320,
+                "start_ns": 3762320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3960320,
+                "start_ns": 3882320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4038320,
+                "start_ns": 3960320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4116320,
+                "start_ns": 4038320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4194320,
+                "start_ns": 4116320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4314320,
+                "start_ns": 4194320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4314320,
+                "start_ns": 3522320,
+                "text": "Byte: 0xe1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4314320,
+                "start_ns": 2898320,
+                "text": "Temperature: 22.5 \u00b0C"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4434320,
+                "start_ns": 4314320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4512320,
+                "start_ns": 4434320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4590320,
+                "start_ns": 4512320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4668320,
+                "start_ns": 4590320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4788320,
+                "start_ns": 4668320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4908320,
+                "start_ns": 4788320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4986320,
+                "start_ns": 4908320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5106320,
+                "start_ns": 4986320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5106320,
+                "start_ns": 4314320,
+                "text": "Byte: 0x8d"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5106320,
+                "start_ns": 4314320,
+                "text": "Checksum: OK"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5156320,
+                "start_ns": 5106320,
+                "text": "End"
+              }
+            ],
+            "changed_field": 0,
+            "changed_field_decoded": false,
+            "changed_raw": 0,
+            "decoded_fields": [
+              171
+            ],
+            "decoder_image": "sha256:f9a63ea706ae7e3993d733a1b2642e48b3371cbe80f1da82596a267955a5f496",
+            "input_field": 171,
+            "input_raw": 171,
+            "negative": false,
+            "passed": true,
+            "requested_field_decoded": true
+          },
+          {
+            "annotation_count": 51,
+            "annotations": [
+              {
+                "decoder": "am230x",
+                "end_ns": 1238320,
+                "start_ns": 8320,
+                "text": "Start"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1398320,
+                "start_ns": 1238320,
+                "text": "Response"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1476320,
+                "start_ns": 1398320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1554320,
+                "start_ns": 1476320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1632320,
+                "start_ns": 1554320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1710320,
+                "start_ns": 1632320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1788320,
+                "start_ns": 1710320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1866320,
+                "start_ns": 1788320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1944320,
+                "start_ns": 1866320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2064320,
+                "start_ns": 1944320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2064320,
+                "start_ns": 1398320,
+                "text": "Byte: 0x01"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2184320,
+                "start_ns": 2064320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2304320,
+                "start_ns": 2184320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2424320,
+                "start_ns": 2304320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2544320,
+                "start_ns": 2424320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2622320,
+                "start_ns": 2544320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2700320,
+                "start_ns": 2622320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2820320,
+                "start_ns": 2700320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2940320,
+                "start_ns": 2820320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2940320,
+                "start_ns": 2064320,
+                "text": "Byte: 0xf3"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2940320,
+                "start_ns": 1398320,
+                "text": "Humidity: 49.9 %"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3018320,
+                "start_ns": 2940320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3096320,
+                "start_ns": 3018320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3174320,
+                "start_ns": 3096320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3252320,
+                "start_ns": 3174320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3330320,
+                "start_ns": 3252320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3408320,
+                "start_ns": 3330320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3486320,
+                "start_ns": 3408320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3564320,
+                "start_ns": 3486320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3564320,
+                "start_ns": 2940320,
+                "text": "Byte: 0x00"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3684320,
+                "start_ns": 3564320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3804320,
+                "start_ns": 3684320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3924320,
+                "start_ns": 3804320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4002320,
+                "start_ns": 3924320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4080320,
+                "start_ns": 4002320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4158320,
+                "start_ns": 4080320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4236320,
+                "start_ns": 4158320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4356320,
+                "start_ns": 4236320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4356320,
+                "start_ns": 3564320,
+                "text": "Byte: 0xe1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4356320,
+                "start_ns": 2940320,
+                "text": "Temperature: 22.5 \u00b0C"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4476320,
+                "start_ns": 4356320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4596320,
+                "start_ns": 4476320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4674320,
+                "start_ns": 4596320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4794320,
+                "start_ns": 4674320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4872320,
+                "start_ns": 4794320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4992320,
+                "start_ns": 4872320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5070320,
+                "start_ns": 4992320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5190320,
+                "start_ns": 5070320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5190320,
+                "start_ns": 4356320,
+                "text": "Byte: 0xd5"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5190320,
+                "start_ns": 4356320,
+                "text": "Checksum: OK"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5240320,
+                "start_ns": 5190320,
+                "text": "End"
+              }
+            ],
+            "changed_field": 0,
+            "changed_field_decoded": false,
+            "changed_raw": 0,
+            "decoded_fields": [
+              243
+            ],
+            "decoder_image": "sha256:f9a63ea706ae7e3993d733a1b2642e48b3371cbe80f1da82596a267955a5f496",
+            "input_field": 243,
+            "input_raw": 243,
+            "negative": false,
+            "passed": true,
+            "requested_field_decoded": true
+          },
+          {
+            "annotation_count": 0,
+            "annotations": [],
+            "changed_field": 0,
+            "changed_field_decoded": false,
+            "changed_raw": 0,
+            "decoded_fields": [],
+            "decoder_image": "sha256:f9a63ea706ae7e3993d733a1b2642e48b3371cbe80f1da82596a267955a5f496",
+            "input_field": 69,
+            "input_raw": 69,
+            "negative": true,
+            "passed": true,
+            "requested_field_decoded": false
+          },
+          {
+            "annotation_count": 51,
+            "annotations": [
+              {
+                "decoder": "am230x",
+                "end_ns": 1238320,
+                "start_ns": 8320,
+                "text": "Start"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1398320,
+                "start_ns": 1238320,
+                "text": "Response"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1476320,
+                "start_ns": 1398320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1554320,
+                "start_ns": 1476320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1632320,
+                "start_ns": 1554320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1710320,
+                "start_ns": 1632320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1788320,
+                "start_ns": 1710320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1866320,
+                "start_ns": 1788320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 1944320,
+                "start_ns": 1866320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2064320,
+                "start_ns": 1944320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2064320,
+                "start_ns": 1398320,
+                "text": "Byte: 0x01"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2184320,
+                "start_ns": 2064320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2304320,
+                "start_ns": 2184320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2382320,
+                "start_ns": 2304320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2502320,
+                "start_ns": 2382320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2580320,
+                "start_ns": 2502320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2700320,
+                "start_ns": 2580320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2778320,
+                "start_ns": 2700320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2898320,
+                "start_ns": 2778320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2898320,
+                "start_ns": 2064320,
+                "text": "Byte: 0xd5"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2898320,
+                "start_ns": 1398320,
+                "text": "Humidity: 46.9 %"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 2976320,
+                "start_ns": 2898320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3054320,
+                "start_ns": 2976320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3132320,
+                "start_ns": 3054320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3210320,
+                "start_ns": 3132320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3288320,
+                "start_ns": 3210320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3366320,
+                "start_ns": 3288320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3444320,
+                "start_ns": 3366320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3522320,
+                "start_ns": 3444320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3522320,
+                "start_ns": 2898320,
+                "text": "Byte: 0x00"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3642320,
+                "start_ns": 3522320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3762320,
+                "start_ns": 3642320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3882320,
+                "start_ns": 3762320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 3960320,
+                "start_ns": 3882320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4038320,
+                "start_ns": 3960320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4116320,
+                "start_ns": 4038320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4194320,
+                "start_ns": 4116320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4314320,
+                "start_ns": 4194320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4314320,
+                "start_ns": 3522320,
+                "text": "Byte: 0xe1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4314320,
+                "start_ns": 2898320,
+                "text": "Temperature: 22.5 \u00b0C"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4434320,
+                "start_ns": 4314320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4512320,
+                "start_ns": 4434320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4632320,
+                "start_ns": 4512320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4752320,
+                "start_ns": 4632320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4830320,
+                "start_ns": 4752320,
+                "text": "Bit: 0"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 4950320,
+                "start_ns": 4830320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5070320,
+                "start_ns": 4950320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5190320,
+                "start_ns": 5070320,
+                "text": "Bit: 1"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5190320,
+                "start_ns": 4314320,
+                "text": "Byte: 0xb7"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5190320,
+                "start_ns": 4314320,
+                "text": "Checksum: OK"
+              },
+              {
+                "decoder": "am230x",
+                "end_ns": 5240320,
+                "start_ns": 5190320,
+                "text": "End"
+              }
+            ],
+            "changed_field": 0,
+            "changed_field_decoded": false,
+            "changed_raw": 0,
+            "decoded_fields": [
+              213
+            ],
+            "decoder_image": "sha256:f9a63ea706ae7e3993d733a1b2642e48b3371cbe80f1da82596a267955a5f496",
+            "input_field": 213,
+            "input_raw": 213,
+            "negative": false,
+            "passed": true,
+            "requested_field_decoded": true
+          }
+        ],
+        "wire_fields": [
+          {
+            "bytes": [
+              1,
+              171,
+              0,
+              225,
+              141
+            ],
+            "checksum_ok": true
+          },
+          {
+            "bytes": [
+              1,
+              243,
+              0,
+              225,
+              213
+            ],
+            "checksum_ok": true
+          },
+          {
+            "host_only": true
+          },
+          {
+            "bytes": [
+              1,
+              213,
+              0,
+              225,
+              183
+            ],
+            "checksum_ok": true
+          }
+        ]
+      },
+      "outcome": "pass",
+      "simulation": {
+        "compile_receipt_sha256": "606b5bc0a72d40e2c141ff47b4065ac619d7652f4d71738496a768f9cd632e59",
+        "elapsed_wall_seconds": 3.827,
+        "end_cycle": 302391,
+        "frequency_hz": 50000000,
+        "image_sha256": "7cfd220a203cc98974ba6af31da9bf28f7f919e776ac779e5c2318bddfffb054",
+        "model": "rtl",
+        "peer_events": 262,
+        "peer_sha256": "71241bf2c73b01754f60ca4d0eb8a30476812649784c49a22441f6a80af1864e",
+        "pins_sha256": "ae631d395cb2cc22e005f10c7c62633b12fd7017ae485f9bc17ddda76979425b",
+        "sdf": false,
+        "status": "capture-complete",
+        "trace_rows": 282,
+        "wall_limit_seconds": 1800,
+        "words": 375
+      }
+    }
+  },
+  "outcome": "pass",
+  "pin_traces_identical": true,
+  "role": "am230x",
+  "words": 375
+}

@@ -1,0 +1,1441 @@
+{
+  "kind": "report",
+  "models": {
+    "gates": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "expected 3 reports, observed []",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "reported {'ns': 1163070, 'value': 214}, expected {'first_ns': 1162660, 'last_ns': 1530140, 'value': 215}",
+          "rejected": true
+        }
+      },
+      "execution_log": [
+        "verified_words=189 arms=1 engine=0",
+        "capture_complete cycles=308257 status=20",
+        "/harness/pins_tb.sv:80: $finish called at 6492660002 (1ps)"
+      ],
+      "observed": {
+        "reports": [
+          {
+            "ns": 1163070,
+            "value": 214
+          },
+          {
+            "ns": 2703070,
+            "value": 93
+          },
+          {
+            "ns": 5783070,
+            "value": 249
+          }
+        ],
+        "request_checks": [
+          {
+            "annotation_count": 32,
+            "annotations": [
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 3596800,
+                "start_ns": 41600,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 4485700,
+                "start_ns": 3596800,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 5374400,
+                "start_ns": 4485700,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 6263200,
+                "start_ns": 5374400,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 7152000,
+                "start_ns": 6263200,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 8929600,
+                "start_ns": 7152000,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 3596800,
+                "start_ns": 41600,
+                "text": "Synchronisation"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 4485700,
+                "start_ns": 3596800,
+                "text": "Startbit"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 7152000,
+                "start_ns": 4485700,
+                "text": "Field: 0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 8929600,
+                "start_ns": 7152000,
+                "text": "Toggle: 0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 3596800,
+                "start_ns": 41600,
+                "text": "Synchronisation"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 4485700,
+                "start_ns": 3596800,
+                "text": "Startbit"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 7152000,
+                "start_ns": 4485700,
+                "text": "Field: 0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 8929600,
+                "start_ns": 7152000,
+                "text": "Toggle: 0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 9818400,
+                "start_ns": 8929600,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 10707200,
+                "start_ns": 9818400,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 11596100,
+                "start_ns": 10707200,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 12484900,
+                "start_ns": 11596100,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 13373600,
+                "start_ns": 12484900,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 14262500,
+                "start_ns": 13373600,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 15151300,
+                "start_ns": 14262500,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 16040100,
+                "start_ns": 15151300,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 16928800,
+                "start_ns": 16040100,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 17817700,
+                "start_ns": 16928800,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 18706500,
+                "start_ns": 17817700,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 19595300,
+                "start_ns": 18706500,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 20484100,
+                "start_ns": 19595300,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 21372800,
+                "start_ns": 20484100,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 22261700,
+                "start_ns": 21372800,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 23150400,
+                "start_ns": 22261700,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 16040100,
+                "start_ns": 8929600,
+                "text": "Address: 12"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 23150400,
+                "start_ns": 16040100,
+                "text": "Data: D6"
+              }
+            ],
+            "changed_field": 0,
+            "changed_field_decoded": false,
+            "changed_raw": 0,
+            "decoded_fields": [
+              214
+            ],
+            "decoder_image": "sha256:f9a63ea706ae7e3993d733a1b2642e48b3371cbe80f1da82596a267955a5f496",
+            "input_field": 214,
+            "input_raw": 214,
+            "negative": false,
+            "passed": true,
+            "requested_field_decoded": true
+          },
+          {
+            "annotation_count": 32,
+            "annotations": [
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 3596800,
+                "start_ns": 41600,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 4485700,
+                "start_ns": 3596800,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 5374400,
+                "start_ns": 4485700,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 6263200,
+                "start_ns": 5374400,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 7152000,
+                "start_ns": 6263200,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 8929600,
+                "start_ns": 7152000,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 3596800,
+                "start_ns": 41600,
+                "text": "Synchronisation"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 4485700,
+                "start_ns": 3596800,
+                "text": "Startbit"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 7152000,
+                "start_ns": 4485700,
+                "text": "Field: 0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 8929600,
+                "start_ns": 7152000,
+                "text": "Toggle: 0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 3596800,
+                "start_ns": 41600,
+                "text": "Synchronisation"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 4485700,
+                "start_ns": 3596800,
+                "text": "Startbit"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 7152000,
+                "start_ns": 4485700,
+                "text": "Field: 0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 8929600,
+                "start_ns": 7152000,
+                "text": "Toggle: 0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 9818400,
+                "start_ns": 8929600,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 10707200,
+                "start_ns": 9818400,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 11596100,
+                "start_ns": 10707200,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 12484900,
+                "start_ns": 11596100,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 13373600,
+                "start_ns": 12484900,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 14262500,
+                "start_ns": 13373600,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 15151300,
+                "start_ns": 14262500,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 16040000,
+                "start_ns": 15151300,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 16928900,
+                "start_ns": 16040000,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 17817700,
+                "start_ns": 16928900,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 18706500,
+                "start_ns": 17817700,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 19595200,
+                "start_ns": 18706500,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 20484000,
+                "start_ns": 19595200,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 21372900,
+                "start_ns": 20484000,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 22261700,
+                "start_ns": 21372900,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 23150500,
+                "start_ns": 22261700,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 16040000,
+                "start_ns": 8929600,
+                "text": "Address: 12"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 23150500,
+                "start_ns": 16040000,
+                "text": "Data: 5D"
+              }
+            ],
+            "changed_field": 0,
+            "changed_field_decoded": false,
+            "changed_raw": 0,
+            "decoded_fields": [
+              93
+            ],
+            "decoder_image": "sha256:f9a63ea706ae7e3993d733a1b2642e48b3371cbe80f1da82596a267955a5f496",
+            "input_field": 93,
+            "input_raw": 93,
+            "negative": false,
+            "passed": true,
+            "requested_field_decoded": true
+          },
+          {
+            "annotation_count": 0,
+            "annotations": [],
+            "changed_field": 0,
+            "changed_field_decoded": false,
+            "changed_raw": 0,
+            "decoded_fields": [],
+            "decoder_image": "sha256:f9a63ea706ae7e3993d733a1b2642e48b3371cbe80f1da82596a267955a5f496",
+            "input_field": 187,
+            "input_raw": 187,
+            "negative": true,
+            "passed": true,
+            "requested_field_decoded": false
+          },
+          {
+            "annotation_count": 32,
+            "annotations": [
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 3596800,
+                "start_ns": 41600,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 4485700,
+                "start_ns": 3596800,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 5374400,
+                "start_ns": 4485700,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 6263200,
+                "start_ns": 5374400,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 7152000,
+                "start_ns": 6263200,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 8929600,
+                "start_ns": 7152000,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 3596800,
+                "start_ns": 41600,
+                "text": "Synchronisation"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 4485700,
+                "start_ns": 3596800,
+                "text": "Startbit"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 7152000,
+                "start_ns": 4485700,
+                "text": "Field: 0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 8929600,
+                "start_ns": 7152000,
+                "text": "Toggle: 0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 3596800,
+                "start_ns": 41600,
+                "text": "Synchronisation"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 4485700,
+                "start_ns": 3596800,
+                "text": "Startbit"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 7152000,
+                "start_ns": 4485700,
+                "text": "Field: 0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 8929600,
+                "start_ns": 7152000,
+                "text": "Toggle: 0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 9818400,
+                "start_ns": 8929600,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 10707200,
+                "start_ns": 9818400,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 11596100,
+                "start_ns": 10707200,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 12484900,
+                "start_ns": 11596100,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 13373600,
+                "start_ns": 12484900,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 14262500,
+                "start_ns": 13373600,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 15151300,
+                "start_ns": 14262500,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 16040100,
+                "start_ns": 15151300,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 16928800,
+                "start_ns": 16040100,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 17817600,
+                "start_ns": 16928800,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 18706400,
+                "start_ns": 17817600,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 19595200,
+                "start_ns": 18706400,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 20484100,
+                "start_ns": 19595200,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 21372800,
+                "start_ns": 20484100,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 22261700,
+                "start_ns": 21372800,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 23150500,
+                "start_ns": 22261700,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 16040100,
+                "start_ns": 8929600,
+                "text": "Address: 12"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 23150500,
+                "start_ns": 16040100,
+                "text": "Data: F9"
+              }
+            ],
+            "changed_field": 0,
+            "changed_field_decoded": false,
+            "changed_raw": 0,
+            "decoded_fields": [
+              249
+            ],
+            "decoder_image": "sha256:f9a63ea706ae7e3993d733a1b2642e48b3371cbe80f1da82596a267955a5f496",
+            "input_field": 249,
+            "input_raw": 249,
+            "negative": false,
+            "passed": true,
+            "requested_field_decoded": true
+          }
+        ],
+        "wire_fields": [
+          {
+            "address": 18,
+            "command": 214,
+            "mode": 0,
+            "toggle": 0
+          },
+          {
+            "address": 18,
+            "command": 93,
+            "mode": 0,
+            "toggle": 0
+          },
+          {
+            "leader_only": true
+          },
+          {
+            "address": 18,
+            "command": 249,
+            "mode": 0,
+            "toggle": 0
+          }
+        ]
+      },
+      "outcome": "pass",
+      "simulation": {
+        "compile_receipt_sha256": "606b5bc0a72d40e2c141ff47b4065ac619d7652f4d71738496a768f9cd632e59",
+        "elapsed_wall_seconds": 129.835,
+        "end_cycle": 308257,
+        "frequency_hz": 50000000,
+        "image_sha256": "e1224b867614b2907a19403137194589e4d36e40263031e2da90cc751bb00232",
+        "model": "gates",
+        "peer_events": 108,
+        "peer_sha256": "c742620165beb0664066d85e16b34618a95d83a3b26d893633b9ba9c97504e0d",
+        "pins_sha256": "e5602dbcc2a0fc3b914a94da0b357e35de86352149ec2e09de1f5c6a3ea1cf36",
+        "sdf": false,
+        "status": "capture-complete",
+        "trace_rows": 126,
+        "wall_limit_seconds": 1800,
+        "words": 189
+      }
+    },
+    "rtl": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "expected 3 reports, observed []",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "reported {'ns': 1163070, 'value': 214}, expected {'first_ns': 1162660, 'last_ns': 1530140, 'value': 215}",
+          "rejected": true
+        }
+      },
+      "execution_log": [
+        "verified_words=189 arms=1 engine=0",
+        "capture_complete cycles=308257 status=20",
+        "/harness/pins_tb.sv:80: $finish called at 6492660002 (1ps)"
+      ],
+      "observed": {
+        "reports": [
+          {
+            "ns": 1163070,
+            "value": 214
+          },
+          {
+            "ns": 2703070,
+            "value": 93
+          },
+          {
+            "ns": 5783070,
+            "value": 249
+          }
+        ],
+        "request_checks": [
+          {
+            "annotation_count": 32,
+            "annotations": [
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 3596800,
+                "start_ns": 41600,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 4485700,
+                "start_ns": 3596800,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 5374400,
+                "start_ns": 4485700,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 6263200,
+                "start_ns": 5374400,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 7152000,
+                "start_ns": 6263200,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 8929600,
+                "start_ns": 7152000,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 3596800,
+                "start_ns": 41600,
+                "text": "Synchronisation"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 4485700,
+                "start_ns": 3596800,
+                "text": "Startbit"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 7152000,
+                "start_ns": 4485700,
+                "text": "Field: 0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 8929600,
+                "start_ns": 7152000,
+                "text": "Toggle: 0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 3596800,
+                "start_ns": 41600,
+                "text": "Synchronisation"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 4485700,
+                "start_ns": 3596800,
+                "text": "Startbit"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 7152000,
+                "start_ns": 4485700,
+                "text": "Field: 0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 8929600,
+                "start_ns": 7152000,
+                "text": "Toggle: 0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 9818400,
+                "start_ns": 8929600,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 10707200,
+                "start_ns": 9818400,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 11596100,
+                "start_ns": 10707200,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 12484900,
+                "start_ns": 11596100,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 13373600,
+                "start_ns": 12484900,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 14262500,
+                "start_ns": 13373600,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 15151300,
+                "start_ns": 14262500,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 16040100,
+                "start_ns": 15151300,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 16928800,
+                "start_ns": 16040100,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 17817700,
+                "start_ns": 16928800,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 18706500,
+                "start_ns": 17817700,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 19595300,
+                "start_ns": 18706500,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 20484100,
+                "start_ns": 19595300,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 21372800,
+                "start_ns": 20484100,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 22261700,
+                "start_ns": 21372800,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 23150400,
+                "start_ns": 22261700,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 16040100,
+                "start_ns": 8929600,
+                "text": "Address: 12"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 23150400,
+                "start_ns": 16040100,
+                "text": "Data: D6"
+              }
+            ],
+            "changed_field": 0,
+            "changed_field_decoded": false,
+            "changed_raw": 0,
+            "decoded_fields": [
+              214
+            ],
+            "decoder_image": "sha256:f9a63ea706ae7e3993d733a1b2642e48b3371cbe80f1da82596a267955a5f496",
+            "input_field": 214,
+            "input_raw": 214,
+            "negative": false,
+            "passed": true,
+            "requested_field_decoded": true
+          },
+          {
+            "annotation_count": 32,
+            "annotations": [
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 3596800,
+                "start_ns": 41600,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 4485700,
+                "start_ns": 3596800,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 5374400,
+                "start_ns": 4485700,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 6263200,
+                "start_ns": 5374400,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 7152000,
+                "start_ns": 6263200,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 8929600,
+                "start_ns": 7152000,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 3596800,
+                "start_ns": 41600,
+                "text": "Synchronisation"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 4485700,
+                "start_ns": 3596800,
+                "text": "Startbit"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 7152000,
+                "start_ns": 4485700,
+                "text": "Field: 0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 8929600,
+                "start_ns": 7152000,
+                "text": "Toggle: 0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 3596800,
+                "start_ns": 41600,
+                "text": "Synchronisation"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 4485700,
+                "start_ns": 3596800,
+                "text": "Startbit"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 7152000,
+                "start_ns": 4485700,
+                "text": "Field: 0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 8929600,
+                "start_ns": 7152000,
+                "text": "Toggle: 0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 9818400,
+                "start_ns": 8929600,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 10707200,
+                "start_ns": 9818400,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 11596100,
+                "start_ns": 10707200,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 12484900,
+                "start_ns": 11596100,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 13373600,
+                "start_ns": 12484900,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 14262500,
+                "start_ns": 13373600,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 15151300,
+                "start_ns": 14262500,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 16040000,
+                "start_ns": 15151300,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 16928900,
+                "start_ns": 16040000,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 17817700,
+                "start_ns": 16928900,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 18706500,
+                "start_ns": 17817700,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 19595200,
+                "start_ns": 18706500,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 20484000,
+                "start_ns": 19595200,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 21372900,
+                "start_ns": 20484000,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 22261700,
+                "start_ns": 21372900,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 23150500,
+                "start_ns": 22261700,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 16040000,
+                "start_ns": 8929600,
+                "text": "Address: 12"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 23150500,
+                "start_ns": 16040000,
+                "text": "Data: 5D"
+              }
+            ],
+            "changed_field": 0,
+            "changed_field_decoded": false,
+            "changed_raw": 0,
+            "decoded_fields": [
+              93
+            ],
+            "decoder_image": "sha256:f9a63ea706ae7e3993d733a1b2642e48b3371cbe80f1da82596a267955a5f496",
+            "input_field": 93,
+            "input_raw": 93,
+            "negative": false,
+            "passed": true,
+            "requested_field_decoded": true
+          },
+          {
+            "annotation_count": 0,
+            "annotations": [],
+            "changed_field": 0,
+            "changed_field_decoded": false,
+            "changed_raw": 0,
+            "decoded_fields": [],
+            "decoder_image": "sha256:f9a63ea706ae7e3993d733a1b2642e48b3371cbe80f1da82596a267955a5f496",
+            "input_field": 187,
+            "input_raw": 187,
+            "negative": true,
+            "passed": true,
+            "requested_field_decoded": false
+          },
+          {
+            "annotation_count": 32,
+            "annotations": [
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 3596800,
+                "start_ns": 41600,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 4485700,
+                "start_ns": 3596800,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 5374400,
+                "start_ns": 4485700,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 6263200,
+                "start_ns": 5374400,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 7152000,
+                "start_ns": 6263200,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 8929600,
+                "start_ns": 7152000,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 3596800,
+                "start_ns": 41600,
+                "text": "Synchronisation"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 4485700,
+                "start_ns": 3596800,
+                "text": "Startbit"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 7152000,
+                "start_ns": 4485700,
+                "text": "Field: 0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 8929600,
+                "start_ns": 7152000,
+                "text": "Toggle: 0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 3596800,
+                "start_ns": 41600,
+                "text": "Synchronisation"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 4485700,
+                "start_ns": 3596800,
+                "text": "Startbit"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 7152000,
+                "start_ns": 4485700,
+                "text": "Field: 0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 8929600,
+                "start_ns": 7152000,
+                "text": "Toggle: 0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 9818400,
+                "start_ns": 8929600,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 10707200,
+                "start_ns": 9818400,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 11596100,
+                "start_ns": 10707200,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 12484900,
+                "start_ns": 11596100,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 13373600,
+                "start_ns": 12484900,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 14262500,
+                "start_ns": 13373600,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 15151300,
+                "start_ns": 14262500,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 16040100,
+                "start_ns": 15151300,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 16928800,
+                "start_ns": 16040100,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 17817600,
+                "start_ns": 16928800,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 18706400,
+                "start_ns": 17817600,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 19595200,
+                "start_ns": 18706400,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 20484100,
+                "start_ns": 19595200,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 21372800,
+                "start_ns": 20484100,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 22261700,
+                "start_ns": 21372800,
+                "text": "0"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 23150500,
+                "start_ns": 22261700,
+                "text": "1"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 16040100,
+                "start_ns": 8929600,
+                "text": "Address: 12"
+              },
+              {
+                "decoder": "ir_rc6",
+                "end_ns": 23150500,
+                "start_ns": 16040100,
+                "text": "Data: F9"
+              }
+            ],
+            "changed_field": 0,
+            "changed_field_decoded": false,
+            "changed_raw": 0,
+            "decoded_fields": [
+              249
+            ],
+            "decoder_image": "sha256:f9a63ea706ae7e3993d733a1b2642e48b3371cbe80f1da82596a267955a5f496",
+            "input_field": 249,
+            "input_raw": 249,
+            "negative": false,
+            "passed": true,
+            "requested_field_decoded": true
+          }
+        ],
+        "wire_fields": [
+          {
+            "address": 18,
+            "command": 214,
+            "mode": 0,
+            "toggle": 0
+          },
+          {
+            "address": 18,
+            "command": 93,
+            "mode": 0,
+            "toggle": 0
+          },
+          {
+            "leader_only": true
+          },
+          {
+            "address": 18,
+            "command": 249,
+            "mode": 0,
+            "toggle": 0
+          }
+        ]
+      },
+      "outcome": "pass",
+      "simulation": {
+        "compile_receipt_sha256": "606b5bc0a72d40e2c141ff47b4065ac619d7652f4d71738496a768f9cd632e59",
+        "elapsed_wall_seconds": 3.604,
+        "end_cycle": 308257,
+        "frequency_hz": 50000000,
+        "image_sha256": "e1224b867614b2907a19403137194589e4d36e40263031e2da90cc751bb00232",
+        "model": "rtl",
+        "peer_events": 108,
+        "peer_sha256": "c742620165beb0664066d85e16b34618a95d83a3b26d893633b9ba9c97504e0d",
+        "pins_sha256": "e5602dbcc2a0fc3b914a94da0b357e35de86352149ec2e09de1f5c6a3ea1cf36",
+        "sdf": false,
+        "status": "capture-complete",
+        "trace_rows": 126,
+        "wall_limit_seconds": 1800,
+        "words": 189
+      }
+    }
+  },
+  "outcome": "pass",
+  "pin_traces_identical": true,
+  "role": "ir_rc6",
+  "words": 189
+}
