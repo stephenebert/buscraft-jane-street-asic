@@ -1,0 +1,78 @@
+{
+  "kind": "native",
+  "models": {
+    "gates": {
+      "execution_log": [
+        "verified_words=194 arms=1 engine=0"
+      ],
+      "outcome": "timeout",
+      "simulation": {
+        "compile_receipt_sha256": "606b5bc0a72d40e2c141ff47b4065ac619d7652f4d71738496a768f9cd632e59",
+        "elapsed_wall_seconds": 1800.325,
+        "image_sha256": "cdc81e3d4e8541347126c580f033945426339cd7e8716f5f4dbf92c67c4d0f29",
+        "model": "gates",
+        "peer_sha256": "3153c9c9b4c582c73ea48fed72409b5d9449341e68e80204a0f2a5586b976a9f",
+        "returncode": 124,
+        "status": "timeout",
+        "wall_limit_seconds": 1800
+      }
+    },
+    "rtl": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "backward frame omitted, late or unreleased",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "backward byte 14, expected 15",
+          "rejected": true
+        }
+      },
+      "execution_log": [
+        "verified_words=194 arms=1 engine=0",
+        "capture_complete cycles=13687538 status=21",
+        "/harness/pins_tb.sv:80: $finish called at 274086780002 (1ps)"
+      ],
+      "observed": {
+        "backward_replies": [
+          {
+            "byte": 20,
+            "start_ns": 45000150
+          },
+          {
+            "byte": 104,
+            "start_ns": 113332390
+          },
+          {
+            "byte": 230,
+            "start_ns": 249996870
+          }
+        ],
+        "decoded_forward_frames": 8,
+        "input_parser": "independent Manchester pin parser",
+        "unaddressed_query": "silent"
+      },
+      "outcome": "pass",
+      "simulation": {
+        "compile_receipt_sha256": "606b5bc0a72d40e2c141ff47b4065ac619d7652f4d71738496a768f9cd632e59",
+        "elapsed_wall_seconds": 109.831,
+        "end_cycle": 13687538,
+        "frequency_hz": 50000000,
+        "image_sha256": "cdc81e3d4e8541347126c580f033945426339cd7e8716f5f4dbf92c67c4d0f29",
+        "model": "rtl",
+        "peer_events": 226,
+        "peer_sha256": "3153c9c9b4c582c73ea48fed72409b5d9449341e68e80204a0f2a5586b976a9f",
+        "pins_sha256": "c810e931e0ff7be8922d4239fa95ca092769615cd4ac0223233ac75bbd7f310f",
+        "sdf": false,
+        "status": "capture-complete",
+        "trace_rows": 270,
+        "wall_limit_seconds": 1800,
+        "words": 194
+      }
+    }
+  },
+  "outcome": "did not pass",
+  "pin_traces_identical": false,
+  "role": "dali",
+  "words": 194
+}
