@@ -1,0 +1,50 @@
+id	decision	evidence_before_trial	source_in_tested_checkout
+ac97	enter-native	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task is a participating endpoint with request-dependent wire reply.	experiments/build7/census/ac97.py
+am230x	enter-report	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task requires receipt of a native field from the peer and diagnostic output.	experiments/build7/census/am230x.py
+aud	too-wide	Six simultaneous AUD signals; prepared two-engine output exists.	experiments/build7/census/wide/PLAN.md
+avr_pdi	enter-native	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task is a participating endpoint with request-dependent wire reply.	experiments/build7/census/avr_pdi.py
+can	previous-reception	Already acknowledged valid varying requests, suppressed bad CRC, computed replies and recovered on this chip.	experiments/build7/socketcan/README.md
+cec	enter-native	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task is a participating endpoint with request-dependent wire reply.	experiments/build7/census/cec.py
+dali	enter-native	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task is a participating endpoint with request-dependent wire reply.	experiments/build7/census/dali.py
+dcf77	enter-report	Previous unscored accelerated transmission of two preassembled minutes. New role receives minute data.	experiments/build7/census/dcf77.py
+dmx512	enter-report	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task requires receipt of a native field from the peer and diagnostic output.	experiments/build7/census/dmx512.py
+dsi	enter-report	Previous supplementary prepared transmitter outside the 30-role draw. New task requires receipt of a native field from the peer and diagnostic output.	experiments/build7/census/dsi.py
+em4100	enter-report	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task requires receipt of a native field from the peer and diagnostic output.	experiments/build7/census/em4100.py
+em4305	enter-native	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task is a participating endpoint with request-dependent wire reply.	experiments/build7/census/em4305.py
+flexray	enter-native	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task is a participating endpoint with request-dependent wire reply.	experiments/build7/census/flexray.py
+i2c	previous-reception	Previously received two data bytes and returned their computed CRC through the native bus in a blind draw.	experiments/build7/reactive/README.md
+i2s	previous-reception	Previously received left-slot samples on real simulated input pins, diagnosed malformed slots, returned decoded samples on diagnostic pin and recovered.	experiments/build7/census/isolation/PLAN.md
+iec	enter-native	Previous supplementary prepared transmitter outside the 30-role draw. New task is a participating endpoint with request-dependent wire reply.	experiments/build7/census/iec.py
+ir_nec	enter-report	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task requires receipt of a native field from the peer and diagnostic output.	experiments/build7/census/ir_nec.py
+ir_rc5	enter-report	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task requires receipt of a native field from the peer and diagnostic output.	experiments/build7/census/ir_rc5.py
+ir_rc6	enter-report	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task requires receipt of a native field from the peer and diagnostic output.	experiments/build7/census/ir_rc6.py
+jtag	enter-native	JTAG controller drove a fixture TAP and read the fixture ID and BYPASS. Older census also transmitted both sides. New role is the TAP target.	experiments/jtag_flex/README.md
+lpc	too-wide	Six simultaneous LFRAME, LCLK and LAD0..3 signals; prepared two-engine composite exists.	experiments/build7/census/wide/PLAN.md
+maple_bus	enter-native	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task is a participating endpoint with request-dependent wire reply.	experiments/build7/census/maple_bus.py
+mdio	previous-reception	Previously performed native PHY register writes, reads and derived replies in a blind draw.	experiments/build7/reactive/README.md
+microwire	enter-native	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task is a participating endpoint with request-dependent wire reply.	experiments/build7/census/microwire.py
+miller	enter-report	Previous supplementary prepared transmitter outside the 30-role draw. New task requires receipt of a native field from the peer and diagnostic output.	experiments/build7/census/miller.py
+morse	enter-report	Previous supplementary prepared transmitter outside the 30-role draw. New task requires receipt of a native field from the peer and diagnostic output.	experiments/build7/census/morse.py
+onewire_link	enter-native	Prior model and composite single-wire reset, synthetic presence and write-slot playback. New task is a native stateful scratchpad endpoint.	experiments/build7/census/onewire_link.py
+ook	enter-report	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task requires receipt of a native field from the peer and diagnostic output.	experiments/build7/census/ook.py
+ps2	enter-native	Earlier device-to-host key transmitter including inhibition. New input is host-to-device keyboard commands, with native device replies.	experiments/postfreeze_protocols/README.md
+pwm	enter-report	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task requires receipt of a native field from the peer and diagnostic output.	experiments/build7/census/pwm.py
+qi	enter-report	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task requires receipt of a native field from the peer and diagnostic output.	experiments/build7/census/qi.py
+rc_encode	enter-report	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task requires receipt of a native field from the peer and diagnostic output.	experiments/build7/census/rc_encode.py
+rgb_led_ws281x	enter-report	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task requires receipt of a native field from the peer and diagnostic output.	experiments/build7/census/rgb_led_ws281x.py
+sda2506	enter-native	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task is a participating endpoint with request-dependent wire reply.	experiments/build7/census/sda2506.py
+sdcard_sd	previous-reception	Previously validated incoming native CMD8 and returned the requested byte with computed checksums in a blind draw.	experiments/build7/reactive/README.md
+seven_segment	too-wide	Seven simultaneous segment inputs before adding a report pad; prior prepared two-engine output.	experiments/build7/census/wide/PLAN.md
+spdif	enter-report	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task requires receipt of a native field from the peer and diagnostic output.	experiments/build7/census/spdif.py
+spi	previous-reception	Already received SPI target requests, computed increment and CRC-8 replies, and tested recovery.	docs/serial-timing.md
+st7735	enter-native	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task is a participating endpoint with request-dependent wire reply.	experiments/build7/census/st7735.py
+stepper_motor	enter-report	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task requires receipt of a native field from the peer and diagnostic output.	experiments/build7/census/stepper_motor.py
+swd	enter-native	Previous debugger/target behavioral models and composite pin playback; SWD candidate in prior reactive pool went undrawn. New task places a live RAM-access-port target on the chip.	docs/archive/notes/transaction-breakpoint-swd.md
+swim	enter-native	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task is a participating endpoint with request-dependent wire reply.	experiments/build7/census/swim.py
+t55xx	enter-native	Previous supplementary prepared transmitter outside the 30-role draw. New task is a participating endpoint with request-dependent wire reply.	experiments/build7/census/t55xx.py
+tdm_audio	enter-report	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task requires receipt of a native field from the peer and diagnostic output.	experiments/build7/census/tdm_audio.py
+tlc5620	enter-report	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task requires receipt of a native field from the peer and diagnostic output.	experiments/build7/census/tlc5620.py
+uart	previous-reception	Previously received live asynchronous bytes with valid and invalid stops across full-duplex and computed-response studies.	experiments/build7/spi_uart/README.md
+usb_power_delivery	enter-native	Previous prepared and subsequently live-fed transmitter from the 30-role draw. New task is a participating endpoint with request-dependent wire reply.	experiments/build7/census/usb_power_delivery.py
+usb_signalling	previous-reception	Previously parsed live endpoint packets, validated host input and drove native control endpoint responses.	experiments/build7/usb_device/README.md
+wiegand	enter-report	Earlier native 26-bit Wiegand sender and replay. New direction is reader reception of peer-generated pulses.	docs/postfreeze-protocol-plan.md
