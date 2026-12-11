@@ -1,0 +1,137 @@
+{
+  "kind": "native",
+  "models": {
+    "gates": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "missing or mistimed first word",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "decoded block word 000000a7, expected 000000a6",
+          "rejected": true
+        }
+      },
+      "execution_log": [
+        "verified_words=179 arms=1 engine=0",
+        "capture_complete cycles=2607633 status=20",
+        "/harness/pins_tb.sv:80: $finish called at 52463180002 (1ps)"
+      ],
+      "observed": {
+        "blocks": [
+          {
+            "block": 2,
+            "mode": "direct",
+            "start_ns": 3209110,
+            "word": 167
+          },
+          {
+            "block": 4,
+            "mode": "direct",
+            "start_ns": 16457150,
+            "word": 161
+          },
+          {
+            "block": 1,
+            "mode": "regular",
+            "start_ns": 28585070,
+            "word": 0
+          },
+          {
+            "block": 3,
+            "mode": "direct",
+            "start_ns": 42089150,
+            "word": 166
+          }
+        ],
+        "input_parser": "independent gap/field separation parser",
+        "response_parser": "independent sampled Manchester word"
+      },
+      "outcome": "pass",
+      "simulation": {
+        "compile_receipt_sha256": "606b5bc0a72d40e2c141ff47b4065ac619d7652f4d71738496a768f9cd632e59",
+        "elapsed_wall_seconds": 935.424,
+        "end_cycle": 2607633,
+        "frequency_hz": 50000000,
+        "image_sha256": "720ba97843a0b0f6177a38851381198e9c52bc2c49f3a84d6760b44f96ed51b5",
+        "model": "gates",
+        "peer_events": 52,
+        "peer_sha256": "c6c363ebfdaf027bec50e994a3a803252af1fbfdd1aab8d88773080456a449e4",
+        "pins_sha256": "8d4a582fd9dcd88468e53e37276cdf0d615c8ecdd7dda295923f1bedbc9c6d30",
+        "sdf": false,
+        "status": "capture-complete",
+        "trace_rows": 302,
+        "wall_limit_seconds": 1800,
+        "words": 179
+      }
+    },
+    "rtl": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "missing or mistimed first word",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "decoded block word 000000a7, expected 000000a6",
+          "rejected": true
+        }
+      },
+      "execution_log": [
+        "verified_words=179 arms=1 engine=0",
+        "capture_complete cycles=2607633 status=20",
+        "/harness/pins_tb.sv:80: $finish called at 52463180002 (1ps)"
+      ],
+      "observed": {
+        "blocks": [
+          {
+            "block": 2,
+            "mode": "direct",
+            "start_ns": 3209110,
+            "word": 167
+          },
+          {
+            "block": 4,
+            "mode": "direct",
+            "start_ns": 16457150,
+            "word": 161
+          },
+          {
+            "block": 1,
+            "mode": "regular",
+            "start_ns": 28585070,
+            "word": 0
+          },
+          {
+            "block": 3,
+            "mode": "direct",
+            "start_ns": 42089150,
+            "word": 166
+          }
+        ],
+        "input_parser": "independent gap/field separation parser",
+        "response_parser": "independent sampled Manchester word"
+      },
+      "outcome": "pass",
+      "simulation": {
+        "compile_receipt_sha256": "606b5bc0a72d40e2c141ff47b4065ac619d7652f4d71738496a768f9cd632e59",
+        "elapsed_wall_seconds": 24.477,
+        "end_cycle": 2607633,
+        "frequency_hz": 50000000,
+        "image_sha256": "720ba97843a0b0f6177a38851381198e9c52bc2c49f3a84d6760b44f96ed51b5",
+        "model": "rtl",
+        "peer_events": 52,
+        "peer_sha256": "c6c363ebfdaf027bec50e994a3a803252af1fbfdd1aab8d88773080456a449e4",
+        "pins_sha256": "8d4a582fd9dcd88468e53e37276cdf0d615c8ecdd7dda295923f1bedbc9c6d30",
+        "sdf": false,
+        "status": "capture-complete",
+        "trace_rows": 302,
+        "wall_limit_seconds": 1800,
+        "words": 179
+      }
+    }
+  },
+  "outcome": "pass",
+  "pin_traces_identical": true,
+  "role": "t55xx",
+  "words": 179
+}
