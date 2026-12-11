@@ -1,0 +1,11 @@
+# 1-Wire scratchpad endpoint
+
+Dedicate pad 0 to standard-speed DQ. Idle is a passive high. Sink zeros by enabling a low output, and release the pad for ones and idle. All other pads stay undriven. The peer is an externally powered, single-device 1-Wire bus master. The engine supplies the DS18B20 endpoint responses. Times below are physical simulated times, with 50 instruction clocks per microsecond.
+
+Each of the four transactions contains two resets. For each reset the master sinks DQ for 480 µs, then releases for 500 µs before starting the command. Emit one presence pulse starting 15–60 µs after release, low for 60–240 µs. Slots are 70 µs apart. For a master write the low time is either 6 µs (one) or 60 µs (zero). Bytes and CRC go least-significant bit first.
+
+1. After the first presence the master writes CC 4E, then TH, 00 and 7F. At the third transaction only, a bus reset immediately replaces the entire three-byte data field. That reset starts the subsequent read. It preserves the last TH.
+2. After the second presence the master writes CC BE. It then provides exactly 72 read slots. It drives low for 6 µs at the start of each and samples DQ at 14 µs. For a zero, begin one low pulse at or after host release, cover the sample and release by 69 µs; for a one leave DQ released. No low output is permitted outside native read and presence windows.
+3. Return 50 05 TH 00 7F FF 0C 10 followed by Dallas CRC-8 over those eight bytes. Use initial zero and the reflected polynomial 8C for the LSB-first update. These are scratchpad bytes at the device pins; there is no diagnostic line. Between the last read slot and the next reset the peer adds 100 µs.
+
+The two good writes, aborted write and final good write all occur in one session. The third read must match the second. The phase changes the initial idle, and the good TH bytes change between public and hidden sessions. The peer supplies all clocks and read strobes. The simulation is at the digital pin interface with a virtual pull-up and no analog supply, temperature conversion, parasitic power or EEPROM copy operation. Timing and scratchpad commands appear in the [DS18B20 datasheet, pp. 11–18](https://www.analog.com/media/en/technical-documentation/data-sheets/DS18B20.pdf).
