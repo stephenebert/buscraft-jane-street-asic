@@ -1,0 +1,33 @@
+# Source and firmware audit
+
+All eight hand-ins rebuilt byte-for-byte from commit `f1373b4db36209f715ed2d9dea4c968f5319dc43`. Each assembly ran in its own empty temporary directory with only the hand-in, the two frozen assembler modules, and the report helper. Each image passed the production 50 MHz, 16-bit instruction validator. The saved sources read the pins at runtime. None read a data file at assembly, use the example as a reply table, select answers by transaction number, or suppress a reply by counting to the third transaction.
+
+The table records source inspection, separate from any simulation outcome. “Recovery” describes a path in the assembly. The hidden receiver tests grade actual captures.
+
+| Role | Words | Where the reply comes from | Rejection, recovery and limits |
+| --- | ---: | --- | --- |
+| AM230x | 375 | Measures pulse widths on the sensor line, shifts in five bytes, sums the four data bytes and compares the transmitted checksum. Reports the stored humidity low byte. | The missing sensor response times out and returns to host-start qualification. Firmware checks three constant sensor fields. The registered malformed input removes the sensor response entirely, so that case cannot establish checksum-fault rejection by observation. |
+| DCF77 | 254 | Classifies each received high pulse, accumulates decimal minute weights, checks minute BCD bounds, toggles and checks parity at the ends of all three parity groups and reports the minute after the closing marker. | Any detected group-parity mismatch enters a quiet-line resynchronization loop. Only minute parity was deliberately corrupted. Fixed control bits and accelerated minute timing are part of this profile. The firmware does not validate the full civil calendar. |
+| RC-6 | 189 | Synchronizes to the demodulated leader and checks the start, mode, toggle and address. For each command bit it verifies complementary Manchester halves, reads the second half from the pad and reports the eight captured bits. | An incomplete leader or failed check returns to the leader search. Centers are predicted from the first falling edge for one fixed mode/address/rate. |
+| Microwire | 69 | Receives opcode, address and write data on DI at SK edges. Commits the completed write on CS release. On read, drives the stored byte MSB first on DO. | Every payload clock wait checks CS. Losing selection partway through a byte bypasses the commit. This is one preset write-enabled address. |
+| DALI | 194 | Checks Manchester halves and stop high. Address A3h stores the received byte in DTR0. Only query 98h at address 01h clocks the stored byte back with native open-drain signaling. | A query for address 03h returns to listening without changing DTR0. The tested later good query follows a new DTR0 load. It does not test an immediate reread of the old value. Fixed-rate, single-address control-gear profile. |
+| ATA5577C | 179 | Distinguishes reader-field pulse widths, captures the six-bit direct-access command, recognizes five allowed block addresses and derives the low return byte from the received address by XOR. Drives a 32-bit Manchester word with 24 leading zero bits. | Detects a timed-out fourth bit after prefix 100 and selects the fixed regular-read block. A new field gap returns the engine to downlink detection. A five-block synthetic mapping and a fixed digital envelope are the scope. |
+| 1-Wire | 348 | Samples incoming bytes, recognizes Skip ROM plus the write/read scratchpad commands, stores the received TH and computes reflected Dallas CRC-8. Reads shift the stored TH and CRC alongside seven fixed bytes. | A long low pulses the reset handling path. Candidate TH and CRC commit only after TL and configuration both match the profile. The tested reset happens before the first TH data bit. |
+| SWD | 245 | Samples request headers, stages four received data bytes and verifies parity before writing TAR. AP-read TAR advances the posted value; DP-read RDBUFF sends it with parity. DPIDR is fixed fixture identification data. | Unsupported or parity-bad headers enter a line-reset search without acknowledging or committing a write. This covers one MEM-AP, a limited DP register set and one established SWD session. TAR contents are tested; memory behind the address is outside the fixture. |
+
+## Lock, kits and timing
+
+* The private remote's branch activity records the first publication of the four pre-author capsule commits at 22:25:31, 22:26:23, 22:26:42 and 22:27:01 UTC on December 11. For each role that server time precedes its locally recorded dispatch. The hand-ins took 80.33–177.56 seconds of wall time after dispatch. The final hand-in completed at 22:30:02.244 UTC. GitHub records creation of the firmware-lock branch at 22:30:13 UTC. These establish the project chronology available under private registration. Dispatch and completion times come from local receipts.
+* All 13 kit items per role match the expected fingerprints. The local public-practice RTL executable independently hashes to `127d3537647b576eaa3916a60513ead3b3b0371e4cb8c039de13424c23a1dab9`, matching both the public fixture build receipt and each author's kit. The firmware-source, image and explanation hashes also match all eight hand-in receipts.
+* Each role's own grader, relevant shared protocol modules, diagnostic grade, pin-level testbench and public role sheet match between its first pre-author seal and the hand-in lock. After Microwire dispatch, a shared runner change added failure-status and input/image/capture hash checks. Its role-specific parser, timing windows and response criteria stayed byte-identical. No hidden data or results were consulted for this audit.
+* The fault is always third. Reading the source is important when interpreting the pin tests: the programs' counters count bits, slots or protocol symbols. None uses a transaction index to supply a response or ignore a fault. A single registered packet profile does not establish general device conformance.
+
+## Reproduce the assembly checks
+
+The repository must contain the lock commit and the frozen assembler commit. Python 3.11 or later and Git suffice. The audit uses the saved GitHub server activity times, reads the tagged Git objects directly and writes only standard output plus its temporary assembly directories.
+
+```sh
+python3 -B audit.py /path/to/private/checkout > fresh-results.json
+```
+
+[Machine-readable results](results.json) contain separate source and image hashes, word counts, per-role capsule and dispatch times, and the files checked at both seals. [Activity timestamps](server-times.json) record the associated private GitHub activity IDs.

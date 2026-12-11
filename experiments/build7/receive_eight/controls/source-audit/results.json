@@ -1,0 +1,198 @@
+{
+  "registration_commit": "8226036b5b04c45dee9223e47f07a566e8d9f24c",
+  "firmware_lock": "f1373b4db36209f715ed2d9dea4c968f5319dc43",
+  "firmware_lock_server_time_utc": "2026-12-11T22:30:13Z",
+  "assembler_commit": "6aab3762c7d17232af6811847586acd8e22bee58",
+  "python": "3.13.5",
+  "roles": {
+    "microwire": {
+      "words": 69,
+      "image_sha256": "9f5876c7b73c399fb2ba4724d67017ae231678d03f928692875bf70d92a2e6cc",
+      "firmware_sha256": "8dddf72b9ce01243092500004218c6d512af66eb43cf4423a342a35b5d7cf26e",
+      "identical_hex": true,
+      "kit_files_matched": 13,
+      "source_imports": [
+        "tools"
+      ],
+      "peer_and_scorer_same_at_lock": [
+        "experiments/build7/receive_eight/grade.py",
+        "experiments/build7/receive_eight/profiles/microwire.md",
+        "experiments/build7/receive_eight/fixture/pins_tb.sv",
+        "experiments/build7/receive_eight/profiles/microwire.py"
+      ],
+      "seal_commit": "ab77df7bc5814efc4628b554593a53ffe6c28b2f",
+      "seal_server_time_utc": "2026-12-11T22:25:31Z",
+      "dispatched_utc": "2026-12-11T22:25:32.270501+00:00",
+      "finished_utc": "2026-12-11T22:26:52.606270+00:00",
+      "seconds": 80.33
+    },
+    "am230x": {
+      "words": 375,
+      "image_sha256": "7cfd220a203cc98974ba6af31da9bf28f7f919e776ac779e5c2318bddfffb054",
+      "firmware_sha256": "d6e65b4cd022deab08d663fd2aab3ebd099943594cbf5655c74bae4d54c3e317",
+      "identical_hex": true,
+      "kit_files_matched": 13,
+      "source_imports": [
+        "report",
+        "tools"
+      ],
+      "peer_and_scorer_same_at_lock": [
+        "experiments/build7/receive_eight/grade.py",
+        "experiments/build7/receive_eight/profiles/am230x.md",
+        "experiments/build7/receive_eight/fixture/pins_tb.sv",
+        "experiments/build7/receive_eight/profiles/am230x.py",
+        "experiments/build7/receive_eight/profiles/catalog_peer.py",
+        "experiments/build7/receive_eight/profiles/report_case.py",
+        "experiments/build7/receive_eight/profiles/report_session.py",
+        "experiments/build7/receive_eight/profiles/report_wire.py"
+      ],
+      "seal_commit": "7bddca48de1665d79f5253be5f449dd731087ddd",
+      "seal_server_time_utc": "2026-12-11T22:26:23Z",
+      "dispatched_utc": "2026-12-11T22:26:34.181124+00:00",
+      "finished_utc": "2026-12-11T22:28:23.999353+00:00",
+      "seconds": 109.82
+    },
+    "ir_rc6": {
+      "words": 189,
+      "image_sha256": "e1224b867614b2907a19403137194589e4d36e40263031e2da90cc751bb00232",
+      "firmware_sha256": "8a13a3e9c8cee1fb17c4b30dada2cfe165b48da6dee72153afd457f61cc93c40",
+      "identical_hex": true,
+      "kit_files_matched": 13,
+      "source_imports": [
+        "report",
+        "tools"
+      ],
+      "peer_and_scorer_same_at_lock": [
+        "experiments/build7/receive_eight/grade.py",
+        "experiments/build7/receive_eight/profiles/ir_rc6.md",
+        "experiments/build7/receive_eight/fixture/pins_tb.sv",
+        "experiments/build7/receive_eight/profiles/ir_rc6.py",
+        "experiments/build7/receive_eight/profiles/catalog_peer.py",
+        "experiments/build7/receive_eight/profiles/report_case.py",
+        "experiments/build7/receive_eight/profiles/report_session.py",
+        "experiments/build7/receive_eight/profiles/report_wire.py"
+      ],
+      "seal_commit": "7bddca48de1665d79f5253be5f449dd731087ddd",
+      "seal_server_time_utc": "2026-12-11T22:26:23Z",
+      "dispatched_utc": "2026-12-11T22:26:34.178194+00:00",
+      "finished_utc": "2026-12-11T22:27:59.650540+00:00",
+      "seconds": 85.47
+    },
+    "dcf77": {
+      "words": 254,
+      "image_sha256": "a962e77d0302de88e2f7789508fc0ff97036577cd9487f614aa42b20dee41373",
+      "firmware_sha256": "4bb5aadec730cd898659126356b4c71eab5662abc01a919b3a60598fc577fbaf",
+      "identical_hex": true,
+      "kit_files_matched": 13,
+      "source_imports": [
+        "report",
+        "tools"
+      ],
+      "peer_and_scorer_same_at_lock": [
+        "experiments/build7/receive_eight/grade.py",
+        "experiments/build7/receive_eight/profiles/dcf77.md",
+        "experiments/build7/receive_eight/fixture/pins_tb.sv",
+        "experiments/build7/receive_eight/profiles/dcf77.py",
+        "experiments/build7/receive_eight/profiles/catalog_peer.py",
+        "experiments/build7/receive_eight/profiles/report_case.py",
+        "experiments/build7/receive_eight/profiles/report_session.py",
+        "experiments/build7/receive_eight/profiles/report_wire.py"
+      ],
+      "seal_commit": "7bddca48de1665d79f5253be5f449dd731087ddd",
+      "seal_server_time_utc": "2026-12-11T22:26:23Z",
+      "dispatched_utc": "2026-12-11T22:26:34.178300+00:00",
+      "finished_utc": "2026-12-11T22:29:02.396985+00:00",
+      "seconds": 148.22
+    },
+    "dali": {
+      "words": 194,
+      "image_sha256": "cdc81e3d4e8541347126c580f033945426339cd7e8716f5f4dbf92c67c4d0f29",
+      "firmware_sha256": "555034a5c3ecbedca1c7b01cb0d2a3d70b7f6a5e08f4b28909eca657ead1c4db",
+      "identical_hex": true,
+      "kit_files_matched": 13,
+      "source_imports": [
+        "tools"
+      ],
+      "peer_and_scorer_same_at_lock": [
+        "experiments/build7/receive_eight/grade.py",
+        "experiments/build7/receive_eight/profiles/dali.md",
+        "experiments/build7/receive_eight/fixture/pins_tb.sv",
+        "experiments/build7/receive_eight/profiles/dali.py",
+        "experiments/build7/receive_eight/profiles/native_peer.py"
+      ],
+      "seal_commit": "09029ac79409aca2f41b7baabc87ca7ba1960c63",
+      "seal_server_time_utc": "2026-12-11T22:26:42Z",
+      "dispatched_utc": "2026-12-11T22:26:44.977165+00:00",
+      "finished_utc": "2026-12-11T22:29:13.798786+00:00",
+      "seconds": 148.82
+    },
+    "t55xx": {
+      "words": 179,
+      "image_sha256": "720ba97843a0b0f6177a38851381198e9c52bc2c49f3a84d6760b44f96ed51b5",
+      "firmware_sha256": "b0dac3cb4ae440a8969bbbbb69c0304298975c9afc3e7fdfbdcb721b793d19f2",
+      "identical_hex": true,
+      "kit_files_matched": 13,
+      "source_imports": [
+        "tools"
+      ],
+      "peer_and_scorer_same_at_lock": [
+        "experiments/build7/receive_eight/grade.py",
+        "experiments/build7/receive_eight/profiles/t55xx.md",
+        "experiments/build7/receive_eight/fixture/pins_tb.sv",
+        "experiments/build7/receive_eight/profiles/t55xx.py",
+        "experiments/build7/receive_eight/profiles/native_peer.py"
+      ],
+      "seal_commit": "09029ac79409aca2f41b7baabc87ca7ba1960c63",
+      "seal_server_time_utc": "2026-12-11T22:26:42Z",
+      "dispatched_utc": "2026-12-11T22:26:44.977157+00:00",
+      "finished_utc": "2026-12-11T22:28:48.158453+00:00",
+      "seconds": 123.18
+    },
+    "onewire_link": {
+      "words": 348,
+      "image_sha256": "8c571bf015b527142367422f4386d6226bba82e9579f7d6c4f451c6431c9a534",
+      "firmware_sha256": "73bd9655e65311566bfb3546d5d42f96d9609eab02c2de9c7f8898e30a19e3a6",
+      "identical_hex": true,
+      "kit_files_matched": 13,
+      "source_imports": [
+        "tools"
+      ],
+      "peer_and_scorer_same_at_lock": [
+        "experiments/build7/receive_eight/grade.py",
+        "experiments/build7/receive_eight/profiles/onewire_link.md",
+        "experiments/build7/receive_eight/fixture/pins_tb.sv",
+        "experiments/build7/receive_eight/profiles/onewire_link.py",
+        "experiments/build7/receive_eight/profiles/native_peer.py",
+        "experiments/build7/receive_eight/profiles/native_trace_support.py"
+      ],
+      "seal_commit": "71c2ccb506861e10a2b1f71a104d1bb4a3c9664e",
+      "seal_server_time_utc": "2026-12-11T22:27:01Z",
+      "dispatched_utc": "2026-12-11T22:27:04.685902+00:00",
+      "finished_utc": "2026-12-11T22:29:34.878718+00:00",
+      "seconds": 150.19
+    },
+    "swd": {
+      "words": 245,
+      "image_sha256": "6c356c04c4eb7c35733255801da48c6df520879f627f414982aee735e3639539",
+      "firmware_sha256": "d9bf97b11b98d1d143a036241b4edb8f2af52f5bc4d3b134c5bb851e1646668d",
+      "identical_hex": true,
+      "kit_files_matched": 13,
+      "source_imports": [
+        "tools"
+      ],
+      "peer_and_scorer_same_at_lock": [
+        "experiments/build7/receive_eight/grade.py",
+        "experiments/build7/receive_eight/profiles/swd.md",
+        "experiments/build7/receive_eight/fixture/pins_tb.sv",
+        "experiments/build7/receive_eight/profiles/swd.py",
+        "experiments/build7/receive_eight/profiles/native_peer.py",
+        "experiments/build7/receive_eight/profiles/native_trace_support.py"
+      ],
+      "seal_commit": "71c2ccb506861e10a2b1f71a104d1bb4a3c9664e",
+      "seal_server_time_utc": "2026-12-11T22:27:01Z",
+      "dispatched_utc": "2026-12-11T22:27:04.686276+00:00",
+      "finished_utc": "2026-12-11T22:30:02.244034+00:00",
+      "seconds": 177.56
+    }
+  }
+}
