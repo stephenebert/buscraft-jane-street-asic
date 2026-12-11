@@ -71,6 +71,8 @@ For a fault on the simulated chip, see [what reached Linux over SocketCAN](../ex
 
 ## How to check the protocol draws
 
+**7 of 8 roles passed the preregistered receive-and-respond trial.** A beacon picked eight roles from 38 candidates. Eight fresh AI coding sessions wrote one program each before a second draw supplied the test inputs. All eight programs passed on RTL. Within the 30-minute wall-time limit on the routed-gate simulator, four programs replied on the protocol bus and three reported a decoded value on a separate pin. DALI timed out. Its separate 54-minute replay on the same netlist passed, with all 270 pin records matching RTL. [Scorecard and replay instructions](https://github.com/stephenebert/buscraft-asic/blob/0bb9f210380c25227e7efaac57ef1e2ea5d638b9/experiments/build7/receive_eight/README.md)
+
 The [three-role draw](../experiments/build7/blind/beacon.json) and [30-role draw](../experiments/build7/census/beacon.json) each include a private GitHub branch event and two copies of the public beacon response. The archived event gives the registration time. The signed public rounds supply the random values needed to reproduce both selections offline. Checking that the bundled plans match the files in those two registered commits requires access to the earlier private repository.
 
 For the transmitter draw, 49 catalogue entries passed the initial screen and 35 met the [registered selection rules](../experiments/build7/census/PLAN.md#eligible-roles-and-selection). The beacon selected 30, and all 30 sent the assigned messages. A [later check on the same recordings](../experiments/build7/census/README.md#check-the-payload-fields) verifies which byte carries the humidity value and which audio slot carries the sample.
