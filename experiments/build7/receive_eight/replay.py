@@ -7,7 +7,8 @@ import subprocess
 import sys
 from tempfile import TemporaryDirectory
 
-from .run import HERE, dump, grade, make, roles
+from .run import HERE, dump, grade, make, roles, profile
+from .grade import read_trace
 
 
 def compare_capture(receipt, directory, image, peer):
@@ -19,6 +20,33 @@ def compare_capture(receipt, directory, image, peer):
         for key,path in (("pins_sha256",directory/"pins.csv"),):
             if rec[key]!=sha256(path.read_bytes()).hexdigest():
                 raise ValueError(f"wrong trace hash in {receipt}")
+
+
+def check_extended_dali(directory):
+    """Check the extra captured trace without changing the primary verdict."""
+    extra = HERE / "supplement/dali"
+    if not (extra / "supplement.json").is_file():
+        return
+    rec = json.loads((extra / "supplement.json").read_text())
+    if rec.get("primary_trial") is not False or rec.get("reset_alias") is not False:
+        raise ValueError("unexpected extended replay configuration")
+    if rec.get("status") != "capture-complete":
+        print("DALI extended:", rec.get("status"), flush=True)
+        return
+    pins = (extra / "pins.csv").read_bytes()
+    if sha256(pins).hexdigest() != rec["pins_sha256"] or pins != (directory / "rtl/pins.csv").read_bytes():
+        raise ValueError("extended DALI pins differ from the stored receipt or RTL")
+    meta = json.loads((directory / "expect.json").read_text())["metadata"]
+    rows = read_trace(extra / "pins.csv")
+    mod = profile("dali")
+    mod.check(rows, meta)
+    for trace, expectation in ((rows, mod.wrong(meta)), ([(t,h,d,h,0,0) for t,h,d,p,o,v in rows], meta)):
+        try:
+            mod.check(trace, expectation)
+        except (ValueError, AssertionError):
+            continue
+        raise ValueError("extended DALI checker accepted corrupted data")
+    print("DALI extended: passed; full trace matches RTL", flush=True)
 
 
 def main():
@@ -59,6 +87,8 @@ def main():
                 if verdict!=recorded:
                     raise ValueError(f"{role}: independent regrade differs")
             print(role,verdict["outcome"],flush=True)
+            if not args.simulate_to and role=="dali":
+                check_extended_dali(old)
 
 
 if __name__=="__main__":

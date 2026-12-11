@@ -1,0 +1,59 @@
+{
+  "binding": {
+    "grader_sha256": "4b2e035f56611ba984679b3021e960fb967fa55f673ef4cacbdf84ed017d3197",
+    "lock_commit": "f1373b4db36209f715ed2d9dea4c968f5319dc43",
+    "second_beacon_round": 34741647
+  },
+  "clock_hz": 50000000,
+  "compile_receipt_sha256": "f95b968643a30ba2aa9ecd1970b15ae26b19414ae02f9bcbec3a3af343a11177",
+  "elapsed_wall_seconds": 3243.046,
+  "end_cycle": 13687538,
+  "finished_utc": "2026-12-11T23:25:54.574296+00:00",
+  "four_state": true,
+  "image_sha256": "cdc81e3d4e8541347126c580f033945426339cd7e8716f5f4dbf92c67c4d0f29",
+  "model": "gates",
+  "negative_controls": {
+    "changed_expected": {
+      "reason": "backward byte 14, expected 15",
+      "rejected": true
+    },
+    "missing_response": {
+      "reason": "backward frame omitted, late or unreleased",
+      "rejected": true
+    }
+  },
+  "netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "observations": {
+    "backward_replies": [
+      {
+        "byte": 20,
+        "start_ns": 45000150
+      },
+      {
+        "byte": 104,
+        "start_ns": 113332390
+      },
+      {
+        "byte": 230,
+        "start_ns": 249996870
+      }
+    ],
+    "decoded_forward_frames": 8,
+    "input_parser": "independent Manchester pin parser",
+    "unaddressed_query": "silent"
+  },
+  "peer_sha256": "3153c9c9b4c582c73ea48fed72409b5d9449341e68e80204a0f2a5586b976a9f",
+  "pins_sha256": "c810e931e0ff7be8922d4239fa95ca092769615cd4ac0223233ac75bbd7f310f",
+  "primary_trial": false,
+  "reset_alias": false,
+  "rows": 270,
+  "rtl_pins_identical": true,
+  "sdf": false,
+  "started_utc": "2026-12-11T22:31:51.488460+00:00",
+  "status": "capture-complete",
+  "supplementary": true,
+  "supplementary_verdict": "passed",
+  "upload_verified": true,
+  "wall_limit_seconds": 10800,
+  "words": 194
+}
