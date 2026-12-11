@@ -1,0 +1,9 @@
+# DALI short-address-0 control gear
+
+Pin 0 is the idle-high DALI bus. Pull it low by driving zero and asserting output enable, and release it for a high. Pins 1 through 3 remain inputs. The simulation uses the bus polarity before an inverting optical isolator. A one has a low first half and high second half. Bits are most significant first. The fixture approximates a half-bit with 20,833 chip clocks (416.66 microseconds). Forward and backward frames begin with a one and end with four high half-bits.
+
+Each transaction starts with a forward frame carrying special address A3h and one new DTR0 byte. The next frame contains command 98h. Address 01h queries short address zero; the gear answers with the current DTR0 byte in an eight-bit backward frame on pin 0. Address 03h asks short address one and must receive silence. At startup wait for the first forward frame. Continue listening after all replies. The program receives good, good, wrong-address and good transactions on one uninterrupted bus. The final load and query demonstrate recovery.
+
+Allow 22 half-bits after a DTR0 frame before the query. A reply starts 7 to 22 half-bits after the end of the full 38-half-bit query, including its stop condition. Each return cell has a nominal duration of two half-bits. The decoder accepts up to 10% deviation in each Manchester run between edges. The next forward telegram leaves at least 22 half-bits of quiet after a nominal backward frame. Other commands, electrical behavior and multi-device operation are outside this profile.
+
+[Microchip AN1465, pages 4–6](https://www.microchip.com/content/dam/mchp/documents/OTH/ApplicationNotes/ApplicationNotes/01465A.pdf) and [Microchip DALI command table](https://onlinedocs.microchip.com/oxy/GUID-0CDBB4BA-5972-4F58-98B2-3F0408F3E10B-en-US-1/GUID-DA5EBBA5-6A56-4135-AF78-FB1F780EF475.html)
