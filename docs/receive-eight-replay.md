@@ -4,7 +4,7 @@ Seven of the eight programs met the registered rule on both RTL and the routed g
 
 ## Check the saved pins
 
-Use Bash, Git, GitHub CLI, Python 3.11 or newer with `venv` and `pip`, and a running Docker daemon. The first setup downloads the checkout, Python packages and Debian decoder image dependencies. The checks then run locally. For the current private edition, sign in to GitHub CLI with an account that can read the repository.
+Use Bash, Git, GitHub CLI, Python 3.11 or newer with `venv` and `pip`, and a running Docker daemon that supports Linux ARM64. On x86, enable ARM64 emulation. The first setup downloads the checkout, Python packages and Debian decoder image dependencies. The checks then run locally. For the current private edition, sign in to GitHub CLI with an account that can read the repository.
 
 ~~~sh
 review_work=$(mktemp -d)
@@ -15,6 +15,7 @@ git switch --detach 538e86d8076953efbfbc3d8b3f10745e677612b7
 python3 -m venv "$review_work/venv"
 source "$review_work/venv/bin/activate"
 python -m pip install 'py-ecc==8.0.0'
+export DOCKER_DEFAULT_PLATFORM=linux/arm64
 decoder_image=protocol-independent-i2c:4dccfc19c9eb16be
 if ! docker image inspect "$decoder_image" >/dev/null 2>&1; then
   docker build -t "$decoder_image" - < experiments/independent_i2c_decoder/Dockerfile
