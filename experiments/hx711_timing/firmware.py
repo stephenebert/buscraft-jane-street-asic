@@ -1,5 +1,8 @@
 # SPDX-License-Identifier: Apache-2.0
-"""40 MHz Buscraft HX711 wire programs. P0=PD_SCK, P1=DOUT, P2=reader UART."""
+"""HX711 wire programs written for 40 MHz. The 50 MHz bridge reuses their bit loops.
+
+P0=PD_SCK, P1=DOUT, P2=reader UART.
+"""
 
 import argparse
 from pathlib import Path
