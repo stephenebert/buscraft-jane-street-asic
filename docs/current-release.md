@@ -4,7 +4,7 @@
 
 **Start with `Buscraft-quick-review.zip`.** Download it from [this repository’s releases](https://github.com/stephenebert/buscraft-asic/releases) under **Assets**. To try the playground, extract the ZIP, open `Buscraft-playground.html` in a browser and click **Flip bit 7** to see the alarm.
 
-To [check the saved recordings](#check-the-application-recordings), download `SHA256SUMS.txt` alongside the ZIP. For the tagged release, [check all seven downloads](#check-all-seven-downloads) against the [review tag](https://github.com/stephenebert/buscraft-asic/tree/buscraft-review-50mhz-r2).
+To [check the saved recordings](#check-the-application-recordings), download `SHA256SUMS.txt` alongside the ZIP. The release has seven base files and four optional supplements. To [check the seven base files](#check-all-seven-downloads), use the [review tag](https://github.com/stephenebert/buscraft-asic/tree/buscraft-review-50mhz-r2) and the assets in the table below. `SHA256SUMS.txt` lists the six other base files.
 
 | Release asset | What to do |
 |---|---|
@@ -15,7 +15,7 @@ To [check the saved recordings](#check-the-application-recordings), download `SH
 | `Buscraft-equivalence.zip` | Run `python3 -B equivalence/check.py` from its extraction directory. Add `--rerun` with the documented OSS CAD Suite to repeat the EQY and ABC RTL-to-gate equivalence checks. |
 | `Build7-release.json` and `SHA256SUMS.txt` | Match the seven downloads against the tagged checkout. |
 
-For the separate Linux controller experiment on page 2, download `Buscraft-linux-pin-evidence.zip` from the same release. Its [offline check](linux-pin-evidence.md) decodes the pins and compares them with the result Linux reported. The seven-file verifier above covers the original tagged release.
+For the separate Linux controller experiment on page 2, download `Buscraft-linux-pin-evidence.zip` from the same release. Its [offline check](linux-pin-evidence.md) decodes the pins and compares them with the result Linux reported.
 
 For the one-button gamepad, download `Buscraft-usb-gamepad.zip` from the same release. The [gamepad replay instructions](reviewer-start.md#usb-gamepad-replay) give the archive checksum and commands to compare the retried USB packet with the button events in Linux.
 

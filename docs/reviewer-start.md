@@ -55,11 +55,13 @@ For a fault on the simulated chip, see [what reached Linux over SocketCAN](../ex
 
 ## USB gamepad replay
 
-**One button press crossed the USB wires twice. Linux reported it once.** I loaded a one-button gamepad into the frozen chip. On poll 4 the simulated USB host accepted the pressed report and withheld its acknowledgement. On poll 5 the gamepad repeated the same bytes and data toggle. The host acknowledged the duplicate and discarded it. On poll 6 the release reached Linux. The polls were 10 ms apart in simulated time.
+**The gamepad sent the pressed report twice. Linux saw one press.** The button pin and the USB data toggle selected one of four pre-encoded packets. On poll 4 the simulated host accepted the pressed report and withheld its acknowledgement. On poll 5 the gamepad repeated the same packet. The host acknowledged the duplicate and discarded it. On poll 6 the release reached Linux. The polls were 10 ms apart in simulated time.
 
-The first firmware also sent reports while the button stayed still, even after Linux asked for updates only on changes. I corrected the firmware and repeated the trial with and without the dropped acknowledgement. In all four corrected runs, the Linux USB monitor recorded `00 01 00` in three completed reports (released, pressed, released). The stock Linux input driver delivered one press and one release. The runs used RTL and functional routed gates without propagation delays.
+The first firmware kept sending unchanged reports after Linux asked for updates only on changes. I registered a separate trial for the fix. For each version I locked the firmware before a local random draw picked the press and release polls. I ran each version with and without the dropped acknowledgement on RTL and functional routed gates. In all four corrected runs, the Linux 5.13-rc1 USB monitor recorded three completed reports, `00 01 00` (released, pressed, released). The input driver delivered one press and one release.
 
-Download `Buscraft-usb-gamepad.zip` from [the release assets](https://github.com/stephenebert/buscraft-asic/releases). From your download directory, verify the ZIP and replay the saved pins and Linux logs with Python 3.11 or newer. Use a fresh extraction directory.
+In an earlier wire-only pilot, I released the button before the retry. The first firmware still repeated the pressed report. That pilot used RTL and routed gates before the first draw. All gamepad gate runs used the submitted netlist without propagation delays.
+
+Download `Buscraft-usb-gamepad.zip` from [the release assets](https://github.com/stephenebert/buscraft-asic/releases). These commands use Python 3.11 or newer to decode saved pins and check them against the saved Linux logs. The ZIP’s README gives separate instructions for running new simulations. Start in your download directory and extract into a fresh folder.
 
 ~~~sh
 echo '0fa938226a62b0a6259e68d43a86e780006b2b7de5f1e40d4c76aa87ba3d7608  Buscraft-usb-gamepad.zip' | shasum -a 256 -c -
@@ -69,7 +71,7 @@ shasum -a 256 -c SHA256SUMS
 python3 -B verify.py
 ~~~
 
-Look for `Corrected gates-drop: 3 idle NAKs, 3 completed Linux reports, BTN_GAMEPAD [1, 0]`. A NAK here means the device had no changed state to send. The archive includes both firmware versions and their separate preregistrations.
+Look for `Corrected gates-drop: 3 idle NAKs, 3 completed Linux reports, BTN_GAMEPAD [1, 0]`. A NAK here means the device had no changed state to send.
 
 ## Ways to test the same chip
 
