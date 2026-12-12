@@ -73,6 +73,24 @@ python3 -B verify.py
 
 Look for `Corrected gates-drop: 3 idle NAKs, 3 completed Linux reports, BTN_GAMEPAD [1, 0]`. A NAK here means the device had no changed state to send.
 
+### USB retry proof
+
+What if you release the button *before* the host retries? The corrected firmware keeps the outstanding report and its DATA0 or DATA1 toggle until it receives an ACK. Once the host acknowledges the retry, the next poll can report the release. The proof covers a configured endpoint receiving valid, consecutive polls. It assumes the receiver delivers each packet event and the device stays configured.
+
+I also checked the wires for both button states and both toggles. All four cases passed on RTL and again on functional routed gates with the polls 10 ms apart. For those four host schedules, the RTL proof covers any digital button changes during the retry interval. The USB data edges matched on gates. Two auxiliary receiver signals sometimes changed one 20 ns clock earlier on gates. These tests exercise the device with a simulated host. The Linux result is in the replay above.
+
+Download `Buscraft-USB-retry-proof.zip` from [the release assets](https://github.com/stephenebert/buscraft-asic/releases). In your download directory, use Python 3.11 or newer to replay the saved pins and check the report selected by the firmware.
+
+~~~sh
+echo '585b61f821b165bd90cdc214fb64f925b01e323374628e9ed4ba48aea8e309cc  Buscraft-USB-retry-proof.zip' | shasum -a 256 -c -
+unzip -q Buscraft-USB-retry-proof.zip -d buscraft-usb-retry-proof
+cd buscraft-usb-retry-proof
+shasum -a 256 -c SHA256SUMS
+python3 -B verify.py
+~~~
+
+To run the proofs again, use `python3 -B verify.py --prove` in the extracted directory with the Python package `z3-solver` installed and `yosys` on your PATH. I used Z3 4.15.3 and Yosys 0.69+75.
+
 ## Ways to test the same chip
 
 | Try | What to look for |
