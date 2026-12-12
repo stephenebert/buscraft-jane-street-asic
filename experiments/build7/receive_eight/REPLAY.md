@@ -1,5 +1,7 @@
 # Replay the eight roles
 
+**Starting from the submission README?** The [reviewer walkthrough](https://github.com/stephenebert/buscraft-asic/blob/main/docs/receive-eight-replay.md) gives the exact checkout, dependency setup and commands for checking the recorded score or running a new simulation.
+
 Use a checkout of the private trial branch, Python 3.11 or later and a running local Docker daemon. The three diagnostic roles use the pinned sigrok decoder container. Its [build instructions](../census/external/README.md) explain how to prepare it. The other five use independent pin parsers included with the trial.
 
 From the repository root, verify the two random draws with py-ecc 8 installed. The check needs the git history containing the two registration commits. Then regenerate the hidden input schedules and grade the saved RTL and gate traces, including the negative controls.
