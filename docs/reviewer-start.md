@@ -1,6 +1,7 @@
 # Review Buscraft
 
 - [Try a fault](#try-a-fault-yourself)
+- [USB gamepad replay](#usb-gamepad-replay)
 - [Linux driver test](#two-drivers-reported-a-temperature-the-sensor-never-sent)
 - [Judging criteria](judges-brief.md#judging-criteria)
 - [Verification](#how-did-i-check-the-hardware)
@@ -51,6 +52,24 @@ In a [separate controller test](linux-pin-evidence.md), Linux 7.3.8 drove the si
 Extract [Buscraft-quick-review.zip](current-release.md#get-the-review-package), open `Buscraft-playground.html` in your browser and click **Flip bit 7**. Engine 0 raises an alarm and engine 1 saves `E2` instead of `62`. The [offline lab](../demo/playground/) lets you edit five examples and step through a software model one clock at a time.
 
 For a fault on the simulated chip, see [what reached Linux over SocketCAN](../experiments/build7/socketcan/). Linux sent 12 messages and got 11 replies. I damaged the second request on the wire. The next reply was `37` in hex, the result for the previous good byte. Accepting the damaged request would have produced `59`. When the adapter rejected the final reply, Buscraft sent it again and Linux saw it once. The [wire trace](../results/build7/socketcan/gates/events.csv) and [Linux console](../results/build7/socketcan/gates/guest/guest.txt) show both sides.
+
+## USB gamepad replay
+
+**One button press crossed the USB wires twice. Linux reported it once.** I loaded a one-button gamepad into the frozen chip. On poll 4 the simulated USB host accepted the pressed report and withheld its acknowledgement. On poll 5 the gamepad repeated the same bytes and data toggle. The host acknowledged the duplicate and discarded it. On poll 6 the release reached Linux. The polls were 10 ms apart in simulated time.
+
+The first firmware also sent reports while the button stayed still, even after Linux asked for updates only on changes. I corrected the firmware and repeated the trial with and without the dropped acknowledgement. In all four corrected runs, the Linux USB monitor recorded `00 01 00` in three completed reports (released, pressed, released). The stock Linux input driver delivered one press and one release. The runs used RTL and functional routed gates without propagation delays.
+
+Download `Buscraft-usb-gamepad.zip` from [the release assets](https://github.com/stephenebert/buscraft-asic/releases). From your download directory, verify the ZIP and replay the saved pins and Linux logs with Python 3.11 or newer. Use a fresh extraction directory.
+
+~~~sh
+echo '0fa938226a62b0a6259e68d43a86e780006b2b7de5f1e40d4c76aa87ba3d7608  Buscraft-usb-gamepad.zip' | shasum -a 256 -c -
+unzip -q Buscraft-usb-gamepad.zip -d buscraft-gamepad
+cd buscraft-gamepad
+shasum -a 256 -c SHA256SUMS
+python3 -B verify.py
+~~~
+
+Look for `Corrected gates-drop: 3 idle NAKs, 3 completed Linux reports, BTN_GAMEPAD [1, 0]`. A NAK here means the device had no changed state to send. The archive includes both firmware versions and their separate preregistrations.
 
 ## Ways to test the same chip
 

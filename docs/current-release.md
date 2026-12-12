@@ -17,6 +17,8 @@ To [check the saved recordings](#check-the-application-recordings), download `SH
 
 For the separate Linux controller experiment on page 2, download `Buscraft-linux-pin-evidence.zip` from the same release. Its [offline check](linux-pin-evidence.md) decodes the pins and compares them with the result Linux reported. The seven-file verifier above covers the original tagged release.
 
+For the one-button gamepad, download `Buscraft-usb-gamepad.zip` from the same release. The [gamepad replay instructions](reviewer-start.md#usb-gamepad-replay) give the archive checksum and commands to compare the retried USB packet with the button events in Linux.
+
 Two more downloads let you inspect the design history. Use the [historical replay guide](historical-replays.md) with `Buscraft-historical-replays.zip`, or [compare the hosted layout](submission-provenance.md#verify-the-hosted-layout) with `Buscraft-hosted-layout.zip` and `Buscraft-physical.zip`.
 
 ## Check the application recordings
