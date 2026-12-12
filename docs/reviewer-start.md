@@ -5,7 +5,7 @@
 - [Linux driver test](#two-drivers-reported-a-temperature-the-sensor-never-sent)
 - [Judging criteria](judges-brief.md#judging-criteria)
 - [Verification](#how-did-i-check-the-hardware)
-- [Results by origin](results.md) and [records from earlier designs](historical-replays.md)
+- [Results by origin](results.md). For the 6×4 to 8×4 reruns, [download the replay ZIP](https://github.com/stephenebert/buscraft-asic/blob/d04faaca9110e6b4ea11482bca5add57bed862f0/results/build7/Buscraft-historical-replays.zip?raw=true) and [check the recordings](historical-replays.md#check-the-recordings).
 
 ## One-minute HX711 replay
 
