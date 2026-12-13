@@ -51,6 +51,20 @@ jobs:
       - name: Share tt_submission directly between the build and precheck
         if: inputs.single_runner
         run: python3 -B tools/prepare_build7_actions.py build/tt-actions
+      - name: Reserve space for LibreLane and the Nix precheck tools
+        if: inputs.single_runner && runner.environment == 'github-hosted'
+        shell: bash
+        run: |
+          # The disposable Ubuntu runner includes a large unused Android SDK.
+          df -h .
+          if [[ "$ANDROID_HOME" == /usr/local/lib/android/sdk ]]; then
+            sudo rm -rf -- /usr/local/lib/android/sdk
+          fi
+          df -h .
+          if (( $(df -Pk . | awk 'END {print $4}') < 16 * 1024 * 1024 )); then
+            echo "::error::Less than 16 GiB free for both toolchains."
+            exit 1
+          fi
       - name: Harden from source and package the layout on this runner
         if: inputs.single_runner
         uses: ./build/tt-actions
@@ -75,6 +89,12 @@ jobs:
           path: ${{ runner.temp }}/build7-qualification/
           retention-days: 7
           if-no-files-found: error
+      - name: Release the LibreLane image before installing Nix
+        if: inputs.single_runner && runner.environment == 'github-hosted'
+        shell: bash
+        run: |
+          docker image rm ghcr.io/librelane/librelane:3.1.0.dev4 || echo "::warning::Image still in use"
+          df -h .
       - name: Run the official CMOS5L precheck on the local package
         if: inputs.single_runner
         uses: ./build/tt-actions/precheck
