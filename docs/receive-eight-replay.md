@@ -2,6 +2,8 @@
 
 Seven of the eight programs met the registered rule on both RTL and the routed gates. Four replied on their own bus. Three decoded accelerated inputs and reported a value on a separate pin. DALI passed on RTL and reached the registered 30-minute wall-time limit on gates. Its separate, longer run started alongside the registered attempt and matched all 270 RTL pin records. The [scorecard](https://github.com/stephenebert/buscraft-jane-street-asic/blob/0bb9f210380c25227e7efaac57ef1e2ea5d638b9/experiments/build7/receive_eight/README.md) includes each role, its wire speed and its fault case.
 
+I registered the plan and the eight programs on 11 December 2026 (UTC). The replay uses the GitHub events saved with the [role draw](https://github.com/stephenebert/buscraft-jane-street-asic/blob/538e86d8076953efbfbc3d8b3f10745e677612b7/experiments/build7/receive_eight/role-draw.json) and [input draw](https://github.com/stephenebert/buscraft-jane-street-asic/blob/538e86d8076953efbfbc3d8b3f10745e677612b7/experiments/build7/receive_eight/input-draw.json). GitHub shows 13 December (UTC) here because that’s when I copied both branches into this repository.
+
 ## Check the saved pins
 
 Use Bash, Git, GitHub CLI, Python 3.11 or newer with `venv` and `pip`, and a running Docker daemon that supports Linux ARM64. On x86, enable ARM64 emulation. The first setup downloads the checkout, Python packages and Debian decoder image dependencies. The checks then run locally. For the current private edition, sign in to GitHub CLI with an account that can read the repository.
