@@ -1,14 +1,12 @@
 # Review Buscraft
 
-- [Try a fault](#try-a-fault-yourself)
-- [USB gamepad replay](#usb-gamepad-replay)
-- [The disconnected sensor and 27-driver test](../evidence/README.md)
-- [Four replies on eight pins](../evidence/README.md#four-replies)
-- [Twelve programs for one engine](../evidence/README.md#twelve-programs)
-- [Linux driver test](#two-drivers-reported-a-temperature-the-sensor-never-sent)
-- [Judging criteria](judges-brief.md#judging-criteria)
-- [Verification](#how-did-i-check-the-hardware)
-- [Results by origin](results.md). For the 6×4 to 8×4 reruns, [download the replay ZIP](https://github.com/stephenebert/buscraft-asic/blob/d04faaca9110e6b4ea11482bca5add57bed862f0/results/build7/Buscraft-historical-replays.zip?raw=true) and [check the recordings](historical-replays.md#check-the-recordings).
+[Judging criteria](judges-brief.md#judging-criteria) · [Source map](repository-guide.md)
+
+On `main`, [one command](../README.md#check-the-recordings) checks the [disconnected sensor and 27 drivers](../evidence/README.md), [four simultaneous replies](../evidence/README.md#four-replies) and [twelve programs for one engine](../evidence/README.md#twelve-programs). The recordings come with the checkout.
+
+- [Try a fault yourself](#try-a-fault-yourself) or [run the 50 MHz Modbus simulation](../README.md#run-the-modbus-example).
+- Watch the [HX711](#one-minute-hx711-replay) or [USB gamepad](#usb-gamepad-replay) replay, or compare [two Linux drivers](#two-drivers-reported-a-temperature-the-sensor-never-sent).
+- Check the [hardware](#how-did-i-check-the-hardware), [results by origin](results.md) and [6×4 to 8×4 reruns](historical-replays.md#check-the-recordings).
 
 ## One-minute HX711 replay
 
@@ -54,7 +52,7 @@ In a [separate test with 27 selected drivers](../evidence/README.md#one-missing-
 
 ## Try a fault yourself
 
-Extract [Buscraft-quick-review.zip](current-release.md#get-the-review-package), open `Buscraft-playground.html` in your browser and click **Flip bit 7**. Engine 0 raises an alarm and engine 1 saves `E2` instead of `62`. The [offline lab](../demo/playground/) lets you edit five examples and step through a software model one clock at a time.
+In your checkout, open `demo/playground/index.html` in a browser and click **Flip bit 7**. Engine 0 raises an alarm and engine 1 saves `E2` instead of `62`. The [offline lab](../demo/playground/) lets you edit five examples and step through a software model one clock at a time. If you have the [quick review ZIP](current-release.md#get-the-review-package), extract it and open `Buscraft-playground.html` for the same lab.
 
 For a fault on the simulated chip, see [what reached Linux over SocketCAN](../experiments/build7/socketcan/). Linux sent 12 messages and got 11 replies. I damaged the second request on the wire. The next reply was `37` in hex, the result for the previous good byte. Accepting the damaged request would have produced `59`. When the adapter rejected the final reply, Buscraft sent it again and Linux saw it once. The [wire trace](../results/build7/socketcan/gates/events.csv) and [Linux console](../results/build7/socketcan/gates/guest/guest.txt) show both sides.
 

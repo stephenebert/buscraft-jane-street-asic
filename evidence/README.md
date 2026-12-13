@@ -2,6 +2,8 @@
 
 I set the simulated DS1621 to 28 °C and disconnected both I²C wires for one refresh. Linux reported 0 °C. I reconnected the wires and read again. Still zero. Had the sensor even been asked?
 
+[Linux recordings](linux-evidence.zip?raw=true) · [Four replies](#four-replies) · [Twelve programs](#twelve-programs) · [Check all three archives](#check-the-recordings)
+
 ## Reconnecting the sensor
 
 These two lines are from the third read in `linux/runs/gates-disconnect-ds1621-stock/linux-console.log`. In `PIN_RANGE`, 3 is the read number. The next two numbers are the GPIO call counts before and after it.

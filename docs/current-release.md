@@ -2,7 +2,9 @@
 
 ## Get the review package
 
-**Start with `Buscraft-quick-review.zip`.** Download it from [this repository’s releases](https://github.com/stephenebert/buscraft-asic/releases) under **Assets**. To try the playground, extract the ZIP, open `Buscraft-playground.html` in a browser and click **Flip bit 7** to see the alarm.
+On `main`, [check all three archives](../evidence/README.md#check-the-recordings) from a checkout or download [linux-evidence.zip](../evidence/linux-evidence.zip?raw=true) to see the [first read after reconnection](../evidence/README.md#reconnecting-the-sensor). The earlier review tag predates these tests.
+
+For the tagged review package, look for `Buscraft-quick-review.zip` under **Assets** in [this repository’s releases](https://github.com/stephenebert/buscraft-asic/releases). To try the playground, extract the ZIP, open `Buscraft-playground.html` in a browser and click **Flip bit 7** to see the alarm.
 
 To [check the saved recordings](#check-the-application-recordings), download `SHA256SUMS.txt` alongside the ZIP. The release has seven base files and five optional supplements. To [check the seven base files](#check-all-seven-downloads), use the [review tag](https://github.com/stephenebert/buscraft-asic/tree/buscraft-review-50mhz-r2) and the assets in the table below. `SHA256SUMS.txt` lists the six other base files.
 
@@ -15,7 +17,7 @@ To [check the saved recordings](#check-the-application-recordings), download `SH
 | `Buscraft-equivalence.zip` | Run `python3 -B equivalence/check.py` from its extraction directory. Add `--rerun` with the documented OSS CAD Suite to repeat the EQY and ABC RTL-to-gate equivalence checks. |
 | `Build7-release.json` and `SHA256SUMS.txt` | Match the seven downloads against the tagged checkout. |
 
-For the separate Linux controller experiment on page 2, download `Buscraft-linux-pin-evidence.zip` from the same release. Its [offline check](linux-pin-evidence.md) decodes the pins and compares them with the result Linux reported.
+For the earlier Linux controller test at an unused I²C address, download `Buscraft-linux-pin-evidence.zip` from the same release. Its [offline check](linux-pin-evidence.md) decodes the pins and compares them with the result Linux reported.
 
 For the one-button gamepad, download `Buscraft-usb-gamepad.zip` from the same release. The [gamepad replay instructions](reviewer-start.md#usb-gamepad-replay) give the archive checksum and commands to compare the retried USB packet with the button events in Linux. The separate [USB retry proof](reviewer-start.md#usb-retry-proof) uses `Buscraft-USB-retry-proof.zip` to check what happens if the button changes before the retry.
 
