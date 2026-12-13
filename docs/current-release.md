@@ -4,7 +4,7 @@
 
 On `main`, [check all three archives](../evidence/README.md#check-the-recordings) from a checkout or download [linux-evidence.zip](../evidence/linux-evidence.zip?raw=true) to see the [first read after reconnection](../evidence/README.md#reconnecting-the-sensor). The earlier review tag predates these tests.
 
-For the tagged review package, look for `Buscraft-quick-review.zip` under **Assets** in [this repository’s releases](https://github.com/stephenebert/buscraft-jane-street-asic/releases). To try the playground, extract the ZIP, open `Buscraft-playground.html` in a browser and click **Flip bit 7** to see the alarm.
+For the tagged review package, look for `Buscraft-quick-review.zip` under **Assets** in [this repository’s releases](https://github.com/stephenebert/buscraft-jane-street-asic/releases). Extract it, open `Buscraft-playground.html` in a browser and click **Flip bit 7** to see the alarm. If a link in an older README takes you to a missing page, use the [links for the archived kits](#links-for-the-archived-kits).
 
 To [check the saved recordings](#check-the-application-recordings), download `SHA256SUMS.txt` alongside the ZIP. The release has seven base files and five optional supplements. To [check the seven base files](#check-all-seven-downloads), use the [review tag](https://github.com/stephenebert/buscraft-jane-street-asic/tree/buscraft-review-50mhz-r2) and the assets in the table below. `SHA256SUMS.txt` lists the six other base files.
 
@@ -51,8 +51,8 @@ The [30-role study](../experiments/build7/census/README.md) reassembles the imag
 The registered studies check the exact assembler source used in the original runs. On `main`, the assembler also lets you correct a rejected batch and retry it safely. For the original experiments, open a terminal outside your working copy and get the tested version once.
 
 ~~~sh
-git clone --branch buscraft-review-50mhz-r2 https://github.com/stephenebert/buscraft-jane-street-asic.git buscraft-review
-cd buscraft-review
+git clone --branch buscraft-review-50mhz-r2 https://github.com/stephenebert/buscraft-jane-street-asic.git buscraft-source-r2
+cd buscraft-source-r2
 ~~~
 
 If a replay on `main` stops with `ValueError: protocol_program.py`, the registered assembler hash differs. Run that command in the tagged clone above. To confirm you are there, `git rev-parse HEAD` should print `6aab3762c7d17232af6811847586acd8e22bee58`.
@@ -139,3 +139,16 @@ The script checks the hosted GDS hash, dimensions and instance counts. Blue mark
 - [Verification records](../results/build7/README.md)
 - [Provenance](submission-provenance.md)
 - [Timing limits](serial-timing.md)
+
+## Links for the archived kits
+
+I kept the original ZIPs intact so you can check their hashes. Some of their READMEs still point to the repository I used during development. These links open the same topics here.
+
+| Where you started | Where to look |
+|---|---|
+| Quick review | [Experiments](build7-experiments.md), [controllers](controllers.md), [instruction set](isa.md), [engine and loader checks](../test/build7_isa_proof/README.md) and [pad ownership and SRAM grants](../test/build7_properties/README.md) |
+| Protocol draws | [30 roles](../experiments/build7/census/), [plan](../experiments/build7/census/PLAN.md), [draw record](../experiments/build7/census/beacon.json) and [three earlier roles](../experiments/build7/blind/README.md) |
+| Linux drivers | [Linux integration](../experiments/linux_integration/README.md) and [build image](../experiments/linux_integration/Dockerfile) |
+| USB | [Transmitter](../experiments/build7/packets/usb/README.md), [review image](../demo/reviewer/Dockerfile) and [Linux guest image](../experiments/release_integration/Dockerfile) |
+| HX711 | [Timing audit](../experiments/build7/timing_audit/README.md) and [four engines under load](../experiments/build7/under_load/README.md) |
+| Physical files | [Download guide](#get-the-review-package) for `Buscraft-physical.zip` and the other eleven files |

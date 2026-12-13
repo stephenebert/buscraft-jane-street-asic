@@ -38,10 +38,11 @@ The [experiment README](../experiments/max31855_linux/README.md) describes the
 ARM64 requirements. The following are the commands used in the fresh checkout,
 with receipt paths expressed relative to that checkout. Use unused image tags,
 volume names and output directories for another run; the scripts preserve
-existing results rather than overwriting them.
+existing results rather than overwriting them. Set `ENGINEERING_REPO` to the local
+path of the original engineering repository containing the [recorded revision](../results/max31855_clean_reproduction.json).
 
 ```sh
-git clone --no-checkout https://github.com/stephenebert/buscraft.git checkout
+git clone --no-checkout "${ENGINEERING_REPO:?Set ENGINEERING_REPO to the original checkout}" checkout
 cd checkout
 git checkout --detach 18ffb04a0db81b3fdc5b0b19f13d736fbbdd0134
 

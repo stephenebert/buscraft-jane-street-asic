@@ -6,12 +6,12 @@ I registered the plan and the eight programs on 11 December 2026 (UTC). The repl
 
 ## Check the saved pins
 
-Use Bash, Git, GitHub CLI, Python 3.11 or newer with `venv` and `pip`, and a running Docker daemon that supports Linux ARM64. On x86, enable ARM64 emulation. The first setup downloads the checkout, Python packages and Debian decoder image dependencies. The checks then run locally. For the current private edition, sign in to GitHub CLI with an account that can read the repository.
+Use Bash, Git, Python 3.11 or newer with `venv` and `pip`, and a running Docker daemon that supports Linux ARM64. On x86, enable ARM64 emulation. Setup downloads the trial branch, Python packages and Debian packages for the decoder image. The checks then run locally.
 
 ~~~sh
 review_work=$(mktemp -d)
-gh repo clone stephenebert/buscraft-jane-street-asic "$review_work/trial" -- \
-  --branch trial/receive-respond-20261211 --single-branch
+git clone --branch trial/receive-respond-20261211 --single-branch \
+  https://github.com/stephenebert/buscraft-jane-street-asic.git "$review_work/trial"
 cd "$review_work/trial"
 git switch --detach 538e86d8076953efbfbc3d8b3f10745e677612b7
 python3 -m venv "$review_work/venv"
@@ -31,6 +31,8 @@ The first check verifies both signed draws, the original pool and the eight lock
 ## Run a fresh simulation
 
 To see a program run on both hardware models, continue in the same shell. SWD is a short example. It stores an address from a valid write, rejects a bad header and returns the stored address on a later read. This uses the pinned Linux ARM64 simulator recipe. The commands were tested on Apple Silicon with Docker Desktop. Other hosts need Docker support for Linux ARM64, including emulation on x86. Simulator speed affects wall-time cutoffs.
+
+The download command uses GitHub CLI. If you already have [`Buscraft-physical.zip`](current-release.md#get-the-review-package), create `$review_work/assets/`, copy the ZIP there and skip the `gh release download` command.
 
 ~~~sh
 trial=experiments/build7/receive_eight

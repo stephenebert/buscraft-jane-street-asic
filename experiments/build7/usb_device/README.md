@@ -109,7 +109,7 @@ python3 -B -m experiments.build7.usb_device.check --decode
 
 For new simulations use a fresh workspace, Icarus with interconnect
 support, the USB [guest build](linux/README.md), the local sigrok image
-and the private physical ZIP. Set B7_USB_GUEST and B7_PHYSICAL as
+and [`Buscraft-physical.zip`](../../../docs/current-release.md#get-the-review-package). Set `B7_USB_GUEST` and `B7_PHYSICAL` as
 described in the guest guide. The commands below run the actual guest
 for each normal session and keep the negative controls separate.
 

@@ -1,9 +1,8 @@
 # Routed reply-sequence results
 
 The October 30 run covered all 89 cases on the **6×4 routed netlist**.
-The [November 24 recordings](https://github.com/stephenebert/buscraft-submission/blob/buscraft-review-8x4-2026-11-22-standard/docs/current-release.md#verify-the-november-24-protocol-and-gpio-checks)
-cover the same cases on the two-engine 8×4. The [private engineering records for the 6×4](https://github.com/stephenebert/buscraft/blob/8a6515f00f9bdfcb139ec0b5814f7c718fcaa59d/experiments/reply_sequence_routed/RESULTS.md)
-match the October 30 receipt.
+The November 24 recordings cover the same cases on the two-engine 8×4.
+The 6×4 engineering records at `8a6515f0` match the [October 30 receipt](../../results/reply_sequence_routed_20261030.json).
 
 All 84 positive and isolated-peer cases matched the saved, source-matched RTL
 results. All five deliberately incorrect firmware images were rejected for the

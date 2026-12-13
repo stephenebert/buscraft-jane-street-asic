@@ -10,7 +10,7 @@ controller faults. UART ran on the other engine in all five.
 
 ## Check the recorded result
 
-These commands require the separate November 8×4 application packet. Its download URLs only work if that historical release is published. For the [50 MHz results](../results/build7/history.json), use the current checkout.
+For the 50 MHz chip, [check the historical replays](historical-replays.md#check-the-recordings). The commands below use a separate November 8×4 packet from `buscraft-review-8x4-2026-11-22-standard`. Set `NOVEMBER_ASSETS` to the absolute path of the folder containing that packet and its checksum.
 
 Start in a Buscraft submission checkout and use Python 3.11 or later. The application packet
 includes the Linux consoles, SPI and UART pin captures, and their verifier.
@@ -20,10 +20,9 @@ repo=$(git rev-parse --show-toplevel)
 mkdir -p "$repo/build"
 work=$(mktemp -d "$repo/build/max31855-final-8x4-XXXXXX")
 cd "$work"
-downloads=https://github.com/stephenebert/buscraft-submission/releases/download/buscraft-review-8x4-2026-11-22-standard
+downloads="${NOVEMBER_ASSETS:?Set NOVEMBER_ASSETS to the November 8x4 downloads directory}"
 app=buscraft-8x4-application-supplement-2026-11-23.zip
-curl -fLO "$downloads/$app"
-curl -fLO "$downloads/$app.sha256"
+cp "$downloads/$app" "$downloads/$app.sha256" .
 shasum -a 256 -c "$app.sha256"
 unzip -q "$app" '*/acquisition/*'
 cd buscraft-8x4-application-supplement/acquisition
@@ -51,7 +50,7 @@ history and does not carry that ref. Use the recording check for a self-containe
 offline verification. The remaining commands document the original launch.
 
 Continue in the same shell. Confirm the local image is present before
-downloading the layout. The launcher uses the Unix socket at
+preparing the layout. The launcher uses the Unix socket at
 `/var/run/docker.sock`, two CPUs and 3 GiB of container memory.
 
 ```sh
@@ -60,17 +59,15 @@ docker --host unix:///var/run/docker.sock image inspect "$image" \
   --format '{{.Id}} {{.Os}}/{{.Architecture}}'
 ```
 
-The result must show that image ID and `linux/arm64`. Download the hosted
-layout and the two matching standard-cell models. The I²C supplement contains
+The result must show that image ID and `linux/arm64`. The `NOVEMBER_ASSETS`
+folder must also contain the hosted layout, the I²C supplement and its checksum. The I²C supplement contains
 the model files used by this same netlist.
 
 ```sh
 cd "$work"
 layout=buscraft-8x4-hosted-layout.zip
 cells=buscraft-8x4-i2c-uart-supplement-2026-11-23.zip
-curl -fLO "$downloads/$layout"
-curl -fLO "$downloads/$cells"
-curl -fLO "$downloads/$cells.sha256"
+cp "$downloads/$layout" "$downloads/$cells" "$downloads/$cells.sha256" .
 shasum -a 256 -c "$cells.sha256"
 unzip -q "$cells" '*/sources/gates/sg13cmos5l_*.v'
 models="$work/buscraft-8x4-i2c-uart-supplement/sources/gates"

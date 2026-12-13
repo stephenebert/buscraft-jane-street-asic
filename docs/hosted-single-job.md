@@ -1,15 +1,14 @@
-# Hosted checks with private release evidence
+# October 2026 hosted checks
 
-The manual `hosted single-job verification` workflow runs the pinned Tiny
-Tapeout build, precheck and gate-test tools in one Ubuntu job. Files stay in
-the runner workspace between stages. The workflow initially stores the full
-evidence bundle in a private draft release instead of Actions artifacts.
-The verified run below is now a published release within the private repository;
-see the [current access notes](evidence-access.md).
+The `hosted single-job verification` workflow ran the pinned Tiny Tapeout
+build, precheck and gate tests in one Ubuntu job. Files stayed in the runner
+workspace between stages. The workflow saved the evidence in a draft release
+in the original engineering repository.
+For the 50 MHz chip, see the [current layout checks](current-release.md#physical-implementation).
 
 ## Verified run
 
-[Run 38198023828](https://github.com/stephenebert/buscraft/actions/runs/38198023828)
+[Run 38198023828](../results/hosted_flex_v3.json)
 completed successfully on October 12, 2026, using source
 `5e537ad857f2fd96554e14f0e3de3108ee21ecc8`. It took 4 h 22 min:
 about 1 h 56 min for the physical build, 2 h 19 min for precheck and one
@@ -74,18 +73,17 @@ additive repository update.
 
 ### Inspect or restore
 
-The [hosted evidence release](https://github.com/stephenebert/buscraft/releases/tag/hosted-flex-v3-38198023828-1)
+The engineering release `hosted-flex-v3-38198023828-1`
 contains the original runner assets and `hosted-review-supplement.zip`.
 The small supplement adds terminal receipts/logs, independent reviews, current
 documentation and a matching write-up PDF. Its manifest binds these files and
 the external runner archive. Source execution and documentation revisions are
 identified separately.
 
-The release is published inside the private repository and requires repository
-access. Its assets are unchanged. Older draft-status labels inside the saved
-packets describe the state at capture; they are not current access instructions.
+The saved packets describe the release at capture. Access to those files
+requires the original engineering repository.
 
-From a full checkout of current `main`, with Python 3.10+ and authenticated
+From a full checkout of `stephenebert/buscraft`, with Python 3.10+ and authenticated
 GitHub CLI, use a new destination:
 
 ```sh

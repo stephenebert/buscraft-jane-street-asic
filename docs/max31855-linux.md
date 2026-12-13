@@ -151,6 +151,6 @@ is no conversion model, dynamic physical fault, SDF delay, board test or silicon
 measurement. A continuous UART waveform in simulated time is not a claim about
 wall-clock continuity during the Linux session.
 
-The private engineering repository holds this supplement and its separate
-clean reproduction in the [October 17 review package](https://github.com/stephenebert/buscraft/releases/tag/buscraft-review-2026-10-17).
+The October 17 package (`buscraft-review-2026-10-17`) contained this supplement
+and a separate [clean reproduction](max31855-clean-reproduction.md).
 See the [migration records](../results/build7/README.md#migration-records) for the 50 MHz reruns.

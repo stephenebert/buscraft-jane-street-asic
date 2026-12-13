@@ -6,9 +6,9 @@ On that routed netlist we booted Linux five times while the other engine
 ran UART. The three working runs delivered healthy, fault and recovered
 samples after 0, 1 or 7 extra diagnostic reads. The checker caught both
 deliberately broken cases and verified 156 UART frames across the five boots.
-Follow the [historical 8×4 download and offline verification commands](https://github.com/stephenebert/buscraft-submission/blob/buscraft-review-8x4-2026-11-22-standard/docs/current-release.md#verify-the-november-23-application-results)
-to check the released recordings with Python. To run new boots, follow the
-[final 8×4 acquisition instructions](../../docs/final-8x4-acquisition.md).
+If you have the November packet, [check the saved boots](../../docs/final-8x4-acquisition.md#check-the-recorded-result)
+or [repeat the experiment](../../docs/final-8x4-acquisition.md#requirements-for-a-fresh-five-boot-run).
+For the submitted chip, see the [50 MHz replays](../../docs/historical-replays.md).
 
 <details>
 <summary>Optional history: reproduce the original 6×4 RTL experiment</summary>

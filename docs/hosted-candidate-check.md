@@ -1,6 +1,6 @@
 # Hosted checks for the 40 MHz candidate
 
-[Private engineering run 40997185804](https://github.com/stephenebert/buscraft/actions/runs/40997185804)
+Engineering run `40997185804`
 passed on commit `eccea9e978c307b2f265f84d86df5415857c428a`. The job took
 37 seconds after runner startup. An independent audit checked the downloaded
 logs against that exact commit and the retained local simulation traces.
@@ -18,7 +18,7 @@ documented Python dependencies on an Ubuntu runner. It has a 20-minute limit,
 read-only repository permissions and no artifact or cache uploads. Actions was
 restored to disabled afterward. The spending setting was not changed.
 
-The [first private run](https://github.com/stephenebert/buscraft/actions/runs/40857905188)
+The first run (`40857905188`)
 failed during software test discovery. Python's own regular `test` package
 could override our repository's namespace directory, even when the repository
 was earlier on the search path. The repaired collector explicitly binds our

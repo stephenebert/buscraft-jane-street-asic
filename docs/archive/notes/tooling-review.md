@@ -7,7 +7,7 @@ evidence acceptance; it adds no hardware capability.
 | Finding | Change |
 | --- | --- |
 | The eight-fault mutation result could be mistaken for Buscraft coverage. | Label it as legacy-v1 throughout its guides. The current design's separate controls remain in the [formal review](formal-safety-review.md). |
-| Assembly could branch or fall through into unloaded words. | Validate raw encodings, loaded branch destinations and both conditional paths, including ordinary RESUME. Loops and explicit TRAP remain legal. See [program checks](https://github.com/stephenebert/buscraft-submission/blob/fea9548b4396ade6b4472488745a15764032b41d/docs/build-and-bringup.md#write-a-program). |
+| Assembly could branch or fall through into unloaded words. | Validate raw encodings, loaded branch destinations and both conditional paths, including ordinary RESUME. Loops and explicit TRAP remain legal. The original guide was at `fea9548b`. See [the current instruction set](../../isa.md). |
 | CI searched XML for the word `failure`. | Require the exact five Buscraft or fifteen legacy tests, their module identities, and no failures, errors, skips or retries. |
 | An older Linux fixture compared signed errors with an unsigned count. | Accept negative errno replies; check the bound only for nonnegative counts. A compiled test of the actual reply handler catches the previous defect. |
 | SPI restoration could accept a stored negative verdict without requiring a failure. | Require both named controls to fail the deselection-release bound when their raw traces are re-audited. |

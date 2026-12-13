@@ -1,6 +1,6 @@
 # Hosted software and RTL check
 
-The [private engineering run on October 27](https://github.com/stephenebert/buscraft/actions/runs/40606508492)
+The [October 27 engineering run](../../../results/hosted_smoke_20261027.json)
 passed on source `e09bee8`, using freshly installed dependencies on the hosted
 Ubuntu runner. It completed in 2 minutes 42 seconds:
 

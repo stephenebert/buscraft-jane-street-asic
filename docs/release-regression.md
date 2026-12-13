@@ -79,7 +79,8 @@ These inputs are reused observations and build products; restoring them is not
 a controller, firmware or FPGA rebuild. Changes to those source files require
 new matching fixtures rather than bypassing their hash checks.
 
-With authorized private draft-release access and the GitHub CLI, download
+The commands below use GitHub CLI and require access to the original
+engineering releases. Download
 `buscraft-review-followup-9ee80c9.zip` and
 `buscraft-regression-fixtures-20261018.zip` from
 `buscraft-review-2026-10-18-followup`. The following checks compare both archives

@@ -1,6 +1,6 @@
 # Official 40 MHz build and independent artifact review
 
-[Official run 41982885928 in the private engineering repository](https://github.com/stephenebert/buscraft/actions/runs/41982885928)
+[Engineering run 41982885928](../../receipts/hosted-review-20261104.json)
 completed successfully on November 5, 2026 (UTC), from exact source
 `0f9fda917b2fe96e9977f97894991758e7e45c3a`. All three jobs completed on the
 first attempt: GDS build, official precheck and functional gate tests. An

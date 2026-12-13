@@ -42,4 +42,4 @@ Each timing run uses cell, interconnect and SRAM propagation with the maximum SD
 - Exact sources and simulator commands
 - SD-tested SDF and SRAM adapters
 
-[Build 5 release guide](https://github.com/stephenebert/buscraft-submission/blob/buscraft-review-build5-sram512/docs/current-release.md).
+The original release was `buscraft-review-build5-sram512`. See the [Build 5 workload results](build5-compatibility.md) and [50 MHz timing](../../serial-timing.md).

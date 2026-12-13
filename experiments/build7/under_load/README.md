@@ -31,4 +31,8 @@ cd build/under-load
 python3 -B verify.py
 ~~~
 
-The release contains the same ZIP. The SMBus checker now follows the target’s output enable throughout each recorded SCL-high interval. It rejects a case where both host and target pull SDA low during an address bit, even though the bus data stays unchanged. Both original recordings passed this check and all eleven altered traces per model were rejected. The verifier checks the file inventory, decodes the saved pins and tests altered recordings offline. To rerun the simulations, see the extracted guides in `stress/`, `stream/` and `signals/`. They identify the [source used for the trials](https://github.com/stephenebert/buscraft-submission/tree/dfd15f75f79fdc3a603dc9919f23ad3acfb8c4e2) and the routed netlist from Tiny Tapeout run 47674780883.
+The [review package](../../../docs/current-release.md#get-the-review-package) contains the same ZIP. The SMBus checker now follows the target’s output enable throughout each recorded SCL-high interval. It rejects a case where both host and target pull SDA low during an address bit, even though the bus data stays unchanged. Both original recordings passed this check and all eleven altered traces per model were rejected. The verifier checks the file inventory, decodes the saved pins and tests altered recordings offline.
+
+## Run new simulations
+
+The archived scripts in `stress/`, `stream/` and `signals/` check for the original checkout (`dfd15f75`). To use this repository instead, follow **Recreate the under-load experiments** in the [release notes](https://github.com/stephenebert/buscraft-jane-street-asic/releases). Those instructions change the revision check in a temporary copy and use the [review tag](../../../docs/current-release.md#check-the-tagged-checkout) with the routed netlist from Tiny Tapeout run `47674780883`.

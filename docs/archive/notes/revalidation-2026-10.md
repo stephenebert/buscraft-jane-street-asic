@@ -97,8 +97,8 @@ measurements.
 
 ## Read the October packet
 
-Use the [private engineering release list](https://github.com/stephenebert/buscraft/releases)
-for draft `buscraft-review-2026-10-18-followup`. Read
+The [October summary](../../../results/revalidation_20261019_summary.json) is in this checkout.
+If you have the engineering packet `buscraft-review-2026-10-18-followup`, read
 `START-HERE-20261027.md` and `REVALIDATION.md`, then verify
 `REVALIDATION-SHA256SUMS`. The original `START-HERE.md` and `RELEASE.json` remain
 historical assets covered by their original checksum list.

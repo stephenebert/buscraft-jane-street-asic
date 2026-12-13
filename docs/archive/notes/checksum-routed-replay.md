@@ -1,9 +1,9 @@
 # Recovering computed SPI replies on the routed circuit
 
 This page records the October 30 study on the **6×4 routed netlist**. The
-[November 24 recordings](https://github.com/stephenebert/buscraft-submission/blob/buscraft-review-8x4-2026-11-22-standard/docs/current-release.md#verify-the-november-24-protocol-and-gpio-checks)
-verify the checksum replies on the November 8×4. The November 4 hosted receipt
-identifies the [private 6×4 engineering report](https://github.com/stephenebert/buscraft/blob/0f9fda917b2fe96e9977f97894991758e7e45c3a/docs/checksum-routed-replay.md).
+November 24 recordings verify the checksum replies on the November 8×4.
+The [November 4 hosted receipt](../../receipts/hosted-review-20261104.json)
+identifies the 6×4 engineering report at `0f9fda91`.
 The [hardware contract](../../current-hardware.md) gives the submitted circuit’s clock settings.
 
 The combined checksum/recovery firmware passes the declared 40 MHz comparison

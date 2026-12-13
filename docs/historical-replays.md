@@ -23,7 +23,7 @@ I kept the elapsed bus intervals where the 20 ns clock allowed them. For the sta
 
 ## Check the recordings
 
-Sign in to GitHub with an account that can read this repository, then [download Buscraft-historical-replays.zip](https://github.com/stephenebert/buscraft-jane-street-asic/blob/d04faaca9110e6b4ea11482bca5add57bed862f0/results/build7/Buscraft-historical-replays.zip?raw=true). The link serves the same 30.8 MB ZIP as the draft release. From your downloads directory, check its SHA-256 and run the replay with Python 3.11 or newer.
+[Download Buscraft-historical-replays.zip](https://github.com/stephenebert/buscraft-jane-street-asic/blob/d04faaca9110e6b4ea11482bca5add57bed862f0/results/build7/Buscraft-historical-replays.zip?raw=true). This is the same 30.8 MB ZIP listed in the [download guide](current-release.md#get-the-review-package). From your downloads directory, check its SHA-256 and run the replay with Python 3.11 or newer.
 
 ```sh
 echo '6b1a4d3f989e018163d4fc11dbcc79768342cfe709105a42a2e966ef414c73ec  Buscraft-historical-replays.zip' | shasum -a 256 -c -

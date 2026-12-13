@@ -1,8 +1,9 @@
 # Complete reply-sequence test on the routed netlist
 
 This experiment replayed the saved 40 MHz autonomous-reply matrix on the
-October 30 **6×4 routed netlist**. For the same 89 cases on the two-engine
-8×4, use the [November 24 recordings](https://github.com/stephenebert/buscraft-submission/blob/buscraft-review-8x4-2026-11-22-standard/docs/current-release.md#verify-the-november-24-protocol-and-gpio-checks).
+October 30 **6×4 routed netlist**. The November 24 recordings cover the same 89 cases
+on the two-engine 8×4. See the [October results](RESULTS.md) and the
+[50 MHz replays](../../docs/historical-replays.md).
 
 The 6×4 replay used the original RTL, fixtures, firmware, observers and
 reference evidence. The fixed inventory is 42 positive runs, 42 isolated peer
@@ -11,8 +12,8 @@ restart observations. Both engines run with stimulus phases of 1, 13 and 24 ns.
 
 ## Prerequisites and reproduction
 
-For this 6×4 reproduction, use the [private engineering checkout from October 30](https://github.com/stephenebert/buscraft/tree/8a6515f00f9bdfcb139ec0b5814f7c718fcaa59d/experiments/reply_sequence_routed)
-and run from the repository root. The retained reference
+The 6×4 reproduction needs the October 30 engineering checkout at
+`8a6515f00f9bdfcb139ec0b5814f7c718fcaa59d`. Run from its root. The retained reference
 `experiments/reply_sequence/evidence/main40-full-01` must be present and match its
 bound report and source hashes. The three RTL files at that revision must match the
 qualified physical inputs. The build binding, physical qualification receipt,

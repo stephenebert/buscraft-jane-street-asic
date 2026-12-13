@@ -53,6 +53,8 @@ I changed one request at a time. I cut a Microwire write short, flipped SWD requ
 
 [Download the four-device recordings](quad-evidence.zip?raw=true). In `quad/runs/gates-healthy/pins.csv` look for `oe` equal to `e8`. That is when Buscraft drove pins 3, 5, 6 and 7 together. All five gate recordings matched RTL byte for byte. The complete four-way test used zero delay. The shorter runs with propagation delays cover three overlapping replies and only the start of the DALI exchange.
 
+For fresh simulations, follow `quad/README.md` in the ZIP. Set `--repo` to a full clone of this repository with the [trial history](../docs/receive-eight-replay.md) and `--physical` to [`Buscraft-physical.zip`](../docs/current-release.md#get-the-review-package). The runner reads commits `0bb9f21` and `0412b55` directly.
+
 ## Twelve programs
 
 I gave three fresh AI coding sessions four assignments each. Each program ran alone on one engine. After hand-in I drew two sessions per program locally. The 12 programs used 14 to 290 instruction words. All 24 pairs of RTL and gate recordings matched. I chose the tasks. Several share a bus. Each program implements part of a device. The earlier [7 of 8 score and DALI timeout](../docs/receive-eight-replay.md) stand.

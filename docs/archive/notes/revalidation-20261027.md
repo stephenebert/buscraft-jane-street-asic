@@ -87,9 +87,8 @@ assumptions, not calibrated pads, package data or board measurements.
 
 The [machine-readable summary](../../../results/revalidation_20261027_summary.json)
 contains the family ledger, source identities and receipt hashes. The
-additive private draft `buscraft-revalidation-2026-10-27` contains selected
-reports and the matching FPGA fixture. Use the
-[private engineering release list](https://github.com/stephenebert/buscraft/releases) to access it.
+separate engineering packet `buscraft-revalidation-2026-10-27` contains selected
+reports and the matching FPGA fixture.
 Older releases, failed observations and original archives are unchanged.
 The receipt packet is a reduced export, not a complete runtime or raw-trace
 archive for every experiment.

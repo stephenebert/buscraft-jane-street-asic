@@ -8,8 +8,8 @@ simulation or physical build. The review package includes no video.
 
 ## Open the material
 
-Follow the [reviewer's short path](https://github.com/stephenebert/buscraft-submission/blob/buscraft-review-8x4-2026-11-22-standard/docs/reviewer-start.md#open-the-visual-report-without-docker)
-to download, check and extract the frozen engineering release into
+These commands assume you have verified and extracted the original
+engineering release (baseline [`39baefd6d366`](../reviews/routing-reviewer.md)) into
 `build/routing-inspect-new`. On macOS, from the repository root:
 
 ```sh
@@ -22,10 +22,8 @@ directory intact. The pages display saved observations; opening them does not
 run the tests. The eight-chapter report belongs to baseline `39baefd6d366`.
 
 Also open the [recovery sequence](../../figures/recovery-review/recovery-sequence.png)
-and [recovery study](stalled-host-linux-review.md). To inspect
-its actual Linux console, use the Python-only restoration command in the
-[recovery section](https://github.com/stephenebert/buscraft-submission/blob/buscraft-review-8x4-2026-11-22-standard/docs/reviewer-start.md#the-practical-example-recover-when-approvals-stop).
-It creates `build/recovery-inspect-new/lost-third/console.log`. This later
+and [recovery study](stalled-host-linux-review.md). The Python restoration command in the original handoff
+creates `build/recovery-inspect-new/lost-third/console.log`. This later
 supplement comes from clean source `896934c`; it is not inside the baseline ZIP.
 
 ## A transaction recovers when its client disappears

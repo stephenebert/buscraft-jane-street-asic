@@ -233,8 +233,9 @@ readings is part of the overall `"status": "passed"`.
 ### Verify the final layout
 
 The November 23 supplement contains two full-duration Linux runs on the
-November 22 standard-flow netlist (`c317725c…`). Follow the release guide to
-[download the supplement from the private review draft, verify its checksum and extract it](https://github.com/stephenebert/buscraft-submission/blob/buscraft-review-8x4-2026-11-22-standard/docs/current-release.md#verify-the-november-23-application-results).
+November 22 standard-flow netlist (`c317725c…`). If you have that earlier packet,
+[verify its checksum](../../docs/final-8x4-acquisition.md#check-the-recorded-result)
+and extract the entire ZIP. For the submitted design, see the [50 MHz replay](../../docs/reviewer-start.md#one-minute-hx711-replay).
 From the extracted `buscraft-8x4-application-supplement` directory, run this
 offline check with Python 3.11 or newer.
 

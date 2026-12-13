@@ -151,8 +151,7 @@ execution sources, current auditor, run evidence hashes and negative controls.
 The original per-run manifests predate inclusion of the plan; its unchanged
 hash is bound through the top-level `before.json` instead. The repaired auditor
 is identified separately from the execution snapshots. The
-[original review handoff](https://github.com/stephenebert/buscraft-submission/blob/buscraft-review-8x4-2026-11-22-standard/docs/submission-index.md#earlier-review-handoffs)
-includes these observations as a separate latency supplement. Read `LATENCY.md`
+original review handoff includes these observations as a separate latency supplement. Read `LATENCY.md`
 and verify `LATENCY-SHA256SUMS` before restoring it. `LATENCY.json` identifies
 the later package commit; the original receipts retain their capture-time
 source revisions and local-only flags. Earlier release assets remain unchanged.
