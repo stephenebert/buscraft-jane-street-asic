@@ -2,6 +2,11 @@ name: Tiny Tapeout Build 7 layout
 
 on:
   workflow_dispatch:
+    inputs:
+      single_runner:
+        description: Run GDS and precheck on one runner without uploading artifacts
+        type: boolean
+        default: false
   workflow_call:
 
 permissions:
@@ -9,8 +14,9 @@ permissions:
 
 jobs:
   gds:
+    name: ${{ inputs.single_runner && 'GDS and CMOS5L precheck on one runner' || 'GDS and artifact upload' }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 330
+    timeout-minutes: ${{ inputs.single_runner && 360 || 330 }}
     outputs:
       harden: ${{ steps.harden.outcome }}
     steps:
@@ -25,32 +31,66 @@ jobs:
             /librelane_plugin_sram_pdn.py
             /odb_stripes.py
             /docs/info.md
+            /docs/fabrication/submission-run-48229653967.json
+            /tools/prepare_hosted_actions.py
+            /tools/prepare_build7_actions.py
+            /tools/verify_hosted_layout.py
+            /tools/check_build7_layout.py
             /src/
             /experiments/build7/
       - name: Verify registered RTL, SDCs and SRAM routing inputs
         run: sha256sum --check experiments/build7/qualification-inputs.sha256
-      - name: Harden from source with Tiny Tapeout ttihp27a
-        id: harden
-        uses: TinyTapeout/tt-gds-action@c3bc88b5690120c76e1dbd802544452cd36fa40c
+      - name: Check out the pinned Tiny Tapeout actions
+        if: inputs.single_runner
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
+          repository: TinyTapeout/tt-gds-action
+          ref: c3bc88b5690120c76e1dbd802544452cd36fa40c
+          path: build/tt-actions
+          persist-credentials: false
+      - name: Share tt_submission directly between the build and precheck
+        if: inputs.single_runner
+        run: python3 -B tools/prepare_build7_actions.py build/tt-actions
+      - name: Harden from source and package the layout on this runner
+        if: inputs.single_runner
+        uses: ./build/tt-actions
+        with: &build_inputs
           pdk: ihp-sg13cmos5l
           tools-ref: 53ac72e47ea11d042505263ca35e0a7683d12a86
           librelane-version: 3.1.0.dev4
+      - name: Harden from source with Tiny Tapeout ttihp27a
+        if: ${{ !inputs.single_runner }}
+        id: harden
+        uses: TinyTapeout/tt-gds-action@c3bc88b5690120c76e1dbd802544452cd36fa40c
+        with: *build_inputs
       - name: Collect final gate, delay, source and PDK views
         run: |
           python3 experiments/build7/collect_qualification.py "$RUNNER_TEMP/build7-qualification"
           docker image ls --digests --no-trunc > "$RUNNER_TEMP/build7-qualification/images.txt"
       - name: Save exact simulation and equivalence inputs
+        if: ${{ !inputs.single_runner }}
         uses: actions/upload-artifact@v7
         with:
           name: build7-qualification
           path: ${{ runner.temp }}/build7-qualification/
           retention-days: 7
           if-no-files-found: error
+      - name: Run the official CMOS5L precheck on the local package
+        if: inputs.single_runner
+        uses: ./build/tt-actions/precheck
+        with:
+          tools-ref: 53ac72e47ea11d042505263ca35e0a7683d12a86
+      - name: Verify the ten prechecks and compare the new GDS and netlist
+        if: inputs.single_runner
+        shell: bash
+        run: |
+          python3 -B tools/check_build7_layout.py | tee "$RUNNER_TEMP/layout-check.txt"
+          sed 's/^/    /' "$RUNNER_TEMP/layout-check.txt" >> "$GITHUB_STEP_SUMMARY"
 
   precheck:
+    name: CMOS5L precheck from uploaded artifact
     needs: gds
-    if: ${{ !cancelled() && needs.gds.outputs.harden == 'success' }}
+    if: ${{ !cancelled() && !inputs.single_runner && needs.gds.outputs.harden == 'success' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 95
     steps:

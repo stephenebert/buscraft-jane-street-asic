@@ -31,6 +31,10 @@ Start with the [instruction and loader reference](isa.md). The following checks 
 
 The [manual workflow](../.github/workflows/gds.yaml) uses the pinned Tiny Tapeout action and LibreLane 3.1.0.dev4. Its [18 registered inputs](../experiments/build7/qualification-inputs.sha256) include the [routing repair](../experiments/build7/physical/README.md). Skipping that step yields a different build. The [fabrication guide](fabrication/README.md) identifies the earlier submission build, with its official precheck results. The [release guide](current-release.md#physical-implementation) explains how to verify the archived layout offline.
 
+In **Actions → Tiny Tapeout Build 7 layout → Run workflow**, select **Run GDS and precheck on one runner without uploading artifacts** to check the design without storing the build on GitHub. The [setup script](../tools/prepare_build7_actions.py) checks both upstream action files by SHA-256, removes five file transfers and gives precheck a separate Python environment. Both stages use the same `tt_submission/` directory.
+
+The [last step](../tools/check_build7_layout.py) requires all ten tests to pass, verifies the 45 qualification files and compares the netlist and GDS with the [archived run](fabrication/submission-run-48229653967.json). It clears only the GDS timestamps for that comparison. The hashes appear in the job summary. Leave the box unchecked to save the files and run precheck on a second runner.
+
 ## External signals
 
 Release external drivers, apply reset and allow 512 active clocks for memory initialization. [Read the six identity words](info.md) for every engine before loading and reading back a program. Use the [pin instructions](../experiments/build7/README.md) and check that STOP releases the assigned wires. The [ULX3S port](../fpga/build7/README.md) has been mapped and simulated. There is no physical board result.
