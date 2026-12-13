@@ -6,8 +6,10 @@ Stephen Ebert
 
 Jane Street Protocol Emulator ASIC Competition
 
-**Two Linux drivers reported 0 °C when the sensor sent no temperature bytes.** I ran Linux in QEMU against a simulation of the routed chip. One engine emulated an I²C sensor and withheld its acknowledgement. A second watched the pins and flagged the missing reply. The DS1621 and LM77 drivers treated the adapter’s error as a measurement. With two local patches, Linux reported the error and retried on the bus. [See both readings and the retry](docs/reviewer-start.md#two-drivers-reported-a-temperature-the-sensor-never-sent).
+**I reconnected a simulated thermometer. Linux still said 0 °C.** One Buscraft engine played a DS1621 set to 28 °C. I opened both I²C wires for one read. Linux in QEMU reported zero. After I reconnected them, the driver returned its cached zero without touching either wire. The LM77 did the same at 32 °C. I changed both drivers to check for errors before updating the cache. With those changes Linux returned an error and went back to the sensor on retry.
 
+- [Watch the GPIO counter when I reconnect the sensor](evidence/README.md#reconnecting-the-sensor)
+- [See why three drivers reported −121 °C](evidence/README.md#one-missing-ack)
 - [Watch the one-minute HX711 replay](docs/reviewer-start.md#one-minute-hx711-replay)
 - [Try a fault in the offline playground](#try-it)
 - [See how Buscraft meets the judging criteria](docs/judges-brief.md#judging-criteria)
@@ -19,6 +21,8 @@ Buscraft fits in 8 × 4 Tiny Tapeout tiles. Its [four engines](docs/current-hard
 
 | Question | What I tested |
 |---|---|
+| Can all four answer at once? | [Microwire, SWD, 1-Wire and DALI](evidence/README.md#four-replies) drove their pins together for 219 clocks. I changed one request at a time. The other three buses matched the good run edge for edge in all four cases. |
+| What fits in one engine? | I tried to overwrite a byte without re-enabling writes. The [138-word FRAM program](evidence/README.md#twelve-programs) kept the old byte. All 12 programs in this trial passed two sets of inputs drawn after hand-in. |
 | Can three buses run at once? | [CAN, LIN and SMBus](docs/three-buses.md) ran together. Each rejected a bad request and answered the next valid one. All 18 unaffected waveforms matched their controls edge for edge. |
 | Can a sensor fault disturb a serial transfer? | [Two engines emulated and checked a scale](experiments/build7/under_load/). The other two relayed SPI to UART. A stale reading raised one alarm without shifting a serial edge. |
 | Can firmware answer an unseen request? | In the [eight-role draw](https://github.com/stephenebert/buscraft-asic/blob/0bb9f210380c25227e7efaac57ef1e2ea5d638b9/experiments/build7/receive_eight/README.md), 7 of 8 passed within the gate simulator’s time limit. Four replied on the bus and three reported decoded values on a separate pin. [Replay the trial](docs/receive-eight-replay.md). In an earlier draw, three fresh AI sessions wrote [I²C, native SD and MDIO responders](experiments/build7/reactive/) before the test data was drawn. |
@@ -27,9 +31,11 @@ Buscraft fits in 8 × 4 Tiny Tapeout tiles. Its [four engines](docs/current-hard
 
 ## Try it
 
+From a checkout, run `python3 -B evidence/verify.py` with Python 3.11 or later. It checks the [Linux, four-device and single-engine recordings](evidence/README.md#check-the-recordings) offline. To watch the Linux tests, extract [linux-evidence.zip](evidence/linux-evidence.zip?raw=true) and open `linux-evidence/demo/index.html` or `linux-evidence/demo/drivers.html`.
+
 Extract `Buscraft-quick-review.zip` from the [review package](docs/current-release.md#get-the-review-package) and open `Buscraft-playground.html` in a browser. Click **Flip bit 7**. One engine raises an alarm while the other saves `E2` instead of `62`. If you have a checkout, open `demo/playground/index.html` with its [folder](demo/playground/) intact.
 
-To check the saved recordings, run `python3 -B verify.py` in the extracted folder with Python 3.11 or later. On my machine this took about 12 seconds. Look for `Archived digital evidence checked` on the final `PASS` line.
+To check the quick-review recordings, run `python3 -B verify.py` in the extracted folder with Python 3.11 or later. On my machine this took about 12 seconds. Look for `Archived digital evidence checked` on the final `PASS` line.
 
 To rerun the [Modbus simulation](examples/build7/README.md), use Python 3.11 or later and Icarus Verilog. Run these commands from the root of a fresh checkout.
 

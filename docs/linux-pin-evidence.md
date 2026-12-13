@@ -12,6 +12,8 @@ The [earlier temperature experiment](reviewer-start.md#two-drivers-reported-a-te
 
 Each total includes RTL and functional routed-gate simulations. The gate model used the submitted netlist without propagation delays.
 
+I later [opened both wires with the stock drivers loaded](../evidence/README.md#reconnecting-the-sensor). That recording shows what each driver returned after I reconnected the sensor.
+
 ## Check the recordings
 
 Download `Buscraft-linux-pin-evidence.zip` from [this repository's releases](https://github.com/stephenebert/buscraft-asic/releases). It is a supplement to the [seven-file tagged release](current-release.md#check-all-seven-downloads).

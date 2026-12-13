@@ -7,6 +7,8 @@ The [physical verification package](current-release.md) uses IHP-Open-PDK revisi
 | [LibreLane step](../librelane_plugin_sram_pdn.py) and [stripe generator](../odb_stripes.py) | [Ken Pettit, Prism](https://github.com/kdp1965/ihp-um-janestreet-prism), Apache-2.0 | Extend Metal4 supply stripes across the IHP memories and allocate tracks to cover the arrays and standard-cell band. The files retain their upstream credits. |
 | [Two local Linux 6.12 patches](../experiments/build7/driver_matrix/patches/) | [DS1621](https://github.com/torvalds/linux/blob/v6.12/drivers/hwmon/ds1621.c) by Christian W. Zuckschwerdt and contributors, [LM77](https://github.com/torvalds/linux/blob/v6.12/drivers/hwmon/lm77.c) by Andras BALI and contributors, both GPL-2.0-or-later | Preserve read failures when refreshing cached temperatures and report them through sysfs. The patches retain the drivers’ license. No kernel binary is included. |
 
+The [Linux 7.3.8 recordings](../evidence/README.md) include six unmodified hwmon driver sources with their original notices and GPL-2.0-or-later identifiers, plus the local patches. The guest and kernel fixtures carry GPL-2.0-only identifiers. The archive includes `NOTICE`, `LICENSE` and `LICENSE.GPL-2.0` and contains no Linux binaries.
+
 ## Earlier packages
 
 The separate [hosted verification supplement](hosted-single-job.md#verified-run)

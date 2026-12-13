@@ -2,6 +2,9 @@
 
 - [Try a fault](#try-a-fault-yourself)
 - [USB gamepad replay](#usb-gamepad-replay)
+- [The disconnected sensor and 27-driver test](../evidence/README.md)
+- [Four replies on eight pins](../evidence/README.md#four-replies)
+- [Twelve programs for one engine](../evidence/README.md#twelve-programs)
 - [Linux driver test](#two-drivers-reported-a-temperature-the-sensor-never-sent)
 - [Judging criteria](judges-brief.md#judging-criteria)
 - [Verification](#how-did-i-check-the-hardware)
@@ -45,7 +48,9 @@ The [driver calculations](../experiments/build7/driver_matrix/#why-two-readings-
 
 **What if the application retries immediately?** On [Linux 7.3.8](receive-retry.md#retrying-a-temperature-read), all eight retries against simulated pins repeated the false reading from cache. The watcher saw no second I²C transfer. With the same local patches, both drivers reported the error and fetched fresh data on retry. The [retry records](receive-retry.md#retrying-a-temperature-read) show all four cases on both chip models.
 
-In a [separate controller test](linux-pin-evidence.md), Linux 7.3.8 drove the simulated pins through its own I²C controller. A diagnostic to an unused address returned `ENXIO` after four unanswered attempts. The earlier stock-driver experiment above used a test adapter to return the error.
+What if Linux drives the pins itself? I first tried an [unused address](linux-pin-evidence.md). Then I [disconnected the simulated DS1621](../evidence/README.md#reconnecting-the-sensor) for one refresh. Linux's `i2c-gpio` driver made 16 unanswered attempts. After I reconnected the wires, the very next temperature read made no GPIO calls. The sensor and checker were on the isolated side of the break.
+
+In a [separate test with 27 selected drivers](../evidence/README.md#one-missing-ack), the virtual adapter reported `EREMOTEIO` for a single missing ACK. Six drivers returned numbers. Switch the error code in the offline replay and watch which temperatures change.
 
 ## Try a fault yourself
 

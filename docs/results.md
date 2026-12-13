@@ -4,6 +4,10 @@ Every row reports a result on the [final 50 MHz layout](current-release.md#physi
 
 | Workload | Origin | What happened at 50 MHz |
 |---|---|---|
+| [Reconnecting a sensor](../evidence/README.md#reconnecting-the-sensor) | After the final freeze, Linux 7.3.8 | In 24 GPIO boots I compared a disconnection, a genuine zero and a steady temperature. Both stock drivers kept the false zero on reconnection. |
+| [One missing ACK](../evidence/README.md#one-missing-ack) | After the final freeze, Linux 7.3.8 | Of 27 selected drivers, 21 returned the error and six returned numbers. Local changes corrected all 24 missed reads and preserved the other 240 paired readings. |
+| [Four programs at once](../evidence/README.md#four-replies) | Four hand-ins from the eight-role trial | Microwire, SWD, 1-Wire and DALI drove their own outputs for 219 clocks together. The other three recordings matched the control after each of four changes. |
+| [Twelve programs tested separately](../evidence/README.md#twelve-programs) | After the final freeze, inputs drawn locally | Three fresh AI sessions each wrote four programs. All 24 RTL and functional gate pairs matched. |
 | [11 Linux sensor drivers](../experiments/build7/driver_matrix/) | After the final freeze | A checker with a known expected value flagged 56 injected cases. Stock Linux returned 46 numbers and 10 errors. [Two local fixes](../experiments/build7/driver_matrix/#testing-the-two-fixes) changed that to 44 and 12. All 56 scheduled reads after cache expiry recovered in each run. |
 | [Immediate Linux retries](receive-retry.md#retrying-a-temperature-read), [Test harness](../experiments/build7/linux_retry/) | After the final freeze, Linux 7.3.8 | All eight stock retries repeated a false reading without a transfer. After local fixes, all eight fetched fresh data. |
 | [Live-request draw](../experiments/build7/reactive/) | After the final freeze | Three fresh AI sessions wrote I²C, native SD CMD8 and MDIO responders. All three first submissions passed two sessions apiece on RTL and functional gates. The data came from a second beacon after assembly. |
