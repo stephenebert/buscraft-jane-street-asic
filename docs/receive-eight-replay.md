@@ -1,6 +1,6 @@
 # Replay the eight-role trial
 
-Seven of the eight programs met the registered rule on both RTL and the routed gates. Four replied on their own bus. Three decoded accelerated inputs and reported a value on a separate pin. DALI passed on RTL and reached the registered 30-minute wall-time limit on gates. Its separate, longer run started alongside the registered attempt and matched all 270 RTL pin records. The [scorecard](https://github.com/stephenebert/buscraft-asic/blob/0bb9f210380c25227e7efaac57ef1e2ea5d638b9/experiments/build7/receive_eight/README.md) includes each role, its wire speed and its fault case.
+Seven of the eight programs met the registered rule on both RTL and the routed gates. Four replied on their own bus. Three decoded accelerated inputs and reported a value on a separate pin. DALI passed on RTL and reached the registered 30-minute wall-time limit on gates. Its separate, longer run started alongside the registered attempt and matched all 270 RTL pin records. The [scorecard](https://github.com/stephenebert/buscraft-jane-street-asic/blob/0bb9f210380c25227e7efaac57ef1e2ea5d638b9/experiments/build7/receive_eight/README.md) includes each role, its wire speed and its fault case.
 
 ## Check the saved pins
 
@@ -8,7 +8,7 @@ Use Bash, Git, GitHub CLI, Python 3.11 or newer with `venv` and `pip`, and a run
 
 ~~~sh
 review_work=$(mktemp -d)
-gh repo clone stephenebert/buscraft-asic "$review_work/trial" -- \
+gh repo clone stephenebert/buscraft-jane-street-asic "$review_work/trial" -- \
   --branch trial/receive-respond-20261211 --single-branch
 cd "$review_work/trial"
 git switch --detach 538e86d8076953efbfbc3d8b3f10745e677612b7
@@ -32,7 +32,7 @@ To see a program run on both hardware models, continue in the same shell. SWD is
 
 ~~~sh
 trial=experiments/build7/receive_eight
-gh release download buscraft-review-50mhz-r2 --repo stephenebert/buscraft-asic \
+gh release download buscraft-review-50mhz-r2 --repo stephenebert/buscraft-jane-street-asic \
   --pattern Buscraft-physical.zip --dir "$review_work/assets"
 export BUSCRAFT_SIMULATOR=buscraft-receive-trial:oss20260919
 docker build --platform linux/arm64 -t "$BUSCRAFT_SIMULATOR" demo/reviewer

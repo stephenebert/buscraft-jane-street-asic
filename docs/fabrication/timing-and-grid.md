@@ -18,7 +18,7 @@ The power-grid metric of 22,384 first appeared **before the SRAM power stripes w
 
 The flow allows these intermediate findings with `ERROR_ON_PDN_VIOLATIONS` set to `false`. The [stripe step](grid/extend-power-stripes.txt) then added 50 full-height stripes on each net. After routing, [OpenROAD checked connectivity again](grid/post-route-connectivity.txt) and reported that all shapes on VPWR and VGND were connected. The final metrics still carry the earlier count. The later check establishes connectivity in the routed model. Supply integrity on silicon remains unmeasured.
 
-The four linked reports are byte-for-byte copies from [this repository’s workflow run](https://github.com/stephenebert/buscraft-asic/actions/runs/48229653967), artifact `GDS_logs` (ID `16255959729`, SHA-256 `63719eacf4fe0ad2703a0cd6da14b6e9bfa71b4ad5c2dadc1ad2c73b03a7591f`). They come from steps 21 (GeneratePDN), 22 (ExtendPowerStripes) and 60 (IRDropReport). To check the marker totals and both final messages in your checkout, run these commands from the repository root.
+The four linked reports are byte-for-byte copies from [run 48229653967](submission-run-48229653967.json), artifact `GDS_logs` (ID `16255959729`, SHA-256 `63719eacf4fe0ad2703a0cd6da14b6e9bfa71b4ad5c2dadc1ad2c73b03a7591f`). They come from steps 21 (GeneratePDN), 22 (ExtendPowerStripes) and 60 (IRDropReport). To check the marker totals and both final messages in your checkout, run these commands from the repository root.
 
 ```sh
 grep -c '^violation type:' docs/fabrication/grid/*-grid-errors.rpt

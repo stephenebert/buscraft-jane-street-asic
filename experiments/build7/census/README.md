@@ -27,7 +27,7 @@ I copied and hashed the 30 [first submissions](handins.json) in seven batches be
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Submissions | 9 | 3 | 9 | 4 | 1 | 2 | 2 |
 
-**Grading.** Each generator saw two withheld bytes at assembly time. The loader read back every word. A passive pull on pin 3 selected which message to send. The harness made no further changes during capture. I compared all public pin records from RTL and the hosted functional netlist. The [external decoder](external/README.md) received the resolved levels and timestamps. I wrote some format-specific checks in the [original grader](https://github.com/stephenebert/buscraft-asic/blob/buscraft-review-50mhz-r2/experiments/build7/census/grade.py) after seeing the decoder annotations. To test those checks, I swapped the expected answers for each pair of recordings. The grader rejected all 60 mismatches. No firmware repairs or replacements entered the score.
+**Grading.** Each generator saw two withheld bytes at assembly time. The loader read back every word. A passive pull on pin 3 selected which message to send. The harness made no further changes during capture. I compared all public pin records from RTL and the hosted functional netlist. The [external decoder](external/README.md) received the resolved levels and timestamps. I wrote some format-specific checks in the [original grader](https://github.com/stephenebert/buscraft-jane-street-asic/blob/buscraft-review-50mhz-r2/experiments/build7/census/grade.py) after seeing the decoder annotations. To test those checks, I swapped the expected answers for each pair of recordings. The grader rejected all 60 mismatches. No firmware repairs or replacements entered the score.
 
 ## What counts as one entry?
 

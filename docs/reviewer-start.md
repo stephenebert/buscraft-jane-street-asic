@@ -64,7 +64,7 @@ The first firmware kept sending unchanged reports after Linux asked for updates 
 
 In an earlier wire-only pilot, I released the button before the retry. The first firmware still repeated the pressed report. That pilot used RTL and routed gates before the first draw. All gamepad gate runs used the submitted netlist without propagation delays.
 
-Download `Buscraft-usb-gamepad.zip` from [the release assets](https://github.com/stephenebert/buscraft-asic/releases). These commands use Python 3.11 or newer to decode saved pins and check them against the saved Linux logs. The ZIP’s README gives separate instructions for running new simulations. Start in your download directory and extract into a fresh folder.
+Download `Buscraft-usb-gamepad.zip` from [the release assets](https://github.com/stephenebert/buscraft-jane-street-asic/releases). These commands use Python 3.11 or newer to decode saved pins and check them against the saved Linux logs. The ZIP’s README gives separate instructions for running new simulations. Start in your download directory and extract into a fresh folder.
 
 ~~~sh
 echo '0fa938226a62b0a6259e68d43a86e780006b2b7de5f1e40d4c76aa87ba3d7608  Buscraft-usb-gamepad.zip' | shasum -a 256 -c -
@@ -82,7 +82,7 @@ What if you release the button *before* the host retries? The corrected firmware
 
 I also checked the wires for both button states and both toggles. All four cases passed on RTL and again on functional routed gates. The original poll and its retry began 10 ms apart. The other polls were 200 µs apart. For those four host schedules, the RTL proof covers any digital button changes during the retry interval. The USB data edges matched on gates. Two auxiliary receiver signals sometimes changed one 20 ns clock earlier on gates. These tests exercise the device with a simulated host. The Linux result is in the replay above.
 
-Download `Buscraft-USB-retry-proof.zip` from [the release assets](https://github.com/stephenebert/buscraft-asic/releases). In your download directory, use Python 3.11 or newer to replay the saved pins and check the report selected by the firmware.
+Download `Buscraft-USB-retry-proof.zip` from [the release assets](https://github.com/stephenebert/buscraft-jane-street-asic/releases). In your download directory, use Python 3.11 or newer to replay the saved pins and check the report selected by the firmware.
 
 ~~~sh
 echo '585b61f821b165bd90cdc214fb64f925b01e323374628e9ed4ba48aea8e309cc  Buscraft-USB-retry-proof.zip' | shasum -a 256 -c -
@@ -113,7 +113,7 @@ To run the proofs again, use `python3 -B verify.py --prove` in the extracted dir
 
 ## How to check the protocol draws
 
-**7 of 8 roles passed the preregistered receive-and-respond trial.** A beacon picked eight roles from 38 candidates. Eight fresh AI coding sessions wrote one program each before a second draw supplied the test inputs. All eight programs passed on RTL. Within the 30-minute wall-time limit on the routed-gate simulator, four programs replied on the protocol bus and three decoded accelerated inputs and reported a value on a separate UART pin. DALI timed out. A longer run started alongside the registered attempt and passed in 54 minutes on the same netlist, with all 270 pin records matching RTL. [Scorecard](https://github.com/stephenebert/buscraft-asic/blob/0bb9f210380c25227e7efaac57ef1e2ea5d638b9/experiments/build7/receive_eight/README.md) and [replay commands and dependencies](receive-eight-replay.md).
+**7 of 8 roles passed the preregistered receive-and-respond trial.** A beacon picked eight roles from 38 candidates. Eight fresh AI coding sessions wrote one program each before a second draw supplied the test inputs. All eight programs passed on RTL. Within the 30-minute wall-time limit on the routed-gate simulator, four programs replied on the protocol bus and three decoded accelerated inputs and reported a value on a separate UART pin. DALI timed out. A longer run started alongside the registered attempt and passed in 54 minutes on the same netlist, with all 270 pin records matching RTL. [Scorecard](https://github.com/stephenebert/buscraft-jane-street-asic/blob/0bb9f210380c25227e7efaac57ef1e2ea5d638b9/experiments/build7/receive_eight/README.md) and [replay commands and dependencies](receive-eight-replay.md).
 
 The [three-role draw](../experiments/build7/blind/beacon.json) and [30-role draw](../experiments/build7/census/beacon.json) each include a private GitHub branch event and two copies of the public beacon response. The archived event gives the registration time. The signed public rounds supply the random values needed to reproduce both selections offline. Checking that the bundled plans match the files in those two registered commits requires access to the earlier private repository.
 
@@ -123,7 +123,7 @@ For the [live-request trial](../experiments/build7/reactive/README.md#what-was-f
 
 ## How did I check the hardware?
 
-The [source map](repository-guide.md) identifies the four active modules. The [hosted layout comparison](submission-provenance.md#verify-the-hosted-layout) shows how to check this repository’s ten Tiny Tapeout prechecks and compare its GDS with the released layout. I have no board or silicon measurements.
+The [source map](repository-guide.md) identifies the four active modules. The [hosted layout comparison](submission-provenance.md#verify-the-hosted-layout) shows how to check the ten Tiny Tapeout prechecks from run `48229653967` and compare its GDS with the engineering layout. I have no board or silicon measurements.
 
 The [independent model](../test/build7_reference/README.md) matched 66,408 engine states across 256 programs. Two [formal checks](../test/build7_properties/README.md) cover pad ownership and memory grants. The [routed timing audit](../experiments/build7/timing_audit/README.md) checks the HX711 registers used in the 86.237 ns calculation.
 

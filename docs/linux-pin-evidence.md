@@ -16,7 +16,7 @@ I later [opened both wires with the stock drivers loaded](../evidence/README.md#
 
 ## Check the recordings
 
-Download `Buscraft-linux-pin-evidence.zip` from [this repository's releases](https://github.com/stephenebert/buscraft-asic/releases). It is a supplement to the [seven-file tagged release](current-release.md#check-all-seven-downloads).
+Download `Buscraft-linux-pin-evidence.zip` from [this repository's releases](https://github.com/stephenebert/buscraft-jane-street-asic/releases). It is a supplement to the [seven-file tagged release](current-release.md#check-all-seven-downloads).
 
 The archive's SHA-256 is `883ca2d2dea4db3346182eebce92554d2c8d7425d5980b75786aaf88683b2db7`. From your download directory, run the following with Python 3.8 or later. The check uses only the Python standard library.
 

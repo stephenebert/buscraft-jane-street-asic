@@ -4,9 +4,9 @@
 
 On `main`, [check all three archives](../evidence/README.md#check-the-recordings) from a checkout or download [linux-evidence.zip](../evidence/linux-evidence.zip?raw=true) to see the [first read after reconnection](../evidence/README.md#reconnecting-the-sensor). The earlier review tag predates these tests.
 
-For the tagged review package, look for `Buscraft-quick-review.zip` under **Assets** in [this repository’s releases](https://github.com/stephenebert/buscraft-asic/releases). To try the playground, extract the ZIP, open `Buscraft-playground.html` in a browser and click **Flip bit 7** to see the alarm.
+For the tagged review package, look for `Buscraft-quick-review.zip` under **Assets** in [this repository’s releases](https://github.com/stephenebert/buscraft-jane-street-asic/releases). To try the playground, extract the ZIP, open `Buscraft-playground.html` in a browser and click **Flip bit 7** to see the alarm.
 
-To [check the saved recordings](#check-the-application-recordings), download `SHA256SUMS.txt` alongside the ZIP. The release has seven base files and five optional supplements. To [check the seven base files](#check-all-seven-downloads), use the [review tag](https://github.com/stephenebert/buscraft-asic/tree/buscraft-review-50mhz-r2) and the assets in the table below. `SHA256SUMS.txt` lists the six other base files.
+To [check the saved recordings](#check-the-application-recordings), download `SHA256SUMS.txt` alongside the ZIP. The release has seven base files and five optional supplements. To [check the seven base files](#check-all-seven-downloads), use the [review tag](https://github.com/stephenebert/buscraft-jane-street-asic/tree/buscraft-review-50mhz-r2) and the assets in the table below. `SHA256SUMS.txt` lists the six other base files.
 
 | Release asset | What to do |
 |---|---|
@@ -51,7 +51,7 @@ The [30-role study](../experiments/build7/census/README.md) reassembles the imag
 The registered studies check the exact assembler source used in the original runs. On `main`, the assembler also lets you correct a rejected batch and retry it safely. For the original experiments, open a terminal outside your working copy and get the tested version once.
 
 ~~~sh
-git clone --branch buscraft-review-50mhz-r2 https://github.com/stephenebert/buscraft-asic.git buscraft-review
+git clone --branch buscraft-review-50mhz-r2 https://github.com/stephenebert/buscraft-jane-street-asic.git buscraft-review
 cd buscraft-review
 ~~~
 
@@ -93,7 +93,7 @@ The [additional checks in the checkout](build-and-bringup.md#check-the-design-in
 
 <a id="layout-and-timing"></a>
 
-**All ten official Tiny Tapeout prechecks passed in this repository.** [Run `48229653967`](https://github.com/stephenebert/buscraft-asic/actions/runs/48229653967) used hardware revision `0412b55`. The [run record](fabrication/submission-run-48229653967.json) identifies the ten tests and the raw GDS. To compare it with the original engineering layout, follow the [offline hosted-layout check](submission-provenance.md#verify-the-hosted-layout).
+**All ten official Tiny Tapeout prechecks passed.** Run `48229653967` used hardware revision `0412b55`. The [run record](fabrication/submission-run-48229653967.json) identifies the ten tests and the raw GDS. To compare it with the original engineering layout, follow the [offline hosted-layout check](submission-provenance.md#verify-the-hosted-layout).
 
 An earlier rebuild in the submission repository also passed all ten. Its [test results](fabrication/precheck/results.xml) belong to [run `48214307554`](fabrication/run.json).
 
@@ -109,7 +109,7 @@ The hosted netlist and DEF are byte-identical to the ones used locally. The GDS 
 
 | View | SHA-256 |
 |---|---|
-| This repository’s run 48229653967 GDS | `245976bd6cd2401f7b58a225c2773a114f78ef51b3515f56862942c33a2f9d32` |
+| Hosted run 48229653967 GDS | `245976bd6cd2401f7b58a225c2773a114f78ef51b3515f56862942c33a2f9d32` |
 | Engineering run 47674780883 GDS | `e78b4d526c188e595c1aa1e722666aac03565aac6b23e15ba6bee7288bf782f4` |
 | Local GDS | `50cc018bb295015f4d587a4e8b7ff3c941eaaea6b0fdc688ab0e8a0f4382301b` |
 | Logical gate netlist | `40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a` |

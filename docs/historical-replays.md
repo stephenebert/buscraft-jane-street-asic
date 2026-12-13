@@ -23,7 +23,7 @@ I kept the elapsed bus intervals where the 20 ns clock allowed them. For the sta
 
 ## Check the recordings
 
-Sign in to GitHub with an account that can read this repository, then [download Buscraft-historical-replays.zip](https://github.com/stephenebert/buscraft-asic/blob/d04faaca9110e6b4ea11482bca5add57bed862f0/results/build7/Buscraft-historical-replays.zip?raw=true). The link serves the same 30.8 MB ZIP as the draft release. From your downloads directory, check its SHA-256 and run the replay with Python 3.11 or newer.
+Sign in to GitHub with an account that can read this repository, then [download Buscraft-historical-replays.zip](https://github.com/stephenebert/buscraft-jane-street-asic/blob/d04faaca9110e6b4ea11482bca5add57bed862f0/results/build7/Buscraft-historical-replays.zip?raw=true). The link serves the same 30.8 MB ZIP as the draft release. From your downloads directory, check its SHA-256 and run the replay with Python 3.11 or newer.
 
 ```sh
 echo '6b1a4d3f989e018163d4fc11dbcc79768342cfe709105a42a2e966ef414c73ec  Buscraft-historical-replays.zip' | shasum -a 256 -c -
@@ -32,7 +32,7 @@ cd Buscraft-historical-replays
 python3 -B verify.py
 ```
 
-Look for a final `PASS` after 1,004 file checks. If you have checked out the review tag `buscraft-review-50mhz-r2`, run `python3 -B verify.py --checkout /path/to/buscraft-asic` to compare the three top-level records with that checkout. Both commands work offline. To inspect a capture yourself, find its SHA-256 in the index and open the file of that name in `data/`. Identical captures share one file.
+Look for a final `PASS` after 1,004 file checks. If you have checked out the review tag `buscraft-review-50mhz-r2`, run `python3 -B verify.py --checkout /path/to/buscraft-jane-street-asic` to compare the three top-level records with that checkout. Both commands work offline. To inspect a capture yourself, find its SHA-256 in the index and open the file of that name in `data/`. Identical captures share one file.
 
 | Evidence in the download | What you can check offline |
 | --- | --- |
