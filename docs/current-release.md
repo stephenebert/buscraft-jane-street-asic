@@ -93,7 +93,9 @@ The [additional checks in the checkout](build-and-bringup.md#check-the-design-in
 
 <a id="layout-and-timing"></a>
 
-**All ten official Tiny Tapeout prechecks passed.** Run `48229653967` used hardware revision `0412b55`. The [run record](fabrication/submission-run-48229653967.json) identifies the ten tests and the raw GDS. To compare it with the original engineering layout, follow the [offline hosted-layout check](submission-provenance.md#verify-the-hosted-layout).
+**All ten official Tiny Tapeout prechecks passed** in [run 49094746040](https://github.com/stephenebert/buscraft-jane-street-asic/actions/runs/49094746040) at `c878b10`. I ran [the build and precheck on one runner](build-and-bringup.md#layout). Open **GDS and CMOS5L precheck on one runner** for the results. GitHub marks the separate job for uploaded files as skipped.
+
+The rebuild checked all 18 source inputs and 45 qualification files. Its GDS matched [run 48229653967](fabrication/submission-run-48229653967.json) after clearing the timestamps in 193 records. That earlier run used hardware revision `0412b55`. The [offline comparison](submission-provenance.md#verify-the-hosted-layout) uses its archived files and the original engineering layout.
 
 An earlier rebuild in the submission repository also passed all ten. Its [test results](fabrication/precheck/results.xml) belong to [run `48214307554`](fabrication/run.json).
 
@@ -109,6 +111,7 @@ The hosted netlist and DEF are byte-identical to the ones used locally. The GDS 
 
 | View | SHA-256 |
 |---|---|
+| Rebuilt GDS, run 49094746040 | `d7810759eafa7e83cb5c6bb233a2d62fc88678346767dddebf9e558dab2ac9b3` |
 | Hosted run 48229653967 GDS | `245976bd6cd2401f7b58a225c2773a114f78ef51b3515f56862942c33a2f9d32` |
 | Engineering run 47674780883 GDS | `e78b4d526c188e595c1aa1e722666aac03565aac6b23e15ba6bee7288bf782f4` |
 | Local GDS | `50cc018bb295015f4d587a4e8b7ff3c941eaaea6b0fdc688ab0e8a0f4382301b` |

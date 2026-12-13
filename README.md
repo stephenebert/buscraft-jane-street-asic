@@ -69,7 +69,7 @@ The [test workflow](.github/workflows/test.yaml) runs the pin tests on the selec
 | [Whole-chip proof](test/build7_whole/) | I checked the wiring and all 3,044 register bits outside SRAM for one clock edge, assuming matching memory responses. |
 | [RTL-to-gate equivalence](results/build7/equivalence.json) | EQY and ABC matched the RTL to the routed logic with identical SRAM responses. Both caught a deliberate swap of two address bits. |
 | [HX711 timing](experiments/build7/timing_audit/) | An 86.237 ns bound if the input is captured on the expected cycle. One more clock exceeds 100 ns. |
-| [GDS and prechecks](docs/current-release.md#physical-implementation) | All ten official prechecks passed in [Tiny Tapeout run 48229653967](docs/fabrication/submission-run-48229653967.json). [Compare its layout with the archived GDS](docs/submission-provenance.md#verify-the-hosted-layout). |
+| [GDS and prechecks](docs/current-release.md#physical-implementation) | All ten official prechecks passed in [Tiny Tapeout run 49094746040](https://github.com/stephenebert/buscraft-jane-street-asic/actions/runs/49094746040). The GDS matched the [archived layout](docs/submission-provenance.md#verify-the-hosted-layout) apart from timestamps. |
 
 I used AI for design, programming, testing, analysis, editing and review. Three fresh AI coding sessions wrote firmware for [30 transmit roles](experiments/build7/census/TASKS.md), including FlexRay, DMX512 and USB Power Delivery. Three new sessions extended the prepared-message tests to [one live byte per role](experiments/build7/live_data/). Ten roles used scaled time.
 
