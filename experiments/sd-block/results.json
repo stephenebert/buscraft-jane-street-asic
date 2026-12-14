@@ -1,0 +1,156 @@
+{
+  "images": [
+    "011bc025a995b15e703ee8a41cf73588856b7bf5a8ece10a4c8f5797f4e4bf29",
+    "9810afe2b864be10a1cd30bc0f91b63ec7d9c8abc996e8e973e7c5f85855b046",
+    "1735c5ccfb73b2154d899a3a993721d55d3ef15b4d9d548176eba1c81e295aa1",
+    "4a461499f9c0bb0d3ae90db56095fab7de42f564875f87c544245a6e92c2a732"
+  ],
+  "bench": "ca1b3c5dd50f5391393c6594e587f0209bbb9f86d173e2738876c9a0ad6679a6",
+  "netlist": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "cases": {
+    "standard": {
+      "frames": 4,
+      "readbacks": [
+        {
+          "sha256": "4961016cda71c2036b4e2f860f86103cb393961359f529f8ebf8bdfd65eca3ef",
+          "crc": "4be6"
+        }
+      ],
+      "setup_ps": 730001,
+      "hold_ps": 1349999,
+      "launch_offset_ps": 1,
+      "seed": "sector-A",
+      "pins": "be5edeb686a5b88e55c4d425bad44c9854dc139b484a870cb6f47d6f8890cbc6"
+    },
+    "phase1": {
+      "frames": 4,
+      "readbacks": [
+        {
+          "sha256": "c190ce0ab67e3d93a7628b4d81a5ce9d0a6ca1375bb0f908e0942646e22c4690",
+          "crc": "1047"
+        }
+      ],
+      "setup_ps": 735001,
+      "hold_ps": 1344999,
+      "launch_offset_ps": 5001,
+      "seed": "sector-1",
+      "pins": "86722cb0ac723bd272616a5406919bdb3bc4f42afb54af385904d4c5a1f37e93"
+    },
+    "phase2": {
+      "frames": 4,
+      "readbacks": [
+        {
+          "sha256": "20b2a15570f5cf31c22b6bac949b8576bc097877358bbb4ee5b6d179fad4bbc6",
+          "crc": "f02c"
+        }
+      ],
+      "setup_ps": 740001,
+      "hold_ps": 1339999,
+      "launch_offset_ps": 10001,
+      "seed": "sector-2",
+      "pins": "8e876331bbd59daaf4d8dff0014d2e4d115e39dbbe8f559a15f0defd90218797"
+    },
+    "phase3": {
+      "frames": 4,
+      "readbacks": [
+        {
+          "sha256": "68b01350cde8d7064fb0a5f7b5a6f88c836d00a47e9eba8de80db0301514dced",
+          "crc": "7186"
+        }
+      ],
+      "setup_ps": 745001,
+      "hold_ps": 1334999,
+      "launch_offset_ps": 15001,
+      "seed": "sector-3",
+      "pins": "0c107c4141c529f44e50e041a4582fe0672f53db5b6b93c6e8520a0661c871ce"
+    },
+    "long": {
+      "frames": 8,
+      "readbacks": [
+        {
+          "sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+          "crc": "0000"
+        },
+        {
+          "sha256": "4961016cda71c2036b4e2f860f86103cb393961359f529f8ebf8bdfd65eca3ef",
+          "crc": "4be6"
+        },
+        {
+          "sha256": "4961016cda71c2036b4e2f860f86103cb393961359f529f8ebf8bdfd65eca3ef",
+          "crc": "4be6"
+        },
+        {
+          "sha256": "110009dcee21620b166f3abfecb5eff7a873be729d1c2d53822e7acc5f34eb9b",
+          "crc": "40da"
+        }
+      ],
+      "setup_ps": 690001,
+      "hold_ps": 1349999,
+      "launch_offset_ps": 1,
+      "seed": "sector-A",
+      "pins": "92f8535fd678893bc1492407398cc45868646a67e3a1601b9e40c9f11fe896e1"
+    },
+    "functional": {
+      "frames": 4,
+      "readbacks": [
+        {
+          "sha256": "4961016cda71c2036b4e2f860f86103cb393961359f529f8ebf8bdfd65eca3ef",
+          "crc": "4be6"
+        }
+      ],
+      "setup_ps": 730001,
+      "hold_ps": 1349999,
+      "launch_offset_ps": 1,
+      "seed": "sector-A",
+      "pins": "be5edeb686a5b88e55c4d425bad44c9854dc139b484a870cb6f47d6f8890cbc6"
+    },
+    "fast": {
+      "frames": 4,
+      "readbacks": [
+        {
+          "sha256": "4961016cda71c2036b4e2f860f86103cb393961359f529f8ebf8bdfd65eca3ef",
+          "crc": "4be6"
+        }
+      ],
+      "setup_ps": 728131,
+      "hold_ps": 1351849,
+      "sdf": "84dbe656843d13c081a8a08d0b4585b979ab651164f0543bd07f278753641580",
+      "skipped_timing_checks": 3044,
+      "launch_offset_ps": 1,
+      "seed": "sector-A",
+      "pins": "dfea63353290f9a596d73ed90666e5e518a58b484ee3fcf7caae818193177f89"
+    },
+    "typ": {
+      "frames": 4,
+      "readbacks": [
+        {
+          "sha256": "4961016cda71c2036b4e2f860f86103cb393961359f529f8ebf8bdfd65eca3ef",
+          "crc": "4be6"
+        }
+      ],
+      "setup_ps": 727171,
+      "hold_ps": 1352809,
+      "sdf": "a2c7f64ad47b29aca559370467ff1e93ec5ffeb769387dcb8a82da3ad7673730",
+      "skipped_timing_checks": 3044,
+      "launch_offset_ps": 1,
+      "seed": "sector-A",
+      "pins": "4d83fb98819f9b539225639e1fda7582d831c6783378300ef93dbcc280ca6be4"
+    },
+    "slow": {
+      "frames": 4,
+      "readbacks": [
+        {
+          "sha256": "4961016cda71c2036b4e2f860f86103cb393961359f529f8ebf8bdfd65eca3ef",
+          "crc": "4be6"
+        }
+      ],
+      "setup_ps": 725391,
+      "hold_ps": 1354539,
+      "sdf": "d3fbc243a56fc5dad3b27919e1625870a8b2b137a16eb11ef0c407bcdeb048d7",
+      "skipped_timing_checks": 3044,
+      "launch_offset_ps": 1,
+      "seed": "sector-A",
+      "pins": "931565bcebf0209619facf171482e7200a7abef7061407a80fb54181a355d10d"
+    }
+  }
+}

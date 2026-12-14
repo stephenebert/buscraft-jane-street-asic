@@ -1,0 +1,20 @@
+write hh:mm:ss 12:34:59
+read  hh:mm:ss 12:34:59
+read  hh:mm:ss 12:34:59
+UIO4 rise 1 at cycle 50008029
+read  hh:mm:ss 12:35:00
+write hh:mm:ss 12:35:d9
+read  hh:mm:ss 12:35:d9
+UIO4 rise 2 at cycle 100008029
+read  hh:mm:ss 12:35:d9
+write hh:mm:ss 09:59:59
+read  hh:mm:ss 09:59:59
+UIO4 rise 3 at cycle 150008029
+read  hh:mm:ss 10:00:00
+write hh:mm:ss 23:59:59
+read  hh:mm:ss 23:59:59
+UIO4 rise 4 at cycle 200008029
+read  hh:mm:ss 00:00:00
+UIO4 rise 5 at cycle 250008029
+read  hh:mm:ss 00:00:01
+PASS five ticks, 50000000 clocks apart

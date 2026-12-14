@@ -1,0 +1,35 @@
+; SPDX-License-Identifier: Apache-2.0
+; PIO0, GPIO1 clock (also JMP PIN), GPIO0 DOUT, shift left.
+; Load A and B in bits 31:8. An optional third word replaces only the first B.
+.program sensor
+.pio_version 0
+    pull block
+    mov y, osr
+    pull block
+    mov isr, osr
+use_a:
+    mov osr, y
+ready:
+    set pins, 0
+    set x, 23
+data_bit:
+    wait 1 gpio 1
+    out pins, 1
+    wait 0 gpio 1
+    jmp x-- data_bit
+    wait 1 gpio 1
+    set pins, 1             ; pulse 25 starts busy
+    wait 0 gpio 1
+    set x, 31
+poll:
+    jmp pin use_b
+    jmp x-- poll [15]       ; 32 polls, 17 cycles apart
+    jmp use_a
+use_b:
+    wait 0 gpio 1
+    mov x, isr
+    pull noblock            ; fallback to X (B) when FIFO is empty
+    set x, 15
+busy:
+    jmp x-- busy [31]
+    jmp ready

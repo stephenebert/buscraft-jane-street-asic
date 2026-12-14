@@ -1,0 +1,359 @@
+{
+  "control": {
+    "affected_scalar_id_cycles": 121765,
+    "filtered": {
+      "binary": 872656,
+      "unknown": 35730
+    },
+    "suppressed_edges_across_hierarchy": 250584
+  },
+  "counts": {
+    "clock_transitions": 730880,
+    "cycles_sha256": "57f35123c2a507c6364b1a99f23112e96024e16d4ad3e34c4b8d6aa70cfcbc1f",
+    "examples": [
+      {
+        "net": "_14465_",
+        "pulse": 0,
+        "start_ps": 7840,
+        "stop_ps": 8170
+      },
+      {
+        "net": "_14360_",
+        "pulse": 0,
+        "start_ps": 8090,
+        "stop_ps": 8180
+      },
+      {
+        "net": "_14466_",
+        "pulse": 1,
+        "start_ps": 8090,
+        "stop_ps": 8290
+      }
+    ],
+    "guard_ps": 3840,
+    "matched": {
+      "binary": 871618,
+      "unknown": 25798
+    },
+    "original": {
+      "binary": 871624,
+      "unknown": 25798
+    },
+    "original_boundary_wire_differences": 76,
+    "pulse_counts": {
+      "affected_nets": 614,
+      "extra_edges": 40102,
+      "known_bit_cycles": 19575,
+      "mixed_bit_cycles": 6001
+    },
+    "sampled_bits": 31727,
+    "timed": {
+      "binary": 912758,
+      "unknown": 35730
+    },
+    "two_edge_widths_ps": {
+      "count": 17714,
+      "maximum": 4540,
+      "median": 380,
+      "minimum": 40
+    }
+  },
+  "delay_manifest": "3f2d5d47ab6484e818f552b3b9413f34670eeb3b65924d410466329008243481",
+  "firmware": {
+    "sha256": "77894063ba6edb5de9880cabd23e16ad0a369253f67556919f9e1f909363b934",
+    "words": 59
+  },
+  "netlist": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "pins": {
+    "clocks": 32,
+    "functional_sha256": "c5dad8d6f1ef287d3ada768ee5055832d3fdab456ea76a4f4e6b195afdcea845",
+    "miso": "5C E2 81 36",
+    "mosi": "03 AC 70 4D",
+    "timed_sha256": "50cfcf7c880f3a82def165dcae85e6b86f099ca56bbb26950ffdaebd9a5e5a2d"
+  },
+  "power": {
+    "annotated": 94697,
+    "corner": "typ_1p20V_25C",
+    "instances": 84194,
+    "reports": {
+      "baseline": {
+        "groups_watts": {
+          "Clock": {
+            "internal": 0.002301979577169,
+            "leakage": 2.759564449661e-05,
+            "switching": 0.002036846708506,
+            "total": 0.004366421606392
+          },
+          "Combinational": {
+            "internal": 0.0001126789720729,
+            "leakage": 4.342147349234e-06,
+            "switching": 0.0001278184208786,
+            "total": 0.0002448395534884
+          },
+          "Macro": {
+            "internal": 6.755418871762e-05,
+            "leakage": 4.950384777658e-07,
+            "switching": 0.0,
+            "total": 6.804923032178e-05
+          },
+          "Pad": {
+            "internal": 0.0,
+            "leakage": 0.0,
+            "switching": 0.0,
+            "total": 0.0
+          },
+          "Sequential": {
+            "internal": 0.007967776618898,
+            "leakage": 1.364911895507e-06,
+            "switching": 2.321146439499e-06,
+            "total": 0.007971462793648
+          },
+          "Total": {
+            "internal": 0.01044998597354,
+            "leakage": 3.379982808838e-05,
+            "switching": 0.00216698506847,
+            "total": 0.01265077106655
+          }
+        },
+        "log_sha256": "6a3f807aee243ecd4951f0d6793cd8c7dfad30f83227894c9f9d342c04818cec",
+        "signed_antenna_terms": 8,
+        "stable_watts": {
+          "internal": 0.010450004493197452,
+          "leakage": 3.379848699136198e-05,
+          "switching": 0.00216698658403712,
+          "total": 0.012650789564225934
+        },
+        "terms_sha256": "791f43e9f43448afc9549bd02217402d2809bb7914b238fa87cc330298d40c95"
+      },
+      "filtered": {
+        "groups_watts": {
+          "Clock": {
+            "internal": 0.002301979577169,
+            "leakage": 2.759564449661e-05,
+            "switching": 0.002036846708506,
+            "total": 0.004366421606392
+          },
+          "Combinational": {
+            "internal": 0.000115297974844,
+            "leakage": 4.342140073277e-06,
+            "switching": 0.000129939391627,
+            "total": 0.0002495795197319
+          },
+          "Macro": {
+            "internal": 7.43067721487e-05,
+            "leakage": 4.950384777658e-07,
+            "switching": 0.0,
+            "total": 7.480181375286e-05
+          },
+          "Pad": {
+            "internal": 0.0,
+            "leakage": 0.0,
+            "switching": 0.0,
+            "total": 0.0
+          },
+          "Sequential": {
+            "internal": 0.007967767305672,
+            "leakage": 1.364912236568e-06,
+            "switching": 2.321146439499e-06,
+            "total": 0.007971453480422
+          },
+          "Total": {
+            "internal": 0.01045934855938,
+            "leakage": 3.379984264029e-05,
+            "switching": 0.002169105922803,
+            "total": 0.01266225427389
+          }
+        },
+        "log_sha256": "0a2880d84d71783ee91230a1f5169587427e7967be550fbfd4f266fa51e14fda",
+        "signed_antenna_terms": 8,
+        "stable_watts": {
+          "internal": 0.010459367711016796,
+          "leakage": 3.379848027174753e-05,
+          "switching": 0.002169107557165137,
+          "total": 0.012662273748453681
+        },
+        "terms_sha256": "d9c733450c0e8674ca16e363d2558ee9483c7e9b2b39700400a456f179ea5169"
+      },
+      "functional": {
+        "groups_watts": {
+          "Clock": {
+            "internal": 0.002301979577169,
+            "leakage": 2.759564449661e-05,
+            "switching": 0.002036846708506,
+            "total": 0.004366421606392
+          },
+          "Combinational": {
+            "internal": 0.0001126793795265,
+            "leakage": 4.342140073277e-06,
+            "switching": 0.0001278184208786,
+            "total": 0.0002448399318382
+          },
+          "Macro": {
+            "internal": 6.755418871762e-05,
+            "leakage": 4.950384777658e-07,
+            "switching": 0.0,
+            "total": 6.804923032178e-05
+          },
+          "Pad": {
+            "internal": 0.0,
+            "leakage": 0.0,
+            "switching": 0.0,
+            "total": 0.0
+          },
+          "Sequential": {
+            "internal": 0.007967768236995,
+            "leakage": 1.364912350255e-06,
+            "switching": 2.321146439499e-06,
+            "total": 0.007971454411745
+          },
+          "Total": {
+            "internal": 0.01044997759163,
+            "leakage": 3.379983172636e-05,
+            "switching": 0.00216698506847,
+            "total": 0.01265076175332
+          }
+        },
+        "log_sha256": "8f18ddf017ccab211c9ef9a39861f6759f1fec8d3afd04f98e9e8fea8c90472d",
+        "signed_antenna_terms": 8,
+        "stable_watts": {
+          "internal": 0.010449997070536383,
+          "leakage": 3.379848802950681e-05,
+          "switching": 0.00216698658403712,
+          "total": 0.01265078214260301
+        },
+        "terms_sha256": "8804f988ea7ba91cd97e1c4de5e2a602a0257d3d5e018aa1d59e684a313bd529"
+      },
+      "matched": {
+        "groups_watts": {
+          "Clock": {
+            "internal": 0.002301979577169,
+            "leakage": 2.759564449661e-05,
+            "switching": 0.002036846708506,
+            "total": 0.004366421606392
+          },
+          "Combinational": {
+            "internal": 0.000112675355922,
+            "leakage": 4.342140982772e-06,
+            "switching": 0.0001278149866266,
+            "total": 0.0002448324812576
+          },
+          "Macro": {
+            "internal": 6.755418871762e-05,
+            "leakage": 4.950384777658e-07,
+            "switching": 0.0,
+            "total": 6.804923032178e-05
+          },
+          "Pad": {
+            "internal": 0.0,
+            "leakage": 0.0,
+            "switching": 0.0,
+            "total": 0.0
+          },
+          "Sequential": {
+            "internal": 0.007967764511704,
+            "leakage": 1.364912577628e-06,
+            "switching": 2.321146439499e-06,
+            "total": 0.007971450686455
+          },
+          "Total": {
+            "internal": 0.01044997107238,
+            "leakage": 3.379983172636e-05,
+            "switching": 0.002166981808841,
+            "total": 0.01265075244009
+          }
+        },
+        "log_sha256": "caf16f497e8a78e47c176fac57c92f011bc71641d71f74d68a2ba4f9e574e1a5",
+        "signed_antenna_terms": 8,
+        "stable_watts": {
+          "internal": 0.010449989585718284,
+          "leakage": 3.379848784870005e-05,
+          "switching": 0.002166983151353649,
+          "total": 0.012650771224920634
+        },
+        "terms_sha256": "0f237f7d3af5de9a40658dc6a425ae31ba4eb71e43e8e22f80068f74f50f9ada"
+      },
+      "timed": {
+        "groups_watts": {
+          "Clock": {
+            "internal": 0.002301979577169,
+            "leakage": 2.759564449661e-05,
+            "switching": 0.002036846708506,
+            "total": 0.004366421606392
+          },
+          "Combinational": {
+            "internal": 0.0001315852568951,
+            "leakage": 4.342135525803e-06,
+            "switching": 0.0001445880625397,
+            "total": 0.0002805154654197
+          },
+          "Macro": {
+            "internal": 7.43067721487e-05,
+            "leakage": 4.950384777658e-07,
+            "switching": 0.0,
+            "total": 7.480181375286e-05
+          },
+          "Pad": {
+            "internal": 0.0,
+            "leakage": 0.0,
+            "switching": 0.0,
+            "total": 0.0
+          },
+          "Sequential": {
+            "internal": 0.007968917489052,
+            "leakage": 1.364912463941e-06,
+            "switching": 2.321146439499e-06,
+            "total": 0.007972603663802
+          },
+          "Total": {
+            "internal": 0.01047678571194,
+            "leakage": 3.379982808838e-05,
+            "switching": 0.002183753531426,
+            "total": 0.01269433833659
+          }
+        },
+        "log_sha256": "541f3d09f1aa36ce98a0035186a42cec27e1b83f6b9454591bbfcbf6c975d199",
+        "signed_antenna_terms": 8,
+        "stable_watts": {
+          "internal": 0.010476805808847618,
+          "leakage": 3.379847623217677e-05,
+          "switching": 0.0021837564266439097,
+          "total": 0.012694360711723704
+        },
+        "terms_sha256": "fb7c5d00dcb43d55527b1b3e1a057777048c5fd6e5897757948878818fe9efc8"
+      }
+    },
+    "solver": "ghcr.io/librelane/librelane@sha256:af2405f5d48d8fe14d406ecce913811177a95e365e3b625859677307cace2469"
+  },
+  "registered_window": {
+    "activity_sha256": "1c4d9a3321892610bd738ddc771eb6b1d6e91e652717d2f3e3d657c2ee33175c",
+    "elapsed_ps": 12800000,
+    "pin_sha256": "c5dad8d6f1ef287d3ada768ee5055832d3fdab456ea76a4f4e6b195afdcea845",
+    "rises": 640,
+    "start_ps": 105580000
+  },
+  "sdf": {
+    "adapted": "a2c7f64ad47b29aca559370467ff1e93ec5ffeb769387dcb8a82da3ad7673730",
+    "arcs": {
+      "INTERCONNECT": 62854,
+      "IOPATH": 87969
+    },
+    "omitted_macro_checks": [
+      266,
+      266,
+      266,
+      266,
+      266
+    ],
+    "original": "6fe1744f86f85780792c8693e2fc846c3356d624a4b4fcab6761eaaf8ea9fe6d",
+    "skipped_sections": 3044
+  },
+  "shift_ps": 5000,
+  "simulator": "Icarus Verilog version 14.0 (devel) (s20260301-474-g5591c2dde-dirty)",
+  "vcd_sha256": {
+    "baseline": "1c4d9a3321892610bd738ddc771eb6b1d6e91e652717d2f3e3d657c2ee33175c",
+    "filtered": "368f8d79f2148f98b0a5128ce256f0ab99206cff8800a2755ffcee04d3690477",
+    "functional": "1fd0644171b9cc5db99f62ea911534cab70bbc9469202c42b5729444ae876a1b",
+    "matched": "f36c2dac7d81104f01aea0034f189de21adb0c4effc96be65ae25be146e48159",
+    "timed": "5983377e6a20dbb4e8793eeef786cfbeb4deb809cb1b10abf79af864dec69c01"
+  }
+}

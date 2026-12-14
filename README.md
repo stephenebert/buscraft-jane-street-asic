@@ -31,13 +31,14 @@ Buscraft fits in 8 × 4 Tiny Tapeout tiles. Its [four engines](docs/current-hard
 | Question | What I tested |
 |---|---|
 | What if only one acknowledgement is missing? | In a [separate test of 27 Linux drivers](evidence/README.md#one-missing-ack), 21 returned the error. Six returned numbers, including three that reported −121 °C. |
+| Where would the first wrong bit appear? | I changed one instruction bit in the [SD checksum program](experiments/sd-block/). My interpreter predicted that all 512 data bytes would match and the second CRC bit would differ. [Check the prediction](experiments/sd-block/#reproduce) with Python. |
 | Can all four answer at once? | [Microwire, SWD, 1-Wire and DALI](evidence/README.md#four-replies) drove their pins together for 219 clocks (4.38 µs). I changed one request at a time. The other three buses matched the good run edge for edge in all four cases. |
 | Can I reload one engine while the other three run? | I [switched engine 0 from I²C to Modbus](experiments/live-reload/) at 64 different start times. The other six pins matched the run without a reload at every clock. |
 | What fits in one engine? | I tried to overwrite a byte without re-enabling writes. The [138-word FRAM program](evidence/README.md#twelve-programs) kept the old byte. All 12 programs in this trial passed two sets of inputs drawn after hand-in. |
 | Can three buses run at once? | [CAN, LIN and SMBus](docs/three-buses.md) ran together. Each rejected a bad request and answered the next valid one. All 18 unaffected waveforms matched their controls edge for edge. |
 | Can a sensor fault disturb a serial transfer? | [Two engines emulated and checked an HX711](experiments/build7/under_load/). The other two relayed SPI to UART. A stale reading raised one alarm without shifting a serial edge. [Watch the separate Linux replay](docs/reviewer-start.md#one-minute-hx711-replay). |
 | Can firmware answer an unseen request? | In the [eight-role draw](https://github.com/stephenebert/buscraft-jane-street-asic/blob/0bb9f210380c25227e7efaac57ef1e2ea5d638b9/experiments/build7/receive_eight/README.md), 7 of 8 passed within the gate simulator’s time limit. Four replied on the bus and three reported decoded values on a separate pin. [Replay the trial](docs/receive-eight-replay.md). In an earlier draw, three fresh AI sessions wrote [I²C, native SD and MDIO responders](experiments/build7/reactive/) before the test data was drawn. |
-| How far did USB and Ethernet get? | [Linux enumerated a low-speed USB device](experiments/build7/usb_device/) with prepared replies. The [10 Mbit/s receiver](experiments/build7/ethernet_rx/) checked spaced 64-byte Ethernet frames. |
+| How far did USB and Ethernet get? | [Linux enumerated a low-speed USB device](experiments/build7/usb_device/) with prepared replies. The [Ethernet receiver](experiments/ethernet-burst/) accepted spaced frames but mixed bytes from two frames at the minimum gap. |
 | What carried over from the 6×4 design? | I reran selected sensor, interrupt and serial tests from the earlier layout, six Tiny Tapeout tiles wide and four high. The [historical replay guide](docs/historical-replays.md) links the original run records and explains which timing changed. |
 
 ## Try it
@@ -75,6 +76,7 @@ The [test workflow](.github/workflows/test.yaml) runs the pin tests on the selec
 I used AI for design, programming, testing, analysis, editing and review. Three fresh AI coding sessions wrote firmware for [30 transmit roles](experiments/build7/census/TASKS.md), including FlexRay, DMX512 and USB Power Delivery. Three new sessions extended the prepared-message tests to [one live byte per role](experiments/build7/live_data/). Ten roles used scaled time.
 
 - [Reviewer guide](docs/reviewer-start.md)
+- [Results and limits](docs/results.md#what-i-tried-next), including [CAN retries after a stuffing error](experiments/can-drift/)
 - [Build and test](docs/build-and-bringup.md)
 - [Tagged review package and checksums](docs/current-release.md#get-the-review-package)
 - [All documentation](docs/README.md)

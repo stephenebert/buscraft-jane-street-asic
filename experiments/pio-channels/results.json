@@ -1,0 +1,87 @@
+{
+  "emulator": "0.88.0",
+  "schedule_sha256": "0f34be53d274523c5d24b2c9b429e884a58c85496cd3426ca6634bfe0859d48b",
+  "healthy": {
+    "pulses": 178,
+    "pins_sha256": "f7fe24760bf1963d5b05a01571e884fe26ca8cb1dc49c24aa967d11a7dd4c238",
+    "words": [
+      "923456",
+      "923456",
+      "923456",
+      "61C387",
+      "61C387",
+      "61C387",
+      "923456"
+    ],
+    "alarm_frames": [],
+    "changing_bits": 85,
+    "latest_data_ps": 90723
+  },
+  "stale": {
+    "pulses": 178,
+    "pins_sha256": "cbbcaa4d54522b4b33cecb4d8f32070a022a9f2254d5d2530925f08b9209d7fd",
+    "words": [
+      "923456",
+      "923456",
+      "923456",
+      "923456",
+      "61C387",
+      "61C387",
+      "923456"
+    ],
+    "alarm_frames": [
+      4
+    ],
+    "changing_bits": 94,
+    "latest_data_ps": 90723
+  },
+  "reordered": {
+    "pulses": 128,
+    "pins_sha256": "f639e25154fb14201f54d939071c7c8b352213442ff78b5f28a7dcd62020e90d",
+    "words": [
+      "923456",
+      "923456",
+      "923456",
+      "61C387",
+      "61C387"
+    ],
+    "alarm_frames": [
+      2
+    ],
+    "changing_bits": 62,
+    "latest_data_ps": 66000
+  },
+  "bit_flips": {
+    "pulses": 1275,
+    "pins_sha256": "16ac73617a3caafbff00bd9985ae000ccdb7d03dfd0ca4386fcc5725b1eb16ac",
+    "single_bit_alarms": 48,
+    "healthy_frames": [
+      1,
+      50
+    ],
+    "changing_bits": 575,
+    "latest_data_ps": 66000
+  },
+  "gap_4us": {
+    "pulses": 51,
+    "pins_sha256": "cc139f2a6ff337e07116c08da41b9297441898223ac5b8f934a42968c6fb151f",
+    "words": [
+      "923456",
+      "61C387"
+    ],
+    "alarm_frames": [],
+    "changing_bits": 23,
+    "latest_data_ps": 66000
+  },
+  "gap_5us": {
+    "pulses": 51,
+    "pins_sha256": "4f88eda3907d7e7a928aaf4f7dacfbcc6cda823c557cd6bbe1a4fb68decf9df4",
+    "words": [
+      "923456",
+      "2468AD"
+    ],
+    "alarm_frames": [],
+    "missing_ready_frame": 2,
+    "requested": "61C387"
+  }
+}

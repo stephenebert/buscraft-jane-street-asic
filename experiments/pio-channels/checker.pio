@@ -1,0 +1,45 @@
+; SPDX-License-Identifier: Apache-2.0
+; PIO1, GPIO1 clock (also JMP PIN), GPIO0 DOUT input, GPIO2 alarm.
+; Y holds the expected word, OSR the other. The spare byte on each holds
+; the jump address used after reading the opposite channel.
+.program checker
+.pio_version 0
+.origin 0
+    pull block
+    mov y, osr              ; A << 8 | restore_a
+    pull block              ; B << 8 | select_next
+frame:
+    mov isr, null
+    set x, 23
+data_bit:
+    wait 1 gpio 1
+    wait 0 gpio 1
+    in pins, 1              ; shift left, collect all 24 bits
+    jmp x-- data_bit
+    in y, 8                 ; append the same tag for a 32-bit comparison
+    mov x, isr
+    jmp x!=y alarm
+    jmp tail
+alarm:
+    set pins, 1
+tail:
+    wait 1 gpio 1
+    wait 0 gpio 1
+    set pins, 0
+    mov pc, osr             ; normalize back to A in Y and B in OSR
+public restore_a:
+    mov x, y
+    mov y, osr
+    mov osr, x
+public select_next:
+    set x, 31
+poll:
+    jmp pin use_b
+    jmp x-- poll [15]
+    jmp frame
+use_b:
+    wait 0 gpio 1
+    mov x, y
+    mov y, osr
+    mov osr, x
+    jmp frame

@@ -4,6 +4,7 @@
 
 On `main`, [one command](../README.md#check-the-recordings) checks the [disconnected sensor and 27 drivers](../evidence/README.md), [four simultaneous replies](../evidence/README.md#four-replies) and [twelve programs for one engine](../evidence/README.md#twelve-programs). The recordings come with the checkout.
 
+- [Predict the first wrong bit in an SD read](../experiments/sd-block/) with `python3 -B experiments/sd-block/challenge.py`. The interpreter runs before the checker opens the pin recordings.
 - [Try a fault yourself](#try-a-fault-yourself) or [run the 50 MHz Modbus simulation](../README.md#run-the-modbus-example).
 - Watch the [HX711](#one-minute-hx711-replay) or [USB gamepad](#usb-gamepad-replay) replay, or compare [two Linux drivers](#two-drivers-reported-a-temperature-the-sensor-never-sent).
 - Check the [hardware](#how-did-i-check-the-hardware), [results by origin](results.md) and [6×4 to 8×4 reruns](historical-replays.md#check-the-recordings).

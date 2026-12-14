@@ -63,3 +63,14 @@ The original replay suite comprised 200 QEMU Linux boots, with 158 functional ga
 ### Checks on the design
 
 The [independent model](../test/build7_reference/README.md) matched 256 programs in 64 four-engine groups. The [ownership and slot proofs](../test/build7_properties/README.md) cover control logic. The [whole-chip proof](../test/build7_whole/) compares a single digital transition across 3,044 register bits and the wiring, assuming identical memory responses. The [timing audit](../experiments/build7/timing_audit/README.md) identifies the routed registers and reproduces the HX711 bound. The [engine and loader proof, activity-based power estimates and offline lab](build7-experiments.md) add no protocols to the table.
+
+### What I tried next
+
+I kept the 50 MHz chip fixed. These tests are separate from the draws above.
+
+- **Where does a bad checksum first show up?** I [wrote and read a 512-byte sector over SPI](../experiments/sd-block/). With one instruction bit changed, the interpreter predicted the first difference on the second CRC bit. Both RTL and functional gates agreed on the bit and the time.
+- **How far can I push the original programs?** [CAN](../experiments/can-drift/) missed the peer's ACK midpoint when its bit period changed by 1%. A stuffing error also broke the retry at nominal speed. The [Ethernet receiver](../experiments/ethernet-burst/) mixed bytes at minimum gaps. In the [USB guest](../experiments/usb-guest-timing/), unpaused Linux configured the device on RTL but the relay stopped on functional gates.
+- **What else fits?** Three engines [kept time through midnight](../experiments/ds1307-time/). One handled a [fixed USB Power Delivery request](../experiments/pd-contract/). Only the digital messages were simulated.
+- **What could I check before silicon?** I [read every SRAM address](../experiments/sram-patterns/), [varied the HX711 clock phase](../experiments/reader-phase/) and [compared power estimates with and without gate delays](../experiments/power-delays/) for one SPI burst.
+
+For a separate comparison I also tried [two state machines on emulated RP2040 PIO](../experiments/pio-channels/). They switched HX711 channels and caught the stale reading. With a long enough gap after pulse 25, both lost count together.
