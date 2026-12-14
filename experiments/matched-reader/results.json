@@ -1,0 +1,210 @@
+{
+  "corners": {
+    "nom_fast_1p32V_m40C": {
+      "both_arms": {
+        "changed_bits": 87,
+        "data_samples": 144,
+        "late_pulses": [
+          15,
+          22
+        ],
+        "latest_path": {
+          "chip_ps": 61700,
+          "expected": 1,
+          "incoming_ps": 9688,
+          "launch_ps": 50005470,
+          "return_ps": 10000,
+          "returned_ps": 50086858,
+          "sampled_at_100ns": 1
+        },
+        "latest_ps_frame_pulse": [
+          81388,
+          1,
+          7
+        ],
+        "latest_tail_ps": 80035,
+        "stress_changes": 7,
+        "stress_latest_path": {
+          "chip_ps": 58101,
+          "expected": 1,
+          "incoming_ps": 34545,
+          "launch_ps": 940013006,
+          "return_ps": 10000,
+          "returned_ps": 940115652,
+          "sampled_at_100ns": 0
+        },
+        "stress_latest_ps_frame_pulse": [
+          102646,
+          6,
+          15
+        ],
+        "stress_samples": 24,
+        "tail_changes": 5
+      },
+      "bridge": {
+        "alarm_ps": [
+          647736728,
+          652597154
+        ],
+        "concurrent_changes": 61,
+        "concurrent_latest_ps_frame_pulse": [
+          81388,
+          1,
+          7
+        ],
+        "overlap_samples": 5,
+        "requests": 55,
+        "uart_bytes": 110
+      },
+      "matched_dout_edges": 107,
+      "sdf_sha256": "84dbe656843d13c081a8a08d0b4585b979ab651164f0543bd07f278753641580"
+    },
+    "nom_slow_1p08V_125C": {
+      "both_arms": {
+        "changed_bits": 87,
+        "data_samples": 144,
+        "late_pulses": [
+          15,
+          22
+        ],
+        "latest_path": {
+          "chip_ps": 64390,
+          "expected": 1,
+          "incoming_ps": 9688,
+          "launch_ps": 50005470,
+          "return_ps": 10000,
+          "returned_ps": 50089548,
+          "sampled_at_100ns": 1
+        },
+        "latest_ps_frame_pulse": [
+          84078,
+          1,
+          7
+        ],
+        "latest_tail_ps": 82725,
+        "stress_changes": 7,
+        "stress_latest_path": {
+          "chip_ps": 60791,
+          "expected": 1,
+          "incoming_ps": 34545,
+          "launch_ps": 940013006,
+          "return_ps": 10000,
+          "returned_ps": 940118342,
+          "sampled_at_100ns": 0
+        },
+        "stress_latest_ps_frame_pulse": [
+          105336,
+          6,
+          15
+        ],
+        "stress_samples": 24,
+        "tail_changes": 5
+      },
+      "bridge": {
+        "alarm_ps": [
+          647739618,
+          652600124
+        ],
+        "concurrent_changes": 61,
+        "concurrent_latest_ps_frame_pulse": [
+          84078,
+          1,
+          7
+        ],
+        "overlap_samples": 5,
+        "requests": 55,
+        "uart_bytes": 110
+      },
+      "matched_dout_edges": 107,
+      "sdf_sha256": "d3fbc243a56fc5dad3b27919e1625870a8b2b137a16eb11ef0c407bcdeb048d7"
+    },
+    "nom_typ_1p20V_25C": {
+      "both_arms": {
+        "changed_bits": 87,
+        "data_samples": 144,
+        "late_pulses": [
+          15,
+          22
+        ],
+        "latest_path": {
+          "chip_ps": 62660,
+          "expected": 1,
+          "incoming_ps": 9688,
+          "launch_ps": 50005470,
+          "return_ps": 10000,
+          "returned_ps": 50087818,
+          "sampled_at_100ns": 1
+        },
+        "latest_ps_frame_pulse": [
+          82348,
+          1,
+          7
+        ],
+        "latest_tail_ps": 80995,
+        "stress_changes": 7,
+        "stress_latest_path": {
+          "chip_ps": 59061,
+          "expected": 1,
+          "incoming_ps": 34545,
+          "launch_ps": 940013006,
+          "return_ps": 10000,
+          "returned_ps": 940116612,
+          "sampled_at_100ns": 0
+        },
+        "stress_latest_ps_frame_pulse": [
+          103606,
+          6,
+          15
+        ],
+        "stress_samples": 24,
+        "tail_changes": 5
+      },
+      "bridge": {
+        "alarm_ps": [
+          647737768,
+          652598204
+        ],
+        "concurrent_changes": 61,
+        "concurrent_latest_ps_frame_pulse": [
+          82348,
+          1,
+          7
+        ],
+        "overlap_samples": 5,
+        "requests": 55,
+        "uart_bytes": 110
+      },
+      "matched_dout_edges": 107,
+      "sdf_sha256": "a2c7f64ad47b29aca559370467ff1e93ec5ffeb769387dcb8a82da3ad7673730"
+    }
+  },
+  "inputs_sha256": {
+    "examples/build7/bridge/current-gates.json": "21ac11e4c7f46b002357ca9d0d63b4e1e72a6e0585c97ba4cdf3d9a2031f1fe3",
+    "experiments/hx711_timing/loader_tasks.vh": "de1a95e2a278dd7e83bce3975d0e4d045861162ab314e10803c958eb11b26e12",
+    "experiments/matched-reader/check.py": "66b65b726ea55dc595ad94da585894eccc96889313a92c9b89bc19bf6f3f2bae",
+    "experiments/matched-reader/reader.sv": "b869301901d7e2b006825440730509d01794b219ea52bd947c26670a35b29e4c",
+    "experiments/matched-reader/replay.py": "5ab2dc24fc1dca3031ea8aedca6ddd8c8a5d34727312cad2139d1668288b6e8d",
+    "results/build7/census/delay-inputs.json": "3f2d5d47ab6484e818f552b3b9413f34670eeb3b65924d410466329008243481"
+  },
+  "physical_sha256": "e1a42fe8c4ed2d062817f7da7b08c6d33c0fa2fefa40129512a7f6a4d928221f",
+  "simulator": "Icarus Verilog runtime version 14.0 (devel) (s20260301-474-g5591c2dde-dirty)",
+  "traces_sha256": {
+    "e0.hex": "366e0477d2fdf26d9b4d803ec260d55a99487103dad4bcf27676b9abf326005c",
+    "e1.hex": "99ecd95e4c85541afa96aac40712e5fd4087eedbe539552fce7b1869ed072ebc",
+    "e2.hex": "c2c23fed2c0932fd4cf58de89281427c8af423eb4432ccdf8c0c823dfaa8183d",
+    "e3.hex": "8c1eabefd55a42f042b1c905a0ad3a1ba62539275b0ae297c6dc3aecd16b251c",
+    "nom_fast_1p32V_m40C/four/events.txt": "f3fe49b586bb71fff663456968abef8bb621cfde2b506224ecd2a1bc28f9b95c",
+    "nom_fast_1p32V_m40C/four/run.log": "51ef00cfb262bd363287433bdeb1fa5ec9684740c5f7be1b4fa6b2d0222a7d40",
+    "nom_fast_1p32V_m40C/one/events.txt": "5469f25a09d07c4305cfd45eca17d1a8763b35eb39f7d4a1452e4e61049e880b",
+    "nom_fast_1p32V_m40C/one/run.log": "bff338f7bfb3e91035b95ad65915e36c52e30fc2c96608fdac795717c4b21088",
+    "nom_slow_1p08V_125C/four/events.txt": "79833edd9e7f8496c5fd8ab5568f46c039b49d16a78ef3b30a2a53cc3a7fe626",
+    "nom_slow_1p08V_125C/four/run.log": "0ee0d9d99cc950d6a4be2d7a4f0f44685113dfa7b2c1a3dd5f9212f0ad0f1b3d",
+    "nom_slow_1p08V_125C/one/events.txt": "b15f1426e16da7c060f34ccb2d9aec6afe0071602460d8b0fd582450360fa87b",
+    "nom_slow_1p08V_125C/one/run.log": "f829561e7d16b068121b4353f6b90de49cf5ed56c1d2cffcbe7f15e7e9ba2553",
+    "nom_typ_1p20V_25C/four/events.txt": "c65d09c16df5bdf3f05cb5f1e2a8dfacb2e381dcd2eb991a563cf846a9422196",
+    "nom_typ_1p20V_25C/four/run.log": "ddd53f4655ff569af5135bce04c83efb5e2d329103e616b7ccc53fd706c86084",
+    "nom_typ_1p20V_25C/one/events.txt": "2dcf730444c87e859fae4b8cbaf1d2c83056dbbd7964c38da0313dc130d6795b",
+    "nom_typ_1p20V_25C/one/run.log": "4b87236d3a1772b78873b0e65fee84532b6aa3e7d565c85441ece9eb94eb9c75",
+    "schedule.txt": "0f34be53d274523c5d24b2c9b429e884a58c85496cd3426ca6634bfe0859d48b"
+  }
+}

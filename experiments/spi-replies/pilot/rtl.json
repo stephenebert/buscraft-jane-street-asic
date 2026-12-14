@@ -1,0 +1,146 @@
+{
+  "base": {
+    "bytes": {
+      "190000": {
+        "count": 1024,
+        "passed": 1024,
+        "setup_ps": 50001,
+        "hold_ps": 271249
+      }
+    },
+    "phase": {
+      "190000": {
+        "count": 160,
+        "passed": 160,
+        "setup_ps": 50001,
+        "hold_ps": 270499
+      },
+      "195000": {
+        "count": 160,
+        "passed": 160,
+        "setup_ps": 55001,
+        "hold_ps": 275499
+      }
+    },
+    "slower": {
+      "200000": {
+        "count": 16,
+        "passed": 16,
+        "setup_ps": 62501,
+        "hold_ps": 283749
+      },
+      "210000": {
+        "count": 16,
+        "passed": 16,
+        "setup_ps": 70001,
+        "hold_ps": 291249
+      },
+      "225000": {
+        "count": 16,
+        "passed": 16,
+        "setup_ps": 86251,
+        "hold_ps": 307499
+      },
+      "350000": {
+        "count": 16,
+        "passed": 16,
+        "setup_ps": 210001,
+        "hold_ps": 431249
+      }
+    },
+    "aborts": {
+      "190000": {
+        "retries": 44,
+        "release_ps": 187499,
+        "margin_ps": 50001
+      },
+      "195000": {
+        "retries": 44,
+        "release_ps": 194999,
+        "margin_ps": 55001
+      },
+      "350000": {
+        "retries": 44,
+        "release_ps": 187499,
+        "margin_ps": 210001
+      },
+      "1600000": {
+        "retries": 44,
+        "release_ps": 187499,
+        "margin_ps": 1461251
+      }
+    }
+  },
+  "candidate": {
+    "bytes": {
+      "190000": {
+        "count": 1024,
+        "passed": 1024,
+        "setup_ps": 62501,
+        "hold_ps": 283749
+      }
+    },
+    "phase": {
+      "190000": {
+        "count": 160,
+        "passed": 160,
+        "setup_ps": 60001,
+        "hold_ps": 280499
+      },
+      "195000": {
+        "count": 160,
+        "passed": 160,
+        "setup_ps": 55001,
+        "hold_ps": 290499
+      }
+    },
+    "slower": {
+      "200000": {
+        "count": 16,
+        "passed": 16,
+        "setup_ps": 62501,
+        "hold_ps": 303749
+      },
+      "210000": {
+        "count": 16,
+        "passed": 16,
+        "setup_ps": 70001,
+        "hold_ps": 291249
+      },
+      "225000": {
+        "count": 16,
+        "passed": 16,
+        "setup_ps": 86251,
+        "hold_ps": 313749
+      },
+      "350000": {
+        "count": 16,
+        "passed": 16,
+        "setup_ps": 222501,
+        "hold_ps": 443749
+      }
+    },
+    "aborts": {
+      "190000": {
+        "retries": 44,
+        "release_ps": 187499,
+        "margin_ps": 61251
+      },
+      "195000": {
+        "retries": 44,
+        "release_ps": 187499,
+        "margin_ps": 55001
+      },
+      "350000": {
+        "retries": 44,
+        "release_ps": 187499,
+        "margin_ps": 221251
+      },
+      "1600000": {
+        "retries": 44,
+        "release_ps": 187499,
+        "margin_ps": 1461251
+      }
+    }
+  }
+}

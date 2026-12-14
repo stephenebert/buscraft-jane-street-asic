@@ -1,0 +1,72 @@
+{
+  "base-nom_slow_1p08V_125C": {
+    "pins": "45283c50bd5fe1af126956f09d6b1c5793454c25e64c5a78ce3b41f1b81e76b8",
+    "sdf": "d3fbc243a56fc5dad3b27919e1625870a8b2b137a16eb11ef0c407bcdeb048d7",
+    "image": "d0ca3ac76f847acad846bda1d25fc7ce48c404fc381e92d2c8b519de0d4e1390",
+    "results": {
+      "190000": {
+        "count": 16,
+        "passed": 14,
+        "setup_ps": 45391,
+        "hold_ps": 276049
+      }
+    }
+  },
+  "candidate-nom_fast_1p32V_m40C": {
+    "pins": "8150625132842e57602aa9eef6c269c3f9fefad4f85e01232c5321ce4325169c",
+    "sdf": "84dbe656843d13c081a8a08d0b4585b979ab651164f0543bd07f278753641580",
+    "image": "2d6c8feb6354cff00627ca0c13e3a8c48f7280aa066921476d0b34f345150938",
+    "results": {
+      "190000": {
+        "count": 16,
+        "passed": 16,
+        "setup_ps": 60631,
+        "hold_ps": 285719
+      },
+      "195000": {
+        "count": 16,
+        "passed": 16,
+        "setup_ps": 54401,
+        "hold_ps": 295719
+      }
+    }
+  },
+  "candidate-nom_slow_1p08V_125C": {
+    "pins": "8ea19c9b85bbceb60150ce5497d237a4f51ecd3eba8ecf64aac0d58d51434748",
+    "sdf": "d3fbc243a56fc5dad3b27919e1625870a8b2b137a16eb11ef0c407bcdeb048d7",
+    "image": "2d6c8feb6354cff00627ca0c13e3a8c48f7280aa066921476d0b34f345150938",
+    "results": {
+      "190000": {
+        "count": 16,
+        "passed": 16,
+        "setup_ps": 51641,
+        "hold_ps": 294799
+      },
+      "195000": {
+        "count": 16,
+        "passed": 16,
+        "setup_ps": 51641,
+        "hold_ps": 302109
+      }
+    }
+  },
+  "candidate-nom_typ_1p20V_25C": {
+    "pins": "2cf9e5fa7c7d15a1e20efc715ef497714ec7e343647c5a2ded9f55cf2077f543",
+    "sdf": "a2c7f64ad47b29aca559370467ff1e93ec5ffeb769387dcb8a82da3ad7673730",
+    "image": "2d6c8feb6354cff00627ca0c13e3a8c48f7280aa066921476d0b34f345150938",
+    "results": {
+      "190000": {
+        "count": 16,
+        "passed": 16,
+        "setup_ps": 59671,
+        "hold_ps": 286699
+      },
+      "195000": {
+        "count": 16,
+        "passed": 16,
+        "setup_ps": 53441,
+        "hold_ps": 296699
+      }
+    }
+  }
+}

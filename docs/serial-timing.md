@@ -16,6 +16,8 @@ The first two cases require 5 ns setup and hold. CRC requires 50 ns. On the [3,3
 
 The independent decoders agreed on 13,723 original transactions and 336 additional CRC cases. At a 350 ns half-period, retries after all 44 abort positions succeeded in every corner. The fixture rejected missing release, missing retry and wrong CRC controls.
 
+**Which bit was late?** At 2.632 MHz I [checked the individual bits](../experiments/spi-replies/). The first bit met setup in every reply. All six misses came later. In a [separate 95-word program](../experiments/spi-replies/pilot/) I changed when the engine checked the clock. All 48 cases then passed at that rate. The table and bound above still describe the original program.
+
 ## UART is one frame per arm
 
 The programs alternate two- and three-clock bit intervals to average 20 Mbaud. All 861 receive cases met expectations, including 123 bad stop bits and 672 tests with ±2% peer speed error. Six consecutive transmitted bytes per corner yielded 162 correct decodes across sample offsets and clock variations. At 50 Mbaud the integer receiver passed 189/189 matched cases but only 577/672 with ±2% peer error.

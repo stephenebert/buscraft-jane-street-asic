@@ -49,6 +49,13 @@ jobs:
           python3 -B experiments/live-reload/run.py --out build/live-reload
           python3 -B experiments/live-reload/waveform.py | cmp - experiments/live-reload/reload.svg
 
+      - name: Check HX711 timing at the reader and both SPI reply programs
+        run: |
+          python3 -B experiments/matched-reader/check.py
+          python3 -B experiments/spi-replies/check.py
+          python3 -B experiments/spi-replies/pilot/delays.py
+          python3 -B experiments/spi-replies/pilot/run.py --out build/spi-pilot
+
       - name: Check Ethernet CRC across all four memory grant phases
         run: PYTHONPATH=.:experiments/build7/ethernet_rx python3 -B experiments/build7/ethernet_rx/crctest/check.py
 
