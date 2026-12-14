@@ -41,6 +41,14 @@ jobs:
           python3 -B demo/ps2-quickstart/run.py --byte 0xA5
           python3 -B demo/ps2-quickstart/run.py --byte 0xA5 --bad-parity
 
+      - name: Check reload recordings, proof inputs and a fresh RTL control pair
+        run: |
+          python3 -B experiments/live-reload/check.py
+          python3 -B experiments/live-reload/timing/verify.py
+          python3 -B experiments/live-reload/formal/run.py
+          python3 -B experiments/live-reload/run.py --out build/live-reload
+          python3 -B experiments/live-reload/waveform.py | cmp - experiments/live-reload/reload.svg
+
       - name: Check Ethernet CRC across all four memory grant phases
         run: PYTHONPATH=.:experiments/build7/ethernet_rx python3 -B experiments/build7/ethernet_rx/crctest/check.py
 

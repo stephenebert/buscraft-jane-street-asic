@@ -1,0 +1,139 @@
+{
+  "corners": {
+    "nom_fast_1p32V_m40C": {
+      "enable_transitions_2_to_7": [
+        0,
+        280,
+        0,
+        0,
+        0,
+        0
+      ],
+      "marker_after_rising_edge_ps": [
+        1960,
+        2050
+      ],
+      "pad_transitions_2_to_7": [
+        630,
+        634,
+        4438,
+        4480,
+        280,
+        1530
+      ],
+      "reload_starts": [
+        29560,
+        150181
+      ],
+      "sdf_sha256": "84dbe656843d13c081a8a08d0b4585b979ab651164f0543bd07f278753641580",
+      "sha256": {
+        "control": {
+          "events": "30b670d8756bbe8a09b01f4ba88a24534bb7dd39033547c5b7c9c634ce02fb5d",
+          "log": "d14a9335e0afce4e6cfa11126cbf332b346e4968d087be0cd7e5a8a23c02d9b0",
+          "samples": "cfe9d83e5d9b36fcd4e511d5f8d42f68f409fe6ca9d3225b4670edea18b8a4b6"
+        },
+        "swap": {
+          "events": "ab9923aa140360948e5fc8099418751d3ac5f30523c3fac22a9bad34f2ed6ee4",
+          "log": "fb2a5b0475a06cfda31d11d000dea03e1eaee6c767db9d1913d2e80130d1ad42",
+          "samples": "0e5137ef22c9701f9117b1fd66a490df14e385df369ece0ab1c9862b4e48f1cc"
+        }
+      },
+      "target_transitions": 6882
+    },
+    "nom_slow_1p08V_125C": {
+      "enable_transitions_2_to_7": [
+        0,
+        280,
+        0,
+        0,
+        0,
+        0
+      ],
+      "marker_after_rising_edge_ps": [
+        4850,
+        5020
+      ],
+      "pad_transitions_2_to_7": [
+        630,
+        634,
+        4438,
+        4480,
+        280,
+        1530
+      ],
+      "reload_starts": [
+        29560,
+        150181
+      ],
+      "sdf_sha256": "d3fbc243a56fc5dad3b27919e1625870a8b2b137a16eb11ef0c407bcdeb048d7",
+      "sha256": {
+        "control": {
+          "events": "8ecd3e27a27d14ac756402b6b4a14e2c16671dfd4e816f7003adbcc2cd48d02a",
+          "log": "5999b9ff25e34f6a1b96f37bd968375e9e9e912caee9b9b758e9f589c7c3bcd4",
+          "samples": "cfe9d83e5d9b36fcd4e511d5f8d42f68f409fe6ca9d3225b4670edea18b8a4b6"
+        },
+        "swap": {
+          "events": "00db6848dee44eac767153b16cbe990578a97212fc8b1a307afa0326ae68cc83",
+          "log": "a18427f94943ddd52c4082442b05b45a98f017d40369282195142d75bc882479",
+          "samples": "0e5137ef22c9701f9117b1fd66a490df14e385df369ece0ab1c9862b4e48f1cc"
+        }
+      },
+      "target_transitions": 6882
+    },
+    "nom_typ_1p20V_25C": {
+      "enable_transitions_2_to_7": [
+        0,
+        280,
+        0,
+        0,
+        0,
+        0
+      ],
+      "marker_after_rising_edge_ps": [
+        3000,
+        3100
+      ],
+      "pad_transitions_2_to_7": [
+        630,
+        634,
+        4438,
+        4480,
+        280,
+        1530
+      ],
+      "reload_starts": [
+        29560,
+        150181
+      ],
+      "sdf_sha256": "a2c7f64ad47b29aca559370467ff1e93ec5ffeb769387dcb8a82da3ad7673730",
+      "sha256": {
+        "control": {
+          "events": "f51e2f0511bea550737e57c794125d88ba47b1a8c1231f3f1bca5f69b6b76b2e",
+          "log": "5dbb3e6bf4549a7c28e7d7c2753b993fc447cc8956590fd5c8c1132e6c826358",
+          "samples": "cfe9d83e5d9b36fcd4e511d5f8d42f68f409fe6ca9d3225b4670edea18b8a4b6"
+        },
+        "swap": {
+          "events": "5378bd432f2a747cf191defc8437bf2298e9fa8b2328d33f63093552df74588b",
+          "log": "09e65a146db0beb87d5204156f782379e6d06cafa7d0d8dbafe5dae13bdc7dc4",
+          "samples": "0e5137ef22c9701f9117b1fd66a490df14e385df369ece0ab1c9862b4e48f1cc"
+        }
+      },
+      "target_transitions": 6882
+    }
+  },
+  "delay_inputs_sha256": "3f2d5d47ab6484e818f552b3b9413f34670eeb3b65924d410466329008243481",
+  "firmware_sha256": {
+    "modbus": "170637c66440a5ddbbac1b9a07ca86945129bd0805d77c709c798c923a6e9395",
+    "pulse": "b017ad33c9689202a60083202934f10a2695e61a30d157b6b3ae6a40c75ab932",
+    "rtc": "0755109191f821d3fc197063c8f17cca96deee886987c3d1e4386cb97cfd382a",
+    "spi": "c2c23fed2c0932fd4cf58de89281427c8af423eb4432ccdf8c0c823dfaa8183d",
+    "uart": "8c1eabefd55a42f042b1c905a0ad3a1ba62539275b0ae297c6dc3aecd16b251c"
+  },
+  "physical_zip_sha256": "e1a42fe8c4ed2d062817f7da7b08c6d33c0fa2fefa40129512a7f6a4d928221f",
+  "simulator": "Icarus Verilog runtime version 14.0 (devel) (s20260301-474-g5591c2dde-dirty)",
+  "source_sha256": {
+    "loader_tasks.vh": "de1a95e2a278dd7e83bce3975d0e4d045861162ab314e10803c958eb11b26e12",
+    "pilot.sv": "4f3bd175766599f8e2fd47b1cfab69ae03e62d11acdbf701ea3720364874a0f8",
+    "timed.sv": "e3de0b157fa13b32f5b5f1b012e9d37e0a398c7d46035737e0c0e8c9394703d0"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "checks": {
+    "E0": {
+      "controls": {
+        "changed_pin": "SAT",
+        "changed_return": "SAT",
+        "shared_write": "SAT",
+        "wrong_engine": "SAT"
+      },
+      "examples": {
+        "bank": "SAT",
+        "clear": "SAT",
+        "readback": "SAT",
+        "start": "SAT",
+        "stop": "SAT",
+        "write": "SAT"
+      },
+      "violation": "UNSAT"
+    },
+    "E1": {
+      "controls": {
+        "changed_pin": "SAT",
+        "changed_return": "SAT",
+        "shared_write": "SAT",
+        "wrong_engine": "SAT"
+      },
+      "examples": {
+        "bank": "SAT",
+        "clear": "SAT",
+        "readback": "SAT",
+        "start": "SAT",
+        "stop": "SAT",
+        "write": "SAT"
+      },
+      "violation": "UNSAT"
+    },
+    "E2": {
+      "controls": {
+        "changed_pin": "SAT",
+        "changed_return": "SAT",
+        "shared_write": "SAT",
+        "wrong_engine": "SAT"
+      },
+      "examples": {
+        "bank": "SAT",
+        "clear": "SAT",
+        "readback": "SAT",
+        "start": "SAT",
+        "stop": "SAT",
+        "write": "SAT"
+      },
+      "violation": "UNSAT"
+    },
+    "E3": {
+      "controls": {
+        "changed_pin": "SAT",
+        "changed_return": "SAT",
+        "shared_write": "SAT",
+        "wrong_engine": "SAT"
+      },
+      "examples": {
+        "bank": "SAT",
+        "clear": "SAT",
+        "readback": "SAT",
+        "start": "SAT",
+        "stop": "SAT",
+        "write": "SAT"
+      },
+      "violation": "UNSAT"
+    }
+  },
+  "sources": {
+    "experiments/live-reload/formal/pair.sv": "caf221c4d8bcb28a7a9fba0bed4f079c1f92f1c8e025ec34584fb6aee11dda94",
+    "experiments/live-reload/formal/run.py": "c16a26c0e2a4c9c1aa53db324caa7af881c44641c12cb41b3ac35112b87ca8e1",
+    "src/flex_core.v": "789efacbf44d2e3ff11582a095cfdcbc270b65ddf800b597f26326e74430a278",
+    "src/flex_loader.v": "4db95f75833c462c280409747d881110bb2a7518555b1e417c86e4116a1bd96e",
+    "src/flex_top_6.v": "bfdd36eb58c992504663a2f395fcd244fae6c97b61cb651d732779e4cfaf9a04",
+    "src/imem.vh": "7493919d1a4bd669cb5a53b391182c907ae2679c2a95061687506549dce3a6db",
+    "src/shared_sram.v": "8478f0a44459649f2ff43475cbd59e1ecfd88d50a2f84fcd205802d5b9e967ac"
+  },
+  "state_bits_per_copy": 3044,
+  "yosys": "Yosys 0.69+75 (git sha1 f0b945f63-dirty, Release, Clang /usr/local/osxcross/target/bin/aarch64-apple-darwin25.5-clang++ 21.1.8)"
+}

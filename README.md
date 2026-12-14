@@ -32,6 +32,7 @@ Buscraft fits in 8 × 4 Tiny Tapeout tiles. Its [four engines](docs/current-hard
 |---|---|
 | What if only one acknowledgement is missing? | In a [separate test of 27 Linux drivers](evidence/README.md#one-missing-ack), 21 returned the error. Six returned numbers, including three that reported −121 °C. |
 | Can all four answer at once? | [Microwire, SWD, 1-Wire and DALI](evidence/README.md#four-replies) drove their pins together for 219 clocks (4.38 µs). I changed one request at a time. The other three buses matched the good run edge for edge in all four cases. |
+| Can I reload one engine while the other three run? | I [switched engine 0 from I²C to Modbus](experiments/live-reload/) at 64 different start times. The other six pins matched the run without a reload at every clock. |
 | What fits in one engine? | I tried to overwrite a byte without re-enabling writes. The [138-word FRAM program](evidence/README.md#twelve-programs) kept the old byte. All 12 programs in this trial passed two sets of inputs drawn after hand-in. |
 | Can three buses run at once? | [CAN, LIN and SMBus](docs/three-buses.md) ran together. Each rejected a bad request and answered the next valid one. All 18 unaffected waveforms matched their controls edge for edge. |
 | Can a sensor fault disturb a serial transfer? | [Two engines emulated and checked an HX711](experiments/build7/under_load/). The other two relayed SPI to UART. A stale reading raised one alarm without shifting a serial edge. [Watch the separate Linux replay](docs/reviewer-start.md#one-minute-hx711-replay). |
