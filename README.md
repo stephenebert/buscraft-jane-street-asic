@@ -10,7 +10,7 @@ I set a simulated DS1621 to 28 °C and opened both I²C wires for one read. **Af
 
 ## Check the recordings
 
-From the repository root on **`main`**, run this with Python 3.11 or later. It uses only the standard library and the recordings in this checkout.
+From the repository root, run this with Python 3.11 or later. It uses only the standard library and the recordings in this checkout.
 
 ~~~sh
 python3 -B evidence/verify.py
@@ -46,6 +46,12 @@ Buscraft fits in 8 × 4 Tiny Tapeout tiles. Its [four engines](docs/current-hard
 **Reconnect the thermometer.** Extract [linux-evidence.zip](evidence/linux-evidence.zip?raw=true) and open `linux-evidence/demo/index.html` locally. Select **Reconnect**, then **Local patch**. Try **Genuine 0 °C** to see the two zero bytes on the wire. Open `linux-evidence/demo/drivers.html` for the 27-driver test.
 
 **Flip a bit.** In your checkout, open `demo/playground/index.html` with its [folder](demo/playground/) intact. Click **Flip bit 7**. Engine 0 raises an alarm while engine 1 saves `E2` instead of `62`. You can edit the programs and step through the software model one clock at a time.
+
+## Can it work out what to emulate?
+
+I gave Buscraft a mystery SPI device and let myself flip one bit in a reply. **[Which byte would you send again?](experiments/four-questions/)** Open `experiments/four-questions/index.html` locally to try it. After I disconnected the device, Buscraft answered all 256 inputs over SPI. I changed one program, tried them in reverse order over I²C and got the same answers.
+
+Sometimes the wires don't tell you enough. [Two Linux drivers](experiments/which-sensor/) asked identical questions and needed different answers 87.12 µs before I could tell them apart. And sometimes the answer comes too late. [Could three engines keep up with four HX711 readers?](experiments/four-readers/)
 
 ## Run the Modbus example
 
