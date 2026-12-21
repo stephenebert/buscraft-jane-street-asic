@@ -1,0 +1,71 @@
+{
+  "addresses": 11,
+  "alternative_hint_checked_on_rtl": 25,
+  "archive_drivers": 27,
+  "clock_hz": 50000000,
+  "conflicts": [
+    {
+      "controller_diverges_ns": 292160,
+      "names": [
+        "lm77",
+        "lm92"
+      ],
+      "ns": 205040,
+      "rise": 71,
+      "target_pull_low": [
+        1,
+        0
+      ]
+    }
+  ],
+  "engine": 0,
+  "indistinguishable": [
+    [
+      "lm83",
+      "max1668"
+    ]
+  ],
+  "live_branches": [
+    "00",
+    "05"
+  ],
+  "live_controller_diverges_ns": 265407,
+  "live_first_different_sample_ns": 188107,
+  "netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "primary_hint_one": [
+    "lm77"
+  ],
+  "programs": {
+    "common_32C": {
+      "hex_sha256": "4c8dcd5aaa569a15d864f1a4d680f86946941c72ad4aa0ba5031221b1b1be983",
+      "words": 470
+    },
+    "stock": {
+      "hex_sha256": "7f5aea2cb03372920089f2264e3b59f4ce678260d39d5d5c0444ee4f7de4c3f7",
+      "words": 446
+    }
+  },
+  "runs": {
+    "gates": 33,
+    "rtl": 58
+  },
+  "same_temperature_conflicts": [
+    {
+      "controller_diverges_ns": 292160,
+      "names": [
+        "lm77",
+        "lm92"
+      ],
+      "ns": 202400,
+      "rise": 70,
+      "target_pull_low": [
+        1,
+        0
+      ]
+    }
+  ],
+  "stock_exchanges": 1446,
+  "stock_response_bytes": 1683,
+  "stock_scl_rises": 55850,
+  "swapped_hint_first_error_rise": 71
+}
