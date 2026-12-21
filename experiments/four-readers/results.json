@@ -1,0 +1,219 @@
+{
+  "models": {
+    "gates": {
+      "busy_pulses": 64,
+      "changes_including_busy": 1088,
+      "data_changes": 1024,
+      "data_samples": 1536,
+      "initial_masks_read": "0123456789abcdef",
+      "latest_busy_ps": [
+        79500,
+        79500,
+        79500,
+        79500
+      ],
+      "latest_data_ps": [
+        79500,
+        79500,
+        79500,
+        79500
+      ],
+      "latest_first_bit_ps": [
+        79000,
+        79000,
+        79000,
+        79000
+      ],
+      "rejected": [
+        "one picosecond late",
+        "unclocked pulse"
+      ],
+      "slowest_data_example": {
+        "elapsed_ps": 79500,
+        "lane": 0,
+        "launch_ps": 24600500,
+        "mask": "0",
+        "pulse": 21,
+        "returned_ps": 24680000
+      }
+    },
+    "nom_fast_1p32V_m40C": {
+      "busy_pulses": 64,
+      "changes_including_busy": 1088,
+      "data_changes": 1024,
+      "data_samples": 1536,
+      "initial_masks_read": "0123456789abcdef",
+      "latest_busy_ps": [
+        81350,
+        83150,
+        82100,
+        81280
+      ],
+      "latest_data_ps": [
+        81370,
+        83270,
+        82180,
+        81360
+      ],
+      "latest_first_bit_ps": [
+        80850,
+        81650,
+        80600,
+        80780
+      ],
+      "rejected": [
+        "one picosecond late",
+        "unclocked pulse"
+      ],
+      "slowest_data_example": {
+        "elapsed_ps": 83270,
+        "lane": 1,
+        "launch_ps": 17999500,
+        "mask": "0",
+        "pulse": 15,
+        "returned_ps": 18082770
+      }
+    },
+    "nom_slow_1p08V_125C": {
+      "busy_pulses": 64,
+      "changes_including_busy": 1088,
+      "data_changes": 1024,
+      "data_samples": 1536,
+      "initial_masks_read": "0123456789abcdef",
+      "latest_busy_ps": [
+        84040,
+        88020,
+        85400,
+        84880
+      ],
+      "latest_data_ps": [
+        84110,
+        88360,
+        85610,
+        85080
+      ],
+      "latest_first_bit_ps": [
+        83540,
+        85520,
+        82900,
+        83380
+      ],
+      "rejected": [
+        "one picosecond late",
+        "unclocked pulse"
+      ],
+      "slowest_data_example": {
+        "elapsed_ps": 88360,
+        "lane": 1,
+        "launch_ps": 10438500,
+        "mask": "8",
+        "pulse": 8,
+        "returned_ps": 10526860
+      }
+    },
+    "nom_typ_1p20V_25C": {
+      "busy_pulses": 64,
+      "changes_including_busy": 1088,
+      "data_changes": 1024,
+      "data_samples": 1536,
+      "initial_masks_read": "0123456789abcdef",
+      "latest_busy_ps": [
+        82310,
+        84540,
+        82940,
+        83250
+      ],
+      "latest_data_ps": [
+        82330,
+        84770,
+        83080,
+        83370
+      ],
+      "latest_first_bit_ps": [
+        81810,
+        83040,
+        81440,
+        81750
+      ],
+      "rejected": [
+        "one picosecond late",
+        "unclocked pulse"
+      ],
+      "slowest_data_example": {
+        "elapsed_ps": 84770,
+        "lane": 1,
+        "launch_ps": 17999500,
+        "mask": "0",
+        "pulse": 15,
+        "returned_ps": 18084270
+      }
+    },
+    "rtl": {
+      "busy_pulses": 64,
+      "changes_including_busy": 1088,
+      "data_changes": 1024,
+      "data_samples": 1536,
+      "initial_masks_read": "0123456789abcdef",
+      "latest_busy_ps": [
+        79500,
+        79500,
+        79500,
+        79500
+      ],
+      "latest_data_ps": [
+        79500,
+        79500,
+        79500,
+        79500
+      ],
+      "latest_first_bit_ps": [
+        79000,
+        79000,
+        79000,
+        79000
+      ],
+      "rejected": [
+        "one picosecond late",
+        "unclocked pulse"
+      ],
+      "slowest_data_example": {
+        "elapsed_ps": 79500,
+        "lane": 0,
+        "launch_ps": 24600500,
+        "mask": "0",
+        "pulse": 21,
+        "returned_ps": 24680000
+      }
+    }
+  },
+  "seed": 0,
+  "simulator": "Icarus Verilog runtime version 14.0 (devel) (s20260301-474-g5591c2dde-dirty)",
+  "sources": {
+    "experiments/build6/bench/sram.py": "8c7b2b6f6c4c1535a2ebf42c00102d132830540aa5c151aa7a1eebe15cbefa7d",
+    "experiments/build6/bench/views.py": "9b29bd65d3f3223fbd3b4b0a144d0778d92c4d65022f0510962b08e8fb6993b5",
+    "experiments/build7/blind/freeze.json": "3ce45bc5957b7fa34041af3024aaa5d3676ba73af16cc9b0532c73d16c38eda7",
+    "experiments/build7/blind/run.py": "8709c40a0ceab5b32b7f6cd1901bb17ed5f00f4c01ed404be7ee5e8cdcb669cb",
+    "experiments/four-readers/readers.sv": "ec71b36c45b1c504d5f001572a2616c4a6f36d3c80ddd1a4b90bc7fc417ca97c",
+    "experiments/four-readers/run.py": "bb218e30ac72ef50faf588a16f09fa43d8c78f8f0556a330e33030a7d3becd2e",
+    "experiments/four-readers/three.py": "2b65f200ea82811b6879c911cf689f845bcc4bd775bc21e791a629e9dc4e32fb",
+    "experiments/four-readers/three.sv": "f450c811d185992094290e5b5115ed820a602081bce30026333cf666b8091b9f",
+    "experiments/four-readers/three.txt": "73d7f7ddda9763ac0ac4ffb6a64429cfa35a6756ed354e194727171237c7d7c7",
+    "experiments/hx711_timing/loader_tasks.vh": "de1a95e2a278dd7e83bce3975d0e4d045861162ab314e10803c958eb11b26e12",
+    "results/build7/census/delay-inputs.json": "3f2d5d47ab6484e818f552b3b9413f34670eeb3b65924d410466329008243481",
+    "src/flex_core.v": "789efacbf44d2e3ff11582a095cfdcbc270b65ddf800b597f26326e74430a278",
+    "src/flex_loader.v": "4db95f75833c462c280409747d881110bb2a7518555b1e417c86e4116a1bd96e",
+    "src/flex_top_6.v": "bfdd36eb58c992504663a2f395fcd244fae6c97b61cb651d732779e4cfaf9a04",
+    "src/shared_sram.v": "8478f0a44459649f2ff43475cbd59e1ecfd88d50a2f84fcd205802d5b9e967ac",
+    "test/models/ihp/RM_IHPSG13_1P_512x16_c2_bm_bist.v": "fc8a03068bc692d3db8e836446b0376a7bbf97ef1cbfda8fd1f29d77255eba01",
+    "test/models/ihp/RM_IHPSG13_1P_core_behavioral_bm_bist.v": "d0a6258f8e9c93d1d5b1f78c0a1d66f30d28b1ad8037e5e07f53d1a4e3670b12",
+    "tools/hardware_profile.py": "02a0aa89071340de04c481a52507d424997d29e3d5c72d730c4f4cd51f66785a",
+    "tools/protocol_program.py": "dd815014f87fba3be71292a310f02643096a89b792666808b2ee649d2e8d877f"
+  },
+  "words": [
+    "aa55aa",
+    "923456",
+    "c3a596",
+    "db60e2"
+  ],
+  "zip_sha256": "d4b1a4c5f4ecad55060dfa422fab4cda515f1059538a975e0a0fc3ea340df1b7"
+}
