@@ -1,0 +1,74 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Four questions, one lie · Buscraft</title>
+<link rel="stylesheet" href="bench.css">
+<body>
+<main>
+  <header>
+    <div><svg width="32" height="24" viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M0 19h6V5h7v14h6V5h7v14h6"/></svg>Buscraft</div>
+    <span>Stephen Ebert &nbsp; / &nbsp; Instruction simulator</span>
+  </header>
+
+  <h1>Four questions, <em>one lie.</em></h1>
+  <p class="lead" id="lead">I gave Buscraft a mystery SPI device. It shuffles the eight bits of a byte and can invert any of them.
+  Buscraft sent four bytes to work out the wiring. I may have flipped <strong>one bit</strong> in the replies.</p>
+  <div class="bench">
+    <section aria-label="SPI exchanges">
+      <h2 id="question">Which byte would you send again?</h2>
+      <div class="row key" aria-hidden="true"><span>Sent</span><span>Back</span><span>Reply bits · 7 to 0</span><span id="countLabel"></span></div>
+      <div id="rows"></div>
+      <div class="choices">
+        <button id="none">No retry</button>
+        <button id="hint" class="subtle">Give me a hint</button>
+      </div>
+      <div id="result" aria-live="polite"></div>
+    </section>
+    <section class="scope" aria-label="Wiring diagram and test">
+      <div class="eyebrow" id="mode">Unknown wiring</div>
+      <svg id="circuit" viewBox="0 0 340 211" role="img" aria-label="Eight input and output wires"></svg>
+      <div id="legend">Each input goes to exactly one output.</div>
+      <div id="challenge">
+        <div class="test"><label for="byte">Send hex</label>
+          <input id="byte" value="72" maxlength="2" spellcheck="false" autocomplete="off">
+          <span>SPI <b id="spi">—</b></span><span>I²C <b id="i2c">—</b></span>
+        </div>
+        <div id="score" aria-live="polite">Choose a row or “No retry” to test the replacement.</div>
+      </div>
+    </section>
+  </div>
+  <div class="controls">
+    <button id="shuffle">New wiring</button>
+    <button id="two">Try two flips</button>
+    <button id="reset" class="subtle">Original example</button>
+  </div>
+  <details id="choose">
+    <summary>Choose the wiring and the fault</summary>
+    <p>Enter eight hex digits from output 7 to output 0. Use each source 0–7 once.
+    Add 8 to invert a source. For example, A means inverted input 2.
+    Fault 0 flips the low bit of the first reply. Fault 31 flips the high bit of the fourth.</p>
+    <div class="controls"><label>Wiring <input id="map" size="9" maxlength="8" autocomplete="off" spellcheck="false"></label>
+    <label>Fault <select id="fault"><option value="-1">None</option></select></label>
+    <button id="apply">Run</button><span role="alert" id="error"></span></div>
+  </details>
+  <details>
+    <summary>What runs here?</summary>
+    <p>This page steps the assembled Buscraft programs locally. Engine 0 talks to a simulated SPI device
+    that knows the wiring. It saves what it learned in shared memory and halts.
+    Now the device is gone. Engine 1 handles SPI requests and engines 2 and 3 work out four bits each.
+    I replace only engine 1’s program to answer the same question over I²C.</p>
+    <p>The browser starts with the programs loaded and swaps engine 1 instantly. It skips loader traffic
+    and propagation delays. The separate RTL and gate tests exercise the loader and record the pins.
+    All results here come from simulation.</p>
+  </details>
+  <footer>50 MHz &nbsp; / &nbsp; SPI mode 0, 1 MHz with a 6 µs pause between bytes &nbsp; / &nbsp; I²C at 50 kHz, address 0x2A</footer>
+</main>
+<script src="../../demo/playground/machine.js"></script>
+<script src="play.js"></script>
+<script src="words.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>
