@@ -43,6 +43,8 @@ Open `linux-evidence/demo/drivers.html`. Switch between the two errors for LM63,
 
 With local changes each of the six returned the selected error on the failed read. I compared two error codes on two chip models for each driver. All 24 failed reads changed and the other 240 paired reads agreed. These are experimental changes. The [Linux archive](linux-evidence.zip?raw=true) includes all six driver sources and diffs, the guest logs and the adapter code.
 
+[Could the second engine tell which driver I was running?](../experiments/which-driver/) The next register gave away two fixes. The other four left the simulated wires unchanged.
+
 ## Four replies
 
 I took four programs from the [eight-role draw](../docs/receive-eight-replay.md) and timed the requests so the replies overlapped. At 45.098370 ms the Microwire device drove its dummy zero. SWD released its pin 219 clocks later. The 1-Wire and DALI outputs were low the whole time.
