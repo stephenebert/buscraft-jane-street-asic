@@ -1,0 +1,313 @@
+driver,row_verdict,model,arm,sample,nominal_mC,event,primary_reads,requested_pointer,raw_replies_wire_hex,alarm,alarm_ns,errno,sysfs_mC,qemu_completion_ms
+max6697,pass,rtl,clean,1,20000,clean,1,0x07,14,0,,0,20000,13770
+max6697,pass,rtl,clean,2,26000,clean,1,0x07,1a,0,,0,26000,23420
+max6697,pass,rtl,clean,3,26000,clean,1,0x07,1a,0,,0,26000,34730
+max6697,pass,rtl,clean,4,20000,clean,1,0x07,14,0,,0,20000,45850
+max6697,pass,rtl,clean,5,20000,clean,1,0x07,14,0,,0,20000,56110
+max6697,pass,rtl,clean,6,26000,clean,1,0x07,1a,0,,0,26000,67840
+max6697,pass,rtl,clean,7,26000,clean,1,0x07,1a,0,,0,26000,79310
+max6697,pass,rtl,challenge,1,20000,clean,1,0x07,14,0,,0,20000,17740
+max6697,pass,rtl,challenge,2,26000,stale,1,0x07,14,1,338030,0,20000,29790
+max6697,pass,rtl,challenge,3,26000,clean,1,0x07,1a,0,,0,26000,41720
+max6697,pass,rtl,challenge,4,20000,flip,1,0x07,34,1,571230,0,52000,54100
+max6697,pass,rtl,challenge,5,20000,clean,1,0x07,14,0,,0,20000,66750
+max6697,pass,rtl,challenge,6,26000,nack,1,0x07,NACK,1,779890,121,,78240
+max6697,pass,rtl,challenge,7,26000,clean,1,0x07,1a,0,,0,26000,89960
+max6697,pass,gates,clean,1,20000,clean,1,0x07,14,0,,0,20000,276450
+max6697,pass,gates,clean,2,26000,clean,1,0x07,1a,0,,0,26000,446480
+max6697,pass,gates,clean,3,26000,clean,1,0x07,1a,0,,0,26000,620710
+max6697,pass,gates,clean,4,20000,clean,1,0x07,14,0,,0,20000,793410
+max6697,pass,gates,clean,5,20000,clean,1,0x07,14,0,,0,20000,962540
+max6697,pass,gates,clean,6,26000,clean,1,0x07,1a,0,,0,26000,1129780
+max6697,pass,gates,clean,7,26000,clean,1,0x07,1a,0,,0,26000,1199880
+max6697,pass,gates,challenge,1,20000,clean,1,0x07,14,0,,0,20000,227160
+max6697,pass,gates,challenge,2,26000,stale,1,0x07,14,1,338030,0,20000,376070
+max6697,pass,gates,challenge,3,26000,clean,1,0x07,1a,0,,0,26000,531820
+max6697,pass,gates,challenge,4,20000,flip,1,0x07,34,1,571230,0,52000,684800
+max6697,pass,gates,challenge,5,20000,clean,1,0x07,14,0,,0,20000,837410
+max6697,pass,gates,challenge,6,26000,nack,1,0x07,NACK,1,779890,121,,965510
+max6697,pass,gates,challenge,7,26000,clean,1,0x07,1a,0,,0,26000,1023200
+adm1029,pass,rtl,clean,1,20000,clean,1,0xa0,14,0,,0,20000,83180
+adm1029,pass,rtl,clean,2,26000,clean,1,0xa0,1a,0,,0,26000,160510
+adm1029,pass,rtl,clean,3,26000,clean,1,0xa0,1a,0,,0,26000,239390
+adm1029,pass,rtl,clean,4,20000,clean,1,0xa0,14,0,,0,20000,316390
+adm1029,pass,rtl,clean,5,20000,clean,1,0xa0,14,0,,0,20000,392730
+adm1029,pass,rtl,clean,6,26000,clean,1,0xa0,1a,0,,0,26000,469230
+adm1029,pass,rtl,clean,7,26000,clean,1,0xa0,1a,0,,0,26000,540290
+adm1029,pass,rtl,challenge,1,20000,clean,1,0xa0,14,0,,0,20000,93590
+adm1029,pass,rtl,challenge,2,26000,stale,1,0xa0,14,1,2007830,0,20000,176600
+adm1029,pass,rtl,challenge,3,26000,clean,1,0xa0,1a,0,,0,26000,262070
+adm1029,pass,rtl,challenge,4,20000,flip,1,0xa0,34,1,5357990,0,52000,344630
+adm1029,pass,rtl,challenge,5,20000,clean,1,0xa0,14,0,,0,20000,429000
+adm1029,pass,rtl,challenge,6,26000,nack,1,0xa0,NACK,1,8683610,0,-121000,513270
+adm1029,pass,rtl,challenge,7,26000,clean,1,0xa0,1a,0,,0,26000,599900
+adm1029,pass,gates,clean,1,20000,clean,1,0xa0,14,0,,0,20000,1950220
+adm1029,pass,gates,clean,2,26000,clean,1,0xa0,1a,0,,0,26000,3120820
+adm1029,pass,gates,clean,3,26000,clean,1,0xa0,1a,0,,0,26000,4920900
+adm1029,pass,gates,clean,4,20000,clean,1,0xa0,14,0,,0,20000,6993420
+adm1029,pass,gates,clean,5,20000,clean,1,0xa0,14,0,,0,20000,10009480
+adm1029,pass,gates,clean,6,26000,clean,1,0xa0,1a,0,,0,26000,13020670
+adm1029,pass,gates,clean,7,26000,clean,1,0xa0,1a,0,,0,26000,16232480
+adm1029,pass,gates,challenge,1,20000,clean,1,0xa0,14,0,,0,20000,1918210
+adm1029,pass,gates,challenge,2,26000,stale,1,0xa0,14,1,2007830,0,20000,2978260
+adm1029,pass,gates,challenge,3,26000,clean,1,0xa0,1a,0,,0,26000,4756170
+adm1029,pass,gates,challenge,4,20000,flip,1,0xa0,34,1,5357990,0,52000,6712200
+adm1029,pass,gates,challenge,5,20000,clean,1,0xa0,14,0,,0,20000,9679590
+adm1029,pass,gates,challenge,6,26000,nack,1,0xa0,NACK,1,8683610,0,-121000,12578700
+adm1029,pass,gates,challenge,7,26000,clean,1,0xa0,1a,0,,0,26000,15613040
+ltc2991,fail,rtl,clean,unavailable,,no temp1_input,0,,,,,,,
+ltc2991,fail,rtl,challenge,unavailable,,no temp1_input,0,,,,,,,
+ltc2991,fail,gates,clean,unavailable,,no temp1_input,0,,,,,,,
+ltc2991,fail,gates,challenge,unavailable,,no temp1_input,0,,,,,,,
+emc2103,pass,rtl,clean,1,20500,clean,1,0x00,14,0,,0,20500,88780
+emc2103,pass,rtl,clean,2,26500,clean,1,0x00,1a,0,,0,26500,175290
+emc2103,pass,rtl,clean,3,26500,clean,1,0x00,1a,0,,0,26500,260950
+emc2103,pass,rtl,clean,4,20500,clean,1,0x00,14,0,,0,20500,347120
+emc2103,pass,rtl,clean,5,20500,clean,1,0x00,14,0,,0,20500,433540
+emc2103,pass,rtl,clean,6,26500,clean,1,0x00,1a,0,,0,26500,521300
+emc2103,pass,rtl,clean,7,26500,clean,1,0x00,1a,0,,0,26500,609940
+emc2103,pass,rtl,challenge,1,20500,clean,1,0x00,14,0,,0,20500,77310
+emc2103,pass,rtl,challenge,2,26500,stale,1,0x00,14,1,1896510,0,20500,151040
+emc2103,pass,rtl,challenge,3,26500,clean,1,0x00,1a,0,,0,26500,229440
+emc2103,pass,rtl,challenge,4,20500,flip,1,0x00,34,1,5246670,0,52500,304820
+emc2103,pass,rtl,challenge,5,20500,clean,1,0x00,14,0,,0,20500,382710
+emc2103,pass,rtl,challenge,6,26500,nack,1,0x00,NACK,1,8572290,0,20500,453110
+emc2103,pass,rtl,challenge,7,26500,clean,1,0x00,1a,0,,0,26500,530790
+emc2103,pass,gates,clean,1,20500,clean,1,0x00,14,0,,0,20500,1919940
+emc2103,pass,gates,clean,2,26500,clean,1,0x00,1a,0,,0,26500,3140700
+emc2103,pass,gates,clean,3,26500,clean,1,0x00,1a,0,,0,26500,5017160
+emc2103,pass,gates,clean,4,20500,clean,1,0x00,14,0,,0,20500,7392750
+emc2103,pass,gates,clean,5,20500,clean,1,0x00,14,0,,0,20500,10440120
+emc2103,pass,gates,clean,6,26500,clean,1,0x00,1a,0,,0,26500,13461600
+emc2103,pass,gates,clean,7,26500,clean,1,0x00,1a,0,,0,26500,17419680
+emc2103,pass,gates,challenge,1,20500,clean,1,0x00,14,0,,0,20500,1763220
+emc2103,pass,gates,challenge,2,26500,stale,1,0x00,14,1,1896510,0,20500,2925520
+emc2103,pass,gates,challenge,3,26500,clean,1,0x00,1a,0,,0,26500,4820310
+emc2103,pass,gates,challenge,4,20500,flip,1,0x00,34,1,5246670,0,52500,6850130
+emc2103,pass,gates,challenge,5,20500,clean,1,0x00,14,0,,0,20500,9894560
+emc2103,pass,gates,challenge,6,26500,nack,1,0x00,NACK,1,8572290,0,20500,12615670
+emc2103,pass,gates,challenge,7,26500,clean,1,0x00,1a,0,,0,26500,15731510
+max31760,pass,rtl,clean,1,20625,clean,1,0x56,14a0,0,,0,20625,39620
+max31760,pass,rtl,clean,2,26375,clean,1,0x56,1a60,0,,0,26375,52100
+max31760,pass,rtl,clean,3,26375,clean,1,0x56,1a60,0,,0,26375,76100
+max31760,pass,rtl,clean,4,20625,clean,1,0x56,14a0,0,,0,20625,94100
+max31760,pass,rtl,clean,5,20625,clean,1,0x56,14a0,0,,0,20625,108590
+max31760,pass,rtl,clean,6,26375,clean,1,0x56,1a60,0,,0,26375,124070
+max31760,pass,rtl,clean,7,26375,clean,1,0x56,1a60,0,,0,26375,136670
+max31760,pass,rtl,challenge,1,20625,clean,1,0x56,14a0,0,,0,20625,24310
+max31760,pass,rtl,challenge,2,26375,stale,1,0x56,14a0,1,445390,0,20625,35420
+max31760,pass,rtl,challenge,3,26375,clean,1,0x56,1a60,0,,0,26375,46140
+max31760,pass,rtl,challenge,4,20625,flip,1,0x56,34a0,1,726990,0,52625,71840
+max31760,pass,rtl,challenge,5,20625,clean,1,0x56,14a0,0,,0,20625,84990
+max31760,pass,rtl,challenge,6,26375,nack,1,0x56,NACK,1,984050,121,,95920
+max31760,pass,rtl,challenge,7,26375,clean,1,0x56,1a60,0,,0,26375,112670
+max31760,pass,gates,clean,1,20625,clean,1,0x56,14a0,0,,0,20625,312880
+max31760,pass,gates,clean,2,26375,clean,1,0x56,1a60,0,,0,26375,501980
+max31760,pass,gates,clean,3,26375,clean,1,0x56,1a60,0,,0,26375,642190
+max31760,pass,gates,clean,4,20625,clean,1,0x56,14a0,0,,0,20625,779770
+max31760,pass,gates,clean,5,20625,clean,1,0x56,14a0,0,,0,20625,921990
+max31760,pass,gates,clean,6,26375,clean,1,0x56,1a60,0,,0,26375,1054680
+max31760,pass,gates,clean,7,26375,clean,1,0x56,1a60,0,,0,26375,1188410
+max31760,pass,gates,challenge,1,20625,clean,1,0x56,14a0,0,,0,20625,281950
+max31760,pass,gates,challenge,2,26375,stale,1,0x56,14a0,1,445390,0,20625,474660
+max31760,pass,gates,challenge,3,26375,clean,1,0x56,1a60,0,,0,26375,616540
+max31760,pass,gates,challenge,4,20625,flip,1,0x56,34a0,1,726990,0,52625,755810
+max31760,pass,gates,challenge,5,20625,clean,1,0x56,14a0,0,,0,20625,903440
+max31760,pass,gates,challenge,6,26375,nack,1,0x56,NACK,1,984050,121,,989170
+max31760,pass,gates,challenge,7,26375,clean,1,0x56,1a60,0,,0,26375,1126740
+tmp513,pass,rtl,clean,1,20250,clean,1,0x08,0a20,0,,0,20250,23260
+tmp513,pass,rtl,clean,2,26500,clean,1,0x08,0d40,0,,0,26500,32800
+tmp513,pass,rtl,clean,3,26500,clean,1,0x08,0d40,0,,0,26500,42650
+tmp513,pass,rtl,clean,4,20250,clean,1,0x08,0a20,0,,0,20250,53140
+tmp513,pass,rtl,clean,5,20250,clean,1,0x08,0a20,0,,0,20250,63140
+tmp513,pass,rtl,clean,6,26500,clean,1,0x08,0d40,0,,0,26500,76830
+tmp513,pass,rtl,clean,7,26500,clean,1,0x08,0d40,0,,0,26500,88270
+tmp513,pass,rtl,challenge,1,20250,clean,1,0x08,0a20,0,,0,20250,56700
+tmp513,pass,rtl,challenge,2,26500,stale,1,0x08,0a20,1,1058750,0,20250,70620
+tmp513,pass,rtl,challenge,3,26500,clean,1,0x08,0d40,0,,0,26500,82890
+tmp513,pass,rtl,challenge,4,20250,flip,1,0x08,2a20,1,1340350,0,84250,92400
+tmp513,pass,rtl,challenge,5,20250,clean,1,0x08,0a20,0,,0,20250,101870
+tmp513,pass,rtl,challenge,6,26500,nack,1,0x08,NACK,1,1597410,121,,113860
+tmp513,pass,rtl,challenge,7,26500,clean,1,0x08,0d40,0,,0,26500,124920
+tmp513,pass,gates,clean,1,20250,clean,1,0x08,0a20,0,,0,20250,870550
+tmp513,pass,gates,clean,2,26500,clean,1,0x08,0d40,0,,0,26500,1042610
+tmp513,pass,gates,clean,3,26500,clean,1,0x08,0d40,0,,0,26500,1260690
+tmp513,pass,gates,clean,4,20250,clean,1,0x08,0a20,0,,0,20250,1436970
+tmp513,pass,gates,clean,5,20250,clean,1,0x08,0a20,0,,0,20250,1620890
+tmp513,pass,gates,clean,6,26500,clean,1,0x08,0d40,0,,0,26500,1840180
+tmp513,pass,gates,clean,7,26500,clean,1,0x08,0d40,0,,0,26500,2012100
+tmp513,pass,gates,challenge,1,20250,clean,1,0x08,0a20,0,,0,20250,1056650
+tmp513,pass,gates,challenge,2,26500,stale,1,0x08,0a20,1,1058750,0,20250,1264440
+tmp513,pass,gates,challenge,3,26500,clean,1,0x08,0d40,0,,0,26500,1431990
+tmp513,pass,gates,challenge,4,20250,flip,1,0x08,2a20,1,1340350,0,84250,1567670
+tmp513,pass,gates,challenge,5,20250,clean,1,0x08,0a20,0,,0,20250,1748040
+tmp513,pass,gates,challenge,6,26500,nack,1,0x08,NACK,1,1597410,121,,1889600
+tmp513,pass,gates,challenge,7,26500,clean,1,0x08,0d40,0,,0,26500,2080760
+stts751,pass,rtl,clean,1,20000,clean,2,0x00,14 14,0,,0,20000,44340
+stts751,pass,rtl,clean,2,26000,clean,2,0x00,1a 1a,0,,0,26000,63460
+stts751,pass,rtl,clean,3,26000,clean,2,0x00,1a 1a,0,,0,26000,79520
+stts751,pass,rtl,clean,4,20000,clean,2,0x00,14 14,0,,0,20000,95790
+stts751,pass,rtl,clean,5,20000,clean,2,0x00,14 14,0,,0,20000,110620
+stts751,pass,rtl,clean,6,26000,clean,2,0x00,1a 1a,0,,0,26000,122910
+stts751,pass,rtl,clean,7,26000,clean,2,0x00,1a 1a,0,,0,26000,137570
+stts751,pass,rtl,challenge,1,20000,clean,2,0x00,14 14,0,,0,20000,43490
+stts751,pass,rtl,challenge,2,26000,stale,2,0x00,14 14,1,1645710,0,20000,63470
+stts751,pass,rtl,challenge,3,26000,clean,2,0x00,1a 1a,0,,0,26000,79430
+stts751,pass,rtl,challenge,4,20000,flip,2,0x00,34 34,1,2546830,0,52000,94320
+stts751,pass,rtl,challenge,5,20000,clean,2,0x00,14 14,0,,0,20000,108470
+stts751,pass,rtl,challenge,6,26000,nack,1,0x00,NACK,1,3423410,121,,117750
+stts751,pass,rtl,challenge,7,26000,clean,2,0x00,1a 1a,0,,0,26000,132670
+stts751,pass,gates,clean,1,20000,clean,2,0x00,14 14,0,,0,20000,1125010
+stts751,pass,gates,clean,2,26000,clean,2,0x00,1a 1a,0,,0,26000,1503130
+stts751,pass,gates,clean,3,26000,clean,2,0x00,1a 1a,0,,0,26000,2000750
+stts751,pass,gates,clean,4,20000,clean,2,0x00,14 14,0,,0,20000,2586540
+stts751,pass,gates,clean,5,20000,clean,2,0x00,14 14,0,,0,20000,3138310
+stts751,pass,gates,clean,6,26000,clean,2,0x00,1a 1a,0,,0,26000,3669920
+stts751,pass,gates,clean,7,26000,clean,2,0x00,1a 1a,0,,0,26000,4218620
+stts751,pass,gates,challenge,1,20000,clean,2,0x00,14 14,0,,0,20000,1066380
+stts751,pass,gates,challenge,2,26000,stale,2,0x00,14 14,1,1645710,0,20000,1405100
+stts751,pass,gates,challenge,3,26000,clean,2,0x00,1a 1a,0,,0,26000,1918650
+stts751,pass,gates,challenge,4,20000,flip,2,0x00,34 34,1,2546830,0,52000,2444620
+stts751,pass,gates,challenge,5,20000,clean,2,0x00,14 14,0,,0,20000,3042120
+stts751,pass,gates,challenge,6,26000,nack,1,0x00,NACK,1,3423410,121,,3200310
+stts751,pass,gates,challenge,7,26000,clean,2,0x00,1a 1a,0,,0,26000,3711430
+adt7410,pass,rtl,clean,1,20125,clean,1,0x00,0a10,0,,0,20125,26990
+adt7410,pass,rtl,clean,2,26250,clean,1,0x00,0d20,0,,0,26250,44410
+adt7410,pass,rtl,clean,3,26250,clean,1,0x00,0d20,0,,0,26250,63210
+adt7410,pass,rtl,clean,4,20125,clean,1,0x00,0a10,0,,0,20125,75250
+adt7410,pass,rtl,clean,5,20125,clean,1,0x00,0a10,0,,0,20125,85690
+adt7410,pass,rtl,clean,6,26250,clean,1,0x00,0d20,0,,0,26250,97130
+adt7410,pass,rtl,clean,7,26250,clean,1,0x00,0d20,0,,0,26250,108250
+adt7410,pass,rtl,challenge,1,20125,clean,1,0x00,0a10,0,,0,20125,16860
+adt7410,pass,rtl,challenge,2,26250,stale,1,0x00,0a10,1,556710,0,20125,28000
+adt7410,pass,rtl,challenge,3,26250,clean,1,0x00,0d20,0,,0,26250,41860
+adt7410,pass,rtl,challenge,4,20125,flip,1,0x00,2a10,1,838310,0,84125,52130
+adt7410,pass,rtl,challenge,5,20125,clean,1,0x00,0a10,0,,0,20125,64820
+adt7410,pass,rtl,challenge,6,26250,nack,1,0x00,NACK,1,1095370,121,,75100
+adt7410,pass,rtl,challenge,7,26250,clean,1,0x00,0d20,0,,0,26250,89410
+adt7410,pass,gates,clean,1,20125,clean,1,0x00,0a10,0,,0,20125,419830
+adt7410,pass,gates,clean,2,26250,clean,1,0x00,0d20,0,,0,26250,600810
+adt7410,pass,gates,clean,3,26250,clean,1,0x00,0d20,0,,0,26250,755440
+adt7410,pass,gates,clean,4,20125,clean,1,0x00,0a10,0,,0,20125,953170
+adt7410,pass,gates,clean,5,20125,clean,1,0x00,0a10,0,,0,20125,1183040
+adt7410,pass,gates,clean,6,26250,clean,1,0x00,0d20,0,,0,26250,1383530
+adt7410,pass,gates,clean,7,26250,clean,1,0x00,0d20,0,,0,26250,1537060
+adt7410,pass,gates,challenge,1,20125,clean,1,0x00,0a10,0,,0,20125,400630
+adt7410,pass,gates,challenge,2,26250,stale,1,0x00,0a10,1,556710,0,20125,540750
+adt7410,pass,gates,challenge,3,26250,clean,1,0x00,0d20,0,,0,26250,692040
+adt7410,pass,gates,challenge,4,20125,flip,1,0x00,2a10,1,838310,0,84125,824640
+adt7410,pass,gates,challenge,5,20125,clean,1,0x00,0a10,0,,0,20125,1030720
+adt7410,pass,gates,challenge,6,26250,nack,1,0x00,NACK,1,1095370,121,,1181860
+adt7410,pass,gates,challenge,7,26250,clean,1,0x00,0d20,0,,0,26250,1360810
+emc1812,pass,rtl,clean,1,20000,clean,1,0x60,5400,0,,0,20000,30070
+emc1812,pass,rtl,clean,2,26000,clean,1,0x60,5a00,0,,0,26000,41010
+emc1812,pass,rtl,clean,3,26000,clean,1,0x60,5a00,0,,0,26000,50150
+emc1812,pass,rtl,clean,4,20000,clean,1,0x60,5400,0,,0,20000,60270
+emc1812,pass,rtl,clean,5,20000,clean,1,0x60,5400,0,,0,20000,69990
+emc1812,pass,rtl,clean,6,26000,clean,1,0x60,5a00,0,,0,26000,81350
+emc1812,pass,rtl,clean,7,26000,clean,1,0x60,5a00,0,,0,26000,92470
+emc1812,pass,rtl,challenge,1,20000,clean,1,0x60,5400,0,,0,20000,39190
+emc1812,pass,rtl,challenge,2,26000,stale,1,0x60,5400,1,1360150,0,20000,50920
+emc1812,pass,rtl,challenge,3,26000,clean,1,0x60,5a00,0,,0,26000,70090
+emc1812,pass,rtl,challenge,4,20000,flip,1,0x60,7400,1,1641750,0,52000,82050
+emc1812,pass,rtl,challenge,5,20000,clean,1,0x60,5400,0,,0,20000,94860
+emc1812,pass,rtl,challenge,6,26000,nack,1,0x60,NACK,1,1898810,121,,105540
+emc1812,pass,rtl,challenge,7,26000,clean,1,0x60,5a00,0,,0,26000,115690
+emc1812,pass,gates,clean,1,20000,clean,1,0x60,5400,0,,0,20000,1286190
+emc1812,pass,gates,clean,2,26000,clean,1,0x60,5a00,0,,0,26000,1509660
+emc1812,pass,gates,clean,3,26000,clean,1,0x60,5a00,0,,0,26000,1595040
+emc1812,pass,gates,clean,4,20000,clean,1,0x60,5400,0,,0,20000,1691940
+emc1812,pass,gates,clean,5,20000,clean,1,0x60,5400,0,,0,20000,1848390
+emc1812,pass,gates,clean,6,26000,clean,1,0x60,5a00,0,,0,26000,2046430
+emc1812,pass,gates,clean,7,26000,clean,1,0x60,5a00,0,,0,26000,2214310
+emc1812,pass,gates,challenge,1,20000,clean,1,0x60,5400,0,,0,20000,1432500
+emc1812,pass,gates,challenge,2,26000,stale,1,0x60,5400,1,1360150,0,20000,1592300
+emc1812,pass,gates,challenge,3,26000,clean,1,0x60,5a00,0,,0,26000,1809200
+emc1812,pass,gates,challenge,4,20000,flip,1,0x60,7400,1,1641750,0,52000,1968680
+emc1812,pass,gates,challenge,5,20000,clean,1,0x60,5400,0,,0,20000,2138670
+emc1812,pass,gates,challenge,6,26000,nack,1,0x60,NACK,1,1898810,121,,2271440
+emc1812,pass,gates,challenge,7,26000,clean,1,0x60,5a00,0,,0,26000,2464710
+lm95234,pass,rtl,clean,1,20000,clean,1,0x10,14,0,,0,20000,15130
+lm95234,pass,rtl,clean,2,26000,clean,1,0x10,1a,0,,0,26000,27610
+lm95234,pass,rtl,clean,3,26000,clean,1,0x10,1a,0,,0,26000,41230
+lm95234,pass,rtl,clean,4,20000,clean,1,0x10,14,0,,0,20000,55830
+lm95234,pass,rtl,clean,5,20000,clean,1,0x10,14,0,,0,20000,69200
+lm95234,pass,rtl,clean,6,26000,clean,1,0x10,1a,0,,0,26000,82830
+lm95234,pass,rtl,clean,7,26000,clean,1,0x10,1a,0,,0,26000,96660
+lm95234,pass,rtl,challenge,1,20000,clean,1,0x10,14,0,,0,20000,13930
+lm95234,pass,rtl,challenge,2,26000,stale,1,0x10,14,1,671990,0,20000,26660
+lm95234,pass,rtl,challenge,3,26000,clean,1,0x10,1a,0,,0,26000,39240
+lm95234,pass,rtl,challenge,4,20000,flip,1,0x10,34,1,1127830,0,52000,52890
+lm95234,pass,rtl,challenge,5,20000,clean,1,0x10,14,0,,0,20000,67100
+lm95234,pass,rtl,challenge,6,26000,nack,1,0x10,NACK,1,1559130,121,,77720
+lm95234,pass,rtl,challenge,7,26000,clean,1,0x10,1a,0,,0,26000,92220
+lm95234,pass,gates,clean,1,20000,clean,1,0x10,14,0,,0,20000,370790
+lm95234,pass,gates,clean,2,26000,clean,1,0x10,1a,0,,0,26000,585200
+lm95234,pass,gates,clean,3,26000,clean,1,0x10,1a,0,,0,26000,767200
+lm95234,pass,gates,clean,4,20000,clean,1,0x10,14,0,,0,20000,885280
+lm95234,pass,gates,clean,5,20000,clean,1,0x10,14,0,,0,20000,927440
+lm95234,pass,gates,clean,6,26000,clean,1,0x10,1a,0,,0,26000,997290
+lm95234,pass,gates,clean,7,26000,clean,1,0x10,1a,0,,0,26000,1253150
+lm95234,pass,gates,challenge,1,20000,clean,1,0x10,14,0,,0,20000,329360
+lm95234,pass,gates,challenge,2,26000,stale,1,0x10,14,1,671990,0,20000,508550
+lm95234,pass,gates,challenge,3,26000,clean,1,0x10,1a,0,,0,26000,684660
+lm95234,pass,gates,challenge,4,20000,flip,1,0x10,34,1,1127830,0,52000,828780
+lm95234,pass,gates,challenge,5,20000,clean,1,0x10,14,0,,0,20000,867890
+lm95234,pass,gates,challenge,6,26000,nack,1,0x10,NACK,1,1559130,121,,885580
+lm95234,pass,gates,challenge,7,26000,clean,1,0x10,1a,0,,0,26000,944560
+mcp9982,pass,rtl,clean,1,20500,clean,1,0x00,54,0,,0,20500,76600
+mcp9982,pass,rtl,clean,2,26500,clean,1,0x00,5a,0,,0,26500,92820
+mcp9982,pass,rtl,clean,3,26500,clean,1,0x00,5a,0,,0,26500,117980
+mcp9982,pass,rtl,clean,4,20500,clean,1,0x00,54,0,,0,20500,129800
+mcp9982,pass,rtl,clean,5,20500,clean,1,0x00,54,0,,0,20500,145340
+mcp9982,pass,rtl,clean,6,26500,clean,1,0x00,5a,0,,0,26500,171290
+mcp9982,pass,rtl,clean,7,26500,clean,1,0x00,5a,0,,0,26500,197330
+mcp9982,pass,rtl,challenge,1,20500,clean,1,0x00,54,0,,0,20500,39640
+mcp9982,pass,rtl,challenge,2,26500,stale,1,0x00,54,1,1779910,0,20500,56300
+mcp9982,pass,rtl,challenge,3,26500,clean,1,0x00,5a,0,,0,26500,73730
+mcp9982,pass,rtl,challenge,4,20500,flip,1,0x00,74,1,2235750,0,52500,85110
+mcp9982,pass,rtl,challenge,5,20500,clean,1,0x00,54,0,,0,20500,100050
+mcp9982,pass,rtl,challenge,6,26500,nack,1,0x00,NACK,1,2667050,121,,116090
+mcp9982,pass,rtl,challenge,7,26500,clean,1,0x00,5a,0,,0,26500,136860
+mcp9982,pass,gates,clean,1,20500,clean,1,0x00,54,0,,0,20500,1886500
+mcp9982,pass,gates,clean,2,26500,clean,1,0x00,5a,0,,0,26500,2149650
+mcp9982,pass,gates,clean,3,26500,clean,1,0x00,5a,0,,0,26500,2455520
+mcp9982,pass,gates,clean,4,20500,clean,1,0x00,54,0,,0,20500,2684070
+mcp9982,pass,gates,clean,5,20500,clean,1,0x00,54,0,,0,20500,2966940
+mcp9982,pass,gates,clean,6,26500,clean,1,0x00,5a,0,,0,26500,3238590
+mcp9982,pass,gates,clean,7,26500,clean,1,0x00,5a,0,,0,26500,3550530
+mcp9982,pass,gates,challenge,1,20500,clean,1,0x00,54,0,,0,20500,1890770
+mcp9982,pass,gates,challenge,2,26500,stale,1,0x00,54,1,1779910,0,20500,2144890
+mcp9982,pass,gates,challenge,3,26500,clean,1,0x00,5a,0,,0,26500,2432680
+mcp9982,pass,gates,challenge,4,20500,flip,1,0x00,74,1,2235750,0,52500,2677730
+mcp9982,pass,gates,challenge,5,20500,clean,1,0x00,54,0,,0,20500,2958610
+mcp9982,pass,gates,challenge,6,26500,nack,1,0x00,NACK,1,2667050,121,,3075430
+mcp9982,pass,gates,challenge,7,26500,clean,1,0x00,5a,0,,0,26500,3360320
+ltc2990,pass,rtl,clean,1,20000,clean,1,0x04,8140,0,,0,20000,24460
+ltc2990,pass,rtl,clean,2,26000,clean,1,0x04,81a0,0,,0,26000,33920
+ltc2990,pass,rtl,clean,3,26000,clean,1,0x04,81a0,0,,0,26000,42370
+ltc2990,pass,rtl,clean,4,20000,clean,1,0x04,8140,0,,0,20000,57460
+ltc2990,pass,rtl,clean,5,20000,clean,1,0x04,8140,0,,0,20000,67500
+ltc2990,pass,rtl,clean,6,26000,clean,1,0x04,81a0,0,,0,26000,79510
+ltc2990,pass,rtl,clean,7,26000,clean,1,0x04,81a0,0,,0,26000,91380
+ltc2990,pass,rtl,challenge,1,20000,clean,1,0x04,8140,0,,0,20000,26620
+ltc2990,pass,rtl,challenge,2,26000,stale,1,0x04,8140,1,552750,0,20000,39770
+ltc2990,pass,rtl,challenge,3,26000,clean,1,0x04,81a0,0,,0,26000,49500
+ltc2990,pass,rtl,challenge,4,20000,flip,1,0x04,a140,1,810150,0,20000,61150
+ltc2990,pass,rtl,challenge,5,20000,clean,1,0x04,8140,0,,0,20000,71910
+ltc2990,pass,rtl,challenge,6,26000,nack,1,0x04,NACK,1,1067210,121,,82840
+ltc2990,pass,rtl,challenge,7,26000,clean,1,0x04,81a0,0,,0,26000,93550
+ltc2990,pass,gates,clean,1,20000,clean,1,0x04,8140,0,,0,20000,233930
+ltc2990,pass,gates,clean,2,26000,clean,1,0x04,81a0,0,,0,26000,340160
+ltc2990,pass,gates,clean,3,26000,clean,1,0x04,81a0,0,,0,26000,423570
+ltc2990,pass,gates,clean,4,20000,clean,1,0x04,8140,0,,0,20000,533260
+ltc2990,pass,gates,clean,5,20000,clean,1,0x04,8140,0,,0,20000,628260
+ltc2990,pass,gates,clean,6,26000,clean,1,0x04,81a0,0,,0,26000,749700
+ltc2990,pass,gates,clean,7,26000,clean,1,0x04,81a0,0,,0,26000,840030
+ltc2990,pass,gates,challenge,1,20000,clean,1,0x04,8140,0,,0,20000,243700
+ltc2990,pass,gates,challenge,2,26000,stale,1,0x04,8140,1,552750,0,20000,343970
+ltc2990,pass,gates,challenge,3,26000,clean,1,0x04,81a0,0,,0,26000,449940
+ltc2990,pass,gates,challenge,4,20000,flip,1,0x04,a140,1,810150,0,20000,577250
+ltc2990,pass,gates,challenge,5,20000,clean,1,0x04,8140,0,,0,20000,691120
+ltc2990,pass,gates,challenge,6,26000,nack,1,0x04,NACK,1,1067210,121,,770870
+ltc2990,pass,gates,challenge,7,26000,clean,1,0x04,81a0,0,,0,26000,886580

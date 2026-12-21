@@ -1,0 +1,22 @@
+{
+  "name": "stts751",
+  "driver": "stts751",
+  "addr": 72,
+  "reg": 0,
+  "a": "14",
+  "b": "1a",
+  "ma": 20000,
+  "mb": 26000,
+  "aux": {
+    "03": "00",
+    "04": "04",
+    "05": "55",
+    "20": "55",
+    "21": "0a",
+    "ff": "01"
+  },
+  "sources": [
+    "https://www.st.com/resource/en/datasheet/stts751.pdf"
+  ],
+  "rationale": "ST DocID16483 Rev 7, tables 1, 9, 11, 14 and 18. The STTS751-0 with a 7.5 kOhm pull-up uses 7-bit address 0x48. Explicit binding bypasses detection. Linux stts751_probe reads revision 1, configuration, rate, limits and hysteresis, then writes configuration 0x00 for continuous 10-bit operation. Rate 0x04 makes the cache last 1 s. High and THERM limits are 85 C, hysteresis 10 C and low limit 0 C. Unlisted limit bytes read zero. On refresh stts751_update_temp reads 0x00, 0x02, 0x00 as separate bytes. With stable high bytes and zero fraction at 0x02, stts751_to_deg computes signed16(high << 8) * 125 / 32, yielding 20000 or 26000 mC for temp1_input. Status 0x01 reads zero between conversions with no alarms. This models steady samples only and omits conversion timing, mid-read changes, alerts, one-shot operation and scan identification."
+}

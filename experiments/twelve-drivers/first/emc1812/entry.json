@@ -1,0 +1,13 @@
+{
+  "name": "emc1812",
+  "driver": "emc1812",
+  "addr": 76,
+  "reg": 96,
+  "a": "5400",
+  "b": "5a00",
+  "ma": 20000,
+  "mb": 26000,
+  "aux": {"fd": "81"},
+  "sources": ["https://ww1.microchip.com/downloads/aemDocuments/documents/MSLD/ProductDocuments/DataSheets/EMC1812-3-4-5-33-Data-Sheet-DS20005751.pdf"],
+  "rationale": "Microchip DS20005751G section 9 gives the EMC1812-1 a fixed 7-bit address of 0x4c. Linux 7.3.8 emc1812_chip_identify reads product ID 0x81 at 0xfd (section 6.10.44). Without a firmware node both channels are active. emc1812_init writes the configuration at 0x09 with RANGE set. For temp1_input, emc1812_get_temp bulk-reads the internal diode at 0x60 and 0x61, high byte first (sections 6.7.4 and 6.10.1-2). Table 5-1 gives the extended encoding. The driver computes ((word >> 5) - 512) * 125 m°C, so 0x5400 and 0x5a00 give 20000 and 26000 m°C. Both have zero fractional bits. This profile assumes extended mode after initialization and accepts probe writes without modeling their effects, conversion timing, other register aliases, the external diode or alarms."
+}

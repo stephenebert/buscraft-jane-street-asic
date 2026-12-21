@@ -1,0 +1,13 @@
+{
+  "name": "max6697",
+  "driver": "max6697",
+  "addr": 76,
+  "reg": 7,
+  "a": "14",
+  "b": "1a",
+  "ma": 20000,
+  "mb": 26000,
+  "aux": {},
+  "sources": ["https://www.analog.com/media/en/technical-documentation/data-sheets/max6697.pdf"],
+  "rationale": "MAX6697UP99 uses seven-bit address 0x4c (Table 11). Tables 1 and 3 give the local temperature at 0x07 in whole degrees C. Without a device tree, max6697_init_chip reads configuration 0x41, whose reset value 0x00 is the default reply. No ID check or configuration write is needed. Linux 7.3.8 max6697_read maps temp1_input to channel 0. Since have_ext is 0x02 and the offset is zero, it reads one volatile byte and computes (byte << 3) * 125, giving 20000 and 26000 millidegrees C. This profile omits remote channels, thresholds, alarms, manufacturer ID and conversion timing."
+}

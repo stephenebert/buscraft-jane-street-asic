@@ -1,0 +1,13 @@
+{
+  "name": "lm95234",
+  "driver": "lm95234",
+  "addr": 24,
+  "reg": 16,
+  "a": "14",
+  "b": "1a",
+  "ma": 20000,
+  "mb": 26000,
+  "aux": {"03": "03", "30": "02"},
+  "sources": ["https://www.ti.com/lit/ds/symlink/lm95234.pdf"],
+  "rationale": "TI SNIS136D gives 7-bit address 0x18 with A0 low. The local sensor uses separate byte reads at 0x10 (signed whole degrees) and 0x20 (fraction in bits 7:5, fixed at zero here). For temp1_input, Linux 7.3.8 lm95234_read_temp uses channel 0, joins those volatile bytes, sign-extends bit 15 and scales by 125/32 to millidegrees, giving 20000 and 26000. Explicit lm95234 binding skips ID detection. lm95234_init_client sees the reset configuration 0x03 with standby clear, zero diode model status at 0x38 and the reset model value 0x02 at 0x30. Only probe and local readings are modeled. Remote temperatures, conversion timing, channel controls, limits, alarms and other reset values are omitted."
+}

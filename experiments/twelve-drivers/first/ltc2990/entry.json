@@ -1,0 +1,13 @@
+{
+  "name": "ltc2990",
+  "driver": "ltc2990",
+  "addr": 76,
+  "reg": 4,
+  "a": "8140",
+  "b": "81a0",
+  "ma": 20000,
+  "mb": 26000,
+  "aux": {"01": "00"},
+  "sources": ["https://www.analog.com/media/en/technical-documentation/data-sheets/ltc2990.pdf"],
+  "rationale": "Rev. F Tables 2, 3, 5 and 8-10 give address 0x4c with ADR1 and ADR0 low, CONTROL reset 0x00 and internal temperature at 0x04-0x05, MSB first. Without a firmware node, Linux 7.3.8 ltc2990_i2c_probe reads CONTROL, writes 0x00 for repeated internal Celsius measurements and writes 1 to TRIGGER (0x02). Each temp1_input read calls ltc2990_get_value, which reads a swapped SMBus word from 0x04, sign-extends bit 12 and multiplies by 1000/16. With DV set and SS and SO clear, the counts are 320 and 416, yielding 20000 and 26000 millidegrees. The profile assumes a fresh sample each time and omits conversion timing, trigger effects, status changes, DV clearing on read and other channels."
+}

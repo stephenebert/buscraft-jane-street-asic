@@ -31,6 +31,7 @@ Buscraft fits in 8 × 4 Tiny Tapeout tiles. Its [four engines](docs/current-hard
 | Question | What I tested |
 |---|---|
 | What if only one acknowledgement is missing? | In a [separate test of 27 Linux drivers](evidence/README.md#one-missing-ack), 21 returned the error. Six returned numbers, including three that reported −121 °C. [Could Buscraft tell which drivers I had fixed?](experiments/which-driver/) |
+| Would the checker work on other drivers? | A public draw [picked 12 of 24 more I²C temperature drivers](experiments/twelve-drivers/). Eleven passed. The same checker caught all 33 faulty samples and stayed quiet on 121 good ones. I counted the missing LTC2991 reading as a failure. |
 | Where would the first wrong bit appear? | I changed one instruction bit in the [SD checksum program](experiments/sd-block/). My interpreter predicted that all 512 data bytes would match and the second CRC bit would differ. [Check the prediction](experiments/sd-block/#reproduce) with Python. |
 | Can all four answer at once? | [Microwire, SWD, 1-Wire and DALI](evidence/README.md#four-replies) drove their pins together for 219 clocks (4.38 µs). I changed one request at a time. The other three buses matched the good run edge for edge in all four cases. |
 | Can I reload one engine while the other three run? | I [switched engine 0 from I²C to Modbus](experiments/live-reload/) at 64 different start times. The other six pins matched the run without a reload at every clock. |

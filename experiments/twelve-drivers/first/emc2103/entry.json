@@ -1,0 +1,13 @@
+{
+  "name": "emc2103",
+  "driver": "emc2103",
+  "addr": 46,
+  "reg": 0,
+  "a": "14",
+  "b": "1a",
+  "ma": 20500,
+  "mb": 26500,
+  "aux": {"fd": "24", "01": "80"},
+  "sources": ["https://ww1.microchip.com/downloads/en/DeviceDoc/20005250.pdf"],
+  "rationale": "Microchip section 4.7 gives the seven-bit address 0x2e. Product ID 0x24 at 0xfd (p. 71) selects the two-channel EMC2103-1 path in emc2103_probe. Explicit binding skips the manufacturer check in emc2103_detect. Table 6.2 and read_temp_from_i2c agree on separate SMBus byte-data reads for signed whole degrees at 0x00 and eighths in bits 7:5 of 0x01. With 0x01 fixed at 0x80, temp_show adds 4 × 125 m°C to 20 or 26 × 1000 m°C. The 8.1 s interval exceeds the 1.5 s cache lifetime. Other reads during refresh return zero. External diode, limits, alarms, fan behavior and conversion timing are unmodeled."
+}

@@ -1,0 +1,13 @@
+{
+  "name": "adm1029",
+  "driver": "adm1029",
+  "addr": 40,
+  "reg": 160,
+  "a": "14",
+  "b": "1a",
+  "ma": 20000,
+  "mb": 26000,
+  "aux": {"01": "10"},
+  "sources": ["https://www.onsemi.com/download/data-sheet/pdf/adm1029-d.pdf"],
+  "rationale": "With ADD grounded, the 7-bit address is 0x28 (Table 5). Explicit adm1029 instantiation bypasses detection. Configuration register 0x01 has monitoring enabled (bit 4, Table 16), so both reads in adm1029_init_client see 0x10. The local temperature at 0xA0 is a single signed two's-complement byte in whole degrees Celsius (Table 6). Linux 7.3.8 drivers/hwmon/adm1029.c maps temp1_input to temp[0], reads this pointer via SMBus byte data and multiplies by 1000, giving 20000 and 26000 millidegrees. The 8.1 s spacing exceeds the two-second cache interval. Other reads in the cache refresh return zero. This profile omits remote temperature, limit and fan behavior, conversion timing, interrupts, detection IDs and the monitoring-enable write path."
+}

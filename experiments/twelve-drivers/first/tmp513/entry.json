@@ -1,0 +1,13 @@
+{
+  "name": "tmp513",
+  "driver": "tmp51x",
+  "addr": 92,
+  "reg": 8,
+  "a": "0a20",
+  "b": "0d40",
+  "ma": 20250,
+  "mb": 26500,
+  "aux": {},
+  "sources": ["https://www.ti.com/lit/ds/symlink/tmp513.pdf"],
+  "rationale": "TI SBOS491A p. 16 gives 7-bit address 0x5c with A0 grounded and MSB-first register reads. Page 44 places the signed local temperature in bits 15 through 3 of register 0x08. PVLD and reserved bits are clear. Linux 7.3.8 drivers/hwmon/tmp513.c maps temp1_input to this register. tmp51x_get_value shifts the signed word right three bits and rounds the count times 625 divided by 10 to millidegrees. The words give 324 and 424 counts respectively. Explicit tmp513 binding skips ID checks. In tmp51x_init the zero fallback matches the reset values of n-factor/hysteresis 0x16 and status 0x02 (Table 3). The driver does not read back the configuration and calibration writes for these samples. This profile omits write effects, conversion timing, changing status, remote channels and electrical measurements."
+}

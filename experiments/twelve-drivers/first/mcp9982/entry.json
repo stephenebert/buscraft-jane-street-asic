@@ -1,0 +1,13 @@
+{
+  "name": "mcp9982",
+  "driver": "mcp9982",
+  "addr": 76,
+  "reg": 0,
+  "a": "54",
+  "b": "5a",
+  "ma": 20500,
+  "mb": 26500,
+  "aux": {"01": "80", "24": "06"},
+  "sources": ["https://ww1.microchip.com/downloads/aemDocuments/documents/MSLD/ProductDocuments/DataSheets/MCP998X-Family-Data-Sheet-DS20006827.pdf"],
+  "rationale": "Microchip DS20006827A Table 4-3 gives MCP9982-1 address 0x4c. Explicit mcp9982 binding needs no chip ID read. Without firmware nodes, mcp9982_init writes 0xa5 to 0x22 for active operation with extended range and reads 0x24, supplied at its 4 Hz reset value (registers 5-14 and 5-15). For temp1_input, mcp9982_read reads the internal diode in two separate one-byte transfers from 0x00 and 0x01 (registers 5-1 and 5-2, Table 4-11). The driver computes (high - 64) * 1000 + (low >> 5) * 125 m°C. The fixed low byte adds 500 m°C to both readings. This profile assumes the configured range and acknowledges initialization writes without modeling their effects. It omits conversion timing, changing fractions and the associated latch, external diode readings and alarms."
+}

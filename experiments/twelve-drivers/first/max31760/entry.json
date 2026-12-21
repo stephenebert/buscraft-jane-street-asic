@@ -1,0 +1,13 @@
+{
+  "name": "max31760",
+  "driver": "max31760",
+  "addr": 80,
+  "reg": 86,
+  "a": "14a0",
+  "b": "1a60",
+  "ma": 20625,
+  "mb": 26375,
+  "aux": {"01": "10"},
+  "sources": ["https://www.analog.com/media/en/technical-documentation/data-sheets/max31760.pdf"],
+  "rationale": "With A2, A1 and A0 grounded the address bytes are A0/A1, giving Linux address 0x50 (Table 13 and Fig. 6). Linux 7.3.8 drivers/hwmon/max31760.c binds by explicit ID and max31760_probe updates CR2 at 0x01 from its factory 0x10 to 0x50, clearing STBY and setting ALERTS (datasheet pp. 20, 22). There is no chip ID check. temp1_input is remote channel 0. max31760_read bulk-reads volatile RTH and RTL from 0x56 and 0x57, MSB first. The signed 11-bit value occupies bits 15 through 5 (Tables 1 and 2). TEMP11_FROM_REG divides the assembled word by 32 and multiplies by 125 mC, yielding 165 and 211 steps respectively. This profile supplies completed remote samples and CR2 storage only. It omits conversion timing, local temperature, diode faults, alarms, fan control, EEPROM behavior and independent reads starting at 0x57."
+}

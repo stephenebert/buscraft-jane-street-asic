@@ -1,0 +1,13 @@
+{
+  "name": "ltc2991",
+  "driver": "ltc2991",
+  "addr": 72,
+  "reg": 10,
+  "a": "8140",
+  "b": "81a0",
+  "ma": 20000,
+  "mb": 26000,
+  "aux": {},
+  "sources": ["https://www.analog.com/media/en/technical-documentation/data-sheets/2991ff.pdf"],
+  "rationale": "Expected result under bare new_device is no temp1_input. Linux 7.3.8 ltc2991_init requires vcc and writes 07=00, 06=00, 08=10, 01=f8 (hex) without ID or configuration reads. Only a child node with reg 0 and adi,temperature-enable can set temp_en[0]. Without it, ltc2991_is_visible hides channel 0 and hwmon preserves channel numbers. Internal temperature at 0x1a is temp5_input. No bus reply can enable temp1_input. A and B are conditional values for remote T_R1 at 0x0a/0x0b, which instead holds V1 voltage in the default mode. Datasheet Tables 1, 2, 11, 12 and 16 give address 0x48 with ADR pins low and temperature MSB first with DV set. ltc2991_get_temp sign extends bit 12 and scales 320 and 416 by 1000/16. MSB bit 5 is unused. Conversion timing, DV clearing and other channels are omitted."
+}

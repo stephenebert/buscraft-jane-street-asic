@@ -1,0 +1,13 @@
+{
+  "name": "adt7410",
+  "driver": "adt7410",
+  "addr": 72,
+  "reg": 0,
+  "a": "0a10",
+  "b": "0d20",
+  "ma": 20125,
+  "mb": 26250,
+  "aux": {"02": "00", "03": "00"},
+  "sources": ["https://www.analog.com/media/en/technical-documentation/data-sheets/ADT7410.pdf"],
+  "rationale": "ADT7410 Rev. C, Table 20 gives address 0x48 with A1 and A0 low. Per pp. 12–14 and Linux 7.3.8 adt7x10.c, probe reads config 0x03 at its default 0x00 and writes 0x90 for continuous 16-bit comparator mode. The first temp1_input read sees status 0x02 bit 7 low, indicating a ready sample. Each read uses adt7410.c's swapped SMBus word at pointer 0x00, MSB then LSB. The driver scales the signed word by 1000/128, so 2576 and 3360 give 20125 and 26250 millidegrees. This models ready samples only. Probe does not check the ID. Conversion delays, readiness transitions, thresholds, alarms, interrupts and other modes are omitted."
+}
