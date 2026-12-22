@@ -1,5 +1,7 @@
 # Nine more checks made the reply earlier
 
+**Original recordings, cell delays only.** I found a [wire delay problem](../../wire-delay/) in my simulator. In the [repeat at 2.632 MHz](../../pin-deadlines/) the original program passed 46 of 48 and the revised one passed all 48. Minimum setup was 45.056 and 51.306 ns respectively. I kept the earlier results and commands below for comparison.
+
 At 2.632 MHz there are exactly 19 engine clocks per SPI bit. The engine
 checks for a falling clock every other tick. If it looks one tick too
 late, the reply loses 20 ns of setup. That was enough to miss the
@@ -76,7 +78,7 @@ python3 -B experiments/spi-replies/pilot/delays.py \
   --physical /path/to/Buscraft-physical.zip --out build/spi-delays --jobs 2
 ~~~
 
-The [fixture](timing.sv) uses the public loader. Icarus models digital
-propagation at nominal extracted RC. The adapter removes five SRAM
+The [fixture](timing.sv) uses the public loader. I count these
+original runs as tests with cell delays only. The adapter removes five SRAM
 timing-check sections and Icarus skips 3,044 further sections per run.
 I measured setup and hold at the simulated host. I have no board data.

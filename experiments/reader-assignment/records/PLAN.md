@@ -1,0 +1,5 @@
+# Paired units control
+
+Keep the original run and rules. Our local VVP assigns 160 ps to a two-cell path with two 80 ps cell arcs and three nonzero interconnects worth 599 ps in a 1 ns SDF. Changing only the INTERCONNECT numbers into ps for this runtime gives 759 ps as expected. Apply the same conversion to all and only the INTERCONNECT tuples of a private runtime copy. The copy is not standard SDF. Never use it in other tools. Reuse exactly the same executable and input for all four slow runs, no further draw. Hash the new adapter, scorer, predictions and runtime model first.
+
+Use the original frozen pin scorer, checks, sampled phases and ranking. Report separately even on disagreement. Forecasts in the control lock are additional checks using rounded cell arcs and, for the second set only, picosecond per-sink wires. Compare measured peak and capture region on B to these point estimates. The earlier pilot suggested the units issue. This check is prospective on the new pin records only. No interpolation or physical guarantee. If Icarus reports unexpected warnings or the digital model fails, retain the failure.

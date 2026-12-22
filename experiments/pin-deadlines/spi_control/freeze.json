@@ -1,0 +1,38 @@
+{
+ "utc": "2026-12-22T06:44:10.730280+00:00",
+ "files": {
+  "spi/pilot.hex": "2d6c8feb6354cff00627ca0c13e3a8c48f7280aa066921476d0b34f345150938",
+  "spi/base.hex": "d0ca3ac76f847acad846bda1d25fc7ce48c404fc381e92d2c8b519de0d4e1390",
+  "spi/model.py": "834b5046249d18dcc73114033babc8aa8ac247ab4bbcd2329c2b1a13116d6b50",
+  "spi/recordings.py": "80a5b557b7fdf9bb924bea0a535e43ee506f9482450a95c59ca0630aa9e48ffa",
+  "spi/sources.py": "c48a11b1397e46af684559575dbee28cbc212bd34178494f32ae5dc03bcb0804",
+  "spi/pins.zip": "cdaaeac8bff44e62a996a1492c04d125b4c0f334b985fef17f8cd4d3e49846e6",
+  "bench/loader_tasks.vh": "de1a95e2a278dd7e83bce3975d0e4d045861162ab314e10803c958eb11b26e12",
+  "routes/routes.json": "6d8f42208b6536fdced3166378861fbba5f4ade2ba6eca2113b23f79a52530a1",
+  "source.json": "d6c315623254788063b0b3537632f73ec8f27c1a053eb14fbe2b10d7f251b7cd",
+  "build.py": "e434250b270063831dd859d628dd247bd58ef945f94b92c7c85d962f02db4187",
+  "freeze.json": "bfd5d5e109b19b9780a5590b1ae6de603691409a9b3486372b90856ce82f5c12",
+  "spi_control/paired.sv": "d87a7ff98dc55e2d7d8c378c6a6038fab953d3db0c2c23ea8e5c458e17ff52e8",
+  "spi_control/paired.vvp": "cf2b8f85901639ee9e4f40fc5b944f35d0d035da1d47c307b1d616ce60c225ce",
+  "spi_control/compile.json": "9e64210d7fc38de1956c2fc655756a6342d99727ccb37eac19ce776008cbbc31",
+  "spi_control/compile.log": "fbb135017f0c9d0014393f78cea50e914f7342fc897e211aa95bdd3a5d706e97",
+  "spi_control/control.py": "59db34f85993d2c21354d97045890d8de818797d4b002702f199f5d4d574b0a9",
+  "spi_control/build_control.py": "8c527b60e76750cf706a9d55bb6b27a170d700943e1a5f62df40137664ce1a5f",
+  "spi_control/commands.txt": "72727f1784b1b71687043dc6ac80b8ab143934cdd9a53a85be9a0774df01c77f",
+  "spi_control/predictions.json": "19c2afa85b63cd8a1d15613a0e0938114afed9399e72d9336165919e65af59dd"
+ },
+ "external": {
+  "buscraft-phase-dec21/models/RM_IHPSG13_1P_core_behavioral_bm_bist.v": "d0a6258f8e9c93d1d5b1f78c0a1d66f30d28b1ad8037e5e07f53d1a4e3670b12",
+  "buscraft-phase-dec21/models/sram.v": "87427252028b2c1a5257207da37d27e108e8a64408e483fae44eb2db89e07187",
+  "buscraft-phase-dec21/models/sg13cmos5l_udp.v": "5491a3edf7468792b5222e7abe057e0583a407c01b2086d4fd44a55b6cf88055",
+  "buscraft-phase-dec21/models/sg13cmos5l_stdcell.v": "485945f1b167daa68354548f46c95bdbff7d931516fc5b4edd47f2e2cd555735",
+  "buscraft-phase-dec21/models/gates.v": "047fcf6bd3ef8f2d6a6339db3b2cca13db821759f986a7747e8d762d772112d2",
+  "buscraft-phase-dec21/models/nom_fast_1p32V_m40C.sdf": "84dbe656843d13c081a8a08d0b4585b979ab651164f0543bd07f278753641580",
+  "buscraft-phase-dec21/models/nom_typ_1p20V_25C.sdf": "a2c7f64ad47b29aca559370467ff1e93ec5ffeb769387dcb8a82da3ad7673730",
+  "buscraft-phase-dec21/models/nom_slow_1p08V_125C.sdf": "d3fbc243a56fc5dad3b27919e1625870a8b2b137a16eb11ef0c407bcdeb048d7",
+  "buscraft-jane-street-asic/experiments/spi-replies/pilot/timing.sv": "4e88f37cfa57acc0730cdb6ad991b38f3fe2ca9941cd6c0dbca732472fb0cf61",
+  "protocol-emulator-asic/build/tools/oss-cad-suite/bin/iverilog": "8de905f21f15a875807196b7bd7a29dfc6f5250aa90696e40850370da1677ffd",
+  "protocol-emulator-asic/build/tools/oss-cad-suite/bin/vvp": "0be7cf5374b78d3e8c8044338b3a2b4998f66c07cf8f6075e623b1e0001f596d"
+ },
+ "plan": "Two images in order base then pilot after reset, one native SDF per view, 16 frames each. Compare all 8 setup and hold times per frame, 50000 ps inclusive."
+}

@@ -1,0 +1,350 @@
+{
+ "results": {
+  "slow": [
+   {
+    "kind": "jtag",
+    "engine": 0,
+    "checks": 528,
+    "transitions": 84,
+    "bound": 89105,
+    "forecast": 87743,
+    "peak": 87743,
+    "gap": 1362,
+    "max_abs_error": 0,
+    "cut": 19341,
+    "bracket": [
+     19336,
+     19346
+    ],
+    "screen_misses": 0,
+    "deadline_misses": 0,
+    "forecast_stress": 0,
+    "stress_misses": 0,
+    "unexpected_late": 0,
+    "unexpected_early": 0
+   },
+   {
+    "kind": "jtag",
+    "engine": 3,
+    "checks": 528,
+    "transitions": 84,
+    "bound": 90877,
+    "forecast": 89376,
+    "peak": 89376,
+    "gap": 1501,
+    "max_abs_error": 0,
+    "cut": 17664,
+    "bracket": [
+     17659,
+     17669
+    ],
+    "screen_misses": 0,
+    "deadline_misses": 0,
+    "forecast_stress": 8,
+    "stress_misses": 8,
+    "unexpected_late": 0,
+    "unexpected_early": 0
+   },
+   {
+    "kind": "microwire",
+    "engine": 0,
+    "checks": 456,
+    "transitions": 84,
+    "bound": 109105,
+    "forecast": 107783,
+    "peak": 107783,
+    "gap": 1322,
+    "max_abs_error": 0,
+    "cut": 19301,
+    "bracket": [
+     19296,
+     19306
+    ],
+    "screen_misses": 0,
+    "deadline_misses": 0,
+    "forecast_stress": 0,
+    "stress_misses": 0,
+    "unexpected_late": 0,
+    "unexpected_early": 0
+   },
+   {
+    "kind": "microwire",
+    "engine": 3,
+    "checks": 456,
+    "transitions": 84,
+    "bound": 110877,
+    "forecast": 109116,
+    "peak": 109116,
+    "gap": 1761,
+    "max_abs_error": 0,
+    "cut": 17924,
+    "bracket": [
+     17919,
+     17929
+    ],
+    "screen_misses": 0,
+    "deadline_misses": 0,
+    "forecast_stress": 5,
+    "stress_misses": 5,
+    "unexpected_late": 0,
+    "unexpected_early": 0
+   }
+  ],
+  "typ": [
+   {
+    "kind": "jtag",
+    "engine": 0,
+    "checks": 528,
+    "transitions": 84,
+    "bound": 85893,
+    "forecast": 84842,
+    "peak": 84832,
+    "gap": 1061,
+    "max_abs_error": 10,
+    "cut": 19627,
+    "bracket": [
+     19622,
+     19632
+    ],
+    "screen_misses": 0,
+    "deadline_misses": 0,
+    "forecast_stress": 0,
+    "stress_misses": 0,
+    "unexpected_late": 0,
+    "unexpected_early": 0
+   },
+   {
+    "kind": "jtag",
+    "engine": 3,
+    "checks": 528,
+    "transitions": 84,
+    "bound": 87002,
+    "forecast": 85898,
+    "peak": 85888,
+    "gap": 1114,
+    "max_abs_error": 10,
+    "cut": 18575,
+    "bracket": [
+     18570,
+     18580
+    ],
+    "screen_misses": 0,
+    "deadline_misses": 0,
+    "forecast_stress": 0,
+    "stress_misses": 0,
+    "unexpected_late": 0,
+    "unexpected_early": 0
+   },
+   {
+    "kind": "microwire",
+    "engine": 0,
+    "checks": 456,
+    "transitions": 84,
+    "bound": 105893,
+    "forecast": 104872,
+    "peak": 104862,
+    "gap": 1031,
+    "max_abs_error": 10,
+    "cut": 19597,
+    "bracket": [
+     19592,
+     19602
+    ],
+    "screen_misses": 0,
+    "deadline_misses": 0,
+    "forecast_stress": 0,
+    "stress_misses": 0,
+    "unexpected_late": 0,
+    "unexpected_early": 0
+   },
+   {
+    "kind": "microwire",
+    "engine": 3,
+    "checks": 456,
+    "transitions": 84,
+    "bound": 107002,
+    "forecast": 105697,
+    "peak": 105677,
+    "gap": 1325,
+    "max_abs_error": 20010,
+    "cut": 18776,
+    "bracket": [
+     18781,
+     18791
+    ],
+    "screen_misses": 0,
+    "deadline_misses": 0,
+    "forecast_stress": 0,
+    "stress_misses": 0,
+    "unexpected_late": 0,
+    "unexpected_early": 0
+   }
+  ],
+  "fast": [
+   {
+    "kind": "jtag",
+    "engine": 0,
+    "checks": 528,
+    "transitions": 84,
+    "bound": 84037,
+    "forecast": 83183,
+    "peak": 83183,
+    "gap": 854,
+    "max_abs_error": 0,
+    "cut": 19787,
+    "bracket": [
+     19782,
+     19792
+    ],
+    "screen_misses": 0,
+    "deadline_misses": 0,
+    "forecast_stress": 0,
+    "stress_misses": 0,
+    "unexpected_late": 0,
+    "unexpected_early": 0
+   },
+   {
+    "kind": "jtag",
+    "engine": 3,
+    "checks": 528,
+    "transitions": 84,
+    "bound": 84718,
+    "forecast": 83819,
+    "peak": 83819,
+    "gap": 899,
+    "max_abs_error": 0,
+    "cut": 19126,
+    "bracket": [
+     19121,
+     19131
+    ],
+    "screen_misses": 0,
+    "deadline_misses": 0,
+    "forecast_stress": 0,
+    "stress_misses": 0,
+    "unexpected_late": 0,
+    "unexpected_early": 0
+   },
+   {
+    "kind": "microwire",
+    "engine": 0,
+    "checks": 456,
+    "transitions": 84,
+    "bound": 104037,
+    "forecast": 103192,
+    "peak": 103192,
+    "gap": 845,
+    "max_abs_error": 0,
+    "cut": 19778,
+    "bracket": [
+     19773,
+     19783
+    ],
+    "screen_misses": 0,
+    "deadline_misses": 0,
+    "forecast_stress": 0,
+    "stress_misses": 0,
+    "unexpected_late": 0,
+    "unexpected_early": 0
+   },
+   {
+    "kind": "microwire",
+    "engine": 3,
+    "checks": 456,
+    "transitions": 84,
+    "bound": 104718,
+    "forecast": 103676,
+    "peak": 103676,
+    "gap": 1042,
+    "max_abs_error": 0,
+    "cut": 19269,
+    "bracket": [
+     19264,
+     19274
+    ],
+    "screen_misses": 0,
+    "deadline_misses": 0,
+    "forecast_stress": 0,
+    "stress_misses": 0,
+    "unexpected_late": 0,
+    "unexpected_early": 0
+   }
+  ],
+  "rtl": [
+   {
+    "kind": "jtag",
+    "engine": 0,
+    "checks": 528,
+    "transitions": 84,
+    "peak": 79500,
+    "stress_misses": 0
+   },
+   {
+    "kind": "jtag",
+    "engine": 3,
+    "checks": 528,
+    "transitions": 84,
+    "peak": 79500,
+    "stress_misses": 0
+   },
+   {
+    "kind": "microwire",
+    "engine": 0,
+    "checks": 456,
+    "transitions": 84,
+    "peak": 99500,
+    "stress_misses": 0
+   },
+   {
+    "kind": "microwire",
+    "engine": 3,
+    "checks": 456,
+    "transitions": 84,
+    "peak": 99500,
+    "stress_misses": 0
+   }
+  ],
+  "gates": [
+   {
+    "kind": "jtag",
+    "engine": 0,
+    "checks": 528,
+    "transitions": 84,
+    "peak": 79500,
+    "stress_misses": 0
+   },
+   {
+    "kind": "jtag",
+    "engine": 3,
+    "checks": 528,
+    "transitions": 84,
+    "peak": 79500,
+    "stress_misses": 0
+   },
+   {
+    "kind": "microwire",
+    "engine": 0,
+    "checks": 456,
+    "transitions": 84,
+    "peak": 99500,
+    "stress_misses": 0
+   },
+   {
+    "kind": "microwire",
+    "engine": 3,
+    "checks": 456,
+    "transitions": 84,
+    "peak": 99500,
+    "stress_misses": 0
+   }
+  ]
+ },
+ "tests": {
+  "screen": true,
+  "useful": true,
+  "ordered": true,
+  "cut": false,
+  "perfect_model": false,
+  "stress": true
+ }
+}

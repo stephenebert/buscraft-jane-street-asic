@@ -43,6 +43,18 @@ Buscraft fits in 8 × 4 Tiny Tapeout tiles. Its [four engines](docs/current-hard
 | How far did USB and Ethernet get? | [Linux enumerated a low-speed USB device](experiments/build7/usb_device/) with prepared replies. The [Ethernet receiver](experiments/ethernet-burst/) accepted spaced frames but mixed bytes from two frames at the minimum gap. |
 | What carried over from the 6×4 design? | I reran selected sensor, interrupt and serial tests from the earlier layout, six Tiny Tapeout tiles wide and four high. The [historical replay guide](docs/historical-replays.md) links the original run records and explains which timing changed. |
 
+### A bit arrived 412 ps late
+
+Reader B was supposed to get `C2CFEE`. It read `42CFEE` instead. At 100 ns it was still looking at a zero. I [exchanged the engines on A and B](experiments/reader-assignment/), left the pins alone and got the one back in 80.298 ns. In that slow-corner simulation I had allowed 22 ns for the trip back. All four assignments passed at 10 and 20 ns.
+
+[Which engine would you choose?](experiments/pin-deadlines/) Try the same question with a JTAG register. The last command below checks predictions for JTAG and Microwire and replays an SPI checksum that missed setup.
+
+~~~sh
+python3 -B experiments/reader-assignment/verify.py
+python3 -B experiments/pin-deadlines/deadline.py jtag --corner slow --phase-ps 18500
+python3 -B experiments/pin-deadlines/verify.py
+~~~
+
 ## Try it
 
 **Reconnect the thermometer.** Extract [linux-evidence.zip](evidence/linux-evidence.zip?raw=true) and open `linux-evidence/demo/index.html` locally. Select **Reconnect**, then **Local patch**. Try **Genuine 0 °C** to see the two zero bytes on the wire. Open `linux-evidence/demo/drivers.html` for the 27-driver test.
@@ -67,6 +79,8 @@ python3 -B examples/build7/decode.py --counter-only build/short
 Read the three `tx` fields in order. `"11030200ff39c7"` carries `00FF`, `""` means silence after a bad checksum, and `"11030201007817"` carries `0100` on retry. The bad request didn’t advance the counter.
 
 ## Check the design
+
+**Timing correction.** My Icarus build could [drop the delay on an internal wire](experiments/wire-delay/) while still applying cell delays. At 2.632 MHz the original CRC program missed setup twice in 48 requests with the wires included. The earlier run had six misses. The [timing record](experiments/timing-runs/) separates the reruns from the older tests. I use those older tests for cell delays only. Static timing, RTL and functional gates are independent of this simulator issue.
 
 `build7` identifies the 50 MHz submission. The top module in the [four RTL files](src/README.md) keeps its `flex6` suffix for compatibility. For new firmware, use the [assembler](tools/protocol_program.py) on `main` with the `flex-quad-wide-v1` profile and [instruction reference](docs/isa.md).
 

@@ -1,0 +1,155 @@
+{
+  "guard_sha256": "074a9cb172e7562246f34f26f24bfd4b487de38b3849ded1ea971759f5c36da5",
+  "runs": {
+    "four-readers/readers.sv": {
+      "bench_sha256": "b63bde5057ff00956045d7c4e2f2d9277226222dbf1ce1c3edce6ee59e6962b5",
+      "observations": {
+        "nom_fast_1p32V_m40C": {
+          "clock_ps": [
+            116,
+            104
+          ],
+          "runtime_sdf": "015d460e68dd2ecf4209937644cccd0ff2895326ac23c680f48de4a0aa325d22",
+          "source_sdf": "84dbe656843d13c081a8a08d0b4585b979ab651164f0543bd07f278753641580",
+          "trace_sha256": "da562c9a3947d4da5389d3f668b759969f8678a9796bba16eb5102bd70c09a12"
+        },
+        "nom_slow_1p08V_125C": {
+          "clock_ps": [
+            223,
+            194
+          ],
+          "runtime_sdf": "8901a9c2a86dec417510b6c4931b5071c2a55d1d0b3b49ff16f230494e2c2dd5",
+          "source_sdf": "d3fbc243a56fc5dad3b27919e1625870a8b2b137a16eb11ef0c407bcdeb048d7",
+          "trace_sha256": "17a4811a3ce829ce04c3aafac969e4851784d53d32a2a9a6417176e1581b28ad"
+        },
+        "nom_typ_1p20V_25C": {
+          "clock_ps": [
+            156,
+            134
+          ],
+          "runtime_sdf": "22389538d5ec6cba1516846a7859f4680863628d4de80770cc5cd72f540372d8",
+          "source_sdf": "a2c7f64ad47b29aca559370467ff1e93ec5ffeb769387dcb8a82da3ad7673730",
+          "trace_sha256": "09dc0cac7d9b971ac1a647c5d8eee017a9b385f7518ade187afee086073e9318"
+        }
+      }
+    },
+    "live-reload/timing/timed.sv": {
+      "bench_sha256": "a3bc72dbc9372fbf50dfa8a6ffa5b3118b2f19578fa83d4a266f077e5cd20f4d",
+      "observations": {
+        "nom_fast_1p32V_m40C/control": {
+          "clock_ps": [
+            116,
+            104
+          ],
+          "runtime_sdf": "015d460e68dd2ecf4209937644cccd0ff2895326ac23c680f48de4a0aa325d22",
+          "source_sdf": "84dbe656843d13c081a8a08d0b4585b979ab651164f0543bd07f278753641580",
+          "trace_sha256": "df61efcd3cb94d74bb91cc1d3cbd63588ec8cae0c73641123ededd2f20347c2e"
+        },
+        "nom_fast_1p32V_m40C/swap": {
+          "clock_ps": [
+            116,
+            104
+          ],
+          "runtime_sdf": "015d460e68dd2ecf4209937644cccd0ff2895326ac23c680f48de4a0aa325d22",
+          "source_sdf": "84dbe656843d13c081a8a08d0b4585b979ab651164f0543bd07f278753641580",
+          "trace_sha256": "687f0b66583e07ca1475de003e547b1d2433281b3201334da33e853b58a6ef2a"
+        },
+        "nom_slow_1p08V_125C/control": {
+          "clock_ps": [
+            223,
+            194
+          ],
+          "runtime_sdf": "8901a9c2a86dec417510b6c4931b5071c2a55d1d0b3b49ff16f230494e2c2dd5",
+          "source_sdf": "d3fbc243a56fc5dad3b27919e1625870a8b2b137a16eb11ef0c407bcdeb048d7",
+          "trace_sha256": "1b5855057256919377eeb3dad240feb3c05df8b8d1797736b8bec2dc90f1f465"
+        },
+        "nom_slow_1p08V_125C/swap": {
+          "clock_ps": [
+            223,
+            194
+          ],
+          "runtime_sdf": "8901a9c2a86dec417510b6c4931b5071c2a55d1d0b3b49ff16f230494e2c2dd5",
+          "source_sdf": "d3fbc243a56fc5dad3b27919e1625870a8b2b137a16eb11ef0c407bcdeb048d7",
+          "trace_sha256": "065ad6f4000729873bcaff1b9c5f573ebaf77b75a59856af36382c56f9c83ce9"
+        },
+        "nom_typ_1p20V_25C/control": {
+          "clock_ps": [
+            156,
+            134
+          ],
+          "runtime_sdf": "22389538d5ec6cba1516846a7859f4680863628d4de80770cc5cd72f540372d8",
+          "source_sdf": "a2c7f64ad47b29aca559370467ff1e93ec5ffeb769387dcb8a82da3ad7673730",
+          "trace_sha256": "57d1804e62c8586c99729717fe71d6e0c893bfc7b43c6d2a9733b60ce5ac8475"
+        },
+        "nom_typ_1p20V_25C/swap": {
+          "clock_ps": [
+            156,
+            134
+          ],
+          "runtime_sdf": "22389538d5ec6cba1516846a7859f4680863628d4de80770cc5cd72f540372d8",
+          "source_sdf": "a2c7f64ad47b29aca559370467ff1e93ec5ffeb769387dcb8a82da3ad7673730",
+          "trace_sha256": "0eff17eb956c928b182869e5f4b1bf3eb184dc275136d8c4b24085fbb38cdfda"
+        }
+      }
+    },
+    "matched-reader/reader.sv": {
+      "bench_sha256": "0fa61dda91d2f058c9126e9e5432416d9b19aff62b2fa20cffaf25bb24542045",
+      "observations": {
+        "nom_fast_1p32V_m40C/four": {
+          "clock_ps": [
+            116,
+            104
+          ],
+          "runtime_sdf": "015d460e68dd2ecf4209937644cccd0ff2895326ac23c680f48de4a0aa325d22",
+          "source_sdf": "84dbe656843d13c081a8a08d0b4585b979ab651164f0543bd07f278753641580",
+          "trace_sha256": "5e8e8f368f865886a7eeb2e9fa5f29b158d2d5b77f08d93dc9e0ea5325c2a87c"
+        },
+        "nom_fast_1p32V_m40C/one": {
+          "clock_ps": [
+            116,
+            104
+          ],
+          "runtime_sdf": "015d460e68dd2ecf4209937644cccd0ff2895326ac23c680f48de4a0aa325d22",
+          "source_sdf": "84dbe656843d13c081a8a08d0b4585b979ab651164f0543bd07f278753641580",
+          "trace_sha256": "0c849ffd04ee55874e3124292280ca887cb7edd797ca326bd2007dd4b5e5be1b"
+        },
+        "nom_slow_1p08V_125C/four": {
+          "clock_ps": [
+            223,
+            194
+          ],
+          "runtime_sdf": "8901a9c2a86dec417510b6c4931b5071c2a55d1d0b3b49ff16f230494e2c2dd5",
+          "source_sdf": "d3fbc243a56fc5dad3b27919e1625870a8b2b137a16eb11ef0c407bcdeb048d7",
+          "trace_sha256": "66e0616db12f7a26ff5a92aaa3f0bcafad3316aa95a1cd7ae46b3a241129757f"
+        },
+        "nom_slow_1p08V_125C/one": {
+          "clock_ps": [
+            223,
+            194
+          ],
+          "runtime_sdf": "8901a9c2a86dec417510b6c4931b5071c2a55d1d0b3b49ff16f230494e2c2dd5",
+          "source_sdf": "d3fbc243a56fc5dad3b27919e1625870a8b2b137a16eb11ef0c407bcdeb048d7",
+          "trace_sha256": "e4a20c6870daae4f6d03d7e3d1b80c7a9c72e58fa60db5a1c176ceb1c017bf70"
+        },
+        "nom_typ_1p20V_25C/four": {
+          "clock_ps": [
+            156,
+            134
+          ],
+          "runtime_sdf": "22389538d5ec6cba1516846a7859f4680863628d4de80770cc5cd72f540372d8",
+          "source_sdf": "a2c7f64ad47b29aca559370467ff1e93ec5ffeb769387dcb8a82da3ad7673730",
+          "trace_sha256": "97b4fa7cfafa373a7312c694029c3bc806146e5b02e5f5917ec9e60c2934a830"
+        },
+        "nom_typ_1p20V_25C/one": {
+          "clock_ps": [
+            156,
+            134
+          ],
+          "runtime_sdf": "22389538d5ec6cba1516846a7859f4680863628d4de80770cc5cd72f540372d8",
+          "source_sdf": "a2c7f64ad47b29aca559370467ff1e93ec5ffeb769387dcb8a82da3ad7673730",
+          "trace_sha256": "de78dce9a8d77d2c0473cb646615c16f3757109e7aa4e765ae118a572fab7f4f"
+        }
+      }
+    }
+  }
+}

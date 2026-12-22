@@ -149,7 +149,8 @@ Five functional gate traces matched RTL byte for byte. The example with
 
 The last command uses the [physical kit](../../docs/current-release.md#get-the-review-package)
 to simulate the same layout. Each direction adds 10 ns of external delay.
-The three SDF runs use maximum propagation values with nominal interconnect.
+I selected maximum delays. The [simulator issue](../timing-runs/) means
+I count these three SDF runs as tests with cell delays only.
 The [adapter](../build6/bench/views.py) omits five SRAM timing-check
 sections. Icarus skips 3,044 more per run. These are simulated exchanges,
 with no measurement of a board or silicon.

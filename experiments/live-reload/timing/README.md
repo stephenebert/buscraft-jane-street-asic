@@ -14,14 +14,15 @@ on UART TX. The 5,390 changes the host made on MOSI, clock and chip
 select also matched. I counted each wire separately, even if two
 changed together.
 
-The marker did move when I changed corners. Here is how long after the
-rising clock edge I saw it change.
+I repeated the six runs with a [check on the first clock wire](../../timing-runs/).
+The marker still matched within each pair. Its delay after a rising core
+edge changed with the corner.
 
 | SDF corner | Marker delay |
 |---|---:|
-| Fast, 1.32 V, −40 °C | 1.96–2.05 ns |
-| Typical, 1.20 V, 25 °C | 3.00–3.10 ns |
-| Slow, 1.08 V, 125 °C | 4.85–5.02 ns |
+| Fast, 1.32 V, −40 °C | 2.160–2.251 ns |
+| Typical, 1.20 V, 25 °C | 3.237–3.338 ns |
+| Slow, 1.08 V, 125 °C | 5.153–5.323 ns |
 
 The [wrapper](timed.sv) timestamps changes to the eight resolved pads and
 eight enables. The [checker](verify.py) compares the ordered changes on

@@ -162,12 +162,15 @@ partway through its word.
 | Latest data change from launch | A (ns) | B (ns) | C (ns) | D (ns) |
 |---|---:|---:|---:|---:|
 | RTL and functional gates | 79.500 | 79.500 | 79.500 | 79.500 |
-| Fast | 81.370 | 83.270 | 82.180 | 81.360 |
-| Typical | 82.330 | 84.770 | 83.080 | 83.370 |
-| Slow | 84.110 | **88.360** | 85.610 | 85.080 |
+| Fast | 81.601 | 83.560 | 82.410 | 81.580 |
+| Typical | 82.599 | 85.100 | 83.349 | 83.630 |
+| Slow | 84.445 | **88.753** | 85.946 | 85.408 |
 
 Reader B had the largest observed delay at each of the three routed
-corners. In the slow trace, mask 8, it launched pulse 8 at 10,438.500 ns and saw DOUT fall at 10,526.860 ns.
+corners. In the slow trace, mask 8, it launched pulse 8 at 10,438.500 ns and saw DOUT fall at 10,527.253 ns.
+I repeated all three timed runs with a [clock-wire check](../timing-runs/).
+The slow peak moved from 88.360 to 88.753 ns. In a [separate experiment](../reader-assignment/)
+I kept B on the same pins and changed its engine.
 The [earlier timing audit](../build7/timing_audit/) followed the path
 on A. Its 86.237 ns bound applies to that route alone.
 

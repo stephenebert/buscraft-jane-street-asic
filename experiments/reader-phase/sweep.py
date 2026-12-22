@@ -44,7 +44,8 @@ def simulate(work, name, index, sdf=None):
         f"+SDF={sdf or 'unused'}",
     ]
     with (folder / "run.log").open("w") as f:
-        subprocess.run(cmd, cwd=folder, stdout=f, stderr=subprocess.STDOUT, check=True)
+        launch = replay.wire_delay.run_verified if sdf else subprocess.run
+        launch(cmd, cwd=folder, stdout=f, stderr=subprocess.STDOUT, check=True)
     lines = (folder / "run.log").read_text().splitlines()
     require(
         lines[-2] == "PASS running=4 origin=154475596"

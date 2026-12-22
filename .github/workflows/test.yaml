@@ -56,6 +56,18 @@ jobs:
           python3 -B experiments/spi-replies/pilot/delays.py
           python3 -B experiments/spi-replies/pilot/run.py --out build/spi-pilot
 
+      - name: Regrade reader assignments, pin deadlines and wire delay records
+        run: |
+          python3 -B experiments/wire-delay/test_wire_delay.py Files
+          python3 -B experiments/four-readers/run.py
+          python3 -B experiments/timing-runs/verify.py
+          python3 -B experiments/reader-phase/sweep.py
+          python3 -B experiments/reader-assignment/verify.py
+          python3 -B experiments/pin-deadlines/verify.py
+          python3 -B experiments/pin-deadlines/test_deadline.py
+          python3 -B experiments/pin-deadlines/spi/test_check.py
+          python3 -B experiments/pin-deadlines/replay.py rtl --out build/target-rtl
+
       - name: Check Ethernet CRC across all four memory grant phases
         run: PYTHONPATH=.:experiments/build7/ethernet_rx python3 -B experiments/build7/ethernet_rx/crctest/check.py
 

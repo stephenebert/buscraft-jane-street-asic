@@ -131,8 +131,8 @@ python3 -B experiments/sd-block/run.py --out build/sd-delay --model timed --jobs
 python3 -B experiments/sd-block/challenge.py --out build/guess-gates --physical "$kit"
 ~~~
 
-The fixture uses 10 ns each way. The timing runs use nominal interconnect
-and maximum delay tuples from the [three routed views](../../results/build7/census/delay-inputs.json).
+The fixture uses 10 ns each way. I count the [earlier 1 ps runs](../timing-runs/)
+as cell delays only. I selected maximum tuples from the [three routed views](../../results/build7/census/delay-inputs.json).
 The adapter omits five SRAM timing-check sections and Icarus skips
 another 3,044 per run. The setup and hold figures describe the nearest
 MISO or enable change around each host sample during the reply.

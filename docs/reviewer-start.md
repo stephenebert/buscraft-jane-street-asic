@@ -22,7 +22,7 @@ The replay aligns [two Linux boots by conversion](../results/build7/replay.json)
 <details>
 <summary>How the four-engine test and 100 ns timing study differ from this replay</summary>
 
-In a separate four-engine test, I compared [six pairs of runs with propagation delays](../experiments/build7/under_load/#can-a-sensor-fault-interrupt-the-other-engines). I replaced one HX711 reading in each faulty run while the other two engines relayed SPI data to UART. Only the faulty runs raised an alarm. Frame 5 recovered every time. The SPI and UART waveforms matched within each pair, even when [both runs skipped eight requests](../experiments/build7/under_load/) at the shortest gap. The latest changed HX711 bit took 59.710 ns **at the chip pins**.
+In a separate four-engine test, I compared [six pairs of runs with cell delays](../experiments/build7/under_load/#can-a-sensor-fault-interrupt-the-other-engines). I replaced one HX711 reading in each faulty run while the other two engines relayed SPI data to UART. Only the faulty runs raised an alarm. Frame 5 recovered every time. The SPI and UART waveforms matched within each pair, even when [both runs skipped eight requests](../experiments/build7/under_load/) at the shortest gap. The latest changed HX711 bit took 59.710 ns **at the chip pins**.
 
 The [single-engine timing tests](../experiments/build7/under_load/#where-does-the-clock-start) included both wire delays. **At the simulated reader**, the fixed-clock maximum was 84.944 ns. With clock offsets, jitter and variable delays, all 2,100 responses within the wire budget met 100 ns. The slowest took 84.962 ns. The fixed-clock bound is 86.237 ns if the synchronizer captures the edge on the expected cycle. One extra cycle would put it at 106.237 ns. These are digital simulations and calculations.
 
@@ -97,11 +97,13 @@ To run the proofs again, use `python3 -B verify.py --prove` in the extracted dir
 
 ## Ways to test the same chip
 
+For a timing example, [read the first word on B](../experiments/reader-assignment/). Swapping two engines changes which clock captures the input in simulation. The [timing record](../experiments/timing-runs/) lists the tests I repeated after finding a simulator error in the wire delays.
+
 | Try | What to look for |
 |---|---|
 | [Change only the adapter error](../experiments/build7/driver_matrix/#why-two-readings-are-especially-interesting) | The pin traces stayed the same. With `EREMOTEIO`, the original DS1621 and LM77 drivers returned −0.438 °C and −7.500 °C. With `ENXIO`, both returned 0 °C. The local patches passed each error back to the caller. |
 | [Send live data in 30 roles](../experiments/build7/live_data/) | Three fresh AI sessions wrote the programs. All 30 first submissions passed with two hidden bytes per role, one per boot. In the [earlier draw](../experiments/build7/census/), the same roles used a pin to select a prepared message. Here each program read the byte after startup. Ten roles used scaled time. |
-| [Check a timing guarantee](../experiments/build7/certificates/) | The [CRC-8 bound](serial-timing.md#spi) supports about 2.39 MHz. At 2.564 MHz all 48 simulated cases passed. At 2.632 MHz six failed. |
+| [Check a timing guarantee](../experiments/build7/certificates/) | The [CRC-8 bound](serial-timing.md#spi) supports about 2.39 MHz. At 2.632 MHz the [repeat with wire delays](../experiments/pin-deadlines/) caught two late replies out of 48. Nine extra instructions got all 48 through. |
 | [Enumerate a USB device from Linux](../experiments/build7/usb_device/) | Linux read both descriptors and selected configuration 1. Four engines handled the packets on the simulated pins. The adapter mirrored the address change. |
 | [Drive SPI and I²C, send and receive UART](controllers.md) | Four bytes under one select in all four SPI modes, a 400 kHz I²C read with clock stretching and four simultaneous UART frames. Late SPI data silently shifted the reply by one bit. |
 | [Change the data after assembly](../experiments/build7/reactive/#what-was-fixed-when) | I prepared four tasks, examples and a grader in advance. After the draw, three fresh AI sessions each wrote one responder. I registered all three programs privately 123 seconds after the draw. A second public draw supplied the test data 60 seconds later. All three passed on RTL and functional gates. |

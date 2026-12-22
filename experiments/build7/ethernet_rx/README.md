@@ -39,7 +39,7 @@ The [CRC test](crctest/check.py) checks 18 cases at each of four memory grant ph
 
 ## Repeat the full experiment
 
-Continue in the same scratch directory. Each named output directory must be new. The delayed runs require Icarus support for `-gspecify -ginterconnect -Tmax`. Icarus skips 3,044 timing-check sections per delayed run, and the [model adaptation](../census/views.py) omits conditional SRAM checks. These simulations test propagation delays.
+Continue in the same scratch directory. Each named output directory must be new. The delayed runs require Icarus support for `-gspecify -ginterconnect -Tmax`. Icarus skips 3,044 timing-check sections per delayed run, and the [model adaptation](../census/views.py) omits conditional SRAM checks. I count [cell delays only](../../timing-runs/) for these simulations.
 
 ~~~sh
 python3 run.py first --single --models rtl gates

@@ -1,5 +1,7 @@
 # Which reply bit was late?
 
+**Original recordings, cell delays only.** I found a [wire delay problem](../wire-delay/) in my simulator. In the [repeat at 2.632 MHz](../pin-deadlines/) the original program passed 46 of 48 and the revised one passed all 48. Minimum setup was 45.056 and 51.306 ns respectively. I kept the earlier results and commands below for comparison.
+
 At 2.632 MHz the SPI target returned the right CRC byte in all 48 simulations.
 Six replies still failed. The host needed each bit to settle 50 ns before
 it sampled the wire. **The first bit always made it. A later bit missed

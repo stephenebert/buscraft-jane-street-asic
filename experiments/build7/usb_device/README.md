@@ -89,10 +89,10 @@ The program handles the demonstrated zero-string profile and lengths. It
 does not validate every setup field or implement arbitrary requests,
 interfaces, suspend, remote wakeup or a general reset sequence. The
 sampler has no dedicated error flag for a missing terminal stuff bit.
-All device measurements are digital simulations. The delayed model
-uses 62,854 interconnect and 87,969 cell propagation paths, omits five
-macro timing-check sections and skips 3,044 unsupported timing-check
-sections. No USB electrical or full protocol compliance is claimed.
+All device measurements are digital simulations. The file contains
+62,854 interconnect and 87,969 cell paths. I count [cell delays only](../../timing-runs/)
+for this replay. The adapter omits five SRAM timing-check sections and
+Icarus skips 3,044 more. No USB electrical or full protocol compliance is claimed.
 
 ## Replay
 

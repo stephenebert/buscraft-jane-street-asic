@@ -79,7 +79,8 @@ or physical bus delays.
 The [registered reconstruction](../census/views.py) checks the hosted SDF
 files against the registered route after normalizing only the date. It then
 recreates the simulator-specific netlist, SRAM and delay views by hash.
-Each includes 62,854 interconnect arcs and 87,969 cell paths. Icarus omits
+Each file includes 62,854 interconnect arcs and 87,969 cell paths.
+I count [cell delays only](../../timing-runs/) for this replay. Icarus omits
 timing checks. Its 3,044 unsupported sections per corner and the separate
 266 checks removed per SRAM instance limit this study to propagation delays.
 

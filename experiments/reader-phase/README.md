@@ -9,9 +9,9 @@ on the way in. Some of those bits were still changing after the deadline.
 | Model | Runs | Correct at 100 ns with usual delays | Latest change | Late with 25 ns extra |
 |---|---:|---:|---:|---:|
 | RTL | 20 | 2,880 of 2,880 | 79.808 ns | 22 of 480 |
-| Fast gates | 1 | 144 of 144 | 81.328 ns | 3 of 24 |
-| Typical gates | 1 | 144 of 144 | 82.288 ns | 3 of 24 |
-| Slow gates | 1 | 144 of 144 | 84.068 ns | 3 of 24 |
+| Fast gates | 1 | 144 of 144 | 81.559 ns | 3 of 24 |
+| Typical gates | 1 | 144 of 144 | 82.557 ns | 3 of 24 |
+| Slow gates | 1 | 144 of 144 | 84.403 ns | 3 of 24 |
 
 Each pulse starts 0.5, 1.5, …, or 19.5 ns after a rising core edge.
 The sequence advances one position per pulse. Each RTL run starts one
@@ -46,6 +46,8 @@ python3 -B experiments/reader-phase/sweep.py --out build/reader-delays --jobs 3 
     --physical /path/to/Buscraft-physical.zip
 ~~~
 
+I repeated all three gate runs with the [clock-wire check](../timing-runs/).
+The slow peak moved from 84.068 to 84.403 ns. The three late bits stayed the same.
 The [delay adapter](../matched-reader/replay.py) uses maximum delay tuples
 and nominal interconnect. It omits five SRAM timing-check sections.
 Icarus skips another 3,044 per view. These digital samples leave gaps

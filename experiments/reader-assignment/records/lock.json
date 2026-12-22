@@ -1,0 +1,158 @@
+{
+ "utc": "2026-12-22T06:19:26.745776+00:00",
+ "files": {
+  "independent/decode.py": "a5cffa85ffa2aefab98d582c5ab083e3d9f17115aafc91f029d10466d78b5964",
+  "independent/test_decode.py": "0d578d27e91b27bfed04ff9370ea13d42487663279be0f36bae7850874e61de0",
+  "models/RM_IHPSG13_1P_512x16_c2_bm_bist.v": "fc8a03068bc692d3db8e836446b0376a7bbf97ef1cbfda8fd1f29d77255eba01",
+  "models/RM_IHPSG13_1P_core_behavioral_bm_bist.v": "d0a6258f8e9c93d1d5b1f78c0a1d66f30d28b1ad8037e5e07f53d1a4e3670b12",
+  "models/final/nl/tt_um_stephen_ebert_flex6.nl.v": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "models/final/sdf/nom_fast_1p32V_m40C/tt_um_stephen_ebert_flex6__nom_fast_1p32V_m40C.sdf": "b7051feb85dee8e83a0734150db856049512f6438a29e37e3a388d08bf2d4197",
+  "models/final/sdf/nom_slow_1p08V_125C/tt_um_stephen_ebert_flex6__nom_slow_1p08V_125C.sdf": "8e623712a5d5d0195eeeb3ddb32a6b1ccab7752da13a0eeae891c4d17638a9ef",
+  "models/final/sdf/nom_typ_1p20V_25C/tt_um_stephen_ebert_flex6__nom_typ_1p20V_25C.sdf": "6fe1744f86f85780792c8693e2fc846c3356d624a4b4fcab6761eaaf8ea9fe6d",
+  "models/gates.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "models/gates.v": "047fcf6bd3ef8f2d6a6339db3b2cca13db821759f986a7747e8d762d772112d2",
+  "models/gates.vvp": "ac200f15cb26e485e2f5a42448848f5e718b0cd842dcb4f20beb469af164a385",
+  "models/libs/sg13cmos5l_sram/verilog/RM_IHPSG13_1P_512x16_c2_bm_bist.v": "fc8a03068bc692d3db8e836446b0376a7bbf97ef1cbfda8fd1f29d77255eba01",
+  "models/libs/sg13cmos5l_sram/verilog/RM_IHPSG13_1P_core_behavioral_bm_bist.v": "d0a6258f8e9c93d1d5b1f78c0a1d66f30d28b1ad8037e5e07f53d1a4e3670b12",
+  "models/libs/sg13cmos5l_stdcell/verilog/sg13cmos5l_stdcell.v": "485945f1b167daa68354548f46c95bdbff7d931516fc5b4edd47f2e2cd555735",
+  "models/libs/sg13cmos5l_stdcell/verilog/sg13cmos5l_udp.v": "5491a3edf7468792b5222e7abe057e0583a407c01b2086d4fd44a55b6cf88055",
+  "models/nom_fast_1p32V_m40C.sdf": "84dbe656843d13c081a8a08d0b4585b979ab651164f0543bd07f278753641580",
+  "models/nom_slow_1p08V_125C.sdf": "d3fbc243a56fc5dad3b27919e1625870a8b2b137a16eb11ef0c407bcdeb048d7",
+  "models/nom_typ_1p20V_25C.sdf": "a2c7f64ad47b29aca559370467ff1e93ec5ffeb769387dcb8a82da3ad7673730",
+  "models/rtl.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "models/rtl.vvp": "4ca6f261ce5d54b0e2ce7f47cfdf12ef305a76d21ed8b2c95090acf72b36f72f",
+  "models/sg13cmos5l_stdcell.v": "485945f1b167daa68354548f46c95bdbff7d931516fc5b4edd47f2e2cd555735",
+  "models/sg13cmos5l_udp.v": "5491a3edf7468792b5222e7abe057e0583a407c01b2086d4fd44a55b6cf88055",
+  "models/sram.v": "87427252028b2c1a5257207da37d27e108e8a64408e483fae44eb2db89e07187",
+  "models/timed.log": "33bf12682462d368533876062d517cf3132509b7555a29424426b472c4a48284",
+  "models/timed.vvp": "5867803895058b22ce70bd64e3ed90060af8617b327faa37d54597711ff61424",
+  "models/tt_um_stephen_ebert_flex6.nl.v": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "pilot/Buscraft-blind-replay-private.zip": "ebfdb5b5093cf8f227be0625c64d9d1d22189eb63b69045b5cb87b3266ef28f4",
+  "pilot/METHOD.md": "97c13a5a62e202d1f1ac91b8d2bd8ceffbaaf44ec745a35ea12302150cc9cb03",
+  "pilot/README.md": "be78f84ba6378e0d9b5cff56766ff93ed7e9ce988be638e8dee32feaf78a3825",
+  "pilot/RESULTS.md": "3df3f58295c7a95c73d5e418a710864990ccc3f39a83f794b655560dc6e99dc3",
+  "pilot/archive.json": "bde82fcbc7d8403bf105850ae1253c8c44dc4b2df7a46150431732cbf979cea6",
+  "pilot/cal-rtl/e0.hex": "ef8301684755c3dc79150a40844e29e126238e9f95795ae0b6afdc9917eb91e2",
+  "pilot/cal-rtl/e1.hex": "7edc5aa33315410f3b5e152c17e674fe1b7732cccbbab902a99dd21142b4afed",
+  "pilot/cal-rtl/e2.hex": "8afd625c0048eb090d858ae6786dfc79a803da7619a189be6603ce8bb42f45c5",
+  "pilot/cal-rtl/e3.hex": "315a6656909d80536b20f3fc0874b5d4a0260072acec58414572102450fcc62a",
+  "pilot/cal-rtl/events.txt": "6148fcd61da8ab39aee09dc544c2bf89d4cfdc13889b34dd8f5ee061fda8e0e0",
+  "pilot/cal-rtl/run.log": "2d19424ba2ca11f32e43af7202f972538d28b1af2964a066c53e7eaeb8a9cd29",
+  "pilot/cal-rtl/schedule.txt": "bcfb8da26903a9a40579f91098e887c5debe491e437661c5b155e222f945a8c2",
+  "pilot/cal-rtl/spec.json": "e83aef1b11bc650848dab518a640bc20f152e9a1ba8867161e2aa6e349cca292",
+  "pilot/cal-slow/e0.hex": "ef8301684755c3dc79150a40844e29e126238e9f95795ae0b6afdc9917eb91e2",
+  "pilot/cal-slow/e1.hex": "7edc5aa33315410f3b5e152c17e674fe1b7732cccbbab902a99dd21142b4afed",
+  "pilot/cal-slow/e2.hex": "8afd625c0048eb090d858ae6786dfc79a803da7619a189be6603ce8bb42f45c5",
+  "pilot/cal-slow/e3.hex": "315a6656909d80536b20f3fc0874b5d4a0260072acec58414572102450fcc62a",
+  "pilot/cal-slow/events.txt": "4d36373876e45b0848f8de6a95452fb5f3848d856dcd4660fb2866ccbe2b6f55",
+  "pilot/cal-slow/run.log": "4f38d444fe82cae2de4c9b3a1dd99460a25fc8fb702543b78ae54d1f29b43d5e",
+  "pilot/cal-slow/schedule.txt": "bcfb8da26903a9a40579f91098e887c5debe491e437661c5b155e222f945a8c2",
+  "pilot/cal-slow/spec.json": "e83aef1b11bc650848dab518a640bc20f152e9a1ba8867161e2aa6e349cca292",
+  "pilot/calibration.json": "77dd3a8083e1f0d95c26b22836d0189ce4af67b1bd8104bbb8c440dbc865fdaa",
+  "pilot/compare.py": "1a6a1623819a8dee7b6c1dd033e813f71ae6a8159a033a3d08451dae233a3408",
+  "pilot/holdout.py": "ca858dc53c1f5da6b8232b95360b38eb6c089516410f1e3196491fa37bf800e9",
+  "pilot/paired-plan.json": "bce0e66765a8a9d19b70fc72784b973b8f2423ce69157b030eb4e729ae794d6f",
+  "pilot/paired-rtl/e0.hex": "ef8301684755c3dc79150a40844e29e126238e9f95795ae0b6afdc9917eb91e2",
+  "pilot/paired-rtl/e1.hex": "7edc5aa33315410f3b5e152c17e674fe1b7732cccbbab902a99dd21142b4afed",
+  "pilot/paired-rtl/e2.hex": "8afd625c0048eb090d858ae6786dfc79a803da7619a189be6603ce8bb42f45c5",
+  "pilot/paired-rtl/e3.hex": "315a6656909d80536b20f3fc0874b5d4a0260072acec58414572102450fcc62a",
+  "pilot/paired-rtl/events.txt": "856da10cac8d190f6539982bb280f4bdd29e46a2588a8e8fa0c104930199a244",
+  "pilot/paired-rtl/run.log": "cc60a9f36f3e7cf46d1970898a6d8c874315ed74a8ab905196ffcae0e055f536",
+  "pilot/paired-rtl/schedule.txt": "a210cdacee894746498365b5eb9dc028650d5283c386a39223b3be02deffb2bb",
+  "pilot/paired-rtl/spec.json": "9a3c2a1405517e83567fa1671bd15cf57aca8bdb05d7e2fe7fff0de40841a143",
+  "pilot/paired-slow/e0.hex": "ef8301684755c3dc79150a40844e29e126238e9f95795ae0b6afdc9917eb91e2",
+  "pilot/paired-slow/e1.hex": "7edc5aa33315410f3b5e152c17e674fe1b7732cccbbab902a99dd21142b4afed",
+  "pilot/paired-slow/e2.hex": "8afd625c0048eb090d858ae6786dfc79a803da7619a189be6603ce8bb42f45c5",
+  "pilot/paired-slow/e3.hex": "315a6656909d80536b20f3fc0874b5d4a0260072acec58414572102450fcc62a",
+  "pilot/paired-slow/events.txt": "c1d9ea9573a0c1147daf410445bc2142ce10a2e5752c1d282e7ebaab486dbddf",
+  "pilot/paired-slow/run.log": "7e47538f9296d1d265e654e42e04c0df2b7c808792fdc77361764997cecbfa0f",
+  "pilot/paired-slow/schedule.txt": "a210cdacee894746498365b5eb9dc028650d5283c386a39223b3be02deffb2bb",
+  "pilot/paired-slow/spec.json": "9a3c2a1405517e83567fa1671bd15cf57aca8bdb05d7e2fe7fff0de40841a143",
+  "pilot/paths.py": "b32fb0e6b43601820f492486d31002b5f2aa68b0d2d4f44b4de24d48ce876f23",
+  "pilot/predictions.json": "b429812baed91a18edd899eb000d16e200da56b091e4d4172446779d6be4cf49",
+  "pilot/probe.py": "d40e3ec7b09173ca378e817889051287b6860cc3bfeb7f9718108b68964521a8",
+  "pilot/readers.sv": "496058bf77abeca3d0bbd726ab7a4c41183f93d1a8c4e4db21bfd7466953c3d8",
+  "pilot/routed.md": "3c1bdb09dcbff9bf3e9d9d181dbeb8034d5c7704d9e05ebd7a370fb194b522d7",
+  "pilot/score.py": "3223b32d52cc0e4ef8b3f9475c4e9cdb34967c30968a3b08008fa8477dcbfb6d",
+  "pilot/scored.json": "85d79876bea05fe14adfb20de50b89d0e88f9eba308a1e71df83c5962cdba9df",
+  "protocol/RULES.md": "a4f5427b2a8ae9686cc0dd48fa541f3b67e617dc0326a18558ac90ec9f21c664",
+  "protocol/census.py": "1d7b22d6a302ef828a64bceb6f9fa86eb7ce4ce85f4e8a5b9054f7665d91d6fb",
+  "protocol/draw.py": "3df9a8af67d1bbce3f8c6f10d41005aa016203fb2973b5056d257ed2b1e60792",
+  "protocol/e0.hex": "a1c0e9ecab8987bdf40089ea75bc20511711f190f8f561c2bb467620dd84a2c6",
+  "protocol/e1.hex": "c371c3eb53eaad538efc740d6540ecf262e3214d0ab475c1b901819563ea5685",
+  "protocol/e2.hex": "6074b4f6fd2072422dda6a3ab11acafdbb9c6ea1006b707b6781e5cce7450cb1",
+  "protocol/e3.hex": "5bb3a932e1760e99d4d392241926633cc597eaa6efa9d6db739ade9876e48bf9",
+  "protocol/firmware.py": "81e055d117a63720edc6933ae7e79cd0d113614267edb6c45a97abc701eafbad",
+  "protocol/freeze.py": "cc10a364bf14b509342e8fd2b1c32d920db159a557b43348b45c3677ead5a997",
+  "protocol/layout.json": "b429812baed91a18edd899eb000d16e200da56b091e4d4172446779d6be4cf49",
+  "protocol/rank.json": "b17f98858950bacdbe250af8093e6ffeea0fc4543df4ab9367a14ba9d9bf6597",
+  "protocol/readers.sv": "f5c732b1f22e4b9b73c7e842569158700834a0196df59cbb0448fca69fb70778",
+  "protocol/run.py": "f21fced6d979b750bee2bbdad8386ef985b347a57f62419056c06b2a4080de6f",
+  "protocol/setup.py": "dfeac30c4faac9b99fa9e153c4fd71c0eea241ac6b1d231e4ffe12c92121ceb7",
+  "reference/delay-inputs.json": "3f2d5d47ab6484e818f552b3b9413f34670eeb3b65924d410466329008243481",
+  "reference/fast_1p32V_m40C.log": "808211f71efcbaa6a4009ca095361a71a6852fd8254350b17b4339d3a0d22e3a",
+  "reference/fast_1p32V_m40C.tcl": "2856bbf0907f5ea222ccdc8531d317334713e23f7c8b76f93b9f18c746868aef",
+  "reference/screen.sdc": "67f1433291f35f215f9ba09ea935f28921ee50b2458b92490e3774051fb7ea97",
+  "reference/slow_1p08V_125C.log": "3b6550d35d6aa780f12db5e1bcbdd005f57315e44974cc1f580ac1919ef080ca",
+  "reference/slow_1p08V_125C.tcl": "08f91ea9d8fee287cea9ba1fa48ee3c3b88e10522106013f946c76a44d15d576",
+  "reference/timed-build.log": "33bf12682462d368533876062d517cf3132509b7555a29424426b472c4a48284",
+  "reference/typ_1p20V_25C.log": "c0671817d4ad21544796edaa94b1cee76b492099e739338c726fdfe15f114d90",
+  "reference/typ_1p20V_25C.tcl": "6ba90ea04ae10a131a16b3f7cdf9f93ba57a911e8d6bfce8b3175c11db244e56",
+  "fixture.py": "0cd8b9e182270ce44246aae19a2f8b0b3924af6daa7eae123168b35a015b2ed5",
+  "test_verify.py": "5e692ce540c2c2eee2c9f2b894c944c79af01b82b4fb1a688788c773710b847c",
+  "verify.py": "2ece268290cc94a186d398a9c4c6bc4f98a5184fe261375aad39fa5982cb25a7"
+ },
+ "jobs": [
+  [
+   "slow",
+   "1023"
+  ],
+  [
+   "slow",
+   "0213"
+  ],
+  [
+   "slow",
+   "0123"
+  ],
+  [
+   "slow",
+   "0321"
+  ],
+  [
+   "rtl",
+   "1023"
+  ],
+  [
+   "rtl",
+   "0213"
+  ],
+  [
+   "rtl",
+   "0123"
+  ],
+  [
+   "rtl",
+   "0321"
+  ],
+  [
+   "gates",
+   "1023"
+  ],
+  [
+   "gates",
+   "0213"
+  ],
+  [
+   "gates",
+   "0123"
+  ],
+  [
+   "gates",
+   "0321"
+  ]
+ ],
+ "python": "3.9.6 (default, Apr 30 2025, 02:07:17) \n[Clang 17.0.0 (clang-1700.0.13.5)]",
+ "repo": "68949176f15bc1f8697cce24adffb3d1c0f8ab6b",
+ "vvp": "Icarus Verilog runtime version 14.0 (devel) (s20260301-474-g5591c2dde-dirty)"
+}

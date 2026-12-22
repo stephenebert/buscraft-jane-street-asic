@@ -1,0 +1,41 @@
+{
+ "utc": "2026-12-22T07:04:28.429553+00:00",
+ "files": {
+  "spi/pilot.hex": "2d6c8feb6354cff00627ca0c13e3a8c48f7280aa066921476d0b34f345150938",
+  "spi/base.hex": "d0ca3ac76f847acad846bda1d25fc7ce48c404fc381e92d2c8b519de0d4e1390",
+  "spi/model.py": "834b5046249d18dcc73114033babc8aa8ac247ab4bbcd2329c2b1a13116d6b50",
+  "spi/recordings.py": "80a5b557b7fdf9bb924bea0a535e43ee506f9482450a95c59ca0630aa9e48ffa",
+  "spi/sources.py": "c48a11b1397e46af684559575dbee28cbc212bd34178494f32ae5dc03bcb0804",
+  "spi/pins.zip": "cdaaeac8bff44e62a996a1492c04d125b4c0f334b985fef17f8cd4d3e49846e6",
+  "bench/loader_tasks.vh": "de1a95e2a278dd7e83bce3975d0e4d045861162ab314e10803c958eb11b26e12",
+  "routes/routes.json": "6d8f42208b6536fdced3166378861fbba5f4ade2ba6eca2113b23f79a52530a1",
+  "source.json": "d6c315623254788063b0b3537632f73ec8f27c1a053eb14fbe2b10d7f251b7cd",
+  "build.py": "e434250b270063831dd859d628dd247bd58ef945f94b92c7c85d962f02db4187",
+  "freeze.json": "bfd5d5e109b19b9780a5590b1ae6de603691409a9b3486372b90856ce82f5c12",
+  "spi_units/paired.sv": "b06e9a271039ede6ac5f4a8a964dae43189ca480473fb69ffe7ae98fe204c1ba",
+  "spi_units/paired.vvp": "85b61e3f73fdbd10773620f1910ee0b51af3f0e3682c5afe4f0929837fd3cfe1",
+  "spi_units/compile.json": "c544634a21dbf67d3138bf1a683a5d4ae19a44592c32dbf0da401d48e14dba77",
+  "spi_units/compile.log": "fbb135017f0c9d0014393f78cea50e914f7342fc897e211aa95bdd3a5d706e97",
+  "spi_units/control.py": "4fca535cc9799d859c8d1c9264bb5b361b786ae3273f3898ac116bb8df8f17e8",
+  "spi_units/build_control.py": "5fcb0055c75947a273d5678aac91eb1afc873e06b8ece213d43e5aaa0107ca61",
+  "spi_units/commands.txt": "72727f1784b1b71687043dc6ac80b8ab143934cdd9a53a85be9a0774df01c77f",
+  "spi_units/predictions.json": "19c2afa85b63cd8a1d15613a0e0938114afed9399e72d9336165919e65af59dd",
+  "spi_control/freeze.json": "70f2043b2e9add4a4a04f2ba30d5068231533ae78a519620fe80bba491d2256b",
+  "spi_units/PLAN.md": "5c4a0d1c3fa363258a057b4c4059cdd9c9e43cac613b86c8ddc6cf4d151fe8d3",
+  "spi_units/table.py": "9c3f5d6b33cf22efd2c71109c542bff5e3dee6f4dd64a93fb984a7640ee9e2b0"
+ },
+ "external": {
+  "buscraft-phase-dec21/models/RM_IHPSG13_1P_core_behavioral_bm_bist.v": "d0a6258f8e9c93d1d5b1f78c0a1d66f30d28b1ad8037e5e07f53d1a4e3670b12",
+  "buscraft-phase-dec21/models/sram.v": "87427252028b2c1a5257207da37d27e108e8a64408e483fae44eb2db89e07187",
+  "buscraft-phase-dec21/models/sg13cmos5l_udp.v": "5491a3edf7468792b5222e7abe057e0583a407c01b2086d4fd44a55b6cf88055",
+  "buscraft-phase-dec21/models/sg13cmos5l_stdcell.v": "485945f1b167daa68354548f46c95bdbff7d931516fc5b4edd47f2e2cd555735",
+  "buscraft-phase-dec21/models/gates.v": "047fcf6bd3ef8f2d6a6339db3b2cca13db821759f986a7747e8d762d772112d2",
+  "buscraft-phase-dec21/wirecheck/models/nom_fast_1p32V_m40C.sdf": "015d460e68dd2ecf4209937644cccd0ff2895326ac23c680f48de4a0aa325d22",
+  "buscraft-phase-dec21/wirecheck/models/nom_typ_1p20V_25C.sdf": "22389538d5ec6cba1516846a7859f4680863628d4de80770cc5cd72f540372d8",
+  "buscraft-phase-dec21/wirecheck/models/nom_slow_1p08V_125C.sdf": "8901a9c2a86dec417510b6c4931b5071c2a55d1d0b3b49ff16f230494e2c2dd5",
+  "buscraft-jane-street-asic/experiments/spi-replies/pilot/timing.sv": "4e88f37cfa57acc0730cdb6ad991b38f3fe2ca9941cd6c0dbca732472fb0cf61",
+  "protocol-emulator-asic/build/tools/oss-cad-suite/bin/iverilog": "8de905f21f15a875807196b7bd7a29dfc6f5250aa90696e40850370da1677ffd",
+  "protocol-emulator-asic/build/tools/oss-cad-suite/bin/vvp": "0be7cf5374b78d3e8c8044338b3a2b4998f66c07cf8f6075e623b1e0001f596d"
+ },
+ "plan": "Two images in order base then pilot after reset, one runtime-only wire-rescaled SDF per view, 16 frames each. Compare all 8 setup and hold times per frame, 50000 ps inclusive."
+}

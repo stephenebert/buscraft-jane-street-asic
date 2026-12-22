@@ -70,7 +70,9 @@ glitches.
 
 The typical view uses 1.20 V, 25 °C, nominal extracted wiring, the existing
 constraints and five SRAM macros. Icarus uses `-gspecify -ginterconnect -Tmax`
-on the registered SDF. It skips 3,044 timing-check sections, and the
+on the registered SDF. For [the switching trace](../timing-runs/) I
+count cell delays only. Extracted loads still enter the OpenSTA estimate.
+Icarus skips 3,044 timing-check sections, and the
 adapter omits five unsupported SRAM check blocks. This is digital propagation
 simulation. Pulse attenuation, voltage swing and chip power were not measured.
 OpenSTA weights activity using the cell libraries and loads. A percentage

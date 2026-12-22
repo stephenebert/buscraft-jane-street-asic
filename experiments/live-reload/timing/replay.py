@@ -6,6 +6,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import re
+import re
 import subprocess
 import sys
 from zipfile import ZipFile, ZIP_DEFLATED, ZipInfo
@@ -18,6 +19,9 @@ from verify import inspect
 import run as pilot
 from experiments.build6.bench.views import prepare
 from experiments.build7.blind import run as base
+
+sys.path.insert(0, str(ROOT / "experiments/wire-delay"))
+import wire_delay
 
 MANIFEST = ROOT / "results/build7/census/delay-inputs.json"
 DIGEST = "3f2d5d47ab6484e818f552b3b9413f34670eeb3b65924d410466329008243481"
@@ -62,6 +66,8 @@ def compile_gates(kit, out):
             path.write_bytes(body)
     sources, inputs, views = prepare(final, libs, out)
     require(meta == dict(inputs=inputs, views=views), "model, SDF or arc inventory")
+    bench = out / "guarded.sv"
+    bench.write_text(wire_delay.instrument((HERE / "timed.sv").read_text(), dut="bench.dut"))
     subprocess.run(
         [
             "iverilog",
@@ -77,7 +83,7 @@ def compile_gates(kit, out):
             out / "timed.vvp",
             *sources,
             PILOT / "pilot.sv",
-            HERE / "timed.sv",
+            bench,
         ],
         check=True,
     )
@@ -89,7 +95,7 @@ def simulate(out, corner, case):
     folder.mkdir()
     pilot.setup(folder)
     with (folder / "run.log").open("w") as log:
-        subprocess.run(
+        wire_delay.run_verified(
             [
                 "vvp",
                 "../timed.vvp",
@@ -121,7 +127,8 @@ def save_record(out, views):
                 images = current
                 log = (folder / "run.log").read_text()
                 require("Done 140 frames" in log, "incomplete simulation")
-                # Omit only the simulator's absolute $finish path.
+                # Normalize the ephemeral directory and omit the absolute $finish path.
+                log = re.sub(r"(?m)^SDF WARNING: .*/", "SDF WARNING: ../", log)
                 log = (log.split("Done 140 frames")[0] + "Done 140 frames\n").encode()
                 events = (folder / "edges.txt").read_bytes()
                 pins = bytes.fromhex((folder / "pins.hex").read_text())

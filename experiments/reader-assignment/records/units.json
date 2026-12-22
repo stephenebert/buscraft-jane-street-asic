@@ -1,0 +1,111 @@
+{
+ "utc": "2026-12-22T06:32:55.851955+00:00",
+ "previous": "23bbe923cc426beba92319e8a62823db40dea44590f416dc2240388791ae222c",
+ "prior_seed": "b8a2831cb07c5b236ef186cce4c1110741e3b8b850c809e3518766d2f630d985",
+ "jobs": [
+  [
+   "slow",
+   "1023"
+  ],
+  [
+   "slow",
+   "0213"
+  ],
+  [
+   "slow",
+   "0123"
+  ],
+  [
+   "slow",
+   "0321"
+  ]
+ ],
+ "files": {
+  "PLAN.md": "30dbe3162fb76bd50cb48d34ad09028863e4eb2d51e7f019e2d83c3c80d339fe",
+  "adapt.py": "bd2af9b8840f2621efec00185e93d6844c1d68bae4f22d184d5f940cb18ce8d5",
+  "inputs.json": "1e9aed9929fdee4fb8df84d86768b71d6adc658639600ebef35e1ee3110c1a90",
+  "models/nom_fast_1p32V_m40C.sdf": "015d460e68dd2ecf4209937644cccd0ff2895326ac23c680f48de4a0aa325d22",
+  "models/nom_slow_1p08V_125C.sdf": "8901a9c2a86dec417510b6c4931b5071c2a55d1d0b3b49ff16f230494e2c2dd5",
+  "models/nom_typ_1p20V_25C.sdf": "22389538d5ec6cba1516846a7859f4680863628d4de80770cc5cd72f540372d8",
+  "models/timed.vvp": "5867803895058b22ce70bd64e3ed90060af8617b327faa37d54597711ff61424",
+  "routes.json": "6d8f42208b6536fdced3166378861fbba5f4ade2ba6eca2113b23f79a52530a1",
+  "sanity/adapted.log": "592511603803ec9b5ef324ec136a236f9ba02d147e655348c1dfbd9158b2ed8d",
+  "sanity/large.log": "3aee8317f508e529cf6c557d8297f89ad88fa4d4169e2007757419c085992a4e",
+  "sanity/large.sdf": "40ca25a6f5e61ba72ccac4a4a44ba8ca994e0cec008de79380d2ddd4c9260cb1",
+  "sanity/large.v": "333f3d45fc365144dc8a8bcfe718315a0de0069462b219c33262c8cc0d715355",
+  "sanity/native.log": "de5089824ec9bae9f73c2b01ba60a3d7e44a13d259fc5ed3d61c015f7690413f",
+  "sanity/sanity.log": "de5089824ec9bae9f73c2b01ba60a3d7e44a13d259fc5ed3d61c015f7690413f",
+  "sanity/sanity.sdf": "8b1a2730f7bdf19aa3ba17cacd188062a83cff3ba727a2245bb1152a363d2748",
+  "sanity/sanity.v": "6daf95eed878c16d50e7f47c19315ae474a88fa09f2b60ec43ddfd4ec5331704",
+  "sanity/scaled.log": "17ffe41a48a974251c5968328b8378fc40368700acdc8f5964389636dbadce9e",
+  "sanity/scaled.sdf": "da8311d13f4e95cc15e62cfce94f5a1ea260fde6ae0638a4dde3c2db2d02b4cb",
+  "sanity/scaled.v": "b05dd37960bdb95980663feec206ca47074dd6d401541f85a31d59613aa04b20",
+  "wire.py": "6fe0b0d76d6ef5e664b3d17ffa1ba0599227984dc5f654c634ead18cc452217a"
+ },
+ "forecast": {
+  "1023": {
+   "original": {
+    "boundary_ps": 19050,
+    "output_ps": {
+     "rise": 6420,
+     "fall": 6710
+    }
+   },
+   "units_control": {
+    "boundary_ps": 19301,
+    "output_ps": {
+     "rise": 6798,
+     "fall": 7089
+    }
+   }
+  },
+  "0213": {
+   "original": {
+    "boundary_ps": 17380,
+    "output_ps": {
+     "rise": 5840,
+     "fall": 6190
+    }
+   },
+   "units_control": {
+    "boundary_ps": 17613,
+    "output_ps": {
+     "rise": 6217,
+     "fall": 6568
+    }
+   }
+  },
+  "0123": {
+   "original": {
+    "boundary_ps": 17960,
+    "output_ps": {
+     "rise": 6520,
+     "fall": 6870
+    }
+   },
+   "units_control": {
+    "boundary_ps": 18190,
+    "output_ps": {
+     "rise": 6912,
+     "fall": 7263
+    }
+   }
+  },
+  "0321": {
+   "original": {
+    "boundary_ps": 17720,
+    "output_ps": {
+     "rise": 6310,
+     "fall": 6670
+    }
+   },
+   "units_control": {
+    "boundary_ps": 17924,
+    "output_ps": {
+     "rise": 6684,
+     "fall": 7045
+    }
+   }
+  }
+ }
+}

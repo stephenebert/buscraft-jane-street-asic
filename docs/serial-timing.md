@@ -1,6 +1,8 @@
 # Measured limits in simulation
 
-I sampled the following rates on the final 50 MHz design. The fast, typical and slow cell models use nominal extracted RC. The fixture adds 10 ns in each direction.
+**Correction for the CRC-8 reply at 2.632 MHz.** The [repeat with internal wire delays](../experiments/pin-deadlines/) passed **46 of 48** with the original 86 words and **48 of 48** with 95 words. Minimum setup was 45.056 and 51.306 ns respectively. I kept the earlier sweep below so you can see what changed.
+
+I sampled the following rates on the final 50 MHz design. The fixture adds 10 ns in each direction. I count this earlier sweep as [cell delays only](../experiments/timing-runs/) because Icarus could drop the delays on internal wires.
 
 ## SPI
 

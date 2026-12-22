@@ -12,9 +12,9 @@ reader saw the data change. A repeated bit must still be correct at
 
 | Routed corner | Latest change, sensor alone | Latest change, all four | Changes during SPI and UART | Late bits with 25 ns extra |
 |---|---:|---:|---:|---:|
-| Fast | 81.388 ns | 81.388 ns | 61 of 87 | 2 of 24 |
-| Typical | 82.348 ns | 82.348 ns | 61 of 87 | 2 of 24 |
-| Slow | 84.078 ns | 84.078 ns | 61 of 87 | 2 of 24 |
+| Fast | 81.619 ns | 81.619 ns | 61 of 87 | 2 of 24 |
+| Typical | 82.617 ns | 82.617 ns | 61 of 87 | 2 of 24 |
+| Slow | 84.412 ns | 84.412 ns | 61 of 87 | 2 of 24 |
 
 Six frames per run used the intended wire delays. All 144 data bits
 were right at 100 ns. Of these, 87 required a transition. I counted
@@ -25,12 +25,12 @@ with 24 bits, seven changing.
 
 The latest in-budget change came on frame 1, bit 7 during SPI and
 UART traffic. At the slow corner the trip took 9.688 ns outbound,
-64.390 ns in the chip and 10 ns back, or 84.078 ns in total.
+64.724 ns in the chip and 10 ns back, or 84.412 ns in total.
 
 Now take frame 6, bit 15 at the same corner. The clock spent 34.545 ns
-on the way in. The chip took 60.791 ns to respond and the return took
+on the way in. The chip took 61.125 ns to respond and the return took
 10 ns. At 100 ns the reader still saw 0. It saw the expected 1 at
-105.336 ns in both runs.
+105.670 ns in both runs.
 
 ## What changed between runs?
 
@@ -85,7 +85,7 @@ enabled bit from the chip and each other bit from the host. Pins 0 and
 
 Use the [physical kit](../../docs/current-release.md#get-the-review-package),
 Icarus Verilog 14 with interconnect support and a fresh output directory.
-I ran all six jobs in parallel. Each took about ten minutes here.
+The six timed jobs can take several minutes apiece.
 
 ~~~sh
 python3 -B experiments/matched-reader/replay.py \
@@ -95,7 +95,9 @@ python3 -B experiments/matched-reader/replay.py \
 The [runner](replay.py) checks the kit, restores the registered SDF date
 on temporary copies and checks original and adapted files against the
 [delay inventory](../../results/build7/census/delay-inputs.json). It
-uses nominal parasitics and maximum delay tuples. The adapter removes
+uses nominal parasitics and maximum delay tuples. I repeated all six runs
+with a [check on the first clock wire](../timing-runs/). At the slow corner,
+including internal wire delays moved the peak from 84.078 to 84.412 ns. The adapter removes
 five SRAM timing-check sections and Icarus skips 3,044 more per run.
 
 This is one digital schedule. The comparison cannot establish a worst

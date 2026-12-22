@@ -18,6 +18,9 @@ from examples.build7.bridge.firmware import programs
 from experiments.build6.bench.views import prepare
 from experiments.build7.blind import run as base
 
+sys.path.insert(0, str(ROOT / "experiments/wire-delay"))
+import wire_delay
+
 
 def build(physical, work):
     require(__debug__, "the adapter requires assertions")
@@ -63,6 +66,8 @@ def build(physical, work):
             dest.write_bytes(body)
     sources, inputs, views = prepare(work / "final", libs, work)
     require(manifest == dict(inputs=inputs, views=views), "model or delay inventory")
+    bench = work / "guarded.sv"
+    bench.write_text(wire_delay.instrument((HERE / "reader.sv").read_text(), dut="dut"))
     with (work / "compile.log").open("w") as log:
         subprocess.run(
             [
@@ -78,7 +83,7 @@ def build(physical, work):
                 "-o",
                 work / "timed.vvp",
                 *sources,
-                HERE / "reader.sv",
+                bench,
             ],
             stdout=log,
             stderr=subprocess.STDOUT,
@@ -106,7 +111,7 @@ def simulate(work, corner, load):
     for name, body in firmware().items():
         (run / name).write_bytes(body)
     with (run / "run.log").open("w") as log:
-        subprocess.run(
+        wire_delay.run_verified(
             ["vvp", "../timed.vvp", f"+SDF=../{corner}.sdf", f"+LOAD={load}"],
             cwd=run,
             stdout=log,

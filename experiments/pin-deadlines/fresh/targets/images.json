@@ -1,0 +1,73 @@
+{
+  "jtag": {
+    "labels": {
+      "reset": 0,
+      "reset_hold": 1,
+      "idle": 5,
+      "select_dr": 9,
+      "select_ir": 13,
+      "capture_ir": 17,
+      "ir_launch": 23,
+      "ir_exit1": 28,
+      "ir_pause": 32,
+      "ir_exit2": 36,
+      "update_ir": 40,
+      "select_user": 45,
+      "capture_dr": 48,
+      "bypass_launch": 57,
+      "bypass_exit1": 63,
+      "bypass_pause": 67,
+      "bypass_exit2": 71,
+      "user_launch": 75,
+      "user_exit1": 80,
+      "user_pause": 84,
+      "user_exit2": 88,
+      "commit": 92,
+      "updated": 93
+    },
+    "words": 97,
+    "qualifier_pc": 75,
+    "data_pc": 75,
+    "pcs": [
+      75,
+      75,
+      75,
+      75,
+      75,
+      75,
+      75,
+      75
+    ]
+  },
+  "microwire": {
+    "labels": {
+      "idle": 0,
+      "start_low": 2,
+      "start_rise": 3,
+      "write_header_low": 10,
+      "write_header_rise": 11,
+      "data": 18,
+      "write_data_low": 19,
+      "write_data_rise": 20,
+      "read": 27,
+      "read_header_low": 28,
+      "read_header_rise": 29,
+      "dummy": 36,
+      "next": 41,
+      "read_launch": 42
+    },
+    "words": 48,
+    "qualifier_pc": 42,
+    "data_pc": 43,
+    "pcs": [
+      42,
+      42,
+      42,
+      42,
+      42,
+      42,
+      42,
+      42
+    ]
+  }
+}

@@ -5,7 +5,7 @@
 
 ## Can a sensor fault interrupt the other engines?
 
-In six paired runs with propagation delays, I changed one HX711 reply while two engines passed SPI bytes and their checksums to UART. The checker stayed quiet on every healthy run and flagged frame 4 once in every faulty run. Frame 5 was correct. Five SPI reply samples fell inside each alarm while UART was sending a byte. Each pair had identical SPI and UART signals.
+In six paired runs with [cell delays](../../timing-runs/), I changed one HX711 reply while two engines passed SPI bytes and their checksums to UART. The checker stayed quiet on every healthy run and flagged frame 4 once in every faulty run. Frame 5 was correct. Five SPI reply samples fell inside each alarm while UART was sending a byte. Each pair had identical SPI and UART signals.
 
 At a 4 µs gap all 50 requests went through. At 0.5 µs the bridge skipped eight whole requests in each run. All 48 probes after the pauses passed. The simulator can see whether the chip drives MISO. A physical host would need pacing or a handshake to know which frames it can safely send.
 
@@ -19,7 +19,7 @@ One host wrote one to six bytes over SMBus with packet error checking or a custo
 
 The four-engine test measured **59.710 ns at most between chip pins** over 1,074 changing data bits. The two traffic schedules also changed the sensor clock phase. They cannot isolate how much latency traffic added.
 
-In a [separate comparison at the reader](../../matched-reader/) I kept the clock edges, jitter and wire delays fixed and turned the other three engines on. At each delay corner all 107 data-line transitions matched the run with just the sensor. The latest in-budget change took 84.078 ns in both runs at the slow corner.
+In a [separate comparison at the reader](../../matched-reader/) I kept the clock edges, jitter and wire delays fixed and turned the other three engines on. At each delay corner all 107 data-line transitions matched the run with just the sensor. The latest in-budget change took 84.412 ns in both runs at the slow corner.
 
 I started and stopped the clock **at the simulated reader**, including both wire delays. This separate, single-engine test varied clock period, jitter and input delay. All 2,100 in-budget responses met 100 ns. The slowest took 84.962 ns. When I added 20 ns to the input wire, 31 data bits and two selection pulses arrived late across the same 100 pulses at three corners. Zero-delay RTL saw no misses. All 300 recovery responses were on time and are included in the 2,100. No board or silicon was measured.
 

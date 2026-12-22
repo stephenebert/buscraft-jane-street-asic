@@ -44,34 +44,34 @@
       "data_samples": 1536,
       "initial_masks_read": "0123456789abcdef",
       "latest_busy_ps": [
-        81350,
-        83150,
-        82100,
-        81280
+        81581,
+        83438,
+        82330,
+        81501
       ],
       "latest_data_ps": [
-        81370,
-        83270,
-        82180,
-        81360
+        81601,
+        83560,
+        82410,
+        81580
       ],
       "latest_first_bit_ps": [
-        80850,
-        81650,
-        80600,
-        80780
+        81081,
+        81938,
+        80830,
+        81001
       ],
       "rejected": [
         "one picosecond late",
         "unclocked pulse"
       ],
       "slowest_data_example": {
-        "elapsed_ps": 83270,
+        "elapsed_ps": 83560,
         "lane": 1,
         "launch_ps": 17999500,
         "mask": "0",
         "pulse": 15,
-        "returned_ps": 18082770
+        "returned_ps": 18083060
       }
     },
     "nom_slow_1p08V_125C": {
@@ -81,34 +81,34 @@
       "data_samples": 1536,
       "initial_masks_read": "0123456789abcdef",
       "latest_busy_ps": [
-        84040,
-        88020,
-        85400,
-        84880
+        84374,
+        88412,
+        85736,
+        85208
       ],
       "latest_data_ps": [
-        84110,
-        88360,
-        85610,
-        85080
+        84445,
+        88753,
+        85946,
+        85408
       ],
       "latest_first_bit_ps": [
-        83540,
-        85520,
-        82900,
-        83380
+        83874,
+        85912,
+        83236,
+        83708
       ],
       "rejected": [
         "one picosecond late",
         "unclocked pulse"
       ],
       "slowest_data_example": {
-        "elapsed_ps": 88360,
+        "elapsed_ps": 88753,
         "lane": 1,
         "launch_ps": 10438500,
         "mask": "8",
         "pulse": 8,
-        "returned_ps": 10526860
+        "returned_ps": 10527253
       }
     },
     "nom_typ_1p20V_25C": {
@@ -118,34 +118,34 @@
       "data_samples": 1536,
       "initial_masks_read": "0123456789abcdef",
       "latest_busy_ps": [
-        82310,
-        84540,
-        82940,
-        83250
+        82579,
+        84868,
+        83209,
+        83510
       ],
       "latest_data_ps": [
-        82330,
-        84770,
-        83080,
-        83370
+        82599,
+        85100,
+        83349,
+        83630
       ],
       "latest_first_bit_ps": [
-        81810,
-        83040,
-        81440,
-        81750
+        82079,
+        83368,
+        81709,
+        82010
       ],
       "rejected": [
         "one picosecond late",
         "unclocked pulse"
       ],
       "slowest_data_example": {
-        "elapsed_ps": 84770,
+        "elapsed_ps": 85100,
         "lane": 1,
         "launch_ps": 17999500,
         "mask": "0",
         "pulse": 15,
-        "returned_ps": 18084270
+        "returned_ps": 18084600
       }
     },
     "rtl": {
@@ -194,7 +194,7 @@
     "experiments/build7/blind/freeze.json": "3ce45bc5957b7fa34041af3024aaa5d3676ba73af16cc9b0532c73d16c38eda7",
     "experiments/build7/blind/run.py": "8709c40a0ceab5b32b7f6cd1901bb17ed5f00f4c01ed404be7ee5e8cdcb669cb",
     "experiments/four-readers/readers.sv": "ec71b36c45b1c504d5f001572a2616c4a6f36d3c80ddd1a4b90bc7fc417ca97c",
-    "experiments/four-readers/run.py": "bb218e30ac72ef50faf588a16f09fa43d8c78f8f0556a330e33030a7d3becd2e",
+    "experiments/four-readers/run.py": "070690c11fefb91abaf4367411ed25621461da001394491be4feaa1c6f66dcea",
     "experiments/four-readers/three.py": "2b65f200ea82811b6879c911cf689f845bcc4bd775bc21e791a629e9dc4e32fb",
     "experiments/four-readers/three.sv": "f450c811d185992094290e5b5115ed820a602081bce30026333cf666b8091b9f",
     "experiments/four-readers/three.txt": "73d7f7ddda9763ac0ac4ffb6a64429cfa35a6756ed354e194727171237c7d7c7",
@@ -215,5 +215,5 @@
     "c3a596",
     "db60e2"
   ],
-  "zip_sha256": "d4b1a4c5f4ecad55060dfa422fab4cda515f1059538a975e0a0fc3ea340df1b7"
+  "zip_sha256": "ef22eb99184f35f339f236333fcb8fb4f9903d22898bfd606a1fb0934e780d7c"
 }

@@ -17,7 +17,10 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(ROOT))
-from experiments.build7.blind import run as base  # noqa: E402
+from experiments.build7.blind import run as base
+
+sys.path.insert(0, str(ROOT / "experiments/wire-delay"))
+import wire_delay  # noqa: E402
 from experiments.build6.bench.views import prepare  # noqa: E402
 from tools import protocol_program as p  # noqa: E402
 
@@ -105,6 +108,10 @@ def inputs(trial):
 
 
 def compile_model(work, name, files, flags):
+    bench = HERE / "readers.sv"
+    if name == "timed":
+        bench = work / "guarded.sv"
+        bench.write_text(wire_delay.instrument((HERE / "readers.sv").read_text(), dut="dut"))
     with (work / f"{name}.log").open("w") as stream:
         subprocess.run(
             [
@@ -120,7 +127,7 @@ def compile_model(work, name, files, flags):
                 "-o",
                 work / (name + ".vvp"),
                 *files,
-                HERE / "readers.sv",
+                bench,
             ],
             stdout=stream,
             stderr=subprocess.STDOUT,
@@ -177,7 +184,7 @@ def simulate(work, name, trial):
     timed = name.startswith("nom_")
     cmd = ["vvp", "../timed.vvp", f"+SDF=../{name}.sdf"] if timed else ["vvp", f"../{name}.vvp"]
     with (folder / "run.log").open("w") as log:
-        subprocess.run(cmd, stdout=log, stderr=subprocess.STDOUT, cwd=folder, check=True)
+        wire_delay.run_verified(cmd, stdout=log, stderr=subprocess.STDOUT, cwd=folder, check=True)
     lines = (folder / "run.log").read_text().splitlines()
     require(
         len(lines) >= 2

@@ -62,6 +62,7 @@ neither a maximum rate nor continuous streaming.
 
 The intervals describe the digital fixture. Icarus applied the registered
 propagation views with 62,854 interconnect and 87,969 cell paths each.
+I count [cell delays only](../../timing-runs/) for this replay.
 The adapter omitted five macro timing-check sections and Icarus skipped
 3,044 unsupported timing-check sections per view. This is simulation with
 an ideal peer. Electrical compliance, physical setup and hold margins,
