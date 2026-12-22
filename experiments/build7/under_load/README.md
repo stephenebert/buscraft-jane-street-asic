@@ -21,7 +21,7 @@ The four-engine test measured **59.710 ns at most between chip pins** over 1,074
 
 In a [separate comparison at the reader](../../matched-reader/) I kept the clock edges, jitter and wire delays fixed and turned the other three engines on. At each delay corner all 107 data-line transitions matched the run with just the sensor. The latest in-budget change took 84.412 ns in both runs at the slow corner.
 
-I started and stopped the clock **at the simulated reader**, including both wire delays. This separate, single-engine test varied clock period, jitter and input delay. All 2,100 in-budget responses met 100 ns. The slowest took 84.962 ns. When I added 20 ns to the input wire, 31 data bits and two selection pulses arrived late across the same 100 pulses at three corners. Zero-delay RTL saw no misses. All 300 recovery responses were on time and are included in the 2,100. No board or silicon was measured.
+In the earlier single-engine test I timed the round trip **at the simulated reader**. I included both external delays. Inside the chip I count [only cell delays for this test](../../timing-runs/). I varied clock period, jitter and input delay. All 2,100 in-budget responses met 100 ns. The slowest took 84.962 ns. When I added 20 ns to the input wire, 31 data bits and two selection pulses arrived late across the same 100 pulses at three corners. Zero-delay RTL saw no misses. All 300 recovery responses were on time and are included in the 2,100. No board or silicon was measured.
 
 ## Verify the recorded pins
 

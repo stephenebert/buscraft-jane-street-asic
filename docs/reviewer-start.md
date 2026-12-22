@@ -24,7 +24,11 @@ The replay aligns [two Linux boots by conversion](../results/build7/replay.json)
 
 In a separate four-engine test, I compared [six pairs of runs with cell delays](../experiments/build7/under_load/#can-a-sensor-fault-interrupt-the-other-engines). I replaced one HX711 reading in each faulty run while the other two engines relayed SPI data to UART. Only the faulty runs raised an alarm. Frame 5 recovered every time. The SPI and UART waveforms matched within each pair, even when [both runs skipped eight requests](../experiments/build7/under_load/) at the shortest gap. The latest changed HX711 bit took 59.710 ns **at the chip pins**.
 
-The [single-engine timing tests](../experiments/build7/under_load/#where-does-the-clock-start) included both wire delays. **At the simulated reader**, the fixed-clock maximum was 84.944 ns. With clock offsets, jitter and variable delays, all 2,100 responses within the wire budget met 100 ns. The slowest took 84.962 ns. The fixed-clock bound is 86.237 ns if the synchronizer captures the edge on the expected cycle. One extra cycle would put it at 106.237 ns. These are digital simulations and calculations.
+The [older single-engine tests](../experiments/build7/under_load/#where-does-the-clock-start) included the trip to the chip and back. The fixed-clock run peaked at 84.944 ns. I hadn’t yet checked a wire inside the chip. In the jitter test I count only cell delays inside the chip. All 2,100 replies within the external delay budget arrived within 100 ns, the last at 84.962 ns.
+
+I [repeated the same reads with one and four engines](../experiments/matched-reader/) in a separate test with internal wire delays. At the slow corner the latest change took 84.412 ns either way with 6–10 ns in and 10 ns back. Adding 25 ns on the way in made two bits late in each run.
+
+The fixed-clock bound is 86.237 ns if the synchronizer captures the edge on the expected cycle. One extra cycle would put it at 106.237 ns. These are digital simulations and calculations.
 
 </details>
 

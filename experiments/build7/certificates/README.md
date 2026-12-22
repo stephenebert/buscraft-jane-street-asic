@@ -4,7 +4,9 @@ The HX711 has a **conditional 86.237 ns bound** against its 100 ns deadline.
 The SPI CRC target illustrates the difference between passing a test and
 proving a deadline. It met 50 ns of setup in all 48 trials at a 195 ns half
 period. Our conservative calculation allows a 159.227 ns response, leaving
-only 35.773 ns for setup. At 190 ns, six of the 48 trials actually failed.
+only 35.773 ns for setup. At 190 ns, six of the 48 trials failed in the
+original run. I [repeated that test with wire delays](../../pin-deadlines/#why-the-spi-score-changed)
+and two still failed.
 
 These are 41 selected instruction intervals in 15 loaded images. They cover
 one or more operations per timed role in the opening table, including the
@@ -33,7 +35,9 @@ branch.
 
 Ticks run from the qualifying instruction to the endpoint instruction at
 50 MHz. Bounds are rounded up to 0.001 ns. Observations are maxima among
-the specified samples from prior simulations with propagation delays.
+the specified samples from earlier simulations, before I [checked an
+internal wire](../../timing-runs/). The bounds use static timing and
+do not depend on that simulator.
 The JSON separates all three corners and records the sample counts.
 
 | Operation | Execution ticks | Upper limit (ns) | Largest sample (ns) |
