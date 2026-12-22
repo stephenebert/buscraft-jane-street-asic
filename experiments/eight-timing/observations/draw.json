@@ -1,0 +1,64 @@
+{
+  "event": {
+    "activity_type": "branch_creation",
+    "after": "553b47f378776c1ff4546e6d78419ec1e03d54c3",
+    "id": 55970337880,
+    "ref": "refs/heads/codex/eight-timing-20261222",
+    "timestamp": "2026-12-22T13:30:27Z"
+  },
+  "mirrors": {
+    "api.drand.sh": {
+      "round": 35047661,
+      "signature": "a0a5810303b25c9a7e6ec5a854831cce6b6e8f5b5c095273f546fbd1f40e232e0690974ff48084cd9b58fee24807676a"
+    },
+    "api2.drand.sh": {
+      "round": 35047661,
+      "signature": "a0a5810303b25c9a7e6ec5a854831cce6b6e8f5b5c095273f546fbd1f40e232e0690974ff48084cd9b58fee24807676a"
+    }
+  },
+  "round": 35047661,
+  "scheduled_utc": "2026-12-22T13:32:27+00:00",
+  "seed": "4bc47924772a13bfc9e24f2b95585513c55140dbbe6d6c3edd64ac8ff48531a8",
+  "selection": {
+    "am230x": {
+      "delay_ps": 18448,
+      "engine": 3,
+      "index": 50
+    },
+    "dali": {
+      "delay_ps": 20497,
+      "engine": 0,
+      "index": 38
+    },
+    "dcf77": {
+      "delay_ps": 19962,
+      "engine": 3,
+      "index": 20
+    },
+    "ir_rc6": {
+      "delay_ps": 19777,
+      "engine": 3,
+      "index": 53
+    },
+    "microwire": {
+      "delay_ps": 18417,
+      "engine": 0,
+      "index": 16
+    },
+    "onewire_link": {
+      "delay_ps": 19366,
+      "engine": 0,
+      "index": 39
+    },
+    "swd": {
+      "delay_ps": 21647,
+      "engine": 0,
+      "index": 2
+    },
+    "t55xx": {
+      "delay_ps": 21200,
+      "engine": 0,
+      "index": 14
+    }
+  }
+}
