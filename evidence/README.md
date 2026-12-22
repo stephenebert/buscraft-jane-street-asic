@@ -45,6 +45,8 @@ With local changes each of the six returned the selected error on the failed rea
 
 [Could the second engine tell which driver I was running?](../experiments/which-driver/) The next register gave away two fixes. The other four left the simulated wires unchanged.
 
+I [tried mainline Linux](../experiments/linux-mainline/) with these six and the two from the [draw of twelve](../experiments/twelve-drivers/). All eight readings held up. The DS1621 did make a fresh request when I waited a second after reconnecting it.
+
 ## Four replies
 
 I took four programs from the [eight-role draw](../docs/receive-eight-replay.md) and timed the requests so the replies overlapped. At 45.098370 ms the Microwire device drove its dummy zero. SWD released its pin 219 clocks later. The 1-Wire and DALI outputs were low the whole time.

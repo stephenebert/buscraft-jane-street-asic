@@ -1,0 +1,319 @@
+--- a/drivers/hwmon/ds1621.c
++++ b/drivers/hwmon/ds1621.c
+@@ -186,7 +186,9 @@
+ {
+ 	struct ds1621_data *data = dev_get_drvdata(dev);
+ 	struct i2c_client *client = data->client;
+-	u8 new_conf;
++	u16 temp[ARRAY_SIZE(data->temp)];
++	u8 conf, new_conf;
++	int ret;
+ 
+ 	mutex_lock(&data->update_lock);
+ 
+@@ -198,11 +200,20 @@
+ 
+ 		dev_dbg(&client->dev, "Starting ds1621 update\n");
+ 
+-		data->conf = i2c_smbus_read_byte_data(client, DS1621_REG_CONF);
+-
+-		for (i = 0; i < ARRAY_SIZE(data->temp); i++)
+-			data->temp[i] = i2c_smbus_read_word_swapped(client,
+-							 DS1621_REG_TEMP[i]);
++		ret = i2c_smbus_read_byte_data(client, DS1621_REG_CONF);
++		if (ret < 0)
++			goto fail;
++		conf = ret;
++
++		for (i = 0; i < ARRAY_SIZE(temp); i++) {
++			ret = i2c_smbus_read_word_swapped(client, DS1621_REG_TEMP[i]);
++			if (ret < 0)
++				goto fail;
++			temp[i] = ret;
++		}
++
++		data->conf = conf;
++		memcpy(data->temp, temp, sizeof(temp));
+ 
+ 		/* reset alarms if necessary */
+ 		new_conf = data->conf;
+@@ -221,6 +232,11 @@
+ 	mutex_unlock(&data->update_lock);
+ 
+ 	return data;
++
++fail:
++	data->valid = false;
++	mutex_unlock(&data->update_lock);
++	return ERR_PTR(ret);
+ }
+ 
+ static ssize_t temp_show(struct device *dev, struct device_attribute *da,
+@@ -228,6 +244,10 @@
+ {
+ 	struct sensor_device_attribute *attr = to_sensor_dev_attr(da);
+ 	struct ds1621_data *data = ds1621_update_client(dev);
++
++	if (IS_ERR(data))
++		return PTR_ERR(data);
++
+ 	return sprintf(buf, "%d\n",
+ 		       DS1621_TEMP_FROM_REG(data->temp[attr->index]));
+ }
+@@ -256,6 +276,10 @@
+ 			   char *buf)
+ {
+ 	struct ds1621_data *data = ds1621_update_client(dev);
++
++	if (IS_ERR(data))
++		return PTR_ERR(data);
++
+ 	return sprintf(buf, "%d\n", ALARMS_FROM_REG(data->conf));
+ }
+ 
+@@ -264,6 +288,10 @@
+ {
+ 	struct sensor_device_attribute *attr = to_sensor_dev_attr(da);
+ 	struct ds1621_data *data = ds1621_update_client(dev);
++
++	if (IS_ERR(data))
++		return PTR_ERR(data);
++
+ 	return sprintf(buf, "%d\n", !!(data->conf & attr->index));
+ }
+ 
+--- a/drivers/hwmon/lm77.c
++++ b/drivers/hwmon/lm77.c
+@@ -83,7 +83,7 @@
+  * All registers are word-sized, except for the configuration register.
+  * The LM77 uses the high-byte first convention.
+  */
+-static u16 lm77_read_value(struct i2c_client *client, u8 reg)
++static int lm77_read_value(struct i2c_client *client, u8 reg)
+ {
+ 	if (reg == LM77_REG_CONF)
+ 		return i2c_smbus_read_byte_data(client, reg);
+@@ -103,7 +103,8 @@
+ {
+ 	struct lm77_data *data = dev_get_drvdata(dev);
+ 	struct i2c_client *client = data->client;
+-	int i;
++	int temp[t_num_temp];
++	int i, ret;
+ 
+ 	mutex_lock(&data->update_lock);
+ 
+@@ -111,12 +112,17 @@
+ 	    || !data->valid) {
+ 		dev_dbg(&client->dev, "Starting lm77 update\n");
+ 		for (i = 0; i < t_num_temp; i++) {
+-			data->temp[i] =
+-			  LM77_TEMP_FROM_REG(lm77_read_value(client,
+-							     temp_regs[i]));
++			ret = lm77_read_value(client, temp_regs[i]);
++			if (ret < 0)
++				goto fail;
++			temp[i] = LM77_TEMP_FROM_REG(ret);
+ 		}
+-		data->alarms =
+-			lm77_read_value(client, LM77_REG_TEMP) & 0x0007;
++		ret = lm77_read_value(client, LM77_REG_TEMP);
++		if (ret < 0)
++			goto fail;
++
++		memcpy(data->temp, temp, sizeof(temp));
++		data->alarms = ret & 0x0007;
+ 		data->last_updated = get_jiffies_64();
+ 		data->valid = true;
+ 	}
+@@ -124,6 +130,11 @@
+ 	mutex_unlock(&data->update_lock);
+ 
+ 	return data;
++
++fail:
++	data->valid = false;
++	mutex_unlock(&data->update_lock);
++	return ERR_PTR(ret);
+ }
+ 
+ /* sysfs stuff */
+@@ -133,6 +144,9 @@
+ {
+ 	struct sensor_device_attribute *attr = to_sensor_dev_attr(devattr);
+ 	struct lm77_data *data = lm77_update_device(dev);
++
++	if (IS_ERR(data))
++		return PTR_ERR(data);
+ 
+ 	return sprintf(buf, "%d\n", data->temp[attr->index]);
+ }
+@@ -144,6 +158,9 @@
+ 	struct lm77_data *data = lm77_update_device(dev);
+ 	int nr = attr->index;
+ 	int temp;
++
++	if (IS_ERR(data))
++		return PTR_ERR(data);
+ 
+ 	temp = nr == t_min ? data->temp[nr] + data->temp[t_hyst] :
+ 			     data->temp[nr] - data->temp[t_hyst];
+@@ -205,6 +222,10 @@
+ {
+ 	int bitnr = to_sensor_dev_attr(attr)->index;
+ 	struct lm77_data *data = lm77_update_device(dev);
++
++	if (IS_ERR(data))
++		return PTR_ERR(data);
++
+ 	return sprintf(buf, "%u\n", (data->alarms >> bitnr) & 1);
+ }
+ 
+--- a/drivers/hwmon/lm63.c
++++ b/drivers/hwmon/lm63.c
+@@ -172,7 +172,8 @@
+ 	u8 pwm1_freq;
+ 	u8 pwm1[13];	/* 0: current output
+ 			   1-12: lookup table */
+-	s8 temp8[15];	/* 0: local input
++	int local_temp;	/* raw byte or negative read status */
++	s8 temp8[15];	/* 0: unused
+ 			   1: local high limit
+ 			   2: remote critical limit
+ 			   3-14: lookup table */
+@@ -283,7 +284,7 @@
+ 			if (msb >= 0 && lsb >= 0)
+ 				data->temp1_max = ((u16)(u8)msb << 8) | lsb;
+ 		} else {
+-			data->temp8[0] = i2c_smbus_read_byte_data(client,
++			data->local_temp = i2c_smbus_read_byte_data(client,
+ 								  LM63_REG_LOCAL_TEMP);
+ 			data->temp8[1] = i2c_smbus_read_byte_data(client,
+ 								  LM63_REG_LOCAL_HIGH);
+@@ -648,8 +649,15 @@
+ 	if (data->kind == ctf2301)
+ 		temp = TEMP12_FROM_REG(attr->index ? data->temp1_max :
+ 				       data->temp1_input);
+-	else
++	else if (attr->index)
+ 		temp = TEMP8_FROM_REG(data->temp8[attr->index]);
++	else if (data->local_temp < 0) {
++		int ret = data->local_temp;
++
++		mutex_unlock(&data->update_lock);
++		return ret;
++	} else
++		temp = TEMP8_FROM_REG((s8)data->local_temp);
+ 	mutex_unlock(&data->update_lock);
+ 
+ 	return sprintf(buf, "%d\n", temp);
+--- a/drivers/hwmon/ad7414.c
++++ b/drivers/hwmon/ad7414.c
+@@ -39,7 +39,7 @@
+ 	struct mutex		lock;	/* atomic read data updates */
+ 	bool			valid;	/* true if following fields are valid */
+ 	u64			next_update;	/* In jiffies */
+-	s16			temp_input;	/* Register values */
++	int			temp_input;	/* raw word or negative read status */
+ 	s8			temps[ARRAY_SIZE(AD7414_REG_LIMIT)];
+ };
+ 
+@@ -82,8 +82,7 @@
+ 		if (value < 0)
+ 			dev_dbg(&client->dev, "AD7414_REG_TEMP err %d\n",
+ 				value);
+-		else
+-			data->temp_input = value;
++		data->temp_input = value;
+ 
+ 		for (i = 0; i < ARRAY_SIZE(AD7414_REG_LIMIT); ++i) {
+ 			value = ad7414_read(client, AD7414_REG_LIMIT[i]);
+@@ -107,7 +106,11 @@
+ 			       struct device_attribute *attr, char *buf)
+ {
+ 	struct ad7414_data *data = ad7414_update_device(dev);
+-	return sprintf(buf, "%d\n", ad7414_temp_from_reg(data->temp_input));
++	int raw = data->temp_input;
++
++	if (raw < 0)
++		return raw;
++	return sprintf(buf, "%d\n", ad7414_temp_from_reg((s16)raw));
+ }
+ static SENSOR_DEVICE_ATTR_RO(temp1_input, temp_input, 0);
+ 
+@@ -151,8 +154,11 @@
+ {
+ 	int bitnr = to_sensor_dev_attr(attr)->index;
+ 	struct ad7414_data *data = ad7414_update_device(dev);
+-	int value = (data->temp_input >> bitnr) & 1;
+-	return sprintf(buf, "%d\n", value);
++	int raw = data->temp_input;
++
++	if (raw < 0)
++		return raw;
++	return sprintf(buf, "%d\n", (raw >> bitnr) & 1);
+ }
+ 
+ static SENSOR_DEVICE_ATTR_RO(temp1_min_alarm, alarm, 3);
+--- a/drivers/hwmon/adm1025.c
++++ b/drivers/hwmon/adm1025.c
+@@ -103,7 +103,7 @@
+ 	u8 in[6];		/* register value */
+ 	u8 in_max[6];		/* register value */
+ 	u8 in_min[6];		/* register value */
+-	s8 temp[2];		/* register value */
++	int temp[2];		/* raw byte or negative read status */
+ 	s8 temp_min[2];		/* register value */
+ 	s8 temp_max[2];		/* register value */
+ 	u16 alarms;		/* register values, combined */
+@@ -193,7 +193,11 @@
+ {
+ 	int index = to_sensor_dev_attr(attr)->index;
+ 	struct adm1025_data *data = adm1025_update_device(dev);
+-	return sprintf(buf, "%d\n", TEMP_FROM_REG(data->temp[index]));
++	int raw = data->temp[index];
++
++	if (raw < 0)
++		return raw;
++	return sprintf(buf, "%d\n", TEMP_FROM_REG((s8)raw));
+ }
+ 
+ static ssize_t
+--- a/drivers/hwmon/lm95241.c
++++ b/drivers/hwmon/lm95241.c
+@@ -78,7 +78,7 @@
+ 	unsigned long interval;		/* in milli-seconds */
+ 	bool valid;		/* false until following fields are valid */
+ 	/* registers values */
+-	u8 temp[ARRAY_SIZE(lm95241_reg_address)];
++	int temp[ARRAY_SIZE(lm95241_reg_address)]; /* raw byte or negative read status */
+ 	u8 status, config, model, trutherm;
+ };
+ 
+@@ -139,14 +139,20 @@
+ 	struct lm95241_data *data = lm95241_update_device(dev);
+ 
+ 	switch (attr) {
+-	case hwmon_temp_input:
++	case hwmon_temp_input: {
++		int high = data->temp[channel * 2];
++		int low = data->temp[channel * 2 + 1];
++
++		if (high < 0)
++			return high;
++		if (low < 0)
++			return low;
+ 		if (!channel || (data->config & BIT(channel - 1)))
+-			*val = temp_from_reg_signed(data->temp[channel * 2],
+-						data->temp[channel * 2 + 1]);
++			*val = temp_from_reg_signed(high, low);
+ 		else
+-			*val = temp_from_reg_unsigned(data->temp[channel * 2],
+-						data->temp[channel * 2 + 1]);
+-		return 0;
++			*val = temp_from_reg_unsigned(high, low);
++		return 0;
++	}
+ 	case hwmon_temp_min:
+ 		if (channel == 1)
+ 			*val = (data->config & R1DF_MASK) ? -128000 : 0;

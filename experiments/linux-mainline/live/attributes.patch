@@ -1,0 +1,16 @@
+--- guest.c
++++ guest.c
+@@ -205,6 +205,13 @@
+     char path[256], base[256];
+     snprintf(base, sizeof(base), I2C_DEVICES "/%u-%04x", bus, addr);
+     const char *attribute = "temp1_input";
++    if (!strcmp(argv[1], "bh1750"))
++        attribute = "iio:device*/in_illuminance_raw";
++    if (!strcmp(argv[1], "adc081c"))
++        attribute = "iio:device*/in_voltage_raw";
++    if (!strcmp(argv[1], "max127") || !strcmp(argv[1], "ads7828") ||
++        !strcmp(argv[1], "mcp3021"))
++        attribute = "in0_input";
+     char relative[160];
+     join_path(relative, sizeof(relative), "hwmon/hwmon*", attribute);
+     join_path(path, sizeof(path), base, relative);
