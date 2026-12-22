@@ -1,0 +1,110 @@
+{
+  "binary_sha256": "373cd4168f98ab9160024bf322bb4bc5aadc324c02439220af7706643dc00fc2",
+  "command": [
+    "iverilog",
+    "-g2012",
+    "-DTIMED",
+    "-gspecify",
+    "-ginterconnect",
+    "-Tmax",
+    "-I",
+    ".",
+    "-s",
+    "pins_tb",
+    "-o",
+    "pins.vvp",
+    "libs/sg13cmos5l_sram/verilog/RM_IHPSG13_1P_core_behavioral_bm_bist.v",
+    "sram.v",
+    "libs/sg13cmos5l_stdcell/verilog/sg13cmos5l_udp.v",
+    "libs/sg13cmos5l_stdcell/verilog/sg13cmos5l_stdcell.v",
+    "gates.v",
+    "guarded.sv"
+  ],
+  "compiler_timing_warnings": 134,
+  "dependencies": {
+    "delay-inputs.json": "3f2d5d47ab6484e818f552b3b9413f34670eeb3b65924d410466329008243481",
+    "loader_tasks.vh": "de1a95e2a278dd7e83bce3975d0e4d045861162ab314e10803c958eb11b26e12",
+    "pins_tb.sv": "d332298f6dda0fa9cb799f9443d40428b737218ad0c3787a195bff05a7356785",
+    "probe.sdf": "8b1a2730f7bdf19aa3ba17cacd188062a83cff3ba727a2245bb1152a363d2748",
+    "probe.sv": "ea167459962ac83b7121cc2206ce8ebf92159b568e8aab3b58ece4bd4db62048",
+    "wire_delay.py": "12a80cd022ddb79c3f9299e719543670457483002035e06d9879f32c68ea289e",
+    "wire_guard.vh": "074a9cb172e7562246f34f26f24bfd4b487de38b3849ded1ea971759f5c36da5"
+  },
+  "frequency_hz": 50000000,
+  "guarded_sha256": "56cbfb98fb1ea7ff010d200fd745476946e834499c473f252fe684df3c147e5c",
+  "inputs": {
+    "RM_IHPSG13_1P_512x16_c2_bm_bist.v": "fc8a03068bc692d3db8e836446b0376a7bbf97ef1cbfda8fd1f29d77255eba01",
+    "RM_IHPSG13_1P_core_behavioral_bm_bist.v": "d0a6258f8e9c93d1d5b1f78c0a1d66f30d28b1ad8037e5e07f53d1a4e3670b12",
+    "gates.v": "047fcf6bd3ef8f2d6a6339db3b2cca13db821759f986a7747e8d762d772112d2",
+    "sg13cmos5l_stdcell.v": "485945f1b167daa68354548f46c95bdbff7d931516fc5b4edd47f2e2cd555735",
+    "sg13cmos5l_udp.v": "5491a3edf7468792b5222e7abe057e0583a407c01b2086d4fd44a55b6cf88055",
+    "sram.v": "87427252028b2c1a5257207da37d27e108e8a64408e483fae44eb2db89e07187",
+    "tt_um_stephen_ebert_flex6.nl.v": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a"
+  },
+  "netlist_sha256": "40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a",
+  "physical_sha256": "e1a42fe8c4ed2d062817f7da7b08c6d33c0fa2fefa40129512a7f6a4d928221f",
+  "qualification_sha256": "078cdfc2d79274c8cb2bf43053d4be08d5007b3e6753d91bdad30ac95a5c6ef5",
+  "tools": {
+    "iverilog": {
+      "libexec_sha256": "9a03f8f4978256f7155e69a5d96a94a018a2f93084db15e8d819bd0c1f82eef9",
+      "sha256": "8de905f21f15a875807196b7bd7a29dfc6f5250aa90696e40850370da1677ffd",
+      "version": "Icarus Verilog version 14.0 (devel) (s20260301-474-g5591c2dde-dirty)"
+    },
+    "vvp": {
+      "libexec_sha256": "5db693fa4ee7be86480f3dc06e4ac290c4b47309ae708bbdc0d6282ce3b7f321",
+      "sha256": "0be7cf5374b78d3e8c8044338b3a2b4998f66c07cf8f6075e623b1e0001f596d",
+      "version": "Icarus Verilog runtime version 14.0 (devel) (s20260301-474-g5591c2dde-dirty)"
+    }
+  },
+  "views": {
+    "nom_fast_1p32V_m40C": {
+      "adapted": "84dbe656843d13c081a8a08d0b4585b979ab651164f0543bd07f278753641580",
+      "arcs": {
+        "INTERCONNECT": 62854,
+        "IOPATH": 87969
+      },
+      "omitted_macro_checks": [
+        266,
+        266,
+        266,
+        266,
+        266
+      ],
+      "original": "b7051feb85dee8e83a0734150db856049512f6438a29e37e3a388d08bf2d4197",
+      "skipped_sections": 3044
+    },
+    "nom_slow_1p08V_125C": {
+      "adapted": "d3fbc243a56fc5dad3b27919e1625870a8b2b137a16eb11ef0c407bcdeb048d7",
+      "arcs": {
+        "INTERCONNECT": 62854,
+        "IOPATH": 87969
+      },
+      "omitted_macro_checks": [
+        266,
+        266,
+        266,
+        266,
+        266
+      ],
+      "original": "8e623712a5d5d0195eeeb3ddb32a6b1ccab7752da13a0eeae891c4d17638a9ef",
+      "skipped_sections": 3044
+    },
+    "nom_typ_1p20V_25C": {
+      "adapted": "a2c7f64ad47b29aca559370467ff1e93ec5ffeb769387dcb8a82da3ad7673730",
+      "arcs": {
+        "INTERCONNECT": 62854,
+        "IOPATH": 87969
+      },
+      "omitted_macro_checks": [
+        266,
+        266,
+        266,
+        266,
+        266
+      ],
+      "original": "6fe1744f86f85780792c8693e2fc846c3356d624a4b4fcab6761eaaf8ea9fe6d",
+      "skipped_sections": 3044
+    }
+  },
+  "wire_mode": "wire-ps"
+}

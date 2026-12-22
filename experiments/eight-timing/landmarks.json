@@ -1,0 +1,1225 @@
+{
+  "schema": 1,
+  "period_ns": 20,
+  "external_each_way_ns": 10,
+  "routes_sha256": "6d8f42208b6536fdced3166378861fbba5f4ade2ba6eca2113b23f79a52530a1",
+  "roles": {
+    "swd": {
+      "engine": 0,
+      "primary": "data",
+      "image_sha256": "6c356c04c4eb7c35733255801da48c6df520879f627f414982aee735e3639539",
+      "candidate_base_ns": [
+        86.237,
+        87.05,
+        87.508,
+        87.125
+      ],
+      "landmarks": {
+        "data": {
+          "origin": "SWCLK fall",
+          "input": 0,
+          "edge": "fall",
+          "output": 1,
+          "bank": "outputs",
+          "transition": "either",
+          "budget_ns": 920,
+          "earliest_ns": null,
+          "condition": "ACK after bit one, read data or read parity. TX ready and SWDIO enabled.",
+          "poll_extra_ticks": 0,
+          "offset_ticks": 0,
+          "paths": [
+            {
+              "start": 50,
+              "stop": 50,
+              "count": null,
+              "armed": true,
+              "predicates": {},
+              "matched": true,
+              "ticks": [
+                0,
+                0
+              ]
+            },
+            {
+              "start": 197,
+              "stop": 197,
+              "count": null,
+              "armed": true,
+              "predicates": {},
+              "matched": true,
+              "ticks": [
+                0,
+                0
+              ]
+            },
+            {
+              "start": 202,
+              "stop": 202,
+              "count": null,
+              "armed": true,
+              "predicates": {},
+              "matched": true,
+              "ticks": [
+                0,
+                0
+              ]
+            },
+            {
+              "start": 207,
+              "stop": 207,
+              "count": null,
+              "armed": true,
+              "predicates": {},
+              "matched": true,
+              "ticks": [
+                0,
+                0
+              ]
+            },
+            {
+              "start": 212,
+              "stop": 212,
+              "count": null,
+              "armed": true,
+              "predicates": {},
+              "matched": true,
+              "ticks": [
+                0,
+                0
+              ]
+            },
+            {
+              "start": 217,
+              "stop": 217,
+              "count": null,
+              "armed": true,
+              "predicates": {},
+              "matched": true,
+              "ticks": [
+                0,
+                0
+              ]
+            },
+            {
+              "start": 227,
+              "stop": 227,
+              "count": null,
+              "armed": true,
+              "predicates": {},
+              "matched": true,
+              "ticks": [
+                0,
+                0
+              ]
+            }
+          ],
+          "by_view": {
+            "slow": 86.237,
+            "typ": 84.088,
+            "fast": 82.869
+          },
+          "bound_ns": 86.237,
+          "margin_ns": 833.763
+        },
+        "ack_enable": {
+          "origin": "first ACK slot SWCLK fall",
+          "input": 0,
+          "edge": "fall",
+          "output": 1,
+          "bank": "oe",
+          "transition": "rise",
+          "budget_ns": 920,
+          "earliest_ns": null,
+          "condition": "Valid write or read. First OK bit is one. Data may already be high.",
+          "poll_extra_ticks": 0,
+          "offset_ticks": 0,
+          "paths": [
+            {
+              "start": 44,
+              "stop": 48,
+              "count": null,
+              "armed": false,
+              "predicates": {},
+              "matched": true,
+              "ticks": [
+                13,
+                13
+              ]
+            },
+            {
+              "start": 191,
+              "stop": 195,
+              "count": null,
+              "armed": false,
+              "predicates": {},
+              "matched": true,
+              "ticks": [
+                13,
+                13
+              ]
+            }
+          ],
+          "by_view": {
+            "slow": 346.432,
+            "typ": 344.197,
+            "fast": 342.938
+          },
+          "bound_ns": 346.432,
+          "margin_ns": 573.568
+        },
+        "ack_data": {
+          "origin": "first ACK slot SWCLK fall",
+          "input": 0,
+          "edge": "fall",
+          "output": 1,
+          "bank": "outputs",
+          "transition": "rise",
+          "budget_ns": 920,
+          "earliest_ns": null,
+          "condition": "Valid write or read. First OK bit is one. Data may already be high.",
+          "poll_extra_ticks": 0,
+          "offset_ticks": 0,
+          "paths": [
+            {
+              "start": 44,
+              "stop": 47,
+              "count": null,
+              "armed": false,
+              "predicates": {},
+              "matched": true,
+              "ticks": [
+                12,
+                12
+              ]
+            },
+            {
+              "start": 191,
+              "stop": 194,
+              "count": null,
+              "armed": false,
+              "predicates": {},
+              "matched": true,
+              "ticks": [
+                12,
+                12
+              ]
+            }
+          ],
+          "by_view": {
+            "slow": 326.237,
+            "typ": 324.088,
+            "fast": 322.869
+          },
+          "bound_ns": 326.237,
+          "margin_ns": 593.763
+        },
+        "release": {
+          "origin": "last target sample rise",
+          "input": 0,
+          "edge": "rise",
+          "output": 1,
+          "bank": "oe",
+          "transition": "fall",
+          "budget_ns": 1900,
+          "earliest_ns": 80,
+          "condition": "Final write ACK or read parity. Hold through +80 ns.",
+          "poll_extra_ticks": 0,
+          "offset_ticks": 0,
+          "paths": [
+            {
+              "start": 52,
+              "stop": 54,
+              "count": null,
+              "armed": false,
+              "predicates": {},
+              "matched": true,
+              "ticks": [
+                9,
+                9
+              ]
+            },
+            {
+              "start": 228,
+              "stop": 230,
+              "count": null,
+              "armed": false,
+              "predicates": {},
+              "matched": true,
+              "ticks": [
+                9,
+                9
+              ]
+            }
+          ],
+          "by_view": {
+            "slow": 266.432,
+            "typ": 264.197,
+            "fast": 262.938
+          },
+          "bound_ns": 266.432,
+          "margin_ns": 1633.568
+        }
+      }
+    },
+    "microwire": {
+      "engine": 0,
+      "primary": "data",
+      "image_sha256": "9f5876c7b73c399fb2ba4724d67017ae231678d03f928692875bf70d92a2e6cc",
+      "candidate_base_ns": [
+        89.2,
+        91.504,
+        90.534,
+        90.794
+      ],
+      "landmarks": {
+        "data": {
+          "origin": "SK rise",
+          "input": 1,
+          "edge": "rise",
+          "output": 3,
+          "bank": "outputs",
+          "transition": "either",
+          "budget_ns": 400,
+          "earliest_ns": null,
+          "condition": "D7 through D0. CS high and DO enabled. PC 60/61 poll active.",
+          "poll_extra_ticks": 1,
+          "offset_ticks": 0,
+          "paths": [
+            {
+              "start": 61,
+              "stop": 62,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "61": false
+              },
+              "matched": false,
+              "ticks": [
+                1,
+                1
+              ]
+            }
+          ],
+          "by_view": {
+            "slow": 129.2,
+            "typ": 125.929,
+            "fast": 124.025
+          },
+          "bound_ns": 129.2,
+          "margin_ns": 270.8
+        },
+        "dummy_enable": {
+          "origin": "SK rise for address A0",
+          "input": 1,
+          "edge": "rise",
+          "output": 3,
+          "bank": "oe",
+          "transition": "rise",
+          "budget_ns": 400,
+          "earliest_ns": null,
+          "condition": "READ at 0x12. PC 46/47 poll active. Latch may already be low.",
+          "poll_extra_ticks": 1,
+          "offset_ticks": 0,
+          "paths": [
+            {
+              "start": 47,
+              "stop": 54,
+              "count": 1,
+              "armed": false,
+              "predicates": {
+                "47": false,
+                "50": false
+              },
+              "matched": false,
+              "ticks": [
+                6,
+                6
+              ]
+            }
+          ],
+          "by_view": {
+            "slow": 227.239,
+            "typ": 224.683,
+            "fast": 223.239
+          },
+          "bound_ns": 227.239,
+          "margin_ns": 172.761
+        },
+        "dummy_data": {
+          "origin": "SK rise for address A0",
+          "input": 1,
+          "edge": "rise",
+          "output": 3,
+          "bank": "outputs",
+          "transition": "fall",
+          "budget_ns": 400,
+          "earliest_ns": null,
+          "condition": "READ at 0x12. PC 46/47 poll active. Latch may already be low.",
+          "poll_extra_ticks": 1,
+          "offset_ticks": 0,
+          "paths": [
+            {
+              "start": 47,
+              "stop": 53,
+              "count": 1,
+              "armed": false,
+              "predicates": {
+                "47": false,
+                "50": false
+              },
+              "matched": false,
+              "ticks": [
+                5,
+                5
+              ]
+            }
+          ],
+          "by_view": {
+            "slow": 209.2,
+            "typ": 205.929,
+            "fast": 204.025
+          },
+          "bound_ns": 209.2,
+          "margin_ns": 190.8
+        },
+        "release": {
+          "origin": "CS fall",
+          "input": 0,
+          "edge": "fall",
+          "output": 3,
+          "bank": "oe",
+          "transition": "fall",
+          "budget_ns": 300,
+          "earliest_ns": null,
+          "condition": "Eight data clocks complete. Waiting for deselection.",
+          "poll_extra_ticks": 0,
+          "offset_ticks": 0,
+          "paths": [
+            {
+              "start": 64,
+              "stop": 65,
+              "count": null,
+              "armed": false,
+              "predicates": {},
+              "matched": true,
+              "ticks": [
+                1,
+                1
+              ]
+            }
+          ],
+          "by_view": {
+            "slow": 107.84,
+            "typ": 105.075,
+            "fast": 103.513
+          },
+          "bound_ns": 107.84,
+          "margin_ns": 192.16
+        }
+      }
+    },
+    "onewire_link": {
+      "engine": 0,
+      "primary": "read_zero",
+      "image_sha256": "8c571bf015b527142367422f4386d6226bba82e9579f7d6c4f451c6431c9a534",
+      "candidate_base_ns": [
+        86.788,
+        87.499,
+        87.828,
+        87.042
+      ],
+      "landmarks": {
+        "read_zero": {
+          "origin": "read slot DQ fall",
+          "input": 0,
+          "edge": "fall",
+          "output": 0,
+          "bank": "oe",
+          "transition": "rise",
+          "budget_ns": 14000,
+          "earliest_ns": 6000,
+          "condition": "Zero bit. Strobe released after 6 us. Low must cover +14 us.",
+          "poll_extra_ticks": 0,
+          "offset_ticks": 0,
+          "paths": [
+            {
+              "start": 257,
+              "stop": 260,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "259": false
+              },
+              "matched": true,
+              "ticks": [
+                352,
+                352
+              ]
+            },
+            {
+              "start": 267,
+              "stop": 270,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "269": false
+              },
+              "matched": true,
+              "ticks": [
+                352,
+                352
+              ]
+            },
+            {
+              "start": 278,
+              "stop": 281,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "280": false
+              },
+              "matched": true,
+              "ticks": [
+                352,
+                352
+              ]
+            },
+            {
+              "start": 288,
+              "stop": 291,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "290": false
+              },
+              "matched": true,
+              "ticks": [
+                352,
+                352
+              ]
+            },
+            {
+              "start": 298,
+              "stop": 301,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "300": false
+              },
+              "matched": true,
+              "ticks": [
+                352,
+                352
+              ]
+            },
+            {
+              "start": 308,
+              "stop": 311,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "310": false
+              },
+              "matched": true,
+              "ticks": [
+                352,
+                352
+              ]
+            },
+            {
+              "start": 318,
+              "stop": 321,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "320": false
+              },
+              "matched": true,
+              "ticks": [
+                352,
+                352
+              ]
+            },
+            {
+              "start": 328,
+              "stop": 331,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "330": false
+              },
+              "matched": true,
+              "ticks": [
+                352,
+                352
+              ]
+            },
+            {
+              "start": 339,
+              "stop": 342,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "341": false
+              },
+              "matched": true,
+              "ticks": [
+                352,
+                352
+              ]
+            }
+          ],
+          "by_view": {
+            "slow": 7126.788,
+            "typ": 7124.43,
+            "fast": 7123.097
+          },
+          "bound_ns": 7126.788,
+          "margin_ns": 6873.212
+        },
+        "read_release": {
+          "origin": "read slot DQ fall",
+          "input": 0,
+          "edge": "fall",
+          "output": 0,
+          "bank": "oe",
+          "transition": "fall",
+          "budget_ns": 69000,
+          "earliest_ns": 14000,
+          "condition": "Zero bit. Strobe released after 6 us. Low must cover +14 us.",
+          "poll_extra_ticks": 0,
+          "offset_ticks": 0,
+          "paths": [
+            {
+              "start": 257,
+              "stop": 262,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "259": false
+              },
+              "matched": true,
+              "ticks": [
+                2003,
+                2003
+              ]
+            },
+            {
+              "start": 267,
+              "stop": 272,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "269": false
+              },
+              "matched": true,
+              "ticks": [
+                2003,
+                2003
+              ]
+            },
+            {
+              "start": 278,
+              "stop": 283,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "280": false
+              },
+              "matched": true,
+              "ticks": [
+                2003,
+                2003
+              ]
+            },
+            {
+              "start": 288,
+              "stop": 293,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "290": false
+              },
+              "matched": true,
+              "ticks": [
+                2003,
+                2003
+              ]
+            },
+            {
+              "start": 298,
+              "stop": 303,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "300": false
+              },
+              "matched": true,
+              "ticks": [
+                2003,
+                2003
+              ]
+            },
+            {
+              "start": 308,
+              "stop": 313,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "310": false
+              },
+              "matched": true,
+              "ticks": [
+                2003,
+                2003
+              ]
+            },
+            {
+              "start": 318,
+              "stop": 323,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "320": false
+              },
+              "matched": true,
+              "ticks": [
+                2003,
+                2003
+              ]
+            },
+            {
+              "start": 328,
+              "stop": 333,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "330": false
+              },
+              "matched": true,
+              "ticks": [
+                2003,
+                2003
+              ]
+            },
+            {
+              "start": 339,
+              "stop": 344,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "341": false
+              },
+              "matched": true,
+              "ticks": [
+                2003,
+                2003
+              ]
+            }
+          ],
+          "by_view": {
+            "slow": 40146.788,
+            "typ": 40144.43,
+            "fast": 40143.097
+          },
+          "bound_ns": 40146.788,
+          "margin_ns": 28853.212
+        },
+        "presence": {
+          "origin": "reset release",
+          "input": 0,
+          "edge": "rise",
+          "output": 0,
+          "bank": "oe",
+          "transition": "rise",
+          "budget_ns": 60000,
+          "earliest_ns": 15000,
+          "condition": "Qualified reset. Data latch stays low.",
+          "poll_extra_ticks": 0,
+          "offset_ticks": 0,
+          "paths": [
+            {
+              "start": 104,
+              "stop": 106,
+              "count": null,
+              "armed": false,
+              "predicates": {},
+              "matched": true,
+              "ticks": [
+                1501,
+                1501
+              ]
+            }
+          ],
+          "by_view": {
+            "slow": 30106.788,
+            "typ": 30104.43,
+            "fast": 30103.097
+          },
+          "bound_ns": 30106.788,
+          "margin_ns": 29893.212
+        },
+        "presence_width": {
+          "origin": "presence OE rise",
+          "input": null,
+          "edge": "rise",
+          "output": 0,
+          "bank": "oe",
+          "transition": "fall",
+          "budget_ns": 240000,
+          "earliest_ns": 60000,
+          "condition": "One uninterrupted presence pulse.",
+          "poll_extra_ticks": 0,
+          "offset_ticks": 0,
+          "paths": [
+            {
+              "start": 106,
+              "stop": 109,
+              "count": null,
+              "armed": false,
+              "predicates": {},
+              "matched": false,
+              "ticks": [
+                6001,
+                6001
+              ]
+            }
+          ],
+          "by_view": {
+            "slow": 120035.969,
+            "typ": 120033.867,
+            "fast": 120032.678
+          },
+          "bound_ns": 120035.969,
+          "margin_ns": 119964.031
+        }
+      }
+    },
+    "dali": {
+      "engine": 0,
+      "primary": "reply",
+      "image_sha256": "cdc81e3d4e8541347126c580f033945426339cd7e8716f5f4dbf92c67c4d0f29",
+      "candidate_base_ns": [
+        86.788,
+        87.499,
+        87.828,
+        87.042
+      ],
+      "landmarks": {
+        "reply": {
+          "origin": "end of 38-half query",
+          "input": 0,
+          "edge": "fall",
+          "output": 0,
+          "bank": "oe",
+          "transition": "rise",
+          "budget_ns": 9166520,
+          "earliest_ns": 2916620,
+          "condition": "Start of valid 01 98 query after DTR0 load. Stop and idle high.",
+          "poll_extra_ticks": 0,
+          "offset_ticks": -791654,
+          "paths": [
+            {
+              "start": 3,
+              "stop": 133,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "106": true,
+                "6": false,
+                "10": false,
+                "14": false,
+                "18": false,
+                "27": false,
+                "31": false,
+                "35": false,
+                "41": false,
+                "45": false,
+                "49": false,
+                "67": false,
+                "71": false,
+                "75": false,
+                "81": false,
+                "85": false,
+                "89": false,
+                "101": false,
+                "108": false,
+                "116": false,
+                "121": false,
+                "125": false,
+                "132": false
+              },
+              "matched": true,
+              "ticks": [
+                999766,
+                999769
+              ]
+            }
+          ],
+          "by_view": {
+            "slow": 4162386.788,
+            "typ": 4162384.43,
+            "fast": 4162383.097
+          },
+          "bound_ns": 4162386.788,
+          "margin_ns": 5004133.212
+        }
+      }
+    },
+    "t55xx": {
+      "engine": 0,
+      "primary": "first_high",
+      "image_sha256": "720ba97843a0b0f6177a38851381198e9c52bc2c49f3a84d6760b44f96ed51b5",
+      "candidate_base_ns": [
+        86.237,
+        87.05,
+        87.508,
+        87.125
+      ],
+      "landmarks": {
+        "first_high": {
+          "origin": "final field rise",
+          "input": 0,
+          "edge": "rise",
+          "output": 1,
+          "bank": "outputs",
+          "transition": "rise",
+          "budget_ns": 2048000,
+          "earliest_ns": 512000,
+          "condition": "Last gap poll active. Blocks 2\u20136 or short command. Field remains high.",
+          "poll_extra_ticks": 399,
+          "offset_ticks": 0,
+          "paths": [
+            {
+              "start": 104,
+              "stop": 134,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "104": true,
+                "107": false,
+                "130": false
+              },
+              "matched": false,
+              "ticks": [
+                35210,
+                35210
+              ]
+            },
+            {
+              "start": 104,
+              "stop": 134,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "104": true,
+                "107": true,
+                "109": false,
+                "130": false
+              },
+              "matched": false,
+              "ticks": [
+                35211,
+                35211
+              ]
+            },
+            {
+              "start": 104,
+              "stop": 134,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "104": true,
+                "107": true,
+                "109": true,
+                "111": false,
+                "130": false
+              },
+              "matched": false,
+              "ticks": [
+                35212,
+                35212
+              ]
+            },
+            {
+              "start": 104,
+              "stop": 134,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "104": true,
+                "107": true,
+                "109": true,
+                "111": true,
+                "113": false,
+                "130": false
+              },
+              "matched": false,
+              "ticks": [
+                35213,
+                35213
+              ]
+            },
+            {
+              "start": 104,
+              "stop": 134,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "104": true,
+                "107": true,
+                "109": true,
+                "111": true,
+                "113": true,
+                "115": false,
+                "130": false
+              },
+              "matched": false,
+              "ticks": [
+                35214,
+                35214
+              ]
+            },
+            {
+              "start": 56,
+              "stop": 134,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "56": true,
+                "61": false,
+                "66": false,
+                "123": false,
+                "130": false
+              },
+              "matched": false,
+              "ticks": [
+                35212,
+                35212
+              ]
+            }
+          ],
+          "by_view": {
+            "slow": 712346.237,
+            "typ": 712344.088,
+            "fast": 712342.869
+          },
+          "bound_ns": 712346.237,
+          "margin_ns": 1335653.763
+        }
+      }
+    },
+    "am230x": {
+      "engine": 3,
+      "primary": "report",
+      "image_sha256": "7cfd220a203cc98974ba6af31da9bf28f7f919e776ac779e5c2318bddfffb054",
+      "candidate_base_ns": [
+        89.801,
+        89.49,
+        89.722,
+        89.337
+      ],
+      "landmarks": {
+        "report": {
+          "origin": "last checksum fall",
+          "input": 0,
+          "edge": "fall",
+          "output": 3,
+          "bank": "outputs",
+          "transition": "fall",
+          "budget_ns": 165920,
+          "earliest_ns": 0,
+          "condition": "Short or long checksum bit, active poll, valid sum.",
+          "poll_extra_ticks": 1,
+          "offset_ticks": 0,
+          "paths": [
+            {
+              "start": 335,
+              "stop": 354,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "335": true,
+                "349": false
+              },
+              "matched": false,
+              "ticks": [
+                9,
+                12
+              ]
+            },
+            {
+              "start": 342,
+              "stop": 354,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "342": true,
+                "349": false
+              },
+              "matched": false,
+              "ticks": [
+                9,
+                12
+              ]
+            }
+          ],
+          "by_view": {
+            "slow": 349.337,
+            "typ": 346.037,
+            "fast": 344.092
+          },
+          "bound_ns": 349.337,
+          "margin_ns": 165570.663
+        }
+      }
+    },
+    "dcf77": {
+      "engine": 3,
+      "primary": "report",
+      "image_sha256": "a962e77d0302de88e2f7789508fc0ff97036577cd9487f614aa42b20dee41373",
+      "candidate_base_ns": [
+        89.801,
+        89.49,
+        89.722,
+        89.337
+      ],
+      "landmarks": {
+        "report": {
+          "origin": "closing marker rise",
+          "input": 0,
+          "edge": "fall",
+          "output": 3,
+          "bank": "outputs",
+          "transition": "fall",
+          "budget_ns": 36920,
+          "earliest_ns": 0,
+          "condition": "Closing 50-clock pulse, active short-fall poll, index 59 and valid minute.",
+          "poll_extra_ticks": 1,
+          "offset_ticks": 50,
+          "paths": [
+            {
+              "start": 22,
+              "stop": 213,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "22": true,
+                "40": true,
+                "32": false,
+                "42": false,
+                "208": false
+              },
+              "matched": false,
+              "ticks": [
+                74,
+                77
+              ]
+            }
+          ],
+          "by_view": {
+            "slow": 2649.337,
+            "typ": 2646.037,
+            "fast": 2644.092
+          },
+          "bound_ns": 2649.337,
+          "margin_ns": 34270.663
+        }
+      }
+    },
+    "ir_rc6": {
+      "engine": 3,
+      "primary": "report",
+      "image_sha256": "e1224b867614b2907a19403137194589e4d36e40263031e2da90cc751bb00232",
+      "candidate_base_ns": [
+        89.801,
+        89.49,
+        89.722,
+        89.337
+      ],
+      "landmarks": {
+        "report": {
+          "origin": "leader fall plus 52T",
+          "input": 0,
+          "edge": "fall",
+          "output": 3,
+          "bank": "outputs",
+          "transition": "fall",
+          "budget_ns": 367480,
+          "earliest_ns": 0,
+          "condition": "Valid leader, header, Manchester pairs and final idle. Either command bit.",
+          "poll_extra_ticks": 0,
+          "offset_ticks": -57772,
+          "paths": [
+            {
+              "start": 3,
+              "stop": 168,
+              "count": null,
+              "armed": false,
+              "predicates": {
+                "6": true,
+                "9": true,
+                "12": true,
+                "15": true,
+                "18": true,
+                "21": true,
+                "24": true,
+                "27": true,
+                "30": true,
+                "33": true,
+                "36": true,
+                "39": true,
+                "42": true,
+                "45": true,
+                "48": true,
+                "51": true,
+                "54": true,
+                "57": true,
+                "60": true,
+                "63": true,
+                "66": true,
+                "69": true,
+                "72": true,
+                "75": true,
+                "78": true,
+                "81": true,
+                "84": true,
+                "87": true,
+                "90": true,
+                "95": true,
+                "104": true,
+                "113": true,
+                "122": true,
+                "131": true,
+                "140": true,
+                "149": true,
+                "158": true,
+                "98": true,
+                "107": true,
+                "116": true,
+                "125": true,
+                "134": true,
+                "143": true,
+                "152": true,
+                "161": true,
+                "165": true
+              },
+              "matched": true,
+              "ticks": [
+                57790,
+                57790
+              ]
+            }
+          ],
+          "by_view": {
+            "slow": 449.337,
+            "typ": 446.037,
+            "fast": 444.092
+          },
+          "bound_ns": 449.337,
+          "margin_ns": 367030.663
+        }
+      }
+    }
+  }
+}
