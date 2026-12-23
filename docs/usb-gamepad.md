@@ -9,7 +9,7 @@ In an earlier wire-only pilot, I released the button before the retry. The first
 Download `Buscraft-usb-gamepad.zip` from [the release assets](https://github.com/stephenebert/buscraft-jane-street-asic/releases). These commands use Python 3.11 or newer to decode saved pins and check them against the saved Linux logs. The ZIP’s README gives separate instructions for running new simulations. Start in your download directory and extract into a fresh folder.
 
 ~~~sh
-echo '0fa938226a62b0a6259e68d43a86e780006b2b7de5f1e40d4c76aa87ba3d7608  Buscraft-usb-gamepad.zip' | shasum -a 256 -c -
+echo 'e7f861c8cdd0c8591d89a948bfa44830174021daae73f1cfd00519287dcf95fd  Buscraft-usb-gamepad.zip' | shasum -a 256 -c -
 unzip -q Buscraft-usb-gamepad.zip -d buscraft-gamepad
 cd buscraft-gamepad
 shasum -a 256 -c SHA256SUMS
@@ -17,6 +17,8 @@ python3 -B verify.py
 ~~~
 
 Look for `Corrected gates-drop: 3 idle NAKs, 3 completed Linux reports, BTN_GAMEPAD [1, 0]`. A NAK here means the device had no changed state to send.
+
+I took my Mac’s directory names out of the eight command records and sixteen simulator logs. The logs and working directories use paths from the root of the ZIP. The commands use `python3` and resolve paths from their working directories. The pin recordings, Linux logs and results are unchanged.
 
 ## USB retry proof
 

@@ -19,7 +19,7 @@ To [check the saved recordings](#check-the-application-recordings), download `SH
 
 For the earlier Linux controller test at an unused I²C address, download `Buscraft-linux-pin-evidence.zip` from the same release. Its [offline check](linux-pin-evidence.md) decodes the pins and compares them with the result Linux reported.
 
-For the one-button gamepad, download `Buscraft-usb-gamepad.zip` from the same release. The [gamepad replay instructions](reviewer-start.md#usb-gamepad-replay) give the archive checksum and commands to compare the retried USB packet with the button events in Linux. The separate [USB retry proof](reviewer-start.md#usb-retry-proof) uses `Buscraft-USB-retry-proof.zip` to check what happens if the button changes before the retry.
+For the one-button gamepad, download `Buscraft-usb-gamepad.zip` from the same release. The [gamepad replay instructions](usb-gamepad.md) give the archive checksum and commands to compare the retried USB packet with the button events in Linux. The separate [USB retry proof](reviewer-start.md#usb-retry-proof) uses `Buscraft-USB-retry-proof.zip` to check what happens if the button changes before the retry.
 
 Two more downloads let you inspect the design history. Use the [historical replay guide](historical-replays.md) with `Buscraft-historical-replays.zip`, or [compare the hosted layout](submission-provenance.md#verify-the-hosted-layout) with `Buscraft-hosted-layout.zip` and `Buscraft-physical.zip`.
 
@@ -145,7 +145,7 @@ The script checks the hosted GDS hash, dimensions and instance counts. Blue mark
 
 ## Links for the archived kits
 
-I kept the original ZIPs intact so you can check their hashes. Some of their READMEs still point to the repository I used during development. These links open the same topics here.
+I kept the seven tagged downloads intact. Some of the older READMEs still point to the repository I used during development. These links open the same topics here.
 
 | Where you started | Where to look |
 |---|---|
