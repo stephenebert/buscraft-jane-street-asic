@@ -72,6 +72,7 @@ jobs:
         run: |
           PYTHONPATH=.:experiments/build7/ethernet_rx python3 -B experiments/build7/ethernet_rx/crctest/check.py
           python3 -B experiments/ethernet-stream/verify_stream.py --long
+          python3 -B experiments/ethernet-stream/verify_slow.py
 
       - name: Check controller decoding and CAN from the selected revision
         run: |
