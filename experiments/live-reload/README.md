@@ -2,9 +2,9 @@
 
 I started replacing engine 0’s I²C program while engine 2 was partway through an SPI reply. Engine 1 kept toggling a pin and engine 3 kept sending bytes over UART. I ran the same traffic again and left engine 0 alone. I wanted to know if even one edge had moved.
 
-![Clock samples around the first reload. The SPI reply and UART byte both cross the start of the reload.](reload.svg)
+![The SPI reply and UART byte span the start of the reload. The mismatch trace stays low for all 1,000 clocks.](reload.svg)
 
-At 586.2 µs the I²C host sent STOP. Five microseconds later I sent the loader’s STOP command to engine 0. Those are two separate commands. The dashes on the SPI line show when the target released the pin. The [plot](waveform.py) shows 20 µs from the first RTL run. Time starts after the initial setup.
+At 586.2 µs the I²C host sent STOP. Five microseconds later I sent the loader’s STOP command to engine 0. The dashes show when the SPI target released its pin. The [plot](waveform.py) shows 20 µs from the first RTL run. The bottom trace goes high if any level or output enable on pins 2–7 differs from the run without a reload.
 
 **The other six pins and their output enables matched the control at every clock in all 64 runs.** The RTL and functional gate recordings agreed on all eight pins, including the two that switched from I²C to Modbus. I also checked [what happened between clocks](timing/) at three delay corners.
 

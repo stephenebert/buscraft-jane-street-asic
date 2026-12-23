@@ -1,27 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 280" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 326" role="img" aria-labelledby="title desc">
 <title id="title">Engine 0 reload during an SPI reply</title>
-<desc id="desc">Clock samples at offset zero. I²C data rises for STOP. At 591.2 microseconds the first reload begins. The marker, SPI reply and UART match the control. Dashes show a released output.</desc>
-<rect width="930" height="280" fill="#fff"/>
+<desc id="desc">The reload starts at 591.2 microseconds. Dashes mark the released SPI pin. The mismatch trace stays low because pins 2–7 and their output enables match the run without a reload at every sampled clock.</desc>
+<rect width="930" height="326" fill="#fff"/>
 <g font-family="Arial, sans-serif" font-size="17" fill="#17252d">
-<rect x="413.6" y="38" width="486.4" height="172" fill="#e6f0f8"/>
-<path d="M413.6 32V210" stroke="#24557a" stroke-width="2"/>
+<rect x="413.6" y="38" width="486.4" height="218" fill="#e6f0f8"/>
+<path d="M413.6 32V256" stroke="#24557a" stroke-width="2"/>
 <text x="424" y="26" fill="#24557a" font-weight="bold">Engine 0 reload begins at 591.2 µs</text>
 <text x="224" y="26" text-anchor="middle">I²C STOP</text>
 <path d="M224 32V50" stroke="#17252d"/>
-<text x="520" y="267" text-anchor="middle">Time from start of capture (µs)</text>
-<path d="M140 38V210" stroke="#cbd6dc"/><text x="140" y="234" text-anchor="middle">584</text>
-<path d="M292 38V210" stroke="#cbd6dc"/><text x="292" y="234" text-anchor="middle">588</text>
-<path d="M444 38V210" stroke="#cbd6dc"/><text x="444" y="234" text-anchor="middle">592</text>
-<path d="M596 38V210" stroke="#cbd6dc"/><text x="596" y="234" text-anchor="middle">596</text>
-<path d="M748 38V210" stroke="#cbd6dc"/><text x="748" y="234" text-anchor="middle">600</text>
-<path d="M900 38V210" stroke="#cbd6dc"/><text x="900" y="234" text-anchor="middle">604</text>
+<text x="520" y="313" text-anchor="middle">Time from start of capture (µs)</text>
+<path d="M140 38V256" stroke="#cbd6dc"/><text x="140" y="280" text-anchor="middle">584</text>
+<path d="M292 38V256" stroke="#cbd6dc"/><text x="292" y="280" text-anchor="middle">588</text>
+<path d="M444 38V256" stroke="#cbd6dc"/><text x="444" y="280" text-anchor="middle">592</text>
+<path d="M596 38V256" stroke="#cbd6dc"/><text x="596" y="280" text-anchor="middle">596</text>
+<path d="M748 38V256" stroke="#cbd6dc"/><text x="748" y="280" text-anchor="middle">600</text>
+<path d="M900 38V256" stroke="#cbd6dc"/><text x="900" y="280" text-anchor="middle">604</text>
 <text x="124" y="66" text-anchor="end">0   I²C data</text>
 <path d="M140 71H223.98V49H900" fill="none" stroke="#17252d" stroke-width="2.4"/>
 <text x="124" y="108" text-anchor="end">1   Marker</text>
 <path d="M140 91H170.02V113H211.06V91H246.78V113H287.82V91H323.54V113H364.58V91H400.30V113H441.34V91H477.06V113H518.10V91H553.82V113H594.86V91H630.58V113H671.62V91H707.34V113H748.38V91H784.10V113H825.14V91H860.86V113H900" fill="none" stroke="#17252d" stroke-width="2.4"/>
 <text x="124" y="150" text-anchor="end">2   SPI reply</text>
 <path d="M580.42 144H900" stroke="#506570" stroke-width="2" stroke-dasharray="6 5"/>
-<path d="M140 155H227.78V133H372.18V155H448.18V133" fill="none" stroke="#17252d" stroke-width="2.4"/>
+<path d="M140 155H227.78V133H372.18V155H448.18V133H580.42" fill="none" stroke="#17252d" stroke-width="2.4"/>
 <text x="124" y="192" text-anchor="end">3   UART</text>
 <path d="M140 175H238.42V197H276.42V175H314.42V197H466.42V175H504.42V197H580.42V175H619.94V197H657.94V175H771.94V197H847.94V175H900" fill="none" stroke="#17252d" stroke-width="2.4"/>
+<text x="124" y="246" text-anchor="end">Mismatch</text>
+<path d="M140 243H900" stroke="#006a70" stroke-width="2.4"/>
+<text x="148" y="231" fill="#006a70">0 of 1,000 clocks</text>
 </g></svg>
