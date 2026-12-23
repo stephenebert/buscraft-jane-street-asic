@@ -61,7 +61,7 @@ I disconnected the device. In RTL, Buscraft answered all 256 inputs over SPI. I 
 | Where would the first wrong bit appear? | I changed one instruction bit in an SD checksum program. [My interpreter predicted](experiments/sd-block/#reproduce) that all 512 data bytes would match and the second CRC bit would differ. |
 | What if I draw the inputs last? | A [draw](docs/receive-eight-replay.md) picked eight tasks. I saved the programs before drawing the inputs. Only DALI missed my gate simulator’s 30-minute cutoff. In a [separate run with wire delays](experiments/eight-timing/observations/) all eight met their deadlines at three corners. |
 
-Linux also [enumerated a USB device](experiments/build7/usb_device/) with prepared replies. My [Ethernet receiver](experiments/ethernet-burst/) handled spaced frames but mixed bytes from two frames at the minimum gap.
+Linux also [enumerated a USB device](experiments/build7/usb_device/) with prepared replies. My [Ethernet receiver](experiments/ethernet-burst/) mixed bytes from two frames. I [stopped saving the payload](experiments/ethernet-stream/) and checked 256 frames at the minimum gap. Slowing the sender by 100 ppm cost me a good frame.
 
 ### A bit arrived 412 ps late
 

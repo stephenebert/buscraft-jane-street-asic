@@ -69,7 +69,9 @@ jobs:
           python3 -B experiments/pin-deadlines/replay.py rtl --out build/target-rtl
 
       - name: Check Ethernet CRC across all four memory grant phases
-        run: PYTHONPATH=.:experiments/build7/ethernet_rx python3 -B experiments/build7/ethernet_rx/crctest/check.py
+        run: |
+          PYTHONPATH=.:experiments/build7/ethernet_rx python3 -B experiments/build7/ethernet_rx/crctest/check.py
+          python3 -B experiments/ethernet-stream/verify_stream.py --long
 
       - name: Check controller decoding and CAN from the selected revision
         run: |
