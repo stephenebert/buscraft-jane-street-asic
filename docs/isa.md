@@ -31,6 +31,22 @@ Each engine executes from its own synchronous 512 × 16 instruction SRAM. A vali
 
 The [core](../src/flex_core.v) advances the PC unless an instruction redirects it or stalls. The edge detector starts unarmed. PAUSE holds the next PC and leaves the drivers as they were. A watchdog continues through waits, SRAM stalls and pauses. With one tick left, expiry takes priority over instruction execution, including a store, a reload or HALT.
 
+## Counting clocks
+
+I can fold a byte into a Modbus CRC in one clock. Fetching it from SRAM can take five. At 50 MHz each clock takes 20 ns. The memory counts below apply once initialization finishes.
+
+| Assembler operations | What one instruction does | Clocks |
+|---|---|---|
+| `out`, `direction`, `set_pin` | Set output levels or enables, singly or four at a time. | 1 |
+| `in_bit`, `shift` | Shift one bit into RX or out of TX. | 1 |
+| `jump`, `jump_pin`, `skip_ne` | Jump, test a pin or skip on a byte mismatch. | 1 |
+| `count`, `loop` | Set the counter or count down and branch. | 1 |
+| `wait(n)`, `wait_pin` | Delay a fixed time or wait for a pin level. | n + 1, at least 1 |
+| `edge_shift` | Arm on one level and send a bit on the other. | At least 2 |
+| `acc_add_rx`, `crc_msb` | Add RX to the accumulator or take one CRC-8 step. | 1 |
+| `word_add`, `word_crc16` | Add a word or fold one byte into a Modbus CRC. | 1 |
+| `data_store`, `data_load` | Write or read one shared word. | 1–4, 2–5 |
+
 ## Instruction words
 
 Instruction encodings, command bytes, selectors and identity words are hexadecimal. Counts, bit positions and address ranges in prose are decimal. The left column gives the whole word or the base plus the specified fields. Combine fields by bitwise OR. A pin index p is 0–3 in bits 1–0 unless a row specifies otherwise. A level v occupies one bit. Addresses a are 0–511. Registers wrap at their stated widths.
