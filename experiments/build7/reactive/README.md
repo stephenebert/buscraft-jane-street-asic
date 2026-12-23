@@ -1,6 +1,6 @@
 # Live requests after assembly
 
-Can a program reply to data its author never saw? The controller supplied the bytes over the pins. Each of three fresh AI coding sessions wrote one engine image and tried a public example. **All three first submissions passed both new sessions on RTL and the hosted functional netlist.** No image was revised after hand-in.
+Can a program reply to data its author never saw? The controller supplied the bytes over the pins. I started one fresh [coding session](../../../README.md#firmware-authors) per role. Each wrote one engine image and tried a public example. **All three first submissions passed both new sessions on RTL and the hosted functional netlist.** No image was revised after hand-in.
 
 | Drawn role | Words / 512 | What changed on the wire | Compared samples per model |
 |---|---:|---|---:|

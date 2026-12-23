@@ -17,7 +17,7 @@ negotiate a connection, or run all 30 roles concurrently.
 
 The order follows the [original catalogue](../census/roles.tsv) and its
 signed draw. Links in the table lead to the earlier generators and settings.
-Three fresh AI author sessions wrote [1–10](group_a.py), [11–20](group_b.py)
+Three fresh [coding sessions](../../../README.md#firmware-authors) wrote [1–10](group_a.py), [11–20](group_b.py)
 and [21–30](group_c.py) using the existing production assembler. All ten
 first-group images fit, clearing the five-image continuation threshold.
 Authors could debug with 35 and CA hex before submitting. The score counts

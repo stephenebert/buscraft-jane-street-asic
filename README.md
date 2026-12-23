@@ -57,7 +57,7 @@ I disconnected the device. In RTL, Buscraft answered all 256 inputs over SPI. I 
 | What if I withhold one acknowledgement? | Of [27 Linux drivers](evidence/README.md#one-missing-ack), 21 returned the error. Six gave me numbers, including three readings of −121 °C. |
 | Can all four engines answer at once? | [Microwire, SWD, 1-Wire and DALI](evidence/README.md#four-replies) drove their pins together for 219 clocks. I changed one request at a time. The other three buses matched edge for edge. |
 | Where would the first wrong bit appear? | I changed one instruction bit in an SD checksum program. [My interpreter predicted](experiments/sd-block/#reproduce) that all 512 data bytes would match and the second CRC bit would differ. |
-| What if I draw the inputs last? | A [draw](docs/receive-eight-replay.md) picked eight tasks. Eight fresh AI sessions wrote one program apiece. Only DALI missed my gate simulator’s 30-minute cutoff. In a [separate run with wire delays](experiments/eight-timing/observations/) all eight met their deadlines at three corners. |
+| What if I draw the inputs last? | A [draw](docs/receive-eight-replay.md) picked eight tasks. I saved the programs before drawing the inputs. Only DALI missed my gate simulator’s 30-minute cutoff. In a [separate run with wire delays](experiments/eight-timing/observations/) all eight met their deadlines at three corners. |
 
 Linux also [enumerated a USB device](experiments/build7/usb_device/) with prepared replies. My [Ethernet receiver](experiments/ethernet-burst/) handled spaced frames but mixed bytes from two frames at the minimum gap.
 
@@ -90,7 +90,9 @@ My Icarus build could [drop an internal wire delay](experiments/wire-delay/). Th
 
 The [pin tests](.github/workflows/test.yaml) run on the selected revision. Registered experiments use the [original assembler](docs/current-release.md#check-the-tagged-checkout). All ten [Tiny Tapeout prechecks](docs/current-release.md#physical-implementation) passed. See the [proofs and gate checks](docs/reviewer-start.md#how-did-i-check-the-hardware).
 
-I used AI for design, programming, testing, analysis, editing and review. Here’s [what the firmware authors knew](docs/reviewer-start.md#how-to-check-the-protocol-draws) before each draw.
+<a id="firmware-authors"></a>
+
+I used AI for design, programming, testing, analysis, editing and review. Fresh coding sessions wrote the trial firmware and the twelve sensor profiles. Here’s [what the firmware authors knew](docs/reviewer-start.md#how-to-check-the-protocol-draws) before each draw.
 
 - [Reviewer guide](docs/reviewer-start.md)
 - [Results and limits](docs/results.md)
