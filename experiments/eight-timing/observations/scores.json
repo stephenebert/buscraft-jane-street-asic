@@ -1,0 +1,2051 @@
+[
+  {
+    "corner": "fast",
+    "integrity": {
+      "drive_conflict_rows": 0,
+      "drive_overlap_rows": 0,
+      "trace_rows": 278
+    },
+    "passed": true,
+    "profile": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "backward frame omitted, late or unreleased",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "backward byte cf, expected ce",
+          "rejected": true
+        }
+      },
+      "observed": {
+        "backward_replies": [
+          {
+            "byte": 207,
+            "start_ns": "45002951.757"
+          },
+          {
+            "byte": 196,
+            "start_ns": "113335191.757"
+          },
+          {
+            "byte": 156,
+            "start_ns": "249999671.757"
+          }
+        ],
+        "decoded_forward_frames": 8,
+        "input_parser": "independent Manchester pin parser",
+        "unaddressed_query": "silent"
+      },
+      "outcome": "pass"
+    },
+    "role": "dali",
+    "timing": {
+      "changes": 48,
+      "exact": 48,
+      "landmarks": {
+        "reply": {
+          "bound_ps": 4162383097,
+          "budget_ps": 9166520000,
+          "first_ps": 4162351757,
+          "last_ps": 4162351757,
+          "late": 0,
+          "n": 3
+        }
+      },
+      "late": 0,
+      "max_error_ps": 0,
+      "min_error_ps": 0,
+      "min_margin_ps": 96,
+      "outside_window": [],
+      "primary": "reply"
+    }
+  },
+  {
+    "corner": "typ",
+    "integrity": {
+      "drive_conflict_rows": 0,
+      "drive_overlap_rows": 0,
+      "trace_rows": 278
+    },
+    "passed": true,
+    "profile": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "backward frame omitted, late or unreleased",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "backward byte cf, expected ce",
+          "rejected": true
+        }
+      },
+      "observed": {
+        "backward_replies": [
+          {
+            "byte": 207,
+            "start_ns": "45002952.825"
+          },
+          {
+            "byte": 196,
+            "start_ns": "113335192.825"
+          },
+          {
+            "byte": 156,
+            "start_ns": "249999672.825"
+          }
+        ],
+        "decoded_forward_frames": 8,
+        "input_parser": "independent Manchester pin parser",
+        "unaddressed_query": "silent"
+      },
+      "outcome": "pass"
+    },
+    "role": "dali",
+    "timing": {
+      "changes": 48,
+      "exact": 48,
+      "landmarks": {
+        "reply": {
+          "bound_ps": 4162384430,
+          "budget_ps": 9166520000,
+          "first_ps": 4162352825,
+          "last_ps": 4162352825,
+          "late": 0,
+          "n": 3
+        }
+      },
+      "late": 0,
+      "max_error_ps": 0,
+      "min_error_ps": 0,
+      "min_margin_ps": 165,
+      "outside_window": [],
+      "primary": "reply"
+    }
+  },
+  {
+    "corner": "slow",
+    "integrity": {
+      "drive_conflict_rows": 0,
+      "drive_overlap_rows": 0,
+      "trace_rows": 278
+    },
+    "passed": true,
+    "profile": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "backward frame omitted, late or unreleased",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "backward byte cf, expected ce",
+          "rejected": true
+        }
+      },
+      "observed": {
+        "backward_replies": [
+          {
+            "byte": 207,
+            "start_ns": "45002954.771"
+          },
+          {
+            "byte": 196,
+            "start_ns": "113335194.771"
+          },
+          {
+            "byte": 156,
+            "start_ns": "249999674.771"
+          }
+        ],
+        "decoded_forward_frames": 8,
+        "input_parser": "independent Manchester pin parser",
+        "unaddressed_query": "silent"
+      },
+      "outcome": "pass"
+    },
+    "role": "dali",
+    "timing": {
+      "changes": 48,
+      "exact": 24,
+      "landmarks": {
+        "reply": {
+          "bound_ps": 4162386788,
+          "budget_ps": 9166520000,
+          "first_ps": 4162354771,
+          "last_ps": 4162354771,
+          "late": 0,
+          "n": 3
+        }
+      },
+      "late": 0,
+      "max_error_ps": 0,
+      "min_error_ps": -10,
+      "min_margin_ps": 249,
+      "outside_window": [],
+      "primary": "reply"
+    }
+  },
+  {
+    "corner": "fast",
+    "integrity": {
+      "drive_conflict_rows": 0,
+      "drive_overlap_rows": 0,
+      "trace_rows": 302
+    },
+    "passed": true,
+    "profile": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "missing or mistimed first word",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "decoded block word 000000a1, expected 000000a0",
+          "rejected": true
+        }
+      },
+      "observed": {
+        "blocks": [
+          {
+            "block": 4,
+            "mode": "direct",
+            "start_ns": "3206630.881",
+            "word": 161
+          },
+          {
+            "block": 6,
+            "mode": "direct",
+            "start_ns": "16710690.881",
+            "word": 163
+          },
+          {
+            "block": 1,
+            "mode": "regular",
+            "start_ns": "28838550.881",
+            "word": 0
+          },
+          {
+            "block": 3,
+            "mode": "direct",
+            "start_ns": "42342630.881",
+            "word": 166
+          }
+        ],
+        "input_parser": "independent gap/field separation parser",
+        "response_parser": "independent sampled Manchester word"
+      },
+      "outcome": "pass"
+    },
+    "role": "t55xx",
+    "timing": {
+      "changes": 250,
+      "exact": 250,
+      "landmarks": {
+        "first_high": {
+          "bound_ps": 712342869,
+          "budget_ps": 2048000000,
+          "first_ps": 704430881,
+          "last_ps": 704570881,
+          "late": 0,
+          "n": 4
+        }
+      },
+      "late": 0,
+      "max_error_ps": 0,
+      "min_error_ps": 0,
+      "min_margin_ps": 81,
+      "outside_window": [],
+      "primary": "first_high"
+    }
+  },
+  {
+    "corner": "typ",
+    "integrity": {
+      "drive_conflict_rows": 0,
+      "drive_overlap_rows": 0,
+      "trace_rows": 302
+    },
+    "passed": true,
+    "profile": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "missing or mistimed first word",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "decoded block word 000000a1, expected 000000a0",
+          "rejected": true
+        }
+      },
+      "observed": {
+        "blocks": [
+          {
+            "block": 4,
+            "mode": "direct",
+            "start_ns": "3206631.879",
+            "word": 161
+          },
+          {
+            "block": 6,
+            "mode": "direct",
+            "start_ns": "16710691.879",
+            "word": 163
+          },
+          {
+            "block": 1,
+            "mode": "regular",
+            "start_ns": "28838551.879",
+            "word": 0
+          },
+          {
+            "block": 3,
+            "mode": "direct",
+            "start_ns": "42342631.879",
+            "word": 166
+          }
+        ],
+        "input_parser": "independent gap/field separation parser",
+        "response_parser": "independent sampled Manchester word"
+      },
+      "outcome": "pass"
+    },
+    "role": "t55xx",
+    "timing": {
+      "changes": 250,
+      "exact": 250,
+      "landmarks": {
+        "first_high": {
+          "bound_ps": 712344088,
+          "budget_ps": 2048000000,
+          "first_ps": 704431879,
+          "last_ps": 704571879,
+          "late": 0,
+          "n": 4
+        }
+      },
+      "late": 0,
+      "max_error_ps": 0,
+      "min_error_ps": 0,
+      "min_margin_ps": 160,
+      "outside_window": [],
+      "primary": "first_high"
+    }
+  },
+  {
+    "corner": "slow",
+    "integrity": {
+      "drive_conflict_rows": 0,
+      "drive_overlap_rows": 0,
+      "trace_rows": 302
+    },
+    "passed": true,
+    "profile": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "missing or mistimed first word",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "decoded block word 000000a1, expected 000000a0",
+          "rejected": true
+        }
+      },
+      "observed": {
+        "blocks": [
+          {
+            "block": 4,
+            "mode": "direct",
+            "start_ns": "3206633.674",
+            "word": 161
+          },
+          {
+            "block": 6,
+            "mode": "direct",
+            "start_ns": "16710693.674",
+            "word": 163
+          },
+          {
+            "block": 1,
+            "mode": "regular",
+            "start_ns": "28838553.674",
+            "word": 0
+          },
+          {
+            "block": 3,
+            "mode": "direct",
+            "start_ns": "42342633.674",
+            "word": 166
+          }
+        ],
+        "input_parser": "independent gap/field separation parser",
+        "response_parser": "independent sampled Manchester word"
+      },
+      "outcome": "pass"
+    },
+    "role": "t55xx",
+    "timing": {
+      "changes": 250,
+      "exact": 246,
+      "landmarks": {
+        "first_high": {
+          "bound_ps": 712346237,
+          "budget_ps": 2048000000,
+          "first_ps": 704433674,
+          "last_ps": 704573674,
+          "late": 0,
+          "n": 4
+        }
+      },
+      "late": 0,
+      "max_error_ps": 0,
+      "min_error_ps": -10,
+      "min_margin_ps": 203,
+      "outside_window": [],
+      "primary": "first_high"
+    }
+  },
+  {
+    "corner": "fast",
+    "integrity": {
+      "drive_conflict_rows": 0,
+      "drive_overlap_rows": 0,
+      "trace_rows": 321
+    },
+    "passed": true,
+    "profile": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "DO released or unstable at read 1, 10037680..10037900 ns",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "read 2 gave dummy=0 data=34, expected 0 and 35",
+          "rejected": true
+        }
+      },
+      "observed": {
+        "invalid_write_data_bits": 4,
+        "readback": [
+          26,
+          52,
+          52,
+          251
+        ],
+        "recovered": true,
+        "source": "pin-only 93xx46A transaction parser",
+        "transactions": 8
+      },
+      "outcome": "pass"
+    },
+    "role": "microwire",
+    "timing": {
+      "changes": 23,
+      "exact": 23,
+      "landmarks": {
+        "data": {
+          "bound_ps": 124025,
+          "budget_ps": 400000,
+          "first_ps": 94953,
+          "last_ps": 95036,
+          "late": 0,
+          "n": 15
+        },
+        "dummy_enable": {
+          "bound_ps": 223239,
+          "budget_ps": 400000,
+          "first_ps": 214191,
+          "last_ps": 214191,
+          "late": 0,
+          "n": 4
+        },
+        "release": {
+          "bound_ps": 103513,
+          "budget_ps": 300000,
+          "first_ps": 94312,
+          "last_ps": 94312,
+          "late": 0,
+          "n": 4
+        }
+      },
+      "late": 0,
+      "max_error_ps": 0,
+      "min_error_ps": 0,
+      "min_margin_ps": 115,
+      "outside_window": [],
+      "primary": "data"
+    }
+  },
+  {
+    "corner": "typ",
+    "integrity": {
+      "drive_conflict_rows": 0,
+      "drive_overlap_rows": 0,
+      "trace_rows": 321
+    },
+    "passed": true,
+    "profile": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "DO released or unstable at read 1, 10037680..10037900 ns",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "read 2 gave dummy=0 data=34, expected 0 and 35",
+          "rejected": true
+        }
+      },
+      "observed": {
+        "invalid_write_data_bits": 4,
+        "readback": [
+          26,
+          52,
+          52,
+          251
+        ],
+        "recovered": true,
+        "source": "pin-only 93xx46A transaction parser",
+        "transactions": 8
+      },
+      "outcome": "pass"
+    },
+    "role": "microwire",
+    "timing": {
+      "changes": 23,
+      "exact": 8,
+      "landmarks": {
+        "data": {
+          "bound_ps": 125929,
+          "budget_ps": 400000,
+          "first_ps": 96662,
+          "last_ps": 96844,
+          "late": 0,
+          "n": 15
+        },
+        "dummy_enable": {
+          "bound_ps": 224683,
+          "budget_ps": 400000,
+          "first_ps": 215500,
+          "last_ps": 215500,
+          "late": 0,
+          "n": 4
+        },
+        "release": {
+          "bound_ps": 105075,
+          "budget_ps": 300000,
+          "first_ps": 95639,
+          "last_ps": 95639,
+          "late": 0,
+          "n": 4
+        }
+      },
+      "late": 0,
+      "max_error_ps": 0,
+      "min_error_ps": -10,
+      "min_margin_ps": 187,
+      "outside_window": [],
+      "primary": "data"
+    }
+  },
+  {
+    "corner": "slow",
+    "integrity": {
+      "drive_conflict_rows": 0,
+      "drive_overlap_rows": 0,
+      "trace_rows": 321
+    },
+    "passed": true,
+    "profile": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "DO released or unstable at read 1, 10037680..10037900 ns",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "read 2 gave dummy=0 data=34, expected 0 and 35",
+          "rejected": true
+        }
+      },
+      "observed": {
+        "invalid_write_data_bits": 4,
+        "readback": [
+          26,
+          52,
+          52,
+          251
+        ],
+        "recovered": true,
+        "source": "pin-only 93xx46A transaction parser",
+        "transactions": 8
+      },
+      "outcome": "pass"
+    },
+    "role": "microwire",
+    "timing": {
+      "changes": 23,
+      "exact": 23,
+      "landmarks": {
+        "data": {
+          "bound_ps": 129200,
+          "budget_ps": 400000,
+          "first_ps": 99717,
+          "last_ps": 99918,
+          "late": 0,
+          "n": 15
+        },
+        "dummy_enable": {
+          "bound_ps": 227239,
+          "budget_ps": 400000,
+          "first_ps": 217804,
+          "last_ps": 217804,
+          "late": 0,
+          "n": 4
+        },
+        "release": {
+          "bound_ps": 107840,
+          "budget_ps": 300000,
+          "first_ps": 98065,
+          "last_ps": 98065,
+          "late": 0,
+          "n": 4
+        }
+      },
+      "late": 0,
+      "max_error_ps": 0,
+      "min_error_ps": 0,
+      "min_margin_ps": 274,
+      "outside_window": [],
+      "primary": "data"
+    }
+  },
+  {
+    "corner": "fast",
+    "integrity": {
+      "drive_conflict_rows": 0,
+      "drive_overlap_rows": 0,
+      "trace_rows": 1802
+    },
+    "passed": true,
+    "profile": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "expected target OK (1,0,0), got [(1, 0), (1, 0), (1, 0)]",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "RDBUFF returned ['0x2000013c', '0x2000018c', '0x2000018c', '0x2000035c']",
+          "rejected": true
+        }
+      },
+      "observed": {
+        "acks": [
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "none",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK"
+        ],
+        "buffered_words": [
+          536871228,
+          536871308,
+          536871308,
+          536871772
+        ],
+        "direct_ap_words": [
+          0,
+          536871228,
+          536871308,
+          536871308
+        ],
+        "invalid_write_kept_previous": true
+      },
+      "outcome": "pass"
+    },
+    "role": "swd",
+    "timing": {
+      "changes": 117,
+      "exact": 117,
+      "landmarks": {
+        "ack_data": {
+          "bound_ps": 322869,
+          "budget_ps": 920000,
+          "first_ps": 310434,
+          "last_ps": 310434,
+          "late": 0,
+          "n": 10
+        },
+        "ack_enable": {
+          "bound_ps": 342938,
+          "budget_ps": 920000,
+          "first_ps": 330487,
+          "last_ps": 330487,
+          "late": 0,
+          "n": 14
+        },
+        "data": {
+          "bound_ps": 82869,
+          "budget_ps": 920000,
+          "first_ps": 70434,
+          "last_ps": 70454,
+          "late": 0,
+          "n": 79
+        },
+        "release": {
+          "bound_ps": 262938,
+          "budget_ps": 1900000,
+          "first_ps": 250537,
+          "last_ps": 250537,
+          "late": 0,
+          "n": 14
+        }
+      },
+      "late": 0,
+      "max_error_ps": 0,
+      "min_error_ps": 0,
+      "min_margin_ps": 81,
+      "outside_window": [],
+      "primary": "data"
+    }
+  },
+  {
+    "corner": "typ",
+    "integrity": {
+      "drive_conflict_rows": 0,
+      "drive_overlap_rows": 0,
+      "trace_rows": 1802
+    },
+    "passed": true,
+    "profile": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "expected target OK (1,0,0), got [(1, 0), (1, 0), (1, 0)]",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "RDBUFF returned ['0x2000013c', '0x2000018c', '0x2000018c', '0x2000035c']",
+          "rejected": true
+        }
+      },
+      "observed": {
+        "acks": [
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "none",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK"
+        ],
+        "buffered_words": [
+          536871228,
+          536871308,
+          536871308,
+          536871772
+        ],
+        "direct_ap_words": [
+          0,
+          536871228,
+          536871308,
+          536871308
+        ],
+        "invalid_write_kept_previous": true
+      },
+      "outcome": "pass"
+    },
+    "role": "swd",
+    "timing": {
+      "changes": 117,
+      "exact": 117,
+      "landmarks": {
+        "ack_data": {
+          "bound_ps": 324088,
+          "budget_ps": 920000,
+          "first_ps": 311432,
+          "last_ps": 311432,
+          "late": 0,
+          "n": 10
+        },
+        "ack_enable": {
+          "bound_ps": 344197,
+          "budget_ps": 920000,
+          "first_ps": 331516,
+          "last_ps": 331516,
+          "late": 0,
+          "n": 14
+        },
+        "data": {
+          "bound_ps": 84088,
+          "budget_ps": 920000,
+          "first_ps": 71432,
+          "last_ps": 71452,
+          "late": 0,
+          "n": 79
+        },
+        "release": {
+          "bound_ps": 264197,
+          "budget_ps": 1900000,
+          "first_ps": 251556,
+          "last_ps": 251556,
+          "late": 0,
+          "n": 14
+        }
+      },
+      "late": 0,
+      "max_error_ps": 0,
+      "min_error_ps": 0,
+      "min_margin_ps": 160,
+      "outside_window": [],
+      "primary": "data"
+    }
+  },
+  {
+    "corner": "slow",
+    "integrity": {
+      "drive_conflict_rows": 0,
+      "drive_overlap_rows": 0,
+      "trace_rows": 1802
+    },
+    "passed": true,
+    "profile": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "expected target OK (1,0,0), got [(1, 0), (1, 0), (1, 0)]",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "RDBUFF returned ['0x2000013c', '0x2000018c', '0x2000018c', '0x2000035c']",
+          "rejected": true
+        }
+      },
+      "observed": {
+        "acks": [
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "none",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK",
+          "OK"
+        ],
+        "buffered_words": [
+          536871228,
+          536871308,
+          536871308,
+          536871772
+        ],
+        "direct_ap_words": [
+          0,
+          536871228,
+          536871308,
+          536871308
+        ],
+        "invalid_write_kept_previous": true
+      },
+      "outcome": "pass"
+    },
+    "role": "swd",
+    "timing": {
+      "changes": 117,
+      "exact": 103,
+      "landmarks": {
+        "ack_data": {
+          "bound_ps": 326237,
+          "budget_ps": 920000,
+          "first_ps": 313227,
+          "last_ps": 313227,
+          "late": 0,
+          "n": 10
+        },
+        "ack_enable": {
+          "bound_ps": 346432,
+          "budget_ps": 920000,
+          "first_ps": 333382,
+          "last_ps": 333382,
+          "late": 0,
+          "n": 14
+        },
+        "data": {
+          "bound_ps": 86237,
+          "budget_ps": 920000,
+          "first_ps": 73227,
+          "last_ps": 73298,
+          "late": 0,
+          "n": 79
+        },
+        "release": {
+          "bound_ps": 266432,
+          "budget_ps": 1900000,
+          "first_ps": 253472,
+          "last_ps": 253472,
+          "late": 0,
+          "n": 14
+        }
+      },
+      "late": 0,
+      "max_error_ps": 0,
+      "min_error_ps": -10,
+      "min_margin_ps": 203,
+      "outside_window": [],
+      "primary": "data"
+    }
+  },
+  {
+    "corner": "fast",
+    "integrity": {
+      "drive_conflict_rows": 0,
+      "drive_overlap_rows": 0,
+      "trace_rows": 1354
+    },
+    "passed": true,
+    "profile": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "expected one presence pulse after reset at 488080 ns, got []",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "scratchpad 1 yielded 5005bc007fff0c109e",
+          "rejected": true
+        }
+      },
+      "observed": {
+        "invalid_write_kept_previous": true,
+        "presence_pulses": 8,
+        "scratchpads": [
+          "5005bc007fff0c109e",
+          "500529007fff0c10c4",
+          "500529007fff0c10c4",
+          "50058d007fff0c1044"
+        ]
+      },
+      "outcome": "pass"
+    },
+    "role": "onewire_link",
+    "timing": {
+      "changes": 360,
+      "exact": 360,
+      "landmarks": {
+        "presence": {
+          "bound_ps": 30103097,
+          "budget_ps": 60000000,
+          "first_ps": 30092888,
+          "last_ps": 30092888,
+          "late": 0,
+          "n": 8
+        },
+        "presence_width": {
+          "bound_ps": 120032678,
+          "budget_ps": 240000000,
+          "first_ps": 120020069,
+          "last_ps": 120020069,
+          "late": 0,
+          "n": 8
+        },
+        "read_release": {
+          "bound_ps": 40143097,
+          "budget_ps": 69000000,
+          "first_ps": 40132957,
+          "last_ps": 40132957,
+          "late": 0,
+          "n": 172
+        },
+        "read_zero": {
+          "bound_ps": 7123097,
+          "budget_ps": 14000000,
+          "first_ps": 7112888,
+          "last_ps": 7112888,
+          "late": 0,
+          "n": 172
+        }
+      },
+      "late": 0,
+      "max_error_ps": 0,
+      "min_error_ps": 0,
+      "min_margin_ps": 96,
+      "outside_window": [],
+      "primary": "read_zero"
+    }
+  },
+  {
+    "corner": "typ",
+    "integrity": {
+      "drive_conflict_rows": 0,
+      "drive_overlap_rows": 0,
+      "trace_rows": 1354
+    },
+    "passed": true,
+    "profile": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "expected one presence pulse after reset at 488080 ns, got []",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "scratchpad 1 yielded 5005bc007fff0c109e",
+          "rejected": true
+        }
+      },
+      "observed": {
+        "invalid_write_kept_previous": true,
+        "presence_pulses": 8,
+        "scratchpads": [
+          "5005bc007fff0c109e",
+          "500529007fff0c10c4",
+          "500529007fff0c10c4",
+          "50058d007fff0c1044"
+        ]
+      },
+      "outcome": "pass"
+    },
+    "role": "onewire_link",
+    "timing": {
+      "changes": 360,
+      "exact": 360,
+      "landmarks": {
+        "presence": {
+          "bound_ps": 30104430,
+          "budget_ps": 60000000,
+          "first_ps": 30093956,
+          "last_ps": 30093956,
+          "late": 0,
+          "n": 8
+        },
+        "presence_width": {
+          "bound_ps": 120033867,
+          "budget_ps": 240000000,
+          "first_ps": 120020130,
+          "last_ps": 120020130,
+          "late": 0,
+          "n": 8
+        },
+        "read_release": {
+          "bound_ps": 40144430,
+          "budget_ps": 69000000,
+          "first_ps": 40134086,
+          "last_ps": 40134086,
+          "late": 0,
+          "n": 172
+        },
+        "read_zero": {
+          "bound_ps": 7124430,
+          "budget_ps": 14000000,
+          "first_ps": 7113956,
+          "last_ps": 7113956,
+          "late": 0,
+          "n": 172
+        }
+      },
+      "late": 0,
+      "max_error_ps": 0,
+      "min_error_ps": 0,
+      "min_margin_ps": 165,
+      "outside_window": [],
+      "primary": "read_zero"
+    }
+  },
+  {
+    "corner": "slow",
+    "integrity": {
+      "drive_conflict_rows": 0,
+      "drive_overlap_rows": 0,
+      "trace_rows": 1354
+    },
+    "passed": true,
+    "profile": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "expected one presence pulse after reset at 488080 ns, got []",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "scratchpad 1 yielded 5005bc007fff0c109e",
+          "rejected": true
+        }
+      },
+      "observed": {
+        "invalid_write_kept_previous": true,
+        "presence_pulses": 8,
+        "scratchpads": [
+          "5005bc007fff0c109e",
+          "500529007fff0c10c4",
+          "500529007fff0c10c4",
+          "50058d007fff0c1044"
+        ]
+      },
+      "outcome": "pass"
+    },
+    "role": "onewire_link",
+    "timing": {
+      "changes": 360,
+      "exact": 180,
+      "landmarks": {
+        "presence": {
+          "bound_ps": 30106788,
+          "budget_ps": 60000000,
+          "first_ps": 30095902,
+          "last_ps": 30095902,
+          "late": 0,
+          "n": 8
+        },
+        "presence_width": {
+          "bound_ps": 120035969,
+          "budget_ps": 240000000,
+          "first_ps": 120020200,
+          "last_ps": 120020200,
+          "late": 0,
+          "n": 8
+        },
+        "read_release": {
+          "bound_ps": 40146788,
+          "budget_ps": 69000000,
+          "first_ps": 40136102,
+          "last_ps": 40136102,
+          "late": 0,
+          "n": 172
+        },
+        "read_zero": {
+          "bound_ps": 7126788,
+          "budget_ps": 14000000,
+          "first_ps": 7115902,
+          "last_ps": 7115902,
+          "late": 0,
+          "n": 172
+        }
+      },
+      "late": 0,
+      "max_error_ps": 0,
+      "min_error_ps": -10,
+      "min_margin_ps": 249,
+      "outside_window": [],
+      "primary": "read_zero"
+    }
+  },
+  {
+    "corner": "fast",
+    "integrity": {
+      "drive_conflict_rows": 0,
+      "drive_overlap_rows": 0,
+      "trace_rows": 508
+    },
+    "passed": true,
+    "profile": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "expected 3 reports, observed []",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "reported {'ns': Fraction(318236473, 500), 'value': 28}, expected {'first_ns': 633880, 'last_ns': 670800, 'value': 29}",
+          "rejected": true
+        }
+      },
+      "observed": {
+        "reports": [
+          {
+            "ns": "636472.946",
+            "value": 28
+          },
+          {
+            "ns": "1316472.946",
+            "value": 53
+          },
+          {
+            "ns": "2676472.946",
+            "value": 25
+          }
+        ],
+        "wire_fields": [
+          {
+            "closing_marker": true,
+            "even_parity_ok": [
+              true,
+              true,
+              true
+            ],
+            "fields": [
+              28,
+              14,
+              6,
+              7,
+              12,
+              26
+            ]
+          },
+          {
+            "closing_marker": true,
+            "even_parity_ok": [
+              true,
+              true,
+              true
+            ],
+            "fields": [
+              53,
+              14,
+              6,
+              7,
+              12,
+              26
+            ]
+          },
+          {
+            "closing_marker": true,
+            "even_parity_ok": [
+              false,
+              true,
+              true
+            ],
+            "fields": [
+              21,
+              14,
+              6,
+              7,
+              12,
+              26
+            ]
+          },
+          {
+            "closing_marker": true,
+            "even_parity_ok": [
+              true,
+              true,
+              true
+            ],
+            "fields": [
+              25,
+              14,
+              6,
+              7,
+              12,
+              26
+            ]
+          }
+        ]
+      },
+      "outcome": "pass"
+    },
+    "role": "dcf77",
+    "timing": {
+      "changes": 18,
+      "exact": 18,
+      "landmarks": {
+        "report": {
+          "bound_ps": 2644092,
+          "budget_ps": 36920000,
+          "first_ps": 2592946,
+          "last_ps": 2592946,
+          "late": 0,
+          "n": 3
+        }
+      },
+      "late": 0,
+      "max_error_ps": 0,
+      "min_error_ps": 0,
+      "min_margin_ps": 135,
+      "outside_window": [],
+      "primary": "report"
+    }
+  },
+  {
+    "corner": "typ",
+    "integrity": {
+      "drive_conflict_rows": 0,
+      "drive_overlap_rows": 0,
+      "trace_rows": 508
+    },
+    "passed": true,
+    "profile": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "expected 3 reports, observed []",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "reported {'ns': Fraction(159118619, 250), 'value': 28}, expected {'first_ns': 633880, 'last_ns': 670800, 'value': 29}",
+          "rejected": true
+        }
+      },
+      "observed": {
+        "reports": [
+          {
+            "ns": "636474.476",
+            "value": 28
+          },
+          {
+            "ns": "1316474.476",
+            "value": 53
+          },
+          {
+            "ns": "2676474.476",
+            "value": 25
+          }
+        ],
+        "wire_fields": [
+          {
+            "closing_marker": true,
+            "even_parity_ok": [
+              true,
+              true,
+              true
+            ],
+            "fields": [
+              28,
+              14,
+              6,
+              7,
+              12,
+              26
+            ]
+          },
+          {
+            "closing_marker": true,
+            "even_parity_ok": [
+              true,
+              true,
+              true
+            ],
+            "fields": [
+              53,
+              14,
+              6,
+              7,
+              12,
+              26
+            ]
+          },
+          {
+            "closing_marker": true,
+            "even_parity_ok": [
+              false,
+              true,
+              true
+            ],
+            "fields": [
+              21,
+              14,
+              6,
+              7,
+              12,
+              26
+            ]
+          },
+          {
+            "closing_marker": true,
+            "even_parity_ok": [
+              true,
+              true,
+              true
+            ],
+            "fields": [
+              25,
+              14,
+              6,
+              7,
+              12,
+              26
+            ]
+          }
+        ]
+      },
+      "outcome": "pass"
+    },
+    "role": "dcf77",
+    "timing": {
+      "changes": 18,
+      "exact": 0,
+      "landmarks": {
+        "report": {
+          "bound_ps": 2646037,
+          "budget_ps": 36920000,
+          "first_ps": 2594476,
+          "last_ps": 2594476,
+          "late": 0,
+          "n": 3
+        }
+      },
+      "late": 0,
+      "max_error_ps": -10,
+      "min_error_ps": -10,
+      "min_margin_ps": 176,
+      "outside_window": [],
+      "primary": "report"
+    }
+  },
+  {
+    "corner": "slow",
+    "integrity": {
+      "drive_conflict_rows": 0,
+      "drive_overlap_rows": 0,
+      "trace_rows": 508
+    },
+    "passed": true,
+    "profile": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "expected 3 reports, observed []",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "reported {'ns': Fraction(636477013, 1000), 'value': 28}, expected {'first_ns': 633880, 'last_ns': 670800, 'value': 29}",
+          "rejected": true
+        }
+      },
+      "observed": {
+        "reports": [
+          {
+            "ns": "636477.013",
+            "value": 28
+          },
+          {
+            "ns": "1316477.013",
+            "value": 53
+          },
+          {
+            "ns": "2676477.013",
+            "value": 25
+          }
+        ],
+        "wire_fields": [
+          {
+            "closing_marker": true,
+            "even_parity_ok": [
+              true,
+              true,
+              true
+            ],
+            "fields": [
+              28,
+              14,
+              6,
+              7,
+              12,
+              26
+            ]
+          },
+          {
+            "closing_marker": true,
+            "even_parity_ok": [
+              true,
+              true,
+              true
+            ],
+            "fields": [
+              53,
+              14,
+              6,
+              7,
+              12,
+              26
+            ]
+          },
+          {
+            "closing_marker": true,
+            "even_parity_ok": [
+              false,
+              true,
+              true
+            ],
+            "fields": [
+              21,
+              14,
+              6,
+              7,
+              12,
+              26
+            ]
+          },
+          {
+            "closing_marker": true,
+            "even_parity_ok": [
+              true,
+              true,
+              true
+            ],
+            "fields": [
+              25,
+              14,
+              6,
+              7,
+              12,
+              26
+            ]
+          }
+        ]
+      },
+      "outcome": "pass"
+    },
+    "role": "dcf77",
+    "timing": {
+      "changes": 18,
+      "exact": 18,
+      "landmarks": {
+        "report": {
+          "bound_ps": 2649337,
+          "budget_ps": 36920000,
+          "first_ps": 2597013,
+          "last_ps": 2597013,
+          "late": 0,
+          "n": 3
+        }
+      },
+      "late": 0,
+      "max_error_ps": 0,
+      "min_error_ps": 0,
+      "min_margin_ps": 317,
+      "outside_window": [],
+      "primary": "report"
+    }
+  },
+  {
+    "corner": "fast",
+    "integrity": {
+      "drive_conflict_rows": 0,
+      "drive_overlap_rows": 0,
+      "trace_rows": 130
+    },
+    "passed": true,
+    "profile": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "expected 3 reports, observed []",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "reported {'ns': Fraction(1164633131, 1000), 'value': 14}, expected {'first_ns': 1164200, 'last_ns': 1531680, 'value': 15}",
+          "rejected": true
+        }
+      },
+      "observed": {
+        "reports": [
+          {
+            "ns": "1164633.131",
+            "value": 14
+          },
+          {
+            "ns": "2704633.131",
+            "value": 101
+          },
+          {
+            "ns": "5784633.131",
+            "value": 89
+          }
+        ],
+        "wire_fields": [
+          {
+            "address": 18,
+            "command": 14,
+            "mode": 0,
+            "toggle": 0
+          },
+          {
+            "address": 18,
+            "command": 101,
+            "mode": 0,
+            "toggle": 0
+          },
+          {
+            "leader_only": true
+          },
+          {
+            "address": 18,
+            "command": 89,
+            "mode": 0,
+            "toggle": 0
+          }
+        ]
+      },
+      "outcome": "pass"
+    },
+    "role": "ir_rc6",
+    "timing": {
+      "changes": 20,
+      "exact": 20,
+      "landmarks": {
+        "report": {
+          "bound_ps": 444092,
+          "budget_ps": 367480000,
+          "first_ps": 433131,
+          "last_ps": 433131,
+          "late": 0,
+          "n": 3
+        }
+      },
+      "late": 0,
+      "max_error_ps": 0,
+      "min_error_ps": 0,
+      "min_margin_ps": 135,
+      "outside_window": [],
+      "primary": "report"
+    }
+  },
+  {
+    "corner": "typ",
+    "integrity": {
+      "drive_conflict_rows": 0,
+      "drive_overlap_rows": 0,
+      "trace_rows": 130
+    },
+    "passed": true,
+    "profile": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "expected 3 reports, observed []",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "reported {'ns': Fraction(1164634661, 1000), 'value': 14}, expected {'first_ns': 1164200, 'last_ns': 1531680, 'value': 15}",
+          "rejected": true
+        }
+      },
+      "observed": {
+        "reports": [
+          {
+            "ns": "1164634.661",
+            "value": 14
+          },
+          {
+            "ns": "2704634.661",
+            "value": 101
+          },
+          {
+            "ns": "5784634.661",
+            "value": 89
+          }
+        ],
+        "wire_fields": [
+          {
+            "address": 18,
+            "command": 14,
+            "mode": 0,
+            "toggle": 0
+          },
+          {
+            "address": 18,
+            "command": 101,
+            "mode": 0,
+            "toggle": 0
+          },
+          {
+            "leader_only": true
+          },
+          {
+            "address": 18,
+            "command": 89,
+            "mode": 0,
+            "toggle": 0
+          }
+        ]
+      },
+      "outcome": "pass"
+    },
+    "role": "ir_rc6",
+    "timing": {
+      "changes": 20,
+      "exact": 0,
+      "landmarks": {
+        "report": {
+          "bound_ps": 446037,
+          "budget_ps": 367480000,
+          "first_ps": 434661,
+          "last_ps": 434661,
+          "late": 0,
+          "n": 3
+        }
+      },
+      "late": 0,
+      "max_error_ps": -10,
+      "min_error_ps": -10,
+      "min_margin_ps": 176,
+      "outside_window": [],
+      "primary": "report"
+    }
+  },
+  {
+    "corner": "slow",
+    "integrity": {
+      "drive_conflict_rows": 0,
+      "drive_overlap_rows": 0,
+      "trace_rows": 130
+    },
+    "passed": true,
+    "profile": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "expected 3 reports, observed []",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "reported {'ns': Fraction(582318599, 500), 'value': 14}, expected {'first_ns': 1164200, 'last_ns': 1531680, 'value': 15}",
+          "rejected": true
+        }
+      },
+      "observed": {
+        "reports": [
+          {
+            "ns": "1164637.198",
+            "value": 14
+          },
+          {
+            "ns": "2704637.198",
+            "value": 101
+          },
+          {
+            "ns": "5784637.198",
+            "value": 89
+          }
+        ],
+        "wire_fields": [
+          {
+            "address": 18,
+            "command": 14,
+            "mode": 0,
+            "toggle": 0
+          },
+          {
+            "address": 18,
+            "command": 101,
+            "mode": 0,
+            "toggle": 0
+          },
+          {
+            "leader_only": true
+          },
+          {
+            "address": 18,
+            "command": 89,
+            "mode": 0,
+            "toggle": 0
+          }
+        ]
+      },
+      "outcome": "pass"
+    },
+    "role": "ir_rc6",
+    "timing": {
+      "changes": 20,
+      "exact": 20,
+      "landmarks": {
+        "report": {
+          "bound_ps": 449337,
+          "budget_ps": 367480000,
+          "first_ps": 437198,
+          "last_ps": 437198,
+          "late": 0,
+          "n": 3
+        }
+      },
+      "late": 0,
+      "max_error_ps": 0,
+      "min_error_ps": 0,
+      "min_margin_ps": 317,
+      "outside_window": [],
+      "primary": "report"
+    }
+  },
+  {
+    "corner": "fast",
+    "integrity": {
+      "drive_conflict_rows": 0,
+      "drive_overlap_rows": 0,
+      "trace_rows": 278
+    },
+    "passed": true,
+    "profile": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "expected 3 reports, observed []",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "reported {'ns': Fraction(63589723, 50), 'value': 167}, expected {'first_ns': 1271480, 'last_ns': 1500400, 'value': 166}",
+          "rejected": true
+        }
+      },
+      "observed": {
+        "reports": [
+          {
+            "ns": "1271794.46",
+            "value": 167
+          },
+          {
+            "ns": "2781794.46",
+            "value": 159
+          },
+          {
+            "ns": "5854274.46",
+            "value": 221
+          }
+        ],
+        "wire_fields": [
+          {
+            "bytes": [
+              1,
+              167,
+              0,
+              225,
+              137
+            ],
+            "checksum_ok": true
+          },
+          {
+            "bytes": [
+              1,
+              159,
+              0,
+              225,
+              129
+            ],
+            "checksum_ok": true
+          },
+          {
+            "host_only": true
+          },
+          {
+            "bytes": [
+              1,
+              221,
+              0,
+              225,
+              191
+            ],
+            "checksum_ok": true
+          }
+        ]
+      },
+      "outcome": "pass"
+    },
+    "role": "am230x",
+    "timing": {
+      "changes": 16,
+      "exact": 16,
+      "landmarks": {
+        "report": {
+          "bound_ps": 344092,
+          "budget_ps": 165920000,
+          "first_ps": 294460,
+          "last_ps": 314460,
+          "late": 0,
+          "n": 3
+        }
+      },
+      "late": 0,
+      "max_error_ps": 0,
+      "min_error_ps": 0,
+      "min_margin_ps": 135,
+      "outside_window": [],
+      "primary": "report"
+    }
+  },
+  {
+    "corner": "typ",
+    "integrity": {
+      "drive_conflict_rows": 0,
+      "drive_overlap_rows": 0,
+      "trace_rows": 278
+    },
+    "passed": true,
+    "profile": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "expected 3 reports, observed []",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "reported {'ns': Fraction(127179599, 100), 'value': 167}, expected {'first_ns': 1271480, 'last_ns': 1500400, 'value': 166}",
+          "rejected": true
+        }
+      },
+      "observed": {
+        "reports": [
+          {
+            "ns": "1271795.99",
+            "value": 167
+          },
+          {
+            "ns": "2781795.99",
+            "value": 159
+          },
+          {
+            "ns": "5854275.99",
+            "value": 221
+          }
+        ],
+        "wire_fields": [
+          {
+            "bytes": [
+              1,
+              167,
+              0,
+              225,
+              137
+            ],
+            "checksum_ok": true
+          },
+          {
+            "bytes": [
+              1,
+              159,
+              0,
+              225,
+              129
+            ],
+            "checksum_ok": true
+          },
+          {
+            "host_only": true
+          },
+          {
+            "bytes": [
+              1,
+              221,
+              0,
+              225,
+              191
+            ],
+            "checksum_ok": true
+          }
+        ]
+      },
+      "outcome": "pass"
+    },
+    "role": "am230x",
+    "timing": {
+      "changes": 16,
+      "exact": 0,
+      "landmarks": {
+        "report": {
+          "bound_ps": 346037,
+          "budget_ps": 165920000,
+          "first_ps": 295990,
+          "last_ps": 315990,
+          "late": 0,
+          "n": 3
+        }
+      },
+      "late": 0,
+      "max_error_ps": -10,
+      "min_error_ps": -10,
+      "min_margin_ps": 176,
+      "outside_window": [],
+      "primary": "report"
+    }
+  },
+  {
+    "corner": "slow",
+    "integrity": {
+      "drive_conflict_rows": 0,
+      "drive_overlap_rows": 0,
+      "trace_rows": 278
+    },
+    "passed": true,
+    "profile": {
+      "controls": {
+        "all_dut_replies_removed": {
+          "reason": "expected 3 reports, observed []",
+          "rejected": true
+        },
+        "changed_expected_data": {
+          "reason": "reported {'ns': Fraction(1271798527, 1000), 'value': 167}, expected {'first_ns': 1271480, 'last_ns': 1500400, 'value': 166}",
+          "rejected": true
+        }
+      },
+      "observed": {
+        "reports": [
+          {
+            "ns": "1271798.527",
+            "value": 167
+          },
+          {
+            "ns": "2781798.527",
+            "value": 159
+          },
+          {
+            "ns": "5854278.527",
+            "value": 221
+          }
+        ],
+        "wire_fields": [
+          {
+            "bytes": [
+              1,
+              167,
+              0,
+              225,
+              137
+            ],
+            "checksum_ok": true
+          },
+          {
+            "bytes": [
+              1,
+              159,
+              0,
+              225,
+              129
+            ],
+            "checksum_ok": true
+          },
+          {
+            "host_only": true
+          },
+          {
+            "bytes": [
+              1,
+              221,
+              0,
+              225,
+              191
+            ],
+            "checksum_ok": true
+          }
+        ]
+      },
+      "outcome": "pass"
+    },
+    "role": "am230x",
+    "timing": {
+      "changes": 16,
+      "exact": 16,
+      "landmarks": {
+        "report": {
+          "bound_ps": 349337,
+          "budget_ps": 165920000,
+          "first_ps": 298527,
+          "last_ps": 318527,
+          "late": 0,
+          "n": 3
+        }
+      },
+      "late": 0,
+      "max_error_ps": 0,
+      "min_error_ps": 0,
+      "min_margin_ps": 317,
+      "outside_window": [],
+      "primary": "report"
+    }
+  }
+]

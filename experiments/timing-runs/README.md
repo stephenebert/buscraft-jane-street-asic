@@ -49,6 +49,8 @@ The [reader phase sweep](../reader-phase/) also uses the guarded bench.
 Its three timed runs vary when the reader launches an edge. They are
 separate from the 15 observations above.
 
+I also checked the clock wire in all 24 runs of the [eight original programs](../eight-timing/observations/). That draw used a separate set of inputs. The saved traces include the final quiet interval after the DALI reply.
+
 The assignment and SPI comparisons predate that guard. They have their own
 paired controls and independent timing predictions. The new [JTAG and
 Microwire study](../pin-deadlines/) used a separate 1 ns annotation scope.
