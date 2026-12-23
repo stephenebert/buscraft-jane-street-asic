@@ -1,6 +1,6 @@
 # Buscraft documentation
 
-[Try a fault offline](../README.md#try-it) · [HX711 replay](reviewer-start.md#one-minute-hx711-replay) · [Judging criteria](judges-brief.md#judging-criteria)
+[Try a fault offline](../README.md#try-it) | [HX711 replay](reviewer-start.md#one-minute-hx711-replay) | [Judging criteria](judges-brief.md#judging-criteria)
 
 | Question | Where to look |
 |---|---|

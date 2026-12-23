@@ -2,7 +2,7 @@
 
 ## Get the review package
 
-On `main`, [check all three archives](../evidence/README.md#check-the-recordings) from a checkout or download [linux-evidence.zip](../evidence/linux-evidence.zip?raw=true) to see the [first read after reconnection](../evidence/README.md#reconnecting-the-sensor). The earlier review tag predates these tests.
+On `main`, [check all three archives](../evidence/README.md#check-the-recordings) from a checkout or download [linux-evidence.zip](../demo/linux-evidence.zip?raw=true) to see the [first read after reconnection](../evidence/README.md#reconnecting-the-sensor). The earlier review tag predates these tests.
 
 For the tagged review package, look for `Buscraft-quick-review.zip` under **Assets** in [this repository’s releases](https://github.com/stephenebert/buscraft-jane-street-asic/releases). Extract it, open `Buscraft-playground.html` in a browser and click **Flip bit 7** to see the alarm. If a link in an older README takes you to a missing page, use the [links for the archived kits](#links-for-the-archived-kits).
 

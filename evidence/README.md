@@ -2,7 +2,7 @@
 
 I set the simulated DS1621 to 28 °C and disconnected both I²C wires for one refresh. Linux reported 0 °C. I reconnected the wires and read again. Still zero. Had the sensor even been asked?
 
-[Linux recordings](linux-evidence.zip?raw=true) · [Four replies](#four-replies) · [Twelve programs](#twelve-programs) · [Check all three archives](#check-the-recordings)
+[Linux recordings](../demo/linux-evidence.zip?raw=true) | [Four replies](#four-replies) | [Twelve programs](#twelve-programs) | [Check all three archives](#check-the-recordings)
 
 ## Reconnecting the sensor
 
@@ -22,7 +22,7 @@ The count didn't move. The driver had cached the zero. Nine seconds later the ne
 | LM77 | 32 °C | 0 °C | 0 °C | 0 | 32 °C |
 | LM77 with local change | 32 °C | `ENXIO` | 32 °C | 1,170 | 32 °C |
 
-[Download the Linux recordings](linux-evidence.zip?raw=true), extract the ZIP and open `linux-evidence/demo/index.html`. Select **Reconnect**, then **Local patch**. Try **Genuine 0 °C** and look for the two `00` bytes. The links under the waveform lead to the guest console, pins and firmware.
+[Download the Linux recordings](../demo/linux-evidence.zip?raw=true), extract the ZIP and open `linux-evidence/demo/index.html`. Select **Reconnect**, then **Local patch**. Try **Genuine 0 °C** and look for the two `00` bytes. The links under the waveform lead to the guest console, pins and firmware.
 
 Linux ran in ARM64 QEMU. Its `i2c-gpio` controller drove the simulated wires. The stock DS1621 and LM77 drivers made 16 and 24 unanswered address attempts respectively. Both the sensor and its checker were on the far side of the break, so the checker saw none of them. I issued the retry as soon as the previous call returned. The nine seconds are guest time.
 
@@ -41,7 +41,7 @@ For [DS1621 reads 6 and 8 in the paper](../docs/reviewer-start.md#two-drivers-re
 
 Open `linux-evidence/demo/drivers.html`. Switch between the two errors for LM63, then try AD7414. The AD7414 kept the last good reading. The sample includes the two drivers I already knew about.
 
-With local changes each of the six returned the selected error on the failed read. I compared two error codes on two chip models for each driver. All 24 failed reads changed and the other 240 paired reads agreed. These are experimental changes. The [Linux archive](linux-evidence.zip?raw=true) includes all six driver sources and diffs, the guest logs and the adapter code.
+With local changes each of the six returned the selected error on the failed read. I compared two error codes on two chip models for each driver. All 24 failed reads changed and the other 240 paired reads agreed. These are experimental changes. The [Linux archive](../demo/linux-evidence.zip?raw=true) includes all six driver sources and diffs, the guest logs and the adapter code.
 
 [Could the second engine tell which driver I was running?](../experiments/which-driver/) The next register gave away two fixes. The other four left the simulated wires unchanged.
 

@@ -1,6 +1,6 @@
 # Review Buscraft
 
-[Judging criteria](judges-brief.md#judging-criteria) · [Source map](repository-guide.md)
+[Judging criteria](judges-brief.md#judging-criteria) | [Source map](repository-guide.md)
 
 On `main`, [one command](../README.md#check-the-recordings) checks the [disconnected sensor and 27 drivers](../evidence/README.md), [four simultaneous replies](../evidence/README.md#four-replies) and [twelve programs for one engine](../evidence/README.md#twelve-programs). The recordings come with the checkout.
 

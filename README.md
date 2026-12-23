@@ -2,9 +2,9 @@
 
 **A four-engine ASIC for emulating peripherals and testing device drivers**
 
-Stephen Ebert · Jane Street Protocol Emulator ASIC Competition
+Stephen Ebert, Jane Street Protocol Emulator ASIC Competition
 
-[Judging criteria](docs/judges-brief.md#judging-criteria) · [Source map](docs/repository-guide.md)
+[Judging criteria](docs/judges-brief.md#judging-criteria) | [Source map](docs/repository-guide.md)
 
 One Buscraft engine played a DS1621 temperature sensor for Linux. I set it to 28 °C and disconnected both simulated I²C wires for one read. Linux reported 0 °C. **I reconnected the wires and got 0 °C again.**
 
@@ -26,7 +26,7 @@ PASS  Linux, four concurrent replies and twelve single-engine programs.
 
 If you run one thing, run that. Everything below is optional.
 
-[Try a fault in your browser](#try-it) · [Run a fresh RTL simulation](#run-the-modbus-example) · [Check the design](#check-the-design)
+[Try a fault in your browser](#try-it) | [Run a fresh RTL simulation](#run-the-modbus-example) | [Check the design](#check-the-design)
 
 ## One layout, different programs
 
@@ -61,7 +61,7 @@ python3 -B experiments/pin-deadlines/verify.py
 
 ## Try it
 
-**Reconnect the thermometer.** Extract [linux-evidence.zip](evidence/linux-evidence.zip?raw=true) and open `linux-evidence/demo/index.html` locally. Select **Reconnect**, then **Local patch**. Try **Genuine 0 °C** to see the two zero bytes on the wire. Open `linux-evidence/demo/drivers.html` for the 27-driver test.
+**Reconnect the thermometer.** Extract [linux-evidence.zip](demo/linux-evidence.zip?raw=true) and open `linux-evidence/demo/index.html` locally. Select **Reconnect**, then **Local patch**. Try **Genuine 0 °C** to see the two zero bytes on the wire. Open `linux-evidence/demo/drivers.html` for the 27-driver test.
 
 **Flip a bit.** In your checkout, open `demo/playground/index.html` with its [folder](demo/playground/) intact. Click **Flip bit 7**. Engine 0 raises an alarm while engine 1 saves `E2` instead of `62`. You can edit the programs and step through the software model one clock at a time.
 

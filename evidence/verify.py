@@ -13,7 +13,7 @@ RECORDINGS = (
     ("linux-evidence.zip", "linux-evidence",
      "43b5829163ee07284eea4e6055d918c7f51d757035ca763f080c3435a0821b18"),
     ("quad-evidence.zip", "quad",
-     "044c84c99ed69227b1890dafed0b7b707a47acf819e6362a9a1138e0a64e6861"),
+     "5255a20d331046e9b94c62e193575280c2480bb36dfd8e991b3d59110fb48515"),
     ("stateful-evidence.zip", "stateful-evidence",
      "d064c5142cd4b3cd6441ce4a64cd45b01487d266dea56afab16ec449b9522f61"),
 )

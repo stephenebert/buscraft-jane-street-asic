@@ -49,6 +49,6 @@ python3 -B experiments/linux-mainline/verify.py
 
 The [case list](adapter/cases.csv) gives the directory for each of the 138 adapter boots. Two couldn't bind DS620. Four got as far as setting up LTC2991. Across the 136 boots with bus traffic, the [verifier](verify.py) decodes the pins and checks 9,752 transfers against the 7.3.8 recordings. All 1,280 Linux results matched after I left out the guest timestamps. The GPIO and scale runs are separate.
 
-[Boot Linux against the RTL](live/) · [Inspect the six changes](drivers/controls.patch) · [Follow the original two zeros](../../docs/reviewer-start.md#two-drivers-reported-a-temperature-the-sensor-never-sent)
+[Boot Linux against the RTL](live/) | [Inspect the six changes](drivers/controls.patch) | [Follow the original two zeros](../../docs/reviewer-start.md#two-drivers-reported-a-temperature-the-sensor-never-sent)
 
 These are simulations. The guest clock and the chip clock advance independently. I didn't measure physical I/O timing.
