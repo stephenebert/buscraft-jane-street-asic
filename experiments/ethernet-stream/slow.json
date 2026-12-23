@@ -1,0 +1,338 @@
+{
+  "build": {
+    "view": "nom_slow_1p08V_125C",
+    "spec": {
+      "original": "8e623712a5d5d0195eeeb3ddb32a6b1ccab7752da13a0eeae891c4d17638a9ef",
+      "adapted": "d3fbc243a56fc5dad3b27919e1625870a8b2b137a16eb11ef0c407bcdeb048d7",
+      "arcs": {
+        "INTERCONNECT": 62854,
+        "IOPATH": 87969
+      },
+      "omitted_macro_checks": [
+        266,
+        266,
+        266,
+        266,
+        266
+      ],
+      "skipped_sections": 3044
+    },
+    "mode": "wire-ps",
+    "command": [
+      "iverilog",
+      "-g2012",
+      "-DTIMED",
+      "-gspecify",
+      "-ginterconnect",
+      "-Tmax",
+      "-s",
+      "receive_tb",
+      "-I",
+      ".",
+      "-o",
+      "slow.vvp",
+      "libs/sg13cmos5l_sram/verilog/RM_IHPSG13_1P_core_behavioral_bm_bist.v",
+      "sram.v",
+      "libs/sg13cmos5l_stdcell/verilog/sg13cmos5l_udp.v",
+      "libs/sg13cmos5l_stdcell/verilog/sg13cmos5l_stdcell.v",
+      "gates.v",
+      "guarded.sv"
+    ],
+    "physical_sha256": "e1a42fe8c4ed2d062817f7da7b08c6d33c0fa2fefa40129512a7f6a4d928221f",
+    "rig_commit": "0412b554cc6623ad2832fab81d58c5fe47fa11fe",
+    "bench_sha256": "26f424f5d7cbb32951395b042ac6e74327bb5a3a908207a567eaf0776f9b35d2",
+    "guarded_sha256": "980b71c32aca45122d148c3551959b52b34ed19b08315a60fbbf2def122e3d68",
+    "setup_sha256": "d5b20714df91be9f0aa542969b202f203333641e669fa4c4ca041647b961c4e6",
+    "programs_sha256": [
+      "a770bcde60f868b4e837b2ce26cf2fefdce9c3078cea244423f0d0e6efb7390e",
+      "789d92c85aaebcc19d4c413717f1b23397443d4ff29287b3d8e0a0c45a325461",
+      "4253eed6f40b37ffcf37c0213d1383335932fc8bb2386396411fb12d773572e0",
+      "a02bfd2404c11828616ae5e40342f0582277bd0813929a9bfa57ae3dde4274f5"
+    ],
+    "compiler_warnings": 134,
+    "simulator": "Icarus Verilog runtime version 14.0 (devel) (s20260301-474-g5591c2dde-dirty)"
+  },
+  "cases": {
+    "spaced": {
+      "frames": 18,
+      "damaged": 0,
+      "accepted": 18,
+      "rejected": 0,
+      "false_rejects": [],
+      "sample_after_end_ps": [
+        6431177,
+        6431177
+      ],
+      "last_clear_ps": 6691415,
+      "done_width_ps": [
+        280180,
+        280180
+      ],
+      "valid_minus_done_rise_ps": [
+        48,
+        48
+      ],
+      "min_crc_setup_ps": 19722,
+      "min_crc_hold_ps": 60108,
+      "pins_sha256": "a8969b29fc82b26a5fdf3017df4b8d46f069bd8da06c7604cbaac85167892913"
+    },
+    "pair": {
+      "frames": 4,
+      "damaged": 0,
+      "accepted": 4,
+      "rejected": 0,
+      "false_rejects": [],
+      "sample_after_end_ps": [
+        6431177,
+        6431177
+      ],
+      "last_clear_ps": 6691415,
+      "done_width_ps": [
+        280180,
+        280180
+      ],
+      "valid_minus_done_rise_ps": [
+        48,
+        48
+      ],
+      "min_crc_setup_ps": 19722,
+      "min_crc_hold_ps": 60108,
+      "pins_sha256": "2221bc5f2ed113070eef8b62cb2cee50e43329fed3dfcf903cbe2c7706628365"
+    },
+    "duplicate": {
+      "frames": 4,
+      "damaged": 0,
+      "accepted": 4,
+      "rejected": 0,
+      "false_rejects": [],
+      "sample_after_end_ps": [
+        6431177,
+        6431177
+      ],
+      "last_clear_ps": 6691415,
+      "done_width_ps": [
+        280180,
+        280180
+      ],
+      "valid_minus_done_rise_ps": [
+        48,
+        48
+      ],
+      "min_crc_setup_ps": 19722,
+      "min_crc_hold_ps": 60108,
+      "pins_sha256": "7d5d5d2532264424f9bfb50831c2066a65a4b3327b4f2bad8d2880545c52f703"
+    },
+    "train12": {
+      "frames": 14,
+      "damaged": 0,
+      "accepted": 14,
+      "rejected": 0,
+      "false_rejects": [],
+      "sample_after_end_ps": [
+        6431177,
+        6431177
+      ],
+      "last_clear_ps": 6691415,
+      "done_width_ps": [
+        280180,
+        280180
+      ],
+      "valid_minus_done_rise_ps": [
+        48,
+        48
+      ],
+      "min_crc_setup_ps": 19722,
+      "min_crc_hold_ps": 60108,
+      "pins_sha256": "cecd06d14e0dfcebd83144e40f067cdd350d5201600bed84def191defd4d25f9"
+    },
+    "train13": {
+      "frames": 15,
+      "damaged": 0,
+      "accepted": 15,
+      "rejected": 0,
+      "false_rejects": [],
+      "sample_after_end_ps": [
+        6431177,
+        6431177
+      ],
+      "last_clear_ps": 6691415,
+      "done_width_ps": [
+        280180,
+        280180
+      ],
+      "valid_minus_done_rise_ps": [
+        48,
+        48
+      ],
+      "min_crc_setup_ps": 19722,
+      "min_crc_hold_ps": 60108,
+      "pins_sha256": "bd6500f866b754e9b02fb6276209675ad45b19cef109ade9f4fc32c038cf6c62"
+    },
+    "pause13": {
+      "frames": 15,
+      "damaged": 0,
+      "accepted": 15,
+      "rejected": 0,
+      "false_rejects": [],
+      "sample_after_end_ps": [
+        6431177,
+        6431177
+      ],
+      "last_clear_ps": 6691415,
+      "done_width_ps": [
+        280180,
+        280180
+      ],
+      "valid_minus_done_rise_ps": [
+        48,
+        48
+      ],
+      "min_crc_setup_ps": 19722,
+      "min_crc_hold_ps": 60108,
+      "pins_sha256": "c2fd19af38f6a7a984149570f08089bfcdf0c041572ef39947424efbbc9d4b86"
+    },
+    "train16": {
+      "frames": 18,
+      "damaged": 0,
+      "accepted": 18,
+      "rejected": 0,
+      "false_rejects": [],
+      "sample_after_end_ps": [
+        6431177,
+        6431177
+      ],
+      "last_clear_ps": 6691415,
+      "done_width_ps": [
+        280180,
+        280180
+      ],
+      "valid_minus_done_rise_ps": [
+        48,
+        48
+      ],
+      "min_crc_setup_ps": 19722,
+      "min_crc_hold_ps": 60108,
+      "pins_sha256": "e2409812391b4765836ad92d7aeb875913482bf6c6560f4bf9f6dba7a0047eeb"
+    },
+    "train32": {
+      "frames": 34,
+      "damaged": 0,
+      "accepted": 34,
+      "rejected": 0,
+      "false_rejects": [],
+      "sample_after_end_ps": [
+        6431177,
+        6431177
+      ],
+      "last_clear_ps": 6691415,
+      "done_width_ps": [
+        280180,
+        280180
+      ],
+      "valid_minus_done_rise_ps": [
+        48,
+        48
+      ],
+      "min_crc_setup_ps": 19722,
+      "min_crc_hold_ps": 60108,
+      "pins_sha256": "f84c566ac9c48363de5b7f4bec0c35a16087d1157e3413f0c323ae8f358ab927"
+    },
+    "mixed": {
+      "frames": 64,
+      "damaged": 32,
+      "accepted": 32,
+      "rejected": 32,
+      "false_rejects": [],
+      "sample_after_end_ps": [
+        6431177,
+        6991177
+      ],
+      "last_clear_ps": 7231357,
+      "done_width_ps": [
+        260180,
+        280180
+      ],
+      "valid_minus_done_rise_ps": [
+        48,
+        48
+      ],
+      "min_crc_setup_ps": 19722,
+      "min_crc_hold_ps": 60108,
+      "pins_sha256": "31d2d0ee1a97d6592ce469db0d46887f51305bbc8f8823aa5d796e4acb5f005d"
+    },
+    "phases": {
+      "frames": 16,
+      "damaged": 8,
+      "accepted": 8,
+      "rejected": 8,
+      "false_rejects": [],
+      "sample_after_end_ps": [
+        6381177,
+        6961177
+      ],
+      "last_clear_ps": 7201357,
+      "done_width_ps": [
+        260180,
+        280180
+      ],
+      "valid_minus_done_rise_ps": [
+        48,
+        48
+      ],
+      "min_crc_setup_ps": 19722,
+      "min_crc_hold_ps": 60108,
+      "pins_sha256": "1af9f7ed84f95f2adf035d2d89f91871dc038966b3222f523be54b5dd2951cdb"
+    },
+    "skew": {
+      "frames": 3,
+      "damaged": 0,
+      "accepted": 2,
+      "rejected": 1,
+      "false_rejects": [
+        [
+          2,
+          "a6cbb279"
+        ]
+      ],
+      "sample_after_end_ps": [
+        6416177,
+        6650416
+      ],
+      "last_clear_ps": 6890596,
+      "done_width_ps": [
+        260180,
+        280180
+      ],
+      "valid_minus_done_rise_ps": [
+        48,
+        48
+      ],
+      "min_crc_setup_ps": 19722,
+      "min_crc_hold_ps": 60108,
+      "pins_sha256": "b75541832c9d47919c6c6ec6a9d7e49ff19836dbb2b44562ac86bfb329c70a0a"
+    },
+    "random256": {
+      "frames": 256,
+      "damaged": 121,
+      "accepted": 135,
+      "rejected": 121,
+      "false_rejects": [],
+      "sample_after_end_ps": [
+        6431177,
+        6991177
+      ],
+      "last_clear_ps": 7231357,
+      "done_width_ps": [
+        260180,
+        280180
+      ],
+      "valid_minus_done_rise_ps": [
+        48,
+        48
+      ],
+      "min_crc_setup_ps": 19722,
+      "min_crc_hold_ps": 60108,
+      "pins_sha256": "fa4b5d542770ec4b890bdee769f9ba3dc094cc0de2b283f056a405e55e7caaf6"
+    }
+  }
+}
