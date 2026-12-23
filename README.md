@@ -92,7 +92,7 @@ The [pin tests](.github/workflows/test.yaml) run on the selected revision. Regis
 
 <a id="firmware-authors"></a>
 
-I used AI for design, programming, testing, analysis, editing and review. Fresh coding sessions wrote the trial firmware and the twelve sensor profiles. Here’s [what the firmware authors knew](docs/reviewer-start.md#how-to-check-the-protocol-draws) before each draw.
+I used AI for design, programming, testing, analysis, editing and review. Fresh AI coding sessions wrote the trial firmware and the twelve sensor profiles. Here’s [what the firmware authors knew](docs/reviewer-start.md#how-to-check-the-protocol-draws) before each draw.
 
 - [Reviewer guide](docs/reviewer-start.md)
 - [Results and limits](docs/results.md)
