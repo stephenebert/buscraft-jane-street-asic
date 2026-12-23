@@ -71,11 +71,10 @@ These tests cover selected paths, not every possible application:
   They do not repeat physical design, add SDF delays, or establish board RAM,
   electrical margins or manufactured-silicon behavior.
 
-E34 in the updated write-up summarizes these results. The
-PDF/source receipt (`results/overleaf_application_paths_20261028.json`, not included) and
-Google Doc receipt (`results/google_doc_application_paths_20261028.json`, not included)
-record their separate document revisions. In the private review draft, start
-with `START-HERE-PATHS-20261028.md` and verify `APPLICATION-PATHS-SHA256SUMS`.
+Section E34 of the October write-up summarizes these results. This checkout
+omits the PDF and source receipt (`results/overleaf_application_paths_20261028.json`).
+In the October review package, start with `START-HERE-PATHS-20261028.md`
+and verify `APPLICATION-PATHS-SHA256SUMS`.
 Earlier executions, document exports and release evidence are preserved.
 
 ## Reproduction result

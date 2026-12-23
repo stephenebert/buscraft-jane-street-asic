@@ -1,6 +1,6 @@
 # Figures for the Buscraft write-up
 
-These replace figures 1, 2, 6, 7 and 8 in the Buscraft Google Doc. The
+These replaced figures 1, 2, 6, 7 and 8 in the two-engine write-up. The
 four diagrams retain the write-up's plain line-art style. They distinguish
 executed simulation from proposed physical setup. SVGs are editable;
 1300-pixel PNGs are intended for the document's 468-point text width.

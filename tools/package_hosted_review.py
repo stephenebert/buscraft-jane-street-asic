@@ -13,7 +13,6 @@ ROOT = Path(__file__).resolve().parents[1]
 BASELINE = '39baefd6d366a2acd9d109141b951e8599530738'
 BUILD = '5e537ad857f2fd96554e14f0e3de3108ee21ecc8'
 RUN = 38198023828
-DOCUMENT_RECEIPT = 'results/google_doc_buscraft_pages_export.json'
 SOURCE_FILES = (
     'README.md', 'LICENSE', 'NOTICE', 'docs/judges-brief.md',
     'docs/submission-index.md', 'docs/repository-guide.md', 'docs/reviewer-start.md',
@@ -25,9 +24,7 @@ SOURCE_FILES = (
     'docs/figures/layout-detail/README.md',
     'docs/figures/layout-detail/provenance.json',
     'docs/figures/layout-detail/qualified-layout-detail.png',
-    'results/hosted_flex_v3.json', 'results/google_doc_hosted_update.json',
-    'results/google_doc_accessibility_update.json',
-    'results/google_doc_final_alignment.json',
+    'results/hosted_flex_v3.json',
     'results/hosted_local_comparison.json',
     'tools/audit_hosted_download.py', 'tools/check_hosted_workspace.py',
     'tools/check_physical_reports.py', 'tools/check_routing_evidence.py',
@@ -40,11 +37,6 @@ SOURCE_FILES = (
     'tools/hardware_profile.py', 'src/flex_core.v',
     'results/firmware_timeout.json', 'results/firmware_timeout_evidence.tar.gz',
     'results/buscraft_release_update.json',
-)
-HISTORICAL_DOCUMENT_RECEIPTS = (
-    'results/google_doc_main_export.json',
-    'results/google_doc_buscraft_export.json',
-    'results/google_doc_buscraft_release_export.json',
 )
 MAX31855_FILES = (
     'docs/max31855-feasibility.md', 'docs/max31855-linux.md',
@@ -107,7 +99,25 @@ def regular(root, name):
     return path.read_bytes()
 
 
-def readme(commit, result, document_receipt=DOCUMENT_RECEIPT,
+def export_receipts(entries, document_receipt=None):
+    """Resolve the receipt set using the prefix in the original checkout."""
+    suffix = '_hosted_update.json'
+    matches = [name for name in entries
+               if Path(name).parent == Path('results') and name.endswith(suffix)]
+    require(len(matches) == 1, 'Expected one committed hosted update receipt')
+    prefix = matches[0][:-len(suffix)]
+    if document_receipt is None:
+        document_receipt = prefix + '_buscraft_pages_export.json'
+    require(isinstance(document_receipt, str) and document_receipt in entries,
+            'Document receipt must be a committed repository-relative file')
+    required = {matches[0], prefix + '_accessibility_update.json',
+                prefix + '_final_alignment.json', document_receipt}
+    historical = {prefix + '_' + name + '_export.json'
+                  for name in ('main', 'buscraft', 'buscraft_release')}
+    return document_receipt, required | historical.intersection(entries)
+
+
+def readme(commit, result, document_receipt,
            include_max31855=False, writeup_source=None):
     asset = result['assets']['hosted-evidence.tar.gz']
     additions = ''
@@ -146,10 +156,8 @@ https://github.com/stephenebert/buscraft/tree/{commit}
 The hosted execution used `{BUILD}`; the engineering baseline remains
 `{BASELINE}`. These are separate source identities. The large evidence archive
 captures the execution sources; this packet captures the later documentation.
-The PDF is bound by `source/{document_receipt}`. Earlier export receipts,
-including `source/results/google_doc_hosted_update.json` and
-`source/results/google_doc_final_alignment.json`, retain their original PDF
-identities; they are not the current export's checksum.
+Use `source/{document_receipt}` to check this PDF. Earlier receipts give
+checksums for the exports they accompanied.
 
 Run: {result['run_url']}
 Scope: pinned official tools with adapted single-job orchestration and private
@@ -219,7 +227,7 @@ Both repositories remain private; this packet does not authorize public disclosu
 {additions}'''
 
 
-def package(commit_arg, receipts, output, document_receipt=DOCUMENT_RECEIPT,
+def package(commit_arg, receipts, output, document_receipt=None,
             include_max31855=False, writeup_source=None):
     commit = git('rev-parse', '--verify', commit_arg + '^{commit}').decode().strip()
     require(commit == git('rev-parse', 'HEAD').decode().strip(), 'Use the current committed checkout')
@@ -232,9 +240,8 @@ def package(commit_arg, receipts, output, document_receipt=DOCUMENT_RECEIPT,
         if row:
             metadata, name = row.split(b'\t', 1)
             entries[name.decode()] = metadata.decode().split()
-    require(isinstance(document_receipt, str) and document_receipt in entries,
-            'Document receipt must be a committed repository-relative file')
-    selected = set(SOURCE_FILES) | {document_receipt}
+    document_receipt, export_files = export_receipts(entries, document_receipt)
+    selected = set(SOURCE_FILES) | export_files
     if include_max31855:
         selected.update(MAX31855_FILES)
         selected.update(name for name in entries if name.startswith(MAX31855_DIRECTORIES))
@@ -243,7 +250,6 @@ def package(commit_arg, receipts, output, document_receipt=DOCUMENT_RECEIPT,
                 'Write-up source must be a committed repository-relative file')
         selected.add(writeup_source)
     selected.update(name for name in entries if name.startswith('docs/figures/'))
-    selected.update(name for name in HISTORICAL_DOCUMENT_RECEIPTS if name in entries)
     selected.update(name for name in entries if name.startswith('results/hosted_flex_v3/'))
     require(any(name.startswith('results/hosted_flex_v3/') for name in selected), 'Missing retained reviews')
     files = {}
@@ -343,7 +349,7 @@ def main():
     parser.add_argument('--source-commit', required=True)
     parser.add_argument('--receipts', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
-    parser.add_argument('--document-receipt', default=DOCUMENT_RECEIPT,
+    parser.add_argument('--document-receipt',
                         help='committed export receipt for the packaged PDF')
     parser.add_argument('--include-max31855', action='store_true',
                         help='require and include sensor firmware, Linux and clean-reproduction evidence')

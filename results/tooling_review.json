@@ -83,18 +83,10 @@
   "production_rtl_matches_baseline": true,
   "physical_config_unchanged_in_this_review": true,
   "original_engineering_archives_unchanged": true,
-  "google_doc": {
-    "document_id": "1YWG4OjiItKprfjN7A1YHqzXT2sXu2-jmdojb2RSPITc",
-    "revision": "AHj4eMRBs-PjpoC5MxGdLSzofDJSFMbi13CtYljCdhFwF8Ntdvxdtitq602wQ5fZE1oOTdzkeB06y0VFTR9PuME3NI2LVj-aXqVRogXsNUc",
-    "read_only": true,
-    "legacy_eight_fault_claim_present": false,
-    "video_submission_link_present": false,
-    "pdf_sha256": "c38cafc2cf197014dc4a47d0ec742caa733118f0b11067c2f10bf1954e874e2d"
-  },
+  "writeup_pdf_sha256": "c38cafc2cf197014dc4a47d0ec742caa733118f0b11067c2f10bf1954e874e2d",
   "decisions": {
     "host_link": "Retain controlled-reset attach and fail-closed recovery contract",
-    "extra_application": "Defer optional loopback; retain current engineering scope",
-    "video": "Withdrawn from current submission; retained in Git history"
+    "extra_application": "Defer optional loopback; retain current engineering scope"
   },
   "limits": [
     "No new complete Linux boot or RTL/gate simulation in this review.",

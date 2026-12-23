@@ -2,7 +2,7 @@
 """Original explanatory figures from the project's source evidence.
 
 These are conceptual diagrams, not measured waveforms or physical observations.
-No source files or Google Docs are modified.
+The script leaves the source files unchanged.
 """
 from pathlib import Path
 import matplotlib

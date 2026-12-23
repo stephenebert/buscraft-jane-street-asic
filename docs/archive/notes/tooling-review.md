@@ -62,9 +62,9 @@ timeout invalidates it; recovery requires the documented reset and a new
 link. Sampling ACK alone cannot reveal whether a partially sent command
 committed. Automatic global reset would also disturb the peer engine.
 
-The review package uses the illustrated write-up and interactive evidence report;
-the video is removed. A two-engine SPI loopback could later help board bring-up,
-but is not needed to explain the demonstrated Linux recovery application.
+The review package uses the illustrated write-up and interactive evidence report.
+A two-engine SPI loopback could help with board bring-up. The Linux recovery
+test runs without it.
 
 No new RTL simulation, kernel boot, physical build or silicon measurement was
 performed in this pass. Earlier gate simulations remain functional without
