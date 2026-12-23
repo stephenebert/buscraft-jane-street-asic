@@ -6,7 +6,9 @@ Stephen Ebert · Jane Street Protocol Emulator ASIC Competition
 
 [Judging criteria](docs/judges-brief.md#judging-criteria) · [Source map](docs/repository-guide.md)
 
-I set a simulated DS1621 to 28 °C and opened both I²C wires for one read. **After I reconnected them, Linux still said 0 °C.** The GPIO counter was 1,671 before the read and 1,671 after. The driver gave me its cached zero. With [a local change](evidence/README.md#reconnecting-the-sensor), it went back to the sensor and got 28 °C.
+One Buscraft engine played a DS1621 temperature sensor for Linux. I set it to 28 °C and disconnected both simulated I²C wires for one read. Linux reported 0 °C. **I reconnected the wires and got 0 °C again.**
+
+Linux made no GPIO calls on that read. The driver had cached the zero. I [changed the driver](evidence/README.md#reconnecting-the-sensor) to check for errors before updating the cache. This time it went back to the sensor and got 28 °C.
 
 ## Check the recordings
 
@@ -22,11 +24,13 @@ The [offline check](evidence/README.md#check-the-recordings) rejects deliberatel
 PASS  Linux, four concurrent replies and twelve single-engine programs.
 ~~~
 
+If you run one thing, run that. Everything below is optional.
+
 [Try a fault in your browser](#try-it) · [Run a fresh RTL simulation](#run-the-modbus-example) · [Check the design](#check-the-design)
 
 ## One layout, different programs
 
-Buscraft fits in 8 × 4 Tiny Tapeout tiles. Its [four engines](docs/current-hardware.md#follow-one-sensor-bit) run at 50 MHz. Each holds 512 instructions. They share eight protocol pins and 1 KiB of data SRAM. The results come from simulation, proofs and layout checks. I have no board or silicon measurements.
+Buscraft fits in 8 × 4 Tiny Tapeout tiles. The chip is [929 lines of Verilog in four files](src/README.md). Its [four engines](docs/current-hardware.md#follow-one-sensor-bit) run at 50 MHz. Each holds 512 instructions. They share eight protocol pins and 1 KiB of data SRAM. The results come from simulation, proofs and layout checks. I have no board or silicon measurements.
 
 | Question | What I tested |
 |---|---|
