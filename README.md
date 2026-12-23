@@ -4,7 +4,9 @@
 
 Stephen Ebert, Jane Street Protocol Emulator ASIC Competition
 
-[Judging criteria](docs/judges-brief.md#judging-criteria) | [Source map](docs/repository-guide.md)
+[**Read the paper (PDF)**](docs/Buscraft.pdf) | [Judging criteria](docs/judges-brief.md#judging-criteria) | [Source map](docs/repository-guide.md)
+
+[![Build 7 tests and pin recordings](https://github.com/stephenebert/buscraft-jane-street-asic/actions/workflows/test.yaml/badge.svg?branch=main)](https://github.com/stephenebert/buscraft-jane-street-asic/actions/workflows/test.yaml) [![Tiny Tapeout GDS and precheck](https://github.com/stephenebert/buscraft-jane-street-asic/actions/workflows/gds.yaml/badge.svg?branch=main)](https://github.com/stephenebert/buscraft-jane-street-asic/actions/runs/49094746040)
 
 One Buscraft engine played a DS1621 temperature sensor for Linux. I set it to 28 °C and disconnected both simulated I²C wires for one read. Linux reported 0 °C. **I reconnected the wires and got 0 °C again.**
 
@@ -88,7 +90,7 @@ In the three `tx` fields look for `00ff`, silence after the bad checksum, then `
 
 My Icarus build could [drop an internal wire delay](experiments/wire-delay/). The [timing record](experiments/timing-runs/) separates the reruns from the older tests. I count the older ones for cell delays only.
 
-The [pin tests](.github/workflows/test.yaml) run on the selected revision. Registered experiments use the [original assembler](docs/current-release.md#check-the-tagged-checkout). All ten [Tiny Tapeout prechecks](docs/current-release.md#physical-implementation) passed. See the [proofs and gate checks](docs/reviewer-start.md#how-did-i-check-the-hardware).
+The [pin tests](.github/workflows/test.yaml) run on the selected revision. Registered experiments use the [original assembler](docs/current-release.md#check-the-tagged-checkout). All ten [Tiny Tapeout prechecks](docs/current-release.md#physical-implementation) passed. The [18 layout inputs](experiments/build7/qualification-inputs.sha256) are unchanged since [that build](https://github.com/stephenebert/buscraft-jane-street-asic/actions/runs/49094746040). See the [proofs and gate checks](docs/reviewer-start.md#how-did-i-check-the-hardware).
 
 <a id="firmware-authors"></a>
 
