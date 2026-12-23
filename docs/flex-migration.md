@@ -163,7 +163,5 @@ The package receipt identifies the exact committed source, fresh checks and
 retained evidence. Historical migration JSON describes the pre-promotion state
 when those tests ran; it is preserved, not rewritten to imply a later run.
 
-Publication, submission and manufactured-hardware qualification remain
-separate steps. Keep the repository private until publication is explicitly
-authorized. Final shuttle electrical limits and delivered-board identity still
-need confirmation before physical bring-up.
+Before bring-up, confirm the shuttle's final electrical limits and check
+which board revision you received.

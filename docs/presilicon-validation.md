@@ -1,10 +1,8 @@
 # Validation without buying hardware
 
-Scope set by Stephen on October 2, 2026: complete worthwhile digital ASIC
-verification for Jane Street, with no parts purchase or physical prototype.
-The FPGA/Pico kits and purchasing notes are retained optional work, not the
-next required step. No supplier reply or board measurement is a prerequisite
-for this validation milestone.
+On October 2, 2026, I chose the checks below so I could test the design
+without buying parts or building a prototype. The FPGA and Pico kits are
+optional.
 
 The [competition brief](https://blog.janestreet.com/protocol-emulator-asic-competition/)
 asks for CMOS5L synthesis, placement/routing and timing checks; FPGA testing
@@ -120,15 +118,9 @@ not retroactively included in the older reviewer download packages. The
 [separate checked supplement](archive/notes/presilicon-evidence-package.md) now collects the
 current reports, selected evidence, matching layout and committed source copy.
 
-## Remaining external and release steps
+## What remains to check
 
-The eventual shuttle's accepted design, pad/clock/reset/enable contract and
-SDK must be reconciled with the submission before fabrication. Actual
-manufactured-chip measurements follow fabrication, as described in the
-[silicon validation plan](archive/notes/silicon-validation-plan.md); those fields stay
-pending. They are not a request for Stephen to buy prototype parts.
-
-Public release and the final entry form remain separate submission steps.
-The repository stays private until Stephen authorizes publication. Passing
-verification supports engineering credibility, not universal originality or
-a prediction that Jane Street will select the design.
+Before fabrication, compare the accepted design with the submission and
+check the final shuttle's pad assignments, clock, reset, enable signal and
+SDK. The [silicon validation plan](archive/notes/silicon-validation-plan.md)
+lists the measurements that have to wait for a chip.

@@ -41,10 +41,11 @@ rerun the tests. See the [input identities](../results/hosted_flex_v3/download-a
 and [local comparison](../results/hosted_local_comparison.json). A VCD is retained;
 the optional FST and `test/output` directory were absent. No SDF delays were used.
 
-The earlier unchanged official run `38188791193` failed at Actions artifact
-upload because of storage quota. Its downstream checks were skipped; this
-later result does not rewrite it. Buscraft Actions were restored to disabled,
-both repositories remain private, and the $0 spending limit was unchanged.
+The earlier run `38188791193` used the unmodified official workflow. It hit
+the Actions storage quota during artifact upload, so GitHub skipped the
+remaining checks. Both repositories were private at the time. After the
+October 12 run, Actions was disabled again in the original Buscraft
+repository. The spending limit stayed at $0.
 
 ### Hosted versus locally qualified outputs
 
@@ -113,10 +114,10 @@ evidence transport**. It does not change the outcome of an earlier run.
 
 ## Run
 
-Keep the repository private and the Actions spending budget at $0 with
-stop-usage enabled. Use the standard `ubuntu-24.04` runner and check that
-enough included minutes remain. The workflow has a six-hour limit and no
-automatic retry or push trigger.
+To repeat the October run, keep the Actions budget at $0 with stop-usage
+enabled. Use the standard `ubuntu-24.04` runner and check that enough
+included minutes remain. The workflow has a six-hour limit and no automatic
+retry or push trigger.
 
 First dispatch with `transport_only=true` (the default). It verifies source
 binding, creates a run-specific draft release, uploads a small receipt,
