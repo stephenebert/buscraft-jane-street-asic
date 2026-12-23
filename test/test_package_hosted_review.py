@@ -34,7 +34,10 @@ class ReviewPackageTest(unittest.TestCase):
         self.pdf = b'%PDF-1.4\nfixture\n'
         self.write(self.root, 'docs/submission-writeup.pdf', self.pdf)
         export = {'pdf': {'path': 'docs/submission-writeup.pdf', **self.identity(self.pdf)}}
-        for name in (packager.DOCUMENT_RECEIPT, self.overleaf):
+        self.default_receipt = 'results/fixture_buscraft_pages_export.json'
+        for suffix in ('hosted_update', 'accessibility_update', 'final_alignment'):
+            self.write_json(self.root, f'results/fixture_{suffix}.json', {})
+        for name in (self.default_receipt, self.overleaf):
             self.write_json(self.root, name, export)
         # Negative numerical results are data to preserve, not an acceptance
         # condition that a documentation packager should silently rewrite.
@@ -124,8 +127,15 @@ class ReviewPackageTest(unittest.TestCase):
         self.assertTrue(self.package()['round_trip_verified'])
         with zipfile.ZipFile(self.output) as archive:
             source = json.loads(archive.read('SOURCE.json'))
-            self.assertEqual(source['document_receipt'], packager.DOCUMENT_RECEIPT)
+            self.assertEqual(source['document_receipt'], self.default_receipt)
             self.assertNotIn('max31855_clean_reproduction', source)
+
+    def test_ambiguous_receipt_prefix_is_rejected(self):
+        self.write_json(self.root, 'results/other_hosted_update.json', {})
+        self.commit()
+        with self.assertRaisesRegex(ValueError, 'Expected one committed hosted update receipt'):
+            self.package()
+        self.assertFalse(self.output.exists())
 
     def test_missing_new_observations_fail_closed(self):
         (self.root / 'results/max31855_clean_reproduction_evidence.tar.gz').unlink()
