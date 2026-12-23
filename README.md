@@ -12,6 +12,8 @@ One Buscraft engine played a DS1621 temperature sensor for Linux. I set it to 28
 
 Linux made no GPIO calls on that read. The driver had cached the zero. I [changed the driver](evidence/README.md#reconnecting-the-sensor) to check for errors before updating the cache. This time it went back to the sensor and got 28 °C.
 
+In another test I started reloading one engine partway through another engine’s SPI reply. [Would the next bit still come out on time?](#one-layout-different-programs)
+
 ## Check the recordings
 
 From the repository root, run this with Python 3.11 or later. It uses only the standard library.
@@ -32,15 +34,15 @@ If you run one thing, run that. Everything below is optional.
 
 ## One layout, different programs
 
-I gave each [50 MHz engine](docs/current-hardware.md#follow-one-sensor-bit) 512 instruction words and a turn at the shared 1 KiB SRAM every fourth clock. The four engines share eight pins. The [four Verilog files](src/README.md) total 929 lines. The layout fits in 8 × 4 Tiny Tapeout tiles. I have no board or silicon measurements.
+I gave each [50 MHz engine](docs/current-hardware.md#follow-one-sensor-bit) 512 instruction words and a turn at the shared 1 KiB SRAM every fourth clock. The [four engines](src/README.md) share eight pins. The layout fits in 8 × 4 Tiny Tapeout tiles. I have no board or silicon measurements.
 
 ![Four engines take turns on shared SRAM. Below them the HX711 clock rises on UIO0 and engine 0 sends a bit on UIO1.](docs/figures/buscraft-engines.png)
 
 *I made the HX711 scale converter on engine 0 repeat a reading. [Engine 1 caught it](experiments/build7/under_load/). On engines 2 and 3, every SPI and UART edge stayed put.*
 
-In another test I started reloading engine 0 partway through engine 2’s SPI reply. Would the next bit still come out on time?
+For the reload test I wrote `52` and `D3` over I²C, then [switched engine 0 to Modbus](experiments/live-reload/). My first register read came back `52D3`. Both programs used the same two words in SRAM. The host never copied the bytes.
 
-I [switched engine 0 from I²C to Modbus](experiments/live-reload/) at 64 different start times. At every clock the other six pins matched the run without a reload. [Check the recordings and the saved proof.](experiments/live-reload/#check-the-recordings)
+I tried 64 different start times for the reload. The next SPI bit never moved. All six pins on engines 1, 2 and 3 matched the run without a reload, clock for clock. [Check the recordings and the saved proof.](experiments/live-reload/#check-the-recordings)
 
 ## Try it
 
@@ -58,14 +60,14 @@ I disconnected the device. In RTL, Buscraft answered all 256 inputs over SPI. I 
 |---|---|
 | What if I withhold one acknowledgement? | Of [27 Linux drivers](evidence/README.md#one-missing-ack), 21 returned the error. Six gave me numbers, including three readings of −121 °C. |
 | Can all four engines answer at once? | [Microwire, SWD, 1-Wire and DALI](evidence/README.md#four-replies) drove their pins together for 219 clocks. I changed one request at a time. The other three buses matched edge for edge. |
-| Where would the first wrong bit appear? | I changed one instruction bit in an SD checksum program. [My interpreter predicted](experiments/sd-block/#reproduce) that all 512 data bytes would match and the second CRC bit would differ. |
-| What if I draw the inputs last? | A [draw](docs/receive-eight-replay.md) picked eight tasks. I saved the programs before drawing the inputs. Only DALI missed my gate simulator’s 30-minute cutoff. In a [separate run with wire delays](experiments/eight-timing/observations/) all eight met their deadlines at three corners. |
+| Where would the first wrong bit appear? | I changed one instruction bit in an SD checksum program. [My interpreter predicted](experiments/sd-block/#reproduce) that all 512 data bytes would match and the first difference would be the second CRC bit. That’s where I saw it on both RTL and gates. |
+| Could the programs handle inputs chosen after they were written? | I [drew eight tasks](docs/receive-eight-replay.md), saved the programs, then drew the inputs. Only DALI hit my gate simulator’s 30-minute limit. In a [separate run with wire delays](experiments/eight-timing/observations/) all eight met their deadlines at three corners. |
 
 Linux also [enumerated a USB device](experiments/build7/usb_device/) with prepared replies. My [Ethernet receiver](experiments/ethernet-burst/) mixed bytes from two frames. I [stopped saving the payload](experiments/ethernet-stream/) and checked 256 frames at the minimum gap. Slowing the sender by 100 ppm cost me a good frame.
 
 ### A bit arrived 412 ps late
 
-My simulated HX711 reader got `42CFEE` instead of `C2CFEE`. At 100 ns the first bit was still low. I [swapped two engines](experiments/reader-assignment/), left the pins alone and got the one back in 80.298 ns. I allowed 22 ns for the return wire in that slow-corner simulation.
+My simulated HX711 reader got `42CFEE` instead of `C2CFEE`. The reader sampled at 100 ns. The first bit went high at 100.412 ns. I [swapped two engines](experiments/reader-assignment/), left the pins alone and got the one back in 80.298 ns. I allowed 22 ns for the return wire in that slow-corner simulation.
 
 [Which engine would you pick for JTAG?](experiments/pin-deadlines/) Look for the falling edge.
 
