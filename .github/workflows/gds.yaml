@@ -1,5 +1,5 @@
 name: Tiny Tapeout Build 7 layout
-run-name: ${{ inputs.archived && 'Current ttihp27a precheck of the verified Build 7 GDS' || 'Build 7 compatibility with ttihp27a and LibreLane 3.1.0' }}
+run-name: Fresh ttihp27a route with 3.1.0 timing repair only
 
 on:
   workflow_dispatch:
@@ -8,19 +8,18 @@ on:
         description: Run the isolated compatibility check on one runner
         type: boolean
         default: true
-      archived:
-        description: Check the original GDS from the private draft without rebuilding
-        type: boolean
-        default: false
 
 permissions:
   contents: read
 
 jobs:
   gds:
-    name: ${{ inputs.archived && 'Precheck the verified draft layout' || 'Build and precheck the 8x4 CMOS5L layout' }}
+    name: Build and precheck the 8x4 CMOS5L layout
     runs-on: ubuntu-26.04
     timeout-minutes: 360
+    outputs:
+      archive_hash: ${{ steps.bundle.outputs.sha }}
+      stored: ${{ steps.publish.outputs.artifact-id }}
     if: github.event.repository.private && inputs.single_runner
     steps:
       - uses: actions/checkout@v7
@@ -45,12 +44,21 @@ jobs:
         run: |
           echo '4f889cc5b26b8362e62c7ed6aa70a16dfd3147fb2e3f18528627b6d6b5f1d02c  experiments/build7/qualification-inputs.sha256' | sha256sum -c -
           sha256sum --check experiments/build7/qualification-inputs.sha256
-      - name: Use the LibreLane 3.1.0 name for the post-global-routing antenna step
-        if: ${{ !inputs.archived }}
+      - name: Use current OpenROAD timing repair without the old checkpoint-specific edits
         run: |
-          # Translate only the Classic flow anchor on this disposable runner.
-          sed -i 's/"+OpenROAD.RepairAntennas"/"+OpenROAD.RepairAntennasPostGRT"/' src/config.json
-          echo 'add2ca7891f7655b9bff57780539102ea1b81cdb54932b339e6c88558fc936fb  src/config.json' | sha256sum -c -
+          # This is a different physical layout. Never apply the old named-gate repair to it.
+          python3 -B - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("src/config.json")
+          cfg = json.loads(p.read_text())
+          steps = cfg["meta"]["substituting_steps"]
+          assert steps.pop() == ["+OpenROAD.ResizerTimingPostGRT", "Project.BufferRepair"]
+          assert steps[1] == ["+OpenROAD.RepairAntennas", "OpenROAD.RepairDesignPostGRT"]
+          steps[1][0] = "+OpenROAD.RepairAntennasPostGRT"
+          p.write_text(json.dumps(cfg, indent=2) + "\n")
+          PY
+          echo 'e73d00484281babb3caa1cc75dd3e395ee270f12317fee1130ce555713dbbc7a  src/config.json' | sha256sum -c -
           git diff -- src/config.json
       - name: Check out the pinned Tiny Tapeout actions
         uses: actions/checkout@v7
@@ -62,7 +70,7 @@ jobs:
       - name: Share tt_submission directly between the build and precheck
         run: python3 -B tools/prepare_build7_actions.py build/tt-actions
       - name: Reserve space for LibreLane and the Nix precheck tools
-        if: runner.environment == 'github-hosted' && !inputs.archived
+        if: runner.environment == 'github-hosted'
         shell: bash
         run: |
           # The disposable Ubuntu runner includes a large unused Android SDK.
@@ -76,30 +84,29 @@ jobs:
             exit 1
           fi
       - name: Harden from source and package the layout on this runner
-        if: ${{ !inputs.archived }}
+        id: route
         uses: ./build/tt-actions
         with:
           pdk: ihp-sg13cmos5l
           tools-ref: 18d837117bb87eb958fb0bd8702b498aed1652f7
           librelane-version: 3.1.0
-      - name: Read the original tt_submission.zip from a temporary private input
-        if: inputs.archived
-        uses: actions/checkout@v7
-        with:
-          ref: 424ef6eb5b77870df45793699c2b8a5ce705b766
-          path: original
-          persist-credentials: false
-      - name: Verify the original package, GDS and netlist before precheck
-        if: inputs.archived
+      - name: Stage any final views for an independent diagnostic precheck if signoff failed
+        if: failure() && steps.route.outcome == 'failure' && hashFiles('runs/wokwi/final/gds/*.gds') != '' && hashFiles('tt_submission/*.gds') == ''
         run: |
-          echo '581c01ca3177338e56741e3feb94bfb51170f75d5fdc0b16513664a79ee49ddc  original/package.zip' | sha256sum -c -
-          unzip -q original/package.zip 'tt_submission/*'
-          echo 'e78b4d526c188e595c1aa1e722666aac03565aac6b23e15ba6bee7288bf782f4  tt_submission/tt_um_stephen_ebert_flex6.gds' | sha256sum -c -
-          echo '40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a  tt_submission/tt_um_stephen_ebert_flex6.v' | sha256sum -c -
-          sha256sum tt_submission/*.{gds,v,lef}
-          cat tt_submission/pdk.json
+          echo "::warning::Hardening failed. Any precheck below is diagnostic. The job will remain failed."
+          top=tt_um_stephen_ebert_flex6
+          mkdir -p tt_submission
+          cp "runs/wokwi/final/gds/$top.gds" "runs/wokwi/final/lef/$top.lef" tt_submission/
+          cp "runs/wokwi/final/nl/$top.nl.v" "tt_submission/$top.v"
+          PYTHONPATH=tt python3 -B - <<'PY'
+          from librelane_utils import write_pdk_json, tech_map
+          import json
+          cfg = json.load(open("runs/wokwi/resolved.json"))
+          write_pdk_json(tech_map[cfg["PDK"]], cfg, "tt_submission/pdk.json")
+          PY
+          echo 'Failed hardening. These views are for diagnostic precheck only.' > tt_submission/FAILED-HARDENING.txt
       - name: Record the tool versions and routed outputs
-        if: always() && !inputs.archived
+        if: always()
         run: |
           git -C tt rev-parse HEAD || true
           docker image ls --digests --no-trunc
@@ -108,50 +115,94 @@ jobs:
           done
           if test -f tt_submission/pdk.json; then cat tt_submission/pdk.json; fi
           if test -f runs/wokwi/final/metrics.json; then
-            jq 'with_entries(select(.key | test("^(timing__(setup|hold)__ws|route__drc_errors|antenna__violating_nets|design__instance__area)$")))' runs/wokwi/final/metrics.json
+            jq 'with_entries(select(.key | test("^(timing__(setup|hold)__ws|route__drc_errors|route__antenna_violation__count|design__instance__area$|design__lvs_error__count)")))' runs/wokwi/final/metrics.json
           fi
       - name: Release the LibreLane image before installing Nix
-        if: runner.environment == 'github-hosted' && !inputs.archived
+        if: ${{ !cancelled() && runner.environment == 'github-hosted' }}
         shell: bash
         run: |
           docker image rm ghcr.io/librelane/librelane:3.1.0 || echo "::warning::Image still in use"
           df -h .
       - name: Run the official CMOS5L precheck on the local package
+        id: precheck
+        if: ${{ !cancelled() && hashFiles('tt_submission/*.gds') != '' && hashFiles('tt_submission/pdk.json') != '' }}
         uses: ./build/tt-actions/precheck
         with:
           tools-ref: 18d837117bb87eb958fb0bd8702b498aed1652f7
       - name: Verify precheck results and report any change from the archived layout
+        if: ${{ !cancelled() && steps.precheck.outcome == 'success' }}
         run: |
           set -eo pipefail
-          python3 -B tools/compare_compat_layout.py ${{ inputs.archived && '--original' || '' }} | tee "$RUNNER_TEMP/compatibility.txt"
+          python3 -B tools/compare_compat_layout.py | tee "$RUNNER_TEMP/compatibility.txt"
           sed 's/^/    /' "$RUNNER_TEMP/compatibility.txt" >> "$GITHUB_STEP_SUMMARY"
-      - name: Keep just the new precheck reports for the verified layout
-        if: always() && inputs.archived
-        continue-on-error: true
-        uses: actions/upload-artifact@v7
-        with:
-          name: ttihp27a-original-check-${{ github.run_id }}-${{ github.run_attempt }}
-          retention-days: 3
-          if-no-files-found: warn
-          path: tt/precheck/reports/
+      - name: Require both the route and the official precheck
+        if: ${{ !cancelled() }}
+        run: |
+          test "${{ steps.route.outcome }}" = success
+          test "${{ steps.precheck.outcome }}" = success
+      - name: Bundle trial outputs apart from the verified release
+        id: bundle
+        if: ${{ !cancelled() && hashFiles('tt_submission/*.gds') != '' }}
+        run: |
+          printf '%s\n' "Trial ${{ github.run_id }} from ${{ github.sha }}" "Route ${{ steps.route.outcome }}" "Precheck ${{ steps.precheck.outcome }}" > trial.txt
+          if test -f "$RUNNER_TEMP/compatibility.txt"; then cat "$RUNNER_TEMP/compatibility.txt" >> trial.txt; fi
+          shopt -s nullglob
+          zip -q -r trial.zip trial.txt src/config.json src/config_merged.json tt_submission/ \
+            tt/precheck/reports*/ runs/wokwi/resolved.json runs/wokwi/final/metrics*.json \
+            runs/wokwi/final/def/ runs/wokwi/final/sdf/ runs/wokwi/*-openroad-stapostpnr/summary.rpt \
+            runs/wokwi/*-openroad-stapostpnr/*/checks.rpt runs/wokwi/*-netgen-lvs/*json
+          sha256sum trial.zip
+          echo "sha=$(sha256sum trial.zip | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
       - name: Keep a separate private copy of the trial outputs
-        if: always() && !inputs.archived
+        id: publish
+        if: ${{ !cancelled() && steps.bundle.outcome == 'success' }}
         continue-on-error: true
         uses: actions/upload-artifact@v7
         with:
           name: ttihp27a-compat-${{ github.run_id }}-${{ github.run_attempt }}
           retention-days: 3
-          if-no-files-found: warn
-          path: |
-            src/config.json
-            tt_submission/
-            tt/precheck/reports/
-            runs/wokwi/resolved.json
-            runs/wokwi/final/metrics.json
-            runs/wokwi/final/def/
-            runs/wokwi/final/sdf/
-            runs/wokwi/*-project-bufferrepair/
-            runs/wokwi/*-openroad-resizertimingpostgrt/*.def
-            runs/wokwi/*-openroad-resizertimingpostgrt/*.v
-            runs/wokwi/*-openroad-resizertimingpostgrt/*.odb
-            runs/wokwi/*-openroad-resizertimingpostgrt/state_out.json
+          compression-level: 0
+          path: trial.zip
+      - name: Pass the trial to an isolated runner if artifact storage is full
+        if: ${{ !cancelled() && steps.bundle.outcome == 'success' && steps.publish.outcome == 'failure' }}
+        uses: actions/cache/save@caa296126883cff596d87d8935842f9db880ef25
+        with:
+          key: trial-${{ github.run_id }}-${{ github.run_attempt }}
+          path: trial.zip
+
+  retain:
+    name: Save a private trial copy when the artifact service is full
+    if: >-
+      ${{ !cancelled() && github.event.repository.private &&
+          github.ref == 'refs/heads/compat/ttihp27a-3.1.0-9kq49g' &&
+          needs.gds.outputs.archive_hash != '' && needs.gds.outputs.stored == '' }}
+    needs: gds
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      # No project checkout or build tools here. Copy the zip without opening it.
+      - uses: actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25
+        with:
+          key: trial-${{ github.run_id }}-${{ github.run_attempt }}
+          path: trial.zip
+          fail-on-cache-miss: true
+      - name: Create a new temporary output ref with no parents
+        env:
+          EXPECTED: ${{ needs.gds.outputs.archive_hash }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [[ "$EXPECTED" =~ ^[0-9a-f]{64}$ ]]
+          test -f trial.zip && test ! -L trial.zip
+          echo "$EXPECTED  trial.zip" | sha256sum -c -
+          test "$(gh api "repos/$GITHUB_REPOSITORY" --jq '.private')" = true
+          dest="refs/heads/compat/ttihp27a-output-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          cd "$(mktemp -d)"
+          git init -q
+          cp "$GITHUB_WORKSPACE/trial.zip" .
+          git add trial.zip
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -q -m "Isolated trial $GITHUB_RUN_ID"
+          git rev-parse HEAD
+          # Empty lease requires the destination to be absent.
+          git -c credential.helper='!gh auth git-credential' push --force-with-lease="$dest:" "https://github.com/$GITHUB_REPOSITORY.git" "HEAD:$dest"

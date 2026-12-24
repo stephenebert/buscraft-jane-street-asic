@@ -1,6 +1,5 @@
 # SPDX-License-Identifier: Apache-2.0
 """Check the separate run. Historical output hashes remain read-only references."""
-import argparse
 import json
 from pathlib import Path
 import xml.etree.ElementTree as ET
@@ -9,9 +8,6 @@ from verify_hosted_layout import RECEIPT, check, digest, normalized_gds
 
 
 def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--original", action="store_true")
-    args = parser.parse_args()
     reference = json.loads(RECEIPT.read_text())
     cases = ET.parse("tt/precheck/reports/results.xml").findall(".//testcase")
     results = {case.attrib["name"] for case in cases}
@@ -19,14 +15,9 @@ def main():
     for case in cases:
         check(len(case), 0, "nonpassing check " + case.attrib["name"])
         check(case.get("status") not in {"disabled", "notrun", "skipped"}, True, "status")
-    print(f"PASS {len(cases)} checks", sorted(results))
+    print(f"PASS {len(cases)} checks on the new package")
     gds, = Path("tt_submission").glob("*.gds")
     check(gds.stem, "tt_um_stephen_ebert_flex6", "top module")
-    if args.original:
-        check(digest(gds.read_bytes()), reference["original_sha256"], "verified GDS")
-        check(digest(gds.with_suffix(".v").read_bytes()), reference["netlist"], "verified netlist")
-        print("Current precheck on the original layout and netlist from the private draft.")
-        return
     cfg = json.loads(Path("runs/wokwi/resolved.json").read_text())
     for key, value in (("DESIGN_NAME", gds.stem), ("CLOCK_PERIOD", 20), ("PDK", "ihp-sg13cmos5l")):
         check(cfg[key], value, key)
