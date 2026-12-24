@@ -41,6 +41,12 @@ jobs:
         run: |
           echo '4f889cc5b26b8362e62c7ed6aa70a16dfd3147fb2e3f18528627b6d6b5f1d02c  experiments/build7/qualification-inputs.sha256' | sha256sum -c -
           sha256sum --check experiments/build7/qualification-inputs.sha256
+      - name: Use the LibreLane 3.1.0 name for the post-global-routing antenna step
+        run: |
+          # Translate only the Classic flow anchor on this disposable runner.
+          sed -i 's/"+OpenROAD.RepairAntennas"/"+OpenROAD.RepairAntennasPostGRT"/' src/config.json
+          echo 'add2ca7891f7655b9bff57780539102ea1b81cdb54932b339e6c88558fc936fb  src/config.json' | sha256sum -c -
+          git diff -- src/config.json
       - name: Check out the pinned Tiny Tapeout actions
         uses: actions/checkout@v7
         with:
@@ -106,6 +112,7 @@ jobs:
           retention-days: 3
           if-no-files-found: warn
           path: |
+            src/config.json
             tt_submission/
             tt/precheck/reports/
             runs/wokwi/resolved.json
