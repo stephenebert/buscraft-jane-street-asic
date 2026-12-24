@@ -82,16 +82,18 @@ jobs:
           pdk: ihp-sg13cmos5l
           tools-ref: 18d837117bb87eb958fb0bd8702b498aed1652f7
           librelane-version: 3.1.0
-      - name: Read a verified copy of the original layout from the private draft
+      - name: Read the original tt_submission.zip from a temporary private input
         if: inputs.archived
-        env:
-          GH_TOKEN: ${{ github.token }}
+        uses: actions/checkout@v7
+        with:
+          ref: 424ef6eb5b77870df45793699c2b8a5ce705b766
+          path: original
+          persist-credentials: false
+      - name: Verify the original package, GDS and netlist before precheck
+        if: inputs.archived
         run: |
-          gh api -H 'Accept: application/octet-stream' "repos/$GITHUB_REPOSITORY/releases/assets/872984928" > original.zip
-          echo 'e1a42fe8c4ed2d062817f7da7b08c6d33c0fa2fefa40129512a7f6a4d928221f  original.zip' | sha256sum -c -
-          unzip -p original.zip tt_submission.zip > package.zip
-          echo '581c01ca3177338e56741e3feb94bfb51170f75d5fdc0b16513664a79ee49ddc  package.zip' | sha256sum -c -
-          unzip -q package.zip 'tt_submission/*'
+          echo '581c01ca3177338e56741e3feb94bfb51170f75d5fdc0b16513664a79ee49ddc  original/package.zip' | sha256sum -c -
+          unzip -q original/package.zip 'tt_submission/*'
           echo 'e78b4d526c188e595c1aa1e722666aac03565aac6b23e15ba6bee7288bf782f4  tt_submission/tt_um_stephen_ebert_flex6.gds' | sha256sum -c -
           echo '40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a  tt_submission/tt_um_stephen_ebert_flex6.v' | sha256sum -c -
           sha256sum tt_submission/*.{gds,v,lef}
