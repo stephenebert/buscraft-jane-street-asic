@@ -1,5 +1,5 @@
 name: Tiny Tapeout Build 7 layout
-run-name: Build 7 compatibility with ttihp27a and LibreLane 3.1.0
+run-name: ${{ inputs.archived && 'Current ttihp27a precheck of the verified Build 7 GDS' || 'Build 7 compatibility with ttihp27a and LibreLane 3.1.0' }}
 
 on:
   workflow_dispatch:
@@ -8,13 +8,17 @@ on:
         description: Run the isolated compatibility check on one runner
         type: boolean
         default: true
+      archived:
+        description: Check the original GDS from the private draft without rebuilding
+        type: boolean
+        default: false
 
 permissions:
   contents: read
 
 jobs:
   gds:
-    name: Build and precheck the 8x4 CMOS5L layout
+    name: ${{ inputs.archived && 'Precheck the verified draft layout' || 'Build and precheck the 8x4 CMOS5L layout' }}
     runs-on: ubuntu-26.04
     timeout-minutes: 360
     if: github.event.repository.private && inputs.single_runner
@@ -42,6 +46,7 @@ jobs:
           echo '4f889cc5b26b8362e62c7ed6aa70a16dfd3147fb2e3f18528627b6d6b5f1d02c  experiments/build7/qualification-inputs.sha256' | sha256sum -c -
           sha256sum --check experiments/build7/qualification-inputs.sha256
       - name: Use the LibreLane 3.1.0 name for the post-global-routing antenna step
+        if: ${{ !inputs.archived }}
         run: |
           # Translate only the Classic flow anchor on this disposable runner.
           sed -i 's/"+OpenROAD.RepairAntennas"/"+OpenROAD.RepairAntennasPostGRT"/' src/config.json
@@ -57,7 +62,7 @@ jobs:
       - name: Share tt_submission directly between the build and precheck
         run: python3 -B tools/prepare_build7_actions.py build/tt-actions
       - name: Reserve space for LibreLane and the Nix precheck tools
-        if: runner.environment == 'github-hosted'
+        if: runner.environment == 'github-hosted' && !inputs.archived
         shell: bash
         run: |
           # The disposable Ubuntu runner includes a large unused Android SDK.
@@ -71,13 +76,28 @@ jobs:
             exit 1
           fi
       - name: Harden from source and package the layout on this runner
+        if: ${{ !inputs.archived }}
         uses: ./build/tt-actions
         with:
           pdk: ihp-sg13cmos5l
           tools-ref: 18d837117bb87eb958fb0bd8702b498aed1652f7
           librelane-version: 3.1.0
+      - name: Read a verified copy of the original layout from the private draft
+        if: inputs.archived
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -H 'Accept: application/octet-stream' "repos/$GITHUB_REPOSITORY/releases/assets/872984928" > original.zip
+          echo 'e1a42fe8c4ed2d062817f7da7b08c6d33c0fa2fefa40129512a7f6a4d928221f  original.zip' | sha256sum -c -
+          unzip -p original.zip tt_submission.zip > package.zip
+          echo '581c01ca3177338e56741e3feb94bfb51170f75d5fdc0b16513664a79ee49ddc  package.zip' | sha256sum -c -
+          unzip -q package.zip 'tt_submission/*'
+          echo 'e78b4d526c188e595c1aa1e722666aac03565aac6b23e15ba6bee7288bf782f4  tt_submission/tt_um_stephen_ebert_flex6.gds' | sha256sum -c -
+          echo '40024a5bec0fa2cfe1d11029f039886842481fe253c1084cf4a7499563140f4a  tt_submission/tt_um_stephen_ebert_flex6.v' | sha256sum -c -
+          sha256sum tt_submission/*.{gds,v,lef}
+          cat tt_submission/pdk.json
       - name: Record the tool versions and routed outputs
-        if: always()
+        if: always() && !inputs.archived
         run: |
           git -C tt rev-parse HEAD || true
           docker image ls --digests --no-trunc
@@ -89,7 +109,7 @@ jobs:
             jq 'with_entries(select(.key | test("^(timing__(setup|hold)__ws|route__drc_errors|antenna__violating_nets|design__instance__area)$")))' runs/wokwi/final/metrics.json
           fi
       - name: Release the LibreLane image before installing Nix
-        if: runner.environment == 'github-hosted'
+        if: runner.environment == 'github-hosted' && !inputs.archived
         shell: bash
         run: |
           docker image rm ghcr.io/librelane/librelane:3.1.0 || echo "::warning::Image still in use"
@@ -101,10 +121,19 @@ jobs:
       - name: Verify precheck results and report any change from the archived layout
         run: |
           set -eo pipefail
-          python3 -B tools/compare_compat_layout.py | tee "$RUNNER_TEMP/compatibility.txt"
+          python3 -B tools/compare_compat_layout.py ${{ inputs.archived && '--original' || '' }} | tee "$RUNNER_TEMP/compatibility.txt"
           sed 's/^/    /' "$RUNNER_TEMP/compatibility.txt" >> "$GITHUB_STEP_SUMMARY"
+      - name: Keep just the new precheck reports for the verified layout
+        if: always() && inputs.archived
+        continue-on-error: true
+        uses: actions/upload-artifact@v7
+        with:
+          name: ttihp27a-original-check-${{ github.run_id }}-${{ github.run_attempt }}
+          retention-days: 3
+          if-no-files-found: warn
+          path: tt/precheck/reports/
       - name: Keep a separate private copy of the trial outputs
-        if: always()
+        if: always() && !inputs.archived
         continue-on-error: true
         uses: actions/upload-artifact@v7
         with:
