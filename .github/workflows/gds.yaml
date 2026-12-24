@@ -1,5 +1,5 @@
 name: Tiny Tapeout Build 7 layout
-run-name: Fresh ttihp27a route with 3.1.0 timing repair only
+run-name: Fresh ttihp27a route and independent SRAM power check
 
 on:
   workflow_dispatch:
@@ -31,6 +31,8 @@ jobs:
             /LICENSE
             /librelane_plugin_build7.py
             /librelane_plugin_sram_pdn.py
+            /librelane_plugin_sram_ir.py
+            /tools/sram_ir_view.py
             /odb_stripes.py
             /docs/info.md
             /docs/fabrication/submission-run-48229653967.json
@@ -56,9 +58,10 @@ jobs:
           assert steps.pop() == ["+OpenROAD.ResizerTimingPostGRT", "Project.BufferRepair"]
           assert steps[1] == ["+OpenROAD.RepairAntennas", "OpenROAD.RepairDesignPostGRT"]
           steps[1][0] = "+OpenROAD.RepairAntennasPostGRT"
+          steps.append(["OpenROAD.IRDropReport", "Project.SramIRDrop"])
           p.write_text(json.dumps(cfg, indent=2) + "\n")
           PY
-          echo 'e73d00484281babb3caa1cc75dd3e395ee270f12317fee1130ce555713dbbc7a  src/config.json' | sha256sum -c -
+          echo '08b4e6e8000585783db90e6dad9bbdfdbc419b36d66f4a5091a21561c2672b99  src/config.json' | sha256sum -c -
           git diff -- src/config.json
       - name: Check out the pinned Tiny Tapeout actions
         uses: actions/checkout@v7
@@ -142,7 +145,7 @@ jobs:
           test "${{ steps.precheck.outcome }}" = success
       - name: Bundle trial outputs apart from the verified release
         id: bundle
-        if: ${{ !cancelled() && hashFiles('tt_submission/*.gds') != '' }}
+        if: ${{ !cancelled() && hashFiles('runs/wokwi/resolved.json') != '' }}
         run: |
           printf '%s\n' "Trial ${{ github.run_id }} from ${{ github.sha }}" "Route ${{ steps.route.outcome }}" "Precheck ${{ steps.precheck.outcome }}" > trial.txt
           if test -f "$RUNNER_TEMP/compatibility.txt"; then cat "$RUNNER_TEMP/compatibility.txt" >> trial.txt; fi
@@ -150,7 +153,9 @@ jobs:
           zip -q -r trial.zip trial.txt src/config.json src/config_merged.json tt_submission/ \
             tt/precheck/reports*/ runs/wokwi/resolved.json runs/wokwi/final/metrics*.json \
             runs/wokwi/final/def/ runs/wokwi/final/sdf/ runs/wokwi/*-openroad-stapostpnr/summary.rpt \
-            runs/wokwi/*-openroad-stapostpnr/*/checks.rpt runs/wokwi/*-netgen-lvs/*json
+            runs/wokwi/*-openroad-stapostpnr/state_out.json runs/wokwi/*-openroad-stapostpnr/*/{checks,max,min}.rpt \
+            runs/wokwi/*-openroad-resizertimingpostgrt/*.{def,odb,v} runs/wokwi/*-netgen-lvs/reports/lvs.netgen.* \
+            runs/wokwi/*-project-sramirdrop/*.{rpt,csv,json,log,tcl} runs/wokwi/*-netgen-lvs/*json
           sha256sum trial.zip
           echo "sha=$(sha256sum trial.zip | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
       - name: Keep a separate private copy of the trial outputs
