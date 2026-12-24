@@ -1,26 +1,25 @@
 name: Tiny Tapeout Build 7 layout
+run-name: Build 7 compatibility with ttihp27a and LibreLane 3.1.0
 
 on:
   workflow_dispatch:
     inputs:
       single_runner:
-        description: Run GDS and precheck on one runner without uploading artifacts
+        description: Run the isolated compatibility check on one runner
         type: boolean
-        default: false
-  workflow_call:
+        default: true
 
 permissions:
   contents: read
 
 jobs:
   gds:
-    name: ${{ inputs.single_runner && 'GDS and CMOS5L precheck on one runner' || 'GDS and artifact upload' }}
-    runs-on: ubuntu-24.04
-    timeout-minutes: ${{ inputs.single_runner && 360 || 330 }}
-    outputs:
-      harden: ${{ steps.harden.outcome }}
+    name: Build and precheck the 8x4 CMOS5L layout
+    runs-on: ubuntu-26.04
+    timeout-minutes: 360
+    if: github.event.repository.private && inputs.single_runner
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
           sparse-checkout-cone-mode: false
@@ -35,24 +34,24 @@ jobs:
             /tools/prepare_hosted_actions.py
             /tools/prepare_build7_actions.py
             /tools/verify_hosted_layout.py
-            /tools/check_build7_layout.py
+            /tools/compare_compat_layout.py
             /src/
             /experiments/build7/
       - name: Verify registered RTL, SDCs and SRAM routing inputs
-        run: sha256sum --check experiments/build7/qualification-inputs.sha256
+        run: |
+          echo '4f889cc5b26b8362e62c7ed6aa70a16dfd3147fb2e3f18528627b6d6b5f1d02c  experiments/build7/qualification-inputs.sha256' | sha256sum -c -
+          sha256sum --check experiments/build7/qualification-inputs.sha256
       - name: Check out the pinned Tiny Tapeout actions
-        if: inputs.single_runner
-        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        uses: actions/checkout@v7
         with:
           repository: TinyTapeout/tt-gds-action
-          ref: c3bc88b5690120c76e1dbd802544452cd36fa40c
+          ref: cb8b42247b1281559588339aa31dc0229e10a273
           path: build/tt-actions
           persist-credentials: false
       - name: Share tt_submission directly between the build and precheck
-        if: inputs.single_runner
         run: python3 -B tools/prepare_build7_actions.py build/tt-actions
       - name: Reserve space for LibreLane and the Nix precheck tools
-        if: inputs.single_runner && runner.environment == 'github-hosted'
+        if: runner.environment == 'github-hosted'
         shell: bash
         run: |
           # The disposable Ubuntu runner includes a large unused Android SDK.
@@ -66,55 +65,55 @@ jobs:
             exit 1
           fi
       - name: Harden from source and package the layout on this runner
-        if: inputs.single_runner
         uses: ./build/tt-actions
-        with: &build_inputs
-          pdk: ihp-sg13cmos5l
-          tools-ref: 53ac72e47ea11d042505263ca35e0a7683d12a86
-          librelane-version: 3.1.0.dev4
-      - name: Harden from source with Tiny Tapeout ttihp27a
-        if: ${{ !inputs.single_runner }}
-        id: harden
-        uses: TinyTapeout/tt-gds-action@c3bc88b5690120c76e1dbd802544452cd36fa40c
-        with: *build_inputs
-      - name: Collect final gate, delay, source and PDK views
-        run: |
-          python3 experiments/build7/collect_qualification.py "$RUNNER_TEMP/build7-qualification"
-          docker image ls --digests --no-trunc > "$RUNNER_TEMP/build7-qualification/images.txt"
-      - name: Save exact simulation and equivalence inputs
-        if: ${{ !inputs.single_runner }}
-        uses: actions/upload-artifact@v7
         with:
-          name: build7-qualification
-          path: ${{ runner.temp }}/build7-qualification/
-          retention-days: 7
-          if-no-files-found: error
+          pdk: ihp-sg13cmos5l
+          tools-ref: 18d837117bb87eb958fb0bd8702b498aed1652f7
+          librelane-version: 3.1.0
+      - name: Record the tool versions and routed outputs
+        if: always()
+        run: |
+          git -C tt rev-parse HEAD || true
+          docker image ls --digests --no-trunc
+          for f in tt_submission/{*.gds,*.v,*.lef,pdk.json} runs/wokwi/*-openroad-resizertimingpostgrt/*.{def,odb,v} ; do
+            if test -f "$f"; then sha256sum "$f"; fi
+          done
+          if test -f tt_submission/pdk.json; then cat tt_submission/pdk.json; fi
+          if test -f runs/wokwi/final/metrics.json; then
+            jq 'with_entries(select(.key | test("^(timing__(setup|hold)__ws|route__drc_errors|antenna__violating_nets|design__instance__area)$")))' runs/wokwi/final/metrics.json
+          fi
       - name: Release the LibreLane image before installing Nix
-        if: inputs.single_runner && runner.environment == 'github-hosted'
+        if: runner.environment == 'github-hosted'
         shell: bash
         run: |
-          docker image rm ghcr.io/librelane/librelane:3.1.0.dev4 || echo "::warning::Image still in use"
+          docker image rm ghcr.io/librelane/librelane:3.1.0 || echo "::warning::Image still in use"
           df -h .
       - name: Run the official CMOS5L precheck on the local package
-        if: inputs.single_runner
         uses: ./build/tt-actions/precheck
         with:
-          tools-ref: 53ac72e47ea11d042505263ca35e0a7683d12a86
-      - name: Verify the ten prechecks and compare the new GDS and netlist
-        if: inputs.single_runner
-        shell: bash
+          tools-ref: 18d837117bb87eb958fb0bd8702b498aed1652f7
+      - name: Verify precheck results and report any change from the archived layout
         run: |
-          python3 -B tools/check_build7_layout.py | tee "$RUNNER_TEMP/layout-check.txt"
-          sed 's/^/    /' "$RUNNER_TEMP/layout-check.txt" >> "$GITHUB_STEP_SUMMARY"
-
-  precheck:
-    name: CMOS5L precheck from uploaded artifact
-    needs: gds
-    if: ${{ !cancelled() && !inputs.single_runner && needs.gds.outputs.harden == 'success' }}
-    runs-on: ubuntu-24.04
-    timeout-minutes: 95
-    steps:
-      - name: Run the official CMOS5L precheck on the packaged layout
-        uses: TinyTapeout/tt-gds-action/precheck@c3bc88b5690120c76e1dbd802544452cd36fa40c
+          set -eo pipefail
+          python3 -B tools/compare_compat_layout.py | tee "$RUNNER_TEMP/compatibility.txt"
+          sed 's/^/    /' "$RUNNER_TEMP/compatibility.txt" >> "$GITHUB_STEP_SUMMARY"
+      - name: Keep a separate private copy of the trial outputs
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v7
         with:
-          tools-ref: 53ac72e47ea11d042505263ca35e0a7683d12a86
+          name: ttihp27a-compat-${{ github.run_id }}-${{ github.run_attempt }}
+          retention-days: 3
+          if-no-files-found: warn
+          path: |
+            tt_submission/
+            tt/precheck/reports/
+            runs/wokwi/resolved.json
+            runs/wokwi/final/metrics.json
+            runs/wokwi/final/def/
+            runs/wokwi/final/sdf/
+            runs/wokwi/*-project-bufferrepair/
+            runs/wokwi/*-openroad-resizertimingpostgrt/*.def
+            runs/wokwi/*-openroad-resizertimingpostgrt/*.v
+            runs/wokwi/*-openroad-resizertimingpostgrt/*.odb
+            runs/wokwi/*-openroad-resizertimingpostgrt/state_out.json

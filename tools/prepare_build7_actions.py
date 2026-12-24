@@ -8,11 +8,11 @@ import sys
 
 from prepare_hosted_actions import stage_environment
 
-# TinyTapeout/tt-gds-action at c3bc88b5690120c76e1dbd802544452cd36fa40c.
+# TinyTapeout/tt-gds-action at cb8b42247b1281559588339aa31dc0229e10a273.
 # Verify the complete upstream files before selecting named steps.
 ACTIONS = {
     "action.yml": (
-        "fb4340bc7233db529347de433705d8ddfe25d3eaff5c911e073d382bba4134ab",
+        "9bc0dfa68f5255114494f3ae84f6415156c5fed9edf088ecdde317e1ac02c6be",
         {"Publish build logs", "Publish tt_submission artifact",
          "Upload gds_render (png) artifact"},
     ),
