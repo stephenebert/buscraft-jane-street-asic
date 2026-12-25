@@ -57,6 +57,13 @@ foreach inst [$block getInsts] {
     }
 }
 if {$count != 13} {error "Unexpected SRAM branch count $count"}
+
+# The extracted route in run 51706517852 left two limits unmet. Put the
+# four instruction loads behind one buffer near engine 2's DOUT[8] pin.
+isolate inst2d8 {fanout2040/A _33572_/A _32027_/A _29817_/B2} 1245.12 396.90
+# Split the long run from _20480_/Y to engine 3's address input.
+isolate addr3b6 {{engines[3].core.sram_store.imem/A_ADDR[6]}} 1409.28 309.96
+
 global_connect
 detailed_placement -incremental -use_diamond_legalizer
 check_placement -verbose

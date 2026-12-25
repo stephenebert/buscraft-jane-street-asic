@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: Apache-2.0
-"""Isolate the 16 nets identified by the 3.1.0 trial's extracted timing reports."""
+"""Isolate the 18 nets identified by the 3.1.0 trials' extracted timing reports."""
 import json
 from pathlib import Path
 import subprocess
@@ -17,16 +17,16 @@ INPUTS = {
     "odb": "b7349ad9ae2dbf1587af03c5e616c59039dec8b99838e3d875d3db4213d25436",
 }
 OUTPUTS = {
-    "trial.def": "13ad7df869f89dd1944c5e849c5c25a44cbea3ee0ecdb40ae04af61f503d1b52",
-    "trial.nl.v": "90f0132b3eacfdcedf249181e325f490c0a3d2802974be39a8851f1897f172da",
-    "trial.pnl.v": "d8606065482a7d5474ae7a68117082b591d9a69ed73374c9570bc91b864a379e",
+    "trial.def": "1d8948052e173c0ad5745725ee1774959d846ed17196a04e9f4abc23cdf559b9",
+    "trial.nl.v": "89b083b3f0a6f3cc2ac682e613a23b143acb6805ea168df3bd56b85288c2be6f",
+    "trial.pnl.v": "aaef43bafda8b4188924b6a687da9f533734e639a66ef30e9db7c63c7818d1d9",
 }
 
 
 @Step.factory.register()
 class TrialBuffers(Step):
     id = "Project.TrialBuffers"
-    name = "Isolate 16 long connections on the LibreLane 3.1.0 checkpoint"
+    name = "Isolate 18 long connections on the LibreLane 3.1.0 checkpoint"
     inputs = [DF.ODB, DF.DEF, DF.NETLIST]
     outputs = [*inputs, DF.POWERED_NETLIST]
     config_vars = []

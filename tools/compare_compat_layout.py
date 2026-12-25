@@ -7,6 +7,16 @@ import xml.etree.ElementTree as ET
 from verify_hosted_layout import RECEIPT, check, digest, normalized_gds
 
 
+def check_electrical_limits(metrics):
+    # The official precheck can pass even when extracted nets exceed a limit.
+    corners = ("nom_fast_1p32V_m40C", "nom_typ_1p20V_25C", "nom_slow_1p08V_125C")
+    for corner in corners:
+        for limit in ("cap", "slew", "fanout"):
+            key = f"design__max_{limit}_violation__count__corner:{corner}"
+            check(metrics.get(key), 0, key)
+        print(f"{corner} passed capacitance, slew and fanout checks")
+
+
 def main():
     reference = json.loads(RECEIPT.read_text())
     cases = ET.parse("tt/precheck/reports/results.xml").findall(".//testcase")
@@ -36,6 +46,7 @@ def main():
         print(key, value, "MATCH" if value == reference[key] else "DIFFERENT",
               "compared with run", reference["run_id"])
     print("New layout timing and equivalence require separate review if these differ.")
+    check_electrical_limits(json.loads(Path("runs/wokwi/final/metrics.json").read_text()))
 
 
 if __name__ == "__main__":
