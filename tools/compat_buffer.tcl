@@ -64,6 +64,9 @@ isolate inst2d8 {fanout2040/A _33572_/A _32027_/A _29817_/B2} 1245.12 396.90
 # Split the long run from _20480_/Y to engine 3's address input. Row 82
 # matches the inserted cell's power rails. Row 81 is mirrored.
 isolate addr3b6 {{engines[3].core.sram_store.imem/A_ADDR[6]}} 1409.28 313.74
+# Run 51758361652 reported zero violations, but the unfiltered fast-corner
+# report put engine 3's DOUT[0] at 64.223 fF against a 64 fF limit.
+isolate inst3d0 {wire2037/A fanout2036/A} 1397.76 306.18
 
 global_connect
 detailed_placement -incremental -use_diamond_legalizer
