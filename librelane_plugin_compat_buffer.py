@@ -17,7 +17,7 @@ INPUTS = {
     "odb": "b7349ad9ae2dbf1587af03c5e616c59039dec8b99838e3d875d3db4213d25436",
 }
 OUTPUTS = {
-    "trial.def": "1d8948052e173c0ad5745725ee1774959d846ed17196a04e9f4abc23cdf559b9",
+    "trial.def": "3cf1986cf77d0d779024f622234bff4ab7beb44f556edddbdfcb10073e080e3d",
     "trial.nl.v": "89b083b3f0a6f3cc2ac682e613a23b143acb6805ea168df3bd56b85288c2be6f",
     "trial.pnl.v": "aaef43bafda8b4188924b6a687da9f533734e639a66ef30e9db7c63c7818d1d9",
 }
