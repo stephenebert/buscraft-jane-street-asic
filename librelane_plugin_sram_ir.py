@@ -19,6 +19,9 @@ MARKERS = "77bfd265b8a00331d7a62e73e93d44bd094db2d06e692a44fb6c2639b6268cb8"
 
 def check_markers(report):
     text = report.read_text().replace("\\", "")
+    # OpenROAD lists the two sources in either order. Keep the net name,
+    # instance, marker type, layer and all four coordinates mandatory.
+    text = re.sub(r"(?m)^(\s*srcs: )inst:(\S+) net:VPWR$", r"\1net:VPWR inst:\2", text)
     pattern = (r"violation type: Shorts\s+srcs: net:VPWR inst:(\S+)\s+"
                r"bbox = \(([\d.]+), ([\d.]+)\) - \(([\d.]+), ([\d.]+)\) on Layer Metal4\s*")
     hits = re.findall(pattern, text)

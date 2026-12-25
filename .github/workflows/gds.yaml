@@ -33,6 +33,8 @@ jobs:
             /librelane_plugin_sram_pdn.py
             /librelane_plugin_sram_ir.py
             /tools/sram_ir_view.py
+            /tools/compat_buffer.tcl
+            /librelane_plugin_compat_buffer.py
             /odb_stripes.py
             /docs/info.md
             /docs/fabrication/submission-run-48229653967.json
@@ -58,10 +60,11 @@ jobs:
           assert steps.pop() == ["+OpenROAD.ResizerTimingPostGRT", "Project.BufferRepair"]
           assert steps[1] == ["+OpenROAD.RepairAntennas", "OpenROAD.RepairDesignPostGRT"]
           steps[1][0] = "+OpenROAD.RepairAntennasPostGRT"
+          steps.append(["+OpenROAD.ResizerTimingPostGRT", "Project.TrialBuffers"])
           steps.append(["OpenROAD.IRDropReport", "Project.SramIRDrop"])
           p.write_text(json.dumps(cfg, indent=2) + "\n")
           PY
-          echo '08b4e6e8000585783db90e6dad9bbdfdbc419b36d66f4a5091a21561c2672b99  src/config.json' | sha256sum -c -
+          echo '43ce7a6826002cdeabe5115401e17eccf438a8c9dcde87ef4274644212216795  src/config.json' | sha256sum -c -
           git diff -- src/config.json
       - name: Check out the pinned Tiny Tapeout actions
         uses: actions/checkout@v7
@@ -150,11 +153,17 @@ jobs:
           printf '%s\n' "Trial ${{ github.run_id }} from ${{ github.sha }}" "Route ${{ steps.route.outcome }}" "Precheck ${{ steps.precheck.outcome }}" > trial.txt
           if test -f "$RUNNER_TEMP/compatibility.txt"; then cat "$RUNNER_TEMP/compatibility.txt" >> trial.txt; fi
           shopt -s nullglob
-          zip -q -r trial.zip trial.txt src/config.json src/config_merged.json tt_submission/ \
+          debug=()
+          if [[ "${{ steps.route.outcome }}" != success ]]; then
+            debug=(runs/wokwi/*-odb-cellfrequencytables/*.{odb,def,v} runs/wokwi/*-openroad-rcx/*/*.spef)
+          fi
+          zip -q -r trial.zip "${debug[@]}" trial.txt src/config.json src/config_merged.json tt_submission/ \
             tt/precheck/reports*/ runs/wokwi/resolved.json runs/wokwi/final/metrics*.json \
             runs/wokwi/final/def/ runs/wokwi/final/sdf/ runs/wokwi/*-openroad-stapostpnr/summary.rpt \
             runs/wokwi/*-openroad-stapostpnr/state_out.json runs/wokwi/*-openroad-stapostpnr/*/{checks,max,min}.rpt \
             runs/wokwi/*-openroad-resizertimingpostgrt/*.{def,odb,v} runs/wokwi/*-netgen-lvs/reports/lvs.netgen.* \
+            runs/wokwi/*-project-trialbuffers/*.{json,log} runs/wokwi/*-magic-spiceextraction/{cif_scale,feedback}.txt \
+            runs/wokwi/*-openroad-stapostpnr/*/violator_list.rpt \
             runs/wokwi/*-project-sramirdrop/*.{rpt,csv,json,log,tcl} runs/wokwi/*-netgen-lvs/*json
           sha256sum trial.zip
           echo "sha=$(sha256sum trial.zip | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
