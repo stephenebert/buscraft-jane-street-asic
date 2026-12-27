@@ -8,27 +8,27 @@ Stephen Ebert, Jane Street Protocol Emulator ASIC Competition
 
 [![Build 7 tests and pin recordings](https://github.com/stephenebert/buscraft-jane-street-asic/actions/workflows/test.yaml/badge.svg?branch=main)](https://github.com/stephenebert/buscraft-jane-street-asic/actions/workflows/test.yaml) [![Tiny Tapeout GDS and precheck](https://github.com/stephenebert/buscraft-jane-street-asic/actions/workflows/gds.yaml/badge.svg?branch=main)](https://github.com/stephenebert/buscraft-jane-street-asic/actions/runs/49094746040)
 
-One Buscraft engine played a DS1621 temperature sensor for Linux. I set it to 28 °C and disconnected both simulated I²C wires for one read. Linux reported 0 °C. **I reconnected the wires and got 0 °C again.**
+I programmed one Buscraft engine to imitate a DS1621 temperature sensor. I set the temperature to 28 °C and disconnected both simulated I²C wires for one read. Linux reported 0 °C. **I reconnected the wires and got 0 °C again.**
 
-Linux made no GPIO calls on that read. The driver had cached the error code and converted it to 0 °C again. I [changed the driver](evidence/README.md#reconnecting-the-sensor) to check for errors before updating the cache. This time it went back to the sensor and got 28 °C.
+Linux reported the second zero without making a single GPIO call. The driver had cached the error code and converted it to 0 °C again. I [changed the driver](evidence/README.md#reconnecting-the-sensor) to check for errors before updating the cache. The patched driver went back to the sensor and got 28 °C.
 
 In another test I started reloading one engine partway through another engine’s SPI reply. [Would the next bit still come out on time?](#one-layout-different-programs)
 
 ## Check the recordings
 
-From the repository root, run this with Python 3.11 or later. It uses only the standard library.
+From the repository root, run the recording verifier with Python 3.11 or later. It uses only the standard library.
 
 ~~~sh
 python3 -B evidence/verify.py
 ~~~
 
-The [offline check](evidence/README.md#check-the-recordings) rejects deliberately altered recordings. Look for this last line.
+The [offline check](evidence/README.md#check-the-recordings) rejects deliberately altered recordings. A successful run ends with
 
 ~~~text
 PASS  Linux, four concurrent replies and twelve single-engine programs.
 ~~~
 
-If you run one thing, run that. Everything below is optional.
+If you only have time for one check, I’d run the verifier. Everything below is optional.
 
 [Reconnect the thermometer](#try-it) | [Try the SPI puzzle](#can-it-work-out-what-to-emulate) | [Run a fresh RTL simulation](#run-the-modbus-example)
 
@@ -46,13 +46,15 @@ I tried 64 different start times for the reload. The next SPI bit never moved. A
 
 ## Try it
 
-Extract [linux-evidence.zip](demo/linux-evidence.zip?raw=true) and open `linux-evidence/demo/index.html` locally. Select **Reconnect**, then **Local patch**. Try **Genuine 0 °C**. This time you can see the two zero bytes on the wires.
+Extract [linux-evidence.zip](demo/linux-evidence.zip?raw=true) and open `linux-evidence/demo/index.html` locally. Select **Reconnect**, then **Local patch**. Try **Genuine 0 °C**. Watch the data wire. For a genuine zero, the sensor sends two zero bytes.
 
-## Can it work out what to emulate?
+<a id="can-it-work-out-what-to-emulate"></a>
+
+## Can Buscraft work out what to emulate?
 
 My mystery SPI device shuffled the bits of a byte and inverted some of them. Buscraft asked four questions. I flipped one bit in one reply. **[Which byte would you send again?](experiments/four-questions/)** Open `experiments/four-questions/index.html` locally to try it.
 
-I disconnected the device. In RTL, Buscraft answered all 256 inputs over SPI. I changed one program, tried them in reverse order over I²C and got the same answers.
+I disconnected the device. In RTL, Buscraft answered all 256 inputs over SPI. I changed one program, sent the same 256 bytes in reverse order over I²C and got the same answers.
 
 ## What else did I try?
 
@@ -60,14 +62,14 @@ I disconnected the device. In RTL, Buscraft answered all 256 inputs over SPI. I 
 |---|---|
 | What if I withhold one acknowledgment? | Of [27 Linux drivers](evidence/README.md#one-missing-ack), 21 returned the error. Six gave me numbers, including three readings of −121 °C. |
 | Can all four engines answer at once? | [Microwire, SWD, 1-Wire and DALI](evidence/README.md#four-replies) drove their pins together for 219 clocks. I changed one request at a time. The other three buses matched edge for edge. |
-| Where would the first wrong bit appear? | I changed one instruction bit in an SD checksum program. [My interpreter predicted](experiments/sd-block/#reproduce) that all 512 data bytes would match and the first difference would be the second CRC bit. That’s where I saw it on both RTL and gates. |
+| Where would the first wrong bit appear? | I changed one instruction bit in an SD checksum program. [My interpreter predicted](experiments/sd-block/#reproduce) that all 512 data bytes would match and the first difference would be the second CRC bit. Both RTL and gates matched the prediction. |
 | Could the programs handle inputs chosen after they were written? | I [drew eight tasks](docs/receive-eight-replay.md), saved the programs, then drew the inputs. Only DALI hit my gate simulator’s 30-minute limit. In a [separate run with wire delays](experiments/eight-timing/observations/) all eight met their deadlines at three corners. |
 
 Linux also [enumerated a USB device](experiments/build7/usb_device/) with prepared replies. My [Ethernet receiver](experiments/ethernet-burst/) mixed bytes from two frames. I [stopped saving the payload](experiments/ethernet-stream/) and checked 256 frames at the minimum gap. Slowing the sender by 100 ppm cost me a good frame.
 
 ### A bit arrived 412 ps late
 
-My simulated HX711 reader got `42CFEE` instead of `C2CFEE`. The reader sampled at 100 ns. The first bit went high at 100.412 ns. I [swapped two engines](experiments/reader-assignment/), left the pins alone and got the one back in 80.298 ns. I allowed 22 ns for the return wire in that slow-corner simulation.
+My simulated HX711 reader got `42CFEE` instead of `C2CFEE`. The reader sampled at 100 ns. The first bit went high at 100.412 ns. I [swapped two engines](experiments/reader-assignment/), left the pins alone and saw the first bit go high at 80.298 ns. I allowed 22 ns for the return wire in that slow-corner simulation.
 
 [Which engine would you pick for JTAG?](experiments/pin-deadlines/) Look for the falling edge.
 
@@ -92,7 +94,7 @@ In the three `tx` fields look for `00ff`, silence after the bad checksum, then `
 
 My Icarus build could [drop an internal wire delay](experiments/wire-delay/). The [timing record](experiments/timing-runs/) separates the reruns from the older tests. I count the older ones for cell delays only.
 
-The [pin tests](.github/workflows/test.yaml) run on the selected revision. Registered experiments use the [original assembler](docs/current-release.md#check-the-tagged-checkout). All ten [Tiny Tapeout prechecks](docs/current-release.md#physical-implementation) passed. The [18 layout inputs](experiments/build7/qualification-inputs.sha256) are unchanged since [that build](https://github.com/stephenebert/buscraft-jane-street-asic/actions/runs/49094746040). See the [proofs and gate checks](docs/reviewer-start.md#how-did-i-check-the-hardware).
+The [pin tests](.github/workflows/test.yaml) run on the selected revision. Registered experiments use the [original assembler](docs/current-release.md#check-the-tagged-checkout). All ten [Tiny Tapeout prechecks](docs/current-release.md#physical-implementation) passed. The [18 layout inputs](experiments/build7/qualification-inputs.sha256) are unchanged since [the source rebuild](https://github.com/stephenebert/buscraft-jane-street-asic/actions/runs/49094746040). See the [proofs and gate checks](docs/reviewer-start.md#how-did-i-check-the-hardware).
 
 <a id="firmware-authors"></a>
 
