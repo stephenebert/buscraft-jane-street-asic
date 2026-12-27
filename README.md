@@ -10,7 +10,7 @@ Stephen Ebert, Jane Street Protocol Emulator ASIC Competition
 
 One Buscraft engine played a DS1621 temperature sensor for Linux. I set it to 28 °C and disconnected both simulated I²C wires for one read. Linux reported 0 °C. **I reconnected the wires and got 0 °C again.**
 
-Linux made no GPIO calls on that read. The driver had cached the zero. I [changed the driver](evidence/README.md#reconnecting-the-sensor) to check for errors before updating the cache. This time it went back to the sensor and got 28 °C.
+Linux made no GPIO calls on that read. The driver had cached the error code and converted it to 0 °C again. I [changed the driver](evidence/README.md#reconnecting-the-sensor) to check for errors before updating the cache. This time it went back to the sensor and got 28 °C.
 
 In another test I started reloading one engine partway through another engine’s SPI reply. [Would the next bit still come out on time?](#one-layout-different-programs)
 

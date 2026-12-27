@@ -6,7 +6,7 @@ won arbitration at the first identifier bit. Buscraft acknowledged too early for
 slower peer and too late for the faster one. A fresh request still
 returned the correct `555#33` in both cases.
 
-This follow-up to page 6 uses the [SocketCAN images](../../results/build7/socketcan/fixture/)
+This follow-up to page 8 uses the [SocketCAN images](../../results/build7/socketcan/fixture/)
 and a subset of the [recorded inputs](../../results/build7/socketcan/rtl/session.json).
 It runs the four engines on unmodified functional RTL at 50 MHz. All
 periods below describe **only the competing peer frame**. Buscraft

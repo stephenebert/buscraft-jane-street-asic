@@ -13,7 +13,7 @@ PIN_RANGE 3 1671 1671
 PIN_READ ds1621 3 0
 ~~~
 
-The count didn't move. The driver had cached the zero. Nine seconds later the next read did reach the sensor. I changed the driver to check the read status before updating its cache and repeated the experiment.
+The count didn't move. The driver had cached the error code and converted it to 0 °C again. Nine seconds later the next read did reach the sensor. I changed the driver to check the read status before updating its cache and repeated the experiment.
 
 | Linux 7.3.8 | Before | Wires open | First read after reconnecting | GPIO calls on that read | Nine seconds later |
 |---|---:|---:|---:|---:|---:|
