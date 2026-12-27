@@ -52,7 +52,7 @@ All three report zero setup and hold violations. Worst hold slack is
 The three cell-library corners use nominal extracted interconnect RC. Their
 temperatures describe timing models, not measured chip temperatures.
 
-Reported standard-cell area is 592,304 square micrometres, compared with
+Reported standard-cell area is 592,304 square micrometers, compared with
 592,273 in the first 40 MHz candidate. Utilization changes from 65.6318% to
 65.6352%, with 36,513 non-filler standard cells instead of 36,510. These are
 standard-cell metrics; total instance counts also include filler cells.

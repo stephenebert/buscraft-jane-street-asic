@@ -47,7 +47,7 @@ class AffineProgram:
         work = [[row, 1 << j] for j, row in enumerate(source_rows)]
         rank = 0
         pivots = []
-        # Eliminate from the last consumed variable towards the first. Eliminating
+        # Eliminate from the last consumed variable toward the first. Eliminating
         # every other row makes each retained row's last nonzero bit its pivot.
         for col in reversed(range(n)):
             found = next((j for j in range(rank, len(work))

@@ -284,7 +284,7 @@ def loaded_images(rows, implementation, program):
         req = (row['ui_in'] >> (7 if implementation == 'tempo' else 0)) & 1
         fields = row['ui_in'] & (127 if implementation == 'tempo' else 254)
         if pending is not None:
-            require(fields == pending[1], 'host fields changed before acknowledgement')
+            require(fields == pending[1], 'host fields changed before acknowledgment')
         if req != request:
             require(pending is None, 'overlapping host request')
             pending = (req, fields, row['t_ps'])

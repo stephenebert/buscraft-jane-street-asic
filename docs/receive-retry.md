@@ -35,7 +35,7 @@ Four input transitions in the functional sweep coincided with rising clock edges
 
 ## Retrying a temperature read
 
-In the [Linux 6.12 experiment](../experiments/build7/driver_matrix/) I waited for cache expiry. On Linux 7.3.8 I also tried reading immediately. In `linux/pin-retry/README.md` compare calls 8 and 9. The watcher flagged the missing acknowledgement on call 8. The stock drivers then served call 9 from cache, so the watcher saw no second transfer.
+In the [Linux 6.12 experiment](../experiments/build7/driver_matrix/) I waited for cache expiry. On Linux 7.3.8 I also tried reading immediately. In `linux/pin-retry/README.md` compare calls 8 and 9. The watcher flagged the missing acknowledgment on call 8. The stock drivers then served call 9 from cache, so the watcher saw no second transfer.
 
 | Driver | Adapter error | Stock reading twice | Fresh reading after the local fix |
 |---|---|---:|---:|

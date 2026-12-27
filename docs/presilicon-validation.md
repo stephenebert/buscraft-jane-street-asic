@@ -6,7 +6,7 @@ optional.
 
 The [competition brief](https://blog.janestreet.com/protocol-emulator-asic-competition/)
 asks for CMOS5L synthesis, placement/routing and timing checks; FPGA testing
-is suggested if available. Selected designs are fabricated afterwards. Digital
+is suggested if available. Selected designs are fabricated afterward. Digital
 evidence can support that decision, but cannot demonstrate a manufactured chip
 or replace complete-shuttle integration and signoff.
 

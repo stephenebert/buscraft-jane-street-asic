@@ -20,7 +20,7 @@ for 50 guest milliseconds and verifies the PTY queue and kernel counters.
 It measures a queue state, not an application or CAN timing deadline.
 
 The node and the bridge race at the simulated bit level. The bridge handles
-arbitration, retry, acknowledgements and CRC errors. Linux sees serial
+arbitration, retry, acknowledgments and CRC errors. Linux sees serial
 frames. The simulated circuit waits while the application runs. The guest
 can wait indefinitely between commands. The QEMU machine has no virtual NIC
 and both the guest build and execution containers use `--network none`.

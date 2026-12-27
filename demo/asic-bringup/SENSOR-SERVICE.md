@@ -78,7 +78,7 @@ controller access must remain serialized through this instance. The sensor
 engine is fixed for the service lifetime; `select_engine` is refused so detach
 cannot accidentally target the peer. The clock and ISA fields are declarations
 bound to the uploaded word digest, not an analysis of the words' timing. Use the
-matching generated image rather than relabelling a program for another clock.
+matching generated image rather than relabeling a program for another clock.
 
 Reset reserves UIO0--3 for engine 0 and UIO4--7 for engine 1, even while stopped.
 STOP alone preserves those reservations. The explicit `stop_peer(...,

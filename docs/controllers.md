@@ -5,7 +5,7 @@ In the first set of tests I ran the same programs on the 50 MHz RTL and the fina
 | Role | What the peer did | What Buscraft did |
 |---|---|---|
 | [SPI controller, 9 trials](../experiments/build7/spi_uart/#spi-controller) | Changed the reply between runs, then disturbed one bit during the high phase. | Drove a 2.5 MHz clock within each byte. The 59-word program held select low for 32 clocks and saved four received bytes. |
-| [I²C controller, 8 trials](../experiments/build7/i2c_controller/) | Answered at address `48`, stretched the clock or withheld an acknowledgement. | Wrote register pointer `12`, issued a repeated START, read three bytes and generated STOP in 578.68 µs. Stretching extended the exchange to 589.48 µs. |
+| [I²C controller, 8 trials](../experiments/build7/i2c_controller/) | Answered at address `48`, stretched the clock or withheld an acknowledgment. | Wrote register pointer `12`, issued a repeated START, read three bytes and generated STOP in 578.68 µs. Stretching extended the exchange to 589.48 µs. |
 | [Full-duplex UART, 3 trials](../experiments/build7/spi_uart/#simultaneous-full-duplex-uart) | Started a separate 1 Mbaud 8N1 stream 377 ns after the first outgoing start bit. | Two engines sent and received four frames each. Corresponding frames overlapped for at least 9.623 µs out of 10 µs. A bad final receive stop bit faulted only the receiver. |
 
 ## All four SPI modes

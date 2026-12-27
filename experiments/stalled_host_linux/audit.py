@@ -34,7 +34,7 @@ def _commands(rows, begin, end):
         for request in (low, high, commit):
             selected = _clip(rows, request['request_ps'], request['ack_ps'])
             require(all(row['ui_in'] == selected[0]['ui_in'] for row in selected),
-                    'host payload changed before acknowledgement')
+                    'host payload changed before acknowledgment')
         result.append(dict(engine=low['engine'], command=commit['nibble'],
             value=low['nibble'] | (high['nibble'] << 4),
             begin_ps=low['request_ps'], request_ps=commit['request_ps'],
@@ -87,7 +87,7 @@ def _startup(observation):
     for request in requests:
         selected = _clip(rows, request['request_ps'], request['ack_ps'])
         require(all(row['ui_in'] == selected[0]['ui_in'] for row in selected),
-                'startup fields changed before public acknowledgement')
+                'startup fields changed before public acknowledgment')
         require(not _state(rows, request['ack_ps'])['uo_out'] & 128,
                 'startup public loader error')
     for index, value in readbacks:

@@ -16,7 +16,7 @@ The frozen plan has 72 main histories and 72 matched UART references:
 
 The reference loads both programs, leaves the trigger stopped and starts the
 UART with equal transport work. Its complete UART latch/output-enable edges,
-START acknowledgement, clock origin and end time must match the active-trigger
+START acknowledgment, clock origin and end time must match the active-trigger
 case exactly. The observer also decodes complete 8-N-1 frames. There is no
 best-fit alignment or ignored leading interval.
 

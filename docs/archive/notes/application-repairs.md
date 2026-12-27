@@ -10,7 +10,7 @@ frozen chip or its instruction programs.
 | One rising notification from the 1,500 microsecond pulse | No notification | One rising notification from the same pulse |
 | Both observed directions from the 1,800 microsecond pulse | Falling only | Rising then falling through an experimental kernel/driver handoff |
 | Correct MAX31855 temperature conversion | Seven profiles select the wrong ambient scale | All 24 display rows match the original predictions |
-| Recognize MAX31855 sensor faults in buffered readings | Nine fault rows print numbers without a label | Nine labelled fault rows with raw frames and withheld temperatures |
+| Recognize MAX31855 sensor faults in buffered readings | Nine fault rows print numbers without a label | Nine labeled fault rows with raw frames and withheld temperatures |
 
 These are local repairs to pinned historical Linux code. They are not upstream
 releases or claims of new defects in current Linux. The original sources,
@@ -98,7 +98,7 @@ treating those numbers as valid temperatures.
 The separate [sensor-aware display](../../max31855-fault-display.md) now does that.
 It prints `OPEN_CIRCUIT`, `SHORT_TO_GND` or `SHORT_TO_VCC`, keeps the raw frame,
 and withholds misleading temperatures. Eight Linux boots produced 15 valid
-numeric rows and nine correctly labelled fault rows. All raw scans, direct
+numeric rows and nine correctly labeled fault rows. All raw scans, direct
 read results and wire replies match the scale-only run. Another 65 compiled
 controls cover combined faults, malformed frames, metadata and read errors.
 This opt-in utility requires the validated MAX31855 buffer layout; it does

@@ -48,7 +48,7 @@ The JSON separates all three corners and records the sample counts.
 | SPI CRC falling clock to changed MISO | 2 plus polling | 159.227 | 143.289 |
 | I²C first SCL fall to next fall, ordinary bit | 125 | 2,519.614 | 2,500.000 |
 | I²C peer release to next SCL fall, stretched read | 53 | 1,159.227 | 1,117.000 |
-| CAN TXD acknowledgement width, either site | 300–303 | 6,079.614 | 6,039.880 |
+| CAN TXD acknowledgment width, either site | 300–303 | 6,079.614 | 6,039.880 |
 | LIN identifier start to first reply, 92 hex | 26,062 | 521,339.227 | 521,304.495 |
 | LIN identifier start to first reply, 61 hex | 26,063 | 521,359.227 | 521,307.620 |
 | SMBus read-address ACK fall to first data drive | 3 | 159.227 | 114.560 |

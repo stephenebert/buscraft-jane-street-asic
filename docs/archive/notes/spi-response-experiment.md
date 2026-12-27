@@ -79,7 +79,7 @@ The original branch-based program occupies 16 of 64 words:
 MISO is output bit 1. SPI inputs reuse `ui[0:2]` for SCLK, MOSI and CS after
 loading. One physical controller must own these shared loader/input wires;
 independent drivers cannot both remain connected and enabled. Keep START data
-stable through acknowledgement, then hold loader request unchanged during SPI.
+stable through acknowledgment, then hold loader request unchanged during SPI.
 There are no spare `uio` inputs in the current status-output allocation. A
 dedicated push-pull output supports this single-target experiment; shared-bus
 tri-state MISO is not implemented.

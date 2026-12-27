@@ -1,6 +1,6 @@
 # How Linux detected an unanswered I²C address
 
-Linux 7.3.8 ran in QEMU. Its stock GPIO I²C controller drove the simulated clock and data pins. A diagnostic addressed an unused address. On all four attempts the data line stayed high during the acknowledgement clock, and Linux returned `ENXIO`. The next read from a present device succeeded. This happened in all eight stock-driver boots.
+Linux 7.3.8 ran in QEMU. Its stock GPIO I²C controller drove the simulated clock and data pins. A diagnostic addressed an unused address. On all four attempts the data line stayed high during the acknowledgment clock, and Linux returned `ENXIO`. The next read from a present device succeeded. This happened in all eight stock-driver boots.
 
 The [earlier temperature experiment](reviewer-start.md#two-drivers-reported-a-temperature-the-sensor-never-sent) used a test adapter to return an error and showed how the stock DS1621 and LM77 drivers converted it to 0 °C. Here the Linux controller determined the error from the pins. The stock sensor drivers handled healthy reads in this experiment. The missing-address diagnostic was a separate userspace request.
 

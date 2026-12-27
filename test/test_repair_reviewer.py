@@ -168,7 +168,7 @@ class RepairReviewerTests(unittest.TestCase):
                 HostConfig=dict(NetworkMode="none", ReadonlyRootfs=True), Mounts=[dict(Destination="/work", RW=False)])])
             root = aggregate / "qualification"
             # This acceptance wrapper describes the retained single-engine run.
-            # Supply its exact helper version instead of relabelling new helpers.
+            # Supply its exact helper version instead of relabeling new helpers.
             frozen = aggregate / 'historical-source'
             for name in audit.SOURCE_PATHS:
                 dest = frozen/name; dest.parent.mkdir(parents=True, exist_ok=True)

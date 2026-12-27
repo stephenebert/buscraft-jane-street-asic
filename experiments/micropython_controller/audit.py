@@ -167,7 +167,7 @@ def audit(folder, *, micropython_binary=None):
             observed=value_at(bit['t_ns']*1000,5)
             assert observed==bit['bit'];word=(word<<1)|observed
         assert word==sensor['raw_word']==frame['word']
-        # UART bytes are decoded at bit centres from separate edge observations.
+        # UART bytes are decoded at bit centers from separate edge observations.
         lo,hi=frame['start_ns']*1000,frame['end_ns']*1000
         decoded=[];period=6_400_000
         # Begin before the SPI window so a UART data edge cannot be mistaken

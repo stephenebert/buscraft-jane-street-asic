@@ -19,7 +19,7 @@ The other files in `notes/` came from `44521479`. The [workflow archive](workflo
 | Era | What to read | What changed |
 |---|---|---|
 | Single engine | [Legacy contract](notes/programmable-io.md), [recorded MCP23017 walkthrough](../../demo/judge_walkthrough/README.md) | 64 instruction words, 20 MHz. The original interpreter and `test/rtl_mutations.json` belong here. |
-| Two engines | [6×4 review](reviews/competition-readiness.md), [interface](../flex-migration.md), [November 8×4 layout](../../results/tt_standard_8x4_45102735164.json) | The 128-word family includes the old `test/current_core_mutations.json` catalogue. The November 8×4 ran at 40 MHz. |
+| Two engines | [6×4 review](reviews/competition-readiness.md), [interface](../flex-migration.md), [November 8×4 layout](../../results/tt_standard_8x4_45102735164.json) | The 128-word family includes the old `test/current_core_mutations.json` catalog. The November 8×4 ran at 40 MHz. |
 | Two engines, 512 words each | [Build 5 workloads](notes/build5-compatibility.md) | 512 instruction words per engine. |
 | Four engines, 40 MHz | [Build 6 experiments](../../experiments/build6/README.md) | Shared data memory and four engines at 40 MHz. |
 | Final design, 50 MHz | [Selected instruction set](../isa.md), [test map](../../test/README.md) | Full-cycle fetch and private 16-bit arithmetic. The top name retains the suffix `flex6`. |

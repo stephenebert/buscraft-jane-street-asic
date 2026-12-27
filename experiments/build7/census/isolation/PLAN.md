@@ -1,6 +1,6 @@
 # Two active engines, one malformed I²S input
 
-Scope fixed before firmware. Supplementary to the catalogue grading. Run at 50 MHz
+Scope fixed before firmware. Supplementary to the catalog grading. Run at 50 MHz
 without acceleration, using the frozen loader, assembler, RTL and hosted Build 7
 functional netlist. Compare every recorded pin event across models.
 

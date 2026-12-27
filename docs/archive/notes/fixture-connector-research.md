@@ -55,7 +55,7 @@ ends, restrain the bundles and avoid repeatedly flexing the terminations.
 
 Use **three Adafruit product 5095** screw-mount terminal carriers, **$24.95 each**.
 Its official description provides socket headers for an already-headered Pico,
-labelled terminals and a mounting base; no Pico is included. Its 12–28 AWG wire
+labeled terminals and a mounting base; no Pico is included. Its 12–28 AWG wire
 range includes the selected 24 AWG wire. Do not substitute product 5096, which
 the supplier marks no longer stocked, or a kit whose sockets need soldering.
 Do not fit the loose auxiliary headers included for an unheadered Pico.

@@ -46,7 +46,7 @@ request sequence number, per-line sequence number and timestamp. There are
 14 delivered records across these boots. With one requested line, the offset
 is zero and both sequence numbers start at one and advance together. No-event
 cases must have no records. Timestamps must agree with the application event
-and cannot go backwards; these are dispatch times, not hardware event times.
+and cannot go backward; these are dispatch times, not hardware event times.
 
 ## Checking the test itself
 

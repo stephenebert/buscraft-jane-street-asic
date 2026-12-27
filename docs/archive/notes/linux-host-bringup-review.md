@@ -46,7 +46,7 @@ exclusive ownership, and an absolute monotonic trigger deadline.
 
 The [continuous board controller](../../../demo/asic-bringup/continuous.py) switches
 to PWM while reset is asserted, verifies the SDK's 20 MHz frequency readback,
-and loads the complete program with the clock running. An ARM acknowledgement
+and loads the complete program with the clock running. An ARM acknowledgment
 names the program hash, SDK and declared board. The Pi starts its conservative
 20 ms lease **before** sending ARM; a delayed USB reply is rejected. The
 kernel checks the deadline again immediately before asserting its source, so
@@ -68,7 +68,7 @@ Keep the ASIC selected for the whole armed attempt. Shuttle deselection powers
 the design down; its program and execution state cannot be retained. After a
 deselection or power interruption, cancel the old host attempt, create a new
 board controller, run controlled startup and reload before arming with a new
-host generation token. A previous ARM acknowledgement or loader session is
+host generation token. A previous ARM acknowledgment or loader session is
 no longer valid. The RTL's powered `ena=0` retention test does not model a
 power cycle.
 

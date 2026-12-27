@@ -213,7 +213,7 @@ def main():
     parser.add_argument(
         "--decode",
         action="store_true",
-        help="rerun catalogue decoders in Docker (PXX1 uses separate options)",
+        help="rerun catalog decoders in Docker (PXX1 uses separate options)",
     )
     parser.add_argument(
         "--sigrok-dir",
@@ -263,7 +263,7 @@ def main():
     eligible = {
         r for r, v in draw.load("external/inventory.json").items() if v["status"] == "eligible"
     }
-    require(eligible == set(order + extra) | set(wide.DURATION) | {"dcf77"}, "catalogue coverage")
+    require(eligible == set(order + extra) | set(wide.DURATION) | {"dcf77"}, "catalog coverage")
     timing(key, args.decode)
     print("I²S: early and late boundaries rejected, next samples recovered, DAC unchanged")
 

@@ -11,7 +11,7 @@ fall. Neither endpoint can see the other's state, the raw bus, or the injector.
 Both pins at each endpoint have the same stable-level filter threshold. A level
 lasting >= threshold ticks is accepted, with filter expiry before a new raw
 transition at that tick. Raw pins resolve open-drain pull-low intents; released
-pins rise immediately. There is no analogue waveform, metastability, stretching,
+pins rise immediately. There is no analog waveform, metastability, stretching,
 arbitration, recovery, or target reset timeout. Initial pins and filters are high.
 
 The optional SCL low pulse begins in the fourth ordinary data high phase. Its

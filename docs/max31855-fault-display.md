@@ -41,7 +41,7 @@ converts failure into a plausible thermocouple measurement.
 
 The [literal acceptance plan](../experiments/max31855_fault_display/plan.json)
 was hashed before execution. Eight real Linux/RTL boots use the original fixed
-profiles: 64 reads, 24 raw scans, 15 valid display rows and nine labelled fault
+profiles: 64 reads, 24 raw scans, 15 valid display rows and nine labeled fault
 rows. Direct results, raw scans and all reply bytes must match the scale-only
 before run. The kernel, driver, fixture, guest, sensor firmware and frozen RTL
 remain unchanged. The isolated guest retains its historical `/iio_generic_buffer`
@@ -67,11 +67,11 @@ retained. Review then added the ten shared read-result controls and narrowed
 the specialized help text before a second source freeze and repeated full run.
 The original display acceptance plan and all its literal rows remain unchanged.
 
-The independent observer checks every labelled row against the frozen literal
+The independent observer checks every labeled row against the frozen literal
 plan, public-pin SPI/UART provenance, unchanged acquisition observations, source
 and binary hashes, and the actual utility/guest/module bytes inside every booted
 initramfs. Original generic numeric parsing is explicitly inapplicable to the
-new labelled rows; its acquisition checks remain, and a separate parser validates
+new labeled rows; its acquisition checks remain, and a separate parser validates
 the entire new output. Unit controls reject swapped labels, missing raw bytes,
 valid-looking fault temperatures, altered acquisition, missing control cases,
 and substituted binaries. The observer and its rejection tests run normally

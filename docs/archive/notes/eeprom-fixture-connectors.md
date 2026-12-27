@@ -28,7 +28,7 @@ flowchart LR
     C["CONTROLLER Pico H + carrier"] --- DC["9-pin removable pair: 4 wires"]
     R["RECORDER Pico H + carrier"] --- DR["Two-row 15-pin pair: 8 wires"]
     F["ULX3S + fixed header adapters"] --- DF["25-pin removable pair: 24 wires"]
-    DH --- J["Fixed labelled harness junctions"]
+    DH --- J["Fixed labeled harness junctions"]
     DC --- J
     DR --- J
     DF --- J
@@ -109,7 +109,7 @@ board. A standard pin-by-pin cable does not authorize such a breakout substituti
 ## Fixed junctions and resistor placement
 
 Each WAGO 221-415 is **one electrical net: all five contacts are joined**. It is
-not five isolated circuits. Use a separate labelled block for each row below,
+not five isolated circuits. Use a separate labeled block for each row below,
 one conductor per clamp. Unused openings remain empty.
 
 | Block | Connections | Used contacts |
@@ -152,7 +152,7 @@ It checks every endpoint against the frozen harness, all **16 combinations of
 signal-connector disconnection**, ground/resistor placement, and seven deliberate
 mistakes including an omitted pull-up feed, moved reset resistor, missing probe,
 swapped recorder channels and a VGA substitution. These are logical consistency
-checks. They do not validate conductor contact, analogue leakage, physical fit,
+checks. They do not validate conductor contact, analog leakage, physical fit,
 hot-plug ratings or signal integrity, and do not authorize arbitrary powered
 subsets. The [bench checklist](eeprom-bench-checklist.md) remains the operating
 procedure: all signals isolated for power/programming changes; all boards
@@ -167,7 +167,7 @@ every Pico GPIO has a reverse diode. A later simplified operating procedure
 would need its own review.
 
 The first bench objective remains functional bring-up and independently captured
-digital transactions. An analogue I2C rise-time compliance claim would require
+digital transactions. An analog I2C rise-time compliance claim would require
 appropriate measurement equipment; the Pico digital recorder alone cannot
 provide that measurement. Such a compliance claim is not needed to order the
 selected components or to perform the narrower functional experiment.

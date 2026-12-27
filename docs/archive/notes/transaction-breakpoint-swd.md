@@ -4,7 +4,7 @@ This is an executable Python model of one explicitly configured STM32F103C8,
 Cortex-M3, ADIv5 SW-DP and AP0 AHB-AP profile. It does not communicate with an MCU,
 execute its firmware, or establish a physical breakpoint latency. The purpose is
 to replace a guessed debug delay with a reviewable sequence of requests, posted
-operations, acknowledgements, data bits and SWCLK periods.
+operations, acknowledgments, data bits and SWCLK periods.
 
 The independent bus experiment can hold I2C SCL at its chosen transaction boundary
 while this modeled debugger requests a halt, confirms it, reads one known RAM word,
@@ -116,7 +116,7 @@ The prearm sequence is counted separately and never hidden inside the hold:
    first, another 51 high clocks, and 8 low idle clocks. Read IDCODE.
 2. Write ABORT=`0x1E` to clear sticky status; SELECT=`0` chooses AP0 and bank zero.
 3. Write CTRL/STAT=`0x50000000`, requesting debug and system power. Poll until
-   both acknowledgement bits in mask `0xA0000000` are set. Power requests remain
+   both acknowledgment bits in mask `0xA0000000` are set. Power requests remain
    asserted during the session.
 4. Set AP CSW=`0x23000002`: 32-bit word transfers, address increment disabled,
    declared Cortex-M AHB protection/master attributes. TAR is therefore stable

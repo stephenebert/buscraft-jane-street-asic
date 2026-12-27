@@ -14,7 +14,7 @@ I ran [Linux at c912c0c963de](https://github.com/torvalds/linux/commit/c912c0c96
 
 ## What came back after a missed ACK
 
-The sensor withheld one read-address acknowledgement. My virtual adapter chose which error to return to Linux. All eight drivers below returned the same temperatures on both kernels.
+The sensor withheld one read-address acknowledgment. My virtual adapter chose which error to return to Linux. All eight drivers below returned the same temperatures on both kernels.
 
 | Driver | Adapter returned −121 | Adapter returned −6 |
 |---|---:|---:|

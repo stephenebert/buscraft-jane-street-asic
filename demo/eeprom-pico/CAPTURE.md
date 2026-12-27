@@ -108,7 +108,7 @@ The source checked here is Pico SDK commit
 - [DMA API](https://github.com/raspberrypi/pico-sdk/blob/079c6f39023649b154152db30f1d781e884879bc/src/rp2_common/hardware_dma/include/hardware/dma.h): DREQ configuration, completion and abort erratum.
 - [PIO API](https://github.com/raspberrypi/pico-sdk/blob/079c6f39023649b154152db30f1d781e884879bc/src/rp2_common/hardware_pio/include/hardware/pio.h): input configuration, clock division and IRQ flags.
 
-The sampler and transport are project code, not a copied logic-analyser example.
+The sampler and transport are project code, not a copied logic-analyzer example.
 SDK linkage and notices remain the enclosing build's responsibility. Local
 compilation, instruction inspection and trace-format checks precede physical
 use; compilation alone cannot validate acquisition or its clock assumptions.

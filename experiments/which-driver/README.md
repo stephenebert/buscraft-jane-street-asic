@@ -53,7 +53,7 @@ There were no wrong calls in the live runs with these six drivers. The first 48 
 
 The Linux guests made real driver calls in QEMU. A virtual adapter turned each request into simulated I²C traffic and passed the answer back. Linux waited at least 8.1 guest seconds between reads to let the cache expire. This is separate from the immediate retry after [reconnecting the wires](../../evidence/README.md#reconnecting-the-sensor). The bridge omitted idle time between requests. Real hardware might expose timing differences.
 
-One 131-word sensor program served all six workloads. A one-word change at instruction 68 removed the fault for the clean runs. The first observer used 115 words and the revision used 137. Neither read shared SRAM. On pins 5 and 4, 00 means no fault, 11 means undecided, 01 means stock and 10 means patched. A definite decision came during the acknowledgement of the next register byte. The observer stops looking after that command.
+One 131-word sensor program served all six workloads. A one-word change at instruction 68 removed the fault for the clean runs. The first observer used 115 words and the revision used 137. Neither read shared SRAM. On pins 5 and 4, 00 means no fault, 11 means undecided, 01 means stock and 10 means patched. A definite decision came during the acknowledgment of the next register byte. The observer stops looking after that command.
 
 ## Inside the [archive](recordings.tar.xz)
 

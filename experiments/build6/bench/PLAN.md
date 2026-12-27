@@ -2,7 +2,7 @@
 
 Run the production four-engine images on eight digital pads. The independent
 host clocks continue while the target is busy. No live Linux process, physical
-board, analogue transceiver or external instrument participates.
+board, analog transceiver or external instrument participates.
 
 1. Reuse the alternating HX711 fixture and step the host edge through 25
    phases of the 25 ns core period. Sample 625 edges per extracted view with
@@ -22,5 +22,5 @@ board, analogue transceiver or external instrument participates.
    interconnect and cell delay arc, check all five memory models bit by
    bit, and record unsupported simulator timing checks separately. Static
    setup/hold analysis and sampled waveforms answer different questions.
-   Simulation cannot establish board behavior, power integrity, analogue
+   Simulation cannot establish board behavior, power integrity, analog
    levels, oscillator quality, metastability rates or measured silicon margin.

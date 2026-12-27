@@ -1,7 +1,7 @@
 # Linux 7.3.8 read the same wrong temperature twice
 
 The DS1621 and LM77 drivers returned a number when an I²C sensor withheld
-its acknowledgement. On the immediate retry both drivers returned the
+its acknowledgment. On the immediate retry both drivers returned the
 cached number without a new transfer. The watcher saw only the first fault.
 With the original [two local patches](../driver_matrix/patches/) the first
 call reported the error and the retry fetched a fresh 28 °C or 32 °C.

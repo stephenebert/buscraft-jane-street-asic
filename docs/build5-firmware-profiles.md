@@ -15,7 +15,7 @@ Final logical netlist SHA-256 `992dd80c7b8d66cc4a1c4513c858c0a2f91a613fb0bf03e1e
 | SWD DPIDR | 26 | 2 / 2 | 4/4 | 4/4 | One read against a synthetic debug port already in SWD mode. The peer supplies an OK ACK and either correct or wrong parity. |
 | NEC infrared envelope | 113 | 2 / 2 | 4/4 | 4/4 | One address and command with complements. The control corrupts a complement. The waveform omits the optical carrier and repeats. |
 | USB low-speed DATA0 | 49, 51 | 2 / 2 | 4/4 | 4/4 | One preloaded NRZI data packet with stuffing, CRC-16 and EOP. The control changes the CRC. Enumeration and host-token response are outside the fixture. |
-| Classical CAN | 52 | 2 / 2 | 4/4 | 4/4 | One 11-bit-ID, one-byte frame with stuffing and CRC-15. The control changes the CRC. The sender samples a recessive ACK slot. Arbitration, active peer acknowledgement and retransmission are outside the fixture. |
+| Classical CAN | 52 | 2 / 2 | 4/4 | 4/4 | One 11-bit-ID, one-byte frame with stuffing and CRC-15. The control changes the CRC. The sender samples a recessive ACK slot. Arbitration, active peer acknowledgment and retransmission are outside the fixture. |
 | PPP HDLC-like framing | 93 | 4 / 2 | 6/6 | 6/6 | Two bit-synchronous frames at 100 kbit/s on data and clock pins, plus a changed FCS. No IP parsing. |
 | CRSF device ping | 61, 65, 69 | 4 / 2 | 6/6 | 6/6 | Two extended device-ping destination/address pairs, plus a changed CRC. |
 | DShot150 | 69 | 4 / 2 | 6/6 | 6/6 | Throttle values 48 and 321 plus a changed checksum, with telemetry off. |

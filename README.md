@@ -58,7 +58,7 @@ I disconnected the device. In RTL, Buscraft answered all 256 inputs over SPI. I 
 
 | Question | What I saw in simulation |
 |---|---|
-| What if I withhold one acknowledgement? | Of [27 Linux drivers](evidence/README.md#one-missing-ack), 21 returned the error. Six gave me numbers, including three readings of −121 °C. |
+| What if I withhold one acknowledgment? | Of [27 Linux drivers](evidence/README.md#one-missing-ack), 21 returned the error. Six gave me numbers, including three readings of −121 °C. |
 | Can all four engines answer at once? | [Microwire, SWD, 1-Wire and DALI](evidence/README.md#four-replies) drove their pins together for 219 clocks. I changed one request at a time. The other three buses matched edge for edge. |
 | Where would the first wrong bit appear? | I changed one instruction bit in an SD checksum program. [My interpreter predicted](experiments/sd-block/#reproduce) that all 512 data bytes would match and the first difference would be the second CRC bit. That’s where I saw it on both RTL and gates. |
 | Could the programs handle inputs chosen after they were written? | I [drew eight tasks](docs/receive-eight-replay.md), saved the programs, then drew the inputs. Only DALI hit my gate simulator’s 30-minute limit. In a [separate run with wire delays](experiments/eight-timing/observations/) all eight met their deadlines at three corners. |

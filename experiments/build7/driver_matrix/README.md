@@ -1,6 +1,6 @@
 # When a failed sensor read looks like a temperature
 
-A simulated sensor withheld the read-address acknowledgement. Eight of the
+A simulated sensor withheld the read-address acknowledgment. Eight of the
 eleven Linux 6.12 drivers surfaced an error. AD7414 returned its previous
 value. DS1621 and LM77 returned numbers that changed when we changed only the
 adapter's error code. The checker on the next engine flagged all eleven faults.
@@ -59,7 +59,7 @@ data, need independent context before they can be called wrong.
 
 ## Testing the two fixes
 
-When Linux 6.12 sees no acknowledgement during the address phase, its
+When Linux 6.12 sees no acknowledgment during the address phase, its
 [I²C documentation](https://docs.kernel.org/6.12/i2c/fault-codes.html)
 specifies `ENXIO`. In the original test this produced a convincing 0 °C,
 even though the sensor had sent no temperature bytes.

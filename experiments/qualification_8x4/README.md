@@ -35,7 +35,7 @@ The [sensor replay](../prepared_bit/README.md#replay-a-routed-implementation) ex
 
 ## Earlier layouts
 
-Use a distinct output directory for each control. The comparison's build-3 sources are in `hardware/build3/`. The row labelled *first build 4* is the direct control for the output-path repair.
+Use a distinct output directory for each control. The comparison's build-3 sources are in `hardware/build3/`. The row labeled *first build 4* is the direct control for the output-path repair.
 
 | Layout | Extra options to `run_layout.py` |
 |---|---|

@@ -4,7 +4,7 @@
 
 | Question | Where to look |
 |---|---|
-| Why did Linux report zero? | [First read after reconnection](../evidence/README.md#reconnecting-the-sensor) and [one missing acknowledgement in 27 drivers](../evidence/README.md#one-missing-ack) |
+| Why did Linux report zero? | [First read after reconnection](../evidence/README.md#reconnecting-the-sensor) and [one missing acknowledgment in 27 drivers](../evidence/README.md#one-missing-ack) |
 | What did the four engines do together? | [Four replies on eight pins](../evidence/README.md#four-replies), [three active buses and single faults](three-buses.md) and [shared memory](../examples/build7/bridge/README.md) |
 | Can the chip drive a bus? | [SPI, I²C and simultaneous UART](controllers.md) and [CAN with separate TXD and RXD](../experiments/build7/can_transceiver/) |
 | What can I try or check myself? | [Linux CAN and USB, emulated Pico, logic proofs, power estimates and offline lab](build7-experiments.md) |

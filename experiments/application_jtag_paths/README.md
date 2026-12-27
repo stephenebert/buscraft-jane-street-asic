@@ -49,7 +49,7 @@ python3 -m pytest -q test/test_application_jtag_paths.py
 The tests alter retained host records to check that duplicate results,
 reordered results and incorrect IDCODE bytes are rejected. The archive also
 retains an early fixture compile failure and the first run under the original
-acceptance rules. Neither is relabelled as the strengthened final run.
+acceptance rules. Neither is relabeled as the strengthened final run.
 
 ## Scope
 

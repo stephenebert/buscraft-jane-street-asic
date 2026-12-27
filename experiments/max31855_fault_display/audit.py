@@ -55,7 +55,7 @@ def audit_console(before, after, profile):
     check(prior["passed"], "scale_only_before_console", details=prior["errors"])
     result = old.audit_console(after, profile)
     # The original observer's acquisition checks remain applicable. Its generic
-    # Decimal parser is intentionally inapplicable to the new labelled rows;
+    # Decimal parser is intentionally inapplicable to the new labeled rows;
     # require exactly those expected parser errors, then independently compare
     # every new row against the separately frozen literal acceptance plan.
     excluded = {"generic_unexpected_output", "generic_values"}

@@ -9,7 +9,7 @@ module peer_tb;
     wire [7:0] uo, po, oe;
     wire [7:0] host={1'b1,cs,spi_clk,2'b00,mosi,1'b1,sensor_clk};
     wire [7:0] incoming, observed, observed_oe;
-    // Separate delay elements prevent one changing wire from cancelling
+    // Separate delay elements prevent one changing wire from canceling
     // a pending transition on another wire under Verilog inertial delay.
     generate for(genvar bitno=0;bitno<8;bitno=bitno+1) begin: wires
         assign #10 incoming[bitno]=host[bitno];

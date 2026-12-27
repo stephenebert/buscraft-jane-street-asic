@@ -43,10 +43,10 @@ existing 0.25 ns clock uncertainty and 5% timing derating. The reset path
 remains timed; no exception was added to remove it. Controlled startup is
 part of the board contract, but does not justify waiving this constraint.
 
-The candidate uses the same 6x4 footprint, 1289.28 by 710.64 micrometres.
-Routed standard cells occupy about 592,273 square micrometres, or 65.63% of
+The candidate uses the same 6x4 footprint, 1289.28 by 710.64 micrometers.
+Routed standard cells occupy about 592,273 square micrometers, or 65.63% of
 the core area. The frozen 20 MHz implementation uses 580,339 square
-micrometres, or 64.31%. The roughly 2.1% increase includes both the new
+micrometers, or 64.31%. The roughly 2.1% increase includes both the new
 logic and optimization for a different clock target; it is not an isolated
 measurement of accumulator cost.
 

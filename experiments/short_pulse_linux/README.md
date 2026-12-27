@@ -93,7 +93,7 @@ Corruption controls check that the auditor rejects altered evidence.
 
 The retained controls reject **31 altered-evidence cases** and accept three
 positive controls, including a valid disagreement with a prediction. Two
-observer issues were corrected after execution began: START acknowledgement
+observer issues were corrected after execution began: START acknowledgment
 can precede the program's initial DIR instruction, and two console lines had
 the known kernel message `random: fast init done` appended to complete JSON.
 The correction requires output enable within two core clocks plus the

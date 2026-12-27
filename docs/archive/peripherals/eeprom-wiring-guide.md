@@ -108,7 +108,7 @@ flowchart LR
 
 ## All FPGA contacts
 
-Use short, labelled jumper wires and a labelled junction strip/breadboard for
+Use short, labeled jumper wires and a labeled junction strip/breadboard for
 shared nets. A recorder tap branches from the same electrical net; it does not
 sit in series or acknowledge transactions. All logic here is nominal 3.3 V.
 
@@ -234,7 +234,7 @@ GP/GN14–17. See the [pinned power schematic](https://github.com/emard/ulx3s/bl
    sides and the actual header mating faces for the record.
 2. With power removed, verify fitted header orientation and mark the chosen
    numbering convention on a printed matrix. Build and continuity-check the
-   harness off the boards: check each endpoint, isolation from neighbouring
+   harness off the boards: check each endpoint, isolation from neighboring
    contacts, resistor values, common ground and absence of regulator-to-regulator
    or 5 V jumpers. Keep the FPGA signal connector isolated during initial loading.
 3. Power each board through its intended USB input, with signal connectors still

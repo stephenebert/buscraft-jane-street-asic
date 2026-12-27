@@ -15,7 +15,7 @@ binary SHA-256 matches the existing qualified runtime receipt:
 
 After explicit GC, the run recorded 106,272 bytes free after import and 101,696
 bytes free after the workload. The lowest callback-time free-heap sample was
-32 bytes before automatic collection; that includes collectable allocations
+32 bytes before automatic collection; that includes collectible allocations
 and is not a peak live-memory or board headroom measurement. The complete run
 succeeded without reducing the 128 KiB heap workload.
 

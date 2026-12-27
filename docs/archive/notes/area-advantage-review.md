@@ -79,20 +79,20 @@ does not reverse that outcome comparison.
 Independent review found that two Liberty area entries disagree with the
 matching LEF cell dimensions. One of these types, `sg13cmos5l_a22oi_1`, is used:
 its Liberty area is 10.8486, while its LEF dimensions are 2.88 × 3.78, giving
-10.8864 square micrometres. There are 52 such cells in ours and 427 in Tempo.
+10.8864 square micrometers. There are 52 such cells in ours and 427 in Tempo.
 The other inconsistent type, `sg13cmos5l_sdfrbpq_2`, is absent from both mapped
 designs.
 
 The predeclared metric is the sum of Liberty entries, so the discrepancy does
 not change that measured result. However, the table deliberately reports
-**Liberty area units**, not geometry-verified square micrometres. The frozen
+**Liberty area units**, not geometry-verified square micrometers. The frozen
 mapping runner's original `_um2` field names are retained as historical labels;
 they must be read with this correction. The independent audit retains the
 failed geometry crosscheck and separately reports the LEF-derived diagnostic.
 No library, netlist or threshold was edited to make the checks pass.
 
 For completeness, that later diagnostic sums cell rectangles to 104,966.6688
-versus 383,086.9728 square micrometres, a 72.5998% reduction. This leaves the
+versus 383,086.9728 square micrometers, a 72.5998% reduction. This leaves the
 threshold conclusion unchanged. It is neither the selected acceptance metric
 nor a routed-area measurement.
 

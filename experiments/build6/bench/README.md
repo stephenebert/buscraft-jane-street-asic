@@ -19,7 +19,7 @@ An earlier fixture delayed the whole input vector together. A transition
 on one wire could then postpone a pending transition on a different wire.
 The retained model delays each wire independently. The receiver captures
 pad changes in picoseconds. It uses a digital connection and shortened
-conversion waits. It does not simulate the analogue front end, cable
+conversion waits. It does not simulate the analog front end, cable
 reflections, metastability, real board loading or physical silicon.
 
 ## Run from the checkout root

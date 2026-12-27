@@ -281,7 +281,7 @@ project-authored shim, and a manifest of revisions, URLs and hashes. Distribute
 that notice/source set with any generated helpers. The repository does not
 redistribute the cited Microchip datasheet. This experiment and its artifacts
 postdate the September 26 release audit. The reviewer extension downloads
-these same files and licence during image build and passes an explicit verified
+these same files and license during image build and passes an explicit verified
 cache to each offline run. Each run still creates its own source/extract/notice
 set and freshly compiles the helpers. See the [case review](eeprom-breakpoint-review.md)
 and [package validation plan](archive/notes/reviewer-eeprom-plan.md).

@@ -33,7 +33,7 @@ stream, combined faults, a malformed frame, recovery, retryable reads and three
 fatal read paths. Each uses the real Linux driver and buffered application.
 Checks include direct sysfs reads, raw scans, corrected scale, fault labels,
 disabled buffers and detached triggers. The scale-only generic application is
-retained as a negative control: it does not satisfy the fault-labelled display
+retained as a negative control: it does not satisfy the fault-labeled display
 requirement.
 
 Public-pin traces, sampled SPI bits and literal expected display rows agree

@@ -32,7 +32,7 @@ assertion because part of it overlaps the controller's normal LOW.
 
 The independent observer uses resolved `tri1` nets and public output enables.
 Event timestamps include the original controller's `#1ns` delays; this is not
-a 50-ns sampled estimate. Digital pullups have no analogue rise time. The
+a 50-ns sampled estimate. Digital pullups have no analog rise time. The
 unchanged controller bit module receives one WRITE-bit command. There is no
 addressed byte/frame, minimum full-period or complete low-time compliance claim.
 
@@ -56,7 +56,7 @@ addressed byte/frame, minimum full-period or complete low-time compliance claim.
   existing output files preserved.
 
 The production RTL is unchanged. This is digital RTL, not a new routed build,
-FPGA execution, analogue model or physical measurement. Prior project evidence
+FPGA execution, analog model or physical measurement. Prior project evidence
 and source files remain intact. The stopping rule is honored: no automatic
 search/minimization, new prescaler sweep or subsequent controller case is added
 to turn this result into a favorable one.

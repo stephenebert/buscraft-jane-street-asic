@@ -38,7 +38,7 @@ Program A is `SET 0; DIR 1; JMP 2`: P0 stays low while running. Program B is
 Their distinct externally observed directions and status prove that reload and
 restart execute the requested program. Loading itself must leave the protocol
 pins undriven until START. Each request requires a changed ACK after the real
-synchronizer/acknowledgement latency; static or immediate ACK does not pass.
+synchronizer/acknowledgment latency; static or immediate ACK does not pass.
 
 Each positive replay has 21 named scenarios:
 

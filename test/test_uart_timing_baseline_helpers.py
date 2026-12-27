@@ -85,7 +85,7 @@ def test_phase_representatives_cover_each_event_order_boundary_and_open_cell(per
         representative = representatives[index * 2 + 1]
         assert left < representative < right
         # First sampling edges and coincidence flags must remain unchanged
-        # throughout each open cell, including its immediate neighbours.
+        # throughout each open cell, including its immediate neighbors.
         def signature(phase):
             return tuple(((phase + offset + CORE_PS - 1) // CORE_PS,
                           (phase + offset) % CORE_PS == 0) for offset in offsets)

@@ -51,7 +51,7 @@ originality over the existing switch mechanism.
 Arm a monitor on edge A, capture a tag, and accept edge B only when the tag
 matches and its age lies within a downloaded interval. Retain that result for
 a later branch while the main program executes a delayed response. The useful
-demonstration would distinguish the right acknowledgement from an unrelated
+demonstration would distinguish the right acknowledgment from an unrelated
 edge that occurs while ordinary microcode is waiting.
 
 [NXP AN2933, sections 3.2, 3.4, 3.10–3.12 and 4.1.5](https://www.nxp.com/docs/en/user-guide/AN2933.pdf)

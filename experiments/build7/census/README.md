@@ -31,7 +31,7 @@ I copied and hashed the 30 [first submissions](handins.json) in seven batches be
 
 ## What counts as one entry?
 
-The [inventory](external/inventory.md) starts with 60 direct-input decoders. It excludes seven measuring tools and four buses outside the eight-pad screen. The remaining **49 entries** include line codes, device commands, composite exchanges and several related formats. An example may represent both ends of a conversation. This count measures catalogue coverage. It says nothing about complete stacks, electrical compliance or maximum operating rates.
+The [inventory](external/inventory.md) starts with 60 direct-input decoders. It excludes seven measuring tools and four buses outside the eight-pad screen. The remaining **49 entries** include line codes, device commands, composite exchanges and several related formats. An example may represent both ends of a conversation. This count measures catalog coverage. It says nothing about complete stacks, electrical compliance or maximum operating rates.
 
 | Group | Entries | Separate observation |
 |---|---:|---|
@@ -55,7 +55,7 @@ python3 -B -m experiments.build7.census.field_replay
 
 ## Reproduce
 
-Run these checks with Python 3.11 or later from the root of the [tagged checkout](../../../docs/current-release.md#check-the-tagged-checkout). The default check reassembles the programs, compares the functional model recordings, checks saved decoder annotations, replays the local pin checks and verifies the timing receipts. It uses the standard library. The optional pairing check uses py-ecc 8. The `--decode` option reruns the catalogue decoders in the [pinned Docker image](external/README.md). For PXX1, the verifier prints `SKIP` for each runtime it did not execute. To rerun the DSView Python adapter and sigrok-cli, follow [these instructions](pxx1/CASES.md) with the [gate recording](../../../results/build7/census/pxx1/gates/pins.csv).
+Run these checks with Python 3.11 or later from the root of the [tagged checkout](../../../docs/current-release.md#check-the-tagged-checkout). The default check reassembles the programs, compares the functional model recordings, checks saved decoder annotations, replays the local pin checks and verifies the timing receipts. It uses the standard library. The optional pairing check uses py-ecc 8. The `--decode` option reruns the catalog decoders in the [pinned Docker image](external/README.md). For PXX1, the verifier prints `SKIP` for each runtime it did not execute. To rerun the DSView Python adapter and sigrok-cli, follow [these instructions](pxx1/CASES.md) with the [gate recording](../../../results/build7/census/pxx1/gates/pins.csv).
 
 ~~~sh
 python3 -B -m experiments.build7.census.verify

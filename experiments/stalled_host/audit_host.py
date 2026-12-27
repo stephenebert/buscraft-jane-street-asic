@@ -29,13 +29,13 @@ def audit_host(rows, events, contract):
         requests = _host_requests(rows, begin, end, tempo)
         times = [row['t_ps'] for row in rows]
         # Payload/engine bits may be prepared before a toggle, but cannot change
-        # while that request is waiting for its public acknowledgement.
+        # while that request is waiting for its public acknowledgment.
         for request in requests:
             start_index = bisect.bisect_right(times, request['request_ps'])-1
             end_index = bisect.bisect_right(times, request['ack_ps'])
             initial = rows[start_index]['ui_in']
             require(all(row['ui_in'] == initial for row in rows[start_index:end_index]),
-                    'host payload changed before acknowledgement')
+                    'host payload changed before acknowledgment')
         holds = [row['t_ps'] for prev, row in zip(rows, rows[1:])
                  if begin <= row['t_ps'] < end and
                  not prev['uio_oe'] & SCL and row['uio_oe'] & SCL]
@@ -143,7 +143,7 @@ def audit_host(rows, events, contract):
                 require(group['last_request_ps'] <= rise,
                         'successful wire ACK preceded final approval request')
                 require(group['ack_end_ps'] <= sample['t_ps'],
-                        'successful controller ACK sample preceded transport acknowledgement')
+                        'successful controller ACK sample preceded transport acknowledgment')
                 causality.append(dict(label=label, final_request_ps=group['last_request_ps'],
                                       host_ack_ps=group['ack_end_ps'], wire_ack_rise_ps=rise,
                                       controller_sample_ps=sample['t_ps']))

@@ -15,7 +15,7 @@ persistent-stream/read-error cases at each clock. It checks direct sysfs reads,
 raw scans, numerical scale, individual and combined fault labels, malformed
 frames, recovery, EAGAIN/EINTR retries, fatal reads, buffer cleanup and trigger
 detachment. A capable scale-only generic example remains a negative control for
-fault-labelled output. Kernel, virtual SPI controller and repaired helper sources
+fault-labeled output. Kernel, virtual SPI controller and repaired helper sources
 are pinned cached dependencies. The current specialized application, guests and
 read wrapper are compiled afresh; earlier cached specialized binaries omit later
 CLI/lifecycle fixes and are not substituted for the current application.

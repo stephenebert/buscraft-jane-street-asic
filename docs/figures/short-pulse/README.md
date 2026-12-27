@@ -25,7 +25,7 @@ snapshot markers follow the model's read records by 2 ps, retained in the JSON.
 
 UART rectangles are independently decoded 8N1 frame intervals, not a voltage
 waveform or estimated activity band. Boxes at the window boundaries are clipped
-and left unlabelled. A dot means space; `r` and `n` mean CR and LF. The plot does
+and left unlabeled. A dot means space; `r` and `n` mean CR and LF. The plot does
 not claim Linux CPU/IPC waiting advances RTL time; bus and query operations do.
 
 ## Recreate

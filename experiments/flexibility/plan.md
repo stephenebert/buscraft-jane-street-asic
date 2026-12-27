@@ -62,7 +62,7 @@ extended to 0..127. No transport frame resumes an engine implicitly.
    and disable mask all protocol outputs, and reset requires complete reload.
 6. Resource feasibility: map complete baseline and candidate tops using the
    same installed Yosys/ABC and CMOS5L library. Require candidate summed cell
-   area below 60% of the recorded 902,417.242 square-micrometre core as a
+   area below 60% of the recorded 902,417.242 square-micrometer core as a
    preliminary routing-budget screen. Retain results even if this fails.
    This is not timing closure, physical fit, power or silicon proof.
 

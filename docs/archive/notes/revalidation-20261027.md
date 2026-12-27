@@ -46,7 +46,7 @@ The local orchestration was adapted; the pinned official tools were unchanged.
 | --- | --- |
 | A long checkout path was truncated by the FPGA testbench's fixed-size filename field. | Use a SystemVerilog string. The deep-path simulation and new FPGA build passed 979 checks. This wrapper belongs to the historical MCP23017 preparation setup. |
 | Serial logging after reading the guest clock could consume a 19 ms test lease before the ioctl. | Remove the successful clock log from that interval. All 20 kernel checks passed with the original deadline and rejection rules. Arbitrary scheduling delays can still expire a request, as intended. |
-| A complete JSON reply followed by a specific kernel scheduler message failed the race auditor's console framing. | Add a separately versioned, pre-frozen adapter for that exact suffix. It retains raw bytes and rejects malformed or unrelated text. A new 30-case run passed; the failed original was not relabelled. |
+| A complete JSON reply followed by a specific kernel scheduler message failed the race auditor's console framing. | Add a separately versioned, pre-frozen adapter for that exact suffix. It retains raw bytes and rejects malformed or unrelated text. A new 30-case run passed; the failed original was not relabeled. |
 | The host transcript report omitted a supported hardware profile. | Correct the report metadata. All 29 transcript cases passed; module bytes, ABI and device-tree data were unchanged. |
 | The old FPGA fixture no longer matched the repaired testbench. | Retain the 21 source-mismatch failures and publish a newly built, hash-bound fixture. The complete software suite then passed from a clean checkout. |
 

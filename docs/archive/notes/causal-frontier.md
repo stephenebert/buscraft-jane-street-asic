@@ -226,7 +226,7 @@ of this machinery.
 A deliberately lagged planner could use part of the configured transport delay
 as computation time. Raw input at t cannot change commands through t, so its
 earliest affected physical output is t+1+L. Such an implementation would need
-timestamp-ordered processing, a validated command prefix, cancellable speculative
+timestamp-ordered processing, a validated command prefix, cancelable speculative
 suffixes and atomic publication before the affected output latch.
 
 For a FIFO planner with job arrival t_j and full cost C_j, a necessary deadline

@@ -9,7 +9,7 @@ simulation, FPGA placement/routing and 20 MHz internal timing. The earlier
 three roles and local model/RTL evidence. The completed
 [bring-up preparation](eeprom-bringup-review.md) adds binary collection,
 eight-channel measurement, a host clock-probe image, trace evaluation,
-labelled case bundles and the [source-derived wiring guide](../peripherals/eeprom-wiring-guide.md).
+labeled case bundles and the [source-derived wiring guide](../peripherals/eeprom-wiring-guide.md).
 At source `ac7747a`, all 114 local checks and all eleven firmware build targets
 pass. These are software, synthetic/transport and cross-build results, not
 observations from boards. The [purchase brief](eeprom-purchase-brief.md) still
@@ -22,7 +22,7 @@ boards**: one local model/loader host, one I2C controller, and one passive digit
 recorder. The third Pico is inexpensive independent acquisition, not another
 participant in the transaction. We develop the software; the user plugs in,
 checks and wires the boards using the finished diagram. No remote machine,
-GPU, network service or FPGA vendor licence is required by this plan.
+GPU, network service or FPGA vendor license is required by this plan.
 
 ## Why this setup
 
@@ -167,9 +167,9 @@ our configured engine; it is not a global disable for arbitrary FPGA images.
 | --- | --- | --- |
 | FPGA image | [Completed v3.1.7 preparation profile](../../../fpga/ulx3s/README.md), unchanged production RTL | Local digital tests, mapped pads, PLL, fit, internal timing and bitstream now pass. Match the purchased revision and inspect/measure the actual board before programming. Other revisions require their own verified profile. |
 | Local host | [EEPROM C host and new startup wrappers](../../../demo/eeprom-bringup/README.md), unchanged Python reference and 58-word image; prior model/RTL checks pass | Measure capture age, service time, relative clock error and physical GPIO timing. The SWD orchestration is not reused as EEPROM logic. |
-| Controller | [Hardware-I2C smoke transaction](../../../demo/eeprom-pico/CONTROLLER.md) with a query-aware startup wrapper; images compile | Actual SDK peripheral behavior remains untested. Later compile the six unchanged historical helper bodies with a reviewed RP2040 shim. Preserve hashes/licences and genuine return values. |
+| Controller | [Hardware-I2C smoke transaction](../../../demo/eeprom-pico/CONTROLLER.md) with a query-aware startup wrapper; images compile | Actual SDK peripheral behavior remains untested. Later compile the six unchanged historical helper bodies with a reviewed RP2040 shim. Preserve hashes/licenses and genuine return values. |
 | Passive recorder and host probe | [Eight-channel recorder and separate host calibration](../../../demo/eeprom-bringup/measurement_CAPTURE.md), binary framing/decoder and synthetic rejection checks; images compile | Measure actual sampling, relative clock ratios, DMA/loss behavior and the predeclared phase allowance. The recorder drives no bus or observation channel. |
-| Collection, evaluation and case packaging | [Bounded binary collector, seven-case matrix and labelled firmware bundles](../../../demo/eeprom-bringup/README.md); scripted/OS-PTY, synthetic trace, hash/notice and wiring checks pass | Use explicit actual ports and recorded image identities; acquire real traces, retain failures and apply the evaluator. Metadata and cross-builds do not verify flashed-device identity. |
+| Collection, evaluation and case packaging | [Bounded binary collector, seven-case matrix and labeled firmware bundles](../../../demo/eeprom-bringup/README.md); scripted/OS-PTY, synthetic trace, hash/notice and wiring checks pass | Use explicit actual ports and recorded image identities; acquire real traces, retain failures and apply the evaluator. Metadata and cross-builds do not verify flashed-device identity. |
 
 The local model host uses hardware-timed PIO observations of STOP rather than
 the later time when C notices a completed helper. The separate host-probe
@@ -187,11 +187,11 @@ preparation uses an explicit 4,000-cycle/200 us guard, subject to those measurem
 watchdog renewal or automatic refresh is part of this plan.
 
 For the later driver stage, the controller uses a real monotonic local timer.
-Its shim intentionally makes a requested 1 ms sleep last 5 ms, clearly labelled
+Its shim intentionally makes a requested 1 ms sleep last 5 ms, clearly labeled
 as controlled schedule injection. This is not a claim that a real Zephyr
 scheduler exhibited that delay. It must retain address 0x50, word 0x03, initial
 0x35, written 0xCA and the 4 ms driver timeout. I2C write/read operations use
-actual sampled acknowledgements and returned bytes; the shim maps real NACK
+actual sampled acknowledgments and returned bytes; the shim maps real NACK
 to the driver's error convention and must not implement another retry loop.
 The [SDK I2C API](https://www.raspberrypi.com/documentation/pico-sdk/hardware.html#hardware_i2c)
 supports bounded transfers and repeated START, but its timeout/error handling
@@ -269,7 +269,7 @@ requirement. A scope would be separate work if that claim were wanted.
 ## Hands-on stages and acceptance
 
 **Stage 1: physical transport and breakpoint.** After the preparation gate, the
-user inspects board labels/header population, loads each labelled Pico UF2 by
+user inspects board labels/header population, loads each labeled Pico UF2 by
 holding BOOTSEL while connecting USB, and follows the
 [wiring guide](../peripherals/eeprom-wiring-guide.md) to build and continuity-check the harness
 with power removed. The user checks powered rails with a multimeter while

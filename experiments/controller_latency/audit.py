@@ -62,7 +62,7 @@ def upload_commands(engine, words):
 
 
 def decode_uart(outputs, lo, hi):
-    """Decode 8-N-1 at bit centres and check the full stable bit interiors."""
+    """Decode 8-N-1 at bit centers and check the full stable bit interiors."""
     times = [row['t_ps'] for row in outputs]
 
     def row_at(t):

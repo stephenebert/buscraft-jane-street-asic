@@ -95,7 +95,7 @@ This program assumes complete frames, SPI mode 0 and CRC checking off
 on incoming commands and writes. It omits initialization, multiblock
 commands and persistent storage. Early deselection can leave MISO driven
 and the sector partly shifted. Reset and reload after an abort. The host
-uses a fixed clock schedule and checks the reply afterwards.
+uses a fixed clock schedule and checks the reply afterward.
 
 ## Reproduce
 

@@ -76,7 +76,7 @@ Two 4.7 kΩ pull-ups, one 10 kΩ reset resistor, four micro-USB **data** cables,
 adequate powered USB connections, a multimeter and labels remain required.
 Cable computer-end types depend on the user's ports. Wire genders depend on
 the confirmed connectors. Loose individual jumper leads do not by themselves
-fulfil the checklist's grouped isolation requirement. Selecting these exact
+fulfill the checklist's grouped isolation requirement. Selecting these exact
 mechanical parts is engineering work we can do before spending; an arrival
 continuity/fit/voltage inspection is still necessary afterward.
 

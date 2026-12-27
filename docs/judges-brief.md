@@ -1,6 +1,6 @@
 # Buscraft in one page
 
-**Did the sensor actually send zero?** [The DS1621 sent two zero bytes on read 6 and none on read 8](reviewer-start.md#two-drivers-reported-a-temperature-the-sensor-never-sent). One engine played the sensor and a second flagged the missing acknowledgement. I also [disconnected both simulated I²C wires](../evidence/README.md#reconnecting-the-sensor). The Linux DS1621 and LM77 drivers each reported zero twice, once with the wires open and again after reconnection. The second time Linux didn't even clock the bus.
+**Did the sensor actually send zero?** [The DS1621 sent two zero bytes on read 6 and none on read 8](reviewer-start.md#two-drivers-reported-a-temperature-the-sensor-never-sent). One engine played the sensor and a second flagged the missing acknowledgment. I also [disconnected both simulated I²C wires](../evidence/README.md#reconnecting-the-sensor). The Linux DS1621 and LM77 drivers each reported zero twice, once with the wires open and again after reconnection. The second time Linux didn't even clock the bus.
 
 ## Judging criteria
 

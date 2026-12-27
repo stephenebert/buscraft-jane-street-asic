@@ -92,7 +92,7 @@ serial exception/disconnect remains a failed acquisition.
 ## Bounds and evidence
 
 Defaults are 45 seconds for preparation banners, five seconds for each arm
-acknowledgement, 35 seconds for the trial/export, and 100 seconds overall.
+acknowledgment, 35 seconds for the trial/export, and 100 seconds overall.
 Every line is capped at 8,192 bytes. Host/controller streams are capped at
 65,536 bytes each. Measurement streams add the fixed payload size (160,000
 bytes for `recorder8`, 4,000 for `host-probe`), header and trailer allowances to

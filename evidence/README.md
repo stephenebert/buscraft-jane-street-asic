@@ -28,7 +28,7 @@ Linux ran in ARM64 QEMU. Its `i2c-gpio` controller drove the simulated wires. Th
 
 ## One missing ACK
 
-For [DS1621 reads 6 and 8 in the paper](../docs/reviewer-start.md#two-drivers-reported-a-temperature-the-sensor-never-sent) I used Linux 6.12 and a virtual adapter. I went back to that setup with 27 drivers I picked for Linux 7.3.8. This time the wires stayed connected. One engine left SDA high on the read-address acknowledgement clock of one measurement. A second saw the missed reply and raised the alarm. The adapter chose which error Linux saw.
+For [DS1621 reads 6 and 8 in the paper](../docs/reviewer-start.md#two-drivers-reported-a-temperature-the-sensor-never-sent) I used Linux 6.12 and a virtual adapter. I went back to that setup with 27 drivers I picked for Linux 7.3.8. This time the wires stayed connected. One engine left SDA high on the read-address acknowledgment clock of one measurement. A second saw the missed reply and raised the alarm. The adapter chose which error Linux saw.
 
 **21 drivers returned the error. Six returned numbers.** I booted those six again with a different error code. The pin recordings for each driver stayed the same.
 

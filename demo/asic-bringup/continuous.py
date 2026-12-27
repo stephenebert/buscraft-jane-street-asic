@@ -410,7 +410,7 @@ def run_server(loader, input_stream, output_stream, *, restore_interrupt_char=3)
 def _run_server(loader, input_stream, output_stream):
     """Line-delimited JSON on a raw USB serial channel, with matching IDs.
 
-    ARM acknowledgement is flushed before local monitoring. A queued FINISH
+    ARM acknowledgment is flushed before local monitoring. A queued FINISH
     is read only after monitoring has latched an event or rejected the trial.
     Configure raw/echo-free serial externally; do not multiplex a REPL here.
     """

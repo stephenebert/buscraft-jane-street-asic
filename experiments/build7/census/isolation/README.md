@@ -3,7 +3,7 @@
 In one uninterrupted session, the receiver rejected a short and a long left
 slot and returned the next sample correctly each time. All nine concurrent
 DAC writes matched the clean control down to every edge. This supplement
-is outside the catalogue score. See the [scope and criteria](PLAN.md) and
+is outside the catalog score. See the [scope and criteria](PLAN.md) and
 [recorded results](evidence/result.json).
 
 | Frame | Left / right input (hex) | Clean echo | Injected WS low (SCK periods) | Injected run |

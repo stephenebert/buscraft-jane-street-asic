@@ -1,4 +1,4 @@
-"""Independent labelled-output and compiled-control evidence rejection tests."""
+"""Independent labeled-output and compiled-control evidence rejection tests."""
 import json
 import unittest
 

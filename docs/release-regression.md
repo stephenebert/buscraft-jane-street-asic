@@ -169,7 +169,7 @@ bound by that result, including its bitstream, logs and source snapshots.
 Its manifest establishes equality of the 20 FPGA source files to `c43be0e`,
 and the verifier checks those hashes against the archived source snapshots.
 The build itself records its original base and local testbench repair; it is
-not relabelled as a build from the later commit. Restoring it is not another
+not relabeled as a build from the later commit. Restoring it is not another
 FPGA build or a test on a physical board. The relocated fixture passed all 29
 package and alteration checks from the clean checkout.
 

@@ -117,6 +117,6 @@ in both trial and calibration mode. It checks board-side pull-down retention,
 the removable pull-up source, correct recorder channels and GP28 separation.
 Twenty-four deliberate mistakes must be rejected.
 
-These checks do not prove electrical contact, real connector fit, analogue
+These checks do not prove electrical contact, real connector fit, analog
 behavior, GPIO timing, hot-plug suitability or signal integrity. The topology
 states are not permission to operate with arbitrary powered subsets.

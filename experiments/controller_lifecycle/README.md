@@ -27,7 +27,7 @@ have changed the stub's memory before its callback raises. Every case must:
 - Release the Pico output-enable mask without changing global reset or clock.
 - Preserve the modeled peer's running state and image.
 
-Nine further cases reject each command with a completed acknowledgement. These
+Nine further cases reject each command with a completed acknowledgment. These
 must keep framing usable, discard the image receipt, refuse ARM, and permit a
 fresh STOP/CLEAR/address/load sequence with the expected final program hash.
 
