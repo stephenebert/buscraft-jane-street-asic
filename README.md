@@ -12,6 +12,8 @@ I programmed one Buscraft engine to imitate a DS1621 temperature sensor. I set t
 
 Linux reported the second zero without making a single GPIO call. The driver had cached the error code and converted it to 0 °C again. I [changed the driver](evidence/README.md#reconnecting-the-sensor) to check for errors before updating the cache. The patched driver went back to the sensor and got 28 °C.
 
+I also gave Buscraft a simulated SPI device without telling it how the bits were wired. I flipped one bit in one reply. Buscraft [chose which byte to send again](#can-it-work-out-what-to-emulate) and worked out the wiring.
+
 In another test I started reloading one engine partway through another engine’s SPI reply. [Would the next bit still come out on time?](#one-layout-different-programs)
 
 ## Check the recordings
