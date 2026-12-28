@@ -1,0 +1,18 @@
+--- linux/dht11.c	2026-12-27 17:42:12
++++ linux/compare.c	2026-12-27 17:44:35
+@@ -145,7 +145,6 @@
+ 		return -EIO;
+ 	}
+ 
+-	dht11->timestamp = ktime_get_boottime_ns();
+ 	if (hum_int < 4) {  /* DHT22: 100000 = (3*256+232)*100 */
+ 		dht11->temperature = (((temp_int & 0x7f) << 8) + temp_dec) *
+ 					((temp_int & 0x80) ? -100 : 100);
+@@ -160,6 +159,7 @@
+ 		return -EIO;
+ 	}
+ 
++	dht11->timestamp = ktime_get_boottime_ns();
+ 	return 0;
+ }
+ 

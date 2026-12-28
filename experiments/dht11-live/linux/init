@@ -1,0 +1,13 @@
+#!/bin/busybox sh
+set -e
+b=/bin/busybox
+$b mount -t devtmpfs devtmpfs /dev
+$b mount -t proc proc /proc
+$b mount -t sysfs sysfs /sys
+$b uname -a
+$b insmod /link_gpio.ko
+$b insmod /dht11.ko dyndbg=+p
+status=0
+/guest "$1" || status=$?
+echo "LIVE_EXIT $status"
+$b poweroff -f
