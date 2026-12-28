@@ -1,0 +1,8 @@
+# Separate follow-up on the DS2438 temperature interface
+
+Motivated by Claude's suggestion to check for current users of the single-device shortcut. Exploratory follow-up planned after the frozen DS18B20 RTL results. These are distinct devices and numbers. Explicitly chosen from offline arithmetic before any DS2438 DUT run. No claim of field prevalence or of the same issue on modern DS18B20.
+
+Linux master a79543c10b2022bbe6bc557a4c2f945f3b959e9e, unmodified w1 core and DS2438 driver. Same live bridge in arm64 QEMU against the same pin-level Build 7 RTL with different programs. Only emulate device search/selection, Convert T, Recall Memory page 0 and Read Scratchpad page 0 in the exercised sequence. Assume conversions complete by read, no physical timing claim. Static page 0 values use 0f for configuration, zero current and threshold, and 313 counts (3.13 V) for the stored voltage. Distinct synthetic family 26 serials derived from the two earlier IDs with new ROM CRCs. The real Linux temperature sysfs value is raw, signed in units of 1/256 degree C.
+
+A 30 C (0f 00 1e 39 01 00 00 00 4a), B 33 C (0f 00 21 39 01 00 00 00 83).
+A then B or B then A without new inventory: predict CC 44, CC B8 00, CC BE 00. Merged reply 0f 00 00 39 01 00 00 00 02 passes CRC and the temperature file should return 0. A alone 7680, B alone 8448. Both present from start: both individually addressed at 7680 and 8448. Actual A at 0 C alone: same page as the overlap. Near miss with stored voltage 314 on both (3.14 V) should send final byte 04 instead of expected 4c. Expect three scratchpad attempts and EIO. Do not count a zero-length result or errno as a zero. Genuine device support, hotplug rates, newness and upstream acceptance untested.

@@ -61,7 +61,7 @@ For fresh simulations, follow `quad/README.md` in the ZIP. Set `--repo` to a ful
 
 ## Twelve programs
 
-I gave three fresh [coding sessions](../README.md#firmware-authors) four assignments each. Each program ran alone on one engine. After hand-in I drew two sessions per program locally. The 12 programs used 14 to 290 instruction words. All 24 pairs of RTL and gate recordings matched. I chose the tasks. Several share a bus. Each program implements part of a device. The earlier [7 of 8 score and DALI timeout](../docs/receive-eight-replay.md) stand.
+I gave the [AI tools](../README.md#firmware-authors) three groups of four assignments. Each program ran alone on one engine. After hand-in I drew two sets of test inputs per program locally. The 12 programs used 14 to 290 instruction words. All 24 pairs of RTL and gate recordings matched. I chose the tasks. Several share a bus. Each program implements part of a device. The earlier [7 of 8 score and DALI timeout](../docs/receive-eight-replay.md) stand.
 
 [Download the programs and recordings](stateful-evidence.zip?raw=true). In `stateful-evidence/draw/fram-1/expected.json` follow address 3. I enabled writes, read address 0 and wrote `E8` to address 3. The next write tried to put `17` there. I still read `E8`. The first write had cleared the enable bit. The 138-word program emulates four bytes of FRAM.
 
