@@ -1,0 +1,116 @@
+--- a/verify.py
++++ b/verify.py
+@@ -1,6 +1,7 @@
+ """Check the saved boots in memory or audit new, unarchived runs."""
+ 
+ import argparse
++import os
+ import csv
+ from hashlib import sha256
+ from io import StringIO
+@@ -14,7 +15,7 @@
+     sys.exit("Use Python 3.9 or later without -O.")
+ 
+ HERE = Path(__file__).resolve().parent
+-ROOT = HERE.parents[1]
++ROOT = Path(os.environ['BUSCRAFT_REPO'])
+ sys.path.insert(0, str(ROOT))
+ from chip.audit import verify as check_pins
+ from chip import firmware
+@@ -112,8 +113,12 @@
+         assert compiled["vvp"] == original[f"chip/build/{engine}.vvp"]
+ 
+ 
+-def check_firmware(chip, first, second):
+-    program = firmware.target(bytes.fromhex(first), bytes.fromhex(second))
++def check_firmware(chip, first, second, triple):
++    if triple:
++        from chip.triple import target
++    else:
++        target = firmware.target
++    program = target(bytes.fromhex(first), bytes.fromhex(second))
+     for name, words in [("target", program), ("observer", firmware.observer())]:
+         assert "".join(f"{w:04x}\n" for w in words) == (chip / (name + ".hex")).read_text()
+ 
+@@ -131,6 +136,14 @@
+ }
+ 
+ 
++extra = {}
++for initial in (17, 31):
++    prefix = [str(1000 * initial), "EIO"]
++    frames = [bytes((50, 0, initial, 0, 50 + initial)).hex(), "320018054f"]
++    extra[f"stock{initial}"] = (prefix + [prefix[0]], [1, 2, 2], frames)
++    extra[f"comparison{initial}"] = (prefix + ["25000"], [1, 2, 3], frames + ["320019004b"])
++
++
+ def lines(path):
+     return [json.loads(s) for s in path.read_text().splitlines()]
+ 
+@@ -153,11 +166,12 @@
+     meta = json.loads((folder / "meta.json").read_text())
+     data = json.loads((folder / "result.json").read_text())
+     case = meta["case"]
+-    target, starts, wanted = cases[case]
++    triple = case in extra
++    target, starts, wanted = (extra if triple else cases)[case]
+     actual = data["reads"]
+-    assert meta["driver"] == ("comparison" if case == "comparison" else "stock")
++    assert meta["driver"] == ("comparison" if case.startswith("comparison") else "stock")
+     schedule = "expiry" if case == "expiry" else "pair"
+-    if case in ("primed", "cached17", "cached31"):
++    if triple or case in ("primed", "cached17", "cached31"):
+         schedule = "primed"
+     assert meta["schedule"] == schedule
+     assert meta["second"] == ("320018054f" if schedule == "primed" else "320019004b")
+@@ -177,7 +191,12 @@
+     assert folder.name == ("full-rtl" if engine == "verilator" else engine) + "-" + case
+     if original is not None:
+         check_model(config, engine, original)
+-    check_firmware(chip, meta["first"], meta["second"])
++    if triple:
++        assert engine == "verilator" and config["third"] == meta["third"] == "320019004b"
++        assert config["source_sha256"]["triple.py"] == digest(HERE / "chip/triple.py")
++    else:
++        assert "third" not in config and "third" not in meta
++    check_firmware(chip, meta["first"], meta["second"], triple)
+     assert audit["starts"] == data["starts"] == data["watcher_starts"] == len(wanted)
+     cmds = lines(chip / "commands.jsonl")
+     requests = [c for c in cmds if c["kind"] == "request"]
+@@ -268,7 +287,7 @@
+     assert cursor == actual[-1]["at"]
+     assert gap_total == (2100000000 if engine != "verilator" and schedule != "pair" else 0)
+     log = (folder / "linux.log").read_text()
+-    assert "Linux version 7.3.8 " in log and "LIVE_EXIT 0\nreboot: Power down" in log
++    assert "Linux version 7.4.0 " in log and "LIVE_EXIT 0\nreboot: Power down" in log
+     assert not re.search("Kernel panic|BUG:|WARNING: CPU|Oops:", log)
+     assert log.count("CHECK 0 0\n") == len(actual)
+     assert log.count("83 edges detected:") == len(wanted)
+--- a/chip/audit.py
++++ b/chip/audit.py
+@@ -15,13 +15,14 @@
+     config = json.loads((folder / 'config.json').read_text())
+     result = json.loads((folder / 'result.json').read_text())
+     require(config['routes'] == ['0008','ba90'] and config['clock_hz'] == 50000000, config)
+-    require(config['words'] == [345,31], 'firmware length')
++    size = 438 if 'third' in config else 345
++    require(config['words'] == [size,31], 'firmware length')
+     for name in ('config.json','sim.log','observer.hex','target.hex','commands.jsonl','pins.csv'):
+         require(sha256((folder/name).read_bytes()).hexdigest() == result['sha256'][name], name)
+     require(result['sha256']['observer.hex'] ==
+             'a1063fef6470f7d046743ce892fde893854bce0d73f9f742712f2a6c9a7ef279', 'observer image')
+     log = (folder / 'sim.log').read_text().splitlines()
+-    for message in ('ROUTE readback engine0=0008 engine1=ba90', 'READBACK engine=0 words=345',
++    for message in ('ROUTE readback engine0=0008 engine1=ba90', f'READBACK engine=0 words={size}',
+                     'READBACK engine=1 words=31', 'READY', 'COMPLETE running=0,1'):
+         require(log.count(message)==1, message)
+     commands = [json.loads(line) for line in (folder/'commands.jsonl').read_text().splitlines()]
+@@ -49,7 +50,7 @@
+             else:
+                 require(rec['kind']=='request' and dt>=101000, 'host command')
+                 repeat = int(starts > 0)
+-                data = config['second' if repeat else 'first']
++                data = config[('first', 'second', 'third')[starts]]
+                 require(len(bytes.fromhex(data))==5 and rec['frame']==data, 'frame')
+                 release = now + dt
+                 expect(now, 'edge', host=1)

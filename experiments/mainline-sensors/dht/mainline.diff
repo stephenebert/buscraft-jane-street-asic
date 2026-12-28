@@ -1,0 +1,97 @@
+--- a/launch.sh
++++ b/launch.sh
+@@ -1,11 +1,10 @@
+ #!/bin/sh
+-# Build the kernel and two initramfs images in one disposable offline container.
+ set -eu
+ cd "$(dirname "$0")"
+-: "${LINUX_TAR:?Set LINUX_TAR to the absolute path of linux-7.3.8.tar.xz}"
++: "${LINUX_TAR:?Set LINUX_TAR to the absolute path of git archive of the commit in COMMIT}"
+ test -f "$LINUX_TAR"
+ image=${DHT_IMAGE:-sha256:1c39bf6279c1a3286f7fa1552d69fa9c638bcf142a75f23a761fc5e750fcdb02}
+ mkdir out
+-docker run --rm --pull never --network none --cpus 7 --memory 5g --platform linux/arm64 \
+-    -v "$PWD/linux:/study:ro" -v "$PWD/out:/out" -v "$LINUX_TAR:/archive/linux-7.3.8.tar.xz:ro" \
++docker run --rm --name "dht-mainline-build-$$" --pull never --network none --cpus 10 --memory 6g --platform linux/arm64 \
++    -v "$PWD/linux:/study:ro" -v "$PWD/out:/out" -v "$LINUX_TAR:/archive/linux.tar:ro" -v "$PWD/tar.sha:/archive/tar.sha:ro" \
+     -w /study "$image" sh -c 'sh /study/prep.sh && sh /study/build.sh'
+--- a/linux/prep.sh
++++ b/linux/prep.sh
+@@ -1,16 +1,19 @@
+ #!/bin/sh
+ set -eu
+ export KBUILD_BUILD_TIMESTAMP='2026-12-12 00:00:00 +0000' KBUILD_BUILD_HOST=arm64 KBUILD_BUILD_USER=study KBUILD_BUILD_VERSION=1
+-cd /tmp
+-echo '92e118f37ec9971bb20f91144cc5907fac4af7899f60109681ce2462e0e22eec  /archive/linux-7.3.8.tar.xz' | sha256sum -c -
+-tar xf /archive/linux-7.3.8.tar.xz
+-cd /tmp/linux-7.3.8
++mkdir -p /tmp/linux /tmp/obj
++cd /archive
++sha256sum -c /archive/tar.sha
++tar xf /archive/linux.tar -C /tmp/linux
++cd /tmp/linux
+ echo 'a956748644901c616bae5697b118104a2f0297eaff00f1868fbc95bfff80fdae  drivers/iio/humidity/dht11.c' | sha256sum -c -
+ sha256sum drivers/iio/humidity/dht11.c
+-mkdir -p /tmp/obj
++cmp /study/dht11.c drivers/iio/humidity/dht11.c
++gcc --version | head -1
+ build() { make -s O=/tmp/obj ARCH=arm64 "$@"; }
+ KCONFIG_ALLCONFIG=/study/kernel.requested build allnoconfig
+-build -j7 Image modules
++build -j10 Image modules
++cat /tmp/obj/include/config/kernel.release
+ sha256sum /tmp/obj/.config /tmp/obj/arch/arm64/boot/Image
+ cp /tmp/obj/.config /tmp/obj/arch/arm64/boot/Image /out/
+ echo 'Base ready'
+--- a/linux/build.sh
++++ b/linux/build.sh
+@@ -1,6 +1,6 @@
+ #!/bin/sh
+ set -eu
+-source=/tmp/linux-7.3.8
++source=/tmp/linux
+ for mode in stock comparison; do
+     board=/tmp/board-$mode
+     guest=/tmp/guest-$mode
+--- a/run.py
++++ b/run.py
+@@ -52,7 +52,7 @@
+         "--network",
+         "none",
+         "--name",
+-        "dht11-" + folder.name,
++        f"dht11-mainline-{os.getpid()}-{folder.name}",
+         "--platform",
+         "linux/arm64",
+         "--cpus",
+@@ -248,7 +248,7 @@
+         finally:
+             if guest.poll() is None:
+                 subprocess.run(
+-                    ["docker", "stop", "-t", "1", "dht11-" + folder.name], capture_output=True
++                    ["docker", "stop", "-t", "1", f"dht11-mainline-{os.getpid()}-{folder.name}"], capture_output=True
+                 )
+                 guest.wait(timeout=10)
+             chip.close()
+--- a/chip/livechip.py
++++ b/chip/livechip.py
+@@ -8,7 +8,7 @@
+ import sys
+ 
+ HERE = Path(__file__).resolve().parent
+-REPO = HERE.parents[2]
++REPO = Path(os.environ.get("BUSCRAFT_REPO", HERE.parents[2])).resolve()
+ MODELS = HERE / 'build/models'
+ sys.path.insert(0, str(REPO))
+ from experiments.build7.blind import run as base
+--- a/fast/compile.sh
++++ b/fast/compile.sh
+@@ -2,7 +2,7 @@
+ set -eu
+ cd "$(dirname "$0")"
+ export TMPDIR="$PWD" CLANG_MODULE_CACHE_PATH="$PWD/modcache" CCACHE_DISABLE=1 PYTHONDONTWRITEBYTECODE=1
+-repo=../../..
++repo=${BUSCRAFT_REPO:-../../..}
+ sim=../chip/build/models
+ verilator --binary --timing -j 4 -Wno-fatal -DFUNCTIONAL \
+     --top-module pins_tb -I"$repo/experiments/hx711_timing" -I"$repo/src" \

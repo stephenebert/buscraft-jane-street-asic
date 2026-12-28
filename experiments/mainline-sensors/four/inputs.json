@@ -1,0 +1,71 @@
+{
+  "archive": "a3b39a75eef7a714b1d5570108da5db2d685115b43bf4b17380ab4fe7a6ba17b",
+  "capture_runner": {
+    "change": "The capture passed BUSCRAFT_ROOT explicitly. The packaged live.py also resolves the repository from its installed path when the variable is unset.",
+    "sha256": "022e9373d86c38c790c94d2a19a5ac3dd3a628a72440fd489e92130667e87536"
+  },
+  "commit": "a79543c10b2022bbe6bc557a4c2f945f3b959e9e",
+  "fixed": {
+    "drivers/hwmon/lm77.c": "d6792e443f80bb4e8c8ec8ef201ca1d4db76e45bfe00071ee94603429df997ce",
+    "drivers/hwmon/lm92.c": "c2cbe780d04420d0fd06026cb97e29a8fb777cf1878965d850a67140c278c8e7",
+    "guest.aarch64": "6539ca3b4f81f187c6b88c17db5f10aa41c71d54e698d6e589ea7a5f720711e7",
+    "guest.cpio.gz": "df4a7b26525796f4833551947b8058df746a789b333b9e0b76a9bf5da95e2d58",
+    "kernel/.config": "9dbe3108194032f1825e025dc54e09e36704654bbfee17ce15904ab96c9b35d1",
+    "kernel/Image": "cf3db69bd61485a0d6c2406cafa4973deb0067ee1a02b40b0164bbf7c9f6292b",
+    "kernel/fixture.ko": "32c06ad948eaf8b38ee14b22fd92f4664f4b0fd361f0995b39f0f4801bc70dda",
+    "kernel/release": "2215201b9f61246415261bec0b633b35af9baa62198a2143413fcfdbf04360e0"
+  },
+  "gcc": "12.2.0 (Debian 12.2.0-14+deb12u1)",
+  "image": "sha256:1c39bf6279c1a3286f7fa1552d69fa9c638bcf142a75f23a761fc5e750fcdb02",
+  "iverilog": "14.0 (devel) (s20260301-474-g5591c2dde-dirty)",
+  "local": {
+    "build.sh": "a0e97d6319e634e736c98c5637329b2ca4682d3963c0f619d162923075a7c901",
+    "kernel.sh": "85c1e515ca141b95088f4625ed8862b0afd8e4c5910dcfb77594dcdf26b64bcb",
+    "live.py": "515f002722c6342363f45d6fe671e60294b6a3083ca204cd306528b2d92c5018",
+    "recordings.zip": "341c63a3f1e9a23cf3c029ee6c2d60c2c462b892e1f2144b30aebb1efea99a1f",
+    "samples.csv": "6d201f41f4a379f1951943b11f15cec1e0d45fa986ea80cea7c4547f402f65aa"
+  },
+  "python": "3.9.6",
+  "qemu": "7.2.22 (Debian 1:7.2+dfsg-7+deb12u18+b3)",
+  "repository": {
+    "experiments/build7/blind/freeze.json": "3ce45bc5957b7fa34041af3024aaa5d3676ba73af16cc9b0532c73d16c38eda7",
+    "experiments/build7/blind/run.py": "8709c40a0ceab5b32b7f6cd1901bb17ed5f00f4c01ed404be7ee5e8cdcb669cb",
+    "experiments/four-thermometers/Kbuild": "403ea58d07be45ae8522b162ca73abd8e32544f4e04abf55773c4d675127f5e1",
+    "experiments/four-thermometers/aligned.py": "ef4c2a680bf6e5250f5480c50fbc137c9b512594f55a6bc7e2828d05d42eced2",
+    "experiments/four-thermometers/bench.sv": "ef9b293f3a195f510eb3cd929d5062b52fd131ffcd0f072a89014ebfa775eb58",
+    "experiments/four-thermometers/check.py": "19cb3a111612c9345d78048ae38fec1898015990831481c8c00ad677f9d193b7",
+    "experiments/four-thermometers/draw.json": "57673c4f3913864c0529096c42e800699f3ec272c294b61d40e8df4b3b9a89d2",
+    "experiments/four-thermometers/fixture.c": "be538eac3b41e0d52d36e0830e3c17deb128f1a038feec9057cd329ddc7ce874",
+    "experiments/four-thermometers/freeze.json": "0999ec3ad2788993650e3fa43801931a01d3c9148fbd3479ccefca863a0a6db8",
+    "experiments/four-thermometers/guest.c": "57103ddd5a48bc6faf53e4cc7427505b4b29bcb4c32316503fac37557534e366",
+    "experiments/four-thermometers/guest.sh": "277517be73d9295e377ef950efd1314d40ee8e2dd116964427550d9c423b06bb",
+    "experiments/four-thermometers/init": "1a2de7c101cd7fcd5f44b8b3511c7faf978870768f03ec1f24c1751c065bd8f3",
+    "experiments/four-thermometers/kernel.requested": "4fd8fcc51a979c4d0100161e07938e66aa11f7f01e5cab972ad2c5c1c5b0d4ab",
+    "experiments/four-thermometers/key.json": "e7bc06fe9370a61ecc7f6d2a49106beb4f642cb4b9b5fe68b0fc99c1a7059cbe",
+    "experiments/four-thermometers/qemu.py": "9259614154a22e9d24f7cd5e7dd3811e1b4fd5a34c30ef434d85b35cd3e3c2d3",
+    "experiments/four-thermometers/target.hex": "adb80d9946e6822870642cc459ca3e5a1a14e195a9d9375bd459e144a0780310",
+    "experiments/four-thermometers/target.py": "8c4dc8456f9fb8bebcbac32a0125321d491c2e764a0f96cfc2a65eb812f355df",
+    "experiments/four-thermometers/trial.py": "25ddce66c445aa4220be653f85aeabbd8dbe296b6aca58bfa367aef0077ac588",
+    "experiments/four-thermometers/verify.py": "b87d87186d0195af6ef32ef9355feda46d15ceeaacfd249903daa2710d3a136f",
+    "experiments/four-thermometers/wire.h": "f8c453a8362f354a647ab9977e4e745e8ab8c2ea34a3afdda4d1e54a314bfa91",
+    "experiments/hx711_timing/loader_tasks.vh": "de1a95e2a278dd7e83bce3975d0e4d045861162ab314e10803c958eb11b26e12",
+    "experiments/wire-delay/wire_delay.py": "12a80cd022ddb79c3f9299e719543670457483002035e06d9879f32c68ea289e",
+    "src/flex_core.v": "789efacbf44d2e3ff11582a095cfdcbc270b65ddf800b597f26326e74430a278",
+    "src/flex_loader.v": "4db95f75833c462c280409747d881110bb2a7518555b1e417c86e4116a1bd96e",
+    "src/flex_top_6.v": "bfdd36eb58c992504663a2f395fcd244fae6c97b61cb651d732779e4cfaf9a04",
+    "src/shared_sram.v": "8478f0a44459649f2ff43475cbd59e1ecfd88d50a2f84fcd205802d5b9e967ac",
+    "test/models/ihp/RM_IHPSG13_1P_512x16_c2_bm_bist.v": "fc8a03068bc692d3db8e836446b0376a7bbf97ef1cbfda8fd1f29d77255eba01",
+    "test/models/ihp/RM_IHPSG13_1P_core_behavioral_bm_bist.v": "d0a6258f8e9c93d1d5b1f78c0a1d66f30d28b1ad8037e5e07f53d1a4e3670b12"
+  },
+  "rtl_vvp": "da673a25e982a8987ab05253b6d79dea2df64ca4d561d728bc4bcf0c4f50cd37",
+  "stock": {
+    "drivers/hwmon/lm77.c": "d04f8077aaa85eaa40f64196b2b8bb7bea98b41cfe904b0a8dea8465ff21d485",
+    "drivers/hwmon/lm92.c": "57cfeb59441f957967d972b23bc2156b3135394912f14eddb15dd3d72ca64d51",
+    "guest.aarch64": "6539ca3b4f81f187c6b88c17db5f10aa41c71d54e698d6e589ea7a5f720711e7",
+    "guest.cpio.gz": "df4a7b26525796f4833551947b8058df746a789b333b9e0b76a9bf5da95e2d58",
+    "kernel/.config": "9dbe3108194032f1825e025dc54e09e36704654bbfee17ce15904ab96c9b35d1",
+    "kernel/Image": "631a862962da066902658b4bbe6761514d4efecf730d7aec397734c7b29c6fae",
+    "kernel/fixture.ko": "32c06ad948eaf8b38ee14b22fd92f4664f4b0fd361f0995b39f0f4801bc70dda",
+    "kernel/release": "2215201b9f61246415261bec0b633b35af9baa62198a2143413fcfdbf04360e0"
+  }
+}

@@ -61,6 +61,8 @@ I disconnected the device. In RTL, Buscraft answered all 256 inputs over SPI. I 
 | Question | What I saw in simulation |
 |---|---|
 | What if I withhold one acknowledgment? | Of [27 Linux drivers](evidence/README.md#one-missing-ack), 21 returned the error. Six gave me numbers, including three readings of −121 °C. |
+| Did Linux ask the [DHT11](experiments/dht11-live/) again? | I let a reading of 17 °C expire. I got an error, then 17 °C again. A second engine watched the wire. [Linux hadn’t asked again.](experiments/mainline-sensors/#did-linux-ask-again) |
+| How many answers can I get at −0.5 °C? | I set [four thermometers](experiments/four-thermometers/) to the same temperature and got three answers. I swapped the alarm limits. [The other two readings were wrong.](experiments/mainline-sensors/#which-two-were-wrong) |
 | Can all four engines answer at once? | [Microwire, SWD, 1-Wire and DALI](evidence/README.md#four-replies) drove their pins together for 219 clocks. I changed one request at a time. The other three buses matched edge for edge. |
 | Where would the first wrong bit appear? | I changed one instruction bit in an SD checksum program. [My interpreter predicted](experiments/sd-block/#reproduce) that all 512 data bytes would match and the first difference would be the second CRC bit. Both RTL and gates matched the prediction. |
 | Could Buscraft handle inputs chosen after the programs were finished? | I [drew eight tasks](docs/receive-eight-replay.md), saved the programs, then drew the inputs. Only DALI hit my gate simulator’s 30-minute limit. In a [separate run with wire delays](experiments/eight-timing/observations/) all eight met their deadlines at three corners. |

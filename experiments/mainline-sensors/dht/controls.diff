@@ -1,0 +1,93 @@
+--- a/run.py
++++ b/run.py
+@@ -22,22 +22,12 @@
+ test = "320018054f"
+ valid = "320018004a"
+ again = "320019004b"
+-cases = {
+-    "primary": ("stock", "pair", test, again),
+-    "valid": ("stock", "pair", valid, again),
+-    "checksum": ("stock", "pair", "320018054b", again),
+-    "other": ("stock", "pair", "320018024c", again),
+-    "expiry": ("stock", "expiry", test, again),
+-    "primed": ("stock", "primed", valid, test),
+-    "comparison": ("comparison", "pair", test, again),
+-}
++cases = {}
+ for value in (17, 31):
+-    cases["cached" + str(value)] = (
+-        "stock",
+-        "primed",
+-        bytes([50, 0, value, 0, 50 + value]).hex(),
+-        test,
+-    )
++    for driver in ("stock", "comparison"):
++        cases[f"{driver}{value}"] = (
++            driver, "primed", bytes([50, 0, value, 0, 50 + value]).hex(), test
++        )
+ 
+ 
+ def qemu(folder, driver, schedule):
+@@ -112,7 +102,7 @@
+ 
+ 
+ def run(case, engine="verilator"):
+-    assert engine in ("verilator", "rtl", "gates")
++    assert engine == "verilator"
+     full = engine == "verilator"
+     model = "rtl" if full else engine
+     prefix = "full-" if full else ""
+@@ -130,6 +120,7 @@
+         schedule=schedule,
+         first=a,
+         second=b,
++        third=again,
+         image=sha(here / "out/Image"),
+         initrd=sha(here / "out" / (driver + ".gz")),
+         qemu=qemu(folder, driver, schedule),
+--- a/chip/livechip.py
++++ b/chip/livechip.py
+@@ -168,7 +168,7 @@
+             _check(widths[2:-1:2] == [50000]*40 and set(widths[3:-1:2]) <= {26000,70000}, widths)
+             bits = ''.join('1' if n == 70000 else '0' for n in widths[3:-1:2])
+             data = int(bits, 2).to_bytes(5, 'big')
+-            _check(data == self.frames[min(1, self.starts)], data.hex())
++            _check(data == self.frames[min(len(self.frames) - 1, self.starts)], data.hex())
+             _check([(m['armed'], m['qualified'], m['repeat_low']) for m in markers]
+                     == [(0,0,0), (0,1,int(self.starts>0)), (0,0,0), (1,0,0)], markers)
+             _check(self.ns < markers[0]['ns'] < markers[1]['ns'] < release <
+--- a/fast/livechip.py
++++ b/fast/livechip.py
+@@ -6,7 +6,8 @@
+ import subprocess
+ 
+ from chip import livechip as normal
+-from chip.livechip import REPO, MODELS, base, _check, _sha, _write, target, observer
++from chip.livechip import REPO, MODELS, base, _check, _sha, _write, observer
++from chip.triple import target, THIRD
+ 
+ HERE = Path(__file__).resolve().parent
+ 
+@@ -43,7 +44,7 @@
+         self.folder = folder = Path(folder).resolve()
+         _check(folder.is_dir() and not any(folder.iterdir()), 'need empty run directory')
+         firmware = [target(first, second), observer()]
+-        self.frames = (first, second)
++        self.frames = (first, second, THIRD)
+         self.seq = self.ns = self.starts = self.tail_ns = 0
+         self.closed = False
+         self.model = model
+@@ -53,11 +54,11 @@
+             (folder/name).write_text(''.join(f'{w:04x}\n' for w in words))
+         sizes = list(map(len, firmware))
+         self.config = dict(model=model, clock_hz=50000000, first=first.hex(),
+-                           second=second.hex(), words=sizes, routes=['0008','ba90'],
++                           second=second.hex(), third=THIRD.hex(), words=sizes, routes=['0008','ba90'],
+                            compiled=json.loads(image.with_suffix('.json').read_text()),
+                            source_sha256={f.name: _sha(f) for f in (
+                                REPO/'tools/protocol_program.py', REPO/'tools/hardware_profile.py',
+-                               normal.HERE/'firmware.py', normal.HERE/'livechip.py')})
++                               normal.HERE/'firmware.py', normal.HERE/'triple.py', normal.HERE/'livechip.py')})
+         self.config['source_sha256']['fast/livechip.py'] = _sha(HERE/'livechip.py')
+         _write(folder/'config.json', self.config)
+         self.log = (folder/'sim.log').open('w')
