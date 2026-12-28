@@ -14,7 +14,7 @@ A DHT11 sends each bit as a short or long pulse. I programmed [engine 0](chip/fi
 |---:|---:|---:|---:|---:|
 | 50 | 0 | 24 | 5 | 79 |
 
-The first four bytes add up to 79. The Linux 7.3.8 driver checks the sum and records the time. Only then does it check the format. The DHT11 path expects zero in the fourth byte. I put a 5 there on purpose. I don't know how often, if ever, a physical sensor would send that reply.
+The first four bytes add up to 79. The Linux 7.3.8 driver checks the sum and records the time. Only then does it check the format. The DHT11 path expects zero in the fourth byte. I put a 5 there on purpose. I later found the same two temperature bytes in [a log from a real DHT11](https://lore-kernel.gnuweeb.org/linux-iio/CAJHAb7rOaxNo+r=GQ=P=-7jqM8jNuVJXbSki59PP6LUQ1pQNLw@mail.gmail.com/). The humidity was different. [Another line in that log](../dht11-alignment/) led me to a second problem.
 
 The driver returned an error without changing the stored temperature. Now the old reading had a new timestamp. On a fresh boot there was no previous reading, so I got the initial value, zero.
 

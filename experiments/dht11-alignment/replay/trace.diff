@@ -1,0 +1,18 @@
+--- a/linux/trace.c
++++ b/linux/trace.c
+@@ -194,6 +194,7 @@
+ 	int ret, timeres, offset;
+ 
+ 	mutex_lock(&dht11->lock);
++	dev_info(dht11->dev, "BC before %lld %d %d\n", (long long)dht11->timestamp, dht11->temperature, dht11->humidity);
+ 	if (dht11->timestamp + DHT11_DATA_VALID_TIME < ktime_get_boottime_ns()) {
+ 		timeres = ktime_get_resolution_ns();
+ 		dev_dbg(dht11->dev, "current timeresolution: %dns\n", timeres);
+@@ -268,6 +269,7 @@
+ 		ret = -EINVAL;
+ err:
+ 	dht11->num_edges = -1;
++	dev_info(dht11->dev, "BC after %lld %d %d\n", (long long)dht11->timestamp, dht11->temperature, dht11->humidity);
+ 	mutex_unlock(&dht11->lock);
+ 	return ret;
+ }

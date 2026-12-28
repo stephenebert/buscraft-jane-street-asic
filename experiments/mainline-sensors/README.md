@@ -1,6 +1,6 @@
 # Did mainline Linux give me the same readings?
 
-Yes. I ran the two experiments on page 4 again with [Linux at a79543c10b20](https://github.com/torvalds/linux/commit/a79543c10b2022bbe6bc557a4c2f945f3b959e9e). The guests reported 7.4.0. I used QEMU and a simulation of Buscraft. I knew what to expect from the Linux 7.3.8 runs.
+Yes. I repeated the [DHT11 cache test](../dht11-live/) and the [four-thermometer test](../four-thermometers/) with [Linux at a79543c10b20](https://github.com/torvalds/linux/commit/a79543c10b2022bbe6bc557a4c2f945f3b959e9e). The guests reported 7.4.0. I used QEMU and a simulation of Buscraft. I knew what to expect from the Linux 7.3.8 runs.
 
 ## Did Linux ask again?
 
@@ -17,6 +17,8 @@ I let the last good reading expire and sent a reply with the right checksum and 
 The driver [saves the time before checking the format](https://github.com/torvalds/linux/blob/a79543c10b2022bbe6bc557a4c2f945f3b959e9e/drivers/iio/humidity/dht11.c#L143-L163). The [next read checks the time](https://github.com/torvalds/linux/blob/a79543c10b2022bbe6bc557a4c2f945f3b959e9e/drivers/iio/humidity/dht11.c#L190-L195). I moved the timestamp update past the format check. The bad reply still gave me an error.
 
 For the two expired readings I added a third reply to the sensor program so the patched driver could get the 25 °C. I used the same program for both drivers in each pair. These [extra comparisons](dht/) ran on RTL.
+
+I tried [another DHT11 reply](../dht11-alignment/). Linux reported 12 °C and 160% humidity without an error. Moving the timestamp didn't change either number.
 
 ## Which two were wrong?
 

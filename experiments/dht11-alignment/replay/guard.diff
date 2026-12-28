@@ -1,0 +1,12 @@
+--- a/dht11.c
++++ b/dht11.c
+@@ -150,6 +150,9 @@
+ 					((temp_int & 0x80) ? -100 : 100);
+ 		dht11->humidity = ((hum_int << 8) + hum_dec) * 100;
+ 	} else if (temp_dec == 0 && hum_dec == 0) {  /* DHT11 */
++		if (hum_int > 100)
++			return -EIO;
++
+ 		dht11->temperature = temp_int * 1000;
+ 		dht11->humidity = hum_int * 1000;
+ 	} else {

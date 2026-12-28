@@ -1,0 +1,151 @@
+--- a/linux/build.sh
++++ b/linux/build.sh
+@@ -1,18 +1,22 @@
+ #!/bin/sh
+ set -eu
+ source=/tmp/linux
+-for mode in stock comparison; do
++for mode in stock comparison guarded; do
+     board=/tmp/board-$mode
+     guest=/tmp/guest-$mode
+     mkdir -p "$board" "$guest"/bin "$guest"/dev "$guest"/proc "$guest"/sys
+     cp /study/link.h /study/link_gpio.c /study/Kbuild "$board/"
+     cp "$source/drivers/iio/humidity/dht11.c" "$board/"
+-    if [ "$mode" = comparison ]; then
++    if [ "$mode" != stock ]; then
+         # The original diff names the second copy compare.c. Both modules
+         # must compile as dht11.c in their separate container build trees.
+         cd "$board"
+         sed '2s|linux/compare.c|linux/dht11.c|' /study/comparison.diff | git apply -p1 -
+         echo "11a01bcb94a6e642bea7b18203d96668df2bcfebf25a2e5bc6325fe682a3c2b7  $board/dht11.c" | sha256sum -c -
++    fi
++    if [ "$mode" = guarded ]; then
++        git apply -p1 /study/guard.diff
++        cmp "$board/dht11.c" /study/guard.c
+     fi
+     cd "$source"
+     make -s O=/tmp/obj ARCH=arm64 M="$board" -j2 modules
+--- a/linux/guest.c
++++ b/linux/guest.c
+@@ -14,7 +14,9 @@
+ #include <sys/wait.h>
+ #include "link.h"
+ static const char *temp="/sys/bus/iio/devices/iio:device0/in_temp_input";
++static const char *humidity="/sys/bus/iio/devices/iio:device0/in_humidityrelative_input";
+ static int serial;
++static const char *order;
+ static void require(int cond,const char *where)
+ {
+     if(!cond){perror(where);exit(3);}
+@@ -57,14 +59,15 @@
+ static void trial(int which)
+ {
+     char s[256],buf[48],state[4096];
+-    int fd=open(temp,O_RDONLY);
+-    require(fd>=0,"temperature");
++    const char *channel=(order[which-1]=='h' || order[which-1]=='H') ? humidity : temp;
++    int fd=open(channel,O_RDONLY);
++    require(fd>=0,channel);
+     long long begin=ns();
+     ssize_t n=read(fd,buf,sizeof(buf)-1);
+     int code=n<0?errno:0;
+     long long end=ns();
+     close(fd);
+-    require(n<0 || (n>0 && buf[n-1]=='\n'),"temperature result");
++    require(n<0 || (n>0 && buf[n-1]=='\n'),channel);
+     if(n>0)buf[n-1]=0;else strcpy(buf,"NA");
+     /* The driver uses the falling edge ending bit 40. Leave the final
+      * 50 us terminal low and the last release in the observed interval. */
+@@ -82,7 +85,7 @@
+     snprintf(s,sizeof(s),"READ %d %lld %lld %d %s %d %d %d %d %d %lld %lld %lld %lld %lld %d\n",
+          which,begin,end,code,buf,starts,releases,driven,edges,calls,start,low,base,last,at,res);
+     send_line(s);
+-    printf("RETURN %s%s",s,state);
++    printf("CHANNEL %d %s\nRETURN %s%s",which,channel,s,state);
+     fflush(stdout);
+ }
+ int main(int argc,char **argv)
+@@ -99,11 +102,12 @@
+     close(fd[1]);
+     require(read(fd[0],&ready,1)==1,"child ready");
+     close(fd[0]);
+-    trial(1);
+-    pause_us(!strcmp(argv[1],"primed") ? 2100000 : 1800);
+-    trial(2);
+-    if(!strcmp(argv[1],"expiry")) {pause_us(2100000);trial(3);}
+-    if(!strcmp(argv[1],"primed")) {pause_us(1800);trial(3);}
++    order=argv[1];
++    for (int idx=0;order[idx];++idx) {
++        require(strchr("tThH",order[idx])!=NULL,"channel order");
++        if(idx)pause_us((order[idx]=='T' || order[idx]=='H') ? 2100000 : 1800);
++        trial(idx+1);
++    }
+     kill(child,SIGTERM);
+     waitpid(child,NULL,0);
+     send_line("DONE\n");
+--- a/run.py
++++ b/run.py
+@@ -22,24 +22,8 @@
+ test = "320018054f"
+ valid = "320018004a"
+ again = "320019004b"
+-cases = {
+-    "primary": ("stock", "pair", test, again),
+-    "valid": ("stock", "pair", valid, again),
+-    "checksum": ("stock", "pair", "320018054b", again),
+-    "other": ("stock", "pair", "320018024c", again),
+-    "expiry": ("stock", "expiry", test, again),
+-    "primed": ("stock", "primed", valid, test),
+-    "comparison": ("comparison", "pair", test, again),
+-}
+-for value in (17, 31):
+-    cases["cached" + str(value)] = (
+-        "stock",
+-        "primed",
+-        bytes([50, 0, value, 0, 50 + value]).hex(),
+-        test,
+-    )
+-
+-
++plan = json.loads((here / "cases.json").read_text())
++cases = {label:(v["driver"],v["order"],v["frames"][0],v["frames"][1]) for label,v in plan.items()}
+ def qemu(folder, driver, schedule):
+     return [
+         "docker",
+@@ -238,7 +222,7 @@
+                     reads.append(r)
+                     advance(int(at))
+                 elif tag == "DONE":
+-                    assert len(reads) == (2 if schedule == "pair" else 3)
++                    assert len(reads) == len(schedule)
+                     record("done", starts=number, chip_ns=chip.ns)
+                     guest.stdin.write(b"K")
+                     break
+--- a/control/run.py
++++ b/control/run.py
+@@ -22,14 +22,8 @@
+ test = "320018054f"
+ valid = "320018004a"
+ again = "320019004b"
+-cases = {}
+-for value in (17, 31):
+-    for driver in ("stock", "comparison"):
+-        cases[f"{driver}{value}"] = (
+-            driver, "primed", bytes([50, 0, value, 0, 50 + value]).hex(), test
+-        )
+-
+-
++plan = json.loads((here / "cases.json").read_text())
++cases = {label:(v["driver"],v["order"],v["frames"][0],v["frames"][1]) for label,v in plan.items()}
+ def qemu(folder, driver, schedule):
+     return [
+         "docker",
+@@ -229,7 +223,7 @@
+                     reads.append(r)
+                     advance(int(at))
+                 elif tag == "DONE":
+-                    assert len(reads) == (2 if schedule == "pair" else 3)
++                    assert len(reads) == len(schedule)
+                     record("done", starts=number, chip_ns=chip.ns)
+                     guest.stdin.write(b"K")
+                     break
