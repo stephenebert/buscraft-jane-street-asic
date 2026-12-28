@@ -1,0 +1,3 @@
+# Extra live synchronization control
+
+Planned after the primary RTL captures. Use placement A again with both kernel builds on functional routed gates. A controller with a pending word write waits until all four controllers have word writes ready. Do not inspect driver, guest phase or value to schedule transactions. Release reads immediately, including the four reads following each batch of writes. Forward no additional information to the chip. The same first three transactions must therefore precede the first wait. Require identical cold-read clocks on all four buses, identical transactions to the first run per lane, and identical pin traces across builds for this new schedule. Keep this result separate from the prospective score.

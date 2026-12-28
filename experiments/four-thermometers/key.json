@@ -1,0 +1,127 @@
+{
+  "groups": [
+    {
+      "drivers": [
+        "lm77",
+        "lm77",
+        "lm92",
+        "lm92"
+      ],
+      "half": 1320000,
+      "limits": [
+        [
+          -10,
+          10,
+          10,
+          -10
+        ],
+        [
+          10,
+          -10,
+          -10,
+          10
+        ],
+        [
+          -10,
+          10,
+          10,
+          -10
+        ],
+        [
+          10,
+          -10,
+          -10,
+          10
+        ]
+      ],
+      "offset": 5000
+    },
+    {
+      "drivers": [
+        "lm92",
+        "lm92",
+        "lm77",
+        "lm77"
+      ],
+      "half": 1320000,
+      "limits": [
+        [
+          10,
+          -10,
+          -10,
+          10
+        ],
+        [
+          -10,
+          10,
+          10,
+          -10
+        ],
+        [
+          10,
+          -10,
+          -10,
+          10
+        ],
+        [
+          -10,
+          10,
+          10,
+          -10
+        ]
+      ],
+      "offset": 4000
+    }
+  ],
+  "jobs": [
+    {
+      "build": "stock",
+      "group": 0,
+      "id": "0fd159c83fbe",
+      "model": "gates"
+    },
+    {
+      "build": "stock",
+      "group": 0,
+      "id": "f42de0db3da6",
+      "model": "rtl"
+    },
+    {
+      "build": "stock",
+      "group": 1,
+      "id": "505e45e9584c",
+      "model": "gates"
+    },
+    {
+      "build": "stock",
+      "group": 1,
+      "id": "f9197fe7fd84",
+      "model": "rtl"
+    },
+    {
+      "build": "fixed",
+      "group": 0,
+      "id": "f23accca315a",
+      "model": "rtl"
+    },
+    {
+      "build": "fixed",
+      "group": 1,
+      "id": "b863fa132332",
+      "model": "gates"
+    },
+    {
+      "build": "fixed",
+      "group": 1,
+      "id": "adbf75b8941e",
+      "model": "rtl"
+    },
+    {
+      "build": "fixed",
+      "group": 0,
+      "id": "960621184f11",
+      "model": "gates"
+    }
+  ],
+  "utc": "2026-12-28T00:38:24Z"
+}

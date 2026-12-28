@@ -1,0 +1,22 @@
+--- a/drivers/hwmon/lm77.c
++++ b/drivers/hwmon/lm77.c
+@@ -76,7 +76,7 @@
+ 
+ static inline int LM77_TEMP_FROM_REG(s16 reg)
+ {
+-	return (reg / 8) * 500;
++	return (((int)reg - (reg & 7)) / 8) * 500;
+ }
+ 
+ /*
+--- a/drivers/hwmon/lm92.c
++++ b/drivers/hwmon/lm92.c
+@@ -59,7 +59,7 @@
+  */
+ static inline int TEMP_FROM_REG(s16 reg)
+ {
+-	return reg / 8 * 625 / 10;
++	return ((int)reg - (reg & 7)) / 8 * 625 / 10;
+ }
+ 
+ static inline s16 TEMP_TO_REG(long val, int resolution)
