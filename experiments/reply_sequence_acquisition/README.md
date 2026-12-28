@@ -85,14 +85,15 @@ python3 -B tools/check_acquisition_packet.py \
 ```
 
 The checker pins the archive SHA-256 outside the archive, rejects unsafe members,
-checks the complete file manifest and uses the verifier in this repository.
+checks the complete file inventory and uses the verifier in this repository.
 It never executes the verifier captured in the archive. Use a new output directory.
 
 Expect `"status": "passed"`, five cases, three observer controls and a
-`runtime_verification` record. The archive contains 344 manifest-listed files,
-plus the manifest: source, runtime build receipt and logs, boot archives,
-compiled simulators and raw observations. Only five redundant expanded rootfs
-trees are omitted. A separate extraction passed this ordinary verification.
+`runtime_verification` record. The archive contains a file inventory and the
+344 files it lists. These include source, the runtime build receipt and logs,
+boot archives, compiled simulators and raw observations. Only five redundant
+expanded rootfs trees are omitted. A separate extraction passed this ordinary
+verification.
 This checks recorded evidence; [build a fresh runtime](#build-a-fresh-runtime)
 and execute the full command below to run the experiment again.
 
@@ -105,7 +106,7 @@ python3 -B tools/check_acquisition_packet.py \
   --packet clean --output build/acquisition-clean-review
 ```
 
-This enforces the pinned archive hash and all 323 manifest entries before
+This enforces the pinned archive hash and all 323 inventory entries before
 checking its observations.
 
 Expect `"status": "passed"`, five verified cases and three observer controls.

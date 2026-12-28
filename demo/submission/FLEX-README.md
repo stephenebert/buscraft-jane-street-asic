@@ -87,7 +87,7 @@ The package contains:
 - Fresh reviewer observations, source snapshots, controls and runtime receipts.
 - Exact qualified GDS, LEF, routed netlist, final metrics and extracted timing state.
 - The committed physical and migration archives, retaining their original identities.
-- The final release-check logs and a manifest of every exported byte and file mode.
+- The final release-check logs and a list of hashes and modes for every exported file.
 
 Packaging restores the archive and bundle into new directories. It verifies
 the restored source, reruns the submission/migration integrity checkers, and

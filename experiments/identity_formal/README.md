@@ -31,7 +31,7 @@ hashes, rather than assigning a git identity to the export. Choose a fresh outpu
 `-O`: inherited assertions are deliberately retained.
 
 The first attempt is `build/identity-formal-01/`. [Retained evidence](evidence/)
-includes the report, adaptation diff, source/model manifests and a complete
+includes the report, adaptation diff, source and model hashes and a complete
 compressed run with logs, source snapshots, witnesses and counterexamples.
 
 This is an unbounded ownership/route result in the stated sampled abstraction.

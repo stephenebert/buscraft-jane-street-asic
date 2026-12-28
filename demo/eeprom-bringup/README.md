@@ -58,7 +58,7 @@ Choose one of the seven IDs in [cases.json](cases.json): `paired_instant`,
 
 It verifies build identities and complete notices, then supplies four labeled
 UF2 files: host for the selected case, its controller, the recorder and the
-separate host calibration image. Its manifest records each hash. The flash
+separate host calibration image. The kit lists each file's hash. The flash
 receipt is an unfilled operator template; it does not assert anything has been
 programmed. Preserve complete notices alongside the images.
 

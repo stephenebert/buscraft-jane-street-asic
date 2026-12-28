@@ -39,8 +39,9 @@ Copy these nine files to the MicroPython import path together:
 - `clock_profiles.py`
 - `mcp_trigger_image.py`
 
-Establish the real `tt` DemoBoard object and `design` from the actual shuttle
-manifest, with exclusive control of project selection/reset/clock/loader pins.
+Use the real `tt` DemoBoard object and select `design` from the shuttle's
+project list. Take exclusive control of the project selection, reset, clock
+and loader pins.
 Initializing the SDK can access hardware. Keep startup isolated until the
 specified output ownership and pulls have been established. The compatibility
 and identity arguments below are operator declarations, not detected facts.

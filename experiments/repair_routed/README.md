@@ -41,7 +41,7 @@ at least one lifetime case on each implementation.
 ## Physical inputs
 
 `physical_inputs/` contains the exact final netlist, three IHP cell-model files,
-the saved successful physical audit, their source-relative provenance manifest,
+the saved successful physical audit, a list of relative source paths and hashes,
 and the IHP model license. It is approximately 3.6 MB. No private credentials or
 runtime downloads are needed. The circuit and model bytes are pinned in the
 independent auditor; a rebuilt but different netlist is rejected, even if it has

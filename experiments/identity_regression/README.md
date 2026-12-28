@@ -29,7 +29,8 @@ The independent retained-observation comparison passed:
 * All eight public ports match RTL after timestamp delta changes settle:
   39,436 changed-state groups for the default suite and 73,052 for boundaries,
   including exact timestamps (112,488 groups total).
-* The identity UART sample file is byte-identical to the manifest-bound RTL file.
+* The identity UART sample matches the RTL file byte for byte. The checker
+  also verifies the RTL file's recorded hash.
 * The identical-stimulus hold-last public CSV is byte-identical to RTL. The cyclic
   gate words equal the first eight completed RTL replies; that RTL transport
   schedule additionally includes aborts, so its whole trace is not compared.
@@ -38,7 +39,7 @@ The independent retained-observation comparison passed:
 The first comparison attempt matched both VCDs, then failed on an artifact-path
 assumption: the retained identity packet flattens `positive/uart-bits.txt` to
 `uart-bits.txt`. `comparison-01` is preserved. Corrected packet-path handling
-validates the packet manifest hashes; `comparison-02` passes on unchanged raw
+validates the file hashes in the packet. `comparison-02` passes on unchanged raw
 observations. No simulations were repeated and no acceptance was weakened.
 
 Raw evidence is retained under ignored `evidence/`; existing output directories
@@ -73,8 +74,8 @@ The detached worker launched as PID 53857 waited for successful CAD completion,
 verified deferred-source/candidate/preparation hashes, then ran each gate suite
 once. Its final status is **passed**, with zero gate simulation retries.
 `evidence/handoff-01/status.json` is the authoritative terminal status;
-`launch.json`, `worker.log`, copied `monitor-source.py`, and the source manifest
-remain beside it. `handoff_receipt.json` preserves the earlier waiting checkpoint
+`launch.json`, `worker.log`, a copy of `monitor-source.py` and the list of
+source hashes remain beside it. `handoff_receipt.json` preserves the earlier waiting checkpoint
 and is superseded for completion by `gate_receipt.json`.
 
 The historical launch was:

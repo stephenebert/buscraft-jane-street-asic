@@ -8,7 +8,7 @@ The [Linux retry test](../experiments/build7/linux_retry/) and [Ethernet receive
 
 ## Check the recordings
 
-Download `Buscraft-receive-retry.zip` from the [review package](current-release.md#get-the-review-package) and check its hash against the [release manifest](../results/build7/submission.json). Extract it into an empty folder and run the following command there with Python 3.11 or later. It uses only the standard library.
+Download `Buscraft-receive-retry.zip` from the [review package](current-release.md#get-the-review-package) and check its hash against the [release checksums](../results/build7/submission.json). Extract it into an empty folder and run the following command there with Python 3.11 or later. It uses only the standard library.
 
 ```sh
 python3 -B verify.py

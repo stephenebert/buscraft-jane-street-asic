@@ -92,8 +92,9 @@ overwritten. The packager checks exact source identities and raw observations,
 including expected failures. It exports a full-history Git bundle, reading
 snapshot with licenses/notices, reviewer evidence, release-check logs and the
 qualified GDS, LEF, netlist, final metrics and extracted timing state. The
-manifest records every exported byte and mode. Regenerated physical files with
-different hashes require a new qualification rather than silent substitution.
+inventory records the hash and mode of every exported file. If the hashes
+change when you regenerate physical files, qualify those files again before
+using them as replacements.
 
 Packaging restores the archive and Git bundle into fresh directories and
 re-audits retained evidence against the restored source. It does not rerun

@@ -15,8 +15,9 @@ example pauses after one transaction.
 ## What was executed
 
 The [plan](plan.md) fixes the acceptance limits. The original RTL
-[summary](../../results/spi_recovery.json) and its manifest-bound raw evidence
-archive identify the sources, programs, simulator and observations.
+[summary](../../results/spi_recovery.json) and the raw evidence archive
+identify the sources, programs, simulator and observations. The archive
+includes a list of file hashes.
 
 A separate [routed replay](routed-README.md), execution source `b667371`, repeats
 all 55 experiments on both RTL and the qualified netlist: **110 simulations

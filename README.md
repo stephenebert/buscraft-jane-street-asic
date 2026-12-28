@@ -4,7 +4,7 @@
 
 Stephen Ebert, Jane Street Protocol Emulator ASIC Competition
 
-[**Read the paper (PDF)**](docs/Buscraft.pdf) | [Judging criteria](docs/judges-brief.md#judging-criteria) | [Source map](docs/repository-guide.md)
+[**Read the paper (PDF)**](docs/Buscraft.pdf) | [Judging criteria](docs/judges-brief.md) | [Source map](docs/repository-guide.md)
 
 [![Build 7 tests and pin recordings](https://github.com/stephenebert/buscraft-jane-street-asic/actions/workflows/test.yaml/badge.svg?branch=main)](https://github.com/stephenebert/buscraft-jane-street-asic/actions/workflows/test.yaml) [![Tiny Tapeout GDS and precheck](https://github.com/stephenebert/buscraft-jane-street-asic/actions/workflows/gds.yaml/badge.svg?branch=main)](https://github.com/stephenebert/buscraft-jane-street-asic/actions/runs/49094746040)
 
@@ -97,7 +97,7 @@ In the three `tx` fields look for `00ff`, silence after the bad checksum, then `
 
 My Icarus build could [drop an internal wire delay](experiments/wire-delay/). The [timing record](experiments/timing-runs/) separates the reruns from the older tests. I count the older ones for cell delays only.
 
-The [pin tests](.github/workflows/test.yaml) run on the selected revision. Registered experiments use the [original assembler](docs/current-release.md#check-the-tagged-checkout). All ten [Tiny Tapeout prechecks](docs/current-release.md#physical-implementation) passed. The [18 layout inputs](experiments/build7/qualification-inputs.sha256) are unchanged since [the source rebuild](https://github.com/stephenebert/buscraft-jane-street-asic/actions/runs/49094746040). See the [proofs and gate checks](docs/reviewer-start.md#how-did-i-check-the-hardware).
+I run the [pin tests](.github/workflows/test.yaml) on `main`. The workflow replays the firmware trials with [the original assembler from the review tag](docs/current-release.md#check-the-tagged-checkout). All ten [Tiny Tapeout prechecks](docs/current-release.md#physical-implementation) passed. The [18 layout inputs](experiments/build7/qualification-inputs.sha256) are unchanged since [the source rebuild](https://github.com/stephenebert/buscraft-jane-street-asic/actions/runs/49094746040). See the [proofs and gate checks](docs/reviewer-start.md#how-did-i-check-the-hardware).
 
 <a id="firmware-authors"></a>
 

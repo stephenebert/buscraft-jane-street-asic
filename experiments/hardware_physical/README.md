@@ -103,7 +103,7 @@ must be restored before packaging. The raw layout, netlist and timing results
 remain available independently of the combined packet.
 
 The measured run's archive is 108 MiB and remains local, outside Git. Its
-result record and file manifest are committed with the experiment. A clone
+result record and file inventory are committed with the experiment. A clone
 does not contain the archived reports or cached dependencies. The current
 archive retains the source and documentation snapshots present when it was
 created; later documentation about local storage does not alter those bytes.
@@ -136,7 +136,7 @@ To include its failed audit when packaging the accepted second trial, add:
 ```
 
 These are options for `package.py`, in addition to its required directories
-and fresh output name. The manifest identifies exact historical checker bytes
+and fresh output name. The file list identifies the exact historical checker bytes
 retained before the second trial. Missing or mismatched historical bytes are
 an error, not a reason to omit the rejected trial. The output archive remains
 local and ignored by Git unless separately reviewed and uploaded.

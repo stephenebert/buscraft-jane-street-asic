@@ -68,7 +68,7 @@ that engine using the same declared map.
 The output directory must be new. The command builds the pinned runtime if
 needed. Use `--fresh-runtime` to rebuild dependencies without Docker's build
 cache, or `--runtime-image IMAGE_ID` to reuse an available Linux ARM64 runtime
-with the matching manifest. These options are mutually exclusive. A cached
+with the same dependency list. These options are mutually exclusive. A cached
 run is recorded as cached; it is not described as a fresh dependency build.
 
 Expect exit `0` and `QUALIFIED`, with all 120 histories passing. Inspect

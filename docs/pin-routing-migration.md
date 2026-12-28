@@ -129,7 +129,7 @@ qualified RTL.
 
 New routing evidence has its own profile, source identities and raw observations.
 The original `legacy-v1` and fixed-bank receipts are retained unchanged.
-The [board/Linux migration manifest](../results/pin_routing_board_migration/manifest.json)
+The [board and Linux migration record](../results/pin_routing_board_migration/manifest.json)
 records the original evidence hashes. The full board-migration archive stays
 with the frozen engineering checkout. Use that checkout for the re-audit below.
 

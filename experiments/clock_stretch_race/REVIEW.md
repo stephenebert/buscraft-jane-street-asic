@@ -65,7 +65,7 @@ to turn this result into a favorable one.
 
 Use the existing cached Linux ARM64 reviewer image identified in `run.py`, local
 Docker Desktop and Python 3. The controller cache must contain `manifest.json`
-and all ten exact old/fixed Verilog files listed by that manifest. The launcher
+and all ten Verilog files it lists for the old and fixed revisions. The launcher
 has no source-download fallback and reports a missing/mismatched path as an
 error. Run from the repository root with new output paths:
 

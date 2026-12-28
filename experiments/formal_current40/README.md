@@ -4,7 +4,7 @@ This reruns the existing ownership, watchdog and follow-up checks against the
 current 40 MHz core. The original experiment directories and frozen hardware
 remain unchanged. Preparation keeps an original source copy, then adjusts only
 source identity fields and their digests in six copied plan files. The change
-manifest records those exact edits. Assertions, solver scripts, time limits,
+log lists those exact edits. Assertions, solver scripts, time limits,
 mutations and inherited witnesses are reused without modification.
 
 The expected inherited inventory is nine proof jobs, twelve witnesses and eleven

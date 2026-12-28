@@ -85,7 +85,7 @@ With all seven files in a fresh directory, run `shasum -a 256 -c SHA256SUMS.txt`
 
 Use the [tagged checkout](#check-the-tagged-checkout) above for the seven-file verifier.
 
-From that checkout, run `python3 -B tools/verify_build7_release.py PATH-TO-DOWNLOADS` with the path to the directory containing the seven files. The verifier matches the release manifest to the checked-out commit and checks both registrations against the preserved records. It replays the live-request draw and supplemental probes, compares the Ethernet sources and generated Linux guests with the receive-and-retry archive, then checks the registered inputs and layout. To generate new pin recordings see [Build and test](build-and-bringup.md).
+From that checkout, run `python3 -B tools/verify_build7_release.py PATH-TO-DOWNLOADS` with the path to the directory containing the seven files. The verifier checks that the release record names the checked-out commit and checks both registrations against the preserved records. It replays the live-request draw and supplemental probes, compares the Ethernet sources and generated Linux guests with the receive-and-retry archive, then checks the registered inputs and layout. To generate new pin recordings see [Build and test](build-and-bringup.md).
 
 The [additional checks in the checkout](build-and-bringup.md#check-the-design-independently) compare execution with a Python model, prove two control properties, exercise mailbox timing and retrace the routed HX711 path.
 

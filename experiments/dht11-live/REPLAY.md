@@ -32,9 +32,9 @@ The [local plan](PLAN.md) preceded these runs. The 17 °C and 31 °C controls ca
 
 ## What the hashes cover
 
-The archive contains the original `SHA256SUMS`, including names and hashes of omitted files. The archived measurements, Linux logs and loaded images are unchanged. I made host mount paths relative and replaced container names in 19 metadata files. I shortened the bench path in ten Icarus finish messages and updated those log hashes in `chip/result.json`. The verifier checks the packaged ZIP hash and uses the original manifest for unchanged files.
+The archive contains the original `SHA256SUMS`, including names and hashes of omitted files. The archived measurements, Linux logs and loaded images are unchanged. I made host mount paths relative and replaced container names in 19 metadata files. I shortened the bench path in ten Icarus finish messages and updated those log hashes in `chip/result.json`. The verifier checks the packaged ZIP hash and compares unchanged files against the original checksums.
 
-The manifests under `out/` identify the original kernel, modules and ramdisks. The verifier cross-checks those records against the boot metadata and build logs. It cannot inspect the omitted binaries or reproduce a simulation from the recordings alone.
+The checksum files under `out/` identify the original kernel, modules and ramdisks. The verifier cross-checks those records against the boot metadata and build logs. It cannot inspect the omitted binaries or reproduce a simulation from the recordings alone.
 
 ## Generate new runs
 

@@ -6,7 +6,7 @@ earlier core. The original identity screen/full launchers deliberately pin the
 candidate's `9c9ca33` working-tree base. Those guards remain unchanged.
 
 The new adapter checks `tools/check_buscraft_build.py`, verifies the complete
-restored identity packet against the published manifest, and copies the exact
+restored identity packet against the published file inventory, and copies the exact
 current three RTL files into a fresh input directory. It retains the accepted
 6×4 geometry, 25 ns clock, absolute 10 ns I/O budgets, 2 ns optimization margins,
 80-step flow, runtime image, PDK and support-tool pins. It records the current

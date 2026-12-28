@@ -16,7 +16,7 @@ tar -xzf build/buscraft40-restored/project/build/release40-20261030-01/third-par
 ```
 
 The supplement's `README.md` explains the source and relinking workflow.
-Its manifest binds each supplied file to its SHA-256. It contains:
+The supplement includes the following files, each listed with its SHA-256 checksum.
 
 - Matching complete Debian source packages for BusyBox 1.35.0 and glibc 2.36,
   including Debian patches, configurations and build scripts.

@@ -148,7 +148,7 @@ sweep must come from that run's receipts, not this recipe.
 
 ## Read the result without hiding discrepancies
 
-The frozen receipt precedes every DUT run and binds the plan, source manifest,
+The frozen receipt precedes every DUT run and binds the plan, source file hashes,
 binary identities and immutable runtime image. The runner snapshots the source
 and saves each boot's QEMU console, simulator log, pin observations, RPC ledger,
 initramfs identity and execution receipt. The auditor separates:
@@ -232,8 +232,8 @@ Earlier host-assisted deadline evidence must not be transferred to this profile.
 
 Use a new output directory for every hardware profile. The original reports
 remain historical evidence for their own source and interface; they are not
-silently relabeled as candidate results. The recorded source manifest is the
-binding for a candidate run, while `source_release_commit` in the unchanged
+silently relabeled as candidate results. The recorded hashes identify the source
+files for each candidate run, while `source_release_commit` in the unchanged
 prediction plan continues to identify the original prediction baseline.
 
 ## Configurable routing (Buscraft)
@@ -251,7 +251,7 @@ the stopped peer's P1 reservation (default map, mask13), with full readback.
 Both simulation and independent observation reject any physical output outside
 the declared writable routes, including unused pins in the former fixed bank. The pre-execution freeze
 must include `hardware_profile`, `engine`, `pin_mapping`, `writable_mask`, the
-current source manifest, exact binary identities and immutable runtime image.
+current source file hashes, exact binary identities and immutable runtime image.
 The production `src/flex*.v` is compiled for every new case. The existing
 30-case timing plan and independent public-pin observer remain in force;
 prior fixed-bank receipts cannot stand in for a new routing execution.

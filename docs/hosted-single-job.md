@@ -16,7 +16,7 @@ minute for functional gate tests, plus setup and evidence transfer.
 
 The [independent result](../results/hosted_flex_v3.json) verifies all **28 physical
 checks, nine official prechecks and five functional gate cases**, with no
-failures, errors or skips. It checks 948 manifest-listed files and reconstructs
+failures, errors or skips. It checks the 948 listed files and reconstructs
 the captured 1,868-file source archive to the exact Git tree. Packaged GDS,
 netlist, LEF and nominal SPEF match the final physical outputs. Worst setup
 and hold margins are **+26.681607 ns** and **+0.143417 ns**, matching the retained
@@ -52,7 +52,7 @@ repository. The spending limit stayed at $0.
 The [post-run comparison](../results/hosted_local_comparison.json) checks the
 hosted outputs against the files recorded in the frozen Buscraft qualification.
 It verifies each local file against that record and each hosted file against
-the downloaded run manifest before comparing their contents.
+the file list from the hosted run before comparing their contents.
 
 | Output | Comparison |
 |---|---|
@@ -77,7 +77,7 @@ additive repository update.
 The engineering release `hosted-flex-v3-38198023828-1`
 contains the original runner assets and `hosted-review-supplement.zip`.
 The small supplement adds terminal receipts/logs, independent reviews, current
-documentation and a matching write-up PDF. Its manifest binds these files and
+documentation and a matching write-up PDF. The checksums cover these files and
 the external runner archive. Source execution and documentation revisions are
 identified separately.
 
@@ -103,7 +103,7 @@ python3 -B tools/audit_hosted_download.py \
 
 The final command uses only the Python standard library, accepts an empty
 extraction destination and rechecks saved evidence. It does not launch a build,
-simulator or workflow. The supplementary `README.md` explains its manifest and
+simulator or workflow. The supplementary `README.md` explains the file list and
 standalone restoration command. Keep all supplied notices with both archives.
 
 This changes evidence transport and job orchestration. It does not change
@@ -141,8 +141,8 @@ not changed by the workflow.
 
 `prepare_hosted_actions.py` verifies the pinned upstream commit and input
 file hashes, then generates local copies of its three composite actions.
-Its manifest and diff record the removed artifact transfers, removal of the
-duplicate tools checkout, and separate Python environments. Retained
+The build record and diff show how I removed the artifact transfers and the
+duplicate tools checkout and gave each stage its own Python environment. Retained
 upstream commands are kept intact. The original action files are unchanged.
 
 The release attachment contains source, generated actions, configurations,

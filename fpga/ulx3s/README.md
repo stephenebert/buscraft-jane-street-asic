@@ -195,5 +195,5 @@ three Pico roles, calibration, collector-controlled arming and seven trial
 cases. Their firmware and case bundles exist; procurement, connector assembly,
 board inspection and independent physical captures remain. Preserve the
 separate FPGA load hash, command, tool version and full output with each trial;
-the Pico case manifest does not attest the FPGA image. No physical programming
+the Pico test record does not verify the FPGA image. No physical programming
 or timing result is claimed by these preparation records.

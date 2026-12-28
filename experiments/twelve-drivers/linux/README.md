@@ -68,4 +68,4 @@ The `infra/` entries in [recordings.zip](../recordings.zip) retain the
 original host scripts. This single-case launcher folds the startup wrapper
 into [guest.py](guest.py) and uses the [replay compiler](../replay.py) with
 the saved firmware from [first](../first/). The original
-[hardware manifest](../hardware.sha256) uses the source paths from the run.
+[hardware checksums](../hardware.sha256) use the source paths from the run.

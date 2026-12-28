@@ -36,8 +36,8 @@ These commands require every build input to match HEAD. Add `--preparation`
 to the build or RTL runner for exploratory work; it records working-file
 hashes without claiming committed inputs. Controller generation
 verifies pinned original Linux sources and retains their complete originals,
-GPL text, unchanged extracted functions, shims and generation manifest. The
-build emits ELF/BIN/UF2 files, link maps, size checks and notices. Keep the
+GPL text, unchanged extracted functions, shims and a record of generated files.
+The build emits ELF/BIN/UF2 files, link maps, size checks and notices. Keep the
 complete notice directory with any shared firmware; the controllers include
 GPL-2.0 code and the overall image is not Apache-only.
 

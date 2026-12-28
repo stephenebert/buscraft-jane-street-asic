@@ -59,19 +59,19 @@ The consolidated native trigger gate uses the same three hash-pinned Linux
 handler revisions as the autonomous application. Each generated variant must
 retain `source.c` with upstream copyright notices, unchanged `handler.inc`,
 the separate project-authored GPL `shim.c`, `LICENSE.GPL-2.0`, `NOTICE.txt`,
-compile command and manifest beside its executable. Keep that complete
+compile command and file list beside its executable. Keep that complete
 corresponding-source and notice set with exported reviewer evidence. Linux
 code is not included in the fabricated chip or downloaded instruction words.
 The EEPROM and interrupt-effect stages retain their respective full upstream
-source, attributed extracts, shims, license text and source manifests as
+source, attributed extracts, shims, license text and source file lists as
 described below. A standalone executable is not a complete evidence handoff.
 
 The reviewer command with `--fresh-runtime` rebuilds dependencies from the
-pinned manifest with Docker build caching disabled and `--pull`, then runs
+pinned dependency list with Docker build caching disabled and `--pull`, then runs
 offline. The image's verified source store is populated by that build, not
 borrowed from a development workspace.
 Tool and dependency licenses remain in the installed upstream package contents;
-the manifest and installation receipt identify them. No built runtime image is
+the dependency list and installation receipt identify them. No built runtime image is
 part of the prepared source/evidence handoff.
 
 ## Full Linux and continuous-clock supplement
@@ -80,8 +80,8 @@ The later combined handoff adds a separate source-and-observations export for
 the full Linux experiment, Linux host bridge and continuous-clock controller.
 It does not change the older reviewer package's native-helper distribution
 contract. The new export retains source snapshots, applicable notices, logs,
-wire observations, configurations, provenance and reproduction commands. Its
-omission manifest identifies excluded build products by hash and size. The
+wire observations, configurations, provenance and reproduction commands. It
+lists the hash and size of each excluded build product. The
 complete local execution is checked before export; replay regenerates those
 products. An exported observation packet is not itself a bootable Linux image.
 
@@ -161,7 +161,7 @@ unmodified official precheck used for the recorded passing physical result.
 
 The reviewer package downloads its Python/Debian base and complete OSS CAD
 Suite from the pinned locations in
-[runtime-manifest.json](../demo/reviewer/runtime-manifest.json). It retains
+[the list of runtime dependencies](../demo/reviewer/runtime-manifest.json). It retains
 the suite's upstream package contents. These packages contain components
 under their own licenses; the repository's Apache license does not replace
 them. The prepared source release does not redistribute a built Docker image
@@ -171,7 +171,7 @@ The EEPROM reviewer extension also installs GCC/G++, libc development files
 and Make from the pinned Debian snapshot, and cocotb plus its build/runtime
 dependencies from hash-pinned Python distributions. Their installed upstream
 notices remain in the runtime; they are not relicensed as project code. The
-runtime manifest and installation receipt record the package versions and
+dependency list and installation receipt record the package versions and
 source artifacts. A built container image is still outside the prepared release.
 
 The FPGA/MCU preparation downloads the pinned Pico SDK, TinyUSB and Arm GNU
@@ -197,8 +197,8 @@ or executable toolchain is added to this firmware package.
 
 The GCC license texts are from the pinned upstream 14.3.0 release while the
 Arm compiler identifies itself as 14.3.1; the Newlib license text is from its
-4.5.0 source release. The manifest records this provenance rather than claiming
-to reconstruct the vendor's complete runtime source. Original historical
+4.5.0 source release. The source list records those origins. It does not
+reconstruct the vendor's complete runtime source. Original historical
 artifacts are unchanged; distribute their prepared notice supplement alongside
 them. Downloaded tool binaries and Docker images are outside the prepared
 source/evidence release.
@@ -206,7 +206,7 @@ source/evidence release.
 The later [EEPROM bring-up package](archive/notes/eeprom-bringup-review.md) extends that notice
 collection to eleven firmware targets without changing the original packager.
 Its twelve notice files cover all 33 ELF/BIN/UF2 artifacts; each four-image case
-bundle retains the complete notice set and its digest manifest. The serial
+bundle retains the complete notice set and its checksums. The serial
 collector uses separately installed pyserial 3.5 under its upstream BSD terms,
 with the wheel digest pinned in
 [requirements-serial.txt](../demo/eeprom-bringup/requirements-serial.txt).
@@ -241,7 +241,7 @@ applicable source and notice sets with any later distribution of these outputs.
 The separate `experiments/clock_stretch_race/` gate compiles unchanged Freecores
 I2C controller source from parent `48d70f0d7bff743b258832ec728bec203c431bd6`
 and repair `8d3edbcfeec0689b4cd354c9987c1e48bd5dfb6e`. Downloaded source and
-hash manifests stay in ignored `build/`; the controller is not part of our
+checksum files stay in the ignored `build/` directory. The controller is not part of our
 fabricated design. Richard Herveille's copyright and permissive use/distribution
 notice, including its disclaimer and requirement to retain notices, remain in
 the upstream files. Retain those complete files/notices with any distribution
@@ -277,7 +277,7 @@ obtain two hash-pinned Zephyr revisions and compile three unchanged functions
 from `drivers/eeprom/eeprom_at2x.c`. They retain Copyright (c) 2019 Vestas Wind
 Systems A/S and Apache-2.0. Each fresh output directory contains the complete
 downloaded sources, attributed extracts, the full upstream license, a separate
-project-authored shim, and a manifest of revisions, URLs and hashes. Distribute
+project-authored shim, and a list of revisions, URLs and hashes. Distribute
 that notice/source set with any generated helpers. The repository does not
 redistribute the cited Microchip datasheet. This experiment and its artifacts
 postdate the September 26 release audit. The reviewer extension downloads
@@ -314,7 +314,7 @@ their integrity test, the integration launcher and its receipt auditor are
 explicitly GPL-2.0-only.
 Each native output retains full pinned upstream source, unchanged extracted
 functions, renamed range declarations, the separate shim, complete Linux
-GPL license, source notices and a digest manifest. The bytecode firmware and
+GPL license, source notices and a list of checksums. The bytecode firmware and
 effect model are project-authored under the root license. This application
 is documented in the [effect-breakpoint review](archive/reviews/destructive-read-breakpoint-review.md).
 The reviewer extension now downloads the five exact Linux sources and full GPL
@@ -341,7 +341,7 @@ and [Linux GPL-2.0 text](https://raw.githubusercontent.com/torvalds/linux/b9b7fb
 `experiments/repair_routed/physical_inputs/` redistributes three unmodified
 CMOS5L Verilog models from IHP-Open-PDK revision
 `2bbec755dc67ca3db0261c3d6163e15735d66710`, with their original notices and full
-`LICENSE-IHP` (Apache-2.0). Its manifest identifies the source paths and exact
+`LICENSE-IHP` (Apache-2.0). The file list gives the source paths and exact
 SHA-256 values. The same directory retains the project-generated routed netlist
 and matching October physical audit. These files allow offline functional replay
 without a developer PDK cache. The generated replay evidence copies the license

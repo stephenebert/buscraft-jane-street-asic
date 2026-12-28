@@ -4,7 +4,7 @@ The explicit `experimental-40mhz-v1` profile passed the controller and MCP23017
 Linux checks below. **This is functional evidence only.** The supported default
 remains `supported-20mhz-v1`; physical qualification is a separate decision.
 The [results record](../results/clock40_adoption_20261029.json) contains exact
-source identities and a SHA-256 manifest of 74 local receipts and logs.
+source identities and SHA-256 checksums for 74 local receipts and logs.
 
 | Check | Verified result |
 | --- | --- |

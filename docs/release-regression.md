@@ -166,8 +166,8 @@ export MCP_PACKAGE_FPGA_RESULT="$PWD/build/release-inputs/fpga-20261027/fixture/
 
 This packet contains the fresh FPGA simulation/build result and all 44 files
 bound by that result, including its bitstream, logs and source snapshots.
-Its manifest establishes equality of the 20 FPGA source files to `c43be0e`,
-and the verifier checks those hashes against the archived source snapshots.
+The recorded hashes show that all 20 FPGA source files match `c43be0e`.
+The verifier checks those hashes against the archived source snapshots.
 The build itself records its original base and local testbench repair; it is
 not relabeled as a build from the later commit. Restoring it is not another
 FPGA build or a test on a physical board. The relocated fixture passed all 29
@@ -206,8 +206,8 @@ skip, collection error, missing dependency, empty collection or timeout prevents
 a passing result. `--plan-only` writes the complete selection without running it.
 
 The report labels HEAD as `base_commit`, not the identity of a modified tree.
-Before/after manifests hash all tracked files, explicit extra test modules and
-the runner; the tracked Git status records existing edits. An initially dirty
+Before and after each run, the verifier hashes all tracked files, any extra
+test modules named explicitly and the runner. Git status records existing edits. An initially dirty
 but stable tree is allowed. Any tracked/explicitly included file change during
 the run prevents a passing result. Unrelated untracked work is not read. The
 report also identifies the reused Python binary, pytest/cocotb/pyserial package files and

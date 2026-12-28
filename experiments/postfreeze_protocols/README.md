@@ -122,7 +122,7 @@ match exactly. The [E63 result record](../../results/postfreeze_protocols_202611
 gives the historical packet’s checksum. Its [verifier](verify.py) uses
 Python 3.10 or newer and the standard library. The 50 MHz release omits
 this earlier packet. The packet generalizes local paths in
-its simulator logs and receipts and updates their manifest entries. Its
+its simulator logs and receipts and updates the corresponding file records. Its
 pin captures, firmware, cell models, netlist and verifier are byte-identical
 to the original run. The decoder and verifier passed all 3,104 checks.
 

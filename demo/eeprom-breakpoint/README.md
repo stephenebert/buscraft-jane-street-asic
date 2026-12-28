@@ -63,7 +63,7 @@ the recorded source/XML/matrix checks and eight paired-versus-fixed baseline
 comparisons. It verifies SHA-256 hashes for all 18 case traces and native
 driver artifacts. Pinned old/fixed source revisions and hashes, the function
 metadata declaring unchanged bodies, native executable hashes, and adapter/shim
-provenance must agree with the source manifest. The separate native-source
+provenance must agree with the source records. The separate native-source
 audit verifies the actual unchanged function bodies independently; the viewer's
 metadata and artifact checks do not replace that audit.
 

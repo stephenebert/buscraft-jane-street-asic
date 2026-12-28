@@ -21,8 +21,8 @@ python3 experiments/identity_physical/run.py compare \
 ```
 
 Default asset/reference/main paths select existing sibling workspaces; command
-options allow explicit equivalent cached locations. Reference config and resolved
-config hashes are checked against the retained accepted evidence manifest.
+options allow explicit equivalent cached locations. The runner checks the reference
+and resolved configuration hashes against the accepted file inventory.
 Candidate sources must remain unchanged through their run. Comparison rechecks
 the retained input and result hashes and reports whether those candidate sources
 still match the working tree.

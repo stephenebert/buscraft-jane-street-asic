@@ -13,7 +13,7 @@ The original conversion tried to record every bus state on a 1 ns grid. It rejec
 
 The outside decoder then samples the settled bus every 20 ns starting at capture time zero. No sample phase was optimized per corner. All nine sampled traces decoded and rejected the other payload. This models one digital observer. It does not establish electrical USB compliance, immunity to transients or a margin for every possible sampling phase. PXX1 uses a separate pulse checker directly on the full-resolution recording.
 
-The [input manifest](../../../results/build7/census/delay-inputs.json) matches the [HX711 timing record](../../../results/build7/hx711-sdf.json). Each adapted SDF retains 62,854 interconnect and 87,969 cell paths. Icarus ignores 3,044 timing-check sections in each run. The [existing adapter](../../build6/bench/views.py) removes the five unsupported macro timing-check sections. These runs model propagation only. Static timing and physical checks are separate.
+The SHA-256 of the [input list](../../../results/build7/census/delay-inputs.json) matches the hash in the [HX711 timing record](../../../results/build7/hx711-sdf.json). Each adapted SDF retains 62,854 interconnect and 87,969 cell paths. Icarus ignores 3,044 timing-check sections in each run. The [existing adapter](../../build6/bench/views.py) removes the five unsupported macro timing-check sections. These runs model propagation only. Static timing and physical checks are separate.
 
 ## Rebuild the delay views
 

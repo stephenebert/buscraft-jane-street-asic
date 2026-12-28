@@ -39,10 +39,10 @@ The [results table](../../docs/results.md) shows where each workload originated 
 | Do the gates implement the RTL? | [Proof](equivalence.json) and [fresh replay with address-swap control](proof.json) |
 | Which files were checked locally? | [Qualification hashes](qualification.json) for the original working set. The offline kit contains a selected subset. |
 | Which hosted files match? | [Run identity](hosted.json), [stream comparison](comparison.json), [prechecks](prechecks.json), [power and ground connectivity, routing checks and LVS](signoff.json), [HX711 paths](hx711-bound.json) |
-| What should I download? | [Submission manifest](submission.json) and [verification instructions](../../docs/current-release.md) |
+| What should I download? | [Download checksums](submission.json) and [verification instructions](../../docs/current-release.md) |
 
 The production workflow ran in the private engineering repository on commit `d4c9104f1636c4fc74d7002ef7b7c588ccdb73af`, run `47674780883`. The archived layout passed all ten official Tiny Tapeout prechecks. The hosted netlist and DEF are byte-identical to the ones used locally. The GDS streams match after removing library and structure timestamps, and all three SDFs match after removing the date headers. The original files retain their own hashes. The [source list](../../experiments/build7/qualification-inputs.sha256) allows comparison without access to that repository.
 
 The hardware observations come from simulation and layout analysis. No bench or silicon was measured. The proof treats the five SRAM instances as identical black boxes with common symbolic outputs.
 
-The new example comparison covers 176 byte-identical counter records and 18 bridge files. The three-bus case compares the last value at each simulated picosecond. The gate simulator wrote 46 extra intermediate rows per schedule. All 8,964 settled events and decoded results agreed. Source manifest hashes in the records refer to the working copies when tested, before the final text and release records were added.
+The new example comparison covers 176 byte-identical counter records and 18 bridge files. The three-bus case compares the last value at each simulated picosecond. The gate simulator wrote 46 extra intermediate rows per schedule. All 8,964 settled events and decoded results agreed. I recorded the hashes of the source file lists when I ran the tests, before adding the final text and release records.

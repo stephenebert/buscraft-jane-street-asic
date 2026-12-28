@@ -1,6 +1,6 @@
 # Buscraft source map
 
-The [project manifest](../info.yaml) selects the [four RTL files](../src/README.md) for the 50 MHz chip. The top retains the name `tt_um_stephen_ebert_flex6` for compatibility. Use the `flex-quad-wide-v1` profile.
+The [project configuration](../info.yaml) selects the [four RTL files](../src/README.md) for the 50 MHz chip. The top retains the name `tt_um_stephen_ebert_flex6` for compatibility. Use the `flex-quad-wide-v1` profile.
 
 | Task | Files to open |
 |---|---|

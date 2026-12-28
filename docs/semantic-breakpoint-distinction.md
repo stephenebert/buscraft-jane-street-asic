@@ -147,7 +147,7 @@ special-silicon necessity, or a competition outcome.
 
 ## Review provenance
 
-The [source manifest](../results/semantic_breakpoint_prior_art.json) records
+The [list of sources](../results/semantic_breakpoint_prior_art.json) records
 full commits, public URLs, inspected sections, retrieved-file hashes, search
 queries, unavailable sources and the existing project-evidence hashes. Source
 snapshots are local, ignored research material under

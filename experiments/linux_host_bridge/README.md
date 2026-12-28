@@ -146,8 +146,8 @@ their repository locations and establishes the actual board/project, matching
 `pin_mapping=(2, 0, 1, 3)` and `writable_mask=4`. The controller performs the
 20 MHz PWM handover under reset; configure/read back routes and replace the
 complete 64-word image **after** construction. Check its requested-image digest,
-then run the JSON server on a dedicated raw USB serial channel. There is no
-placeholder project number that is safe to guess before the shuttle manifest.
+then run the JSON server on a dedicated raw USB serial channel. Use only the
+project number assigned to this design in your shuttle's project list.
 Imports and constructor setup are not a substitute for measuring the real clock
 or checking the electrical interface.
 

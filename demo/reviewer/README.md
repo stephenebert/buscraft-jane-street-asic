@@ -89,7 +89,7 @@ The `--fresh-runtime` option rebuilds the pinned runtime with Docker build
 caching disabled and requests the pinned base image with `--pull`.
 Network access is needed for the pinned base image, Debian snapshot packages,
 OSS CAD Suite, Python distributions and historical upstream source downloads.
-The [runtime manifest](runtime-manifest.json) fixes the dependency identities
+The [dependency list](runtime-manifest.json) pins runtime versions
 and source hashes. The build retains upstream license files and notices and
 creates a verified source store for the offline phase. Missing or corrupt
 inputs fail instead of falling back to unpinned downloads.
@@ -143,7 +143,7 @@ not that 45 bits is the globally shortest possible waveform. The 84-case
 native gate belongs to the corrected-trigger demonstration.
 
 The new routed chapter carries its pinned netlist, three IHP cell models,
-license and physical-input manifest in the committed source. No old build
+license and list of physical input hashes in the committed source. No old build
 folder, developer PDK cache or GitHub artifact download is required for replay.
 It uses functional mapped-cell models without SDF and does not rerun the
 physical-design flow or static timing analysis.

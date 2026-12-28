@@ -85,7 +85,7 @@ same round, it does not isolate each error's effect on a healthy peer.
 
 ## Firmware identities
 
-The [Build 5 image manifest](../../sram512/assemble.py) pins the full SHA-256
+The [Build 5 assembler](../../sram512/assemble.py) pins the full SHA-256
 of each loader file, including its trailing newline. Assembly stops on any
 mismatch. The run writes full hashes to `summary.json` alongside the exact
 testbench, simulator source and capture digests.

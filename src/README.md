@@ -1,6 +1,6 @@
 # Buscraft RTL sources
 
-[The project manifest](../info.yaml) selects four Verilog modules. Start with [the instruction and loader reference](../docs/isa.md).
+[The project configuration](../info.yaml) selects four Verilog modules. Start with [the instruction and loader reference](../docs/isa.md).
 
 | Selected file | Purpose |
 |---|---|

@@ -51,8 +51,8 @@ physical device, or service account is used.
 The source cache must contain the three hash-checked historical Linux sources
 and their GPL notice listed in the existing [native adapter](../mcp23017_autonomous/native.py).
 The recorded run also preserves these inputs in `build/causal-link-01/upstream`.
-The existing [runtime manifest](../../demo/reviewer/runtime-manifest.json)
-documents runtime dependencies and upstream source URLs. This prototype assumes
+The [runtime dependency list](../../demo/reviewer/runtime-manifest.json)
+includes upstream source URLs. This prototype assumes
 that local image/cache; a clean external reviewer package was not built for this
 addition. Rebuilding an image can give a different image ID and requires a
 separate recorded qualification, not silently changing the pinned runtime.

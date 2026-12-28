@@ -11,7 +11,7 @@ python3 -B experiments/sdf_inventory/verify.py --output build/sdf-inventory-revi
 ```
 
 Use a new output directory. No Docker, PDK installation or downloads are needed;
-allow a few minutes. The command verifies both archive manifests, rejects unsafe
+allow a few minutes. The command verifies both archive inventories, rejects unsafe
 members, binds the corrected source to the follow-up packet and checks the
 unchanged qualification receipts. It reproduces the historical checker defect,
 then runs six inventories, seven original rejection controls and twelve new
@@ -97,4 +97,4 @@ IHP-Open-PDK `2bbec755dc67ca3db0261c3d6163e15735d66710`. The archive preserves t
 original model header, PDK `SOURCES`, IHP license, and project LICENSE/NOTICE.
 The generated SDF identifies OpenSTA 2.7.0 as its producer; no OpenSTA source is
 included. Exact file hashes and original execution identities are retained in
-the manifest and receipts.
+the file inventory and receipts.

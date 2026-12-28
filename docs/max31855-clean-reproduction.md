@@ -103,7 +103,7 @@ The original `max31855_clean_reproduction_evidence.tar.gz` archive is separate
 from this checkout. The [result index](../results/max31855_clean_reproduction.json) and
 [restoration receipt](../results/max31855_clean_reproduction_verification.json)
 bind this execution separately from the original. The archive contains 256
-manifested files, including observations, source snapshots, build logs and the
+listed files, including observations, source snapshots, build logs and the
 39-check comparison. Its SHA256 is
 `255f590fb00771277efec1ca97b033551a663305c55b4c89337b4ae5c7c7fb1a`.
 

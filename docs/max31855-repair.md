@@ -72,7 +72,7 @@ guest binary hashes as before. Its unit controls reject old-scale output, raw
 data changes, omitted readiness barriers, missing controls, substituted
 binaries, altered patch context and unsafe archive members.
 The full local audit also parses each actual initramfs and checks its utility,
-guest and fixture member bytes against the executable manifest; a unit control
+guest and fixture member bytes against the recorded file hashes. A unit test
 rejects an old utility substituted inside an otherwise valid archive. This
 additional provenance check was added after review, then included in the final
 source freeze and repeated eight-boot run. Earlier observations remain separate.

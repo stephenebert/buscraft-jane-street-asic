@@ -37,7 +37,7 @@ python3 docs/figures/short-pulse/create_figure.py
 ```
 
 The script reads the tracked report and source/observation archive in memory,
-checks the archive SHA-256 and each selected member against its manifest, and
+checks the archive and each selected file against the recorded SHA-256 hashes, and
 matches the raw observation and console identities to the qualified case.
 It never extracts paths, imports experiment code, changes frozen evidence or
 runs the simulator. It independently decodes the UART pin values, compares its

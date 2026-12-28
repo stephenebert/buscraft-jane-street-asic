@@ -92,10 +92,10 @@ checker issues `qualified.hex`.
 
 ## Dependency identity and evidence
 
-The Dockerfile fixes the official Debian `bookworm-20250203-slim` multiarch
-manifest digest, the Debian snapshot `20250203T000000Z`, Python package
-`3.11.2-1+b1` and Icarus package `11.0-1.1+b1`. APT still verifies signed Release
-metadata and package checksums. Only the archival freshness check is disabled.
+The Dockerfile pins the official Debian `bookworm-20250203-slim` multiarch
+image by digest. It also pins Debian snapshot `20250203T000000Z`, Python
+package `3.11.2-1+b1` and Icarus package `11.0-1.1+b1`. APT still verifies
+signed Release metadata and package checksums. Only the archival freshness check is disabled.
 Sources: [official Debian image history](https://github.com/debuerreotype/docker-debian-artifacts),
 [Debian snapshot](https://snapshot.debian.org/archive/debian/20250203T000000Z/).
 These older tools are a deliberately fixed simulation dependency, not a general

@@ -47,7 +47,7 @@ profiles and invalid engine indices are rejected before pin I/O. These are
 operator declarations. Diagnostic mode checks the circuit's magic, loader ABI,
 ISA, features, depth and symbolic build profile after startup. It does not detect
 board identity, voltage, physical wiring or actual clock frequency. Check the
-shuttle manifest and electrical contract first.
+shuttle's project list and electrical contract first.
 
 | Profile | Program memory | Loader pins | Protocol pins |
 | --- | --- | --- | --- |
@@ -83,7 +83,7 @@ characterized CMOS5L pad limits for the board in use. The board voltage alone do
 drive current, thresholds or timing.
 
 Supply a real, already-created `DemoBoard` in `ASIC_RP_CONTROL` mode and the
-actual SDK `Design` object from the specific board's shuttle manifest. No project
+SDK `Design` object from the shuttle's project list for that board. No project
 address or fabricated-board identifier is hardcoded here. Obtain those from the
 competition shuttle when available. Check board revision, correct voltage,
 selected project, and exclusive ownership of reset, clock, loader and selection.
